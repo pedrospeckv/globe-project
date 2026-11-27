@@ -354,6 +354,8 @@ export function Atlas({
   const [selecionado, setSelecionado] = useState<Alpha3 | null>(null);
   /** O país de hoje clicado no globo 3D: destaca o contorno e nomeia o território sem dossiê. */
   const [clicado, setClicado] = useState<PaisFeature | null>(null);
+  /** Quem a base diz que estava no ponto clicado, naquela data. */
+  const [entidadeClicada, setEntidadeClicada] = useState<string | null>(null);
   /** Evento cujas conexões estão no mapa. Clicar de novo apaga. */
   const [eventoFoco, setEventoFoco] = useState<string | null>(null);
   const focarEvento = useCallback((id: string) => setEventoFoco((f) => (f === id ? null : id)), []);
@@ -383,8 +385,9 @@ export function Atlas({
     [paises]
   );
   const clicarNoGlobo = useCallback(
-    (f: PaisFeature | null) => {
+    (f: PaisFeature | null, entidade: string | null = null) => {
       setClicado(f);
+      setEntidadeClicada(entidade);
       setSelecionado(f ? ((isoDoNumero.get(String(f.id)) as Alpha3 | undefined) ?? null) : null);
     },
     [isoDoNumero]
@@ -399,6 +402,7 @@ export function Atlas({
   const fecharCartao = useCallback(() => {
     setSelecionado(null);
     setClicado(null);
+    setEntidadeClicada(null);
   }, []);
 
   const dominioAcervo = useMemo(() => intervaloDoAcervo(paises), [paises]);
@@ -1093,6 +1097,8 @@ export function Atlas({
             pais={paisSelecionado}
             nomeSemDossie={clicado?.properties?.name ?? null}
             periodo={periodoDoSelecionado}
+            entidade={entidadeClicada}
+            ano={rotuloDeAnoHistorico(Math.floor(tempo))}
             onFechar={fecharCartao}
           />
         )}

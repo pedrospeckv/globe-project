@@ -258,9 +258,7 @@ describe("Atlas", () => {
     // Com meia década de janela em 3.600 anos, o evento é menos de dois
     // pixels: sem alvo visível ele existiria sem ser alcançável.
     const { container } = montar();
-    const marcas = [...container.querySelectorAll("[title]")].filter((e) =>
-      (e.getAttribute("class") ?? "").includes("rose")
-    );
+    const marcas = [...container.querySelectorAll("[title][data-tipo=evento]")];
     expect(marcas).toHaveLength(acervo.eventos.length);
   });
 

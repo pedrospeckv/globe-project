@@ -154,15 +154,21 @@ export function TimeScrubber({
           />
         </div>
 
-        {/* Evento na mesma cor do marcador do globo, e mais alto, para virar alvo. */}
+        {/*
+          Marcas discretas: cada evento é um traço neutro quase transparente, e
+          a sobreposição deles vira uma faixa de densidade, mais escura onde há
+          mais história. Eram 2.800 riscos rosa e azuis, e a barra virava ruído.
+          O início de período fica só como alvo de tooltip, sem traço visível.
+        */}
         {marcas.map((m) => (
           <span
             key={`${m.pos}-${m.rotulo}`}
             title={m.rotulo}
+            data-tipo={m.tipo ?? "periodo"}
             className={
               m.tipo === "evento"
-                ? "absolute top-0.5 h-8 w-px bg-rose-400/80"
-                : "absolute top-2 h-5 w-px bg-sky-400/70"
+                ? "pointer-events-none absolute top-7 h-1.5 w-px bg-slate-400/25"
+                : "pointer-events-none absolute top-2 h-5 w-px"
             }
             style={{ left: `${((m.pos - ini) / amplitude) * 100}%` }}
           />

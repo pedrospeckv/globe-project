@@ -30,7 +30,8 @@ interface Props {
   /** Geometria de hoje: é ela que diz de que país é o ponto clicado. */
   mundo: PaisFeature[];
   selecionado: PaisFeature | null;
-  onClicar: (pais: PaisFeature | null) => void;
+  /** O país de hoje no ponto (abre o dossiê) e a entidade histórica que estava ali. */
+  onClicar: (pais: PaisFeature | null, entidade: string | null) => void;
   onAbrir: (pais: PaisFeature) => void;
   /** Índice, em `fatia.feicoes`, da entidade histórica sob o ponteiro. */
   onSob: (indice: number | null) => void;
@@ -73,7 +74,7 @@ export function Globo3D(props: Props) {
   useEffect(() => cena.current?.tamanho(largura, altura), [largura, altura]);
   useEffect(() => cena.current?.pintar(fatia, claro), [fatia, claro]);
   useEffect(() => cena.current?.marcar(eventos, eventoFoco, arcos ?? [], claro), [eventos, eventoFoco, arcos, claro]);
-  useEffect(() => cena.current?.destacar(selecionado), [selecionado, claro]);
+  useEffect(() => cena.current?.destacar(selecionado), [selecionado]);
   useEffect(() => {
     const e = eventos.find((x) => x.id === eventoFoco);
     if (e) cena.current?.voarPara(e.ponto[0], e.ponto[1]);
@@ -238,10 +239,28 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   let historicos: { b: Caixa; i: number }[] = [];
   let fatiaAtual: Fatia | undefined;
   let claro = p0.claro;
-  let sob: PaisFeature | null = null;
-  let selecionado: PaisFeature | null = null;
+  /*
+   * O destaque é da ENTIDADE HISTÓRICA sob o ponteiro, e não do país de hoje:
+   * em 1337 o contorno tem de ser o do Sacro Império, não o da Itália atual.
+   * A chave é o nome, para pegar todas as partes da entidade (exclave, colônia);
+   * território sem nome usa o índice e some quando a fatia troca.
+   */
+  let sob: string | null = null;
+  let selecionada: string | null = null;
+  const chaveDe = (i: number | null) =>
+    i === null || !fatiaAtual ? null : (fatiaAtual.feicoes[i]?.properties?.n ?? `#${i}`);
+  const partesDe = (chave: string) =>
+    !fatiaAtual
+      ? []
+      : chave.startsWith("#")
+        ? [fatiaAtual.feicoes[Number(chave.slice(1))]].filter(Boolean)
+        : fatiaAtual.feicoes.filter((f) => f.properties?.n === chave);
 
   function pintar(fatia: Fatia | undefined, tema: boolean) {
+    if (fatia !== fatiaAtual) {
+      if (sob?.startsWith("#")) sob = null;
+      if (selecionada?.startsWith("#")) selecionada = null;
+    }
     fatiaAtual = fatia;
     claro = tema;
     historicos = fatia ? fatia.feicoes.map((f, i) => ({ b: caixa(f), i })) : [];
@@ -278,18 +297,18 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
 
   function pintarSobre() {
     cs.clearRect(0, 0, OW, OH);
-    if (sob && sob !== selecionado) {
+    if (sob && sob !== selecionada) {
       cs.beginPath();
-      caminhoSobre(sob);
+      for (const f of partesDe(sob)) caminhoSobre(f);
       cs.fillStyle = claro ? "rgba(19,32,58,.10)" : "rgba(255,255,255,.14)";
       cs.fill();
       cs.strokeStyle = claro ? "rgba(19,32,58,.55)" : "rgba(255,255,255,.7)";
       cs.lineWidth = 1.4;
       cs.stroke();
     }
-    if (selecionado) {
+    if (selecionada) {
       cs.beginPath();
-      caminhoSobre(selecionado);
+      for (const f of partesDe(selecionada)) caminhoSobre(f);
       cs.fillStyle = claro ? "rgba(180,83,10,.16)" : "rgba(251,191,36,.2)";
       cs.fill();
       cs.strokeStyle = claro ? AMBAR.claro : AMBAR.escuro;
@@ -397,7 +416,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       pendente = 0;
       if (ev.buttons) return;
       const m = mirar(ev.clientX, ev.clientY);
-      const novo = m?.moderno ?? null;
+      const novo = chaveDe(m?.hist ?? null);
       if (novo !== sob) {
         sob = novo;
         pintarSobre();
@@ -418,7 +437,12 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     if (!toque || Math.hypot(ev.clientX - toque.x, ev.clientY - toque.y) > 5 || performance.now() - toque.t > 500) return;
     const m = mirar(ev.clientX, ev.clientY);
     if (m?.evento) atual.current.onFocarEvento(m.evento.id);
-    else atual.current.onClicar(m?.moderno ?? null);
+    else {
+      selecionada = chaveDe(m?.hist ?? null);
+      pintarSobre();
+      const h = m?.hist ?? null;
+      atual.current.onClicar(m?.moderno ?? null, h === null ? null : (fatiaAtual?.feicoes[h]?.properties?.n ?? null));
+    }
   };
   const aoDuplo = (ev: MouseEvent) => {
     const m = mirar(ev.clientX, ev.clientY);
@@ -458,8 +482,9 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     pintar,
     marcar,
     voarPara,
+    /* O Atlas só diz quando a seleção acaba (cartão fechado); o que destacar, o clique já decidiu. */
     destacar(f: PaisFeature | null) {
-      selecionado = f;
+      if (!f) selecionada = null;
       pintarSobre();
     },
     tamanho(l: number, a: number) {

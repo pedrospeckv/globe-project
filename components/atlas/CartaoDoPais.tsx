@@ -10,6 +10,9 @@ interface Props {
   /** Nome do território sem dossiê, como a geometria o traz. */
   nomeSemDossie?: string | null;
   periodo: Periodo | null;
+  /** A entidade da base no ponto clicado: "Holy Roman Empire" em 1337, onde hoje é a Alemanha. */
+  entidade?: string | null;
+  ano?: string;
   onFechar: () => void;
 }
 
@@ -23,7 +26,7 @@ function semMarcacao(t: string): string {
  * imagem, um resumo e a porta para o dossiê. Antes o clique só selecionava e
  * escrevia uma linha embaixo do mapa, e quem esperava entrar no país não entrava.
  */
-export function CartaoDoPais({ pais, nomeSemDossie, periodo, onFechar }: Props) {
+export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFechar }: Props) {
   const nome = pais?.nome ?? nomeSemDossie ?? "";
   return (
     <section
@@ -35,6 +38,11 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, onFechar }: Props) 
         <img src={periodo.imagem.url} alt={periodo.imagem.alt} className="aspect-video w-full object-cover" />
       )}
       <div className="space-y-2 p-4">
+        {entidade && (
+          <p className="text-xs text-slate-400 [text-wrap:balance]">
+            Neste ponto em {ano}: <span className="text-slate-200">{entidade}</span>
+          </p>
+        )}
         <h2 className="font-serif text-3xl leading-none tracking-tight text-slate-100 [text-wrap:balance]">{nome}</h2>
         {!pais ? (
           <p className="text-sm leading-relaxed text-slate-400 [text-wrap:pretty]">
