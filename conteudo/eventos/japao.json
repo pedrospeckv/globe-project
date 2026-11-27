@@ -1,0 +1,208 @@
+[
+  {
+    "id": "hiroshima",
+    "data": "1945-08-06",
+    "titulo": "Bomba atômica sobre Hiroshima",
+    "ponto": [
+      132.45,
+      34.39
+    ],
+    "paises": [
+      "JPN",
+      "USA"
+    ],
+    "textoMdx": "Primeiro uso de arma nuclear contra população civil. As estimativas de mortos até o fim de 1945, somando o efeito imediato e a radiação, variam entre 90 e 146 mil. Nagasaki é atingida três dias depois, e o Japão anuncia a rendição em 15 de agosto."
+  },
+  {
+    "id": "jpn-300ac-arroz-irrigado",
+    "data": "-300",
+    "titulo": "Arroz irrigado e metalurgia chegam ao norte de Kyushu",
+    "ponto": [
+      130.23,
+      33.36
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Grupos vindos do continente levam ao norte de Kyushu o cultivo de arroz irrigado e a metalurgia do bronze e do ferro. A cronologia tradicional data a chegada por volta de 300 a.C.; datações por radiocarbono recentes a recuam para cerca de 900 a 800 a.C. A técnica muda a vida das aldeias, com campos drenados, silos e desigualdade de riqueza. É o início do período Yayoi, que substitui a economia de caça e coleta do período Jōmon.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-478-memorial-de-wa",
+    "data": "478",
+    "titulo": "Rei de Wa envia memorial à corte Song",
+    "ponto": [
+      135.83,
+      34.68
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 478, um governante de Wa envia à corte Song um memorial em que pede títulos militares sobre Wa e sobre reinos da península coreana. Os anais chineses o chamam de rei Wu, e a maioria dos historiadores o identifica com Yūryaku, identificação que não é unânime. O texto, conservado no Song shu, é uma das primeiras fontes externas sobre os governantes de Wa, cujo centro se associa à região de Yamato.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-645-reforma-taika",
+    "data": "645-06-12",
+    "titulo": "Nakatomi no Kamatari e Nakano Ōe matam Soga no Iruka",
+    "ponto": [
+      135.83,
+      34.48
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Durante uma audiência no palácio de Asuka, Nakano Ōe e Nakatomi no Kamatari matam Soga no Iruka, chefe da poderosa família Soga. Segundo o Nihon Shoki, a morte abre a Reforma Taika, que proclama a terra e a população sob controle da corte e cria cargos e registros de terras e habitantes. Os historiadores discutem quanto do que o texto descreve foi aplicado já nessa época; a reforma prepara o código de 701.",
+    "fontes": [
+      "nihon-shoki"
+    ]
+  },
+  {
+    "id": "jpn-710-heijo-kyo",
+    "data": "710",
+    "titulo": "Corte se instala na cidade planejada de Heijō-kyō",
+    "ponto": [
+      135.83,
+      34.68
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "A corte transfere a capital de Fujiwara-kyō para Heijō-kyō, a atual Nara, uma cidade planejada em tabuleiro inspirada em Chang'an. O Estado adota o sistema de códigos Ritsuryō, que organiza governadores, impostos e tropas em todo o arquipélago. A cidade passa a abrigar grandes templos budistas e a administração que controla as províncias.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-794-heian-kyo",
+    "data": "794",
+    "titulo": "Imperador Kanmu transfere a corte para Heian-kyō",
+    "ponto": [
+      135.77,
+      35.01
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "O imperador Kanmu transfere a corte para Heian-kyō, a atual Quioto, em 794. A decisão afasta a capital da influência dos mosteiros budistas de Nara. A cidade fica num vale com rios e estradas para o interior e permanece sede imperial até 1868. O período que começa aí, Heian, é o da corte aristocrática e da literatura escrita em japonês, como a obra de Murasaki Shikibu.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1281-invasao-mongol",
+    "data": "1281",
+    "titulo": "Segunda invasão mongol é destruída na baía de Hakata",
+    "ponto": [
+      130.4,
+      33.59
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "A segunda invasão mongol chega à baía de Hakata em 1281 com uma grande frota. Os samurais do xogunato Kamakura resistem por semanas na costa, até que um tufão destrói os navios invasores. A vitória deixa o xogunato sem terras para recompensar os vassalos que lutaram, o que enfraquece o governo de Kamakura nas décadas seguintes e abre espaço para a disputa entre famílias de guerreiros.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1467-guerra-de-onin",
+    "data": "1467",
+    "titulo": "Guerra de Ōnin destrói grande parte de Quioto",
+    "ponto": [
+      135.77,
+      35.01
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Uma disputa de sucessão no xogunato Ashikaga e entre famílias de guerreiros leva a uma guerra que destrói grande parte de Quioto. Os exércitos do Leste e do Oeste lutam pelas ruas da cidade até 1477. Quando o conflito termina, o poder central do xogunato não se recupera, e cada província passa a ser governada por um senhor de guerra, os daimyō, no período que se chama Sengoku.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1582-honnoji",
+    "data": "1582-06-21",
+    "titulo": "Akechi Mitsuhide ataca o templo Honnō-ji",
+    "ponto": [
+      135.77,
+      35.01
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Akechi Mitsuhide ataca com seus soldados o templo Honnō-ji, em Quioto, onde Oda Nobunaga se hospeda com poucos guardas, e o leva ao suicídio. A morte de Nobunaga deixa a unificação em aberto até que Toyotomi Hideyoshi derrote Mitsuhide em poucas semanas. Hideyoshi retoma a campanha de unificação e, em 1590, submete a região de Odawara e completa o controle do país.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1639-sakoku",
+    "data": "1639",
+    "titulo": "Xogunato Tokugawa publica o último decreto de isolamento",
+    "ponto": [
+      139.77,
+      35.69
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Entre 1633 e 1639, o xogunato Tokugawa publica uma série de éditos que proíbem japoneses de viajar ao exterior, expulsam os portugueses e restringem o comércio a holandeses e chineses, em Nagasaki, onde os holandeses ficam em Dejima. Os éditos vêm depois do levante de Shimabara, em 1637 e 1638, e da repressão a missionários católicos. A política de isolamento dura até a chegada das esquadras americanas em 1853.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1854-tratado-de-kanagawa",
+    "data": "1854-03-31",
+    "titulo": "Tratado de Kanagawa abre portos ao comércio americano",
+    "ponto": [
+      139.63,
+      35.44
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Matthew Perry volta com uma esquadra de navios a vapor e assina em Kanagawa, perto de Yokohama, a convenção que abre os portos de Shimoda e Hakodate aos navios americanos. O acordo põe fim a mais de dois séculos de isolamento e é seguido por tratados semelhantes com outras potências. A pressão estrangeira enfraquece a legitimidade do xogunato Tokugawa e prepara a restauração Meiji de 1868.",
+    "fontes": [
+      "tratado-kanagawa-1854"
+    ]
+  },
+  {
+    "id": "jpn-1947-constituicao",
+    "data": "1947-05-03",
+    "titulo": "Constituição do pós-guerra entra em vigor",
+    "ponto": [
+      139.75,
+      35.68
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "A Constituição do Japão entra em vigor em 3 de maio de 1947, com a soberania no povo, o imperador como símbolo do Estado e a renúncia à guerra no artigo 9º. O texto é redigido em poucas semanas de 1946 por assessores do comando aliado e aprovado pela Dieta com emendas. Ela substitui a Constituição Meiji de 1889 e garante o voto feminino, o que muda a composição do Parlamento.",
+    "fontes": [
+      "constituicao-japonesa-1947"
+    ]
+  },
+  {
+    "id": "jpn-1952-fim-da-ocupacao",
+    "data": "1952-04-28",
+    "titulo": "Tratado de São Francisco entra em vigor e a ocupação termina",
+    "ponto": [
+      139.75,
+      35.68
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "O Tratado de Paz de São Francisco, assinado em setembro de 1951, entra em vigor em 28 de abril de 1952, e a ocupação aliada termina. O Japão recupera a soberania, mas os Estados Unidos mantêm bases militares, com um tratado de segurança assinado no mesmo dia da paz, em setembro de 1951. A Guerra da Coreia gera encomendas para a indústria japonesa, e a reconstrução prepara o crescimento econômico das décadas seguintes.",
+    "fontes": [
+      "tratado-sao-francisco-1951"
+    ]
+  }
+]

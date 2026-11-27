@@ -1,0 +1,219 @@
+[
+  {
+    "id": "ecu-1563-audiencia-de-quito",
+    "data": "1563",
+    "titulo": "A Real Audiência de Quito é criada",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU",
+      "ESP",
+      "PER"
+    ],
+    "textoMdx": "Por cédula real, a Audiência de Quito é separada da de Lima e passa a ter presidente, ouvidores e jurisdição sobre o norte andino, dependendo do vice-reinado do Peru e, mais tarde, do de Nova Granada. A cidade governa um território montanhoso de população indígena densa, sem minas de prata, e a economia se organiza em torno de obrajes, oficinas têxteis que abastecem Potosí e Lima. O trabalho é feito por mita e por dívida, sob condições duras.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1809-primeiro-grito",
+    "data": "1809-08-10",
+    "titulo": "A Junta Soberana de Quito",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU",
+      "ESP"
+    ],
+    "textoMdx": "Criollos e intelectuais liderados por Juan Pío Montúfar depõem o presidente da Audiência e instalam uma junta que governa em nome de Fernando VII, preso por Napoleão. A junta é lembrada como o primeiro governo autônomo da América espanhola, e ela jurou fidelidade ao rei deposto para não romper com a legalidade. Tropas enviadas de Lima e de Pasto retomam a cidade em dezembro, e os líderes presos são mortos em 2 de agosto de 1810, no episódio lembrado como massacre de 2 de agosto.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1822-pichincha",
+    "data": "1822-05-24",
+    "titulo": "A batalha de Pichincha sela a independência",
+    "ponto": [
+      -78.58,
+      -0.17
+    ],
+    "paises": [
+      "ECU",
+      "COL",
+      "ESP"
+    ],
+    "textoMdx": "Sucre marcha de Guayaquil, já independente desde 1820, sobe a serra e enfrenta no flanco do Pichincha as tropas realistas de Melchor Aymerich. A vitória de 24 de maio rende Quito e o restante da audiência. A província é incorporada à Grã-Colômbia de Bolívar, que em julho anexa também Guayaquil, apesar da resistência de parte de sua elite, e o conflito entre o porto e a serra marca a política do país. A separação da Grã-Colômbia vem em 1830.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1830-nascimento-do-equador",
+    "data": "1830-05-13",
+    "titulo": "O Equador se separa da Grã-Colômbia",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU",
+      "COL",
+      "VEN"
+    ],
+    "textoMdx": "Com a Grã-Colômbia em dissolução depois da renúncia de Bolívar, os notáveis reunidos em Quito declaram em 13 de maio o Distrito do Sul separado e entregam o governo a Juan José Flores, general venezuelano que comandava a região. A assembleia reunida em Riobamba escolhe depois o nome Equador, tirado da linha do equador, por não haver nome comum às regiões. O país nasce com três regiões que se comunicam mal, uma hacienda serrana e um porto voltado ao Pacífico, e sem receita estável.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1861-garcia-moreno-no-poder",
+    "data": "1861",
+    "titulo": "Gabriel García Moreno assume e faz do catolicismo a base do Estado",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "Depois de anos de guerra civil e de uma intervenção militar estrangeira que quase desmembrou o país, García Moreno assume a presidência e governa, com uma interrupção, até 1875. Ele restringe a cidadania a católicos na constituição de 1869, entrega à Igreja o ensino e o registro civil e consagra o país ao Sagrado Coração de Jesus. Ao mesmo tempo constrói a estrada de Quito a Guayaquil, funda escolas, o observatório e o politécnico e põe a moeda em ordem.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1895-revolucao-liberal",
+    "data": "1895-06",
+    "titulo": "Eloy Alfaro e a Revolução Liberal",
+    "ponto": [
+      -79.9,
+      -2.19
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "Com apoio dos grupos comerciais de Guayaquil e de parte do exército, Eloy Alfaro é proclamado Chefe Supremo em Guayaquil em junho e entra em Quito em setembro. Nos anos seguintes, separa a Igreja do Estado, cria o casamento civil e o divórcio, institui o ensino laico e gratuito e expropria bens do clero. A obra central é a ferrovia entre Guayaquil e Quito, inaugurada em 1908. O país passa a ser governado pela costa exportadora de cacau, e a serra perde o monopólio do poder.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1908-ferrovia-guayaquil-quito",
+    "data": "1908-06-25",
+    "titulo": "A ferrovia liga Guayaquil a Quito",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "O primeiro trem vindo de Guayaquil chega a Quito em junho, recebido por Alfaro, depois de uma obra de onze anos que cortou a cordilheira pela garganta do rio Chanchán, com milhares de trabalhadores, muitos trazidos da Jamaica, e muitas mortes por febre e deslizamento. A viagem entre o porto e a capital cai de mais de uma semana para cerca de dois dias. A ferrovia integra o mercado interno, escoa o cacau da costa e dá ao Estado um instrumento de presença no território.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1925-revolucao-juliana",
+    "data": "1925-07-09",
+    "titulo": "A Revolução Juliana reduz o poder dos bancos",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "Um grupo de oficiais jovens depõe em Quito o presidente Gonzalo Córdova e forma uma junta. Nos anos seguintes, o Estado cria o Banco Central, a Contraloría e legislação trabalhista, e a banca de Guayaquil perde o controle direto sobre o orçamento e a emissão. A medida não produz estabilidade: entre 1925 e 1948 o país tem mais de vinte governos, com golpes e assembleias constituintes.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1941-guerra-com-o-peru",
+    "data": "1941-07",
+    "titulo": "A ofensiva peruana ocupa El Oro e o oriente",
+    "ponto": [
+      -80.03,
+      -3.55
+    ],
+    "paises": [
+      "ECU",
+      "PER"
+    ],
+    "textoMdx": "Em julho, tropas peruanas cruzam o rio Zarumilla, tomam boa parte da província de El Oro e avançam sobre a costa, enquanto a aviação bombardeia portos equatorianos. A resistência é curta, e o cessar-fogo de 31 de julho é imposto por Argentina, Brasil, Chile e Estados Unidos. Em janeiro de 1942, o Protocolo do Rio de Janeiro, assinado no Brasil, fixa a fronteira e retira do Equador a maior parte da Amazônia que reivindicava. A tese da nulidade passa a ser política de Estado.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1964-reforma-agraria",
+    "data": "1964-07-11",
+    "titulo": "A lei de reforma agrária acaba com o huasipungo",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "A junta militar que governa desde 1963 assina em 11 de julho a Lei de Reforma Agrária e Colonização, que extingue o huasipungo, o trabalho não remunerado do indígena na hacienda em troca de uma parcela de terra. A lei distribui parte das terras de serra e abre linhas de colonização na Amazônia. A concentração fundiária não muda de forma decisiva, e a migração do campo para Quito e Guayaquil acelera, criando os bairros populares que passam a pesar na política urbana.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1972-petroleo-e-ditadura",
+    "data": "1972-08",
+    "titulo": "O petróleo amazônico começa a escoar pelo oleoduto",
+    "ponto": [
+      -76.88,
+      0.09
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "A produção comercial do campo de Lago Agrio começa a escoar pelo oleoduto que atravessa os Andes até Esmeraldas. Seis meses antes, o general Guillermo Rodríguez Lara depusera o presidente José María Velasco Ibarra, e a ditadura que se segue, até 1979, entra na OPEP, investe a renda em estradas, hidrelétricas e refinarias e amplia a dívida externa. O Estado passa a ter recursos próprios em escala inédita e a ser disputado por grupos regionais e por setores militares.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-1990-levantamento-indigena",
+    "data": "1990-06",
+    "titulo": "O levantamento indígena paralisa a serra",
+    "ponto": [
+      -78.51,
+      -0.22
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "A CONAIE organiza em junho um levantamento que bloqueia estradas da serra e da Amazônia por vários dias, com marchas em Quito e em outras cidades. As demandas são a legalização de territórios, a educação bilíngue e o reconhecimento do país como plurinacional. O movimento sai do episódio como ator nacional, com capacidade de paralisar o transporte e de derrubar governos: ele participa da queda de Abdalá Bucaram em 1997 e da de Jamil Mahuad em 2000.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "id": "ecu-2008-constituicao-plurinacional",
+    "data": "2008-09-28",
+    "titulo": "O referendo aprova a Constituição de Montecristi",
+    "ponto": [
+      -80.65,
+      -1.05
+    ],
+    "paises": [
+      "ECU"
+    ],
+    "textoMdx": "Em referendo, 64% dos eleitores aprovam o texto redigido pela assembleia convocada por Rafael Correa em Montecristi. A constituição define o Equador como Estado plurinacional e intercultural, reconhece a justiça indígena, incorpora o sumak kawsay como princípio econômico e é a primeira do mundo a dar à natureza o estatuto de sujeito de direitos. A cláusula é usada depois em ações contra mineração e contra hidrelétrica, e o texto permite a reeleição imediata, usada por Correa em 2013.",
+    "fontes": [
+      "constituicao-equador-2008",
+      "ayala-mora-equador"
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "gnq-1953-cuando-los-combes-luchaban",
+    "titulo": "Quando os combes lutavam",
+    "tituloOriginal": "Cuando los combes luchaban",
+    "autor": "Leoncio Evita",
+    "data": "1953",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Leoncio Evita, publicado em 1953, quando o território ainda era a Guiné Espanhola. O título nomeia a luta dos combes, no litoral continental, e a antologia da literatura do país o registra entre os romances do período colonial, escritos em espanhol.",
+    "fontes": [
+      "ngom-nistal-antologia-guine-equatorial",
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnq-1962-una-lanza-por-el-boabi",
+    "titulo": "Uma lança pelo Boabí",
+    "tituloOriginal": "Una lanza por el Boabí",
+    "autor": "Daniel Jones Mathama",
+    "data": "1962",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Daniel Jones Mathama, de 1962, ainda na Guiné Espanhola. A antologia da literatura do país o coloca, ao lado do livro de Leoncio Evita, na prosa colonial escrita em espanhol, antes da independência de 1968.",
+    "fontes": [
+      "ngom-nistal-antologia-guine-equatorial",
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnq-1977-historia-y-tragedia",
+    "titulo": "História e tragédia da Guiné Equatorial",
+    "tituloOriginal": "Historia y tragedia de Guinea Ecuatorial",
+    "autor": "Donato Ndongo-Bidyogo",
+    "data": "1977",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaio de Donato Ndongo-Bidyogo publicado em 1977, no exílio na Espanha, onde o autor vivia desde o regime de Macías. Reconstitui a colonização espanhola e a ditadura de Francisco Macías Nguema.",
+    "fontes": [
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnq-1987-tinieblas-de-tu-memoria-negra",
+    "titulo": "As trevas da tua memória negra",
+    "tituloOriginal": "Las tinieblas de tu memoria negra",
+    "autor": "Donato Ndongo-Bidyogo",
+    "data": "1987",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Donato Ndongo-Bidyogo publicado em 1987, já sob Teodoro Obiang. Abre a trilogia completada por Los poderes de la tempestad (1997), sobre o governo de Macías, e por El metro (2007), sobre o refugiado africano na Espanha.",
+    "fontes": [
+      "ngom-nistal-antologia-guine-equatorial",
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnq-1997-poderes-de-la-tempestad",
+    "titulo": "Os poderes da tempestade",
+    "tituloOriginal": "Los poderes de la tempestad",
+    "autor": "Donato Ndongo-Bidyogo",
+    "data": "1997",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Donato Ndongo-Bidyogo publicado em 1997, sob Teodoro Obiang. Tem por matéria o governo de Francisco Macías Nguema, entre 1968 e 1979, e faz parte da trilogia do autor sobre a história recente do país.",
+    "fontes": [
+      "ngom-nistal-antologia-guine-equatorial",
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnq-2009-arde-el-monte-de-noche",
+    "titulo": "Arde o monte de noite",
+    "tituloOriginal": "Arde el monte de noche",
+    "autor": "Juan Tomás Ávila Laurel",
+    "data": "2009",
+    "paises": [
+      "GNQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Juan Tomás Ávila Laurel saído em Madri, pela Calambur, em 2009. Volta à juventude do autor na ilha de Ano Bom, nos anos 1970, quando Macías levou parte dos homens para Bioko e os que ficaram enfrentaram a cólera quase sem navios.",
+    "fontes": [
+      "brus-literatura-guine-equatorial"
+    ],
+    "eventos": []
+  }
+]

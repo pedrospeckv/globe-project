@@ -1,0 +1,52 @@
+[
+  {
+    "id": "mne-1494-oktoih-prvoglasnik",
+    "titulo": "Oitavário do primeiro tom",
+    "tituloOriginal": "Oktoih prvoglasnik",
+    "autor": "monge Makarije, com a oficina de Đurađ Crnojević",
+    "data": "1494",
+    "paises": [
+      "MNE"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Livro de ofícios litúrgicos do primeiro tom, concluído em 4 de janeiro de 1494 e tido como o primeiro livro impresso em cirílico no Sudeste europeu. A oficina ligou-se a Đurađ Crnojević, senhor de Zeta. Parte da impressão pode ter sido feita em Veneza, e se o lugar foi Obod ou Cetinje ainda é discutido.",
+    "fontes": [
+      "britannica-ostoih"
+    ],
+    "eventos": [
+      "mne-1494-oktoih"
+    ]
+  },
+  {
+    "id": "mne-1845-luca-mikrokozma",
+    "titulo": "Luz do microcosmo",
+    "tituloOriginal": "Luča mikrokozma",
+    "autor": "Petar II Petrović-Njegoš",
+    "data": "1845",
+    "paises": [
+      "MNE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema filosófico-religioso escrito pelo príncipe-bispo de Montenegro, território ainda sob suserania otomana. Saiu em 1845, antes de Gorski vijenac, e junta a fé ortodoxa à pergunta sobre o mal e o destino humano.",
+    "fontes": [
+      "britannica-njegos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mne-1847-gorski-vijenac",
+    "titulo": "A coroa da montanha",
+    "tituloOriginal": "Gorski vijenac",
+    "autor": "Petar II Petrović-Njegoš",
+    "data": "1847",
+    "paises": [
+      "MNE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema dramático em decassílabos sobre o extermínio dos convertidos ao islã em Montenegro no início do século XVIII, episódio que os historiadores tratam como em boa parte lendário. Saiu em Viena em 1847 e fez da luta contra o domínio otomano o eixo da identidade montenegrina.",
+    "fontes": [
+      "britannica-njegos"
+    ],
+    "eventos": []
+  }
+]

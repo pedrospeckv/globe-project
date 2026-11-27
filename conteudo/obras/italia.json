@@ -1,0 +1,176 @@
+[
+  {
+    "id": "ita-1320-divina-comedia",
+    "titulo": "A Divina Comédia",
+    "tituloOriginal": "Commedia",
+    "autor": "Dante Alighieri",
+    "data": "1320",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Viagem do poeta pelo Inferno, Purgatório e Paraíso, escrita no exílio depois que os guelfos negros o expulsaram de Florença em 1302. Concluída por volta de 1320, põe papas e políticos da época nos círculos infernais e ajudou a fixar o toscano como base do italiano.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1532-o-principe",
+    "titulo": "O príncipe",
+    "tituloOriginal": "Il Principe",
+    "autor": "Nicolau Maquiavel",
+    "data": "1532",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Escrito em 1513 por um secretário florentino afastado do poder, circulou em cópias até sair impresso em 1532, cinco anos depois do saque de Roma. Trata o governo como técnica separada da moral, numa península disputada por França, Espanha e o papado.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ],
+    "eventos": [
+      "ita-1527-saque-de-roma"
+    ]
+  },
+  {
+    "id": "ita-1840-os-noivos",
+    "titulo": "Os noivos",
+    "tituloOriginal": "I promessi sposi",
+    "autor": "Alessandro Manzoni",
+    "data": "1840",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Renzo e Lucia, impedidos de casar por um nobre, atravessam a Lombardia sob domínio espanhol e a peste de 1630. Manzoni reescreveu a versão de 1827 no toscano de Florença para a edição de 1840, que virou o modelo de prosa da Itália ainda por unificar.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1881-os-malavoglia",
+    "titulo": "Os Malavoglia",
+    "tituloOriginal": "I Malavoglia",
+    "autor": "Giovanni Verga",
+    "data": "1881",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Uma família de pescadores de Aci Trezza, na Sicília, perde o barco, a casa e os filhos para o recrutamento e o comércio do novo reino. É o romance do verismo, contado na voz coletiva da aldeia, e mostra o Sul que a unificação incorporou sem transformar.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ],
+    "eventos": [
+      "ita-1861-reino-da-italia"
+    ]
+  },
+  {
+    "id": "ita-1883-pinocchio",
+    "titulo": "As aventuras de Pinóquio",
+    "tituloOriginal": "Le avventure di Pinocchio",
+    "autor": "Carlo Collodi",
+    "data": "1883",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "O boneco de madeira foge da escola, cai nas mãos de trapaceiros e só vira menino depois de trabalhar para cuidar do pai. Saído em folhetim entre 1881 e 1882 e em livro em 1883, costuma ser lido como eco do reino recém-unificado que tornara a escola obrigatória em 1877.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1904-o-falecido-mattia-pascal",
+    "titulo": "O falecido Mattia Pascal",
+    "tituloOriginal": "Il fu Mattia Pascal",
+    "autor": "Luigi Pirandello",
+    "data": "1904",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Dado por morto por engano, um bibliotecário da Ligúria tenta viver com outro nome e descobre que sem documentos não existe. Publicado em folhetim em 1904, é a primeira grande obra de Pirandello sobre a identidade como papel imposto pela sociedade.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1925-ossos-de-sepia",
+    "titulo": "Ossos de sépia",
+    "tituloOriginal": "Ossi di seppia",
+    "autor": "Eugenio Montale",
+    "data": "1925",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas da costa da Ligúria, secos e sem retórica, publicados pelo editor antifascista Piero Gobetti no ano em que Montale assinou o manifesto dos intelectuais contra o regime. A recusa da grandiloquência foi lida como resposta ao tom de D'Annunzio e do fascismo.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1929-os-indiferentes",
+    "titulo": "Os indiferentes",
+    "tituloOriginal": "Gli indifferenti",
+    "autor": "Alberto Moravia",
+    "data": "1929",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Uma família burguesa romana em ruína aceita o amante da mãe, que quer também a filha, sem que ninguém reaja. Publicado por um autor de 21 anos no ano dos Pactos de Latrão, foi lido como retrato da classe média que aderiu ao fascismo por apatia.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1947-e-isto-um-homem",
+    "titulo": "É isto um homem?",
+    "tituloOriginal": "Se questo è un uomo",
+    "autor": "Primo Levi",
+    "data": "1947",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Relato do químico de Turim deportado para Auschwitz em 1944 depois de ser preso com a resistência. A primeira edição, de 1947, vendeu pouco e foi recusada pela Einaudi; só a reedição de 1958 pela mesma editora fez do livro uma referência sobre os campos.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  },
+  {
+    "id": "ita-1958-o-leopardo",
+    "titulo": "O leopardo",
+    "tituloOriginal": "Il Gattopardo",
+    "autor": "Giuseppe Tomasi di Lampedusa",
+    "data": "1958",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "O príncipe de Salina assiste ao desembarque de Garibaldi na Sicília e à troca da nobreza pela burguesia. Recusado pelas editoras em vida do autor, saiu postumamente em 1958, e a frase do sobrinho Tancredi, de que tudo deve mudar para tudo ficar igual, virou expressão corrente na política italiana.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ],
+    "eventos": [
+      "ita-1860-desembarque-dos-mil"
+    ]
+  },
+  {
+    "id": "ita-1980-o-nome-da-rosa",
+    "titulo": "O nome da rosa",
+    "tituloOriginal": "Il nome della rosa",
+    "autor": "Umberto Eco",
+    "data": "1980",
+    "paises": [
+      "ITA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um frade franciscano investiga mortes numa abadia do norte da Itália em 1327, em meio à disputa entre o papa e a ordem sobre a pobreza de Cristo. O semiólogo de Bolonha fez de um romance policial medieval um sucesso internacional de vendas.",
+    "fontes": [
+      "brand-pertile-literatura-italiana"
+    ]
+  }
+]

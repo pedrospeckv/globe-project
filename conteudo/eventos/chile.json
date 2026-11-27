@@ -1,0 +1,257 @@
+[
+  {
+    "id": "chl-1541-fundacao-de-santiago",
+    "data": "1541-02-12",
+    "titulo": "Pedro de Valdivia funda Santiago",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL",
+      "ESP"
+    ],
+    "textoMdx": "Pedro de Valdivia, vindo do Peru com pouco mais de cem espanhóis e milhares de auxiliares indígenas, funda Santiago del Nuevo Extremo ao pé do cerro Santa Lucía, no vale do Mapocho. Em setembro, guerreiros do cacique Michimalonco atacam e incendeiam o povoado. A cidade é reerguida e se torna a sede do governo da conquista, que avança dali para o sul, em direção às terras mapuches.",
+    "fontes": [
+      "loveman-chile"
+    ]
+  },
+  {
+    "id": "chl-1598-curalaba",
+    "data": "1598-12-23",
+    "titulo": "Batalha de Curalaba",
+    "ponto": [
+      -72.9,
+      -38.1
+    ],
+    "paises": [
+      "CHL",
+      "ESP"
+    ],
+    "textoMdx": "Guerreiros mapuches comandados por Pelantaro surpreendem e matam o governador Martín García Óñez de Loyola e a sua escolta em Curalaba. Na revolta que se segue, as sete cidades espanholas ao sul do rio Biobío são destruídas ou abandonadas nos anos seguintes. O Biobío passa a funcionar como fronteira, e a Coroa mantém ali um exército pago com recursos enviados do Peru.",
+    "fontes": [
+      "loveman-chile"
+    ]
+  },
+  {
+    "id": "chl-1810-primeira-junta",
+    "data": "1810-09-18",
+    "titulo": "Cabildo aberto forma a Primeira Junta de Governo",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL",
+      "ESP"
+    ],
+    "textoMdx": "Num cabildo aberto em Santiago, o governador interino Mateo de Toro y Zambrano entrega o cargo e passa a presidir a Primeira Junta Nacional de Governo, que jura governar em nome de Fernando VII, preso por Napoleão. A junta abre os portos ao comércio estrangeiro em 1811 e convoca o primeiro congresso. O 18 de setembro é a data nacional do Chile.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1817-chacabuco",
+    "data": "1817-02-12",
+    "titulo": "Batalha de Chacabuco",
+    "ponto": [
+      -70.68,
+      -32.98
+    ],
+    "paises": [
+      "CHL",
+      "ARG",
+      "ESP"
+    ],
+    "textoMdx": "O Exército dos Andes, organizado em Mendoza por José de San Martín, cruza a cordilheira em janeiro e derrota as tropas realistas na encosta de Chacabuco, ao norte de Santiago. Dias depois, San Martín entra na capital, e Bernardo O'Higgins é nomeado Diretor Supremo. Termina a Reconquista espanhola iniciada com a derrota patriota em Rancagua, em 1814.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1818-maipu",
+    "data": "1818-04-05",
+    "titulo": "Batalha de Maipú",
+    "ponto": [
+      -70.77,
+      -33.52
+    ],
+    "paises": [
+      "CHL",
+      "ARG",
+      "ESP"
+    ],
+    "textoMdx": "Na planície de Maipú, ao sul de Santiago, San Martín derrota o exército realista de Mariano Osorio, que desembarcara em Talcahuano vindo do Peru. Com a vitória, a independência proclamada em fevereiro se sustenta: os realistas que restam recuam para Valdivia e Chiloé. A partir do Chile, San Martín prepara a expedição naval que leva a guerra ao Peru em 1820.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1833-constituicao",
+    "data": "1833-05-25",
+    "titulo": "Promulgada a Constituição de 1833",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "A convenção reunida no governo de José Joaquín Prieto, sob a influência do ministro Diego Portales, promulga a constituição que rege o Chile até 1925. Ela concentra poder no presidente, que pode governar com faculdades extraordinárias e estado de sítio, permite dois mandatos seguidos de cinco anos e mantém o catolicismo como religião oficial, sem culto público de outras. É a base jurídica da república conservadora.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1837-morte-de-portales",
+    "data": "1837-06-06",
+    "titulo": "Diego Portales é fuzilado em Valparaíso",
+    "ponto": [
+      -71.62,
+      -33.05
+    ],
+    "paises": [
+      "CHL",
+      "PER",
+      "BOL"
+    ],
+    "textoMdx": "Diego Portales, ministro e articulador da ordem conservadora, é fuzilado no Cerro Barón, em Valparaíso, por soldados amotinados que o haviam aprisionado em Quillota. O motim se opunha à guerra contra a Confederação Peru-Boliviana, que Portales conduzia. O assassinato produz o efeito inverso: a guerra ganha apoio, e a vitória chilena em Yungay, em 1839, dissolve a Confederação.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1879-combate-de-iquique",
+    "data": "1879-05-21",
+    "titulo": "Combate naval de Iquique",
+    "ponto": [
+      -70.15,
+      -20.21
+    ],
+    "paises": [
+      "CHL",
+      "PER",
+      "BOL"
+    ],
+    "textoMdx": "Na baía de Iquique, então porto peruano, o encouraçado Huáscar afunda a corveta Esmeralda, cujo comandante, Arturo Prat, morre na abordagem. A Guerra do Pacífico, aberta pela ocupação chilena de Antofagasta em fevereiro, termina com o Chile dono de Tarapacá e do litoral boliviano, e com os impostos sobre o salitre dessas províncias sustentando o Estado chileno pelas quatro décadas seguintes.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1891-placilla",
+    "data": "1891-08-28",
+    "titulo": "Batalha de Placilla e o fim de Balmaceda",
+    "ponto": [
+      -71.56,
+      -33.12
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "O exército do Congresso, organizado no norte salitreiro com apoio da Marinha, derrota as tropas do presidente José Manuel Balmaceda em Placilla, perto de Valparaíso, e encerra a guerra civil iniciada em janeiro. Balmaceda se refugia na legação argentina e se mata em 19 de setembro, no dia seguinte ao fim do seu mandato. O Congresso passa a dominar o Executivo pelas três décadas seguintes.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1907-escola-santa-maria",
+    "data": "1907-12-21",
+    "titulo": "Massacre da Escola Santa María de Iquique",
+    "ponto": [
+      -70.15,
+      -20.22
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "Trabalhadores do salitre em greve, reunidos com as suas famílias na Escola Santa María, em Iquique, são metralhados pelo Exército sob ordem do general Roberto Silva Renard. O número de mortos é discutido, de centenas a mais de duas mil pessoas. O massacre marca a questão social da República Parlamentar e a formação do movimento operário, de onde sai em 1912 o Partido Operário Socialista de Luis Emilio Recabarren.",
+    "fontes": [
+      "collier-sater-chile",
+      "loveman-chile"
+    ]
+  },
+  {
+    "id": "chl-1925-constituicao",
+    "data": "1925-09-18",
+    "titulo": "Promulgada a Constituição de 1925",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "Com Arturo Alessandri de volta ao poder depois dos movimentos militares de 1924 e 1925, um plebiscito aprova em agosto a nova constituição, promulgada em setembro. Ela devolve o centro do poder ao presidente, eleito por voto direto para seis anos sem reeleição imediata, e separa a Igreja do Estado. Fecha a República Parlamentar e vigora, com reformas, até o golpe de 1973.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1971-nacionalizacao-do-cobre",
+    "data": "1971-07-11",
+    "titulo": "Nacionalização da grande mineração do cobre",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL",
+      "USA"
+    ],
+    "textoMdx": "O Congresso aprova por unanimidade a reforma constitucional que nacionaliza a grande mineração do cobre, até então nas mãos das americanas Anaconda e Kennecott. O governo de Salvador Allende desconta das indenizações os lucros que considera excessivos desde 1955, e as duas empresas ficam sem compensação pelas minas principais. Os Estados Unidos respondem restringindo o crédito ao Chile.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1973-golpe",
+    "data": "1973-09-11",
+    "titulo": "Golpe militar e bombardeio de La Moneda",
+    "ponto": [
+      -70.654,
+      -33.443
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "As Forças Armadas e os Carabineiros derrubam o governo da Unidade Popular. Aviões da Força Aérea bombardeiam o Palácio de La Moneda, e Salvador Allende morre no interior do prédio. Uma junta presidida pelo general Augusto Pinochet fecha o Congresso, proíbe os partidos de esquerda e governa por decreto. O Informe Rettig registra mais de dois mil mortos e desaparecidos pela ação de agentes do Estado na ditadura.",
+    "fontes": [
+      "collier-sater-chile",
+      "informe-rettig"
+    ]
+  },
+  {
+    "id": "chl-1988-plebiscito",
+    "data": "1988-10-05",
+    "titulo": "O plebiscito do Não",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "Previsto pela Constituição de 1980, o plebiscito decide se Pinochet segue no poder por mais oito anos. O Não, apoiado por uma coalizão de partidos de oposição, vence com cerca de 56% dos votos. O regime reconhece o resultado, e a eleição de dezembro de 1989 dá a presidência a Patricio Aylwin. A transição se faz dentro das regras da Constituição de 1980, com Pinochet no comando do Exército até 1998.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "chl-1991-informe-rettig",
+    "data": "1991-03-04",
+    "titulo": "Aylwin apresenta o Informe Rettig",
+    "ponto": [
+      -70.65,
+      -33.44
+    ],
+    "paises": [
+      "CHL"
+    ],
+    "textoMdx": "Em cadeia nacional, o presidente Patricio Aylwin apresenta o relatório da Comissão Nacional de Verdade e Reconciliação, presidida pelo jurista Raúl Rettig, e pede perdão às vítimas em nome do Estado. O informe documenta caso a caso as mortes e os desaparecimentos cometidos durante a ditadura, sem nomear os autores. Em 2004, o Informe Valech amplia o registro para a prisão política e a tortura.",
+    "fontes": [
+      "informe-rettig",
+      "informe-valech"
+    ]
+  }
+]

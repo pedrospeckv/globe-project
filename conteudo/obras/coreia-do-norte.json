@@ -1,0 +1,100 @@
+[
+  {
+    "id": "prk-1947-paektusan",
+    "titulo": "Monte Paektu",
+    "tituloOriginal": "백두산",
+    "autor": "Cho Ki-chon",
+    "data": "1947",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema épico de Cho Ki-chon publicado em 1947. O autor, que vivera na União Soviética, chegou ao Norte com as tropas soviéticas em 1945. O poema canta a guerrilha antijaponesa no monte Paektu e sai um ano antes da proclamação da república, em 1948.",
+    "fontes": [
+      "gabroussenko-frente-cultural"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prk-1988-amigo",
+    "titulo": "Amigo",
+    "tituloOriginal": "벗",
+    "autor": "Paek Nam-nyong",
+    "data": "1988",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Paek Nam-nyong publicado na Coreia do Norte em 1988, no fim do governo de Kim Il-sung. É um dos poucos livros de ficção editados no país que saíram em inglês sem serem relatos de dissidência: a tradução de Immanuel Kim saiu em 2020.",
+    "fontes": [
+      "kim-reescrita-da-revolucao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prk-1951-chacais",
+    "titulo": "Chacais",
+    "tituloOriginal": "승냥이",
+    "autor": "Han Sorya",
+    "data": "1951",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto longo de Han Sorya publicado em 1951, no meio da Guerra da Coreia. Missionários americanos aplicam uma injeção num menino coreano, que morre. O texto sai enquanto o Norte está em guerra com o Sul e os Estados Unidos.",
+    "fontes": [
+      "myers-han-sorya"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prk-2000-os-aquarios-de-pyongyang",
+    "titulo": "Os aquários de Pyongyang",
+    "tituloOriginal": "Les aquariums de Pyongyang",
+    "autor": "Kang Chol-hwan e Pierre Rigoulot",
+    "data": "2000",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Kang Chol-hwan escritas com Pierre Rigoulot e publicadas em Paris, pela Robert Laffont, em 2000. O relato cobre dez anos num campo de prisioneiros da Coreia do Norte. O livro sai fora do país, no governo de Kim Jong-il.",
+    "fontes": [
+      "kang-aquarios-pyongyang"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prk-2002-hwang-jin-i",
+    "titulo": "Hwang Jin-i",
+    "tituloOriginal": "황진이",
+    "autor": "Hong Sok-jung",
+    "data": "2002",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Hong Sok-jung publicado em Pyongyang em 2002, pela Munhak Yesul Chulpansa. É uma ficção longa sobre Hwang Jin-i, poeta e cortesã do século XVI. Sai no governo de Kim Jong-il, anos depois da fome, pela editora literária do Estado.",
+    "fontes": [
+      "hong-hwang-chin-i"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prk-2014-a-acusacao",
+    "titulo": "A acusação",
+    "tituloOriginal": "고발",
+    "autor": "Bandi",
+    "data": "2014",
+    "paises": [
+      "PRK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Sete contos de um escritor que assina Bandi, publicados em Seul em 2014. Passam-se no governo de Kim Jong-il, inclusive nos anos da fome. O manuscrito foi tirado do Norte e impresso no Sul, com o autor ainda no país.",
+    "fontes": [
+      "bandi-acusacao"
+    ],
+    "eventos": [
+      "prk-1995-enchentes-e-fome"
+    ]
+  }
+]

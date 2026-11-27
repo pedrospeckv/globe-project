@@ -1,0 +1,83 @@
+[
+  {
+    "id": "ben-1938-doguicimi",
+    "titulo": "Doguicimi",
+    "autor": "Paul Hazoumé",
+    "data": "1938",
+    "paises": [
+      "BEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico escrito em francês por Paul Hazoumé e publicado em Paris em 1938, com prefácio de Georges Hardy. Passa-se na corte de Abomé, no reino do Daomé, antes da conquista francesa, e usa o material etnográfico que o autor recolheu durante anos.",
+    "fontes": [
+      "hazoume-doguicimi-bjornson-1990"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ben-1960-uma-armadilha-sem-fim",
+    "titulo": "Uma armadilha sem fim",
+    "tituloOriginal": "Un piège sans fin",
+    "autor": "Olympe Bhêly-Quénum",
+    "data": "1960",
+    "paises": [
+      "BEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Olympe Bhêly-Quénum publicado pela Stock em 1960, ano da independência do Daomé. Um homem tem a vida arruinada por uma acusação injusta de adultério e termina perseguido e preso, numa história de culpa e acaso no Daomé colonial.",
+    "fontes": [
+      "britannica-snares-without-end"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ben-1969-kondo-o-tubarao",
+    "titulo": "Kondo, o tubarão",
+    "tituloOriginal": "Kondo le requin",
+    "autor": "Jean Pliya",
+    "data": "1969",
+    "paises": [
+      "BEN"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama histórico em três atos de Jean Pliya, publicado em Paris em 1969 pela ORTF-DAEC, no Repertório teatral africano. O assunto é o rei Behanzin, do Daomé. A segunda edição saiu em Porto-Novo em 1970, na república independente.",
+    "fontes": [
+      "huannou-literatura-beninense-1984"
+    ],
+    "eventos": [
+      "ben-1894-rendicao-behanzin"
+    ]
+  },
+  {
+    "id": "ben-1973-a-secretaria-particular",
+    "titulo": "A secretária particular",
+    "tituloOriginal": "La secrétaire particulière",
+    "autor": "Jean Pliya",
+    "data": "1973",
+    "paises": [
+      "BEN"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia de Jean Pliya impressa em Yaoundé em 1973, pelas Éditions CLE, na coleção Teatro. Saiu no Daomé independente, entre o golpe de Kérékou, em 1972, e a troca do nome do país para República Popular do Benim, em 1975.",
+    "fontes": [
+      "huannou-literatura-beninense-1984"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ben-1998-nosso-pao-de-cada-noite",
+    "titulo": "Nosso pão de cada noite",
+    "tituloOriginal": "Notre pain de chaque nuit",
+    "autor": "Florent Couao-Zotti",
+    "data": "1998",
+    "paises": [
+      "BEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Florent Couao-Zotti publicado em Paris em 1998, pela Le Serpent à Plumes. Passa-se no Benim e acompanha prostitutas e boxeadores, na literatura em francês do período multipartidário aberto em 1990.",
+    "fontes": [
+      "huannou-reperes-literatura-beninense-2008"
+    ],
+    "eventos": []
+  }
+]

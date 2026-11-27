@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pan-1642-llanto-de-panama",
+    "titulo": "Pranto do Panamá pela morte de dom Enrique Enríquez",
+    "tituloOriginal": "Llanto de Panamá a la muerte de don Enrique Enríquez",
+    "autor": "Mateo de Ribera",
+    "data": "1642",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Antologia de elegias publicada em Madri em 1642, reunida por Mateo de Ribera depois da morte de Enrique Enríquez, governador do Panamá. A maior parte dos poemas é de autores nascidos no istmo, e as histórias da poesia panamenha apontam o volume como a primeira coletânea dessa literatura.",
+    "fontes": [
+      "serrano-haro-llanto-panama"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pan-1903-horas-lejanas",
+    "titulo": "Horas longínquas",
+    "tituloOriginal": "Horas lejanas",
+    "autor": "Darío Herrera",
+    "data": "1903",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Livro de contos de Darío Herrera publicado em Buenos Aires em 1903, ano da separação do Panamá da Colômbia. Herrera, diplomata panamenho ligado a Rubén Darío, é apontado pelas histórias da literatura do país como autor do primeiro volume de contos panamenho.",
+    "fontes": [
+      "miro-literatura-panamena"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pan-1908-preludios",
+    "titulo": "Prelúdios",
+    "tituloOriginal": "Preludios",
+    "autor": "Ricardo Miró",
+    "data": "1908",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Ricardo Miró, publicado em 1908. Miró nasceu na Cidade do Panamá em 1883, quando o istmo era um estado da Colômbia, e em 1907 fundou a revista Nuevos Ritos. O livro reúne a poesia modernista dos primeiros anos da república.",
+    "fontes": [
+      "miro-literatura-panamena"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pan-1959-forcados-de-gamboa",
+    "titulo": "Os forçados de Gamboa",
+    "tituloOriginal": "Gamboa Road Gang",
+    "autor": "Joaquín Beleño",
+    "data": "1959",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Joaquín Beleño sobre a Zona do Canal, com edição panamenha catalogada em 1959. Beleño trabalhou no porto de Balboa e como pedreiro na Zona, e o livro registra a discriminação contra os panamenhos nesse enclave dos Estados Unidos.",
+    "fontes": [
+      "miro-literatura-panamena"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pan-1977-ultimo-jogo",
+    "titulo": "O último jogo",
+    "tituloOriginal": "El último juego",
+    "autor": "Gloria Guardia",
+    "data": "1977",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gloria Guardia publicado em 1977 pela Editorial Universitaria Centroamericana, em San José. Recebeu o prêmio de romance da EDUCA. Saiu nos anos dos governos militares panamenhos, abertos pelo golpe de 1968.",
+    "fontes": [
+      "britannica-panama-vida-cultural"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pan-1999-liberdade-em-chamas",
+    "titulo": "Liberdade em chamas",
+    "tituloOriginal": "Libertad en llamas",
+    "autor": "Gloria Guardia",
+    "data": "1999",
+    "paises": [
+      "PAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gloria Guardia publicado em 1999 pela Plaza y Janés, ano em que a administração do canal passou ao Panamá. Depois de El último juego, de 1977, escrito sob os governos militares, este livro saiu na república civil.",
+    "fontes": [
+      "britannica-panama-vida-cultural"
+    ],
+    "eventos": []
+  }
+]

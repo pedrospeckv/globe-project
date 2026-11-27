@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mrt-1911-al-wasit",
+    "titulo": "O compêndio das biografias dos letrados de Chingueti",
+    "tituloOriginal": "al-Wasit fi tarajim udaba' Shinqit",
+    "autor": "Ahmad ibn al-Amin al-Shinqiti",
+    "data": "1911",
+    "paises": [
+      "MRT"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Compêndio de Ahmad ibn al-Amin al-Shinqiti publicado no Cairo em 1911, nos primeiros anos da colonização francesa. Reúne biografias de poetas e sábios de Chingueti e descreve a terra, os costumes e a vida letrada em árabe no Saara ocidental.",
+    "fontes": [
+      "norris-shinqiti-literatura-1968"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mrt-1990-amor-impossivel",
+    "titulo": "O amor impossível",
+    "tituloOriginal": "L'amour impossible",
+    "autor": "Moussa Ould Ebnou",
+    "data": "1990",
+    "paises": [
+      "MRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Moussa Ould Ebnou, publicado em 1990 pela L'Harmattan, em Paris. O autor nasceu em Boutilimit em 1956, formou-se em filosofia e escreve em francês. A editora apresenta o livro como ficção científica.",
+    "fontes": [
+      "fischbach-biografias-medio-oriente-2007"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mrt-1994-barzakh",
+    "titulo": "Barzakh",
+    "tituloOriginal": "Le Barzakh",
+    "autor": "Moussa Ould Ebnou",
+    "data": "1994",
+    "paises": [
+      "MRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Moussa Ould Ebnou, publicado em 1994 pela L'Harmattan, em Paris. O título nomeia o barzakh, o intervalo que a tradição islâmica põe entre a morte e o juízo. Ebnou traduziu depois o livro para o árabe, em edição de Beirute.",
+    "fontes": [
+      "fischbach-biografias-medio-oriente-2007"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mrt-2015-tambor-das-lagrimas",
+    "titulo": "O tambor das lágrimas",
+    "tituloOriginal": "Le tambour des larmes",
+    "autor": "Mbarek Ould Beyrouk",
+    "data": "2015",
+    "paises": [
+      "MRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mbarek Ould Beyrouk publicado em 2015 pelas Éditions Elyzad. O autor nasceu em Atar em 1957 e em 1988 fundou o jornal Mauritanie demain. O livro recebeu em 2016 o Prix Ahmadou-Kourouma.",
+    "fontes": [
+      "jeune-afrique-beyrouk-2016"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mrt-2015-diario-de-guantanamo",
+    "titulo": "Diário de Guantánamo",
+    "tituloOriginal": "Guantánamo Diary",
+    "autor": "Mohamedou Ould Slahi",
+    "data": "2015",
+    "paises": [
+      "MRT"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Mohamedou Ould Slahi, mauritano, publicadas em 2015 pela Little, Brown a partir de cadernos que ele escreveu preso em Guantánamo. A edição, com introdução, é de Larry Siems.",
+    "fontes": [
+      "siems-diario-guantanamo"
+    ],
+    "eventos": []
+  }
+]

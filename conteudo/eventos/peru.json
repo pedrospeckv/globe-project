@@ -1,0 +1,252 @@
+[
+  {
+    "id": "per-1438-chanca",
+    "data": "1438",
+    "titulo": "Pachacútec vence os chancas em Cuzco",
+    "ponto": [
+      -71.97,
+      -13.52
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Segundo as tradições recolhidas pelos cronistas, por volta de 1438 os chancas atacam Cuzco e encontram resistência sob o comando de Pachacútec, que vence o combate e assume o trono. A vitória inicia a expansão de um reino do vale de Cuzco para o Tawantinsuyu, império que chega a se estender do atual Equador ao norte do Chile. Mann mostra como esses Estados andinos se formam antes da chegada dos europeus.",
+    "fontes": [
+      "mann-1491"
+    ]
+  },
+  {
+    "id": "per-1300-chan-chan",
+    "data": "1300",
+    "titulo": "Chan Chan, capital do reino Chimú, no auge do Estado",
+    "ponto": [
+      -79.09,
+      -8.11
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Por volta de 1300, a cidade de adobe de Chan Chan, no vale de Moche, capital do reino Chimú desde cerca do ano 900, chega ao auge, e o reino controla a costa norte do Peru. A cidade reúne palácios, depósitos e bairros de artesãos sob uma organização estatal. O reino é conquistado pelos incas na segunda metade do século XV.",
+    "fontes": [
+      "mann-1491"
+    ]
+  },
+  {
+    "id": "per-1532-cajamarca",
+    "data": "1532-11-16",
+    "titulo": "Captura de Atahualpa em Cajamarca",
+    "ponto": [
+      -78.51,
+      -7.16
+    ],
+    "paises": [
+      "PER",
+      "ESP"
+    ],
+    "textoMdx": "Francisco Pizarro, com cerca de cento e sessenta espanhóis, prepara uma emboscada na praça de Cajamarca e captura o Inca Atahualpa, depois da guerra civil entre ele e o irmão Huáscar. Os espanhóis matam grande número de acompanhantes do Inca, e a captura dá aos conquistadores o controle do centro do império. Hemming reconstrói o episódio a partir das crônicas.",
+    "fontes": [
+      "hemming-conquista-incas"
+    ]
+  },
+  {
+    "id": "per-1533-atahualpa-execucao",
+    "data": "1533-07-26",
+    "titulo": "Execução de Atahualpa",
+    "ponto": [
+      -78.51,
+      -7.16
+    ],
+    "paises": [
+      "PER",
+      "ESP"
+    ],
+    "textoMdx": "Atahualpa é condenado por um tribunal espanhol, com acusações que incluem a morte de Huáscar, e é executado por garrote em Cajamarca. Hemming reconstrói o julgamento a partir das crônicas espanholas e das relações indígenas. Com a morte do Inca, Pizarro segue para Cuzco, onde a conquista avança sobre o coração do império.",
+    "fontes": [
+      "hemming-conquista-incas"
+    ]
+  },
+  {
+    "id": "per-1781-tupac-amaru-ii",
+    "data": "1781-05-18",
+    "titulo": "Execução de Túpac Amaru II em Cuzco",
+    "ponto": [
+      -71.97,
+      -13.52
+    ],
+    "paises": [
+      "PER",
+      "ESP"
+    ],
+    "textoMdx": "José Gabriel Condorcanqui, que tomara o nome de Túpac Amaru II, é executado em Cuzco depois de uma rebelião que se espalha pelo sul andino desde 1780. A repressão atinge as lideranças indígenas e a família do rebelde. Entre as reivindicações da rebelião está o fim da mita, o trabalho compulsório nas minas. Klaren trata essa rebelião como ruptura entre a república legal e a população indígena.",
+    "fontes": [
+      "klaren-peru-nacao"
+    ]
+  },
+  {
+    "id": "per-1821-lima",
+    "data": "1821-07-28",
+    "titulo": "San Martín proclama a independência em Lima",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER",
+      "ARG",
+      "CHL"
+    ],
+    "textoMdx": "José de San Martín entra em Lima e proclama a independência do Peru em 28 de julho de 1821. O vice-rei deixa a capital e se retira para a serra, e a independência fica incompleta, porque a guerra continua no interior até 1824. Halperin mostra que a formação dos Estados nacionais depende da forma como cada economia se insere no mercado atlântico.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "per-1824-ayacucho",
+    "data": "1824-12-09",
+    "titulo": "Batalha de Ayacucho",
+    "ponto": [
+      -74.22,
+      -13.16
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Antonio José de Sucre derrota o exército realista do vice-rei La Serna na batalha de Ayacucho, e a principal força espanhola no continente se rende. A vitória encerra a guerra de independência no Peru e abre caminho para a república. Halperin liga a independência à disputa entre as elites regionais pelo controle do Estado.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "per-1839-yungay",
+    "data": "1839-01-20",
+    "titulo": "Batalha de Yungay",
+    "ponto": [
+      -77.75,
+      -9.15
+    ],
+    "paises": [
+      "PER",
+      "BOL",
+      "CHL"
+    ],
+    "textoMdx": "Tropas peruanas e chilenas derrotam o exército da Confederação Peru-Boliviana na batalha de Yungay, e a confederação se desfaz. O Peru volta a ser Estado separado, e o caudilho Andrés de Santa Cruz vai para o exílio. Klaren mostra como a disputa entre as elites de Lima e as regiões do interior atravessa o século XIX.",
+    "fontes": [
+      "klaren-peru-nacao"
+    ]
+  },
+  {
+    "id": "per-1880-tacna",
+    "data": "1880-05-26",
+    "titulo": "Batalha de Tacna",
+    "ponto": [
+      -70.25,
+      -18.01
+    ],
+    "paises": [
+      "PER",
+      "CHL",
+      "BOL"
+    ],
+    "textoMdx": "Forças chilenas vencem as tropas peruanas e bolivianas na batalha de Tacna, em 26 de maio de 1880. A derrota abre a ocupação do sul peruano. A campanha que se segue leva o exército chileno à costa e depois a Lima, em janeiro de 1881. Collier e Sater tratam a guerra do Pacífico como a expansão territorial que define o Chile moderno.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "per-1883-ancon",
+    "data": "1883-10-20",
+    "titulo": "Tratado de Ancón",
+    "ponto": [
+      -77.14,
+      -11.77
+    ],
+    "paises": [
+      "PER",
+      "CHL"
+    ],
+    "textoMdx": "O Tratado de Ancón põe fim à guerra com o Chile. O Peru cede a província de Tarapacá em definitivo e entrega Tacna e Arica ao Chile por dez anos, ao fim dos quais um plebiscito decidiria o destino delas. O acordo é assinado sob ocupação militar chilena e abre um contencioso com Santiago que dura décadas.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "id": "per-1919-leguia",
+    "data": "1919-07-04",
+    "titulo": "Leguía dá o golpe e inicia o Oncenio",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Augusto B. Leguía dá um golpe contra o presidente José Pardo e inicia um governo de onze anos, conhecido como Oncenio. Ele amplia o endividamento externo e as obras públicas em Lima, e reforça a dependência do país do capital norte-americano. Klaren mostra que essa ordem política se apoia na costa e exclui a serra.",
+    "fontes": [
+      "klaren-peru-nacao"
+    ]
+  },
+  {
+    "id": "per-1930-sanchez-cerro",
+    "data": "1930-08-25",
+    "titulo": "Sánchez Cerro derruba Leguía",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Um levante militar liderado por Luis Sánchez Cerro derruba Leguía em agosto de 1930, depois de onze anos no poder. A queda abre a era da política de massas, em que o Apra, de Haya de la Torre, e o Partido Comunista disputam votos da população urbana e indígena. Klaren trata essa fase como ruptura com a república aristocrática.",
+    "fontes": [
+      "klaren-peru-nacao"
+    ]
+  },
+  {
+    "id": "per-1968-velasco",
+    "data": "1968-10-03",
+    "titulo": "Golpe de Juan Velasco Alvarado",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "O general Juan Velasco Alvarado derruba o presidente Fernando Belaúnde num golpe militar e inicia um governo reformista. Em 1968, o governo toma as instalações da International Petroleum Company. Em 1969, decreta a reforma agrária, que expropria latifúndios e transfere terras a cooperativas. Klaren trata essa reforma como o momento em que o Estado altera a ordem rural.",
+    "fontes": [
+      "klaren-peru-nacao"
+    ]
+  },
+  {
+    "id": "per-1980-chuschi",
+    "data": "1980-05-17",
+    "titulo": "Primeiro ataque do Sendero Luminoso em Chuschi",
+    "ponto": [
+      -74.35,
+      -13.58
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "Na véspera das eleições que devolvem o Peru ao regime civil, militantes do Sendero Luminoso queimam urnas em Chuschi, em Ayacucho. É o primeiro ato de uma guerra que o relatório da CVR estima em cerca de 69 mil mortos e desaparecidos. A maior parte das vítimas tinha o quéchua ou outra língua indígena como língua materna.",
+    "fontes": [
+      "cvr-informe-final"
+    ]
+  },
+  {
+    "id": "per-2003-cvr",
+    "data": "2003-08-28",
+    "titulo": "Entrega do Informe Final da Comissão da Verdade",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER"
+    ],
+    "textoMdx": "A Comissão da Verdade e Reconciliação entrega seu relatório final, que apura cerca de 69 mil mortos e desaparecidos entre 1980 e 2000. O relatório atribui a maior parte das mortes ao Sendero Luminoso e a parcela seguinte a agentes do Estado. Registra também que três quartos das vítimas tinham o quéchua como língua materna, num país em que essa parcela era muito menor.",
+    "fontes": [
+      "cvr-informe-final"
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+[
+  {
+    "id": "are-2009-o-peixe-de-areia",
+    "titulo": "O peixe de areia",
+    "tituloOriginal": "The Sand Fish",
+    "autor": "Maha Gargash",
+    "data": "2009-11-01",
+    "paises": [
+      "ARE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de estreia de Maha Gargash, nativa de Dubai, publicado pela Harper em novembro de 2009. Noora, nos anos 1950, na região dos atuais Emirados, é casada pelo irmão como terceira esposa de um mercador de pérolas e passa a dividir a casa com as outras duas. A edição sai em inglês, em Nova York.",
+    "fontes": [
+      "pw-peixe-areia-2009",
+      "kirkus-peixe-areia-2009"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "are-2016-aquele-outro-eu",
+    "titulo": "Aquele outro eu",
+    "tituloOriginal": "That Other Me",
+    "autor": "Maha Gargash",
+    "data": "2016-01-26",
+    "paises": [
+      "ARE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Maha Gargash, primeira edição da Harper Perennial em janeiro de 2016. Majed, patriarca de uma família emiradense, confronta a sobrinha Mariam, estudante no Cairo, e a filha Dalal, que tenta viver de música. A história se passa nos anos 1990 e acompanha a distância entre Dubai e o Cairo, onde as duas jovens vivem.",
+    "fontes": [
+      "kirkus-aquele-outro-eu-2016",
+      "pw-peixe-areia-2009"
+    ],
+    "eventos": []
+  }
+]

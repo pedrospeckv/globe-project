@@ -1,0 +1,132 @@
+[
+  {
+    "id": "lby-1911-invasao-italiana",
+    "data": "1911-10",
+    "titulo": "Invasão italiana de Trípoli",
+    "ponto": [
+      13.18,
+      32.89
+    ],
+    "paises": [
+      "LBY",
+      "ITA"
+    ],
+    "textoMdx": "Em outubro de 1911 tropas italianas desembarcam perto de Trípoli e ocupam a cidade depois de combates com a guarnição otomana e com voluntários árabes. A Itália declara a anexação da região, mas o controle do interior só se consolida após anos de guerra contra a resistência, que inclui a campanha senussita liderada por Omar Mukhtar.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-1931-execucao-omar-mukhtar",
+    "data": "1931-09-16",
+    "titulo": "Enforcamento de Omar Mukhtar",
+    "ponto": [
+      20.25,
+      30.65
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Em Suluq, na Cirenaica, as forças italianas enforcam Omar Mukhtar, líder da resistência senussita que combatera a ocupação por cerca de vinte anos. Antes da execução, o governo colonial havia reunido grande parte da população rural da região em campos de internamento, numa tentativa de cortar o apoio aos guerrilheiros.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-1943-administracao-britanica",
+    "data": "1943-01-23",
+    "titulo": "Tropas britânicas entram em Trípoli",
+    "ponto": [
+      13.18,
+      32.89
+    ],
+    "paises": [
+      "LBY",
+      "GBR"
+    ],
+    "textoMdx": "Depois da derrota do Eixo no norte da África, tropas britânicas entram em Trípoli em janeiro de 1943 e substituem o governo italiano por uma administração militar. A Líbia passa a ser governada por potências estrangeiras, com a Cirenaica e a Tripolitânia sob administração britânica e o Fezzan sob administração francesa até 1951.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-1951-independencia-idris",
+    "data": "1951-12-24",
+    "titulo": "Idris proclama a independência do reino da Líbia",
+    "ponto": [
+      20.07,
+      32.12
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Em Benghazi, o emir senussita Idris proclama a independência do reino da Líbia, com ele próprio como rei. O país une a Tripolitânia, a Cirenaica e o Fezzan numa monarquia federal, criada por decisão da Assembleia Geral da ONU, que dera à antiga colônia italiana prazo para se tornar independente até 1º de janeiro de 1952.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-1969-golpe-gaddafi",
+    "data": "1969-09-01",
+    "titulo": "Golpe militar de Muammar Gaddafi",
+    "ponto": [
+      13.18,
+      32.89
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Oficiais do Movimento dos Oficiais Livres tomam o poder enquanto o rei Idris se trata na Turquia. O golpe, quase sem resistência, põe no comando o capitão Muammar Gaddafi, de 27 anos, que cria o Conselho de Comando da Revolução e, nos anos seguintes, retira as bases militares britânica e americana do país.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-1986-bombardeio-eua",
+    "data": "1986-04-15",
+    "titulo": "Bombardeio norte-americano a Trípoli e Benghazi",
+    "ponto": [
+      13.18,
+      32.89
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Aviões norte-americanos atacam Trípoli e Benghazi na Operação El Dorado Canyon, em resposta a acusações de que o regime patrocina atentados. Entre os alvos está a residência de Gaddafi em Trípoli. O ataque aprofunda o isolamento internacional da Líbia, que já sofria com sanções econômicas americanas.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-2011-levante-benghazi",
+    "data": "2011-02-17",
+    "titulo": "Levante em Benghazi contra Gaddafi",
+    "ponto": [
+      20.07,
+      32.12
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Protestos contra Gaddafi começam em Benghazi em 15 de fevereiro, depois da prisão de um advogado que defendia familiares de presos mortos no presídio de Abu Salim em 1996. Dois dias depois, a repressão a manifestações transforma o levante em revolta armada, que se espalha pela Cirenaica e pelo oeste do país.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  },
+  {
+    "id": "lby-2011-morte-gaddafi",
+    "data": "2011-10-20",
+    "titulo": "Captura e morte de Gaddafi em Sirte",
+    "ponto": [
+      16.59,
+      31.21
+    ],
+    "paises": [
+      "LBY"
+    ],
+    "textoMdx": "Forças rebeldes entram em Sirte, cidade natal de Gaddafi, e o capturam perto da cidade. Ele é morto em seguida, num episódio filmado por celulares. A morte encerra a guerra de oito meses que derrubou o regime, mas o país fica sem instituições comuns e dividido entre milícias regionais.",
+    "fontes": [
+      "dirk-vandewalle-libia"
+    ]
+  }
+]

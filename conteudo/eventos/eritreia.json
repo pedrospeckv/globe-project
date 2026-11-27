@@ -1,0 +1,180 @@
+[
+  {
+    "id": "eri-1890-proclamacao-da-colonia",
+    "data": "1890-01-01",
+    "titulo": "A Itália proclama a colônia da Eritreia",
+    "ponto": [
+      39.45,
+      15.61
+    ],
+    "paises": [
+      "ERI",
+      "ITA"
+    ],
+    "textoMdx": "Em 1º de janeiro, o governo italiano anuncia a criação da colônia da Eritreia, reunindo a baía de Assab, comprada em 1869 de um sultão local pela companhia Rubattino e passada ao Estado italiano em 1882, e Massawa, ocupada por tropas italianas em 1885. O nome vem do grego para mar Vermelho. A capital fica em Massawa até ser transferida para Asmara, no planalto. Com a colônia, a Itália passa a ter uma base a partir da qual tenta, nos anos seguintes, avançar sobre a Etiópia.",
+    "fontes": [
+      "ben-ghiat-fuller-colonialismo-italiano",
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1935-invasao-da-etiopia",
+    "data": "1935-10-03",
+    "titulo": "A invasão da Etiópia parte da Eritreia",
+    "ponto": [
+      38.5,
+      14.6
+    ],
+    "paises": [
+      "ERI",
+      "ITA",
+      "ETH"
+    ],
+    "textoMdx": "Sem declaração de guerra, o exército italiano cruza o rio Mareb a partir da Eritreia em 3 de outubro, com cerca de cem mil homens e aviação. Nos meses seguintes, a Itália usa gás mostarda contra tropas e civis etíopes. As obras de estrada, porto e aeródromo feitas na colônia desde 1934 servem de base logística, e Asmara recebe o comando da operação. A campanha termina com a entrada em Adis Abeba em maio de 1936, e a Eritreia fica como província da África Oriental Italiana.",
+    "fontes": [
+      "ben-ghiat-fuller-colonialismo-italiano",
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1941-batalha-de-keren",
+    "data": "1941-03-27",
+    "titulo": "A batalha de Keren abre caminho para os britânicos",
+    "ponto": [
+      38.45,
+      15.78
+    ],
+    "paises": [
+      "ERI",
+      "GBR",
+      "ITA",
+      "SDN",
+      "IND"
+    ],
+    "textoMdx": "Durante quase dois meses, tropas britânicas, indianas, sudanesas e da França Livre tentam tomar as montanhas em torno de Keren, defendidas por italianos e por soldados eritreus. Em 27 de março, as defesas italianas cedem e a posição cai. Asmara é ocupada em 1º de abril e Massawa em 8, e a resistência italiana na Eritreia termina. O território passa a ser administrado por uma ocupação militar britânica que dura até 1952.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1952-federacao-com-a-etiopia",
+    "data": "1952-09-15",
+    "titulo": "A federação com a Etiópia entra em vigor",
+    "ponto": [
+      38.93,
+      15.34
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "A Resolução 390 da Assembleia Geral da ONU, de dezembro de 1950, recomendara a união da Eritreia à Etiópia em federação sob a coroa de Haile Selassie, e o arranjo entra em vigor em setembro de 1952. A Eritreia mantém assembleia eleita, governo, bandeira e línguas próprias, e administra a polícia e a educação. A Etiópia controla defesa e política externa. Nos anos seguintes, o imperador reduz a autonomia: a bandeira e os idiomas são restringidos e o parlamento perde função.",
+    "fontes": [
+      "resolucao-onu-390-1952",
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1961-inicio-da-luta-armada",
+    "data": "1961-09-01",
+    "titulo": "Hamid Idris Awate inicia a luta armada",
+    "ponto": [
+      37.7,
+      15.55
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "No monte Adal, no oeste do território, Hamid Idris Awate e um pequeno grupo de ex-combatentes das forças italianas e britânicas atacam um posto da polícia em 1º de setembro. A data é tomada como o começo da Frente de Libertação da Eritreia, que passa a operar do lado sudanês, e é hoje feriado nacional. A luta armada dura trinta anos, e a partir de 1970 a FLE passa a disputar o campo com a Frente Popular de Libertação da Eritreia, criada por dissidentes.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1962-anexacao-pela-etiopia",
+    "data": "1962-11",
+    "titulo": "A Etiópia dissolve a federação e anexa a Eritreia",
+    "ponto": [
+      38.93,
+      15.34
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "Depois de anos de pressão e de restrição das instituições federais, a assembleia eritreia vota em 14 de novembro o fim da federação, e a Eritreia passa a ser a décima quarta província etíope. A decisão não é submetida a referendo, e os nacionalistas eritreus a veem como anexação ilegal. Depois disso, a independência passa a ser a posição de boa parte dos nacionalistas, e a luta armada se amplia.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1988-batalha-de-afabet",
+    "data": "1988-03-20",
+    "titulo": "A vitória de Afabet destrói o comando etíope no norte",
+    "ponto": [
+      38.68,
+      16.18
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "Entre 17 e 20 de março, a Frente Popular de Libertação da Eritreia cerca e destrói o comando Nadew, que reunia a principal força etíope no norte, em torno da guarnição de Afabet. O material capturado inclui tanques e artilharia, e o exército etíope não se recupera na região. A batalha é descrita por parte dos autores como a maior da África desde El Alamein e marca a virada da guerra a favor dos eritreus, que três anos depois entram em Asmara.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1991-tomada-de-asmara",
+    "data": "1991-05-24",
+    "titulo": "A FPLE entra em Asmara",
+    "ponto": [
+      38.93,
+      15.34
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "Com o Derg em desintegração, a FPLE toma Asmara em 24 de maio, e a coalizão liderada pela Frente de Libertação do Povo Tigray entra em Adis Abeba poucos dias depois. A FPLE toma também o porto de Assab. O movimento forma um governo provisório, anuncia que a independência será decidida em referendo e mantém as fronteiras herdadas da colônia italiana, decisão que evita disputa com a Etiópia naquele momento.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-1993-referendo-e-independencia",
+    "data": "1993-04-23",
+    "titulo": "O referendo aprova a independência e a Eritreia nasce",
+    "ponto": [
+      38.93,
+      15.34
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "Entre 23 e 25 de abril, sob supervisão da ONU, os eritreus votam em referendo e a independência recebe 99,8% dos votos. Em 24 de maio, o país é proclamado Estado soberano, e é admitido na ONU em 28 de maio. Isaias Afwerki, secretário-geral da FPLE, assume a presidência. A constituição ratificada em 1997 nunca entra em vigor, e o país não realiza eleições nacionais desde a independência.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "id": "eri-2018-paz-com-abiy-ahmed",
+    "data": "2018-07-09",
+    "titulo": "Abiy Ahmed e Isaias Afwerki assinam a declaração de paz em Asmara",
+    "ponto": [
+      38.93,
+      15.34
+    ],
+    "paises": [
+      "ERI",
+      "ETH"
+    ],
+    "textoMdx": "Em visita a Asmara, o primeiro-ministro etíope Abiy Ahmed e o presidente Isaias assinam em 9 de julho uma declaração conjunta que encerra o estado de guerra aberto em 1998: restabelecem relações diplomáticas, reabrem fronteira e telefonia, retomam voos e aceitam aplicar as decisões da comissão de fronteira. O acordo rende a Abiy o Nobel da Paz em 2019. Em 2020, tropas eritreias entram no Tigré ao lado do exército etíope e são acusadas de massacres de civis.",
+    "fontes": [
+      "ruth-iyob-eritreia",
+      "declaracao-conjunta-paz-eritreia-etiopia-2018"
+    ]
+  }
+]

@@ -1,0 +1,220 @@
+[
+  {
+    "id": "cri-1563-fundacao-de-cartago",
+    "data": "1563",
+    "titulo": "Fundação de Cartago",
+    "ponto": [
+      -83.92,
+      9.86
+    ],
+    "paises": [
+      "CRI",
+      "ESP"
+    ],
+    "textoMdx": "Juan Vázquez de Coronado funda Cartago no vale do Guarco, e a cidade se torna a capital da província da Costa Rica, subordinada à Audiência e depois à Capitania Geral da Guatemala. A população indígena, reduzida pelas epidemias e pela escravização, diminui nas décadas seguintes, e a colônia cresce lentamente a partir do vale Central, onde se concentra a população espanhola e mestiça.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1821-acta-de-independencia",
+    "data": "1821-10-29",
+    "titulo": "Ata de Independência em Cartago",
+    "ponto": [
+      -83.92,
+      9.86
+    ],
+    "paises": [
+      "CRI",
+      "ESP",
+      "GTM"
+    ],
+    "textoMdx": "Seis semanas depois da declaração da Guatemala, cuja notícia chega por correio, a junta reunida em Cartago proclama a independência da Costa Rica em relação à Espanha. As cidades do vale Central divergem sobre o destino da província: Cartago e Heredia apoiam a união ao Império Mexicano de Iturbide, enquanto San José e Alajuela preferem a república.",
+    "fontes": [
+      "molina-palmer-costa-rica",
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "id": "cri-1823-ochomogo",
+    "data": "1823-04-05",
+    "titulo": "Batalha de Ochomogo",
+    "ponto": [
+      -83.97,
+      9.9
+    ],
+    "paises": [
+      "CRI",
+      "MEX"
+    ],
+    "textoMdx": "Na batalha de Ochomogo, entre Cartago e San José, as tropas republicanas de San José e Alajuela derrotam as de Cartago e Heredia, partidárias da anexação ao México. A capital passa de Cartago para San José, que só se firma como sede definitiva depois da guerra civil de 1835. Meses depois, a Costa Rica entra nas Províncias Unidas da América Central.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1848-proclamacao-da-republica",
+    "data": "1848-08-31",
+    "titulo": "Proclamação da República da Costa Rica",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "O presidente José María Castro Madriz proclama a República da Costa Rica, separada da Federação Centro-Americana, que o país deixara em 1838. O café, exportado desde a década de 1830 e plantado em pequenas e médias propriedades do vale Central, sustenta o Estado, e uma elite de beneficiadores e exportadores de café passa a dominar a política.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1856-santa-rosa",
+    "data": "1856-03-20",
+    "titulo": "Batalha de Santa Rosa contra William Walker",
+    "ponto": [
+      -85.62,
+      10.84
+    ],
+    "paises": [
+      "CRI",
+      "NIC",
+      "USA"
+    ],
+    "textoMdx": "O exército costarriquenho, mobilizado pelo presidente Juan Rafael Mora, derrota na fazenda Santa Rosa, em Guanacaste, os mercenários de William Walker, o aventureiro americano que se apossara do governo da Nicarágua. A guerra segue em Rivas, já na Nicarágua, e termina com a rendição de Walker em 1857. A cólera que os soldados trazem da campanha mata cerca de um décimo da população do país.",
+    "fontes": [
+      "molina-palmer-costa-rica",
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "id": "cri-1889-sete-de-novembro",
+    "data": "1889-11-07",
+    "titulo": "O 7 de novembro de 1889",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "Diante da suspeita de que o governo não vai respeitar a vitória do opositor José Joaquín Rodríguez, camponeses armados se concentram em San José, e o governo reconhece o resultado. A data é lembrada no país como o começo da democracia eleitoral costarriquenha, embora o voto continuasse indireto e as fraudes eleitorais não terminassem ali.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1917-golpe-de-tinoco",
+    "data": "1917-01-27",
+    "titulo": "Golpe de Federico Tinoco",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI",
+      "USA"
+    ],
+    "textoMdx": "O ministro da Guerra, Federico Tinoco Granados, derruba o presidente Alfredo González Flores, que tentava criar um imposto direto sobre a renda e a propriedade. O regime, não reconhecido pelos Estados Unidos, reprime opositores e cai em 1919, depois de protestos de professores e estudantes em San José e de uma invasão de opositores vinda da Nicarágua.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1934-greve-bananeira",
+    "data": "1934-08",
+    "titulo": "Grande greve bananeira do Caribe",
+    "ponto": [
+      -83.03,
+      9.99
+    ],
+    "paises": [
+      "CRI",
+      "USA"
+    ],
+    "textoMdx": "Milhares de trabalhadores das plantações da United Fruit na costa do Caribe entram em greve por salários pagos em dinheiro e melhores condições, organizados pelo Partido Comunista de Manuel Mora e por Carlos Luis Fallas. O governo media um acordo que a empresa descumpre, e a polícia reprime a segunda fase do movimento. A greve projeta o Partido Comunista, que nos anos 1940 apoia as reformas sociais.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1941-caixa-de-seguro-social",
+    "data": "1941-11-01",
+    "titulo": "Criação da Caixa Costarriquenha de Seguro Social",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "O governo de Rafael Ángel Calderón Guardia cria a Caixa Costarriquenha de Seguro Social, que cobre doença e maternidade dos assalariados e, depois, invalidez e velhice. No ano anterior, o mesmo governo fundara a Universidade da Costa Rica. A reforma, apoiada pela Igreja do arcebispo Víctor Sanabria e pelos comunistas, divide a elite cafeeira e prepara o confronto de 1948.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1943-codigo-do-trabalho",
+    "data": "1943-09",
+    "titulo": "Entra em vigor o Código do Trabalho",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "Entra em vigor o Código do Trabalho, que se soma ao capítulo de Garantias Sociais incorporado à constituição de 1871, com salário mínimo, jornada de oito horas e direito de greve e de sindicalização. As reformas saem da aliança entre Calderón Guardia, o Partido Comunista e a Igreja católica; para viabilizá-la, o partido de Manuel Mora se rebatiza Vanguarda Popular no mesmo ano.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1948-guerra-civil",
+    "data": "1948-03-12",
+    "titulo": "Começa a guerra civil de 1948",
+    "ponto": [
+      -84.03,
+      9.74
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "Onze dias depois de o Congresso, dominado pelos calderonistas, anular a eleição presidencial vencida pelo opositor Otilio Ulate, José Figueres se levanta em armas na sua fazenda La Lucha, nas montanhas ao sul de San José. Em seis semanas de guerra civil, com perto de dois mil mortos segundo as estimativas, o Exército de Libertação Nacional vence o governo e os milicianos comunistas. O Pacto da Embaixada do México, em abril, encerra os combates.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1948-abolicao-do-exercito",
+    "data": "1948-12-01",
+    "titulo": "Abolição do Exército",
+    "ponto": [
+      -84.07,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "No quartel Bellavista, em San José, José Figueres, chefe da Junta Fundadora da Segunda República, golpeia um dos muros com uma marreta e declara abolido o Exército. O prédio passa a abrigar o Museu Nacional. A junta também nacionaliza os bancos e cria um imposto de 10% sobre o patrimônio, e a proibição do Exército como instituição permanente entra na constituição de 1949.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "id": "cri-1949-constituicao",
+    "data": "1949-11-07",
+    "titulo": "Promulgada a Constituição de 1949",
+    "ponto": [
+      -84.08,
+      9.93
+    ],
+    "paises": [
+      "CRI"
+    ],
+    "textoMdx": "A Assembleia Constituinte promulga a constituição que rege o país até hoje. Ela proíbe o Exército como instituição permanente, estende o voto às mulheres, dá status constitucional ao Tribunal Supremo de Eleições e reconhece a cidadania dos afrodescendentes nascidos no país, concentrados na província de Limón. No dia seguinte, a junta de Figueres entrega o poder a Otilio Ulate, eleito em 1948.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  }
+]

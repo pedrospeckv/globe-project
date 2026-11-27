@@ -1,0 +1,64 @@
+[
+  {
+    "id": "fin-1543-abckiria",
+    "titulo": "Abckiria",
+    "autor": "Mikael Agricola",
+    "data": "1543",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Cartilha de leitura com catecismo, impressa em finlandês pelo reformador luterano Mikael Agricola, possivelmente em 1543. Nenhum exemplar completo sobreviveu. É um dos primeiros textos impressos em finlandês, escrito sob o domínio sueco, antes de a Finlândia passar ao Império Russo em 1809.",
+    "fontes": [
+      "agricola-utu"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fin-1835-kalevala",
+    "titulo": "Kalevala",
+    "autor": "Elias Lönnrot",
+    "data": "1835",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Lönnrot reuniu cantos orais da Carélia e publicou a primeira versão em duas partes, em 1835 e 1836, sob o grão-ducado russo. A edição de 1849, mais longa, é a que ficou. A obra deu à Finlândia uma epopeia própria, num momento em que o país buscava uma tradição em língua finlandesa.",
+    "fontes": [
+      "kalevala-sks-lonnrot"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fin-1848-fanrik-stals-sagner",
+    "titulo": "As histórias do alferes Stål",
+    "tituloOriginal": "Fänrik Ståls sägner",
+    "autor": "Johan Ludvig Runeberg",
+    "data": "1848",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Ciclo de poemas em sueco sobre soldados finlandeses na guerra de 1808 e 1809, quando a Suécia perdeu a Finlândia para a Rússia. A primeira parte saiu em 1848 e deu a Runeberg o título de poeta nacional, num país cuja elite falava sueco.",
+    "fontes": [
+      "britannica-literatura-sueca-finlandia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fin-1919-hurskas-kurjuus",
+    "titulo": "Herança humilde",
+    "tituloOriginal": "Hurskas kurjuus",
+    "autor": "Frans Eemil Sillanpää",
+    "data": "1919",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre Juha Toivola, pequeno lavrador cuja vida e morte pobres ajudam a explicar a revolta de parte dos finlandeses na guerra civil de 1918. A narração objetiva foi controversa na época. Sillanpää recebeu em 1939 o Nobel, o único concedido a um finlandês.",
+    "fontes": [
+      "nobel-sillanpaa"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,173 @@
+[
+  {
+    "de": "irn-1921-golpe-de-reza-khan",
+    "para": "irn-1925-reza-xa",
+    "tipo": "levou-a",
+    "nota": "Reza Khan, posto no ministério da Guerra pelo golpe, concentra o exército e, em dezembro de 1925, a assembleia constituinte depõe os cajares e o nomeia xá.",
+    "fontes": [
+      "abbas-amanat-ira"
+    ]
+  },
+  {
+    "de": "irn-1951-nacionalizacao-do-petroleo",
+    "para": "irn-1953-golpe-contra-mosaddegh",
+    "tipo": "levou-a",
+    "nota": "A nacionalização corta a receita e leva a Grã-Bretanha ao embargo; em agosto de 1953 a Operação Ajax, da CIA com o MI6, depõe Mosaddegh e devolve o petróleo a um consórcio com participação britânica.",
+    "fontes": [
+      "kinzer-homens-do-xa"
+    ]
+  },
+  {
+    "de": "irn-1979-revolucao",
+    "para": "irq-1980-guerra-ira",
+    "tipo": "levou-a",
+    "nota": "A revolução desorganiza o exército iraniano e Khomeini incita os xiitas do Iraque; Saddam invade o Cuzistão em setembro de 1980 para rever o Shatt al-Arab enquanto o Irã está fraco.",
+    "fontes": [
+      "abbas-amanat-ira"
+    ]
+  },
+  {
+    "de": "irn-1722-queda-de-isfahan",
+    "para": "irn-1736-nader-xa",
+    "tipo": "levou-a",
+    "nota": "A queda de Isfahan fragmenta o império safávida; Nader expulsa os afegãos e, na assembleia de Moghan, é coroado xá, encerrando a dinastia.",
+    "fontes": [
+      "abbas-amanat-ira"
+    ]
+  },
+  {
+    "de": "irq-1920-revolta",
+    "para": "irq-1921-coracao-faisal",
+    "tipo": "levou-a",
+    "nota": "O custo de reprimir a revolta, com tropas da Índia e aviação, leva Londres a trocar a administração direta por um reino árabe aliado, e Faisal é coroado em Bagdá.",
+    "fontes": [
+      "charles-tripp-iraque"
+    ]
+  },
+  {
+    "de": "syr-1920-maysalun",
+    "para": "irq-1921-coracao-faisal",
+    "tipo": "deslocou-para",
+    "nota": "Expulso de Damasco depois de Maysalun, Faisal é instalado pelos britânicos no trono do Iraque e coroado em Bagdá em agosto de 1921.",
+    "fontes": [
+      "charles-tripp-iraque"
+    ]
+  },
+  {
+    "de": "kwt-1991-libertacao",
+    "para": "irq-1991-revolta",
+    "tipo": "levou-a",
+    "nota": "A expulsão do Kuwait em fevereiro de 1991 e o cessar-fogo deixam o regime abalado, e em março rebeldes tomam Basra e Najaf no sul e os partidos curdos tomam as cidades do norte.",
+    "fontes": [
+      "charles-tripp-iraque"
+    ]
+  },
+  {
+    "de": "kaz-1949-primeiro-teste-nuclear",
+    "para": "kaz-1991-fechamento-semipalatinsk",
+    "tipo": "levou-a",
+    "nota": "Os testes abertos em Semipalatinsk em 1949 contaminam as aldeias vizinhas e originam o movimento Nevada-Semipalatinsk, cuja campanha leva Nazarbaev a fechar o polígono em 1991.",
+    "fontes": [
+      "adeeb-khalid-asia-central"
+    ]
+  },
+  {
+    "de": "jam-1655-invasao-inglesa",
+    "para": "jam-1739-tratado-maroons",
+    "tipo": "levou-a",
+    "nota": "Na conquista inglesa, escravizados fogem para as montanhas e formam os maroons; o tratado de 1739 reconhece liberdade e terras ao grupo de Cudjoe, que a colônia não tinha conseguido submeter.",
+    "fontes": [
+      "knight-caribe"
+    ]
+  },
+  {
+    "de": "jam-1739-tratado-maroons",
+    "para": "jam-1760-revolta-tacky",
+    "tipo": "levou-a",
+    "nota": "O tratado obriga os maroons a devolver fugidos e a ajudar a reprimir revoltas, e são eles, com a milícia e as tropas britânicas, que esmagam o levante de Tacky.",
+    "fontes": [
+      "knight-caribe"
+    ]
+  },
+  {
+    "de": "jam-1938-revolta-trabalhista",
+    "para": "jam-1944-sufragio-universal",
+    "tipo": "levou-a",
+    "nota": "As greves de 1938 criam o sindicato e o partido de Bustamante, que vence em 1944 a primeira eleição da ilha com sufrágio universal adulto.",
+    "fontes": [
+      "knight-caribe"
+    ]
+  },
+  {
+    "de": "jam-1961-referendo-federacao",
+    "para": "jam-1962-independencia",
+    "tipo": "levou-a",
+    "nota": "O não no referendo tira a Jamaica da Federação; a federação se dissolve em maio de 1962 e, em agosto, a ilha torna-se independente, com Bustamante como primeiro-ministro.",
+    "fontes": [
+      "knight-caribe"
+    ]
+  },
+  {
+    "de": "jor-1950-anexacao",
+    "para": "jor-1988-renuncia-cisjordania",
+    "tipo": "levou-a",
+    "nota": "A anexação de 1950 estende a reivindicação hachemita à Cisjordânia; em 1988 Hussein renuncia a essa administração e reconhece a OLP como representante dos palestinos.",
+    "fontes": [
+      "kamal-salibi-jordania"
+    ]
+  },
+  {
+    "de": "jor-1968-karameh",
+    "para": "jor-1970-setembro-negro",
+    "tipo": "levou-a",
+    "nota": "Karameh é apresentada como vitória árabe, o recrutamento da Fatah cresce e as milícias passam a controlar bairros de Amã; em setembro de 1970 Hussein manda o exército desarmá-las.",
+    "fontes": [
+      "kamal-salibi-jordania"
+    ]
+  },
+  {
+    "de": "jpn-710-heijo-kyo",
+    "para": "jpn-794-heian-kyo",
+    "tipo": "levou-a",
+    "nota": "Heijō-kyō concentra os grandes templos de Nara, e Kanmu transfere a corte para Heian-kyō para afastá-la do poder desses mosteiros.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "de": "isl-874-povoamento",
+    "para": "isl-930-althing",
+    "tipo": "levou-a",
+    "nota": "O povoamento cria uma sociedade de fazendas e chefes, sem rei; por volta de 930 esses chefes fundam o Althing em Þingvellir para haver uma só lei.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "de": "isl-1918-uniao",
+    "para": "isl-1944-republica",
+    "tipo": "levou-a",
+    "nota": "A Lei da União prevê revisão ao cabo de 25 anos; em 1944, nesse prazo, o referendo encerra a união e o Althing proclama a república em Þingvellir.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "de": "ita-1943-queda-de-mussolini",
+    "para": "ita-1946-referendo-republica",
+    "tipo": "levou-a",
+    "nota": "O rei demite e prende Mussolini em julho e, após o armistício de setembro, a Alemanha ocupa o centro e o norte; o desgaste da monarquia decide o referendo de 1946 pela república.",
+    "fontes": [
+      "ginsborg-italia-contemporanea"
+    ]
+  },
+  {
+    "de": "levante-da-pascoa",
+    "para": "tratado-anglo-irlandes-assinatura",
+    "tipo": "levou-a",
+    "nota": "A execução dos líderes do Levante inverte a opinião em Dublin; o Sinn Féin ganha em 1918, e a guerra que se segue termina no tratado que cria o Estado Livre e parte o Ulster.",
+    "fontes": [
+      "rf-foster-irlanda-moderna"
+    ]
+  }
+]

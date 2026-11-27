@@ -1,0 +1,251 @@
+[
+  {
+    "id": "nic-1524-granada-leon",
+    "data": "1524",
+    "titulo": "Hernández de Córdoba funda Granada e León",
+    "ponto": [
+      -85.95,
+      11.93
+    ],
+    "paises": [
+      "NIC",
+      "ESP"
+    ],
+    "textoMdx": "O conquistador Francisco Hernández de Córdoba, enviado do Panamá, funda Granada, no lago Nicarágua, e León, perto do vulcão Momotombo, e organiza a província sob a autoridade de Pedrarias Dávila. Granada olha para o lago e o rio San Juan, saída para o Caribe, e León para o Pacífico, com o bispado e a administração. As duas cidades disputam a primazia por três séculos, e a rivalidade se converte em liberais contra conservadores.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "id": "nic-1610-leon-viejo",
+    "data": "1610",
+    "titulo": "Terremotos abandonam León Viejo",
+    "ponto": [
+      -86.68,
+      12.3
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Uma série de tremores ligados à atividade do Momotombo arruína a cidade de León, fundada em 1524, e a população se transfere para o sítio atual, a trinta quilômetros a oeste. As ruínas ficam soterradas, são escavadas a partir dos anos 1960 e, em 2000, entram na lista do patrimônio mundial. A mudança consolida o peso do Pacífico na colônia.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "id": "nic-1856-walker-presidente",
+    "data": "1856-07",
+    "titulo": "William Walker se faz presidente da Nicarágua",
+    "ponto": [
+      -85.95,
+      11.93
+    ],
+    "paises": [
+      "NIC",
+      "USA"
+    ],
+    "textoMdx": "Contratado pelos liberais de León para vencer a guerra civil, o advogado e mercenário norte-americano William Walker toma Granada, faz-se eleger presidente em julho de 1856 e restabelece a escravidão, com o projeto de alinhar o país aos estados escravistas do sul dos Estados Unidos. O inglês passa a ser língua oficial e terras são vendidas a estrangeiros. Washington o reconhece, e os países vizinhos reagem.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1856-san-jacinto",
+    "data": "1856-09-14",
+    "titulo": "Batalha de San Jacinto",
+    "ponto": [
+      -85.87,
+      12.35
+    ],
+    "paises": [
+      "NIC",
+      "CRI",
+      "HND",
+      "GTM",
+      "SLV"
+    ],
+    "textoMdx": "Cento e sessenta soldados da coligação legitimista, comandados por José Dolores Estrada, resistem na fazenda San Jacinto ao ataque das forças de Walker e vencem. Costa Rica, Guatemala, Honduras e El Salvador enviaram exércitos na Guerra Nacional de 1856 e 1857, e Walker se rende em maio de 1857, volta mais de uma vez e é fuzilado em Honduras em 1860. A data é feriado nacional.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1893-revolucao-liberal",
+    "data": "1893-07",
+    "titulo": "Revolução liberal leva Zelaya ao poder",
+    "ponto": [
+      -86.88,
+      12.44
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Um levante liberal depõe o presidente conservador Roberto Sacasa, e José Santos Zelaya assume o poder em León em julho de 1893, encerrando os Trinta Anos conservadores que governavam desde 1857. Zelaya seculariza o Estado, cria o registro civil e o casamento civil, constrói ferrovias e escolas e manda reincorporar à força a Costa dos Mosquitos em 1894. Também negocia com o Japão e a Alemanha uma concessão de canal, e Washington passa a trabalhar contra ele.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1894-costa-mosquitos",
+    "data": "1894-11-20",
+    "titulo": "Reincorporação da Costa dos Mosquitos",
+    "ponto": [
+      -83.75,
+      12
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Depois de ocupar Bluefields em fevereiro e de recuar diante da pressão britânica e norte-americana, o governo de Zelaya encerra o estatuto de reserva misquita e incorpora a costa caribenha ao território nacional, em novembro de 1894. A região deixa de ser protetorado britânico de fato, mantido desde o século XVII por aliança com os reis misquitos. A população miskita, criolla anglófona, rama e garífuna segue com língua e religião próprias.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "id": "nic-1912-ocupacao",
+    "data": "1912-08-04",
+    "titulo": "Fuzileiros norte-americanos desembarcam na Nicarágua",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC",
+      "USA"
+    ],
+    "textoMdx": "Depois da revolta do general Luis Mena contra o presidente Adolfo Díaz, o governo pede intervenção, e marinheiros e fuzileiros dos Estados Unidos desembarcam em 4 de agosto e seguem para Manágua; reforços chegam em meados do mês. A alfândega passa a ser administrada por credores e as eleições ocorrem sob supervisão norte-americana. A ocupação dura com interrupções até 1933 e faz do país um protetorado de fato.",
+    "fontes": [
+      "lafeber-revolucoes-inevitaveis"
+    ]
+  },
+  {
+    "id": "nic-1914-bryan-chamorro",
+    "data": "1914-08-05",
+    "titulo": "Tratado Bryan-Chamorro",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC",
+      "USA"
+    ],
+    "textoMdx": "A Nicarágua concede aos Estados Unidos direitos exclusivos e perpétuos para construir um canal pelo rio San Juan e pelo lago, mais o arrendamento por noventa e nove anos de uma base naval no golfo de Fonseca e das ilhas do Milho. O tratado impede que outro país abra o canal depois do Panamá, e o país recebe três milhões de dólares. Costa Rica e El Salvador recorrem à Corte de Justiça Centro-Americana e ganham, e a decisão é ignorada.",
+    "fontes": [
+      "lafeber-revolucoes-inevitaveis"
+    ]
+  },
+  {
+    "id": "nic-1934-sandino",
+    "data": "1934-02-21",
+    "titulo": "Assassinato de Augusto César Sandino",
+    "ponto": [
+      -86.28,
+      12.15
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Sandino desce das montanhas de Las Segovias depois de um acordo de paz com o presidente Sacasa, janta no palácio e é detido por homens da Guarda Nacional ao sair, na noite de 21 de fevereiro. Ele e dois generais do seu estado-maior são fuzilados e enterrados num terreno próximo ao aeroporto. A ordem é atribuída a Anastasio Somoza García, chefe da Guarda criada e treinada pelos norte-americanos, que assume o poder em 1936.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1937-somoza-presidente",
+    "data": "1937-01-01",
+    "titulo": "Somoza assume a presidência e começa a dinastia",
+    "ponto": [
+      -86.9,
+      12.44
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Depois de depor o presidente eleito em 1936, Anastasio Somoza García toma posse em 1º de janeiro de 1937 e começa mais de quatro décadas de domínio da família, com o pai e depois os dois filhos, presidentes interpostos quando conveniente. O Estado é administrado como patrimônio: terras, gado, cimento, companhia aérea e imóveis. A Guarda Nacional é ao mesmo tempo polícia, exército, correio, alfândega e fisco.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1972-terremoto",
+    "data": "1972-12-23",
+    "titulo": "Terremoto destrói Manágua",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Na madrugada de 23 de dezembro, um terremoto de magnitude 6,3 destrói o centro de Manágua: as estimativas de mortos vão de cinco mil a onze mil, o comércio fica arrasado e o palácio presidencial em ruínas. A ajuda internacional é desviada por pessoas ligadas ao governo, e a Guarda Nacional saqueia o que resta. Setores empresariais até então aliados rompem com a família Somoza, e a capital nunca é reconstruída no mesmo traçado.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1979-vitoria-sandinista",
+    "data": "1979-07-19",
+    "titulo": "Ofensiva final da FSLN derruba Somoza",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Com insurreições urbanas simultâneas e colunas que entram por vários pontos, a Frente Sandinista de Libertação Nacional toma Manágua em 19 de julho, e Anastasio Somoza Debayle foge para Miami e depois para o Paraguai, onde é morto em 1980. A Guarda Nacional se desfaz, e o bombardeio de cidades próprias nos últimos meses deixa dezenas de milhares de mortos na guerra inteira. A junta de reconstrução assume com a FSLN no centro.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-1986-cij",
+    "data": "1986-06-27",
+    "titulo": "Corte Internacional de Justiça condena os Estados Unidos",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC",
+      "USA"
+    ],
+    "textoMdx": "A Corte Internacional de Justiça julga que os Estados Unidos violaram o direito internacional ao apoiar e financiar os contras, ao minar portos nicaraguenses e ao atacar instalações, e determina que cessem os atos e paguem reparação. Washington havia se retirado do processo e não reconhece a decisão nem a cumpre. O caso é um dos mais citados sobre uso da força e não intervenção no direito internacional.",
+    "fontes": [
+      "cij-nicaragua-eua"
+    ]
+  },
+  {
+    "id": "nic-1990-eleicao",
+    "data": "1990-02-25",
+    "titulo": "Violeta Chamorro vence a eleição e a FSLN entrega o poder",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Sob o plano de paz centro-americano de Esquipulas, com observadores internacionais e a guerrilha em processo de desmobilização, a União Nacional Opositora e Violeta Chamorro, viúva do jornalista assassinado em 1978, vencem o sandinista Daniel Ortega por margem clara. Em 25 de abril ele entrega o poder. É um raro caso de governo nascido de revolução armada que deixa o cargo por derrota eleitoral, e a data abre a transição nicaraguense.",
+    "fontes": [
+      "walker-nicaragua"
+    ]
+  },
+  {
+    "id": "nic-2018-protestos",
+    "data": "2018-04-18",
+    "titulo": "Protestos de abril e a repressão em Manágua",
+    "ponto": [
+      -86.25,
+      12.14
+    ],
+    "paises": [
+      "NIC"
+    ],
+    "textoMdx": "Protestos contra uma reforma da previdência que aumentava as contribuições começam em Manágua e se espalham para outras cidades e erguem barricadas. A polícia e grupos armados ligados ao governo reprimem as manifestações, e o grupo de especialistas da Comissão Interamericana documenta mortes, tortura e detenções arbitrárias entre abril e maio. A reforma é revogada, e o governo passa a fechar organizações civis e universidades e a cassar a nacionalidade de opositores exilados.",
+    "fontes": [
+      "giei-nicaragua-2018"
+    ]
+  }
+]

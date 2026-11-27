@@ -1,0 +1,203 @@
+[
+  {
+    "id": "bel-1830-revolucao-belga",
+    "data": "1830-08-25",
+    "titulo": "Revolta da ópera em Bruxelas",
+    "ponto": [
+      4.35,
+      50.85
+    ],
+    "paises": [
+      "BEL",
+      "NLD"
+    ],
+    "textoMdx": "Na saída de uma récita de A Muda de Portici, no teatro da Monnaie, o público de Bruxelas sai às ruas contra o governo de Guilherme I dos Países Baixos. A revolta vira insurreição; em setembro as tropas holandesas são expulsas da cidade e um governo provisório proclama a independência em 4 de outubro. As províncias do sul deixam o Reino Unido dos Países Baixos criado em 1815.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1831-juramento-leopoldo",
+    "data": "1831-07-21",
+    "titulo": "Juramento de Leopoldo I",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "Leopoldo de Saxe-Coburgo presta juramento em Bruxelas como primeiro rei dos belgas, diante da Constituição votada em fevereiro pelo Congresso Nacional. O texto cria uma monarquia parlamentar com liberdade de imprensa, de culto e de associação, e voto censitário. A data se torna a festa nacional, e a Constituição de 1831 continua sendo a base do Estado belga.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1835-ferrovia-bruxelas-mechelen",
+    "data": "1835-05-05",
+    "titulo": "Ferrovia Bruxelas–Mechelen",
+    "ponto": [
+      4.48,
+      51.03
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "Abre a linha entre Bruxelas e Mechelen, tida como a primeira ferrovia a vapor de passageiros da Europa continental, construída e operada pelo Estado. Ela é o primeiro trecho de uma rede em cruz, com centro em Mechelen, que liga Antuérpia, Liège e a fronteira. O trilho estatal ajuda a Valônia do carvão e do ferro a se tornar a primeira região industrial do continente.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1893-sufragio-universal-plural",
+    "data": "1893-04",
+    "titulo": "Sufrágio universal masculino com voto plural",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "Depois de uma greve geral convocada pelo Partido Operário Belga, o Parlamento revê a Constituição e troca o voto censitário pelo sufrágio universal masculino, corrigido pelo voto plural: proprietários e diplomados votam duas ou três vezes. O eleitorado se multiplica, os socialistas entram na Câmara em 1894, e a regra do voto único só chega em 1919.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1908-congo-belga",
+    "data": "1908-11-15",
+    "titulo": "O Estado belga assume o Congo",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL",
+      "COD"
+    ],
+    "textoMdx": "Entra em vigor a anexação, votada pelo Parlamento belga, do Estado Livre do Congo, até então propriedade pessoal de Leopoldo II. A campanha internacional contra o regime de trabalho forçado da borracha tinha tornado insustentável o domínio do rei. O Congo passa a colônia da Bélgica, governada por lei do Parlamento de Bruxelas, até a independência em 1960.",
+    "fontes": [
+      "hochschild-fantasma-rei-leopoldo"
+    ]
+  },
+  {
+    "id": "bel-1914-saque-de-leuven",
+    "data": "1914-08-25",
+    "titulo": "Saque de Leuven",
+    "ponto": [
+      4.7,
+      50.88
+    ],
+    "paises": [
+      "BEL",
+      "DEU"
+    ],
+    "textoMdx": "Três semanas depois de a Alemanha invadir a Bélgica neutra, tropas alemãs incendeiam Leuven durante dias e fuzilam civis. A biblioteca da universidade queima com seus manuscritos e incunábulos. O saque, como os massacres de Dinant e Andenne no mesmo mês, firma na opinião aliada a imagem da Bélgica mártir, e o país fica quase todo sob ocupação até 1918.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1915-gas-em-ypres",
+    "data": "1915-04-22",
+    "titulo": "Primeiro ataque com gás cloro em Ypres",
+    "ponto": [
+      2.88,
+      50.85
+    ],
+    "paises": [
+      "BEL",
+      "DEU",
+      "FRA",
+      "GBR",
+      "CAN"
+    ],
+    "textoMdx": "No saliente de Ypres, o exército alemão abre cilindros de cloro sobre as linhas aliadas, o primeiro uso em grande escala de gás letal na guerra. As tropas francesas e coloniais recuam, e os canadenses fecham a brecha. A faixa de Flandres que não caiu em 1914 vira o lugar de quatro anos de batalhas de trincheira, e Ypres é arrasada.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1940-eben-emael",
+    "data": "1940-05-10",
+    "titulo": "Queda do forte de Eben-Emael",
+    "ponto": [
+      5.67,
+      50.8
+    ],
+    "paises": [
+      "BEL",
+      "DEU"
+    ],
+    "textoMdx": "Paraquedistas alemães pousam em planadores sobre o forte de Eben-Emael, que guardava o canal Alberto, e o neutralizam em um dia. Com as pontes tomadas, a Wehrmacht entra na Bélgica. O exército belga capitula em 28 de maio por ordem de Leopoldo III, que fica no país enquanto o governo vai para Londres, divisão que gera a Questão Real do pós-guerra.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1944-libertacao-bruxelas",
+    "data": "1944-09-03",
+    "titulo": "Libertação de Bruxelas",
+    "ponto": [
+      4.35,
+      50.85
+    ],
+    "paises": [
+      "BEL",
+      "GBR"
+    ],
+    "textoMdx": "Blindados britânicos da Divisão de Guardas entram em Bruxelas e encerram quatro anos de ocupação alemã. O governo de Hubert Pierlot volta de Londres e o príncipe Carlos assume a regência, porque Leopoldo III tinha sido levado para a Alemanha. O retorno do rei fica em suspenso e divide católicos, que o defendem, de socialistas e liberais.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1951-abdicacao-leopoldo-iii",
+    "data": "1951-07-16",
+    "titulo": "Abdicação de Leopoldo III",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "Leopoldo III abdica em favor do filho Balduíno e encerra a Questão Real. O referendo de 1950 tinha dado 57% a favor da volta do rei, com maioria em Flandres e minoria na Valônia e em Bruxelas; seu retorno provocou greves e mortes na Valônia. A crise mostra que flamengos e valões votam em blocos opostos, divisão que orienta a reforma do Estado nas décadas seguintes.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1962-fronteira-linguistica",
+    "data": "1962-11-08",
+    "titulo": "Lei da fronteira linguística",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "É promulgada a lei de 8 de novembro que fixa a fronteira linguística entre a região de língua neerlandesa e a de língua francesa, e passa comunas de um lado para o outro, como Voeren para o Limburgo e Comines para o Hainaut. A lei de 1963 delimita Bruxelas bilíngue. O território, e não a declaração do morador, passa a decidir a língua oficial de cada comuna.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  },
+  {
+    "id": "bel-1993-estado-federal",
+    "data": "1993",
+    "titulo": "A Bélgica se declara Estado federal",
+    "ponto": [
+      4.36,
+      50.84
+    ],
+    "paises": [
+      "BEL"
+    ],
+    "textoMdx": "A quarta reforma do Estado, negociada nos acordos de Saint-Michel, reescreve o primeiro artigo da Constituição: a Bélgica é um Estado federal composto de comunidades e regiões. Em 1995 Flandres e Valônia elegem diretamente seus parlamentos e a província de Brabante se divide em duas. O Estado unitário de 1831 termina por emendas sucessivas iniciadas em 1970.",
+    "fontes": [
+      "witte-belgica-politica"
+    ]
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "png-1970-o-crocodilo",
+    "titulo": "O crocodilo",
+    "tituloOriginal": "The Crocodile",
+    "autor": "Vincent Eri",
+    "data": "1970",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Vincent Eri, tido pela imprensa da época como a primeira obra de ficção publicada por um papuano. Saiu em 1970, quando o território ainda era administrado pela Austrália, e mostra aldeias papuanas diante da administração colonial.",
+    "fontes": [
+      "britannica-vincent-eri"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "png-1968-dez-mil-anos",
+    "titulo": "Dez mil anos numa vida",
+    "tituloOriginal": "Kiki: Ten Thousand Years in a Lifetime",
+    "autor": "Albert Maori Kiki",
+    "data": "1968",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia de Albert Maori Kiki publicada em Londres em 1968. Nascido em 1931 numa aldeia do golfo de Papua, ele conta a passagem da vida de aldeia à política urbana: estudou medicina em Fiji e fundou em 1967 o Pangu Pati. O livro sai sob a administração australiana, sete anos antes da independência.",
+    "fontes": [
+      "kiki-autobiografia-1968"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "png-1971-manki-masta",
+    "titulo": "Manki Masta",
+    "tituloOriginal": "Manki Masta",
+    "autor": "Kumalau Tawali",
+    "data": "1971",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Kumalau Tawali publicada em 1971 no volume Five New Guinea Plays, pela Jacaranda, em Queensland. O título, em tok pisin, nomeia o criado doméstico do patrão branco, e a peça põe em cena essa relação no território ainda administrado pela Austrália.",
+    "fontes": [
+      "tawali-cinco-pecas-1971"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "png-1979-maiba",
+    "titulo": "Maiba",
+    "tituloOriginal": "Maiba",
+    "autor": "Russell Soaba",
+    "data": "1979",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Russell Soaba publicado em inglês em 1979 pela Three Continents Press, com o subtítulo A Papuan Novel. Soaba, nascido em 1950 na província de Milne Bay, publica o livro quatro anos depois da independência, entre os primeiros romances de autor do país.",
+    "fontes": [
+      "soaba-maiba-1979"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "png-1996-para-onde-big-man",
+    "titulo": "Para onde, big man?",
+    "tituloOriginal": "Which Way, Big Man?",
+    "autor": "Nora Vagi Brash",
+    "data": "1996",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Nora Vagi Brash, de Port Moresby, publicada em 1996 pela Oxford University Press. A comédia satiriza o big man, o político e o funcionário que enriquecem na capital, vinte e um anos depois da independência de 1975.",
+    "fontes": [
+      "brash-which-way-1996"
+    ],
+    "eventos": []
+  }
+]

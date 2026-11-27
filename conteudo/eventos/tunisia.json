@@ -1,0 +1,249 @@
+[
+  {
+    "id": "tun-202ac-zama",
+    "data": "-202",
+    "titulo": "Cipião vence Aníbal em Zama",
+    "ponto": [
+      9.3,
+      36.3
+    ],
+    "paises": [
+      "TUN",
+      "ITA"
+    ],
+    "textoMdx": "Em 202 a.C., perto de Zama, no interior do que hoje é a Tunísia (o local exato é discutido), o exército de Cipião Africano enfrenta o de Aníbal e vence com a cavalaria númida de Massinissa, que volta ao lado romano. Em 201, Cartago aceita a paz: entrega a frota, paga indenização por cinquenta anos, perde as possessões fora da África e não pode mais guerrear sem aval de Roma. A derrota encerra a Segunda Guerra Púnica.",
+    "fontes": [
+      "richard-miles-cartago"
+    ]
+  },
+  {
+    "id": "tun-149ac-cerco-cartago",
+    "data": "-149",
+    "titulo": "Começa o cerco que apaga Cartago",
+    "ponto": [
+      10.32,
+      36.85
+    ],
+    "paises": [
+      "TUN",
+      "ITA"
+    ],
+    "textoMdx": "Em 149 a.C., Roma declara guerra a Cartago e põe a cidade sob cerco por terra e mar. Os cartagineses resistem três anos, com a cidade murada reconstruída e armas fabricadas dentro dos muros, até a fome e a tomada do porto. Em 146, Cipião Emiliano arrasa o que resta, vende os sobreviventes como escravizados e converte o território em província da África. A cidade que dominava o comércio do Mediterrâneo ocidental deixa de existir.",
+    "fontes": [
+      "richard-miles-cartago"
+    ]
+  },
+  {
+    "id": "tun-670-kairouan",
+    "data": "670",
+    "titulo": "Fundação de Cairuão",
+    "ponto": [
+      10.1,
+      35.68
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 670, o general árabe Uqba ibn Nafi funda Cairuão, no interior da Ifríquia, a algumas dezenas de quilômetros da costa, para servir de base militar e religiosa longe do alcance da frota bizantina. A cidade vira capital da província e sede da Grande Mesquita, e por três séculos organiza a conquista do Magreb e a difusão do rito malikita no norte da África. A planície em volta é irrigada por cisternas, e Cairuão passa a viver da peregrinação e do comércio de caravanas.",
+    "fontes": [
+      "abun-nasr-maghrib"
+    ]
+  },
+  {
+    "id": "tun-1057-hilalitas",
+    "data": "1057",
+    "titulo": "Cairuão deixa de ser capital",
+    "ponto": [
+      10.1,
+      35.68
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 1057, depois da ruptura dos zíridas com os fatímidas do Cairo, as tribos árabes Banu Hilal e Banu Sulaym avançam sobre a Ifríquia e a capital do reino se desloca de Cairuão para Mahdia, no litoral. As tribos já tinham derrotado o exército zírida em Haydaran, em 1052, e passam a ocupar o interior com pastoreio e cultivo itinerante. A cidade perde a função de capital, e a economia da região se desloca para a costa e para o comércio marítimo com a Sicília e com os portos italianos.",
+    "fontes": [
+      "abun-nasr-maghrib"
+    ]
+  },
+  {
+    "id": "tun-1229-hafsidas",
+    "data": "1229",
+    "titulo": "Os hafísidas rompem com os almóadas",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Abu Zakariya, governador de Túnis nomeado pelos almóadas, deixa de reconhecer o califa de Marraquexe em 1229 e funda a dinastia hafísida. Ele toma Cairuão, Bejaia e Constantina e organiza um Estado que cobra impostos, cunha moeda e mantém esquadra própria. Sob os hafísidas, Túnis se torna o maior mercado do Magreb, ligado a Gênova, Veneza e ao Sudão pelo ouro transaariano, e a dinastia governa a Ifríquia até a conquista otomana de 1574.",
+    "fontes": [
+      "abun-nasr-maghrib"
+    ]
+  },
+  {
+    "id": "tun-1574-conquista-otomana",
+    "data": "1574",
+    "titulo": "Os otomanos tomam Túnis",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN",
+      "TUR"
+    ],
+    "textoMdx": "Em 1574, uma esquadra otomana comandada por Sinan Pasha retoma Túnis dos espanhóis, que a ocupavam desde 1573. A conquista encerra a dinastia hafísida e incorpora a Ifríquia ao Império Otomano como província, com guarnição de janízaros e governador nomeado de Istambul. Nas décadas seguintes os governadores locais, deys e beys, ganham autonomia sobre impostos e tropas, e a autoridade da Porta passa a ser reconhecida no nome e na defesa, não na administração diária.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1861-constituicao",
+    "data": "1861-04-26",
+    "titulo": "A primeira constituição tunisiana",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 26 de abril de 1861 entra em vigor a constituição outorgada pelo bey Muhammad as-Sadiq, depois do Pacto Fundamental de 1857. O texto cria um conselho supremo com poder de legislar, fixa garantias para a vida e os bens dos súditos, inclusive não muçulmanos, e limita a arbitragem do bey. Vem junto com reformas militares e fiscais que endividam o tesouro, e a crise financeira leva à suspensão do texto em 1864 e à tutela financeira europeia em 1869.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1881-tratado-bardo",
+    "data": "1881-05-12",
+    "titulo": "Tratado de Bardo instala o protetorado",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN",
+      "FRA"
+    ],
+    "textoMdx": "Em 12 de maio de 1881, o bey Muhammad as-Sadiq assina no palácio de Ksar Said, em Bardo, o tratado que autoriza a França a ocupar pontos militares e a conduzir a política externa tunisiana. A assinatura vem depois de uma coluna francesa entrar pela fronteira argelina e marchar sobre Túnis. Os governos seguintes organizam a administração, a justiça e as finanças sob controle de residentes franceses, e a colonização de terras passa a atrair colonos da França, da Itália e de Malta.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1934-neo-destour",
+    "data": "1934-03-02",
+    "titulo": "Congresso de Ksar Hellal cria o Neo Destour",
+    "ponto": [
+      10.75,
+      35.58
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 2 de março de 1934, num congresso em Ksar Hellal, um grupo saído do Destour funda o Neo Destour, com Habib Bourguiba entre os dirigentes. O programa pede sufrágio, imprensa livre, ensino em árabe e autonomia interna negociada com a França, e organiza células em vilas e sindicatos. A polícia prende Bourguiba e os principais líderes nos anos seguintes, e o partido passa a operar na clandestinidade. Em 1956, é o movimento que assume o governo na independência.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1956-independencia",
+    "data": "1956-03-20",
+    "titulo": "Independência da Tunísia",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN",
+      "FRA"
+    ],
+    "textoMdx": "Em 20 de março de 1956, o protocolo assinado com a França põe fim ao protetorado e devolve ao bey a soberania sobre o país. A independência vem sem guerra de libertação e com o exército francês ainda em bases no território, o que adia a disputa sobre a presença militar. Bourguiba assume em abril o cargo de primeiro-ministro e começa a desmontar as instituições do protetorado, a começar pela administração paralela e pelos tribunais religiosos.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1957-republica",
+    "data": "1957-07-25",
+    "titulo": "Proclamação da república",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 25 de julho de 1957, a Assembleia Constituinte depõe o bey Muhammad al-Amin e proclama a república, com Bourguiba eleito presidente. A monarquia hussainita, no trono desde 1705, perde o trono sem resistência, e a família real sai do palácio de Bardo. A república concentra o poder no presidente, e a constituição de 1959 confirma um regime presidencial com partido único, o Neo Destour, que passa a organizar sindicatos, imprensa e ensino.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1961-bizerte",
+    "data": "1961-07",
+    "titulo": "Crise de Bizerte",
+    "ponto": [
+      9.87,
+      37.29
+    ],
+    "paises": [
+      "TUN",
+      "FRA"
+    ],
+    "textoMdx": "Em julho de 1961, a Tunísia bloqueia a base naval francesa de Bizerte e exige a retirada das tropas, e a França responde com paraquedistas e aviação. Os combates deixam mortos dos dois lados, e a cidade fica sob controle francês. O país rompe relações com Paris e leva o caso à ONU, que aprova resolução pedindo negociação. A evacuação francesa da base se conclui em outubro de 1963, e a saída do último soldado estrangeiro fecha a questão da soberania aberta em 1956.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-1987-golpe-ben-ali",
+    "data": "1987-11-07",
+    "titulo": "Ben Ali depõe Bourguiba",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 7 de novembro de 1987, o primeiro-ministro Zine el-Abidine Ben Ali reúne um grupo de médicos, declara o presidente Bourguiba incapaz de governar por idade e assume o poder em algumas horas, sem resistência militar. A mudança é anunciada como aplicação da constituição, e Ben Ali mantém o aparato do Estado, trocando o nome do partido e prometendo abertura. As eleições seguem sem competição real nas décadas seguintes, e a oposição islâmica é reprimida com prisões em massa nos anos 1990.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-2011-fuga-ben-ali",
+    "data": "2011-01-14",
+    "titulo": "Ben Ali deixa o país",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Depois de quatro semanas de protestos que começam em Sidi Bouzid, em dezembro de 2010, com a autoimolação de um vendedor ambulante, Ben Ali deixa o poder em 14 de janeiro de 2011 e viaja para a Arábia Saudita. Segundo relatos, o chefe do Estado-Maior do exército recusa ordem de atirar nos manifestantes, enquanto a avenida Bourguiba, em Túnis, enche. É o primeiro regime árabe derrubado na onda chamada de Primavera Árabe, e a transição leva à eleição de uma assembleia constituinte.",
+    "fontes": [
+      "kenneth-perkins-tunisia"
+    ]
+  },
+  {
+    "id": "tun-2014-constituicao",
+    "data": "2014-01-26",
+    "titulo": "Aprovação da constituição de 2014",
+    "ponto": [
+      10.18,
+      36.8
+    ],
+    "paises": [
+      "TUN"
+    ],
+    "textoMdx": "Em 26 de janeiro de 2014, a Assembleia Nacional Constituinte aprova a nova constituição com 200 votos a favor, 12 contra e 4 abstenções. O texto estabelece um regime semipresidencial, garante liberdade de consciência e igualdade entre mulheres e homens na lei, e cria uma instância constitucional independente. A aprovação, com islamistas e laicos votando juntos, permite as eleições de outubro e novembro de 2014 e a primeira transição pacífica de poder na história do país.",
+    "fontes": [
+      "constituicao-tunisia-2014",
+      "kenneth-perkins-tunisia"
+    ]
+  }
+]

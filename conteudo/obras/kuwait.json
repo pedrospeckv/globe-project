@@ -1,0 +1,52 @@
+[
+  {
+    "id": "kwt-1986-wasmiyya-sai-do-mar",
+    "titulo": "Wasmiyya sai do mar",
+    "tituloOriginal": "Wasmiyya takhruj min al-bahr",
+    "autor": "Laila al-Othman",
+    "data": "1986",
+    "paises": [
+      "KWT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1986 de Laila al-Othman, escritora kuwaitiana. Wasmiyya, moça do Kuwait antigo, ama um rapaz contra a vontade da família e o mar entra na história como lugar do encontro e da perda. A autora escreve a cidade de antes do petróleo já no Kuwait independente.",
+    "fontes": [
+      "tijani-ficcao-mulheres-kuwait"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "kwt-2003-diario-da-paciencia",
+    "titulo": "Diário da paciência e da amargura",
+    "tituloOriginal": "Yawmiyyat al-sabr wa-l-murr",
+    "autor": "Laila al-Othman",
+    "data": "2003",
+    "paises": [
+      "KWT"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Diário publicado em 2003. Laila al-Othman ficou no Kuwait durante a ocupação iraquiana de 1990 a 1991 e reuniu a memória desses meses neste livro, saído na década da reconstrução. O título nomeia o registro: paciência e amargura.",
+    "fontes": [
+      "tijani-ficcao-mulheres-kuwait"
+    ],
+    "eventos": [
+      "kwt-1990-invasao"
+    ]
+  },
+  {
+    "id": "kwt-2012-talo-de-bambu",
+    "titulo": "O talo de bambu",
+    "tituloOriginal": "Saq al-bambu",
+    "autor": "Saud Alsanousi",
+    "data": "2012",
+    "paises": [
+      "KWT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Saud Alsanousi publicado em árabe em 2012. Isa, também chamado José, filho de uma filipina e de um kuwaitiano, deixa as Filipinas e no Kuwait encontra a família rica do pai, que o trata com desprezo. Ganhou o International Prize for Arabic Fiction em 2013.",
+    "fontes": [
+      "guardian-talo-de-bambu"
+    ],
+    "eventos": []
+  }
+]

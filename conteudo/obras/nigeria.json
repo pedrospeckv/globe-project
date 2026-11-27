@@ -1,0 +1,66 @@
+[
+  {
+    "id": "nga-1972-o-homem-morreu",
+    "titulo": "O homem morreu",
+    "tituloOriginal": "The Man Died: Prison Notes",
+    "autor": "Wole Soyinka",
+    "data": "1972",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Notas escritas por Wole Soyinka depois da prisão, sem julgamento, pelo governo federal nigeriano no começo da guerra de Biafra. Publicado em Londres em 1972, o livro mostra a guerra civil vista da cela e o tratamento dado aos presos políticos pelo Estado.",
+    "fontes": [
+      "nobel-soyinka-bibliografia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-1985-sozaboy",
+    "titulo": "Sozaboy",
+    "tituloOriginal": "Sozaboy: A Novel in Rotten English",
+    "autor": "Ken Saro-Wiwa",
+    "data": "1985",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance escrito num inglês popular, de base pidgin, narrado por um jovem recrutado para a guerra de Biafra. Publicado em 1985, sob o governo militar de Muhammadu Buhari, mostra a guerra vista de baixo, pelos soldados rasos e pela linguagem dos quartéis.",
+    "fontes": [
+      "postcolonialweb-sarowiwa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-2003-hibisco-roxo",
+    "titulo": "Hibisco roxo",
+    "tituloOriginal": "Purple Hibiscus",
+    "autor": "Chimamanda Ngozi Adichie",
+    "data": "2003",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família católica de Enugu, no sudeste da Nigéria, durante o governo militar dos anos 1990. Publicado nos Estados Unidos em 2003, mostra a violência dentro de uma casa de classe média cercada pela política e pela religião.",
+    "fontes": [
+      "britannica-adichie"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-2006-metade-de-um-sol-amarelo",
+    "titulo": "Metade de um sol amarelo",
+    "tituloOriginal": "Half of a Yellow Sun",
+    "autor": "Chimamanda Ngozi Adichie",
+    "data": "2006",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a guerra de Biafra (1967-1970), com duas irmãs gêmeas da classe média igbo, um professor e um escritor inglês. Publicado em 2006, mostra a guerra vista pela população civil, com fome e deslocamento.",
+    "fontes": [
+      "britannica-adichie"
+    ],
+    "eventos": []
+  }
+]

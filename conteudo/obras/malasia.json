@@ -1,0 +1,118 @@
+[
+  {
+    "id": "mys-1612-sejarah-melayu",
+    "titulo": "Sejarah Melayu",
+    "tituloOriginal": "Sulalatus Salatin",
+    "autor": "Tun Seri Lanang",
+    "data": "1612",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica dos sultões de Malaca, reunida na corte de Johor por ordem do soberano e atribuída a Tun Seri Lanang, que a teria terminado no cativeiro em Aceh. Narra a genealogia dos reis malaios e a conquista de Malaca pelos portugueses em 1511. A autoria é debatida, pois o texto reúne fontes mais antigas.",
+    "fontes": [
+      "liaw-historia-literatura-malaia-classica",
+      "andaya-andaya-malasia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mys-1849-hikayat-abdullah",
+    "titulo": "A história de Abdullah",
+    "tituloOriginal": "Hikayat Abdullah",
+    "autor": "Abdullah bin Abdul Kadir",
+    "data": "1849",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia concluída em 1843 e impressa em 1849. Abdullah bin Abdul Kadir, nascido em Malaca, conta a vida de escriba e de professor de malaio para missionários e funcionários britânicos. Descreve Malaca, Singapura e o círculo de Raffles numa prosa próxima da fala, distante das hikayat de corte.",
+    "fontes": [
+      "britannica-abdullah-bin-abdul-kadir"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mys-1925-hikayat-faridah-hanum",
+    "titulo": "A história de Faridah Hanum",
+    "tituloOriginal": "Hikayat Faridah Hanum",
+    "autor": "Syed Sheikh al-Hadi",
+    "data": "1925",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Penang, na tipografia al-Aminiyyah, em 1925, com o segundo volume em 1926. Faridah Hanum, educada em escola moderna, recusa o casamento que o pai arranjou e defende a instrução das mulheres. Syed Sheikh al-Hadi situa o enredo no Cairo para discutir a reforma islâmica na Malaia britânica.",
+    "fontes": [
+      "hooker-writing-new-society"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mys-1961-salina",
+    "titulo": "Salina",
+    "tituloOriginal": "Salina",
+    "autor": "A. Samad Said",
+    "data": "1961",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1961. Salina vive da prostituição num bairro pobre de Singapura, entre vizinhos malaios depois da guerra. A. Samad Said descreve o cortiço, a polícia e o dinheiro curto, e o modo como a cidade trata quem ficou fora do emprego e da escola.",
+    "fontes": [
+      "hooker-writing-new-society"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mys-1966-ranjau-sepanjang-jalan",
+    "titulo": "Armadilhas ao longo do caminho",
+    "tituloOriginal": "Ranjau Sepanjang Jalan",
+    "autor": "Shahnon Ahmad",
+    "data": "1966",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1966. Uma família de plantadores de arroz em Kedah enfrenta a seca, o javali e a doença, e a colheita não chega para o que se come. Shahnon Ahmad, nascido em Sik, escreve a aldeia camponesa da Malásia independente, em que o ano agrícola decide quem permanece na roça.",
+    "fontes": [
+      "hooker-writing-new-society"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mys-2012-jardim-das-brumas",
+    "titulo": "O jardim das brumas da tarde",
+    "tituloOriginal": "The Garden of Evening Mists",
+    "autor": "Tan Twan Eng",
+    "data": "2012",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tan Twan Eng, nascido em Penang, publicado em 2012. Yun Ling, sobrevivente de um campo japonês, vai às Cameron Highlands aprender com o jardineiro exilado Aritomo a fazer um jardim em memória da irmã. No fim dos anos 1940, a guerrilha comunista age na mata em volta.",
+    "fontes": [
+      "booker-tan-twan-eng"
+    ],
+    "eventos": [
+      "mys-1941-invasao-japonesa",
+      "mys-1948-emergencia-malaia"
+    ]
+  },
+  {
+    "id": "mys-2023-casa-das-portas",
+    "titulo": "A casa das portas",
+    "tituloOriginal": "The House of Doors",
+    "autor": "Tan Twan Eng",
+    "data": "2023",
+    "paises": [
+      "MYS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em maio de 2023. Em 1921, numa casa de Penang, Somerset Maugham ouve de Lesley Hamlyn o caso de uma inglesa acusada de assassinato em Kuala Lumpur. Tan Twan Eng, nascido em Penang, reconstitui o tribunal colonial e o que a anfitriã escolhe contar ao hóspede.",
+    "fontes": [
+      "booker-tan-twan-eng"
+    ],
+    "eventos": []
+  }
+]

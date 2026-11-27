@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mar-1355-rihla",
+    "titulo": "A Rihla de Ibn Battuta",
+    "tituloOriginal": "Tuhfat al-nuzzar fi gharaib al-amsar wa-ajaib al-asfar",
+    "autor": "Ibn Battuta",
+    "data": "1355",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Relato de viagem de Ibn Battuta, nascido em Tânger, que percorreu o mundo islâmico por quase trinta anos, de 1325 a 1354. Concluído em 1355 na corte marinida de Fez, foi ditado ao escrivão Ibn Juzayy. Mostra o mundo islâmico do século XIV, do Mali à China.",
+    "fontes": [
+      "gibb-viagens-ibn-battuta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mar-1954-caixa-de-maravilhas",
+    "titulo": "A caixa de maravilhas",
+    "tituloOriginal": "La Boîte à merveilles",
+    "autor": "Ahmed Sefrioui",
+    "data": "1954",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance autobiográfico sobre a infância em Fez, visto por uma criança que observa as tradições e a vida urbana da cidade. Publicado em 1954, nos últimos anos do protetorado francês, é tido como um marco da literatura marroquina de língua francesa.",
+    "fontes": [
+      "britannica-la-boite-a-merveilles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mar-1954-passado-simples",
+    "titulo": "O passado simples",
+    "tituloOriginal": "Le Passé simple",
+    "autor": "Driss Chraïbi",
+    "data": "1954",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Driss Chraïbi, sobre um jovem marroquino que se revolta contra a autoridade do pai e as tradições da família. Publicado em Paris em 1954, enquanto o protetorado durava, foi proibido no Marrocos por anos e expõe a crise de uma geração entre o tradicionalismo e a cidade.",
+    "fontes": [
+      "britannica-le-passe-simple"
+    ],
+    "eventos": []
+  }
+]

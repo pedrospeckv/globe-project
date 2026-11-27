@@ -1,0 +1,117 @@
+[
+  {
+    "id": "tza-1951-kusadikika",
+    "titulo": "Kusadikika",
+    "tituloOriginal": "Kusadikika: nchi iliyo angani",
+    "autor": "Shaaban Robert",
+    "data": "1951",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Escrito em suaíli por Shaaban Robert, poeta de Tanga, Kusadikika descreve um país no céu, imaginado como alegoria moral. Publicado em 1951, quando o Tanganica era mandato britânico, costuma ser lido como crítica à vida urbana e ao poder colonial.",
+    "fontes": [
+      "britannica-shaaban-robert"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1971-rosa-mistica",
+    "titulo": "Rosa Mística",
+    "tituloOriginal": "Rosa Mistika",
+    "autor": "Euphrase Kezilahabi",
+    "data": "1971",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Euphrase Kezilahabi, escrito em suaíli e passado em Ukerewe, ilha do lago Vitória. Trata do abuso de professores contra alunas numa escola pública. Proibido logo após a publicação, foi depois adotado em escolas secundárias da Tanzânia.",
+    "fontes": [
+      "britannica-kezilahabi",
+      "britannica-rosa-mistika"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1960-santuario-dos-ancestrais",
+    "titulo": "O santuário dos ancestrais",
+    "tituloOriginal": "Mzimu wa Watu wa Kale",
+    "autor": "Muhammed Said Abdulla",
+    "data": "1960",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Livro de Muhammed Said Abdulla, de Zanzibar, publicado em 1960. É a primeira história da série policial do autor, com o título Mzimu wa Watu wa Kale. A Britannica marca esse volume como o início de uma prosa suaíli voltada à vida da África Oriental: trabalho industrial, hábitos ocidentais e a disputa por autogoverno.",
+    "fontes": [
+      "britannica-literatura-suaili"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1960-kurwa-e-doto",
+    "titulo": "Kurwa e Doto",
+    "tituloOriginal": "Kurwa na Doto",
+    "autor": "Muhammed Saleh Farsy",
+    "data": "1960",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Muhammed Saleh Farsy, de Zanzibar, publicado em 1960, ainda sob o protetorado britânico. A Britannica o cita ao lado do policial de Muhammed Said Abdulla, do mesmo ano, como prosa suaíli que já falava da experiência local, e não só de traduções europeias ou de contos orais.",
+    "fontes": [
+      "britannica-literatura-suaili"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1965-a-chamada-da-morte",
+    "titulo": "A chamada da morte",
+    "tituloOriginal": "Simu ya Kifo",
+    "autor": "Faraji Katalambulla",
+    "data": "1965",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance policial de Faraji Katalambulla, escritor tanzaniano, publicado em 1965 com o título Simu ya Kifo. A Britannica aponta esse livro como o ponto em que a prosa suaíli completou a virada para histórias da experiência local, já depois da união de Tanganica e Zanzibar.",
+    "fontes": [
+      "britannica-literatura-suaili"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1969-kinjeketile",
+    "titulo": "Kinjeketile",
+    "tituloOriginal": "Kinjeketile",
+    "autor": "Ebrahim Hussein",
+    "data": "1969",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em suaíli de Ebrahim Hussein publicada em 1969 pela Oxford University Press. Põe em cena Kinjeketile, o médium que distribuiu a água sagrada na revolta Maji Maji de 1905 contra os alemães, e a dúvida dele diante do levante. Saiu nos anos do ujamaa de Nyerere.",
+    "fontes": [
+      "britannica-literatura-suaili",
+      "oup-kinjeketile"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tza-1994-paraiso",
+    "titulo": "Paraíso",
+    "tituloOriginal": "Paradise",
+    "autor": "Abdulrazak Gurnah",
+    "data": "1994",
+    "paises": [
+      "TZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abdulrazak Gurnah, nascido em Zanzibar, publicado em 1994. Yusuf, menino de doze anos, é entregue como penhor de dívida a um mercador e segue as caravanas para o interior da África Oriental, às vésperas da Primeira Guerra e do avanço alemão. Gurnah recebeu o Nobel em 2021.",
+    "fontes": [
+      "nobel-gurnah-2021",
+      "openlibrary-paradise-gurnah"
+    ],
+    "eventos": []
+  }
+]

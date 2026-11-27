@@ -1,0 +1,244 @@
+[
+  {
+    "id": "ukr-988-batismo",
+    "data": "988",
+    "titulo": "Batismo de Kiev",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR"
+    ],
+    "textoMdx": "Em 988, segundo a tradição das crônicas, o príncipe Volodymyr manda batizar os habitantes de Kiev no Dnieper, depois de se batizar e casar com Ana, irmã do imperador Basílio II. A conversão vem de um acordo militar com Bizâncio e leva a Rus de Kiev para a órbita da igreja de Constantinopla, com clero grego, mosteiros e escolas. A escolha traz o alfabeto cirílico, o calendário litúrgico e a metrópole eclesiástica, que organizam a vida letrada da região nos séculos seguintes.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1199-galicia-volinia",
+    "data": "1199",
+    "titulo": "Roman une Galícia e Volínia",
+    "ponto": [
+      24.73,
+      49.12
+    ],
+    "paises": [
+      "UKR"
+    ],
+    "textoMdx": "Em 1199, o príncipe Roman Mstislavich, que já governava a Volínia, toma Halych e junta o principado ao de Galícia sob um só governo. O Estado novo controla a rota comercial entre o Báltico, o mar Negro e a Hungria, e mantém relações com Bizâncio, com a Polônia e com o papado. Depois da destruição de Kiev em 1240, Daniel de Galícia se submete aos mongóis em 1246, mantém o principado e é coroado rei em 1253, e o Estado é visto por muitos historiadores como herdeiro político da Rus de Kiev.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1648-khmelnytsky",
+    "data": "1648",
+    "titulo": "Levante de Khmelnytsky",
+    "ponto": [
+      32.06,
+      49.44
+    ],
+    "paises": [
+      "UKR",
+      "POL"
+    ],
+    "textoMdx": "Em janeiro de 1648, Bohdan Khmelnytsky deixa o Sich do Zaporíjia com alguns milhares de cossacos e aliados tártaros da Crimeia e derrota os exércitos da Coroa polonesa em Zhovti Vody, Korsun e Pyliavtsi, no mesmo ano. O levante se espalha pela Ucrânia e expulsa a nobreza polonesa e os arrendatários judeus das terras do leste, com massacres dos dois lados. Em 1649, o tratado de Zboriv reconhece um hetmanato cossaco com três palatinados, e a ordem social da região é refeita.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1654-pereyaslav",
+    "data": "1654-01-18",
+    "titulo": "Tratado de Pereyaslav",
+    "ponto": [
+      31.45,
+      50.07
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 18 de janeiro de 1654, numa assembleia em Pereyaslav, Khmelnytsky e os coronéis cossacos aceitam a proteção do czar Aleksei e o juramento de fidelidade, em troca de manter o exército, os tribunais e os impostos do hetmanato. O acordo é lido pela historiografia russa como submissão voluntária e pela ucraniana como aliança militar temporária. A guerra com a Polônia recomeça e dura treze anos, devastando a margem direita do Dnieper, e a autonomia cossaca é reduzida por tratados posteriores.",
+    "fontes": [
+      "tratado-pereyaslav-1654",
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1709-poltava",
+    "data": "1709-07-08",
+    "titulo": "Batalha de Poltava",
+    "ponto": [
+      34.55,
+      49.59
+    ],
+    "paises": [
+      "UKR",
+      "RUS",
+      "SWE"
+    ],
+    "textoMdx": "Em 8 de julho de 1709, Pedro I derrota o exército sueco de Carlos XII e os cossacos do hetman Ivan Mazepa em Poltava, no leste da Ucrânia. O rei sueco foge para o território otomano com alguns milhares de homens, e Mazepa morre meses depois em Bender. A vitória põe fim à tentativa de o hetmanato se libertar de Moscou por aliança externa e inaugura a subordinação direta do escritório do hetman a um collegium russo, instalado em 1722. A autonomia cossaca sobrevive, reduzida, até 1764.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1775-sich",
+    "data": "1775",
+    "titulo": "Destruição do Sich de Zaporíjia",
+    "ponto": [
+      34.4,
+      47.6
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 1775, tropas russas comandadas por Tekeli cercam o Sich de Zaporíjia, desarmam os cossacos e destroem as fortificações. A ordem vem de Catarina II, depois do tratado de Küçük Kaynarca, que tirou da Rússia a necessidade de uma fronteira militarizada com os tártaros. Os dirigentes são exilados em mosteiros do norte, e as terras passam a nobres russos e colonos. O fim do Sich fecha a última instituição política cossaca autônoma.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1876-ems-ukaz",
+    "data": "1876-05-30",
+    "titulo": "Decreto de Ems proíbe o ucraniano impresso",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 30 de maio de 1876, o czar Alexandre II assina em Ems um decreto que proíbe imprimir e importar livros em ucraniano e montar peças e conferências nessa língua. O texto manda fechar a filial sudoeste da Sociedade Geográfica Russa em Kiev e afastar professores suspeitos de simpatia pelo movimento ucraniano. O decreto é aliviado em 1881 e revogado em 1905. No intervalo, a edição em ucraniano sai de Lviv e de Chernivtsi, na Áustria-Hungria.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1918-independencia",
+    "data": "1918-01-22",
+    "titulo": "A Rada proclama a independência",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 22 de janeiro de 1918, a Rada Central, reunida em Kiev, aprova o Quarto Universal, que declara a República Popular Ucraniana Estado independente e soberano. A decisão vem no meio da guerra com a Rússia bolchevique, que já tomara Kharkiv e avançava sobre Kiev, e leva o governo a assinar em Brest-Litovsk uma paz separada com as Potências Centrais em troca de ajuda militar. A independência dura pouco: em abril, um golpe apoiado pela Alemanha troca a Rada pelo hetmanato de Skoropadsky.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1932-holodomor",
+    "data": "1932",
+    "titulo": "Holodomor",
+    "ponto": [
+      31,
+      49.5
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 1932, a coletivização forçada e as cotas de entrega de grãos aplicadas com rigor na Ucrânia retiram das aldeias o que a população precisa para comer, e a fome se espalha pelo campo até 1933. Uma lei de agosto de 1932 pune com severidade o desvio de grãos, e Moscou restringe a saída dos camponeses da república e recusa ajuda externa. As estimativas de mortos variam de cerca de 2,6 a 3,9 milhões. Em 2006, o parlamento ucraniano reconhece o episódio como genocídio.",
+    "fontes": [
+      "anne-applebaum-holodomor"
+    ]
+  },
+  {
+    "id": "ukr-1986-chernobyl",
+    "data": "1986-04-26",
+    "titulo": "Acidente de Chernobyl",
+    "ponto": [
+      30.1,
+      51.39
+    ],
+    "paises": [
+      "UKR",
+      "BLR",
+      "RUS"
+    ],
+    "textoMdx": "Em 26 de abril de 1986, um teste de baixa potência no reator 4 da usina de Chernobyl, a 100 quilômetros de Kiev, sai de controle, provoca explosão e incêndio e espalha material radioativo pela Ucrânia, pela Bielorrússia e pela Rússia. Pripyat é evacuada no dia seguinte e cria-se a zona de exclusão de 30 quilômetros. Moscou só admite a escala do acidente depois de um alerta sueco. A evacuação e a limpeza mobilizam centenas de milhares de pessoas e corroem a confiança no sistema soviético.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1991-independencia",
+    "data": "1991-08-24",
+    "titulo": "Declaração de independência",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 24 de agosto de 1991, três dias depois do fim do golpe fracassado em Moscou, o Soviete Supremo da Ucrânia aprova a Ata de Declaração de Independência. O texto é submetido a referendo em 1º de dezembro, quando 92% dos votantes aprovam a independência, e Leonid Kravchuk é eleito presidente no mesmo dia. Em 8 de dezembro, Ucrânia, Rússia e Bielorrússia assinam em Belovezha o acordo que declara extinta a União Soviética. O país herda no território o terceiro maior arsenal nuclear do mundo.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
+  },
+  {
+    "id": "ukr-1994-budapeste",
+    "data": "1994-12-05",
+    "titulo": "Memorando de Budapeste",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR",
+      "RUS",
+      "USA",
+      "GBR"
+    ],
+    "textoMdx": "Em 5 de dezembro de 1994, Ucrânia, Rússia, Estados Unidos e Reino Unido assinam em Budapeste um memorando em que a Ucrânia entrega o terceiro maior arsenal nuclear do mundo em troca de garantias de integridade territorial e independência política. As ogivas vão para a Rússia e são desmontadas até 1996, com financiamento americano para destruir mísseis e bombardeiros. As garantias são políticas, não obrigam defesa militar. A Ucrânia e seus aliados consideram o memorando violado pela Rússia em 2014 e em 2022.",
+    "fontes": [
+      "serhii-plokhy-guerra-russo-ucraniana"
+    ]
+  },
+  {
+    "id": "ukr-2014-crimeia",
+    "data": "2014-03-18",
+    "titulo": "Anexação da Crimeia",
+    "ponto": [
+      34.1,
+      44.95
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 18 de março de 2014, depois de tropas russas sem insígnia ocuparem o parlamento e os aeroportos da Crimeia e de um referendo organizado em duas semanas, a Rússia assina a anexação da península. A Ucrânia e a maior parte da ONU não reconhecem a votação, e a Assembleia Geral aprova resolução que declara o referendo inválido. A tomada da península tira da Ucrânia a base naval de Sebastopol, e é seguida em abril pela guerra no Donbass.",
+    "fontes": [
+      "serhii-plokhy-guerra-russo-ucraniana"
+    ]
+  },
+  {
+    "id": "ukr-2022-invasao",
+    "data": "2022-02-24",
+    "titulo": "Invasão em larga escala",
+    "ponto": [
+      30.52,
+      50.45
+    ],
+    "paises": [
+      "UKR",
+      "RUS"
+    ],
+    "textoMdx": "Em 24 de fevereiro de 2022, a Rússia lança ataques com mísseis e colunas blindadas em várias frentes, inclusive a partir da Bielorrússia em direção a Kiev, e a Ucrânia decreta lei marcial e mobilização geral. A ofensiva sobre a capital é abandonada até abril, e a guerra passa para o leste e o sul, com a contraofensiva ucraniana em Kharkiv em setembro e a retomada de Kherson em novembro. Milhões deixam o país, e Mariupol e Bakhmut são destruídas. Em março de 2023, o TPI emite mandado de prisão contra Vladimir Putin.",
+    "fontes": [
+      "serhii-plokhy-guerra-russo-ucraniana",
+      "tpi-mandado-putin-2023"
+    ]
+  }
+]

@@ -1,0 +1,116 @@
+[
+  {
+    "id": "mng-1228-historia-secreta-dos-mongois",
+    "titulo": "História secreta dos mongóis",
+    "tituloOriginal": "Mongghol-un niuca tobca'an",
+    "autor": "anônimo",
+    "data": "1228",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica anônima sobre Gengis Khan e seu filho Ögödei, escrita em mongol médio e conhecida por uma transcrição em chinês. Fora dela, só fontes não mongóis trazem informação próxima sobre o fundador do império. A data 1228 é a mais usada, e uma cópia só foi achada em Pequim no fim do século XIX.",
+    "fontes": [
+      "britannica-secret-history"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mng-1662-sumario-precioso",
+    "titulo": "Sumário precioso",
+    "tituloOriginal": "Erdeni-yin tobchi",
+    "autor": "Sagang Sechen",
+    "data": "1662",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História dos grandes cãs mongóis escrita por Sagang Sechen, príncipe de Ordos, para promover a unidade dos mongóis num tempo em que a dinastia Qing governava a região. Traduzida ao alemão em 1829, mostra como a elite mongol reescrevia sua origem diante do império vizinho.",
+    "fontes": [
+      "elverskog-precious-summary-2023"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mng-1312-comentario-bodhicaryavatara",
+    "titulo": "Comentário ao Bodhicaryāvatāra",
+    "tituloOriginal": "Bodhicaryāvatāra",
+    "autor": "Chosgi Odsir",
+    "data": "1312",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Comentário de Chosgi Odsir a um longo poema budista, impresso em 1312 com uma bênção em quadras aliteradas. O monge trabalha no tempo da dinastia Yuan, quando o mongol escrito passava a registrar sutras junto das crônicas dos cãs. A data de impressão é das mais firmes desse século.",
+    "fontes": [
+      "britannica-literatura-mongol"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mng-1716-geser",
+    "titulo": "Geser Khan",
+    "tituloOriginal": "Geser",
+    "autor": "anônimo",
+    "data": "1716",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Versão mongol da epopeia de Geser Khan impressa em 1716. A Britannica aponta essa edição como a primeira forma do poema saída em mongol impresso. O herói enfrenta monstros e outros inimigos numa história que os bardos recitavam de cor. O volume fixa no papel uma epopeia que circulava de boca em boca.",
+    "fontes": [
+      "britannica-literatura-mongol"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mng-1774-grinalda-de-cristal",
+    "titulo": "Grinalda de cristal",
+    "tituloOriginal": "Bolor erike",
+    "autor": "Rashipungsug",
+    "data": "1774",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História mongol concluída em 1774 por Rashipungsug, quando a dinastia Qing já administrava a Mongólia. O título Bolor erike se traduz por Grinalda de cristal. O livro encadeia reinados e feitos dos mongóis escritos numa corte local dentro do império.",
+    "fontes": [
+      "britannica-literatura-mongol"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mng-1934-tres-colinas-fatidicas",
+    "titulo": "Três colinas fatídicas",
+    "tituloOriginal": "Uchirtai gurvan tolgoi",
+    "autor": "Dashdorjiin Natsagdorj",
+    "data": "1934",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em verso de 1934 sobre a revolução de 1921. Um casal de jovens é separado pelos senhores da ordem antiga. Dashdorjiin Natsagdorj, que fora secretário de Sükhbaatar, escreve no metro da poesia oral e no tom do realismo socialista. O desfecho trágico foi reescrito depois da morte do autor.",
+    "fontes": [
+      "christopher-atwood-mongolia"
+    ],
+    "eventos": [
+      "mng-1921-revolucao"
+    ]
+  },
+  {
+    "id": "mng-1994-ceu-azul",
+    "titulo": "O céu azul",
+    "tituloOriginal": "Der blaue Himmel",
+    "autor": "Galsan Tschinag",
+    "data": "1994",
+    "paises": [
+      "MNG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em alemão em 1994. Galsan Tschinag, escritor mongol de família tuva, conta a infância na estepe do Altai. O livro aparece quando a Mongólia já tinha deixado o governo de partido único e um autor do país publicava fora das editoras de Ulan Bator.",
+    "fontes": [
+      "sanders-dicionario-mongolia"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,271 @@
+[
+  {
+    "id": "col-1817-vida-madre-castillo",
+    "titulo": "A vida da Madre Castillo",
+    "tituloOriginal": "Su vida",
+    "autor": "Francisca Josefa del Castillo",
+    "data": "1817",
+    "paises": [
+      "COL"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia da clarissa de Tunja, mandada imprimir na Filadélfia em 1817 pelo sobrinho Antonio María del Castillo, a partir dos manuscritos do convento de Santa Clara. Conta a reclusão, as visões e as disputas do claustro no Novo Reino de Granada, nas décadas anteriores à independência.",
+    "fontes": [
+      "banrep-madre-castillo",
+      "gomez-restrepo-literatura-colombiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1828-as-convulsoes",
+    "titulo": "As convulsões",
+    "tituloOriginal": "Las convulsiones",
+    "autor": "Luis Vargas Tejada",
+    "data": "1828",
+    "paises": [
+      "COL"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia em um ato estreada em Bogotá em 1828. Vargas Tejada, secretário do Senado, zomba da educação e dos costumes da elite santaferenha no fim da Grã-Colômbia. No mesmo ano entrou na conspiração de setembro contra Bolívar e, em 1829, desapareceu ao tentar fugir pelos Llanos.",
+    "fontes": [
+      "banrep-vargas-tejada"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1867-maria",
+    "titulo": "Maria",
+    "tituloOriginal": "María",
+    "autor": "Jorge Isaacs",
+    "data": "1867",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1867 sobre o amor de Efraín e María no vale do Cauca. Isaacs, filho de um judeu inglês arruinado quando a guerra de 1860-1863 destruiu as fazendas da família, escreve em Bogotá a vida da fazenda: a prima doente, os escravos e o rio.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-jorge-isaacs"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1877-cantos-populares-da-minha-terra",
+    "titulo": "Cantos populares da minha terra",
+    "tituloOriginal": "Cantos populares de mi tierra",
+    "autor": "Candelario Obeso",
+    "data": "1877",
+    "paises": [
+      "COL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de 1877 no falar dos bogas do rio Magdalena, publicados em Bogotá. Candelario Obeso, negro e de Mompox, põe na voz do remeiro o trabalho, a paga e a distância de casa. A Canção do boga ausente é o centro do livro, que a crítica da época quase não registrou.",
+    "fontes": [
+      "banrep-candelario-obeso"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1896-frutos-da-minha-terra",
+    "titulo": "Frutos da minha terra",
+    "tituloOriginal": "Frutos de mi tierra",
+    "autor": "Tomás Carrasquilla",
+    "data": "1896",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1896 sobre um povoado de Antioquia. Carrasquilla, que interrompeu os estudos de direito por causa da guerra civil, descreve o dinheiro, o casamento e o falatório da vila, no castelhano que se falava na região.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-tomas-carrasquilla"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1924-a-voragem",
+    "titulo": "A voragem",
+    "tituloOriginal": "La vorágine",
+    "autor": "José Eustasio Rivera",
+    "data": "1924",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1924. Arturo Cova foge de Bogotá para os Llanos e desce à selva amazônica, onde os seringueiros são explorados. Rivera escreveu o livro depois de percorrer, em 1922, a fronteira com a Venezuela numa comissão de limites, e de adoecer na mata.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-jose-eustasio-rivera"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1928-a-marquesa-de-yolombo",
+    "titulo": "A marquesa de Yolombó",
+    "tituloOriginal": "La marquesa de Yolombó",
+    "autor": "Tomás Carrasquilla",
+    "data": "1928",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1928 sobre a marquesa de Yolombó, numa vila mineradora de Antioquia, no fim do período colonial, entre o ouro, os escravos e a vida do povoado. Carrasquilla reconstitui esse mundo com as histórias da região, décadas depois de Frutos de mi tierra.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-tomas-carrasquilla"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1955-a-folharada",
+    "titulo": "A folharada",
+    "tituloOriginal": "La hojarasca",
+    "autor": "Gabriel García Márquez",
+    "data": "1955",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1955. Em Macondo, a vila espera o enterro de um médico odiado, depois que a companhia bananeira foi embora e deixou o povoado coberto de folharada. É o primeiro romance de García Márquez e o primeiro em que aparece Macondo.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1961-ninguem-escreve-ao-coronel",
+    "titulo": "Ninguém escreve ao coronel",
+    "tituloOriginal": "El coronel no tiene quien le escriba",
+    "autor": "Gabriel García Márquez",
+    "data": "1961",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de 1961. Um coronel aposentado vai ao correio toda sexta-feira esperar a pensão que não chega, num povoado sob toque de recolher depois da guerra civil. O filho foi morto por distribuir panfletos. Na casa, o que ainda tem preço é um galo de briga.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1962-a-ma-hora",
+    "titulo": "A má hora",
+    "tituloOriginal": "La mala hora",
+    "autor": "Gabriel García Márquez",
+    "data": "1962",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1962. Numa vila colombiana, pasquins anônimos aparecem nas portas e reabrem denúncias da violência entre os partidos, enquanto o prefeito e o padre disputam o controle do lugar. García Márquez publicou o livro nos anos da Frente Nacional.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1967-cem-anos-de-solidao",
+    "titulo": "Cem anos de solidão",
+    "tituloOriginal": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "data": "1967",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1967. Sete gerações dos Buendía fundam Macondo, atravessam guerras civis e veem o exército matar os trabalhadores da companhia bananeira e apagar o massacre da memória do povo. García Márquez escreveu o livro na Cidade do México.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": [
+      "col-1928-massacre-das-bananeiras"
+    ]
+  },
+  {
+    "id": "col-1981-cronica-de-uma-morte-anunciada",
+    "titulo": "Crônica de uma morte anunciada",
+    "tituloOriginal": "Crónica de una muerte anunciada",
+    "autor": "Gabriel García Márquez",
+    "data": "1981",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de 1981. Num povoado do Caribe colombiano, Santiago Nasar vai ser morto por um crime que a vila inteira conhece de antemão e ninguém impede. O narrador volta décadas depois e junta os depoimentos de quem viu e de quem ficou calado.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1985-o-amor-nos-tempos-do-colera",
+    "titulo": "O amor nos tempos do cólera",
+    "tituloOriginal": "El amor en los tiempos del cólera",
+    "autor": "Gabriel García Márquez",
+    "data": "1985",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1985 passado em Cartagena. Florentino Ariza espera mais de cinquenta anos por Fermina Daza, entre epidemias de cólera, os vapores do rio Magdalena e as casas do porto. A história cobre o fim do século XIX e o começo do XX.",
+    "fontes": [
+      "williams-romance-colombiano",
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-1996-noticia-de-um-sequestro",
+    "titulo": "Notícia de um sequestro",
+    "tituloOriginal": "Noticia de un secuestro",
+    "autor": "Gabriel García Márquez",
+    "data": "1996",
+    "paises": [
+      "COL"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica de 1996. García Márquez reconstitui os sequestros de 1990 feitos pelos Extraditáveis, grupo ligado a Pablo Escobar, para pressionar o governo a não entregar os chefes do tráfico aos Estados Unidos. O relato segue os cativeiros em Medellín e em Bogotá.",
+    "fontes": [
+      "britannica-garcia-marquez"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-2017-a-cadela",
+    "titulo": "A cadela",
+    "tituloOriginal": "La perra",
+    "autor": "Pilar Quintana",
+    "data": "2017",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2017. Numa vila da costa pacífica colombiana, uma mulher sem filhos fica com uma cadela. Pilar Quintana, nascida em Cali, escreve o cotidiano pobre desse litoral. O livro saiu no ano seguinte ao acordo de paz assinado em Bogotá.",
+    "fontes": [
+      "quintana-edicoes"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "col-2021-os-abismos",
+    "titulo": "Os abismos",
+    "tituloOriginal": "Los abismos",
+    "autor": "Pilar Quintana",
+    "data": "2021",
+    "paises": [
+      "COL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2021, Prêmio Alfaguara de Novela. Uma criança em Cali observa o casamento dos pais, o medo na casa e a doença da mãe. Pilar Quintana, também de Cali, já tinha publicado em 2017 o romance passado na costa pacífica.",
+    "fontes": [
+      "quintana-edicoes"
+    ],
+    "eventos": []
+  }
+]

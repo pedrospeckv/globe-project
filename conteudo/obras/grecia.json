@@ -1,0 +1,194 @@
+[
+  {
+    "id": "grc-1946-zorba",
+    "titulo": "Zorba, o grego",
+    "tituloOriginal": "Βίος και Πολιτεία του Αλέξη Ζορμπά",
+    "autor": "Nikos Kazantzakis",
+    "data": "1946",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrado por um intelectual que vai a Creta reabrir uma mina de lignito, o romance opõe a ele Zorba, operário livre e exuberante. Saiu em Atenas em 1946, logo depois da ocupação e da resistência, quando a Grécia entrava na guerra civil.",
+    "fontes": [
+      "britannica-zorba"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1886-cancoes-da-minha-patria",
+    "titulo": "Canções da minha pátria",
+    "tituloOriginal": "Τραγούδια της πατρίδος μου",
+    "autor": "Kostis Palamas",
+    "data": "1886",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeira coletânea de Kostis Palamas, publicada em 1886. Nascido em Patras, ele estava no centro do movimento demótico dos anos 1880, que buscava uma literatura na língua e na vida do povo, fora do grego purista. O livro sai no reino de Jorge I, quando ele funda a escola nova de Atenas.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-palamas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1907-doze-cantos-do-cigano",
+    "titulo": "Os doze cantos do cigano",
+    "tituloOriginal": "Ο Δωδεκάλογος του Γύφτου",
+    "autor": "Kostis Palamas",
+    "data": "1907",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Kostis Palamas publicado em 1907. Ele refunde história, mitologia e filosofia gregas e exprime sofrimentos e anseios nacionais numa língua próxima da fala do povo. O livro sai no reino de Jorge I, cinco anos antes da tomada de Salônica.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-palamas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1910-flauta-do-rei",
+    "titulo": "A flauta do rei",
+    "tituloOriginal": "Η φλογέρα του βασιλιά",
+    "autor": "Kostis Palamas",
+    "data": "1910",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Kostis Palamas publicado em 1910, três anos depois de Os doze cantos do cigano. De novo ele funde história e mito gregos na língua demótica e trata dos anseios nacionais. O livro sai dois anos antes da tomada de Salônica, ainda no reino de Jorge I.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-palamas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1935-mitistorema",
+    "titulo": "Mitistorema",
+    "tituloOriginal": "Μυθιστόρημα",
+    "autor": "Giorgos Seferis",
+    "data": "1935",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Sequência de 24 poemas curtos de Giorgos Seferis, publicada em 1935. Transpõe os mitos da Odisseia para o idioma do presente. Seferis, nascido em Esmirna em 1900 e diplomata desde 1926, escreve na geração de 1930, depois da perda da Ásia Menor e antes da ditadura de Metaxas.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "nobel-seferis",
+      "britannica-seferis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1938-odisseia",
+    "titulo": "Odisseia",
+    "tituloOriginal": "Οδύσσεια",
+    "autor": "Nikos Kazantzakis",
+    "data": "1938",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia de Nikos Kazantzakis publicada em 1938, com 33.333 versos, sequência do poema homérico. Nascido em Heraclião, em Creta ainda otomana, ele tinha-se fixado em Egina antes da guerra. O poema sai na ditadura de Metaxas, dois anos depois do início dela e três antes da ocupação de Atenas.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-kazantzakis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1940-orientacoes",
+    "titulo": "Orientações",
+    "tituloOriginal": "Προσανατολισμοί",
+    "autor": "Odysseas Elytis",
+    "data": "1940",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Odysseas Elytis publicada em 1940, com o que ele tinha escrito até então. Nascido em Heraclião em 1911, publicava na Nea Grammata, revista da geração de 1930, e lia o surrealismo francês, em especial Paul Éluard. O livro sai no último ano antes da ocupação de Atenas.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-elytis",
+      "nobel-elytis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1947-tordo",
+    "titulo": "Tordo",
+    "tituloOriginal": "Κίχλη",
+    "autor": "Giorgos Seferis",
+    "data": "1947",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Giorgos Seferis publicado em 1947. Continua os temas de Mitistorema, de 1935: o passado grego no presente e a Odisseia como fonte de imagens. Sai três anos depois do regresso dele a Atenas libertada, em 1944, com o país já na guerra civil, que dura até 1949.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "nobel-seferis",
+      "britannica-seferis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1955-diario-de-bordo-iii",
+    "titulo": "Diário de bordo III",
+    "tituloOriginal": "Ημερολόγιο καταστρώματος III",
+    "autor": "Giorgos Seferis",
+    "data": "1955",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Terceiro diário de bordo de Giorgos Seferis, publicado em 1955. Retoma os temas de Mitistorema: o passado grego no presente e a Odisseia como reserva de imagens. Nesse ano ele era ministro no Líbano, na Síria, na Jordânia e no Iraque, entre o fim da guerrilha civil e o golpe dos coronéis.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "nobel-seferis",
+      "britannica-seferis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1959-digno-e",
+    "titulo": "Digno é",
+    "tituloOriginal": "Το Άξιον Εστί",
+    "autor": "Odysseas Elytis",
+    "data": "1959",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Odysseas Elytis publicado em 1959, depois de quase quinze anos sem livro novo. O eu lírico percorre o que ele é e o que é o país. Mikis Theodorakis musicou o texto, que passou a circular muito depois disso, entre a guerra civil e a ditadura dos coronéis.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-elytis",
+      "nobel-elytis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grc-1991-elegias-de-oxopetra",
+    "titulo": "As elegias de Oxópetra",
+    "tituloOriginal": "Τα ελεγεία της Οξώπετρας",
+    "autor": "Odysseas Elytis",
+    "data": "1991",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de elegias de Odysseas Elytis publicada em 1991, doze anos depois do Nobel de literatura. Nascido em Heraclião em 1911, ele publicara To Axion Esti em 1959, depois musicado por Mikis Theodorakis. As elegias saem na Terceira República, com os coronéis fora do poder desde 1974.",
+    "fontes": [
+      "beaton-literatura-grega-moderna",
+      "britannica-elytis",
+      "nobel-elytis"
+    ],
+    "eventos": []
+  }
+]

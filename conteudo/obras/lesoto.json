@@ -1,0 +1,71 @@
+[
+  {
+    "id": "lso-1907-moeti-oa-bochabela",
+    "titulo": "O peregrino do Oriente",
+    "tituloOriginal": "Moeti oa Bochabela",
+    "autor": "Thomas Mofolo",
+    "data": "1907",
+    "paises": [
+      "LSO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Adaptação em sesotho do Peregrino de Bunyan, publicada primeiro em folhetim no jornal Leselinyana e depois em livro, em 1907. Quando o Lesoto era protetorado britânico, Mofolo levou a alegoria cristã para a língua do país.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto",
+      "britannica-mofolo"
+    ],
+    "eventos": [
+      "lso-1868-protetorado"
+    ]
+  },
+  {
+    "id": "lso-1925-chaka",
+    "titulo": "Chaka",
+    "tituloOriginal": "Chaka",
+    "autor": "Thomas Mofolo",
+    "data": "1925",
+    "paises": [
+      "LSO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em sesotho sobre Chaka, fundador do império zulu no início do século XIX, escrito por Mofolo e publicado em 1925; a tradução inglesa só saiu em 1931. O governante aparece consumido pelo poder, numa época em que o Lesoto já era protetorado britânico.",
+    "fontes": [
+      "britannica-mofolo",
+      "rosenberg-weisfelder-lesoto"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lso-1910-pitseng",
+    "titulo": "Pitseng",
+    "tituloOriginal": "Pitseng",
+    "autor": "Thomas Mofolo",
+    "data": "1910",
+    "paises": [
+      "LSO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Thomas Mofolo, publicado em 1910, em sesotho. Como O peregrino do Oriente, é uma fábula cristã: o herói jovem conclui que os brancos traíram a religião que ensinam. Mofolo trabalhava então no depósito de livros da missão de Morija, no protetorado.",
+    "fontes": [
+      "britannica-mofolo",
+      "kunene-mofolo-prosa-sesotho"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lso-1996-cantando-para-afastar-a-fome",
+    "titulo": "Cantando para afastar a fome",
+    "tituloOriginal": "Singing Away the Hunger",
+    "autor": "Mpho 'M'atsepo Nthunya",
+    "data": "1996",
+    "paises": [
+      "LSO"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Mpho 'M'atsepo Nthunya, nascida no Lesoto em 1930, preparadas com K. Limakatso Kendall. A primeira edição, de 1996, saiu pela University of Natal Press. Ela conta a volta ao país em 1949, para sair do apartheid, e trinta anos como empregada doméstica.",
+    "fontes": [
+      "indiana-cantando-fome"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "id": "nor-1841-contos-populares-noruegueses",
+    "titulo": "Contos populares noruegueses",
+    "tituloOriginal": "Norske Folkeeventyr",
+    "autor": "Peter Christen Asbjørnsen e Jørgen Moe",
+    "data": "1841",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "oral",
+    "textoMdx": "Coletânea de contos colhidos da tradição oral do campesinato norueguês. O primeiro fascículo saiu em 1841, anônimo, e a edição foi completada até 1844, fixando em letra impressa narrativas que circulavam nas fazendas e aldeias.",
+    "fontes": [
+      "britannica-norske-folkeeventyr"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1920-kristin-lavransdatter",
+    "titulo": "Kristin Lavransdatter",
+    "tituloOriginal": "Kristin Lavransdatter",
+    "autor": "Sigrid Undset",
+    "data": "1920",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Trilogia sobre Kristin, filha de um proprietário rural da Noruega medieval. Publicada em três volumes entre 1920 e 1922 (Kransen, Husfrue e Korset), a obra rendeu a Sigrid Undset o Nobel de 1928.",
+    "fontes": [
+      "britannica-undset"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1250-espelho-do-rei",
+    "titulo": "O espelho do rei",
+    "tituloOriginal": "Konungs skuggsjá",
+    "autor": "anônimo",
+    "data": "1250",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Diálogo anônimo em nórdico antigo, composto por volta de 1250, em que um pai instrui o filho sobre comércio, navegação e o poder do rei. O Store norske leksikon trata o Espelho do rei como a principal obra literária conservada da Noruega medieval. O texto põe o rei acima do clero e descreve a hird, a guarda real.",
+    "fontes": [
+      "snl-kongespeilet",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1567-sobre-o-reino-da-noruega",
+    "titulo": "Sobre o reino da Noruega",
+    "tituloOriginal": "Om Norgis rige",
+    "autor": "Absalon Pederssøn Beyer",
+    "data": "1567",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Tratado de Absalon Pederssøn Beyer, escrito em 1567, quando a Noruega estava unida à Dinamarca e quase não se escrevia literatura no próprio país. A Britannica descreve Om Norgis rige como uma apologia do reino norueguês nesse século em que a língua escrita era o dinamarquês.",
+    "fontes": [
+      "britannica-literatura-norueguesa",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1739-trombeta-de-nordland",
+    "titulo": "A trombeta de Nordland",
+    "tituloOriginal": "Nordlands trompet",
+    "autor": "Petter Dass",
+    "data": "1739",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Petter Dass sobre a costa do norte da Noruega, a pesca e a vida de um pastor entre pescadores e camponeses. A escrita vai de 1678 a 1700, e a primeira impressão é de 1739. A Britannica registra a circulação manuscrita dos poemas e aponta este como o texto pelo qual ele ficou conhecido.",
+    "fontes": [
+      "britannica-petter-dass",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1830-criacao-homem-messias",
+    "titulo": "A criação, o homem e o messias",
+    "tituloOriginal": "Skabelsen, Mennesket og Messias",
+    "autor": "Henrik Wergeland",
+    "data": "1830",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema longo de Henrik Wergeland, publicado em 1830, que vai da criação do mundo à narrativa de Cristo. Wergeland liderava quem pedia o corte com a cultura dinamarquesa depois de 1814. Johan Sebastian Welhaven atacou o livro, e a briga entre os dois marcou o debate sobre a cultura norueguesa.",
+    "fontes": [
+      "snl-wergeland",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1879-casa-de-bonecas",
+    "titulo": "Casa de bonecas",
+    "tituloOriginal": "Et dukkehjem",
+    "autor": "Henrik Ibsen",
+    "data": "1879",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em três atos de Henrik Ibsen. Nora Helmer deixa o marido e os três filhos. O Store norske leksikon indica como tema a posição difícil da mulher no casamento burguês. O livro saiu pela Gyldendal, em Copenhague, em dezembro de 1879, com a Noruega ainda unida à Suécia.",
+    "fontes": [
+      "snl-et-dukkehjem",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1917-frutos-da-terra",
+    "titulo": "Os frutos da terra",
+    "tituloOriginal": "Markens Grøde",
+    "autor": "Knut Hamsun",
+    "data": "1917",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Knut Hamsun publicado em 1917. Isak Sellanrå abre uma fazenda em terra nova, e a narrativa acompanha a família entre o campo e a cidade. O Nobel de literatura de 1920 foi concedido com base neste livro, já na Noruega separada da Suécia desde 1905.",
+    "fontes": [
+      "snl-hamsun",
+      "beyer-historia-literatura-norueguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nor-1957-os-passaros",
+    "titulo": "Os pássaros",
+    "tituloOriginal": "Fuglane",
+    "autor": "Tarjei Vesaas",
+    "data": "1957",
+    "paises": [
+      "NOR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tarjei Vesaas em nynorsk, publicado em 1957. Mattis vive numa aldeia norueguesa e lê a paisagem por sinais que os vizinhos não seguem. A Britannica apresenta Fuglane como o romance central do autor e como um apelo à tolerância com quem fica de fora.",
+    "fontes": [
+      "britannica-vesaas",
+      "snl-vesaas"
+    ],
+    "eventos": []
+  }
+]

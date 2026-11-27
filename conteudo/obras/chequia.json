@@ -1,0 +1,114 @@
+[
+  {
+    "id": "cze-1125-cronica-da-boemia",
+    "titulo": "Crônica da Boêmia",
+    "tituloOriginal": "Chronica Boemorum",
+    "autor": "Cosmas de Praga",
+    "data": "1125",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Deão da catedral de Praga, Cosmas escreveu em latim a primeira crônica contínua das terras tchecas, dos mitos de origem até 1125. Nela, os príncipes da dinastia Přemyslid disputam o poder com a Igreja e com os vizinhos germânicos do Sacro Império.",
+    "fontes": [
+      "derek-sayer-boemia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1836-maio",
+    "titulo": "Maio",
+    "tituloOriginal": "Máj",
+    "autor": "Karel Hynek Mácha",
+    "data": "1836",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Mácha publicou o poema às próprias custas em 1836, ano de sua morte, sob a monarquia dos Habsburgo. Narra um amor interrompido por um crime às margens de um lago. Com ele, o tcheco ganha um tom lírico que o romantismo nacional passou a usar como modelo.",
+    "fontes": [
+      "britannica-karel-hynek-macha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1855-a-avo",
+    "titulo": "A avó",
+    "tituloOriginal": "Babička",
+    "autor": "Božena Němcová",
+    "data": "1855",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicada em quatro volumes em 1855, a Babička mostra a vida no campo tcheco sob a administração austríaca pelos olhos de uma avó. A idealização do campo virou leitura escolar e parte da identidade nacional.",
+    "fontes": [
+      "britannica-bozena-nemcova"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1920-rur",
+    "titulo": "R.U.R. (Os robôs universais de Rossum)",
+    "tituloOriginal": "R.U.R. (Rossumovi univerzální roboti)",
+    "autor": "Karel Čapek",
+    "data": "1920",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em três atos publicada em Praga em 1920 e encenada em 1921. Fábricas produzem seres artificiais para o trabalho até que eles se revoltam. Ao introduzir a palavra 'robô', derivada do tcheco para trabalho forçado, a peça põe no palco a ansiedade com o trabalho mecanizado no entreguerras.",
+    "fontes": [
+      "britannica-rur"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1921-as-aventuras-do-bom-soldado-svejk",
+    "titulo": "As aventuras do bom soldado Švejk",
+    "tituloOriginal": "Osudy dobrého vojáka Švejka",
+    "autor": "Jaroslav Hašek",
+    "data": "1921",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em volumes entre 1921 e 1923, o romance acompanha um soldado que finge simplicidade para sobreviver ao exército austro-húngaro na Primeira Guerra. A burocracia imperial e a desconfiança com a autoridade marcam o livro, escrito no país recém-criado.",
+    "fontes": [
+      "britannica-jaroslav-hasek"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1965-trens-estreitamente-vigiados",
+    "titulo": "Trens estreitamente vigiados",
+    "tituloOriginal": "Ostře sledované vlaky",
+    "autor": "Bohumil Hrabal",
+    "data": "1965",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela publicada em 1965 e adaptada ao cinema por Jiří Menzel, que escreveu o roteiro com Hrabal. Acompanha um aprendiz de ferrovia numa Checoslováquia ainda ocupada pelos nazistas, no inverno de 1945. Trata a guerra pelo cotidiano, sem o heroísmo do discurso oficial.",
+    "fontes": [
+      "britannica-bohumil-hrabal"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cze-1967-a-brincadeira",
+    "titulo": "A brincadeira",
+    "tituloOriginal": "Žert",
+    "autor": "Milan Kundera",
+    "data": "1967",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Kundera, publicado em 1967, narra a vida de um estudante expulso do partido por causa de uma piada enviada a uma colega. A história percorre os anos de stalinismo e retrata a vida privada dos tchecos sob o regime. Foi proibido depois da invasão soviética de agosto de 1968.",
+    "fontes": [
+      "britannica-milan-kundera-the-joke"
+    ],
+    "eventos": []
+  }
+]

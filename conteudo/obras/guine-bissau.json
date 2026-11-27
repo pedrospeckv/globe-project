@@ -1,0 +1,47 @@
+[
+  {
+    "id": "gnb-1994-eterna-paixao",
+    "titulo": "Eterna paixão",
+    "autor": "Abdulai Sila",
+    "data": "1994",
+    "paises": [
+      "GNB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abdulai Sila publicado em Bissau em 1994, pela Ku Si Mon. Vinte anos depois da independência, a prosa de ficção em português passa a sair de uma editora do próprio país, ao lado da memória da guerra de libertação.",
+    "fontes": [
+      "augel-nova-literatura-guine-bissau"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnb-1995-ultima-tragedia",
+    "titulo": "A última tragédia",
+    "autor": "Abdulai Sila",
+    "data": "1995",
+    "paises": [
+      "GNB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abdulai Sila publicado em 1995. A história se passa na Guiné colonial e acompanha um jovem no projeto português de assimilação, entre a escola e a missão. O livro sai com o país já independente e relê essa dominação.",
+    "fontes": [
+      "augel-nova-literatura-guine-bissau"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gnb-1996-entre-o-ser-e-o-amar",
+    "titulo": "Entre o ser e o amar",
+    "autor": "Odete Costa Semedo",
+    "data": "1996",
+    "paises": [
+      "GNB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Odete Costa Semedo publicados em Bissau em 1996 pelo Instituto Nacional de Estudos e Pesquisa, na coleção Kebur, em português. É edição do país independente, nos anos em que Abdulai Sila publicava romances em Bissau.",
+    "fontes": [
+      "augel-nova-literatura-guine-bissau"
+    ],
+    "eventos": []
+  }
+]

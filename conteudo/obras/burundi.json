@@ -1,0 +1,151 @@
+[
+  {
+    "id": "bdi-2012-baho",
+    "titulo": "Baho!",
+    "autor": "Roland Rugero",
+    "data": "2012",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance do burundiano Roland Rugero, publicado em francês em 2012, sobre um rapaz mudo cuja tentativa de pedir ajuda é tomada por agressão, e a aldeia o persegue. Escrito no Burundi do pós-guerra civil, saiu em inglês em 2016.",
+    "fontes": [
+      "jrb-baho"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-1961-sabedoria-kirundi",
+    "titulo": "Sabedoria kirundi",
+    "tituloOriginal": "Sagesse kirundi",
+    "autor": "tradição oral, registrada por F. M. Rodegem",
+    "data": "1961",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "oral",
+    "textoMdx": "Provérbios, ditos e expressões em kirundi recolhidos por F. M. Rodegem e publicados em 1961 em Tervuren, pelo Museu Real do Congo Belga. O volume sai no fim da tutela belga sobre Ruanda-Urundi e registra um repertório oral burundês ainda sob administração colonial.",
+    "fontes": [
+      "bnf-sabedoria-kirundi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-1968-nos-passos-de-meu-pai",
+    "titulo": "Nos passos de meu pai",
+    "tituloOriginal": "Sur les traces de mon père",
+    "autor": "Michel Kayoya",
+    "data": "1968",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Livro de Michel Kayoya publicado em 1968 em Bujumbura, pelas Éditions des Presses Lavigerie, sobre a juventude do Burundi à descoberta dos valores. A BnF registra o autor com as datas 1934-1972 e classifica o volume na literatura africana de língua francesa.",
+    "fontes": [
+      "bnf-nos-passos-de-meu-pai"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-1973-antologia-rundi",
+    "titulo": "Antologia rundi",
+    "tituloOriginal": "Anthologie rundi",
+    "autor": "tradição oral, registrada por F. M. Rodegem",
+    "data": "1973",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "oral",
+    "textoMdx": "Textos orais rundi, em kirundi com tradução francesa ao lado, reunidos por F. M. Rodegem e publicados em Paris em 1973, na coleção Classiques africains, pela Armand Colin. A BnF classifica o volume como literatura rundi e tradição oral do Burundi.",
+    "fontes": [
+      "bnf-antologia-rundi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-2001-princesa-dos-rugo",
+    "titulo": "Princesa dos rugo",
+    "tituloOriginal": "Princesse des rugo, mon histoire",
+    "autor": "Esther Kamatari",
+    "data": "2001",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Esther Kamatari publicadas em Paris pela Bayard em 2001, com a colaboração de Marie Renault. A BnF classifica a autora como burundesa e o livro como biografia. O título a nomeia princesa dos rugo, o recinto familiar no Burundi.",
+    "fontes": [
+      "bnf-princesa-dos-rugo"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-2001-totem-dos-baranda",
+    "titulo": "O totem dos Baranda",
+    "tituloOriginal": "Le totem des Baranda",
+    "autor": "Melchior Mbonimpa",
+    "data": "2001",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Melchior Mbonimpa publicado em 2001 em Sudbury, no Canadá, pela Prise de parole. O autor é burundiano radicado no Canadá, e a editora associa este romance ao prêmio Jacqueline-Déry-Mochon.",
+    "fontes": [
+      "ol-totem-dos-baranda",
+      "prise-parole-mbonimpa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-2003-ultimo-rei-fazedor-de-chuva",
+    "titulo": "O último rei fazedor de chuva",
+    "tituloOriginal": "Le dernier roi faiseur de pluie",
+    "autor": "Melchior Mbonimpa",
+    "data": "2003",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Melchior Mbonimpa publicado em 2003 em Sudbury pela Prise de parole, com o subtítulo memórias de Dagano. O autor, burundiano radicado no Canadá, lança o livro durante a guerra civil aberta no Burundi em 1993.",
+    "fontes": [
+      "ol-ultimo-rei-fazedor-de-chuva",
+      "prise-parole-mbonimpa"
+    ],
+    "eventos": [
+      "bdi-1993-assassinato-ndadaye"
+    ]
+  },
+  {
+    "id": "bdi-2013-homem-da-minha-colina",
+    "titulo": "O homem da minha colina",
+    "tituloOriginal": "L'homme de ma colline",
+    "autor": "Joseph Cimpaye",
+    "data": "2013",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Joseph Cimpaye (1932-1972) publicado em 2013 em Bruxelas, pelas Archives et Musée de la Littérature, em edição estabelecida e comentada, com prefácio de Marc Quaghebeur. É a primeira edição impressa localizada do texto, saída décadas depois da morte do autor.",
+    "fontes": [
+      "bnf-homem-da-minha-colina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bdi-2016-pequeno-pais",
+    "titulo": "Pequeno país",
+    "tituloOriginal": "Petit pays",
+    "autor": "Gaël Faye",
+    "data": "2016",
+    "paises": [
+      "BDI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gaël Faye publicado em Paris pela Grasset em 2016. A nota da editora situa a história em 1992, no Burundi, com um menino de pai francês e mãe ruandesa, e acompanha a separação da família e o começo da guerra civil.",
+    "fontes": [
+      "bnf-pequeno-pais"
+    ],
+    "eventos": [
+      "bdi-1993-assassinato-ndadaye"
+    ]
+  }
+]

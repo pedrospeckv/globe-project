@@ -1,0 +1,174 @@
+[
+  {
+    "id": "png-1884-protetorado-alemao",
+    "data": "1884",
+    "titulo": "Alemanha proclama protetorado no nordeste da Nova Guiné",
+    "ponto": [
+      147.85,
+      -6.6
+    ],
+    "paises": [
+      "PNG",
+      "DEU"
+    ],
+    "textoMdx": "A Alemanha proclama protetorado sobre o nordeste da ilha, que passa a se chamar Kaiser-Wilhelmsland. A Companhia da Nova Guiné, que administra o território, instala a primeira sede em Finschhafen, explora plantações e recruta trabalhadores das ilhas vizinhas. Waiko localiza nesse ato o começo da partilha colonial da ilha entre a Alemanha e a Grã-Bretanha.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1888-protetorado-britanico",
+    "data": "1888-09-04",
+    "titulo": "Reino Unido anexa o sudeste da ilha como colônia",
+    "ponto": [
+      147.18,
+      -9.44
+    ],
+    "paises": [
+      "PNG",
+      "GBR"
+    ],
+    "textoMdx": "O Reino Unido, que declarara um protetorado em 1884, proclama o sudeste da ilha colônia da Coroa, território que os colonos australianos pressionavam havia anos. A área passa a ser chamada Nova Guiné Britânica, com Port Moresby como sede administrativa. A partilha deixa a ilha dividida em duas áreas coloniais, uma alemã no norte e uma britânica no sul.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1906-papua-australia",
+    "data": "1906",
+    "titulo": "Austrália recebe o território da Papua",
+    "ponto": [
+      147.18,
+      -9.44
+    ],
+    "paises": [
+      "PNG",
+      "AUS",
+      "GBR"
+    ],
+    "textoMdx": "A Grã-Bretanha transfere a administração do território britânico à Commonwealth australiana, que passa a chamá-lo Papua. A transferência coloca o sudeste da ilha sob um governo distante, com pouco contato com as aldeias do interior. Essa divisão administrativa só é superada com a unificação de 1949, depois de mais de quatro décadas.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1914-rabaul-australia",
+    "data": "1914-09-11",
+    "titulo": "Forças australianas tomam a estação de Bita Paka",
+    "ponto": [
+      152.18,
+      -4.2
+    ],
+    "paises": [
+      "PNG",
+      "AUS"
+    ],
+    "textoMdx": "Durante a Primeira Guerra Mundial, tropas australianas desembarcam perto de Rabaul e tomam a estação de rádio alemã de Bita Paka, em setembro de 1914. A ocupação encerra a colônia alemã e dá à Austrália o controle do nordeste da ilha, até então governado pelo governo imperial alemão. Waiko registra o fim do domínio alemão como ponto de virada.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1920-mandato",
+    "data": "1920",
+    "titulo": "Liga das Nações dá à Austrália o mandato do nordeste",
+    "ponto": [
+      152.18,
+      -4.2
+    ],
+    "paises": [
+      "PNG",
+      "AUS"
+    ],
+    "textoMdx": "A Liga das Nações confere à Austrália o mandato sobre a antiga colônia alemã do nordeste, que passa a ser administrada à parte do território da Papua. Rabaul torna-se a capital do mandato. A ilha fica dividida em duas administrações coloniais até a unificação de 1949, quando as duas áreas passam a ser governadas como uma só.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1942-rabaul-japao",
+    "data": "1942-01-23",
+    "titulo": "Japão ocupa Rabaul",
+    "ponto": [
+      152.18,
+      -4.2
+    ],
+    "paises": [
+      "PNG",
+      "JPN",
+      "AUS"
+    ],
+    "textoMdx": "Forças japonesas desembarcam em Rabaul em janeiro de 1942 e tomam a capital do território do nordeste, depois de uma curta resistência da guarnição australiana. A ocupação transforma a Nova Guiné em frente de guerra. A ofensiva japonesa avança em seguida para o sul da ilha, em direção a Port Moresby.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1942-kokoda",
+    "data": "1942-07",
+    "titulo": "Início da campanha de Kokoda",
+    "ponto": [
+      147.73,
+      -8.88
+    ],
+    "paises": [
+      "PNG",
+      "JPN",
+      "AUS"
+    ],
+    "textoMdx": "Tropas japonesas desembarcam em Gona, na costa norte, em julho de 1942 e sobem a trilha de Kokoda, na cordilheira central, em direção a Port Moresby. Australianos e milícias papuas detêm o avanço na trilha, a menos de cinquenta quilômetros da capital, em combates de selva que se estendem por meses. Milhares de papuas atuam como carregadores e auxiliares na campanha.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1949-unificacao",
+    "data": "1949-07-01",
+    "titulo": "Papua e Nova Guiné passam a ser administradas como uma só",
+    "ponto": [
+      147.18,
+      -9.44
+    ],
+    "paises": [
+      "PNG",
+      "AUS"
+    ],
+    "textoMdx": "Os territórios da Papua e da Nova Guiné passam a ser administrados como um só, sob governo australiano, com capital em Port Moresby. A unificação formal de 1949 encerra a divisão criada em 1920, depois de uma administração conjunta provisória desde o fim da guerra, e prepara a administração única que vai até a independência, em 1975. Waiko trata essa etapa como a base da construção nacional.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1975-independencia",
+    "data": "1975-09-16",
+    "titulo": "Independência da Papua-Nova Guiné",
+    "ponto": [
+      147.18,
+      -9.44
+    ],
+    "paises": [
+      "PNG",
+      "AUS"
+    ],
+    "textoMdx": "A Papua-Nova Guiné torna-se independente da Austrália em 16 de setembro de 1975. Michael Somare, chefe de governo desde 1972, assume como primeiro-ministro. O país adota o sistema parlamentar de modelo Westminster. A independência chega com as fronteiras herdadas da colonização, que reúnem centenas de línguas e povos num só Estado.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "id": "png-1988-bougainville",
+    "data": "1988",
+    "titulo": "Início da guerra de Bougainville",
+    "ponto": [
+      155.48,
+      -6.32
+    ],
+    "paises": [
+      "PNG"
+    ],
+    "textoMdx": "Donos de terra da mina de cobre de Panguna, em Bougainville, se rebelam contra a empresa e contra o Estado por causa de danos ambientais e de royalties. A rebelião dá início a uma guerra que dura até o acordo de paz de 2001. O conflito é um dos maiores desafios da construção nacional, num país com centenas de línguas, segundo Waiko.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  }
+]

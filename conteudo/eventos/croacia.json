@@ -1,0 +1,256 @@
+[
+  {
+    "id": "hrv-1075-coroacao-de-zvonimir",
+    "data": "1075-10-08",
+    "titulo": "Coroação de Demétrio Zvonimir em Solin",
+    "ponto": [
+      16.48,
+      43.54
+    ],
+    "paises": [
+      "HRV"
+    ],
+    "textoMdx": "Na basílica de Santo Estêvão, em Solin, perto de Split, um legado do papa Gregório VII coroa Demétrio Zvonimir rei da Croácia e da Dalmácia. Em troca, Zvonimir jura fidelidade à Santa Sé. Ele morre em 1089 sem herdeiro direto, e a disputa pela sucessão abre caminho para o rei húngaro Ladislau, irmão da viúva de Zvonimir, que reivindica a coroa croata.",
+    "fontes": [
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1102-coroacao-de-colomano",
+    "data": "1102",
+    "titulo": "Colomano da Hungria é coroado rei da Croácia",
+    "ponto": [
+      15.44,
+      43.94
+    ],
+    "paises": [
+      "HRV",
+      "HUN"
+    ],
+    "textoMdx": "O rei húngaro Colomano é coroado rei da Croácia e da Dalmácia, segundo a tradição em Biograd na Moru, depois que o último pretendente croata, Petar Svačić, morre em combate em 1097. A Croácia passa a compartilhar o rei com a Hungria por oito séculos, mantendo o seu Sabor e um governador, o ban. Se a ligação é união pessoal ou submissão, é discussão entre historiadores croatas e húngaros até hoje.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hrv-1493-krbava",
+    "data": "1493-09-09",
+    "titulo": "Batalha do campo de Krbava",
+    "ponto": [
+      15.6,
+      44.65
+    ],
+    "paises": [
+      "HRV",
+      "TUR"
+    ],
+    "textoMdx": "No campo de Krbava, a cavalaria otomana de Hadım Yakup Paxá destrói o exército da nobreza croata comandado pelo ban Emerik Derenčin, que é capturado. Boa parte da nobreza do país morre ou cai prisioneira. As incursões otomanas que se seguem esvaziam regiões inteiras do sul da Croácia e empurram a população para o norte e para as ilhas e o litoral.",
+    "fontes": [
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1527-eleicao-de-cetin",
+    "data": "1527-01-01",
+    "titulo": "O Sabor elege Fernando de Habsburgo em Cetin",
+    "ponto": [
+      15.73,
+      45.15
+    ],
+    "paises": [
+      "HRV",
+      "AUT",
+      "HUN"
+    ],
+    "textoMdx": "Reunido no castelo de Cetin depois da derrota húngara em Mohács, o Sabor croata elege Fernando de Habsburgo rei, em troca da promessa de defesa contra os otomanos. Começa a ligação da Croácia com os Habsburgo, que dura até 1918. Para proteger a fronteira, Viena organiza nas décadas seguintes a Fronteira Militar, povoada por soldados-camponeses, muitos deles sérvios ortodoxos.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "judson-imperio-habsburgo"
+    ]
+  },
+  {
+    "id": "hrv-1573-revolta-de-gubec",
+    "data": "1573-02-09",
+    "titulo": "Derrota da revolta camponesa de Matija Gubec",
+    "ponto": [
+      15.93,
+      45.98
+    ],
+    "paises": [
+      "HRV",
+      "SVN"
+    ],
+    "textoMdx": "Camponeses do Zagorje e da Eslovênia, revoltados contra o senhor Franjo Tahy e os tributos da nobreza, são derrotados pelo exército dos nobres em Stubičko polje. O líder Matija Gubec é levado a Zagreb e executado dias depois diante da igreja de São Marcos. A revolta não altera a servidão, mas Gubec se torna nos séculos XIX e XX o símbolo das reivindicações camponesas croatas.",
+    "fontes": [
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1593-sisak",
+    "data": "1593-06-22",
+    "titulo": "Batalha de Sisak",
+    "ponto": [
+      16.37,
+      45.48
+    ],
+    "paises": [
+      "HRV",
+      "TUR",
+      "AUT",
+      "SVN"
+    ],
+    "textoMdx": "Na confluência dos rios Kupa e Sava, a guarnição da fortaleza de Sisak e tropas croatas, austríacas e eslovenas derrotam o exército de Hasan Paxá Predojević, que morre na fuga. A batalha detém o avanço otomano na Croácia e abre a Longa Guerra entre Habsburgo e otomanos, de 1593 a 1606. A fronteira se estabiliza e, em 1699, a paz de Karlowitz devolve à Croácia parte das terras perdidas.",
+    "fontes": [
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1848-abolicao-da-servidao",
+    "data": "1848-04-25",
+    "titulo": "Jelačić proclama o fim da servidão",
+    "ponto": [
+      15.98,
+      45.81
+    ],
+    "paises": [
+      "HRV",
+      "AUT",
+      "HUN"
+    ],
+    "textoMdx": "Nomeado ban em março, Josip Jelačić proclama o fim da servidão na Croácia, confirmado em junho pelo Sabor, o primeiro com representantes além da nobreza. Em setembro, ele cruza o rio Drava com o seu exército contra o governo revolucionário húngaro, a serviço da coroa dos Habsburgo. A estátua do ban a cavalo ocupa desde 1866 a praça principal de Zagreb.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "judson-imperio-habsburgo"
+    ]
+  },
+  {
+    "id": "hrv-1918-rompimento-com-a-austria-hungria",
+    "data": "1918-10-29",
+    "titulo": "O Sabor rompe com a Áustria-Hungria",
+    "ponto": [
+      15.98,
+      45.81
+    ],
+    "paises": [
+      "HRV",
+      "AUT",
+      "HUN",
+      "SRB"
+    ],
+    "textoMdx": "Com a Áustria-Hungria em colapso, o Sabor rompe os laços com Viena e Budapeste e entrega o poder ao Conselho Nacional dos eslovenos, croatas e sérvios. Em 1º de dezembro, uma delegação do conselho aceita em Belgrado a união com a Sérvia sob a dinastia Karađorđević, sem negociar a forma do novo Estado. O Partido Camponês de Stjepan Radić se opõe ao centralismo e passa a dominar o voto croata.",
+    "fontes": [
+      "dejan-djokic-iugoslavia",
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1941-estado-independente",
+    "data": "1941-04-10",
+    "titulo": "Proclamação do Estado Independente da Croácia",
+    "ponto": [
+      15.98,
+      45.81
+    ],
+    "paises": [
+      "HRV",
+      "DEU",
+      "ITA",
+      "BIH"
+    ],
+    "textoMdx": "Com tropas alemãs chegando a Zagreb, Slavko Kvaternik proclama pelo rádio o Estado Independente da Croácia em nome de Ante Pavelić, líder dos ustaše exilado na Itália, que chega à cidade cinco dias depois. O Estado inclui a Bósnia e a Herzegovina, cede parte da Dalmácia à Itália, adota leis raciais e persegue e mata sérvios, judeus e roma.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "hrv-1941-jasenovac",
+    "data": "1941-08",
+    "titulo": "Abertura do campo de Jasenovac",
+    "ponto": [
+      16.94,
+      45.27
+    ],
+    "paises": [
+      "HRV"
+    ],
+    "textoMdx": "O regime ustaše abre o complexo de campos de Jasenovac, às margens do Sava, o maior do Estado Independente da Croácia. Ali são mortos sérvios, judeus, roma e opositores croatas. O número de vítimas foi objeto de disputa política na Iugoslávia e depois dela, usado por nacionalistas sérvios e croatas para sustentar versões opostas da guerra.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "hrv-1990-primeiro-sabor-multipartidario",
+    "data": "1990-05-30",
+    "titulo": "Instalação do primeiro Sabor multipartidário",
+    "ponto": [
+      15.98,
+      45.81
+    ],
+    "paises": [
+      "HRV"
+    ],
+    "textoMdx": "O Sabor saído das primeiras eleições multipartidárias desde a Segunda Guerra se reúne em Zagreb, com maioria da União Democrática Croata de Franjo Tuđman, vencedora das votações de abril e maio. Em agosto, sérvios da região de Knin bloqueiam estradas e em outubro proclamam a autonomia; em dezembro uma nova constituição define a Croácia como Estado nacional do povo croata.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "hrv-1991-declaracao-de-independencia",
+    "data": "1991-06-25",
+    "titulo": "Declaração de independência",
+    "ponto": [
+      15.98,
+      45.81
+    ],
+    "paises": [
+      "HRV",
+      "SVN",
+      "SRB"
+    ],
+    "textoMdx": "O Sabor declara a independência da Croácia, no mesmo dia que a Eslovênia. Sob pressão europeia, a declaração é suspensa por três meses no acordo de Brioni, enquanto o Exército Popular Iugoslavo e milícias sérvias ocupam perto de um terço do território. A independência passa a valer em 8 de outubro, e a Comunidade Europeia a reconhece em janeiro de 1992.",
+    "fontes": [
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "id": "hrv-1991-queda-de-vukovar",
+    "data": "1991-11-18",
+    "titulo": "Queda de Vukovar",
+    "ponto": [
+      19,
+      45.35
+    ],
+    "paises": [
+      "HRV",
+      "SRB"
+    ],
+    "textoMdx": "Depois de 87 dias de cerco pelo Exército Iugoslavo e por paramilitares sérvios, cai Vukovar, cidade croata às margens do Danúbio. A cidade fica em ruínas, e cerca de duzentos feridos e outros retirados do hospital são levados à fazenda de Ovčara e executados. Croatas e outros não sérvios são expulsos. Vukovar só volta ao controle croata em 1998, com a reintegração pacífica da Eslavônia Oriental.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "hrv-1995-operacao-tempestade",
+    "data": "1995-08-04",
+    "titulo": "Operação Tempestade",
+    "ponto": [
+      16.2,
+      44.04
+    ],
+    "paises": [
+      "HRV",
+      "SRB",
+      "BIH"
+    ],
+    "textoMdx": "Em 84 horas, a Operação Tempestade do Exército croata retoma Knin e a maior parte do território da autoproclamada República Sérvia de Krajina. Entre 150 e 200 mil sérvios fogem para a Bósnia e a Sérvia, e centenas de civis que ficam são mortos. A ofensiva, coordenada com forças bósnias, muda o mapa militar da Bósnia e precede as negociações de Dayton, em novembro.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  }
+]

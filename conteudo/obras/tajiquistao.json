@@ -1,0 +1,97 @@
+[
+  {
+    "id": "tjk-1930-dokhunda",
+    "titulo": "Dokhunda",
+    "autor": "Sadriddin Ayni",
+    "data": "1930",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance do escritor tadjique Sadriddin Ayni, formado em Bukhara. Escrito a partir de 1927 e publicado em 1930, é apontado como um dos primeiros romances em língua tadjique, num tempo em que a imprensa soviética organizava a literatura da nova república.",
+    "fontes": [
+      "britannica-ayni"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tjk-907-elegia-ismail-samani",
+    "titulo": "Elegia pela morte de Ismail Samani",
+    "tituloOriginal": "Ey an ke ghamgeni o sezavari",
+    "autor": "Rudaki",
+    "data": "907",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Versos de Rudaki para consolar o emir Amade pela morte do pai, Ismail Samani, em 907. O poeta nasceu na região de Rudak, entre Samarcanda e Bukhara, e serviu a corte samânida em Bukhara sob Nasr II. A Iranica o trata como o poeta de referência desse período da língua persa.",
+    "fontes": [
+      "iranica-rudaki"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tjk-1910-tragedia-xiita-sunita",
+    "titulo": "A tragédia entre xiitas e sunitas",
+    "tituloOriginal": "Fojiai shea va sunni",
+    "autor": "Sadriddin Ayni",
+    "data": "1910",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Sadriddin Ayni escrito em 1910, logo após um confronto sangrento entre sunitas e xiitas em Bukhara. O texto fala de muçulmanos que matam muçulmanos em nome da religião. Ayni vivia então nas madraças do emirado, protetorado russo desde 1868.",
+    "fontes": [
+      "iranica-ayni"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tjk-1922-os-carrascos-de-bukhara",
+    "titulo": "Os carrascos de Bukhara",
+    "tituloOriginal": "Jallodoni Bukhoro",
+    "autor": "Sadriddin Ayni",
+    "data": "1922",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto de Sadriddin Ayni concluído em 1922. A acusação ao emir de Bukhara e ao círculo dele é posta na boca de guardas de uma prisão. Ayni escreveu o texto depois de ter sido preso e espancado pelos homens do emir, em abril de 1917, e de ter ido para Samarcanda.",
+    "fontes": [
+      "iranica-ayni"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tjk-1924-odina",
+    "titulo": "Odina",
+    "tituloOriginal": "Sarguzashti yak tojiki kambaghal",
+    "autor": "Sadriddin Ayni",
+    "data": "1924",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance curto de Sadriddin Ayni, cuja publicação começou em 1924, ano em que a delimitação soviética criou a região autônoma tadjique. Segue camponeses das montanhas do leste de Bukhara. O herói não se transforma no militante da prosa oficial: continua uma figura da vida tradicional.",
+    "fontes": [
+      "iranica-ayni"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tjk-1934-os-escravos",
+    "titulo": "Os escravos",
+    "tituloOriginal": "Gulomon",
+    "autor": "Sadriddin Ayni",
+    "data": "1934",
+    "paises": [
+      "TJK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Sadriddin Ayni sobre camponeses tadjiques, do início do século XIX até os kolkhozes dos anos 1930. Saiu em uzbeque em 1934 e em tadjique em 1935. O verbete da Iranica o trata como a obra central da ficção tadjique antes da Segunda Guerra Mundial.",
+    "fontes": [
+      "iranica-ayni"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,138 @@
+[
+  {
+    "id": "pan-1821-independencia",
+    "data": "1821-11-28",
+    "titulo": "Istmo declara independência da Espanha e se une à Grande Colômbia",
+    "ponto": [
+      -79.52,
+      8.98
+    ],
+    "paises": [
+      "PAN",
+      "COL"
+    ],
+    "textoMdx": "Em 28 de novembro de 1821, as províncias do istmo declaram a independência da Espanha e se unem à Grande Colômbia, o Estado formado sob a liderança de Simón Bolívar. A união dura até 1830, quando a Grande Colômbia se desfaz e o istmo passa a ser parte da Colômbia. Essa condição de província colombiana dura até a separação de 1903.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "pan-1903-independencia",
+    "data": "1903-11-03",
+    "titulo": "Separação da Colômbia com apoio norte-americano",
+    "ponto": [
+      -79.52,
+      8.98
+    ],
+    "paises": [
+      "PAN",
+      "COL",
+      "USA"
+    ],
+    "textoMdx": "Com apoio de navios norte-americanos, o istmo declara independência da Colômbia em 3 de novembro de 1903. A república recém-criada aceita as condições de Washington para a construção do canal. A separação torna possível o tratado que dá aos Estados Unidos o uso e o controle de uma faixa de terra ao longo da via.",
+    "fontes": [
+      "mccullough-caminho-entre-mares",
+      "tratado-hay-bunau-varilla"
+    ]
+  },
+  {
+    "id": "pan-1904-obras",
+    "data": "1904-05-04",
+    "titulo": "Governo norte-americano assume as obras do canal",
+    "ponto": [
+      -79.56,
+      8.99
+    ],
+    "paises": [
+      "PAN",
+      "USA"
+    ],
+    "textoMdx": "Em maio de 1904, o governo norte-americano assume a obra que a companhia francesa de Lesseps deixou inacabada. A companhia francesa faliu em meio a doenças como malária e febre amarela, a deslizamentos e a problemas financeiros. Os engenheiros americanos combatem os focos de mosquitos e optam por um canal com eclusas, em vez de um canal ao nível do mar. Essa escolha define a forma da obra até 1914.",
+    "fontes": [
+      "mccullough-caminho-entre-mares"
+    ]
+  },
+  {
+    "id": "pan-1914-inauguracao",
+    "data": "1914-08-15",
+    "titulo": "Inauguração do canal do Panamá",
+    "ponto": [
+      -79.56,
+      8.99
+    ],
+    "paises": [
+      "PAN",
+      "USA"
+    ],
+    "textoMdx": "O canal do Panamá é inaugurado em 15 de agosto de 1914, com a passagem do navio Ancon pelas eclusas. A obra liga o Atlântico ao Pacífico e encurta a rota entre os dois oceanos em milhares de quilômetros. McCullough documenta a engenharia das eclusas e a separação do Panamá da Colômbia que tornou a obra possível.",
+    "fontes": [
+      "mccullough-caminho-entre-mares"
+    ]
+  },
+  {
+    "id": "pan-1964-bandeira",
+    "data": "1964-01-09",
+    "titulo": "Confronto na Zona do Canal pela bandeira panamenha",
+    "ponto": [
+      -79.53,
+      8.98
+    ],
+    "paises": [
+      "PAN",
+      "USA"
+    ],
+    "textoMdx": "Estudantes panamenhos tentam hastear a bandeira do Panamá na Zona do Canal, e o confronto com soldados norte-americanos deixa mortos e feridos. A data passa a ser lembrada como Dia dos Mártires. A soberania sobre a Zona do Canal se torna um dos centros da política panamenha nas décadas seguintes, como analisa Ropp.",
+    "fontes": [
+      "ropp-panama-politica"
+    ]
+  },
+  {
+    "id": "pan-1968-golpe",
+    "data": "1968-10-11",
+    "titulo": "Guarda Nacional derruba Arnulfo Arias",
+    "ponto": [
+      -79.53,
+      8.98
+    ],
+    "paises": [
+      "PAN"
+    ],
+    "textoMdx": "A Guarda Nacional, com o tenente-coronel Omar Torrijos à frente, derruba o presidente Arnulfo Arias, que tomara posse onze dias antes, depois de eleito em maio. O golpe inaugura um regime militar que controla o Estado por mais de uma década. A Guarda Nacional passa a ser a força central da política panamenha, como mostra Ropp.",
+    "fontes": [
+      "ropp-panama-politica"
+    ]
+  },
+  {
+    "id": "pan-1981-torrijos",
+    "data": "1981-07-31",
+    "titulo": "Morte de Omar Torrijos em acidente aéreo",
+    "ponto": [
+      -80.36,
+      8.52
+    ],
+    "paises": [
+      "PAN"
+    ],
+    "textoMdx": "Omar Torrijos morre num acidente de avião em 1981, na província de Coclé. A morte abre uma disputa pela sucessão dentro da Guarda Nacional. Nesse vácuo, Manuel Antonio Noriega ganha força até se tornar o chefe de fato do regime militar, como descreve Ropp.",
+    "fontes": [
+      "ropp-panama-politica"
+    ]
+  },
+  {
+    "id": "pan-1999-canal",
+    "data": "1999-12-31",
+    "titulo": "Canal passa ao controle do Panamá",
+    "ponto": [
+      -79.56,
+      8.99
+    ],
+    "paises": [
+      "PAN",
+      "USA"
+    ],
+    "textoMdx": "O canal passa para a administração panamenha ao meio-dia de 31 de dezembro de 1999, como previsto pelos tratados Torrijos-Carter de 1977. Os tratados substituíram o acordo de 1903, extinguiram a Zona do Canal e entregaram a via ao Panamá, com um tratado paralelo de neutralidade permanente.",
+    "fontes": [
+      "tratados-torrijos-carter"
+    ]
+  }
+]

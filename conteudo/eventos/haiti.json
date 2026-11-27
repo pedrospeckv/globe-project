@@ -1,0 +1,251 @@
+[
+  {
+    "id": "hti-1791-revolta-do-norte",
+    "data": "1791-08-22",
+    "titulo": "Revolta de agosto incendeia as plantações do norte",
+    "ponto": [
+      -72.2,
+      19.7
+    ],
+    "paises": [
+      "HTI",
+      "FRA"
+    ],
+    "textoMdx": "Na noite de 22 de agosto de 1791, escravizados das plantações do norte de Saint-Domingue incendeiam engenhos e engenhocas e matam senhores, dias depois de uma cerimônia em Bois Caïman. Em duas semanas, a planície do norte sai do controle da colônia. A revolta abre a guerra que, treze anos depois, termina com a independência e com a primeira república governada por libertos nas Américas.",
+    "fontes": [
+      "james-jacobinos-negros"
+    ]
+  },
+  {
+    "id": "hti-1803-batalha-de-vertieres",
+    "data": "1803-11-18",
+    "titulo": "Vertières derrota o exército de Rochambeau",
+    "ponto": [
+      -72.22,
+      19.73
+    ],
+    "paises": [
+      "HTI",
+      "FRA"
+    ],
+    "textoMdx": "Em 18 de novembro de 1803, o exército de Dessalines toma as posições francesas em Vertières, nos arredores do Cap-Français. O general Rochambeau capitula logo depois e embarca com os soldados que restam. A derrota encerra a expedição enviada por Bonaparte em 1801 para restabelecer a escravidão e deixa o território nas mãos das tropas de libertos e de seus oficiais.",
+    "fontes": [
+      "james-jacobinos-negros"
+    ]
+  },
+  {
+    "id": "hti-1804-independencia",
+    "data": "1804-01-01",
+    "titulo": "Ata de independência é lida em Gonaïves",
+    "ponto": [
+      -72.69,
+      19.45
+    ],
+    "paises": [
+      "HTI",
+      "FRA"
+    ],
+    "textoMdx": "Em 1 de janeiro de 1804, Dessalines lê em Gonaïves a ata que declara a independência e devolve ao país o nome taíno de Haiti. Os signatários anulam a condição colonial e proíbem a escravidão. Nenhum Estado reconhece o novo país nos anos seguintes, e a França só negocia a paz em 1825, com a condição de uma indenização que o Haiti paga por mais de um século.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1806-morte-de-dessalines",
+    "data": "1806-10-17",
+    "titulo": "Dessalines é morto em Pont-Rouge",
+    "ponto": [
+      -72.35,
+      18.6
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 17 de outubro de 1806, Dessalines é emboscado e morto em Pont-Rouge, a caminho de Port-au-Prince, por oficiais que se opunham ao seu governo. O país se divide entre o norte, de Henri Christophe, e o sul, de Alexandre Pétion. A divisão dura até 1820 e marca a política haitiana com a disputa entre um Estado de plantação no norte e um de pequenas propriedades no sul.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1816-auxilio-a-bolivar",
+    "data": "1816",
+    "titulo": "Pétion recebe Bolívar e financia a expedição de Los Cayos",
+    "ponto": [
+      -73.75,
+      18.19
+    ],
+    "paises": [
+      "HTI",
+      "VEN",
+      "COL"
+    ],
+    "textoMdx": "Bolívar chega a Les Cayes, no sul do Haiti, no fim de 1815, e o presidente Alexandre Pétion lhe entrega navios, armas e dinheiro para retomar a luta contra a Espanha na Venezuela. A condição é que ele aboliria a escravidão nos territórios que libertasse. A expedição de Los Cayos parte da costa haitiana em 1816, e Bolívar decreta a abolição no continente no mesmo ano, ligando a independência do Haiti às guerras do continente.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1820-reunificacao",
+    "data": "1820-10",
+    "titulo": "Boyer reúne o norte e o sul num só governo",
+    "ponto": [
+      -72.2,
+      19.76
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Depois do suicídio de Henri Christophe, em 8 de outubro de 1820, Jean-Pierre Boyer entra no norte com o exército do sul e assume o governo de todo o país ainda em outubro. Em 1822, ele ocupa a parte oriental da ilha, que fica sob Port-au-Prince até 1844. A reunificação põe fim a duas décadas de divisão e guerras internas e cria o Estado que negocia a dívida com a França em 1825.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1825-ordenanca-francesa",
+    "data": "1825-07-11",
+    "titulo": "Boyer aceita a ordenança que cobra 150 milhões de francos",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI",
+      "FRA"
+    ],
+    "textoMdx": "Em 11 de julho de 1825, o presidente Boyer aceita a ordenança de Carlos X, que reconhece a independência em troca de 150 milhões de francos, pagos em cinco prestações, e de tarifas alfandegárias menores para o comércio francês. Para pagar, o Estado toma empréstimos em Paris a juros altos. A dívida consome a receita do país por décadas, e o Haiti segue tomando crédito na França para honrá-la.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1915-ocupacao-americana",
+    "data": "1915-07-28",
+    "titulo": "Fuzileiros norte-americanos desembarcam em Port-au-Prince",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI",
+      "USA"
+    ],
+    "textoMdx": "Em 28 de julho de 1915, 330 fuzileiros desembarcam em Port-au-Prince, depois do assassinato do presidente Vilbrun Guillaume Sam. O governo dos Estados Unidos assume o controle das alfândegas e do Banco Nacional, impõe uma constituição em 1918 e dissolve a assembleia que a recusou. A ocupação dura 19 anos e deixa uma guarda nacional que passa a ser o principal ator político do país.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1934-saida-dos-fuzileiros",
+    "data": "1934-08-15",
+    "titulo": "Últimos fuzileiros deixam o país",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI",
+      "USA"
+    ],
+    "textoMdx": "Em 15 de agosto de 1934, os últimos fuzileiros norte-americanos deixam o Haiti. A saída segue o acordo de 7 de agosto de 1933 entre os presidentes Sténio Vincent e Franklin Roosevelt, na linha da política de boa vizinhança. Os Estados Unidos mantêm o controle fiscal das alfândegas até 1941. Fica a Guarda Nacional, criada pelos ocupantes em 1916 como Gendarmerie, que passa a pesar na política do país nas décadas seguintes.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1957-duvalier-no-poder",
+    "data": "1957-10-22",
+    "titulo": "François Duvalier assume a presidência",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 22 de outubro de 1957, François Duvalier toma posse como presidente, depois de uma eleição realizada sob governo militar e com apoio de grupos nacionalistas negros. Ele concentra poderes, cria em 1959 a milícia dos Tonton Macoutes e passa a nomear as autoridades locais e a controlar a arrecadação do café. A oposição é presa ou sai do país, e o Estado passa a ser operado por parentes e clientes do presidente.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1964-presidente-vitalicio",
+    "data": "1964-06-14",
+    "titulo": "Plebiscito dá a Duvalier a presidência vitalícia",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 14 de junho de 1964, um plebiscito com candidatura única aprova a nova constituição, que dá a François Duvalier o título de presidente vitalício. A votação ocorre sem oposição organizada. Em janeiro de 1971, uma emenda constitucional dá ao presidente o direito de indicar o sucessor, e Duvalier nomeia o filho, Jean-Claude, que assume em abril, depois da morte do pai. A dinastia governa o país até 1986.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1986-queda-de-duvalier",
+    "data": "1986-02-07",
+    "titulo": "Jean-Claude Duvalier deixa o país",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI",
+      "USA"
+    ],
+    "textoMdx": "Em 7 de fevereiro de 1986, Jean-Claude Duvalier embarca num avião militar norte-americano em Port-au-Prince e deixa o país, depois de semanas de protestos contra a carestia e a repressão. Um conselho militar assume o governo. A queda encerra 29 anos de governo da família, mas mantém no aparato de segurança os mesmos quadros, e a transição até a eleição de 1990 é marcada por massacres e golpes.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-1991-golpe-contra-aristide",
+    "data": "1991-09-30",
+    "titulo": "Golpe militar derruba Aristide sete meses depois da posse",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 30 de setembro de 1991, militares comandados pelo general Raoul Cédras depõem Jean-Bertrand Aristide, eleito em dezembro de 1990 na primeira eleição livre do país, sete meses depois da posse. O presidente sai para o exílio e o país passa a ser governado por uma junta. A volta de Aristide ocorre em 1994, com a intervenção autorizada pelo Conselho de Segurança da ONU e a saída negociada dos militares.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "id": "hti-2010-terremoto",
+    "data": "2010-01-12",
+    "titulo": "Terremoto de magnitude 7 destrói Porto Príncipe",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 12 de janeiro de 2010, um terremoto de magnitude 7,0, com epicentro a cerca de 25 km a oeste de Porto Príncipe, derruba o palácio presidencial, o parlamento, a catedral e a maior parte das casas de alvenaria da cidade. As estimativas de mortos passam de 200 mil; o USGS fala em cerca de 300 mil. A reconstrução recebe dinheiro de doadores e de missões militares, e a maior parte dos desabrigados segue em acampamentos por anos.",
+    "fontes": [
+      "usgs-terremoto-haiti-2010"
+    ]
+  },
+  {
+    "id": "hti-2021-morte-de-moise",
+    "data": "2021-07-07",
+    "titulo": "Presidente Jovenel Moïse é morto na própria casa",
+    "ponto": [
+      -72.34,
+      18.54
+    ],
+    "paises": [
+      "HTI"
+    ],
+    "textoMdx": "Em 7 de julho de 2021, um grupo armado entra na residência do presidente Jovenel Moïse, em Pétion-Ville, mata o presidente e fere a primeira-dama. A polícia prende suspeitos colombianos e haitianos nos dias seguintes. O país fica sem presidente eleito e sem parlamento em funcionamento, e as gangues ampliam o controle de bairros de Porto Príncipe e do departamento do Oeste.",
+    "fontes": [
+      "reuters-morte-moise-2021"
+    ]
+  }
+]

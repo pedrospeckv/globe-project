@@ -1,0 +1,197 @@
+[
+  {
+    "id": "aus-1788-primeira-frota",
+    "data": "1788-01-26",
+    "titulo": "A Primeira Frota em Sydney Cove",
+    "ponto": [
+      151.21,
+      -33.86
+    ],
+    "paises": [
+      "AUS",
+      "GBR"
+    ],
+    "textoMdx": "Depois de achar Botany Bay imprópria, o capitão Arthur Phillip desembarca em Sydney Cove com onze navios e cerca de 1.500 pessoas, mais da metade condenados, e ergue a bandeira britânica. A colônia penal de Nova Gales do Sul ocupa terras dos eora sem tratado. A varíola, em 1789, mata, segundo estimativas, cerca de metade dos aborígenes da baía.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1838-myall-creek",
+    "data": "1838-06-10",
+    "titulo": "Massacre de Myall Creek",
+    "ponto": [
+      150.72,
+      -29.78
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Doze vaqueiros, quase todos condenados ou ex-condenados, matam cerca de trinta wirrayaraay, entre eles mulheres e crianças, na fazenda de Myall Creek, no norte de Nova Gales do Sul. Sete deles são enforcados em dezembro, a primeira vez que brancos são executados por matar aborígenes. A violência de fronteira continua, mas passa a ser escondida.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1851-corrida-do-ouro",
+    "data": "1851-05",
+    "titulo": "Anúncio do ouro de Ophir",
+    "ponto": [
+      149.23,
+      -33.17
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Edward Hargraves anuncia ouro perto de Bathurst, e meses depois aparecem as jazidas mais ricas de Ballarat e Bendigo, em Victoria. Em dez anos a população das colônias mais que dobra, com imigrantes da Grã-Bretanha, da Europa, dos Estados Unidos e da China. A Tasmânia encerra o transporte de condenados em 1853, e Melbourne passa a ser a maior cidade.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1854-eureka",
+    "data": "1854-12-03",
+    "titulo": "Paliçada de Eureka",
+    "ponto": [
+      143.86,
+      -37.56
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Mineiros de Ballarat que se recusam a pagar a licença de mineração erguem uma paliçada sob a bandeira do Cruzeiro do Sul, e soldados e policiais a atacam ao amanhecer, matando cerca de trinta pessoas. Os júris absolvem os acusados de traição. A licença é substituída por uma taxa menor, que também dá direito de voto.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1856-voto-secreto",
+    "data": "1856-03",
+    "titulo": "Victoria adota o voto secreto",
+    "ponto": [
+      144.97,
+      -37.81
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Depois da Tasmânia, em fevereiro, a colônia de Victoria aprova a lei eleitoral que institui o voto secreto, com cédula oficial impressa pelo governo e marcada em cabine reservada. A Austrália do Sul adota o mesmo sistema semanas depois, junto com o voto para todos os homens adultos. O método se espalha pelo mundo com o nome de voto australiano.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1901-federacao",
+    "data": "1901-01-01",
+    "titulo": "Proclamação da Comunidade da Austrália",
+    "ponto": [
+      151.23,
+      -33.89
+    ],
+    "paises": [
+      "AUS",
+      "GBR"
+    ],
+    "textoMdx": "No Centennial Park, em Sydney, o governador-geral Lord Hopetoun proclama a Comunidade da Austrália e Edmund Barton assume como primeiro-ministro. As seis colônias, que aprovaram a constituição em referendos, passam a ser estados de uma federação dentro do Império Britânico, com tarifa alfandegária comum. O parlamento federal se reúne em Melbourne.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1901-lei-restricao-imigracao",
+    "data": "1901-12-23",
+    "titulo": "Lei de Restrição à Imigração",
+    "ponto": [
+      144.97,
+      -37.81
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Uma das primeiras leis do parlamento federal cria um ditado de cinquenta palavras, em qualquer língua europeia escolhida pelo funcionário, para barrar imigrantes não brancos. Com a deportação dos trabalhadores das ilhas do Pacífico, aprovada no mesmo mês, a lei funda a Política da Austrália Branca, que vale por seis décadas.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1942-bombardeio-darwin",
+    "data": "1942-02-19",
+    "titulo": "Bombardeio de Darwin",
+    "ponto": [
+      130.84,
+      -12.46
+    ],
+    "paises": [
+      "AUS",
+      "JPN"
+    ],
+    "textoMdx": "Quatro dias depois da queda de Singapura, aviões japoneses atacam o porto e o aeroporto de Darwin, afundando navios e matando mais de duzentas pessoas. É o maior ataque estrangeiro ao território australiano. O governo de John Curtin chama de volta as tropas do Oriente Médio e passa a depender dos Estados Unidos para a defesa.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1966-greve-wave-hill",
+    "data": "1966-08-23",
+    "titulo": "Greve dos gurindji em Wave Hill",
+    "ponto": [
+      130.83,
+      -17.43
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Liderados por Vincent Lingiari, cerca de duzentos trabalhadores gurindji e suas famílias deixam a fazenda de gado de Wave Hill, arrendada pela empresa britânica Vestey, em protesto contra salários e condições. A greve vira reivindicação de terra e dura oito anos. Em 1975, o primeiro-ministro Whitlam devolve aos gurindji parte das terras.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1967-referendo",
+    "data": "1967-05-27",
+    "titulo": "Referendo sobre os aborígenes",
+    "ponto": [
+      149.13,
+      -35.28
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "Mais de 90% dos eleitores aprovam a mudança na constituição que permite ao parlamento federal legislar sobre os aborígenes e passa a contá-los no censo. É a maior aprovação num referendo constitucional na história do país. A emenda dá a base legal para as políticas federais de direitos à terra das décadas seguintes.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1973-fim-australia-branca",
+    "data": "1973",
+    "titulo": "Fim da Política da Austrália Branca",
+    "ponto": [
+      149.13,
+      -35.28
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "O governo trabalhista de Gough Whitlam elimina da política de imigração os últimos critérios de raça, já reduzidos desde 1966. O ministro Al Grassby passa a falar em sociedade multicultural. A partir de 1975, a chegada de refugiados do Vietnã e, depois, de imigrantes da Ásia muda a composição da população das grandes cidades.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "id": "aus-1992-mabo",
+    "data": "1992-06-03",
+    "titulo": "Decisão Mabo",
+    "ponto": [
+      149.14,
+      -35.3
+    ],
+    "paises": [
+      "AUS"
+    ],
+    "textoMdx": "O Tribunal Superior, em Camberra, dá razão a Eddie Mabo e a outros moradores das ilhas Murray, no estreito de Torres, e reconhece o título nativo sobre terras. A decisão rejeita a doutrina de terra nullius, pela qual o continente não tinha donos em 1788. O parlamento aprova em 1993 a Lei do Título Nativo para regular as reivindicações.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  }
+]

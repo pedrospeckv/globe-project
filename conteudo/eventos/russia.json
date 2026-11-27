@@ -1,0 +1,127 @@
+[
+  {
+    "id": "revolucao-outubro",
+    "data": "1917-11-07",
+    "titulo": "Revolução de Outubro",
+    "ponto": [
+      30.31,
+      59.94
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Os bolcheviques tomam o Palácio de Inverno em Petrogrado e derrubam o governo provisório. O nome vem do calendário juliano, então em uso na Rússia, no qual a data correspondia a 25 de outubro."
+  },
+  {
+    "id": "rus-1380-kulikovo",
+    "data": "1380-09-08",
+    "titulo": "Dmitri Donskói vence os tártaros em Kulikovo",
+    "ponto": [
+      38.66,
+      53.66
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Dmitri Donskói, príncipe de Moscou, reúne tropas de vários principados e derrota o emir Mamai na planície de Kulikovo, às margens do rio Don. A vitória não encerra a suserania tártara, que volta a cobrar tributo e a saquear Moscou em 1382, mas mostra que uma coalizão de príncipes russos pode vencer o exército da Horda. A partir daí, Moscou aparece como líder da reunião das terras russas.",
+    "fontes": [
+      "martin-medieval-russia"
+    ]
+  },
+  {
+    "id": "rus-1480-ugra",
+    "data": "1480-11",
+    "titulo": "Ivã III enfrenta a Horda no rio Ugra",
+    "ponto": [
+      36.3,
+      54.5
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Ivã III, grão-príncipe de Moscou, e o cã Akhmat se enfrentam durante semanas nas margens do rio Ugra, ao sul de Moscou. Sem combate decisivo, o exército tártaro recua em novembro, e Moscou deixa de pagar tributo à Horda, o que é tradicionalmente lido como o fim do jugo mongol. Ivã III já submetera Novgorod em 1478 e anexa Tver em 1485, e o principado de Moscou se torna o maior Estado russo.",
+    "fontes": [
+      "martin-medieval-russia"
+    ]
+  },
+  {
+    "id": "rus-1649-codigo-conciliar",
+    "data": "1649-01-29",
+    "titulo": "Código Conciliar fixa a servidão da gleba",
+    "ponto": [
+      37.62,
+      55.75
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "O Zemsky Sobor aprova o Código Conciliar, que proíbe os camponeses de deixar a terra dos senhores e torna a servidão hereditária e permanente. O texto também amplia o rol de crimes punidos com a morte e fixa a propriedade de servos e de terras como direito de nobres e mosteiros. A norma consolida uma servidão que se formara no século anterior e vigora até a emancipação de 1861.",
+    "fontes": [
+      "codigo-conciliar-1649"
+    ]
+  },
+  {
+    "id": "rus-1905-domingo-sangrento",
+    "data": "1905-01-22",
+    "titulo": "Tropas atiram contra operários diante do Palácio de Inverno",
+    "ponto": [
+      30.32,
+      59.94
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Uma marcha de operários liderada pelo padre Gapon se dirige ao Palácio de Inverno, em São Petersburgo, para entregar uma petição ao czar. As tropas abrem fogo sobre a multidão, e centenas de pessoas são mortas ou feridas. O episódio, conhecido como Domingo Sangrento, desencadeia greves e a revolução de 1905, que obriga Nicolau II a criar uma assembleia legislativa, a Duma, e a aceitar uma constituição.",
+    "fontes": [
+      "figes-tragedia-russa"
+    ]
+  },
+  {
+    "id": "rus-1922-uniao-sovietica",
+    "data": "1922-12-30",
+    "titulo": "Congresso dos sovietes proclama a União Soviética",
+    "ponto": [
+      37.62,
+      55.75
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "O congresso dos sovietes aprova em 30 de dezembro de 1922 a união da RSFSR com a Ucrânia, a Bielorrússia e a Transcaucásia, criando a URSS. A RSFSR deixa de ser um Estado separado e passa a ser a maior república da união, com capital em Moscou. Stalin, então comissário das nacionalidades e secretário-geral do partido, participa da negociação do modelo federal, que dá às repúblicas uma autonomia apenas formal.",
+    "fontes": [
+      "kotkin-stalin"
+    ]
+  },
+  {
+    "id": "rus-1956-discurso-secreto",
+    "data": "1956-02-25",
+    "titulo": "Khruschov denuncia o culto a Stálin em sessão fechada",
+    "ponto": [
+      37.62,
+      55.75
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Em sessão fechada do XX Congresso do Partido, Khruschov denuncia o culto à personalidade de Stálin e os expurgos. O texto não é publicado oficialmente na União, mas circula entre os militantes e chega aos partidos comunistas estrangeiros. Comissões de revisão começam a reabilitar milhares de vítimas do Gulag e a libertar presos políticos, num processo que avança de forma desigual até o fim da década.",
+    "fontes": [
+      "discurso-secreto-1956"
+    ]
+  },
+  {
+    "id": "rus-1993-constituicao-federal",
+    "data": "1993-12-12",
+    "titulo": "Referendo aprova a Constituição da Federação Russa",
+    "ponto": [
+      37.62,
+      55.75
+    ],
+    "paises": [
+      "RUS"
+    ],
+    "textoMdx": "Um referendo nacional aprova em 12 de dezembro de 1993 a Constituição da Federação Russa, que cria um presidente com amplos poderes e um Parlamento bicameral, formado pela Duma e pelo Conselho da Federação. A aprovação vem dois meses depois de o presidente Iéltsin bombardear a Casa Branca, sede do Parlamento, num conflito com o Legislativo. O texto define a Rússia como Estado federal de repúblicas, regiões e distritos autônomos.",
+    "fontes": [
+      "constituicao-russa-1993"
+    ]
+  }
+]

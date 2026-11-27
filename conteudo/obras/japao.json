@@ -1,0 +1,326 @@
+[
+  {
+    "id": "jpn-712-kojiki",
+    "titulo": "Registro dos feitos antigos",
+    "tituloOriginal": "Kojiki",
+    "autor": "Ō no Yasumaro",
+    "data": "712",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Por ordem da corte, Ō no Yasumaro conclui em 712 o Kojiki. Escrito com caracteres chineses a serviço do som japonês, narra a origem dos deuses, a linhagem do trono e os reinados até a imperatriz Suiko. A corte, instalada em Heijō-kyō desde 710, fixa nesse registro o mito que liga a casa imperial aos kami.",
+    "fontes": [
+      "britannica-kojiki"
+    ],
+    "eventos": [
+      "jpn-710-heijo-kyo"
+    ]
+  },
+  {
+    "id": "jpn-720-nihon-shoki",
+    "titulo": "Crônicas do Japão",
+    "tituloOriginal": "Nihon shoki",
+    "autor": "corte de Nara",
+    "data": "720",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Em 720 a corte de Nara conclui o Nihon shoki, trinta capítulos em chinês, do mito de origem até o ano 697. O texto procura uma crônica à altura dos anais chineses. Registra a chegada do budismo e a Reforma Taika de 645. A historiografia discute quanto do que ele descreve já vigorava na época dos fatos.",
+    "fontes": [
+      "britannica-nihon-shoki"
+    ],
+    "eventos": [
+      "jpn-645-reforma-taika"
+    ]
+  },
+  {
+    "id": "jpn-759-manyoshu",
+    "titulo": "Coletânea das dez mil folhas",
+    "tituloOriginal": "Man'yōshū",
+    "autor": "Ōtomo no Yakamochi",
+    "data": "759",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "A coletânea se fecha depois de 759, ainda no período de Nara, e Ōtomo no Yakamochi é tido como o último compilador. Reúne poemas de cerca de um século, de Kakinomoto no Hitomaro, no fim do século VII, aos versos do próprio Yakamochi, em japonês antigo. Guarda a poesia anterior às antologias imperiais de Heian.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-905-kokinshu",
+    "titulo": "Coletânea de poemas antigos e modernos",
+    "tituloOriginal": "Kokin wakashū",
+    "autor": "Ki no Tsurayuki",
+    "data": "905",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Por ordem do imperador Daigo, Ki no Tsurayuki e outros três poetas de corte apresentam por volta de 905 a antologia imperial de waka. O prefácio japonês de Tsurayuki trata a poesia do país sem passar pelo chinês. Poemas de estação e de amor, postos em sequência, viram o modelo das coletâneas oficiais que a corte encomenda depois.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1002-livro-do-travesseiro",
+    "titulo": "O livro do travesseiro",
+    "tituloOriginal": "Makura no sōshi",
+    "autor": "Sei Shōnagon",
+    "data": "1002",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Sei Shōnagon, dama da imperatriz Teishi, conclui em 1002 um caderno de listas, cenas e comentários da corte de Heian. Escreve em hiragana, a escrita usada pelas mulheres, enquanto o chinês seguia como língua dos homens letrados. O livro mostra o calendário, os gostos e as rivalidades do palácio no fim do século X.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1010-conto-de-genji",
+    "titulo": "O conto de Genji",
+    "tituloOriginal": "Genji monogatari",
+    "autor": "Murasaki Shikibu",
+    "data": "1010",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Murasaki Shikibu, também dama da corte, conclui por volta de 1010 a história do príncipe Genji, filho de imperador afastado da sucessão, e das mulheres com quem ele cruza em Heian-kyō. São 54 capítulos em kana, com cerca de 800 poemas de corte. O livro descreve protocolo, casamento e luto da aristocracia de Quioto.",
+    "fontes": [
+      "britannica-genji"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1212-relato-da-cabana",
+    "titulo": "Relato da cabana",
+    "tituloOriginal": "Hōjōki",
+    "autor": "Kamo no Chōmei",
+    "data": "1212",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Em março de 1212, Kamo no Chōmei, já monge numa cabana de dez pés no monte Hino, descreve o terremoto, a fome, o vendaval e o incêndio que tinham atingido Quioto. Nos primeiros anos do xogunato de Kamakura, o texto lê a capital imperial pela ideia budista de que casa e gente não permanecem.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1330-ensaios-sobre-o-ocio",
+    "titulo": "Ensaios sobre o ócio",
+    "tituloOriginal": "Tsurezuregusa",
+    "autor": "Yoshida Kenkō",
+    "data": "1330",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Entre 1330 e 1332, o monge Kenkō anota 243 trechos sobre a morte, o inacabado e os costumes de um tempo em que o poder dos guerreiros já tinha tomado o lugar da corte. O caderno circula sem numeração; a divisão em seções é posterior. São os últimos anos do xogunato Kamakura.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1371-conto-dos-heike",
+    "titulo": "O conto dos Heike",
+    "tituloOriginal": "Heike monogatari",
+    "autor": "Kakuichi",
+    "data": "1371",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Em 1371 o monge cego Kakuichi fixa a versão do Heike monogatari que os leitores posteriores tomaram como texto padrão: a guerra entre Taira e Minamoto, de 1180 a 1185, em prosa ritmada para o biwa. O relato já era cantado por monges. O livro, do xogunato Ashikaga, trata a queda dos Taira como exemplo de que o poder passa.",
+    "fontes": [
+      "keene-sementes-no-coracao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1682-vida-de-um-homem-amoroso",
+    "titulo": "A vida de um homem amoroso",
+    "tituloOriginal": "Kōshoku ichidai otoko",
+    "autor": "Ihara Saikaku",
+    "data": "1682",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Em 1682, em Osaka, Ihara Saikaku publica Kōshoku ichidai otoko, prosa sobre a vida amorosa de um homem da cidade mercantil. O autor vinha do haikai cômico. O livro percorre os bairros de prazer e o dinheiro dos chōnin, comerciantes do xogunato Tokugawa sem posto de samurai.",
+    "fontes": [
+      "miner-companheiro-classico-japones"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1702-senda-estreita-para-o-norte",
+    "titulo": "A senda estreita para o norte",
+    "tituloOriginal": "Oku no hosomichi",
+    "autor": "Matsuo Bashō",
+    "data": "1702",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "A primeira edição impressa de Oku no hosomichi sai em 1702, depois da morte de Matsuo Bashō. O diário mistura prosa e haikai da viagem a pé de 1689, de Edo ao norte, por Nikkō, a barreira de Shirakawa e Matsushima. Bashō reescreveu o texto durante anos. O livro registra estradas, pousadas e templos do Japão do xogunato.",
+    "fontes": [
+      "miner-companheiro-classico-japones"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1776-contos-de-chuva-e-lua",
+    "titulo": "Contos de chuva e de lua",
+    "tituloOriginal": "Ugetsu monogatari",
+    "autor": "Ueda Akinari",
+    "data": "1776",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Ueda Akinari publica em 1776 nove contos de fantasmas, em grande parte reescritos de histórias japonesas e chinesas. O livro sai em Osaka, no circuito de impressão do período Tokugawa. Mortos, chuva e lua entram em casas de gente comum, e o volume liga o monogatari antigo à leitura de entretenimento da cidade.",
+    "fontes": [
+      "miner-companheiro-classico-japones"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1906-botchan",
+    "titulo": "Botchan",
+    "tituloOriginal": "Botchan",
+    "autor": "Natsume Sōseki",
+    "data": "1906",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Natsume Sōseki publica Botchan em 1906. Um professor recém-saído de Tóquio é enviado a uma escola do interior e entra em choque com os colegas e com a cidade. O romance descreve a escola do Estado Meiji, que formava funcionários longe da capital, e o desprezo mútuo entre a província e o diploma da metrópole.",
+    "fontes": [
+      "britannica-soseki"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1914-kokoro",
+    "titulo": "Kokoro",
+    "tituloOriginal": "Kokoro",
+    "autor": "Natsume Sōseki",
+    "data": "1914",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Sōseki publica Kokoro em 1914. Um estudante trava amizade com um homem mais velho, chamado Sensei, que deixa uma carta sobre a culpa pela morte de um amigo no fim da era Meiji. O romance acompanha letrados da capital imperial que tinham estudado à maneira ocidental e já não se reconheciam no código antigo.",
+    "fontes": [
+      "britannica-soseki"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1915-rashomon",
+    "titulo": "Rashōmon",
+    "tituloOriginal": "Rashōmon",
+    "autor": "Akutagawa Ryūnosuke",
+    "data": "1915",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Akutagawa Ryūnosuke publica o conto Rashōmon em 1915, na revista Teikoku Bungaku. Um criado sem emprego, sob a porta em ruínas de Quioto, rouba a roupa de uma velha que cortava o cabelo dos mortos para vender. No Japão imperial, o autor retoma um episódio do Konjaku monogatari para falar de quem só sobrevive rompendo a regra.",
+    "fontes": [
+      "britannica-literatura-japonesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1948-desqualificado-como-ser-humano",
+    "titulo": "Desqualificado como ser humano",
+    "tituloOriginal": "Ningen shikkaku",
+    "autor": "Dazai Osamu",
+    "data": "1948",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Dazai Osamu publica Ningen shikkaku em 1948, pela Chikuma Shobō, no ano em que se mata. Três cadernos de Ōba Yōzō contam a infância, a bebida em Tóquio, uma tentativa de suicídio a dois e o internamento. O romance sai na ocupação e descreve um homem que só consegue estar entre os outros imitando o que eles esperam.",
+    "fontes": [
+      "columbia-antologia-moderna-japonesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1949-confissoes-de-uma-mascara",
+    "titulo": "Confissões de uma máscara",
+    "tituloOriginal": "Kamen no kokuhaku",
+    "autor": "Mishima Yukio",
+    "data": "1949",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Mishima Yukio publica em 1949 Kamen no kokuhaku. O narrador conta a infância e a guerra de um homem que esconde o desejo por outros homens. O livro atravessa o Japão em armas e chega à ocupação, quando esse narrador já não encontra um papel social em que caiba. Sai dois anos depois da constituição de 1947.",
+    "fontes": [
+      "britannica-mishima"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1956-pavilhao-dourado",
+    "titulo": "O templo do pavilhão dourado",
+    "tituloOriginal": "Kinkaku-ji",
+    "autor": "Mishima Yukio",
+    "data": "1956",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Em 1956 Mishima publica Kinkaku-ji. Um acólito do Templo do Pavilhão Dourado, em Quioto, incendeia o edifício porque não suporta a beleza que não alcança. O incêndio real é de 1950, ainda sob ocupação; o romance é de 1956, com o Japão outra vez soberano, e lê o gesto como recusa de habitar o que se admira.",
+    "fontes": [
+      "britannica-mishima"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1987-norwegian-wood",
+    "titulo": "Norwegian Wood",
+    "tituloOriginal": "Noruwei no mori",
+    "autor": "Murakami Haruki",
+    "data": "1987",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Haruki Murakami publica Noruwei no mori em 1987. Tōru Watanabe recorda a Tóquio do fim dos anos 1960: as greves nas universidades, o suicídio de um amigo e duas mulheres, Naoko e Midori. O título repete o de uma canção dos Beatles. O romance mostra a geração que estudou depois da ocupação, entre o protesto e o luto privado.",
+    "fontes": [
+      "britannica-murakami"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jpn-1994-cronica-do-passaro-que-da-corda",
+    "titulo": "Crônica do pássaro que dá corda",
+    "tituloOriginal": "Nejimaki-dori kuronikuru",
+    "autor": "Murakami Haruki",
+    "data": "1994",
+    "paises": [
+      "JPN"
+    ],
+    "genero": "romance",
+    "textoMdx": "O primeiro livro de Nejimaki-dori kuronikuru sai em 1994 e a obra fecha em 1995. Tōru Okada, em Tóquio, procura a mulher e o gato que sumiram, e o relato desce à guerra japonesa no continente asiático. É um romance do Japão urbano do fim do século XX que trata o militarismo imperial como pesadelo.",
+    "fontes": [
+      "britannica-murakami"
+    ],
+    "eventos": []
+  }
+]

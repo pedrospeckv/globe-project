@@ -1,0 +1,249 @@
+[
+  {
+    "id": "cyp-649-ataque-a-constantia",
+    "data": "649",
+    "titulo": "Frota árabe saqueia Constantia",
+    "ponto": [
+      33.9,
+      35.18
+    ],
+    "paises": [
+      "CYP"
+    ],
+    "textoMdx": "Uma frota árabe enviada por Muawiya, governador da Síria, desembarca em Chipre e saqueia Constantia, a antiga Salamina, capital da ilha. É o começo de três séculos em que Chipre fica entre Bizâncio e o califado, alvo de incursões repetidas e, depois do acordo de 688 entre os dois impérios, sujeito a um regime em que ambos dividem os tributos da ilha.",
+    "fontes": [
+      "costas-kyrris-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1191-ricardo-coracao-de-leao",
+    "data": "1191-05",
+    "titulo": "Ricardo Coração de Leão conquista Chipre",
+    "ponto": [
+      33.04,
+      34.68
+    ],
+    "paises": [
+      "CYP",
+      "GBR"
+    ],
+    "textoMdx": "Ricardo Coração de Leão, a caminho da Terceira Cruzada, desembarca em Limassol depois que navios da sua frota naufragam na costa e Isaac Comneno, que governava a ilha separado de Constantinopla, maltrata os náufragos. Ricardo casa ali com Berengária de Navarra, derrota Isaac em semanas e vende a ilha aos Templários. No ano seguinte ela passa a Guy de Lusignan, cuja dinastia reina por três séculos.",
+    "fontes": [
+      "costas-kyrris-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1489-abdicacao-de-caterina-cornaro",
+    "data": "1489-02-26",
+    "titulo": "Caterina Cornaro cede Chipre a Veneza",
+    "ponto": [
+      33.94,
+      35.12
+    ],
+    "paises": [
+      "CYP",
+      "ITA"
+    ],
+    "textoMdx": "Caterina Cornaro, veneziana e viúva do rei Jaime II, o último Lusignan a reinar de fato, abdica em favor da República de Veneza numa cerimônia em Famagusta. Veneza, que já governava a ilha por trás da rainha desde a década de 1470, a transforma em posto militar e comercial voltado para o Levante e, no século seguinte, ergue novas muralhas em Nicósia e Famagusta contra os otomanos.",
+    "fontes": [
+      "costas-kyrris-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1570-queda-de-nicosia",
+    "data": "1570-09-09",
+    "titulo": "Os otomanos tomam Nicósia",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "TUR",
+      "ITA"
+    ],
+    "textoMdx": "Depois de sete semanas de cerco, o exército otomano de Lala Mustafa Paxá toma Nicósia, cercada três anos antes por novas muralhas venezianas de onze bastiões. A tomada é seguida de massacre e da escravização de parte da população. O resto da ilha cai até agosto de 1571, com Famagusta. A invasão leva Veneza, a Espanha e o papa a formar a Liga Santa que vence a frota otomana em Lepanto.",
+    "fontes": [
+      "costas-kyrris-chipre",
+      "caroline-finkel-otomanos"
+    ]
+  },
+  {
+    "id": "cyp-1571-rendicao-de-famagusta",
+    "data": "1571-08-01",
+    "titulo": "Rendição de Famagusta",
+    "ponto": [
+      33.94,
+      35.12
+    ],
+    "paises": [
+      "CYP",
+      "TUR",
+      "ITA"
+    ],
+    "textoMdx": "A guarnição veneziana de Famagusta, comandada por Marcantonio Bragadin, se rende depois de quase um ano de cerco. Os termos prometem saída livre, mas Lala Mustafa manda executar Bragadin, que, segundo os relatos venezianos, é esfolado vivo. Com a queda da cidade, Chipre inteiro passa ao Império Otomano, que distribui terras a soldados e traz colonos da Anatólia: a origem da comunidade turco-cipriota.",
+    "fontes": [
+      "costas-kyrris-chipre",
+      "caroline-finkel-otomanos"
+    ]
+  },
+  {
+    "id": "cyp-1821-execucao-de-kyprianos",
+    "data": "1821-07-09",
+    "titulo": "Execução do arcebispo Kyprianos",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "TUR",
+      "GRC"
+    ],
+    "textoMdx": "Com a revolta grega no continente, o governador otomano Küçük Mehmed manda enforcar em Nicósia o arcebispo Kyprianos e executar os bispos da ilha e dezenas de notáveis gregos, acusados de apoiar o levante. A Igreja ortodoxa, que respondia perante o sultão pela comunidade grega, perde de uma vez a sua hierarquia. O episódio entra na memória do nacionalismo greco-cipriota que pede a união com a Grécia.",
+    "fontes": [
+      "costas-kyrris-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1878-administracao-britanica",
+    "data": "1878-07-12",
+    "titulo": "O Reino Unido assume a administração de Chipre",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "GBR",
+      "TUR"
+    ],
+    "textoMdx": "Tropas britânicas desembarcam e assumem a administração da ilha, nos termos da Convenção de Chipre assinada em junho em Constantinopla. O sultão mantém a soberania formal e recebe um tributo anual; Londres ganha uma base no Mediterrâneo oriental, perto do canal de Suez, em troca da promessa de defender o Império Otomano contra a Rússia. Em 1914, com a entrada otomana na guerra, o Reino Unido anexa a ilha.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1931-revolta-de-outubro",
+    "data": "1931-10-21",
+    "titulo": "Incêndio da sede do governo em Nicósia",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "GBR"
+    ],
+    "textoMdx": "Protestos contra um novo imposto e pela enosis, a união com a Grécia, terminam com a sede do governo britânico em Nicósia incendiada por manifestantes. A administração responde suspendendo a constituição e o conselho legislativo, exilando bispos e líderes políticos e proibindo partidos e a bandeira grega. A colônia passa a ser governada por decreto até depois da Segunda Guerra.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1955-inicio-da-eoka",
+    "data": "1955-04-01",
+    "titulo": "A EOKA começa a luta armada",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "GBR",
+      "GRC"
+    ],
+    "textoMdx": "Uma série de bombas contra instalações britânicas em Nicósia e outras cidades abre a campanha armada da EOKA, dirigida pelo coronel Georgios Grivas e apoiada pelo arcebispo Makarios III, pela enosis. Londres declara estado de emergência em novembro e exila Makarios nas Seychelles em 1956. A violência passa a opor também gregos e turcos da ilha e leva aos acordos de Zurique e Londres.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1960-independencia",
+    "data": "1960-08-16",
+    "titulo": "Independência da República de Chipre",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "GBR",
+      "GRC",
+      "TUR"
+    ],
+    "textoMdx": "Nasce a República de Chipre, com Makarios presidente e o turco-cipriota Fazıl Küçük vice-presidente, ambos com direito de veto. A constituição, saída dos acordos de 1959, reparte os cargos públicos na proporção de 70 para 30 entre gregos e turcos e faz da Grécia, da Turquia e do Reino Unido garantes da ordem constitucional. O Reino Unido mantém duas bases soberanas, Akrotiri e Dhekelia.",
+    "fontes": [
+      "acordos-zurique-londres-1959",
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1963-natal-sangrento",
+    "data": "1963-12-21",
+    "titulo": "Violência intercomunal e a Linha Verde",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP"
+    ],
+    "textoMdx": "Semanas depois de Makarios propor treze emendas à constituição, a violência entre gregos e turcos estoura em Nicósia. Os turco-cipriotas deixam o governo e se concentram em enclaves, e uma linha de cessar-fogo traçada por um oficial britânico divide a capital: a Linha Verde. Em março de 1964, o Conselho de Segurança cria a força de paz da ONU que continua na ilha.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1974-golpe-contra-makarios",
+    "data": "1974-07-15",
+    "titulo": "Golpe contra Makarios",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "GRC"
+    ],
+    "textoMdx": "A Guarda Nacional cipriota, comandada por oficiais gregos a serviço da junta militar de Atenas, derruba Makarios e põe no poder Nikos Sampson, ex-combatente da EOKA. Makarios escapa do palácio presidencial em chamas e deixa a ilha. Cinco dias depois, invocando o tratado de garantia, a Turquia desembarca tropas no norte, e a junta de Atenas cai na semana seguinte.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-1974-invasao-turca",
+    "data": "1974-07-20",
+    "titulo": "Desembarque turco e a divisão da ilha",
+    "ponto": [
+      33.2,
+      35.33
+    ],
+    "paises": [
+      "CYP",
+      "TUR"
+    ],
+    "textoMdx": "Tropas turcas desembarcam a oeste de Kyrenia. Em agosto, depois do fracasso das conversas de Genebra, uma segunda ofensiva estende o controle turco a cerca de 37% da ilha. Entre 160 e 200 mil greco-cipriotas fogem ou são expulsos para o sul, e dezenas de milhares de turco-cipriotas fazem o caminho inverso. A ilha fica dividida pela linha de cessar-fogo vigiada pela ONU.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "id": "cyp-2004-referendo-annan",
+    "data": "2004-04-24",
+    "titulo": "Referendos sobre o Plano Annan",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP",
+      "TUR",
+      "GRC"
+    ],
+    "textoMdx": "Greco-cipriotas e turco-cipriotas votam em referendos separados o plano de reunificação do secretário-geral da ONU, Kofi Annan. No norte, cerca de 65% aprovam; no sul, cerca de 76% rejeitam. Uma semana depois, em 1º de maio, a República de Chipre entra na União Europeia com a ilha ainda dividida, e o direito europeu fica suspenso na parte que o governo não controla.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  }
+]

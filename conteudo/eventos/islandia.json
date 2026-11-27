@@ -1,0 +1,218 @@
+[
+  {
+    "id": "isl-874-povoamento",
+    "data": "874",
+    "titulo": "Ingólfur Arnarson se instala em Reykjavík",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL"
+    ],
+    "textoMdx": "Por volta de 874, Ingólfur Arnarson, chefe vindo da Noruega, passa o inverno no local que chama de Reykjavík e ali se instala com a família, segundo o Livro dos Assentamentos, escrito dois séculos depois. Nas décadas seguintes, colonos nórdicos e escravizados de origem irlandesa ocupam as terras do litoral. A colonização cria uma sociedade de fazendas dispersas, sem aldeias e sem autoridade central, que se mantém assim por três séculos.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-930-althing",
+    "data": "930",
+    "titulo": "O Althing se reúne pela primeira vez em Þingvellir",
+    "ponto": [
+      -21.13,
+      64.26
+    ],
+    "paises": [
+      "ISL"
+    ],
+    "textoMdx": "Por volta de 930, os chefes das regiões decidem criar uma assembleia comum e se reúnem em Þingvellir, numa falha geológica a nordeste de Reykjavík. O Althing se reúne duas semanas por ano, ao ar livre, e um porta-voz da lei recita as leis de memória diante da assembleia. Não havia rei nem exército permanente: as decisões valiam pela obrigação das partes e pela execução privada autorizada, e o Althing continua a julgar casos depois de 1262.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1000-cristianismo",
+    "data": "1000",
+    "titulo": "O Althing decide a conversão ao cristianismo",
+    "ponto": [
+      -21.13,
+      64.26
+    ],
+    "paises": [
+      "ISL"
+    ],
+    "textoMdx": "No verão do ano 1000, o Althing resolve a disputa entre cristãos e pagãos: o porta-voz da lei, Þorgeir, decide que o país terá uma só lei, e a assembleia aceita o cristianismo como religião pública. O acordo permite que as pessoas continuem a fazer sacrifícios em particular por algum tempo e mantém as regras de parentesco e de propriedade. A decisão evita a guerra entre as regiões, e a igreja passa a cobrar dízimo a partir de 1096.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1262-submissao-noruega",
+    "data": "1262",
+    "titulo": "Os chefes aceitam o rei da Noruega",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "NOR"
+    ],
+    "textoMdx": "Em 1262, os chefes islandeses assinam o Gamli sáttmáli e aceitam o rei da Noruega como soberano, depois de anos de guerra entre as famílias mais poderosas, a Era dos Sturlungos. A ilha passa a pagar tributo e recebe a promessa de navios e de comércio regular. O Althing continua a legislar e a julgar, mas as ordens do rei entram por meio do governador e do tribunal real, e as grandes famílias perdem o poder militar.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1602-monopolio-comercial",
+    "data": "1602",
+    "titulo": "Leis de 1602 reservam o comércio da ilha aos mercadores do rei",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "DNK"
+    ],
+    "textoMdx": "Em 1602, uma série de leis do rei da Dinamarca expulsa os mercadores estrangeiros da Islândia e reserva o comércio da ilha a súditos da coroa dinamarquesa, que arrendam postos de troca e vendem a preço fixado. Até 1619 o privilégio inclui Copenhague, Malmö e Helsingør; depois disso, só Copenhague. O peixe, a lã e o enxofre saem por preços tabelados, e o cereal, o ferro e a madeira entram pelo mesmo caminho. O regime dura até 1786.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1783-laki",
+    "data": "1783-06-08",
+    "titulo": "A erupção de Laki e a fome de 1783",
+    "ponto": [
+      -17.65,
+      64.06
+    ],
+    "paises": [
+      "ISL"
+    ],
+    "textoMdx": "Em 8 de junho de 1783, uma fissura de 27 quilômetros se abre em Laki, no sudeste da ilha, e lança lava e gases por oito meses. A cinza e o flúor matam a maior parte do gado e dos cavalos, e a fome que se segue mata cerca de um quinto da população até 1785. A nuvem de enxofre atravessa a Europa e altera o clima por dois anos; na Islândia, a crise agrava a dependência da coroa dinamarquesa.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1874-constituicao",
+    "data": "1874-01-05",
+    "titulo": "Cristiano IX concede constituição à Islândia",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "DNK"
+    ],
+    "textoMdx": "Em 5 de janeiro de 1874, o rei Cristiano IX concede à Islândia uma constituição, no milésimo aniversário do povoamento. O texto dá ao Althing, consultivo desde 1845, o poder de legislar junto com o rei sobre os assuntos internos e de votar o orçamento da ilha. A partir daí a ilha tem assembleia própria com poder de lei, e o movimento nacional passa a exigir autonomia e controle dos recursos pesqueiros.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1904-autonomia",
+    "data": "1904-02-01",
+    "titulo": "Hannes Hafstein assume o governo da ilha",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "DNK"
+    ],
+    "textoMdx": "Em 1º de fevereiro de 1904, Hannes Hafstein assume o cargo de ministro da Islândia, com sede em Reykjavík e responsável perante o Althing, e o país passa a ter um governo próprio na ilha, com funcionários islandeses. A mudança decorre da revisão constitucional de 1903, que transfere para a ilha a administração dos assuntos internos. Em 1905, o contrato do cabo telegráfico com Copenhague, que Hafstein defende, provoca protestos da oposição.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1918-uniao",
+    "data": "1918-12-01",
+    "titulo": "Lei da União faz da Islândia reino soberano",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "DNK"
+    ],
+    "textoMdx": "Em 1º de dezembro de 1918, entra em vigor a Lei da União, e a Islândia se torna reino soberano em união pessoal com a Dinamarca, sob o rei Cristiano X. O país passa a ter bandeira e cidadania próprias, e cuida dos assuntos internos; a defesa e a política externa continuam com Copenhague. A lei prevê revisão em 25 anos, e a ocupação alemã da Dinamarca em 1940 abre o caminho para a revisão de 1944.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1940-ocupacao-britanica",
+    "data": "1940-05-10",
+    "titulo": "Tropas britânicas ocupam Reykjavík",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "GBR"
+    ],
+    "textoMdx": "Em 10 de maio de 1940, tropas britânicas desembarcam em Reykjavík, ocupam o porto e a estação de rádio e tomam o consulado alemão, sem resistência e sem convite formal do governo islandês. A operação busca impedir uma base alemã no Atlântico Norte depois da ocupação da Dinamarca. Em 1941, os Estados Unidos assumem a defesa da ilha por acordo com o governo, e a base de Keflavík é construída a partir de 1942.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1944-republica",
+    "data": "1944-06-17",
+    "titulo": "A república é proclamada em Þingvellir",
+    "ponto": [
+      -21.13,
+      64.26
+    ],
+    "paises": [
+      "ISL",
+      "DNK"
+    ],
+    "textoMdx": "Em 17 de junho de 1944, o Althing proclama a república em Þingvellir, no 133º aniversário de Jón Sigurðsson. Um referendo em maio aprovou o fim da união com a Dinamarca por mais de 95% dos votos, com a Dinamarca ocupada e sem condições de negociar. Sveinn Björnsson assume a presidência, e a constituição republicana mantém o gabinete parlamentar e o Althing como legislativo.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1958-guerra-bacalhau",
+    "data": "1958-09-01",
+    "titulo": "Zona de pesca de 12 milhas e a primeira Guerra do Bacalhau",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL",
+      "GBR"
+    ],
+    "textoMdx": "Em 1º de setembro de 1958, a Islândia estende a zona de pesca exclusiva de quatro para doze milhas, por regulamento baixado em junho com base na lei de conservação dos pesqueiros de 1948. A Grã-Bretanha manda navios de guerra proteger seus arrastões, e a primeira Guerra do Bacalhau dura até 1961, quando Londres reconhece a linha de doze milhas em troca de acesso à faixa de seis a doze milhas por três anos. A zona de quatro milhas vigorava desde 1952.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "id": "isl-1980-vigdis",
+    "data": "1980-08-01",
+    "titulo": "Vigdís Finnbogadóttir assume a presidência",
+    "ponto": [
+      -21.94,
+      64.15
+    ],
+    "paises": [
+      "ISL"
+    ],
+    "textoMdx": "Em 1º de agosto de 1980, Vigdís Finnbogadóttir toma posse como presidente da Islândia, primeira mulher eleita chefe de Estado por voto direto no mundo. Ela vence a eleição de junho com cerca de um terço dos votos, contra três candidatos homens, num país em que as mulheres votam desde 1915, com igualdade plena a partir de 1920. É reeleita três vezes e cumpre dezesseis anos de mandato, com uma presidência cerimonial e o poder de indicar governos depois das eleições.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  }
+]

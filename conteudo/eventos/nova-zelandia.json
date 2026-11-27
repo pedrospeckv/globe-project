@@ -1,0 +1,233 @@
+[
+  {
+    "id": "nzl-1840-tratado-waitangi",
+    "data": "1840-02-06",
+    "titulo": "Assinatura do Tratado de Waitangi",
+    "ponto": [
+      174.07,
+      -35.26
+    ],
+    "paises": [
+      "NZL",
+      "GBR"
+    ],
+    "textoMdx": "Em Waitangi, na Baía das Ilhas, chefes maori e representantes da Coroa britânica assinam o tratado que reconhece a soberania britânica e garante aos maori a posse de suas terras e bens. O texto em inglês e o texto em maori não dizem exatamente a mesma coisa. Essa diferença alimenta disputas legais que atravessam o século XX e chegam ao século XXI.",
+    "fontes": [
+      "tratado-waitangi-1840",
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1858-kingitanga",
+    "data": "1858",
+    "titulo": "Coroação de Pōtatau Te Wherowhero, primeiro rei maori",
+    "ponto": [
+      175.15,
+      -37.67
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "Chefes do centro da Ilha do Norte elegem Pōtatau Te Wherowhero, líder de Waikato, como primeiro rei maori. O movimento Kingitanga nasce para impedir a venda de terras das tribos à Coroa e para afirmar uma autoridade maori paralela à colonial. A tensão com o governo colonial leva à guerra de Waikato, cinco anos depois.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1863-invasao-waikato",
+    "data": "1863-07-12",
+    "titulo": "Tropas britânicas cruzam o rio Mangatāwhiri",
+    "ponto": [
+      174.95,
+      -37.22
+    ],
+    "paises": [
+      "NZL",
+      "GBR"
+    ],
+    "textoMdx": "Tropas britânicas cruzam o rio Mangatāwhiri e entram no território do Kingitanga, em Waikato. A campanha que se segue toma aldeias e o centro político do movimento, e se estende por meses. A guerra abre caminho para o confisco das terras da região pelo governo colonial.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1863-lei-assentamento",
+    "data": "1863",
+    "titulo": "Lei de Assentamento e o confisco de terras",
+    "ponto": [
+      174.76,
+      -36.85
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "O parlamento colonial, reunido em Auckland, aprova a Lei de Assentamento da Nova Zelândia, que autoriza o governo a confiscar terras de tribos consideradas rebeldes. O confisco se torna uma das principais queixas dos maori no século seguinte, e um dos casos que o Tribunal de Waitangi examinará mais tarde. A lei muda a relação de forças na Ilha do Norte.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1893-sufragio",
+    "data": "1893-09-19",
+    "titulo": "Mulheres ganham o direito de voto",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "Com a Lei Eleitoral de 1893, a Nova Zelândia torna-se o primeiro país autônomo a dar às mulheres o direito de voto nas eleições para o parlamento. A lei vale para mulheres com mais de vinte e um anos, maori e europeias. A participação feminina cresce nas eleições seguintes, e o precedente é citado por outros países do Império.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1907-dominio",
+    "data": "1907-09-26",
+    "titulo": "Proclamação do domínio da Nova Zelândia",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL",
+      "GBR"
+    ],
+    "textoMdx": "Uma proclamação real eleva a colônia à condição de domínio do Império Britânico, com autonomia maior no governo interno. Com esse estatuto, o governo de Wellington decide os assuntos internos do país. Em 1914, a Nova Zelândia envia tropas à Primeira Guerra Mundial, ao lado do Império.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1935-trabalhista",
+    "data": "1935-11-27",
+    "titulo": "Vitória do Partido Trabalhista na eleição de 1935",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "O Partido Trabalhista vence a eleição de novembro de 1935, e Michael Joseph Savage assume a chefia do governo com um programa de moradia pública, seguro-desemprego e pensões. A vitória marca o início do Estado de bem-estar neozelandês, que financia saúde, educação e assistência com impostos gerais.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1938-seguridade",
+    "data": "1938",
+    "titulo": "Lei de Seguridade Social de 1938",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "A Lei de Seguridade Social de 1938 reúne pensões para idosos e benefícios para doentes, viúvas e desempregados, pagos com impostos gerais. A lei consolida o modelo de Estado de bem-estar do governo trabalhista. Esse modelo se mantém em vigor até as reformas econômicas da década de 1980.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1975-waitangi-lei",
+    "data": "1975",
+    "titulo": "Lei do Tratado de Waitangi cria o Tribunal de Waitangi",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "A Lei do Tratado de Waitangi cria o Tribunal de Waitangi, que passa a examinar queixas de maori contra a Coroa, tendo o texto do tratado como referência. De início, o tribunal só trata de atos do governo posteriores a 1975. Uma emenda de 1985 estende a competência a queixas desde 1840, e as decisões seguintes tratam de terras, pesca e da língua maori.",
+    "fontes": [
+      "tratado-waitangi-1840",
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1984-lange",
+    "data": "1984-07-14",
+    "titulo": "Eleição de David Lange e o Partido Trabalhista",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "A eleição de julho de 1984 dá a vitória ao Partido Trabalhista, de David Lange, que assume em meio a uma crise cambial. Nos primeiros meses, o governo desvaloriza o dólar neozelandês e começa a desregular a economia, abandonando o modelo de proteção do Estado de bem-estar. O governo fica no poder até 1990.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1985-buchanan",
+    "data": "1985-02",
+    "titulo": "Governo Lange recusa a visita do USS Buchanan",
+    "ponto": [
+      174.77,
+      -36.85
+    ],
+    "paises": [
+      "NZL",
+      "USA"
+    ],
+    "textoMdx": "O governo de David Lange recusa a visita do destróier norte-americano USS Buchanan, porque Washington não confirma nem nega a presença de armas nucleares a bordo. A recusa rompe a prática de defesa com os Estados Unidos e inicia um confronto diplomático. A disputa leva Washington a suspender compromissos de defesa do tratado ANZUS em relação à Nova Zelândia.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1985-rainbow-warrior",
+    "data": "1985-07-10",
+    "titulo": "Afundamento do Rainbow Warrior em Auckland",
+    "ponto": [
+      174.8,
+      -36.84
+    ],
+    "paises": [
+      "NZL",
+      "FRA"
+    ],
+    "textoMdx": "Agentes da inteligência francesa explodem o Rainbow Warrior, navio do Greenpeace, atracado no porto de Auckland. O fotógrafo Fernando Pereira morre no naufrágio. O ataque busca impedir os protestos contra os testes nucleares franceses no Pacífico e expõe a ação de um serviço estrangeiro em solo neozelandês. A crise leva à demissão do ministro da Defesa francês.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1987-zona-livre",
+    "data": "1987",
+    "titulo": "Lei da Zona Livre de Armas Nucleares",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "A Lei da Zona Livre de Armas Nucleares, Desarmamento e Controle de Armamentos proíbe a entrada de navios com armas ou propulsão nuclear nos portos neozelandeses. A lei transforma em norma interna a recusa de 1985. O país passa a ser símbolo do antinuclearismo no Pacífico, e a política se mantém nas décadas seguintes.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "id": "nzl-1987-lingua-maori",
+    "data": "1987",
+    "titulo": "Lei da Língua Maori torna o idioma oficial",
+    "ponto": [
+      174.78,
+      -41.29
+    ],
+    "paises": [
+      "NZL"
+    ],
+    "textoMdx": "A Lei da Língua Maori de 1987 reconhece o idioma maori como língua oficial, ao lado do inglês, e cria a comissão Te Taura Whiri para promovê-lo. A medida é o primeiro passo de uma política de revitalização da língua, que tinha poucos falantes de uso diário na década de 1970. Ela se soma às reformas que dão ao tratado de 1840 novo peso no direito.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  }
+]

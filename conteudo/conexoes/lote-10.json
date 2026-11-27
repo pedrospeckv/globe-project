@@ -1,0 +1,187 @@
+[
+  {
+    "de": "ukr-1709-poltava",
+    "para": "lva-1710-capitulacao-riga",
+    "tipo": "levou-a",
+    "nota": "Poltava destrói o exército de campanha de Carlos XII, e Riga, sem socorro na Grande Guerra do Norte, capitula em 1710 diante de Pedro I.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "est-1869-festival-da-cancao",
+    "para": "lva-1873-festival-cancao",
+    "tipo": "inspirou",
+    "nota": "O festival de Johann Voldemar Jannsen em Tartu, em 1869, é o modelo que os jovens letões copiam ao reunir os coros da Livônia e da Curlândia em Riga, em 1873.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "lva-1918-independencia",
+    "para": "lva-1920-reforma-agraria",
+    "tipo": "levou-a",
+    "nota": "A república proclamada em 1918 elege a Assembleia Constituinte, que em setembro de 1920 expropria as propriedades da nobreza báltico-alemã e as reparte em lotes.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "ltu-1939-vilnius-devolvida",
+    "para": "ltu-1940-ultimato-sovietico",
+    "tipo": "levou-a",
+    "nota": "O tratado que devolve Vilnius instala bases do Exército Vermelho, e o ultimato de junho de 1940 exige, a partir delas, um novo governo e a ocupação do país.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "ltu-1990-ato-restauracao",
+    "para": "ltu-1991-ataque-torre-tv",
+    "tipo": "levou-a",
+    "nota": "O Ato de 11 de março restaura a independência, e em janeiro de 1991 tropas soviéticas atacam a torre de televisão de Vilnius para reverter essa decisão.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "aut-1815-congresso-de-viena",
+    "para": "lux-1890-fim-uniao-neerlandesa",
+    "tipo": "levou-a",
+    "nota": "O Congresso entrega o grão-ducado ao rei dos Países Baixos em união pessoal, e a lei sálica, na morte de Guilherme III, passa o trono aos Nassau-Weilburg e dissolve a união.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "de": "mex-1521-queda-tenochtitlan",
+    "para": "gtm-1524-santiago-em-iximche",
+    "tipo": "levou-a",
+    "nota": "Cortés, dono de Tenochtitlan, envia Pedro de Alvarado ao altiplano, e em julho de 1524 ele funda Santiago de los Caballeros ao lado de Iximché.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "mex-1521-queda-tenochtitlan",
+    "para": "slv-1524-acajutla",
+    "tipo": "levou-a",
+    "nota": "Alvarado, capitão da campanha do México, desce da Guatemala com auxiliares tlaxcaltecas e enfrenta os pipiles em Acajutla, na mesma expedição saída da conquista.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "mex-1810-grito-dolores",
+    "para": "mex-1821-entrada-trigarante",
+    "tipo": "levou-a",
+    "nota": "O grito de Dolores abre a insurreição, e em 1821 Iturbide entra na capital depois de pactuar, no Plano de Iguala, com Guerrero, chefe insurgente sobrevivente.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "de": "mex-1847-chapultepec",
+    "para": "mex-1848-guadalupe-hidalgo",
+    "tipo": "levou-a",
+    "nota": "A queda de Chapultepec entrega a capital no dia seguinte, e o Tratado de Guadalupe Hidalgo encerra a guerra cedendo a Alta Califórnia e o Novo México.",
+    "fontes": [
+      "krauze-mexico-biografia-poder",
+      "tratado-guadalupe-hidalgo"
+    ]
+  },
+  {
+    "de": "mex-1917-constituicao",
+    "para": "mex-1938-expropriacao-petroleo",
+    "tipo": "levou-a",
+    "nota": "O artigo 27 reserva o subsolo à nação, e o decreto de Cárdenas, em 18 de março de 1938, usa essa base para tomar as companhias e criar a Pemex.",
+    "fontes": [
+      "constituicao-mexico-1917",
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "de": "mar-1578-alcacer-quibir",
+    "para": "prt-1581-cortes-de-tomar",
+    "tipo": "levou-a",
+    "nota": "A morte de Sebastião em Alcácer Quibir abre a crise sucessória portuguesa, e as Cortes de Tomar aclamam Filipe II de Castela como Filipe I de Portugal.",
+    "fontes": [
+      "cr-pennell-marrocos",
+      "marques-historia-portugal"
+    ]
+  },
+  {
+    "de": "sen-1960-fim-federacao-mali",
+    "para": "mli-1960-independencia",
+    "tipo": "levou-a",
+    "nota": "O Senegal deixa a federação em 20 de agosto, e o Sudão Francês, dissolvida a união, proclama em 22 de setembro a República do Mali com Modibo Keïta.",
+    "fontes": [
+      "imperato-dicionario-mali"
+    ]
+  },
+  {
+    "de": "mdg-1828-morte-radama-i",
+    "para": "mdg-1835-edito-anticristao",
+    "tipo": "levou-a",
+    "nota": "Ranavalona I, sucessora de Radama, rejeita os missionários britânicos, e o édito de 1835 proíbe o cristianismo e castiga quem o mantém.",
+    "fontes": [
+      "randrianja-ellis-madagascar"
+    ]
+  },
+  {
+    "de": "mdg-1972-revolta-tsiranana",
+    "para": "mdg-1975-ratsiraka",
+    "tipo": "levou-a",
+    "nota": "A entrega do poder a Ramanantsoa encerra a Primeira República e abre a instabilidade militar de que sai, em 1975, a presidência de Ratsiraka.",
+    "fontes": [
+      "randrianja-ellis-madagascar"
+    ]
+  },
+  {
+    "de": "mda-1940-ultimato-sovietico",
+    "para": "mda-1940-rss-moldava",
+    "tipo": "levou-a",
+    "nota": "O ultimato e a entrada das tropas em 28 de junho entregam a Bessarábia, e em 2 de agosto o Soviete Supremo cria a RSS Moldava com capital em Chișinău.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "de": "mda-1989-idioma",
+    "para": "mda-1992-tighina",
+    "tipo": "levou-a",
+    "nota": "A lei do idioma afasta a Transnístria russófona, que organiza a ruptura, e a batalha de Tighina, em 1992, é o combate que congela essa separação.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "de": "mmr-1752-alaungpaya",
+    "para": "tha-1767-queda-ayutthaya",
+    "tipo": "levou-a",
+    "nota": "Alaungpaya funda a dinastia Konbaung, e o filho Hsinbyushin leva essa expansão até o cerco que saqueia Ayutthaya em abril de 1767.",
+    "fontes": [
+      "thant-myint-u-birmania",
+      "david-wyatt-tailandia"
+    ]
+  },
+  {
+    "de": "mmr-1988-levantamento",
+    "para": "mmr-1989-mianmar",
+    "tipo": "levou-a",
+    "nota": "A repressão de agosto abre caminho ao golpe de setembro, que instala o Conselho de Restauração da Lei e da Ordem, e esse conselho troca o nome do país para Mianmar em 1989.",
+    "fontes": [
+      "thant-myint-u-birmania"
+    ]
+  },
+  {
+    "de": "mkd-1991-referendo-independencia",
+    "para": "mkd-1994-embargo-grego",
+    "tipo": "levou-a",
+    "nota": "A independência sob o nome Macedônia abre a disputa com a Grécia, e em 1994 Atenas fecha a fronteira e impõe embargo por causa desse nome e dos símbolos.",
+    "fontes": [
+      "andrew-rossos-macedonia",
+      "misha-glenny-balcas"
+    ]
+  }
+]

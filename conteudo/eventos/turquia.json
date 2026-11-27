@@ -1,0 +1,249 @@
+[
+  {
+    "id": "tur-1198-coroacao-de-leao-i",
+    "data": "1198",
+    "titulo": "Leão I é coroado rei da Armênia Ciliciana",
+    "ponto": [
+      34.89,
+      36.92
+    ],
+    "paises": [
+      "TUR",
+      "ARM"
+    ],
+    "textoMdx": "Leão I, príncipe da Cilícia armênia, é coroado rei em Tarso, com uma coroa enviada em nome do imperador do Sacro Império e o reconhecimento do papado. O principado que refugiados armênios fundaram por volta de 1080, fugindo do avanço seljúcida, vira reino numa costa que hoje pertence à Turquia. O reino dura até 1375, quando os mamelucos tomam a capital, Sis.",
+    "fontes": [
+      "razmik-panossian-armenios"
+    ]
+  },
+  {
+    "id": "tur-1176-miriokefalon",
+    "data": "1176-09-17",
+    "titulo": "Batalha de Miriocéfalo",
+    "ponto": [
+      29.83,
+      38.3
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 17 de setembro de 1176, o sultão seljúcida Kilij Arslan II embosca na Frígia, a oeste de Konya, o exército bizantino de Manuel I, que marcha contra a capital seljúcida, e destrói a coluna com arqueiros e cavalaria leve. O imperador recua, e a paz assinada depois não é cumprida por inteiro. Bizâncio não tenta outra grande ofensiva na Anatólia, e o Sultanato de Rum domina as rotas do interior, mais de cem anos depois de Manzikert ter aberto a região aos turcos.",
+    "fontes": [
+      "cahen-turquia-pre-otomana"
+    ]
+  },
+  {
+    "id": "tur-1243-kose-dag",
+    "data": "1243-06-26",
+    "titulo": "Derrota seljúcida em Köse Dağ",
+    "ponto": [
+      39.6,
+      40.28
+    ],
+    "paises": [
+      "TUR",
+      "MNG"
+    ],
+    "textoMdx": "Em 26 de junho de 1243, um exército mongol comandado por Baiju derrota as forças de Kaykhusraw II em Köse Dağ, no nordeste da Anatólia, e o sultão abandona o campo. A vitória mongol abre a Anatólia ao saque e transforma o Sultanato de Rum em tributário dos cãs, que cobram tributo anual do tesouro. A autoridade seljúcida sobre as marchas fronteiriças se desfaz, e beilhados turcomanos passam a agir por conta própria, entre eles o de Osman.",
+    "fontes": [
+      "cahen-turquia-pre-otomana"
+    ]
+  },
+  {
+    "id": "tur-1326-bursa",
+    "data": "1326-04-06",
+    "titulo": "Orhan toma Bursa",
+    "ponto": [
+      29.06,
+      40.19
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 6 de abril de 1326, depois de um cerco de quase dez anos, Orhan toma Bursa do governador bizantino e faz dela a primeira capital otomana, no lugar de Söğüt. A cidade fica junto ao monte Uludağ, com acesso ao mar de Mármara, e recebe mesquitas, cozinha pública, banhos e a primeira cunhagem de prata otomana. A tomada marca a passagem do beilhado de fronteira para um principado com administração, e prepara a travessia para a Trácia nas décadas seguintes.",
+    "fontes": [
+      "caroline-finkel-otomanos"
+    ]
+  },
+  {
+    "id": "tur-1402-ankara",
+    "data": "1402-07",
+    "titulo": "Timur derrota Bayezid em Ankara",
+    "ponto": [
+      32.85,
+      40
+    ],
+    "paises": [
+      "TUR",
+      "UZB"
+    ],
+    "textoMdx": "Em julho de 1402, Timur vence o exército de Bayezid I na planície de Çubuk, perto de Ankara, e o sultão é feito prisioneiro, morrendo no cativeiro meses depois. A cavalaria timúrida e os contingentes de beilhados anatólios que passam para o lado inimigo decidem a batalha. O Estado otomano se divide entre os filhos de Bayezid, em guerra civil até 1413, e os beilhados da Anatólia recuperam autonomia. O avanço otomano nos Bálcãs para por duas décadas.",
+    "fontes": [
+      "caroline-finkel-otomanos",
+      "justin-marozzi-timur"
+    ]
+  },
+  {
+    "id": "tur-1453-conquista",
+    "data": "1453-05-29",
+    "titulo": "Queda de Constantinopla",
+    "ponto": [
+      28.98,
+      41.01
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Na madrugada de 29 de maio de 1453, depois de 53 dias de cerco, Mehmed II toma Constantinopla. Bombardas fundidas em Adrianópolis abrem brechas na muralha terrestre, e a frota passa por terra sobre toras para entrar no Corno de Ouro. O último imperador bizantino morre na defesa, e a cidade se torna capital otomana, com a população reconstituída por deportados e imigrantes e as igrejas divididas entre muçulmanos e cristãos. O sultanato passa a se dizer herdeiro de Roma.",
+    "fontes": [
+      "caroline-finkel-otomanos",
+      "halil-inalcik-otomanos-classico"
+    ]
+  },
+  {
+    "id": "tur-1557-suleimaniye",
+    "data": "1557",
+    "titulo": "Inauguração da mesquita de Solimão",
+    "ponto": [
+      28.96,
+      41.01
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Por volta de 1557 fica pronta a mesquita de Solimão, em Istambul, obra do arquiteto Sinan para Solimão, o Magnífico, com quatro minaretes, cúpula central de 26 metros de diâmetro e um complexo que inclui escola, hospital, cozinha pública e caravançarai. A obra resume o programa imperial do sultão, que reescreve o código de leis, financia obras públicas e apresenta a cidade como capital de um império do Mediterrâneo ao Índico.",
+    "fontes": [
+      "halil-inalcik-otomanos-classico"
+    ]
+  },
+  {
+    "id": "tur-1839-tanzimat",
+    "data": "1839-11-03",
+    "titulo": "Edito de Gülhane",
+    "ponto": [
+      28.97,
+      41.01
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 3 de novembro de 1839, o sultão Abdülmecid faz ler no jardim de Gülhane, diante dos dignitários e dos embaixadores, um edito que promete segurança de vida, honra e propriedade a todos os súditos, muçulmanos ou não, e fim do confisco arbitrário. O texto, redigido por Mustafa Reşid Pasha, abre o Tanzimat, com promessa de tribunais novos, impostos regulares e recrutamento regular. A igualdade jurídica desagrada setores religiosos e não impede a perda de províncias.",
+    "fontes": [
+      "erik-zurcher-turquia"
+    ]
+  },
+  {
+    "id": "tur-1908-jovens-turcos",
+    "data": "1908-07-23",
+    "titulo": "Revolução dos Jovens Turcos",
+    "ponto": [
+      28.97,
+      41.01
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 23 de julho de 1908, diante do avanço dos oficiais do Comitê de União e Progresso vindos de Salônica e da Macedônia, Abdülhamid II restaura a constituição de 1876 e convoca o parlamento. Guarnições se recusam a atirar nos revoltosos, e o sultão cede em poucos dias. O regime hamidiano cai, a censura acaba e surge uma imprensa de partidos. Em abril de 1909, uma revolta da guarnição de Istambul tenta reverter a mudança e é reprimida pelo Exército da Ação, que depõe o sultão.",
+    "fontes": [
+      "erik-zurcher-turquia"
+    ]
+  },
+  {
+    "id": "tur-1915-prisoes-intelectuais",
+    "data": "1915-04-24",
+    "titulo": "Prisão dos intelectuais armênios em Istambul",
+    "ponto": [
+      28.97,
+      41.01
+    ],
+    "paises": [
+      "TUR",
+      "ARM"
+    ],
+    "textoMdx": "Na noite de 24 de abril de 1915, a polícia do Comitê de União e Progresso prende em Istambul algumas centenas de intelectuais, jornalistas, médicos e dirigentes armênios, enviados para o interior e, em boa parte, mortos. A operação decapita a liderança da comunidade e abre a deportação em massa das províncias orientais. A data é adotada depois como dia de memória do genocídio, cujo número de mortos as estimativas situam entre 800 mil e 1,5 milhão.",
+    "fontes": [
+      "taner-akcam-genocidio-armenio"
+    ]
+  },
+  {
+    "id": "tur-1919-samsun",
+    "data": "1919-05-19",
+    "titulo": "Mustafa Kemal desembarca em Samsun",
+    "ponto": [
+      36.33,
+      41.29
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 19 de maio de 1919, Mustafa Kemal chega a Samsun como inspetor do 9º Exército, enviado para restaurar a ordem no mar Negro depois do desembarque grego em Esmirna e da ocupação aliada. Em vez disso, ele percorre a Anatólia, reúne congressos em Erzurum e Sivas e organiza a resistência contra a ocupação e a partilha que o tratado de Sèvres oficializaria em 1920. A data é tomada depois como início da guerra de independência, que termina com a retirada grega em 1922 e com o tratado de Lausanne, assinado em 1923.",
+    "fontes": [
+      "erik-zurcher-turquia",
+      "tratado-lausanne-1923"
+    ]
+  },
+  {
+    "id": "tur-1923-republica",
+    "data": "1923-10-29",
+    "titulo": "Proclamação da República",
+    "ponto": [
+      32.85,
+      39.93
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 29 de outubro de 1923, a Grande Assembleia Nacional aprova a emenda constitucional que proclama a república e elege Mustafa Kemal presidente, com Ankara como capital no lugar de Istambul. A mudança formaliza o poder já exercido pela assembleia desde 1920 e encerra o sultanato, abolido em novembro de 1922. Seguem-se o califado suprimido em 1924, o alfabeto latino em 1928, o sufrágio feminino em 1934 e a substituição da lei religiosa por códigos civis copiados da Suíça e da Itália.",
+    "fontes": [
+      "erik-zurcher-turquia"
+    ]
+  },
+  {
+    "id": "tur-1960-golpe",
+    "data": "1960-05-27",
+    "titulo": "Golpe militar de 1960",
+    "ponto": [
+      32.85,
+      39.93
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 27 de maio de 1960, oficiais de patente média dão um golpe que derruba o governo do Partido Democrata, prende o presidente Celal Bayar e o primeiro-ministro Adnan Menderes e fecha o parlamento. O Comitê de Unidade Nacional governa por decreto até 1961, quando uma constituição nova, com tribunal constitucional e autonomia universitária, é aprovada em referendo. Menderes e dois ministros são enforcados em setembro de 1961. O golpe abre a série de intervenções militares que vai até 1997.",
+    "fontes": [
+      "erik-zurcher-turquia"
+    ]
+  },
+  {
+    "id": "tur-1980-golpe",
+    "data": "1980-09-12",
+    "titulo": "Golpe militar de 1980",
+    "ponto": [
+      32.85,
+      39.93
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 12 de setembro de 1980, o general Kenan Evren lidera um golpe que dissolve o parlamento, fecha partidos e sindicatos e impõe lei marcial, depois de anos de confronto entre grupos de esquerda e de direita que deixaram milhares de mortos. A junta governa por três anos, redige uma constituição aprovada em referendo de 1982 e faz Evren presidente. Centenas de milhares de pessoas são detidas e muitas são torturadas. A constituição de 1982 segue em vigor, com emendas, e foi alterada a fundo em 2017.",
+    "fontes": [
+      "erik-zurcher-turquia"
+    ]
+  },
+  {
+    "id": "tur-2002-eleicoes-akp",
+    "data": "2002-11-03",
+    "titulo": "O AKP vence a eleição de 2002",
+    "ponto": [
+      32.85,
+      39.93
+    ],
+    "paises": [
+      "TUR"
+    ],
+    "textoMdx": "Em 3 de novembro de 2002, o Partido da Justiça e do Desenvolvimento, fundado em 2001 por dissidentes do movimento islamista, vence a eleição com 34% dos votos e obtém dois terços das cadeiras, porque só dois partidos passam do limite de 10%. Recep Tayyip Erdoğan, impedido de assumir por uma condenação antiga, chega ao cargo de primeiro-ministro em março de 2003, depois de mudança na lei. A eleição encerra o período de governos de coalizão que vinha dos anos 1990.",
+    "fontes": [
+      "ipu-eleicoes-turquia-2002"
+    ]
+  }
+]

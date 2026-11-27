@@ -1,0 +1,83 @@
+[
+  {
+    "id": "nic-1888-azul",
+    "titulo": "Azul...",
+    "autor": "Rubén Darío",
+    "data": "1888",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de contos, crônicas e versos que Rubén Darío publicou em Valparaíso, Chile, onde morava. A crítica o aponta como o livro que deu início ao modernismo hispano-americano. Saiu em julho de 1888, com ajuda de dois amigos chilenos.",
+    "fontes": [
+      "britannica-ruben-dario"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nic-1896-prosas-profanas",
+    "titulo": "Prosas profanas",
+    "tituloOriginal": "Prosas profanas",
+    "autor": "Rubén Darío",
+    "data": "1896",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas publicado em Buenos Aires, com 33 poemas na primeira edição e outros 21 agrupados depois. Traz o simbolismo francês e uma métrica nova, e a crítica costuma apontá-lo como o auge do modernismo de Darío.",
+    "fontes": [
+      "britannica-ruben-dario"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nic-1957-hora-0",
+    "titulo": "Hora zero",
+    "tituloOriginal": "Hora 0",
+    "autor": "Ernesto Cardenal",
+    "data": "1957",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema documental sobre a dinastia Somoza e a presença dos Estados Unidos na América Central, feito com trechos de documentos e fatos da história da região. Saiu na Revista Mexicana de Literatura em 1957 e em folheto em 1960, e a crítica costuma tratá-lo como marco da poesia documental de Cardenal.",
+    "fontes": [
+      "britannica-zero-hour"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nic-1988-la-mujer-habitada",
+    "titulo": "A mulher habitada",
+    "tituloOriginal": "La mujer habitada",
+    "autor": "Gioconda Belli",
+    "data": "1988",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gioconda Belli que alterna duas épocas: uma indígena do século XVI e uma guerrilheira sandinista, com a resistência como fio das duas histórias. Saiu em 1988, com a revolução já no poder, e a crítica costuma lê-lo como romance político da década.",
+    "fontes": [
+      "britannica-nicaragua-escritores"
+    ],
+    "eventos": [
+      "nic-1979-vitoria-sandinista"
+    ]
+  },
+  {
+    "id": "nic-1998-margarita-esta-linda-la-mar",
+    "titulo": "Margarita, está linda la mar",
+    "tituloOriginal": "Margarita, está linda la mar",
+    "autor": "Sergio Ramírez",
+    "data": "1998",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance que parte do verso de Rubén Darío escrito em 1907 num leque de menina e segue a história da Nicarágua até os anos de Somoza, com uma conspiração para matar o ditador. Saiu em 1998 e ganhou o Prêmio Alfaguara de Novela daquele ano.",
+    "fontes": [
+      "britannica-nicaragua-escritores"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,103 @@
+[
+  {
+    "id": "slv-1933-cuentos-de-barro",
+    "titulo": "Contos de barro",
+    "tituloOriginal": "Cuentos de barro",
+    "autor": "Salarrué",
+    "data": "1933",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos publicada em 1933. Salarrué escreve a fala e o trabalho de camponeses do interior salvadorenho, muitos deles indígenas, no país do café. As terras comunais tinham sido extintas em 1881 e 1882, e o livro sai um ano depois da matanza de 1932, quando o Exército dizimou o levante no campo.",
+    "fontes": [
+      "gallegos-panorama-salvador"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slv-1969-taberna-y-otros-lugares",
+    "titulo": "Taberna e outros lugares",
+    "tituloOriginal": "Taberna y otros lugares",
+    "autor": "Roque Dalton",
+    "data": "1969",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas publicado em Havana pela Casa de las Américas em 1969, que lhe deu o prêmio de poesia nesse ano. Dalton escreve no exílio, entre a militância comunista e a memória de San Salvador. O país seguia sob governos militares, herdeiros da ordem que esmagou o levante camponês de 1932.",
+    "fontes": [
+      "gallegos-panorama-salvador",
+      "beverley-zimmerman-centroamerica"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slv-1977-caperucita-en-la-zona-roja",
+    "titulo": "Chapeuzinho na zona vermelha",
+    "tituloOriginal": "Caperucita en la zona roja",
+    "autor": "Manlio Argueta",
+    "data": "1977",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Havana pela Casa de las Américas em 1977. Argueta cruza o conto de Chapeuzinho com a perseguição a estudantes e sindicalistas em San Salvador. O livro sai três anos antes do assassinato de Óscar Romero, com a repressão já instalada na capital e no campo.",
+    "fontes": [
+      "gallegos-panorama-salvador"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slv-1980-un-dia-en-la-vida",
+    "titulo": "Um dia na vida",
+    "tituloOriginal": "Un día en la vida",
+    "autor": "Manlio Argueta",
+    "data": "1980",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1980. Uma camponesa narra um dia em que os soldados entram no povoado, entre a reza e a busca de um parente. O livro sai no ano em que matam Óscar Romero e a guerra civil passa a ter esse nome.",
+    "fontes": [
+      "gallegos-panorama-salvador"
+    ],
+    "eventos": [
+      "slv-1980-assassinato-de-romero"
+    ]
+  },
+  {
+    "id": "slv-2001-el-arma-en-el-hombre",
+    "titulo": "A arma no homem",
+    "tituloOriginal": "El arma en el hombre",
+    "autor": "Horacio Castellanos Moya",
+    "data": "2001",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado no México pela Tusquets em 2001. O narrador é um ex-soldado que, passados os acordos de 1992, segue armado em San Salvador e vive do que a arma rende. O livro mostra a cidade do cessar-fogo, com os antigos homens da guerra ainda nas ruas.",
+    "fontes": [
+      "chacon-gamboa-voces-centroamerica"
+    ],
+    "eventos": [
+      "slv-1992-cessar-fogo"
+    ]
+  },
+  {
+    "id": "slv-2004-insensatez",
+    "titulo": "Insensatez",
+    "tituloOriginal": "Insensatez",
+    "autor": "Horacio Castellanos Moya",
+    "data": "2004",
+    "paises": [
+      "SLV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado no México pela Tusquets em 2004. Um salvadorenho é contratado na Guatemala para corrigir os depoimentos de indígenas sobre massacres do exército. A narrativa acompanha o medo de quem revisa esses relatos, num tempo em que El Salvador já tinha assinado a paz.",
+    "fontes": [
+      "chacon-gamboa-voces-centroamerica"
+    ],
+    "eventos": []
+  }
+]

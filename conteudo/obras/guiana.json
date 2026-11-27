@@ -1,0 +1,132 @@
+[
+  {
+    "id": "guy-1952-filhos-de-kaywana",
+    "titulo": "Os filhos de Kaywana",
+    "tituloOriginal": "Children of Kaywana",
+    "autor": "Edgar Mittelholzer",
+    "data": "1952",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Edgar Mittelholzer publicado em 1952. Segue uma família de plantação na Guiana Britânica, no mundo do trabalho escravizado da colônia que, desde 1831, reunia Essequibo, Demerara e Berbice sob a Coroa.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1954-poemas-de-resistencia",
+    "titulo": "Poemas de resistência da Guiana Britânica",
+    "tituloOriginal": "Poems of Resistance from British Guiana",
+    "autor": "Martin Carter",
+    "data": "1954",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Martin Carter publicados em 1954, na Guiana Britânica, no meio da mobilização anticolonial. O volume sai doze anos antes da independência de 1966, com a resistência à Coroa como assunto da poesia.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1960-palacio-do-pavao",
+    "titulo": "O palácio do pavão",
+    "tituloOriginal": "Palace of the Peacock",
+    "autor": "Wilson Harris",
+    "data": "1960",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Wilson Harris publicado em 1960, abertura do Quarteto da Guiana. A ação corre no interior de floresta e savana que ele percorreu como agrimensor do governo colonial entre 1942 e 1958.",
+    "fontes": [
+      "britannica-wilson-harris"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1978-o-assassino",
+    "titulo": "O assassino",
+    "tituloOriginal": "The Murderer",
+    "autor": "Roy Heath",
+    "data": "1978",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Roy Heath publicado em 1978. Passa-se em Georgetown, na república cooperativa, e gira em torno de um crime na capital, na cidade que a independência de 1966 tinha posto no centro do novo Estado.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1983-mulher-de-memoria-longa",
+    "titulo": "Eu sou uma mulher de memória longa",
+    "tituloOriginal": "I is a long-memoried woman",
+    "autor": "Grace Nichols",
+    "data": "1983",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Grace Nichols publicados em 1983. Uma voz de mulher atravessa o navio negreiro e a plantação, memória do trabalho escravizado que formou a Guiana, escrita por autora nascida no país e saída já na república.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1986-casa-de-frangipani",
+    "titulo": "A casa de frangipani",
+    "tituloOriginal": "Frangipani House",
+    "autor": "Beryl Gilroy",
+    "data": "1986",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Beryl Gilroy publicado em 1986 pela Heinemann. Uma mulher idosa vive numa casa de repouso na Guiana, com a família fora do país, nos anos da república cooperativa e da emigração.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "guy-1996-jonestown",
+    "titulo": "Jonestown",
+    "tituloOriginal": "Jonestown",
+    "autor": "Wilson Harris",
+    "data": "1996",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Wilson Harris de 1996. O narrador Bone é um sobrevivente fictício do suicídio coletivo de Jonestown, na floresta da Guiana, em 1978, e tenta recompor o trauma entre a infância no país e o líder da seita.",
+    "fontes": [
+      "britannica-wilson-harris"
+    ],
+    "eventos": [
+      "guy-1978-jonestown"
+    ]
+  },
+  {
+    "id": "guy-1997-conto-do-ventriloquo",
+    "titulo": "O conto do ventríloquo",
+    "tituloOriginal": "The Ventriloquist's Tale",
+    "autor": "Pauline Melville",
+    "data": "1997",
+    "paises": [
+      "GUY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pauline Melville publicado em 1997. Um narrador conta, no interior da Guiana, a história de uma família indígena e a chegada de estrangeiros que vêm estudar a floresta e a gente do lugar.",
+    "fontes": [
+      "james-literatura-caribe-ingles"
+    ],
+    "eventos": []
+  }
+]

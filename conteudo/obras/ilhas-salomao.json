@@ -1,0 +1,100 @@
+[
+  {
+    "id": "slb-1981-the-alternative",
+    "titulo": "A alternativa",
+    "tituloOriginal": "The Alternative",
+    "autor": "John Saunana",
+    "data": "1981",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de John Saunana, o primeiro de um autor das Ilhas Salomão. Uma resenha de dezembro de 1981 o apresenta como novidade, já depois da independência de 1978. Trata do atrito entre o costume das ilhas e a pressão econômica do tempo do protetorado britânico.",
+    "fontes": [
+      "mclaren-literaturas-do-pacifico",
+      "rudd-primeiro-romance-salomao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slb-1926-folclore-mono-alu",
+    "titulo": "Folclore de Mono-Alu",
+    "tituloOriginal": "Mono-Alu folklore (Bougainville Strait, Western Solomon Islands)",
+    "autor": "tradição oral, registrada por G. C. Wheeler",
+    "data": "1926",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "oral",
+    "textoMdx": "G. C. Wheeler publica em Londres, pela Routledge, em 1926, o folclore de Mono e Alu, no estreito de Bougainville, no oeste das Ilhas Salomão. A edição traz textos na língua mono, nas páginas 73 a 143, e a ficha classifica o volume como folclore das Ilhas Salomão. As ilhas estavam sob o protetorado britânico.",
+    "fontes": [
+      "ol-wheeler-mono-alu-1926"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slb-1965-das-duas-canoas",
+    "titulo": "Das duas canoas",
+    "tituloOriginal": "From the two canoes: oral traditions of Rennell and Bellona Islands",
+    "autor": "tradição oral, registrada por Samuel H. Elbert e Torben Monberg",
+    "data": "1965",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "oral",
+    "textoMdx": "Samuel H. Elbert e Torben Monberg publicam em Honolulu, em 1965, as tradições orais de Rennell e Bellona nas palavras de quem as contou, com tradução inglesa em colunas paralelas. O volume sai pela University of Hawaii Press com o Museu Nacional da Dinamarca. As ilhas ainda eram protetorado britânico.",
+    "fontes": [
+      "ol-elbert-monberg-canoas-1965"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slb-1975-historias-animais-bellona",
+    "titulo": "Histórias de animais da ilha de Bellona",
+    "tituloOriginal": "Animal stories from Bellona Island (Mungiki)",
+    "autor": "tradição oral, registrada por Rolf Kuschel",
+    "data": "1975",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "oral",
+    "textoMdx": "Rolf Kuschel reúne em Copenhague, em 1975, contos de animais da ilha de Bellona, Mungiki na língua local, com texto em rennellês e inglês. A edição do Museu Nacional da Dinamarca traz ilustrações de Sengeika Tepuke. Bellona seguia no protetorado britânico, três anos antes da independência.",
+    "fontes": [
+      "ol-kuschel-bellona-1975"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slb-1981-moca-civilizada",
+    "titulo": "A moça civilizada",
+    "tituloOriginal": "Civilized girl",
+    "autor": "Jully Sipolo",
+    "data": "1981",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Jully Sipolo publicados em Suva em 1981 pela South Pacific Creative Arts Society. A folha de rosto traz o nome Jully Sipolo. A ficha descreve a coletânea como a voz das mulheres das Ilhas Salomão, três anos depois da independência de 1978.",
+    "fontes": [
+      "ol-sipolo-civilized-girl-1981"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "slb-1985-duas-vezes-ressurreicao",
+    "titulo": "Duas vezes ressurreição",
+    "tituloOriginal": "Two times resurrection",
+    "autor": "Rexford T. Orotaloa",
+    "data": "1985",
+    "paises": [
+      "SLB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Rexford T. Orotaloa publicado em 1985 em Honiara, em coedição do Centro das Ilhas Salomão da University of the South Pacific e da Norman Bros. Sai quatro anos depois de A alternativa, de John Saunana, nos primeiros anos do país independente.",
+    "fontes": [
+      "ol-orotaloa-ressurreicao-1985",
+      "mclaren-literaturas-do-pacifico"
+    ],
+    "eventos": []
+  }
+]

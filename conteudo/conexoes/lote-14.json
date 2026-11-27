@@ -1,0 +1,254 @@
+[
+  {
+    "de": "slv-1524-acajutla",
+    "para": "slv-1525-fundacao-de-san-salvador",
+    "tipo": "levou-a",
+    "nota": "Ferido em Acajutla, Alvarado recua, e a conquista segue em campanhas sucessivas: em abril de 1525 Gonzalo de Alvarado funda San Salvador no vale de Cuscatlán.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "slv-1871-revolucao-liberal",
+    "para": "slv-1881-extincao-das-comunidades",
+    "tipo": "levou-a",
+    "nota": "O regime liberal aberto por González desmonta a propriedade coletiva, e a lei de 1881 extingue a personalidade jurídica das comunidades indígenas e manda lotear suas terras.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "slv-1881-extincao-das-comunidades",
+    "para": "slv-1882-extincao-dos-ejidos",
+    "tipo": "levou-a",
+    "nota": "A lei de 1881 parte as terras das comunidades; o decreto de março de 1882 faz o mesmo com os ejidos municipais e completa a passagem à propriedade privada.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "hun-1848-revolucao-de-pest",
+    "para": "svk-1848-demandas-da-nacao-eslovaca",
+    "tipo": "levou-a",
+    "nota": "As leis de abril, saídas da revolução de Pest, instalam um ministério húngaro; em maio Štúr lê em Mikuláš as Demandas de autonomia, que Budapeste recusa.",
+    "fontes": [
+      "stanislav-kirschbaum-eslovaquia"
+    ]
+  },
+  {
+    "de": "svk-1938-acordo-de-zilina",
+    "para": "svk-1939-estado-eslovaco",
+    "tipo": "levou-a",
+    "nota": "O governo autônomo de Tiso, instalado em Žilina, é o que Hitler convoca a Berlim e ameaça, até a assembleia declarar a independência em 14 de março de 1939.",
+    "fontes": [
+      "mary-heimann-czechoslovaquia"
+    ]
+  },
+  {
+    "de": "svk-1992-declaracao-de-soberania",
+    "para": "svk-1993-divorcio-de-veludo",
+    "tipo": "levou-a",
+    "nota": "A declaração de soberania de 17 de julho de 1992 e o acordo Mečiar–Klaus que a segue são o que a dissolução de 1º de janeiro de 1993 põe em vigor, sem referendo.",
+    "fontes": [
+      "stanislav-kirschbaum-eslovaquia"
+    ]
+  },
+  {
+    "de": "srb-1804-primeira-insurreicao",
+    "para": "srb-1815-segunda-insurreicao",
+    "tipo": "levou-a",
+    "nota": "A primeira insurreição é derrotada em 1813 e o poder otomano volta a Belgrado; em abril de 1815 Miloš Obrenović ergue a segunda para negociar a autonomia.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "mne-1918-podgorica",
+    "para": "srb-1918-reino-scs",
+    "tipo": "levou-a",
+    "nota": "A assembleia de Podgorica depõe os Petrović e vota a união incondicional com a Sérvia; cinco dias depois Montenegro entra no reino proclamado em Belgrado como parte dessa Sérvia.",
+    "fontes": [
+      "elizabeth-roberts-montenegro"
+    ]
+  },
+  {
+    "de": "srb-1974-constituicao",
+    "para": "srb-1989-revogacao-kosovo",
+    "tipo": "levou-a",
+    "nota": "A constituição de 1974 dá a Kosovo e à Voivodina veto e estatuto quase de república; as emendas de março de 1989, sob Milošević, retiram exatamente esse estatuto.",
+    "fontes": [
+      "tim-judah-servios"
+    ]
+  },
+  {
+    "de": "srb-1999-bombardeio-otan",
+    "para": "mkd-1999-refugiados-kosovo",
+    "tipo": "deslocou-para",
+    "nota": "Durante o bombardeio, mais de 250 mil albaneses fogem de Kosovo para a Macedônia e se concentram em campos no norte, perto de Blace.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "sdn-1881-batalha-aba",
+    "para": "sdn-1885-queda-cartum",
+    "tipo": "levou-a",
+    "nota": "A vitória do Mádi na ilha de Aba espalha a revolta pelo Sudão central, e em janeiro de 1885 as mesmas forças tomam Cartum e matam Gordon.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "de": "sdn-1885-queda-cartum",
+    "para": "sdn-1898-omdurman",
+    "tipo": "levou-a",
+    "nota": "O Estado mádi que passa a governar a partir de Omdurman depois da queda de Cartum é o que Kitchener destrói em setembro de 1898, ao derrotar o califa Abdullahi.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "de": "sdn-1898-omdurman",
+    "para": "sdn-1899-condominio",
+    "tipo": "levou-a",
+    "nota": "Omdurman derruba o Estado mádi, e em 19 de janeiro de 1899 o acordo anglo-egípcio cria o condomínio sobre o território reconquistado, com governador-geral nomeado por Londres.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "de": "ssd-1955-motim-torit",
+    "para": "ssd-1972-regiao-autonoma-juba",
+    "tipo": "levou-a",
+    "nota": "O motim de Torit abre a primeira guerra do Sul; o Acordo de Adis Abeba, em fevereiro de 1972, encerra essa guerra e cria a região autônoma com capital em Juba.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "de": "ssd-1972-regiao-autonoma-juba",
+    "para": "ssd-1983-motim-bor",
+    "tipo": "levou-a",
+    "nota": "A região autônoma de 1972 é o arranjo que rui em 1983, quando o 105º batalhão, mandado para o norte, se revolta perto de Bor e abre a segunda guerra.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "de": "ssd-1983-motim-bor",
+    "para": "ssd-2011-referendo",
+    "tipo": "levou-a",
+    "nota": "A segunda guerra, aberta com a revolta de Bor, termina no Acordo de Paz Abrangente de 2005, e o referendo de janeiro de 2011 executa a cláusula de autodeterminação desse acordo.",
+    "fontes": [
+      "acordo-paz-abrangente-2005-sudao"
+    ]
+  },
+  {
+    "de": "ssd-2011-referendo",
+    "para": "ssd-2011-independencia",
+    "tipo": "levou-a",
+    "nota": "O referendo de janeiro, com mais de 98% pela separação, é o que a declaração de independência de 9 de julho de 2011 cumpre em Juba.",
+    "fontes": [
+      "acordo-paz-abrangente-2005-sudao"
+    ]
+  },
+  {
+    "de": "sdn-2019-bashir-cai",
+    "para": "sdn-2021-golpe-burhan",
+    "tipo": "levou-a",
+    "nota": "A queda de Bashir instala a transição civil-militar; em outubro de 2021 Burhan dissolve o Conselho Soberano e o governo dessa transição e prende Hamdok.",
+    "fontes": [
+      "aljazeera-sudao-2021"
+    ]
+  },
+  {
+    "de": "sle-1787-provincia-liberdade",
+    "para": "sle-1792-freetown",
+    "tipo": "levou-a",
+    "nota": "O assentamento de 1787 é queimado em 1789; em março de 1792 a Companhia de Serra Leoa reocupa o sítio com os colonos da Nova Escócia e funda Freetown.",
+    "fontes": [
+      "joe-alie-serra-leoa"
+    ]
+  },
+  {
+    "de": "sle-1792-freetown",
+    "para": "sle-1808-colonia-coroa",
+    "tipo": "levou-a",
+    "nota": "Freetown, fundada pela companhia em 1792, passa em 1º de janeiro de 1808 ao controle direto da Coroa, quando a companhia entrega a colônia.",
+    "fontes": [
+      "joe-alie-serra-leoa"
+    ]
+  },
+  {
+    "de": "sle-1896-protetorado",
+    "para": "sle-1898-guerra-imposto",
+    "tipo": "levou-a",
+    "nota": "O protetorado de 1896 cria a administração do interior, e o imposto sobre as casas cobrado pelos chefes que ela nomeia é o que a revolta de Bai Bureh enfrenta em 1898.",
+    "fontes": [
+      "joe-alie-serra-leoa"
+    ]
+  },
+  {
+    "de": "lbr-1989-taylor",
+    "para": "sle-1991-invasao-ruf",
+    "tipo": "levou-a",
+    "nota": "Taylor, em guerra na Libéria desde dezembro de 1989, apoia Foday Sankoh, e a RUF invade Serra Leoa por Kailahun em março de 1991 a partir do território liberiano.",
+    "fontes": [
+      "colin-waugh-taylor-liberia"
+    ]
+  },
+  {
+    "de": "sle-2000-operacao-palliser",
+    "para": "sle-2002-fim-da-guerra",
+    "tipo": "levou-a",
+    "nota": "A Palliser contém a ofensiva sobre Freetown e, com a prisão de Sankoh em maio de 2000, abre o desarmamento que Kabbah encerra ao declarar a guerra finda em janeiro de 2002.",
+    "fontes": [
+      "lansana-gberie-guerra-serra-leoa"
+    ]
+  },
+  {
+    "de": "som-1950-tutela-italiana",
+    "para": "som-1960-uniao-republica",
+    "tipo": "levou-a",
+    "nota": "A tutela de 1950 é um mandato de dez anos para preparar a independência, e em 1º de julho de 1960 a antiga Somália italiana une-se à Somalilândia britânica em Mogadiscio.",
+    "fontes": [
+      "im-lewis-somalia"
+    ]
+  },
+  {
+    "de": "som-1991-queda-siad-barre",
+    "para": "som-1992-restaurar-esperanca",
+    "tipo": "levou-a",
+    "nota": "A fuga de Barre deixa Mogadiscio sem Estado, partida entre milícias; em dezembro de 1992 os fuzileiros americanos desembarcam para proteger a ajuda durante a fome que se segue.",
+    "fontes": [
+      "im-lewis-somalia"
+    ]
+  },
+  {
+    "de": "slb-2019-troca-de-reconhecimento",
+    "para": "slb-2021-motins-de-honiara",
+    "tipo": "levou-a",
+    "nota": "O rompimento com Taiwan e o reconhecimento de Pequim, decididos por Sogavare em 2019, são o alvo do protesto de Malaita que em novembro de 2021 incendeia a Chinatown de Honiara.",
+    "fontes": [
+      "reuters-motins-honiara-2021"
+    ]
+  },
+  {
+    "de": "sur-1863-abolicao",
+    "para": "sur-1873-indianos",
+    "tipo": "levou-a",
+    "nota": "A abolição de 1863 deixa os libertos dez anos em aprendizado; ao fim desse prazo, em junho de 1873, chega a Paramaribo o primeiro navio de trabalhadores contratados da Índia.",
+    "fontes": [
+      "hoefte-suriname"
+    ]
+  },
+  {
+    "de": "sur-1980-golpe-bouterse",
+    "para": "sur-1982-dezembristas",
+    "tipo": "levou-a",
+    "nota": "O regime dos sargentos, no poder desde fevereiro de 1980, prende e executa quinze opositores no Forte Zeelandia em dezembro de 1982.",
+    "fontes": [
+      "hoefte-suriname"
+    ]
+  }
+]

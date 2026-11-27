@@ -1,0 +1,65 @@
+[
+  {
+    "id": "cod-1526-carta-de-afonso-i",
+    "titulo": "Carta de Afonso I a João III",
+    "autor": "Afonso I do Congo (Nzinga Mbemba)",
+    "data": "1526",
+    "paises": [
+      "COD"
+    ],
+    "genero": "carta",
+    "textoMdx": "Carta de Afonso I do Congo a D. João III de Portugal, pedindo que cessasse o envio de nobres e famílias do reino para o tráfico de escravos. Escrita em 1526 por um rei cristão, mostra a disputa sobre o comércio de pessoas no reino congolês.",
+    "fontes": [
+      "brasio-monumenta-missionaria-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cod-1973-entre-as-aguas",
+    "titulo": "Entre as águas",
+    "tituloOriginal": "Entre les eaux",
+    "autor": "V. Y. Mudimbe",
+    "data": "1973",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de V. Y. Mudimbe, filósofo congolês formado em Lovanium, publicado em Paris em 1973 pela Présence Africaine. Um padre católico se junta a uma guerrilha marxista, no Zaire de Mobutu, quando o partido único consolidava o regime e a Igreja disputava espaço com ele.",
+    "fontes": [
+      "encyclopedia-com-mudimbe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cod-1976-o-belo-imundo",
+    "titulo": "O belo imundo",
+    "tituloOriginal": "Le Bel Immonde",
+    "autor": "V. Y. Mudimbe",
+    "data": "1976",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Mudimbe, publicado em 1976 pela Présence Africaine. Passa-se num cenário de guerra civil que sucedeu a secessão de Katanga e não nomeia figuras históricas. Segundo parte da crítica, gira em torno de um ministro e de uma jovem universitária, em narrativa fragmentada.",
+    "fontes": [
+      "encyclopedia-com-mudimbe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cod-1979-a-fenda",
+    "titulo": "A fenda",
+    "tituloOriginal": "L'écart",
+    "autor": "V. Y. Mudimbe",
+    "data": "1979",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Terceiro romance de V. Y. Mudimbe, publicado em 1979, no Zaire de Mobutu. Como os anteriores, usa vários pontos de vista e uma narrativa fragmentada para tratar de poder, identidade e da memória de uma geração que vivia sob o partido único.",
+    "fontes": [
+      "encyclopedia-com-mudimbe"
+    ],
+    "eventos": []
+  }
+]

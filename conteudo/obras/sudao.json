@@ -1,0 +1,70 @@
+[
+  {
+    "id": "sdn-1966-mawsim-al-hijra-ila-al-shamal",
+    "titulo": "Estação da migração para o norte",
+    "tituloOriginal": "Mawsim al-hijra ila al-shamal",
+    "autor": "Al-Ṭayyib Ṣāliḥ",
+    "data": "1966",
+    "paises": [
+      "SDN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um narrador volta a uma aldeia do Nilo depois de anos de estudo na Inglaterra e descobre a história de Mustafa Saeed, que viveu em Londres entre conquistas e crimes. Publicado em Beirute em 1966, dez anos depois da independência, trata do colonialismo visto do Sudão.",
+    "fontes": [
+      "britannica-tayeb-salih"
+    ],
+    "eventos": [
+      "sdn-1956-independencia"
+    ]
+  },
+  {
+    "id": "sdn-1962-urs-al-zayn",
+    "titulo": "O casamento de Zein",
+    "tituloOriginal": "ʿUrs al-Zayn",
+    "autor": "Al-Ṭayyib Ṣāliḥ",
+    "data": "1962",
+    "paises": [
+      "SDN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de al-Ṭayyib Ṣāliḥ publicada em 1962. Zein, rapaz desajeitado e motivo de riso numa aldeia do norte do Sudão, junto ao Nilo, acaba casando com a moça mais disputada do lugar. O verbete da Britannica diz que o livro examina a autoridade e os códigos não escritos da vida da aldeia.",
+    "fontes": [
+      "britannica-tayeb-salih"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sdn-1999-the-translator",
+    "titulo": "A tradutora",
+    "tituloOriginal": "The Translator",
+    "autor": "Leila Aboulela",
+    "data": "1999",
+    "paises": [
+      "SDN",
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Leila Aboulela, The Translator, primeira edição em 1999 pela Polygon, em Edimburgo. Passa por sudaneses na Escócia, uma tradutora e uma viúva. Claire Chambers registra o livro, com Minaret, entre os indicados ao Orange Prize.",
+    "fontes": [
+      "chambers-british-muslim-fictions"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sdn-2005-minaret",
+    "titulo": "Minarete",
+    "tituloOriginal": "Minaret",
+    "autor": "Leila Aboulela",
+    "data": "2005",
+    "paises": [
+      "SDN",
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Leila Aboulela, Minaret, publicado em 2005. Chambers registra o livro, ao lado de The Translator, entre as indicações da autora ao Orange Prize. Sai no ano do acordo de paz entre o norte e o sul do Sudão.",
+    "fontes": [
+      "chambers-british-muslim-fictions"
+    ],
+    "eventos": []
+  }
+]

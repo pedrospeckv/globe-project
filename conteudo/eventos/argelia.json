@@ -1,0 +1,257 @@
+[
+  {
+    "id": "dza-1007-qala-beni-hammad",
+    "data": "1007",
+    "titulo": "Fundação da Qal'a dos Banu Hammad",
+    "ponto": [
+      4.79,
+      35.81
+    ],
+    "paises": [
+      "DZA"
+    ],
+    "textoMdx": "Hammad ibn Buluggin, governador berbere sanhaja a serviço dos ziridas, funda uma cidade fortificada nas montanhas do Hodna. Pouco depois rompe com os ziridas e faz da Qal'a a capital de uma dinastia própria, a hammadida. Ameaçada pelas tribos hilalianas, a capital é transferida para Béjaïa em 1090.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1152-almoadas-bejaia",
+    "data": "1152",
+    "titulo": "Os almôadas tomam Béjaïa",
+    "ponto": [
+      5.08,
+      36.75
+    ],
+    "paises": [
+      "DZA",
+      "MAR"
+    ],
+    "textoMdx": "O califa almôada Abd al-Mu'min, vindo do Marrocos, toma Béjaïa e encerra a dinastia hammadida. A conquista é um passo na unificação do Magrebe pelos almôadas, completada com a tomada de Mahdia, em 1160. Com a fragmentação almôada no século XIII, os Zayyanidas de Tlemcen e os Hafsidas de Túnis disputam o território da atual Argélia.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1516-oruc-argel",
+    "data": "1516",
+    "titulo": "Oruç Barbarossa toma Argel",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "TUR"
+    ],
+    "textoMdx": "Chamado pelos moradores de Argel contra a guarnição espanhola instalada na ilhota do Peñón, o corsário Oruç Reis toma a cidade e mata o chefe local. Depois da morte de Oruç, em 1518, o irmão Hayreddin põe Argel sob a suserania do sultão otomano, que lhe envia janízaros. Nasce a Regência de Argel, que dura até 1830.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1541-expedicao-carlos-v",
+    "data": "1541-10",
+    "titulo": "Fracasso da expedição de Carlos V contra Argel",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "ESP",
+      "TUR"
+    ],
+    "textoMdx": "Carlos V desembarca diante de Argel com uma frota de centenas de navios e mais de vinte mil soldados. Uma tempestade afunda parte da frota, e a chuva inutiliza a pólvora do exército em terra, que reembarca com grandes perdas. O fracasso consolida a Regência e o corso argelino no Mediterrâneo ocidental pelos dois séculos seguintes.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1827-golpe-de-leque",
+    "data": "1827-04-29",
+    "titulo": "O incidente do leque",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "Numa discussão sobre a dívida francesa pelo trigo fornecido por negociantes de Argel durante as guerras revolucionárias, o dei Hussein bate com um mata-moscas no cônsul da França, Pierre Deval. Paris responde com um bloqueio naval de três anos, e o governo de Carlos X usa o incidente como pretexto para a expedição de 1830.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1830-capitulacao-argel",
+    "data": "1830-07-05",
+    "titulo": "Capitulação de Argel",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "Três semanas depois do desembarque em Sidi Ferruch, o exército francês força o dei Hussein a assinar a capitulação de Argel. O dei parte para o exílio, os janízaros são expulsos e o tesouro da Regência é levado para a França. A ocupação, que começa como expedição punitiva, se estende ao interior nas décadas seguintes.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1847-rendicao-abd-el-kader",
+    "data": "1847-12-23",
+    "titulo": "Rendição de Abd el-Kader",
+    "ponto": [
+      -1.86,
+      35.09
+    ],
+    "paises": [
+      "DZA",
+      "FRA",
+      "MAR"
+    ],
+    "textoMdx": "Depois de quinze anos de guerra contra a ocupação francesa à frente de um Estado próprio no oeste, o emir Abd el-Kader, sem apoio do sultão do Marrocos, rende-se ao general Lamoricière perto de Sidi Brahim. Fica preso na França até 1852. Sem ele, a conquista avança sobre a Cabília e o sul, e a colonização agrícola europeia se expande.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1871-revolta-mokrani",
+    "data": "1871-03-16",
+    "titulo": "Revolta de Mokrani",
+    "ponto": [
+      4.76,
+      36.07
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "Aproveitando a derrota francesa para a Prússia, o chefe Mohamed el-Mokrani se levanta na Medjana, e a confraria Rahmaniyya leva a revolta à Cabília. A repressão termina em 1872 com execuções, deportações para a Nova Caledônia, multas coletivas e o confisco de centenas de milhares de hectares, entregues a colonos, entre eles refugiados da Alsácia-Lorena.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1945-setif",
+    "data": "1945-05-08",
+    "titulo": "Massacres de Sétif e Guelma",
+    "ponto": [
+      5.41,
+      36.19
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "No dia da vitória aliada na Europa, uma marcha em Sétif com bandeiras nacionalistas termina em tiros e na morte de colonos europeus. A repressão do exército, de milícias de colonos e da aviação, em Sétif, Guelma e Kherrata, mata milhares de argelinos nas semanas seguintes. A violência convence parte dos nacionalistas de que a independência só virá pelas armas.",
+    "fontes": [
+      "james-mcdougall-argelia",
+      "alistair-horne-guerra-argelia"
+    ]
+  },
+  {
+    "id": "dza-1954-toussaint-rouge",
+    "data": "1954-11-01",
+    "titulo": "Os ataques do 1º de novembro",
+    "ponto": [
+      6.35,
+      35.26
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "A recém-criada Frente de Libertação Nacional lança dezenas de ataques simultâneos contra quartéis, delegacias e instalações em todo o país, com foco no maciço do Aurès. Um proclamado distribuído na mesma noite exige a independência. O ministro do Interior, François Mitterrand, responde que a Argélia é a França. Começa a guerra de independência.",
+    "fontes": [
+      "alistair-horne-guerra-argelia"
+    ]
+  },
+  {
+    "id": "dza-1957-batalha-de-argel",
+    "data": "1957-01-07",
+    "titulo": "Paraquedistas recebem os poderes de polícia em Argel",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "Depois de atentados a bomba da FLN em cafés europeus, o governo entrega ao general Massu e à 10ª divisão de paraquedistas os poderes de polícia em Argel. Com prisões em massa e tortura sistemática, os paraquedistas desmontam a rede da FLN na Casbá até outubro. A vitória militar custa à França o apoio da opinião pública e de parte da comunidade internacional.",
+    "fontes": [
+      "alistair-horne-guerra-argelia"
+    ]
+  },
+  {
+    "id": "dza-1962-independencia",
+    "data": "1962-07-05",
+    "titulo": "Proclamação da independência",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA",
+      "FRA"
+    ],
+    "textoMdx": "Dois dias depois de a França reconhecer o resultado do referendo de autodeterminação previsto em Évian, a Argélia proclama a independência no aniversário de 132 anos da capitulação de Argel. Centenas de milhares de europeus deixam o país em 1962, e os harkis que ficam são alvo de represálias. A disputa entre facções da FLN termina com Ben Bella no poder.",
+    "fontes": [
+      "acordos-evian-1962",
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1965-golpe-boumediene",
+    "data": "1965-06-19",
+    "titulo": "Golpe de Houari Boumediene",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA"
+    ],
+    "textoMdx": "O ministro da Defesa e chefe do exército, Houari Boumediene, prende o presidente Ben Bella e assume o poder à frente de um Conselho da Revolução. O exército passa a ser o centro do poder político. O regime nacionaliza os hidrocarbonetos em 1971 e usa a renda do petróleo e do gás para financiar a industrialização estatal.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-1992-interrupcao-eleitoral",
+    "data": "1992-01-11",
+    "titulo": "O exército interrompe a eleição",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA"
+    ],
+    "textoMdx": "Com a Frente Islâmica de Salvação perto da maioria absoluta depois do primeiro turno das legislativas, os chefes militares forçam a renúncia do presidente Chadli Bendjedid e cancelam o segundo turno. A FIS é dissolvida em março. A interrupção abre uma guerra entre o Estado e grupos armados islamistas que mata dezenas de milhares de pessoas ao longo da década.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "id": "dza-2019-renuncia-bouteflika",
+    "data": "2019-04-02",
+    "titulo": "Bouteflika renuncia diante do Hirak",
+    "ponto": [
+      3.06,
+      36.78
+    ],
+    "paises": [
+      "DZA"
+    ],
+    "textoMdx": "Depois de seis semanas de manifestações de rua contra a candidatura a um quinto mandato, e de o chefe do Estado-Maior, Ahmed Gaïd Salah, pedir que ele fosse declarado incapaz, o presidente Abdelaziz Bouteflika renuncia. O presidente do Senado assume interinamente. Os protestos semanais, o Hirak, continuam contra a permanência da cúpula do regime.",
+    "fontes": [
+      "aljazeera-bouteflika-renuncia-2019"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "ago-1951-uanga-feitico",
+    "titulo": "Uanga, feitiço",
+    "tituloOriginal": "Uanga, feitiço",
+    "autor": "Óscar Ribas",
+    "data": "1951",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance folclórico que reúne lendas, costumes e crenças da sociedade luandense no fim do século XIX, em que o feitiço explica a vida e a morte. Publicado em 1951, é apontado como o primeiro romance folclórico angolano.",
+    "fontes": [
+      "britannica-ribas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ago-1963-luuanda",
+    "titulo": "Luuanda",
+    "tituloOriginal": "Luuanda",
+    "autor": "José Luandino Vieira",
+    "data": "1963",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "conto",
+    "textoMdx": "Três contos sobre os musseques de Luanda, escritos pelo autor preso pela PIDE na cadeia de São Paulo, em Luanda. Publicado em 1963, recebeu em 1965 o prêmio da Sociedade Portuguesa de Escritores, e o regime respondeu fechando a sociedade e proibindo o livro.",
+    "fontes": [
+      "britannica-luandino"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ago-1980-mayombe",
+    "titulo": "Mayombe",
+    "tituloOriginal": "Mayombe",
+    "autor": "Pepetela",
+    "data": "1980",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um grupo de guerrilheiros do MPLA na floresta de Mayombe, em Cabinda, durante a guerra contra o colonialismo português. Escrito no front nos anos 1970 e publicado só em 1980, na Angola já independente, usa vários narradores para mostrar divergências internas, racismo e machismo no movimento.",
+    "fontes": [
+      "britannica-pepetela"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "id": "bgr-681-fundacao-do-estado",
+    "data": "681",
+    "titulo": "Fundação do Estado búlgaro",
+    "ponto": [
+      27.12,
+      43.38
+    ],
+    "paises": [
+      "BGR"
+    ],
+    "textoMdx": "Depois de vencer um exército bizantino no delta do Danúbio, o cã Asparukh obriga Constantinopla a reconhecer por tratado o domínio dos búlgaros e das tribos eslavas ao sul do rio, mediante tributo anual. Pliska se torna o centro do novo canato. O Estado mistura a aristocracia búlgara de origem túrquica com a população eslava e cristã que já vivia ali.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-864-batismo-de-boris",
+    "data": "864",
+    "titulo": "Batismo de Boris I",
+    "ponto": [
+      27.12,
+      43.38
+    ],
+    "paises": [
+      "BGR",
+      "TUR"
+    ],
+    "textoMdx": "Pressionado por um exército bizantino, o cã Boris I aceita o batismo pelo rito de Constantinopla, entre 864 e 866 segundo as fontes, e impõe o cristianismo ao Estado. Reprime em seguida uma revolta de boiardos pagãos. Depois de negociar com Roma, obtém em 870 uma Igreja búlgara autônoma dentro da Igreja grega, e o cristianismo une búlgaros e eslavos sob uma só fé.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-893-concilio-de-preslav",
+    "data": "893",
+    "titulo": "Concílio de Preslav",
+    "ponto": [
+      26.83,
+      43.16
+    ],
+    "paises": [
+      "BGR"
+    ],
+    "textoMdx": "Um concílio convocado por Boris I depõe seu filho Vladimir, que tentava restaurar o paganismo, entrega o trono a Simeão, transfere a capital de Pliska para Preslav e adota a língua eslava, escrita no alfabeto dos discípulos de Cirilo e Metódio, na liturgia e na administração no lugar do grego. A escola de Preslav difunde essa escrita para os eslavos ortodoxos.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1014-batalha-de-kleidion",
+    "data": "1014-07-29",
+    "titulo": "Batalha de Kleidion",
+    "ponto": [
+      23.07,
+      41.39
+    ],
+    "paises": [
+      "BGR",
+      "GRC",
+      "MKD"
+    ],
+    "textoMdx": "No desfiladeiro de Kleidion, junto ao monte Belasitsa, o imperador Basílio II cerca o exército do czar Samuel. Segundo os cronistas bizantinos, manda cegar milhares de prisioneiros e os devolve ao czar, que morre dois meses depois. A resistência búlgara se desfaz, e em 1018 o último território do Primeiro Império é anexado por Bizâncio.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1185-levante-asen-pedro",
+    "data": "1185",
+    "titulo": "Levante de Asen e Pedro",
+    "ponto": [
+      25.63,
+      43.08
+    ],
+    "paises": [
+      "BGR",
+      "TUR"
+    ],
+    "textoMdx": "Em Tarnovo, os irmãos boiardos Asen e Pedro proclamam um levante contra o imperador Isaac II Ângelo, depois que ele recusou seu pedido de terras e lançou novos impostos. A revolta derrota as tropas bizantinas e funda o Segundo Império Búlgaro, com capital em Tarnovo. Em 1204 o czar Kaloyan recebe uma coroa do papa Inocêncio III.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1230-batalha-de-klokotnitsa",
+    "data": "1230-03-09",
+    "titulo": "Batalha de Klokotnitsa",
+    "ponto": [
+      25.45,
+      42
+    ],
+    "paises": [
+      "BGR",
+      "GRC"
+    ],
+    "textoMdx": "O czar Ivan Asen II derrota e captura Teodoro Comneno Ducas, governante de Epiro e Tessalônica, que tinha invadido a Bulgária. Em semanas os búlgaros ocupam a Trácia, a Macedônia e a Albânia. É o maior alcance territorial do Segundo Império, que domina os Bálcãs do mar Negro ao Adriático até as invasões mongóis de 1242.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1393-queda-de-tarnovo",
+    "data": "1393-07-17",
+    "titulo": "Queda de Tarnovo",
+    "ponto": [
+      25.63,
+      43.08
+    ],
+    "paises": [
+      "BGR",
+      "TUR"
+    ],
+    "textoMdx": "Depois de um cerco de três meses, o exército otomano do sultão Bayezid I toma Tarnovo, capital do czar Ivan Shishman. O patriarca Eutímio é exilado e o patriarcado búlgaro é extinto. Com a tomada de Vidin em 1396, depois da derrota dos cruzados em Nicópolis, a Bulgária inteira fica sob domínio otomano direto por quase cinco séculos.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1835-escola-de-gabrovo",
+    "data": "1835-01-02",
+    "titulo": "Primeira escola secular búlgara",
+    "ponto": [
+      25.32,
+      42.87
+    ],
+    "paises": [
+      "BGR"
+    ],
+    "textoMdx": "Com recursos dos comerciantes Vasil Aprilov e Nikolai Palauzov, abre em Gabrovo a primeira escola laica de ensino em língua búlgara, pelo método de ensino mútuo. Em poucas décadas centenas de escolas semelhantes surgem nas cidades búlgaras. A rede escolar forma a geração do Renascimento Nacional que luta por uma Igreja própria e depois pela independência.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1876-levante-de-abril",
+    "data": "1876-05-02",
+    "titulo": "Levante de Abril",
+    "ponto": [
+      24.35,
+      42.64
+    ],
+    "paises": [
+      "BGR",
+      "TUR",
+      "RUS"
+    ],
+    "textoMdx": "Revolucionários búlgaros antecipam o levante em Koprivshtitsa depois que a polícia otomana descobre a conspiração. A revolta é esmagada em semanas por tropas irregulares, que massacram civis em Batak e outras aldeias. A notícia dos massacres, divulgada na imprensa britânica, isola o império, e a Rússia declara guerra aos otomanos em abril de 1877.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1879-constituicao-de-tarnovo",
+    "data": "1879-04-28",
+    "titulo": "Constituição de Tarnovo",
+    "ponto": [
+      25.63,
+      43.08
+    ],
+    "paises": [
+      "BGR",
+      "RUS"
+    ],
+    "textoMdx": "A assembleia constituinte do principado autônomo criado pelo Tratado de Berlim aprova em Tarnovo uma constituição com parlamento unicameral, sufrágio masculino e direitos civis amplos. No dia seguinte elege como príncipe Alexandre de Battenberg. O texto vale, com interrupções, até 1947. A data é a do calendário gregoriano; no juliano, então em uso na Bulgária, era 16 de abril.",
+    "fontes": [
+      "rj-crampton-bulgaria",
+      "tratado-berlim-1878"
+    ]
+  },
+  {
+    "id": "bgr-1885-unificacao",
+    "data": "1885-09-18",
+    "titulo": "Unificação com a Rumélia Oriental",
+    "ponto": [
+      24.75,
+      42.15
+    ],
+    "paises": [
+      "BGR",
+      "TUR",
+      "SRB"
+    ],
+    "textoMdx": "Revolucionários e milicianos tomam o governo de Plovdiv, capital da província otomana autônoma da Rumélia Oriental, separada da Bulgária em Berlim, e proclamam a união com o principado. A Sérvia ataca em novembro e é derrotada em Slivnitsa. Em 1886 o sultão aceita a união de fato, contra a vontade da Rússia, que força a abdicação de Alexandre.",
+    "fontes": [
+      "rj-crampton-bulgaria",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "bgr-1943-deportacao-suspensa",
+    "data": "1943-03",
+    "titulo": "Suspensão da deportação dos judeus búlgaros",
+    "ponto": [
+      23.32,
+      42.7
+    ],
+    "paises": [
+      "BGR",
+      "DEU",
+      "MKD",
+      "GRC"
+    ],
+    "textoMdx": "Depois de protestos de deputados liderados pelo vice-presidente do parlamento, Dimitar Peshev, e da Igreja Ortodoxa, o governo suspende a deportação dos judeus do território búlgaro anterior a 1941, acertada com a Alemanha. Os judeus da Macedônia e da Trácia ocupadas pela Bulgária são deportados no mesmo mês para Treblinka. Os do reino sobrevivem à guerra.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1946-fim-da-monarquia",
+    "data": "1946-09-08",
+    "titulo": "Referendo abole a monarquia",
+    "ponto": [
+      23.32,
+      42.7
+    ],
+    "paises": [
+      "BGR",
+      "RUS"
+    ],
+    "textoMdx": "Sob o governo da Frente Patriótica, dominada pelos comunistas desde o golpe de setembro de 1944 e com o Exército Vermelho no país, um referendo abole a monarquia. O czar Simeão II, de nove anos, parte para o exílio, e a República Popular é proclamada em 15 de setembro. Até 1947 a oposição agrária é eliminada e seu líder, Nikola Petkov, enforcado.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1989-queda-de-zhivkov",
+    "data": "1989-11-10",
+    "titulo": "Queda de Todor Zhivkov",
+    "ponto": [
+      23.32,
+      42.7
+    ],
+    "paises": [
+      "BGR",
+      "TUR"
+    ],
+    "textoMdx": "Um dia depois da abertura do Muro de Berlim, o comitê central do Partido Comunista afasta Todor Zhivkov, no poder desde 1954. Meses antes, a campanha de assimilação forçada dos turcos búlgaros tinha levado mais de 300 mil deles a atravessar para a Turquia. O partido abandona o monopólio do poder, muda de nome e vence a eleição livre de junho de 1990.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  },
+  {
+    "id": "bgr-1991-nova-constituicao",
+    "data": "1991-07-12",
+    "titulo": "Constituição de 1991",
+    "ponto": [
+      23.32,
+      42.7
+    ],
+    "paises": [
+      "BGR"
+    ],
+    "textoMdx": "A Grande Assembleia Nacional eleita em 1990 aprova a constituição da República da Bulgária: república parlamentar, presidente eleito por voto direto, tribunal constitucional e proibição de partidos formados em base étnica ou religiosa. Em outubro, a União das Forças Democráticas vence a eleição e forma o primeiro governo não comunista desde 1944.",
+    "fontes": [
+      "rj-crampton-bulgaria"
+    ]
+  }
+]

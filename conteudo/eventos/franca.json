@@ -1,0 +1,186 @@
+[
+  {
+    "id": "queda-bastilha",
+    "data": "1789-07-14",
+    "titulo": "Queda da Bastilha",
+    "ponto": [
+      2.369,
+      48.853
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "A tomada da fortaleza-prisão, que abrigava sete presos, tem peso simbólico muito maior que militar: marca o momento em que a multidão parisiense passa a ser ator político. A data é o feriado nacional francês."
+  },
+  {
+    "id": "fra-1214-bouvines",
+    "data": "1214-07-27",
+    "titulo": "Batalha de Bouvines",
+    "ponto": [
+      3.2,
+      50.58
+    ],
+    "paises": [
+      "FRA",
+      "GBR",
+      "DEU"
+    ],
+    "textoMdx": "Em 27 de julho de 1214, perto de Bouvines, na Flandres, Filipe Augusto derrota a coligação formada pelo imperador Otão IV, pelo conde de Flandres e financiada por João da Inglaterra, ausente do campo. A vitória consolida o ganho de 1204, quando o rei confiscou Normandia, Anjou e Touraine do vassalo Plantageneta julgado faltoso. O poder real deixa de ser o de um senhor entre outros no norte do reino, e a monarquia francesa passa a ter margem para impor justiça e imposto.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-1429-orleans",
+    "data": "1429-05-08",
+    "titulo": "Fim do cerco de Orléans",
+    "ponto": [
+      1.9,
+      47.9
+    ],
+    "paises": [
+      "FRA",
+      "GBR"
+    ],
+    "textoMdx": "Em 8 de maio de 1429 as forças inglesas abandonam o cerco de Orléans, iniciado em outubro de 1428. Joana d'Arc, camponesa de Domrémy que convencera a corte de Chinon, entra na cidade dias antes e participa dos combates. Em julho Carlos VII é sagrado em Reims, rito que faltava para que fosse rei aos olhos do reino. A guerra continua por vinte e quatro anos, mas a iniciativa passa ao lado francês, que a encerra com artilharia em Castillon.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-1598-edito-de-nantes",
+    "data": "1598-04-13",
+    "titulo": "Edito de Nantes",
+    "ponto": [
+      -1.55,
+      47.22
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "Em 13 de abril de 1598 Henrique IV assina em Nantes o edito que concede aos protestantes culto em locais determinados, direitos civis e praças de segurança, encerrando oito guerras civis religiosas abertas em 1562. O rei, criado protestante, converteu-se para poder reinar. O texto não é tolerância plena: o culto segue proibido em Paris e em parte das cidades. Luís XIV revoga o edito em 1685, e entre duzentas e trezentas mil pessoas deixam o reino.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-1804-codigo-civil",
+    "data": "1804-03-21",
+    "titulo": "Promulgação do Código Civil",
+    "ponto": [
+      2.35,
+      48.86
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "Em 21 de março de 1804 é promulgado o Código Civil dos Franceses, que fixa numa redação clara a igualdade civil, a propriedade e o casamento laico, e passa a valer também onde o exército francês chega. O mesmo texto submete a mulher casada à autoridade do marido e à incapacidade jurídica. É a peça mais copiada da era napoleônica, adotada por dezenas de países ao longo do século XIX, e carrega as duas coisas ao mesmo tempo.",
+    "fontes": [
+      "codigo-civil-1804"
+    ]
+  },
+  {
+    "id": "fra-1905-separacao",
+    "data": "1905-12-09",
+    "titulo": "Lei de separação entre Igrejas e Estado",
+    "ponto": [
+      2.35,
+      48.86
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "Em 9 de dezembro de 1905 é promulgada a lei que encerra o financiamento público dos cultos, transfere os bens eclesiásticos a associações e garante o livre exercício de qualquer religião. A disputa com o Vaticano se arrasta, e o inventário dos bens provoca conflitos em paróquias do oeste. A laicidade que sai dali organiza o ensino público e volta ao debate em cada geração, dos símbolos religiosos na escola à dissimulação do rosto em 2010.",
+    "fontes": [
+      "lei-separacao-1905"
+    ]
+  },
+  {
+    "id": "fra-1942-velodromo-de-inverno",
+    "data": "1942-07-16",
+    "titulo": "Batida do Velódromo de Inverno",
+    "ponto": [
+      2.36,
+      48.85
+    ],
+    "paises": [
+      "FRA",
+      "DEU"
+    ],
+    "textoMdx": "Em 16 e 17 de julho de 1942 policiais franceses prendem mais de treze mil judeus em Paris e arredores; cerca de oito mil são concentrados no Velódromo de Inverno, entre eles mais de quatro mil crianças que nenhuma autoridade alemã havia pedido. Os adultos são enviados aos campos do Loiret e a Drancy, e de lá para os campos no leste; as crianças seguem depois. A operação é executada pela polícia do Estado francês, com arquivos preparados pela própria administração desde os estatutos de 1940.",
+    "fontes": [
+      "paxton-vichy"
+    ]
+  },
+  {
+    "id": "fra-1951-ceca",
+    "data": "1951-04-18",
+    "titulo": "Assinatura do tratado da CECA",
+    "ponto": [
+      2.35,
+      48.86
+    ],
+    "paises": [
+      "FRA",
+      "DEU",
+      "ITA",
+      "BEL",
+      "NLD",
+      "LUX"
+    ],
+    "textoMdx": "Em 18 de abril de 1951, no Quai d'Orsay, França, Alemanha Ocidental, Itália, Bélgica, Holanda e Luxemburgo assinam o tratado que põe o carvão e o aço sob uma autoridade comum, com poder de decidir sobre preços e produção. A proposta fora lançada por Robert Schuman em 1950 para tornar a guerra materialmente impossível. O tratado entra em vigor em 1952.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-1962-evian",
+    "data": "1962-03-18",
+    "titulo": "Acordos de Évian",
+    "ponto": [
+      6.6,
+      46.4
+    ],
+    "paises": [
+      "FRA",
+      "DZA"
+    ],
+    "textoMdx": "Em 18 de março de 1962, em Évian-les-Bains, o governo francês e o governo provisório argelino assinam o acordo que encerra a guerra iniciada em 1954: cessar-fogo, autodeterminação e cooperação econômica. Em abril um referendo aprova a medida na França, e em julho a Argélia se torna independente. Cerca de um milhão de europeus deixam o país em poucos meses, e os harkis, argelinos que serviram à França, são em grande parte desmobilizados e abandonados.",
+    "fontes": [
+      "stora-guerra-argelia"
+    ]
+  },
+  {
+    "id": "fra-843-verdun",
+    "data": "843-08-10",
+    "titulo": "Tratado de Verdun",
+    "ponto": [
+      5.38,
+      49.16
+    ],
+    "paises": [
+      "FRA",
+      "DEU"
+    ],
+    "textoMdx": "Em agosto de 843, data tradicionalmente fixada em 10, em Verdun, os três filhos sobreviventes de Luís, o Piedoso, dividem o império carolíngio. Carlos, o Calvo, fica com a parte ocidental, a que a historiografia posterior trata como embrião territorial da França; Lotário recebe a faixa do meio e Luís, a oriental. A partilha é um acerto de herança entre irmãos sobre rendas, abadias e condados, e a linha que ela fixa se desfaz e refaz nas gerações seguintes.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-987-hugo-capeto",
+    "data": "987-07-03",
+    "titulo": "Sagração de Hugo Capeto em Noyon",
+    "ponto": [
+      3,
+      49.58
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "Em 3 de julho de 987, na catedral de Noyon, Hugo Capeto é sagrado rei dos francos, semanas depois de ter sido eleito pelos grandes do reino com o apoio do arcebispo Adalberão de Reims. A eleição deixa de lado Carlos da Baixa Lorena, herdeiro de sangue. A dinastia que sai dali governa por mais de oito séculos, e o reino que ela herda cabe quase todo entre Paris e Orléans, com castelães do próprio domínio real disputando a coroa em armas.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  }
+]

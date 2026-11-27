@@ -1,0 +1,66 @@
+[
+  {
+    "id": "rwa-1951-a-poesia-dinastica-do-ruanda",
+    "titulo": "A poesia dinástica do Ruanda",
+    "tituloOriginal": "La Poésie dynastique au Rwanda",
+    "autor": "Alexis Kagame",
+    "data": "1951",
+    "paises": [
+      "RWA"
+    ],
+    "genero": "oral",
+    "textoMdx": "Estudo de Alexis Kagame sobre a poesia oral de corte do Ruanda, recolhida por ele desde 1936 e publicada em Bruxelas em 1951. Os poemas exaltam os reis da dinastia nyiginya e suas façanhas, e fixam uma memória da realeza num período de administração belga.",
+    "fontes": [
+      "britannica-kagame"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rwa-1969-introducao-aos-generos-liricos",
+    "titulo": "Introdução aos grandes gêneros líricos do antigo Ruanda",
+    "tituloOriginal": "Introduction aux grands genres lyriques de l'ancien Rwanda",
+    "autor": "Alexis Kagame",
+    "data": "1969",
+    "paises": [
+      "RWA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Obra de Alexis Kagame que classifica a poesia oral do antigo Ruanda em gêneros, como a poesia pastoral, a guerreira e a dinástica. Publicada em 1969, sob a Primeira República de Kayibanda, registra uma tradição poética que a independência de 1962 deixava para trás.",
+    "fontes": [
+      "britannica-kagame"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rwa-2006-inyenzi-ou-as-baratas",
+    "titulo": "Inyenzi ou as baratas",
+    "tituloOriginal": "Inyenzi ou les cafards",
+    "autor": "Scholastique Mukasonga",
+    "data": "2006",
+    "paises": [
+      "RWA"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Scholastique Mukasonga sobre a infância em Nyamata, onde a família foi deportada em 1960 para Bugesera. O título era o termo que extremistas hutus usavam para os tutsis, e o livro trata das perseguições que antecederam o genocídio de 1994. Publicado em Paris em 2006.",
+    "fontes": [
+      "aflit-mukasonga"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rwa-2012-notre-dame-du-nil",
+    "titulo": "Notre-Dame do Nil",
+    "tituloOriginal": "Notre-Dame du Nil",
+    "autor": "Scholastique Mukasonga",
+    "data": "2012",
+    "paises": [
+      "RWA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Scholastique Mukasonga, publicado em 2012 pela Gallimard e premiado com o Renaudot. Passa-se num internato católico de meninas no Ruanda dos anos 1970, onde a divisão entre hutus e tutsis ganha forma antes do genocídio de 1994.",
+    "fontes": [
+      "aflit-mukasonga"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "isl-1222-edda-em-prosa",
+    "titulo": "Edda em prosa",
+    "tituloOriginal": "Snorra Edda",
+    "autor": "Snorri Sturluson",
+    "data": "1222",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Snorri Sturluson compõe em Reykjaholt, por volta de 1222, um manual de poesia para um tempo cristão em que os escaldos já não eram entendidos. No diálogo de Gylfi, os deuses contam a origem do mundo, as viagens de Thor e o Ragnarok. O livro guarda os mitos da ilha no fim da comunidade livre, antes da submissão ao rei da Noruega.",
+    "fontes": [
+      "britannica-edda"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isl-1270-edda-poetica",
+    "titulo": "Edda poética",
+    "tituloOriginal": "Sæmundar Edda",
+    "autor": "anônimo",
+    "data": "1270",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "O Codex Regius, de cerca de 1270, já sob o rei da Noruega, reúne poemas de deuses e de heróis que antes circulavam de boca em boca. A Völuspá percorre o mundo do nascimento ao crepúsculo dos deuses. Os poemas de Sigurd conservam a versão nórdica da lenda que, no sul, se chamou ciclo dos Nibelungos.",
+    "fontes": [
+      "britannica-literatura-islandesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isl-1666-hinos-da-paixao",
+    "titulo": "Hinos da Paixão",
+    "tituloOriginal": "Passíusálmar",
+    "autor": "Hallgrímur Pétursson",
+    "data": "1666",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Hallgrímur Pétursson, pastor em Saurbær e doente de lepra, imprime em 1666 cinquenta hinos da Paixão. Em cada hino a dor de Cristo e a do poeta se encontram. Na ilha sob o monopólio comercial da Dinamarca, os versos passam de casa em casa e continuam nos ofícios da Quaresma.",
+    "fontes": [
+      "britannica-petursson"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isl-1931-salka-valka",
+    "titulo": "Salka Valka",
+    "tituloOriginal": "Salka Valka",
+    "autor": "Halldór Laxness",
+    "data": "1931",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Salka Valka sai em dois volumes, em 1931 e 1932. Acompanha Salka, menina de um povoado de pescadores, do trabalho no cais à tentativa de organizar os pobres do lugar. Laxness escreve o livro depois dos anos nos Estados Unidos, e a costa islandesa aparece pelo salário, o peixe e a dependência de quem compra a produção.",
+    "fontes": [
+      "britannica-laxness"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isl-1934-gente-independente",
+    "titulo": "Gente independente",
+    "tituloOriginal": "Sjálfstætt fólk",
+    "autor": "Halldór Laxness",
+    "data": "1934",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Bjartur de Casas de Verão compra uma terra e passa a vida recusando dívida, patrão e vizinho, enquanto a família se desfaz. O primeiro volume sai em 1934 e o segundo em 1935, no reino ainda unido à Dinamarca. O título fala da autonomia desse camponês, no Estado que só se separa em 1944.",
+    "fontes": [
+      "britannica-laxness"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isl-1943-sino-da-islandia",
+    "titulo": "O sino da Islândia",
+    "tituloOriginal": "Íslandsklukkan",
+    "autor": "Halldór Laxness",
+    "data": "1943",
+    "paises": [
+      "ISL"
+    ],
+    "genero": "romance",
+    "textoMdx": "A trilogia começa em 1943, quando a união com a Dinamarca se aproximava do fim. A história recua ao século XVII: um camponês condenado, um coletor de manuscritos e uma mulher da elite se movem sob o monopólio comercial. O sino da ilha, dado em penhor, nomeia o livro no ano anterior à república.",
+    "fontes": [
+      "britannica-laxness"
+    ],
+    "eventos": [
+      "isl-1602-monopolio-comercial"
+    ]
+  }
+]

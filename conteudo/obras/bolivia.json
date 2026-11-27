@@ -1,0 +1,71 @@
+[
+  {
+    "id": "bol-1736-historia-da-villa-imperial-de-potosi",
+    "titulo": "História da Villa Imperial de Potosí",
+    "tituloOriginal": "Historia de la villa imperial de Potosí",
+    "autor": "Bartolomé Arzáns de Orsúa y Vela",
+    "data": "1736",
+    "paises": [
+      "BOL"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica de Potosí escrita por Arzáns entre c. 1705 e 1736, com o filho Diego concluindo os últimos oito dos 322 capítulos. O manuscrito ficou perdido por muito tempo e só saiu em 1965, pela Brown University, mostrando uma cidade montada sobre a prata do Alto Peru.",
+    "fontes": [
+      "arzans-historia-villa-imperial-1965"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bol-1885-juan-de-la-rosa",
+    "titulo": "Juan de la Rosa",
+    "tituloOriginal": "Juan de la Rosa",
+    "autor": "Nataniel Aguirre",
+    "data": "1885",
+    "paises": [
+      "BOL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Memórias de um veterano da independência, contadas da velhice, sobre a primeira insurreição de Cochabamba. Saiu em 1885 assinado só com as iniciais J. de la R., e a autoria de Aguirre, morto em 1888, foi reconhecida depois. Costuma ser lido como romance nacional do pós-Guerra do Pacífico.",
+    "fontes": [
+      "ucm-juan-de-la-rosa-autoria"
+    ],
+    "eventos": [
+      "bol-1825-independencia"
+    ]
+  },
+  {
+    "id": "bol-1936-sangue-de-mestico",
+    "titulo": "Sangue de mestiços",
+    "tituloOriginal": "Sangre de mestizos",
+    "autor": "Augusto Céspedes",
+    "data": "1936",
+    "paises": [
+      "BOL"
+    ],
+    "genero": "conto",
+    "textoMdx": "Relatos da Guerra do Chaco escritos por Céspedes a partir do que viveu na frente de combate. Publicados em Santiago do Chile em 1936, reúnem histórias como El pozo, sobre soldados que cavam um poço no deserto, e mostram a tropa boliviana mestiça no front.",
+    "fontes": [
+      "atenea-sangre-de-mestizos-resenha",
+      "redalyc-cespedes-narrativa"
+    ],
+    "eventos": [
+      "bol-1934-corralito-de-villamontes"
+    ]
+  },
+  {
+    "id": "bol-1946-metal-do-diabo",
+    "titulo": "Metal do diabo",
+    "tituloOriginal": "Metal del diablo",
+    "autor": "Augusto Céspedes",
+    "data": "1946",
+    "paises": [
+      "BOL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Retrato romanceado do magnata do estanho Simón I. Patiño, uma das obras de maior sucesso de Céspedes. O livro mostra a mineração de estanho como eixo da economia boliviana, e a figura de um homem que concentrou o negócio do metal no país.",
+    "fontes": [
+      "redalyc-cespedes-narrativa"
+    ],
+    "eventos": []
+  }
+]

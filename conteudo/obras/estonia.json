@@ -1,0 +1,150 @@
+[
+  {
+    "id": "est-1857-kalevipoeg",
+    "titulo": "Kalevipoeg",
+    "autor": "Friedrich Reinhold Kreutzwald",
+    "data": "1857",
+    "paises": [
+      "EST"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em versos sobre o herói Kalevipoeg, reunida por Kreutzwald a partir de cantos populares estonianos e publicada em partes de 1857 a 1861, em edição bilíngue. Saiu sob o Império Russo, quando a Estônia não tinha Estado próprio, e costuma ser apontada como marco da literatura em estoniano.",
+    "fontes": [
+      "britannica-kalevipoeg"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1880-tasuja",
+    "titulo": "O vingador",
+    "tituloOriginal": "Tasuja",
+    "autor": "Eduard Bornhöhe",
+    "data": "1880",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Eduard Bornhöhe, publicado em 1880. A história da literatura estoniana o registra como o primeiro romance histórico na língua. Saiu no Império Russo, no despertar nacional do século XIX, quando a epopeia Kalevipoeg, saída entre 1857 e 1861, já circulava em estoniano.",
+    "fontes": [
+      "britannica-literatura-estoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1916-maekula-piimamees",
+    "titulo": "O leiteiro de Mäeküla",
+    "tituloOriginal": "Mäeküla piimamees",
+    "autor": "Eduard Vilde",
+    "data": "1916",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Eduard Vilde, publicado em 1916. Trata outra vez a relação entre o senhor de terras e o servo, depois de uma trilogia histórica contra a ordem feudal dos alemães do Báltico. Saiu no fim do Império Russo, dois anos antes da independência estoniana.",
+    "fontes": [
+      "britannica-literatura-estoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1926-tode-ja-oigus",
+    "titulo": "Verdade e justiça",
+    "tituloOriginal": "Tõde ja õigus",
+    "autor": "Anton Hansen Tammsaare",
+    "data": "1926",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro volume de Verdade e justiça, de Anton Hansen Tammsaare, publicado em 1926. Os cinco livros saíram até 1933. A história da literatura estoniana descreve o conjunto como crônica ética e psicológica e põe Tammsaare à frente dos romancistas da república de 1920 a 1940.",
+    "fontes": [
+      "britannica-literatura-estoniana",
+      "britannica-artes-estonia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1936-nimed-marmortahvlil",
+    "titulo": "Nomes na lápide de mármore",
+    "tituloOriginal": "Nimed marmortahvlil",
+    "autor": "Albert Kivikas",
+    "data": "1936",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Albert Kivikas, publicado em 1936, sobre a guerra de libertação. Saiu na primeira república, dezoito anos depois da declaração de independência de 1918, quando a prosa realista voltava a narrar a guerra que tinha fundado o Estado.",
+    "fontes": [
+      "britannica-literatura-estoniana"
+    ],
+    "eventos": [
+      "est-1918-declaracao-de-independencia"
+    ]
+  },
+  {
+    "id": "est-1936-tolm-ja-tuli",
+    "titulo": "Poeira e fogo",
+    "tituloOriginal": "Tolm ja tuli",
+    "autor": "Betti Alver",
+    "data": "1936",
+    "paises": [
+      "EST"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas de Betti Alver, publicado em 1936. A história da literatura estoniana o cita no grupo Arbujad, atento ao lado intelectual e estético do verso, e aponta no livro o uso de imagens simbólicas. Saiu na primeira república, na mesma década da prosa de Tammsaare e de Kivikas.",
+    "fontes": [
+      "britannica-literatura-estoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1965-kollased-nommed",
+    "titulo": "Charnecas amarelas",
+    "tituloOriginal": "Kollased nõmmed",
+    "autor": "Kalju Lepik",
+    "data": "1965",
+    "paises": [
+      "EST"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Kalju Lepik publicados em 1965. A história da literatura estoniana o apresenta como autor experimental da geração irônica surgida no exílio, depois que mais da metade dos escritores estonianos deixou o país na Segunda Guerra. O livro saiu fora da Estônia soviética.",
+    "fontes": [
+      "britannica-literatura-estoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1978-keisri-hull",
+    "titulo": "O louco do czar",
+    "tituloOriginal": "Keisri hull",
+    "autor": "Jaan Kross",
+    "data": "1978",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jaan Kross sobre Timotheus Eberhard von Bock, publicado em Tallinn em 1978 pela Eesti Raamat. O catálogo nacional o registra como romance biográfico e histórico. Saiu na Estônia soviética, e a apresentação da cultura do país descreve a prosa de Kross nesse período como alegórica.",
+    "fontes": [
+      "ester-keisri-hull",
+      "britannica-artes-estonia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1993-piiririik",
+    "titulo": "Estado de fronteira",
+    "tituloOriginal": "Piiririik",
+    "autor": "Tõnu Õnnepalu",
+    "data": "1993",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tõnu Õnnepalu publicado em Tallinn em 1993, pela editora Tuum, com o pseudônimo Emil Tode na capa e no frontispício. Saiu dois anos depois da restauração da independência. A apresentação da cultura estoniana aponta Õnnepalu entre quem ganhou reconhecimento fora do país nos anos 1990.",
+    "fontes": [
+      "ester-piiririik",
+      "britannica-artes-estonia"
+    ],
+    "eventos": []
+  }
+]

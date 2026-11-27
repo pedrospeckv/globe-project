@@ -1,0 +1,98 @@
+[
+  {
+    "id": "pry-1960-hijo-de-hombre",
+    "titulo": "Filho do homem",
+    "tituloOriginal": "Hijo de hombre",
+    "autor": "Augusto Roa Bastos",
+    "data": "1960",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Augusto Roa Bastos sobre a história paraguaia vista de baixo, pela voz de camponeses. Publicado em Buenos Aires pela Losada em 1960, quando o autor vivia exilado na Argentina, onde morou entre 1947 e 1976.",
+    "fontes": [
+      "britannica-roa-bastos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pry-1974-yo-el-supremo",
+    "titulo": "Yo, el Supremo",
+    "tituloOriginal": "Yo el Supremo",
+    "autor": "Augusto Roa Bastos",
+    "data": "1974",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre José Gaspar de Francia, ditador do Paraguai de 1814 a 1840, contado em forma de monólogo do próprio ditador. Publicado em Buenos Aires pela Siglo XXI em 1974, enquanto o regime de Stroessner estava no poder, permite ler a ditadura do século XIX pela do seu tempo.",
+    "fontes": [
+      "britannica-roa-bastos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pry-1911-el-dolor-paraguayo",
+    "titulo": "A dor paraguaia",
+    "tituloOriginal": "El dolor paraguayo",
+    "autor": "Rafael Barrett",
+    "data": "1911",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Escritos de Rafael Barrett reunidos em Montevidéu em 1911, um ano depois da morte do autor. Denunciam o trabalho forçado nos ervais de erva-mate e a miséria camponesa do Paraguai nas primeiras décadas da república liberal, que Barrett conheceu como jornalista em Assunção.",
+    "fontes": [
+      "rodriguez-alcala-literatura-paraguaia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pry-1953-el-trueno-entre-las-hojas",
+    "titulo": "O trovão entre as folhas",
+    "tituloOriginal": "El trueno entre las hojas",
+    "autor": "Augusto Roa Bastos",
+    "data": "1953",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "conto",
+    "textoMdx": "Primeira coletânea de contos de Augusto Roa Bastos, publicada em 1953, no exílio em Buenos Aires, para onde a guerra civil de 1947 o levara. Os relatos descrevem a experiência paraguaia com ênfase na violência e na injustiça social. Ele também adaptou o livro como roteiro de cinema.",
+    "fontes": [
+      "britannica-roa-bastos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pry-1966-el-baldio",
+    "titulo": "O baldio",
+    "tituloOriginal": "El baldío",
+    "autor": "Augusto Roa Bastos",
+    "data": "1966",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Augusto Roa Bastos publicada em 1966, ainda no exílio em Buenos Aires, com Alfredo Stroessner no poder desde 1954. Os relatos tratam da vida de exilados paraguaios. Em alguns há denúncia das atrocidades da guerra civil.",
+    "fontes": [
+      "britannica-roa-bastos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pry-1993-el-fiscal",
+    "titulo": "O procurador",
+    "tituloOriginal": "El fiscal",
+    "autor": "Augusto Roa Bastos",
+    "data": "1993",
+    "paises": [
+      "PRY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Augusto Roa Bastos publicado em 1993, quatro anos depois do fim da ditadura de Alfredo Stroessner. A partir de 1989 o autor voltou a circular entre o Paraguai e a França. Também são desse período Vigilia del almirante (1992) e Contravida (1994). Em 1989 ele recebeu o Prêmio Cervantes.",
+    "fontes": [
+      "britannica-roa-bastos"
+    ],
+    "eventos": []
+  }
+]

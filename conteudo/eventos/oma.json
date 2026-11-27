@@ -1,0 +1,150 @@
+[
+  {
+    "id": "omn-751-imamado",
+    "data": "751",
+    "titulo": "Eleição do primeiro imã ibadita de Oman",
+    "ponto": [
+      57.53,
+      22.93
+    ],
+    "paises": [
+      "OMN"
+    ],
+    "textoMdx": "A comunidade ibadita do interior, reunida em torno de Nizwa, elege Julanda ibn Masud como imã, e a eleição inaugura a tradição do imamado omanense. Pela doutrina ibadita, o imã é escolhido pelos fiéis e não pela linhagem, o que dá ao interior uma autoridade religiosa própria. Wilkinson mostra que essa autoridade alterna com o poder comercial da costa.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "id": "omn-1507-mascate",
+    "data": "1507",
+    "titulo": "Afonso de Albuquerque toma Mascate",
+    "ponto": [
+      58.59,
+      23.61
+    ],
+    "paises": [
+      "OMN",
+      "PRT"
+    ],
+    "textoMdx": "Afonso de Albuquerque toma Mascate, principal porto da costa, para a Coroa portuguesa, e a cidade passa a servir de ponto de controle do comércio entre o golfo Pérsico e o oceano Índico. Portugal cobra taxas sobre o tráfego de mercadorias da região e disputa os portos com os governos locais. Wilkinson descreve o poder comercial marítimo como um dos polos da política omanense.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "id": "omn-1624-nasir",
+    "data": "1624",
+    "titulo": "Nasir bin Murshid e a dinastia Ya'ariba",
+    "ponto": [
+      57.42,
+      23.39
+    ],
+    "paises": [
+      "OMN"
+    ],
+    "textoMdx": "Nasir bin Murshid é eleito imã em Rustaq e inicia a dinastia Ya'ariba, que reúne as tribos do interior sob uma autoridade religiosa e militar. A nova dinastia passa a disputar com os portugueses o controle de Mascate e dos portos da costa. Os imãs do interior se tornam uma força marítima de peso no oceano Índico.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "id": "omn-1650-mascate",
+    "data": "1650",
+    "titulo": "Os ya'ariba tomam Mascate dos portugueses",
+    "ponto": [
+      58.59,
+      23.61
+    ],
+    "paises": [
+      "OMN",
+      "PRT"
+    ],
+    "textoMdx": "As forças do imã Sultão bin Sayf tomam a fortaleza de Mascate dos portugueses, que dominavam o porto havia mais de um século. A perda da cidade reduz a presença portuguesa no golfo a posições isoladas. Os ya'ariba passam a controlar o comércio do porto e a expandir sua influência para a costa da África Oriental.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "id": "omn-1920-seeb",
+    "data": "1920",
+    "titulo": "Tratado de Seeb entre o imã e o sultão",
+    "ponto": [
+      58.19,
+      23.67
+    ],
+    "paises": [
+      "OMN",
+      "GBR"
+    ],
+    "textoMdx": "O tratado de Seeb reconhece a autoridade do imã sobre o interior e a do sultão sobre Mascate e a costa, com a mediação do governo britânico. O acordo cria a divisão política entre o interior e a costa que persiste no século seguinte. Wilkinson mostra que a tensão entre o poder religioso do interior e o poder comercial da costa atravessa todo o acordo.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "id": "omn-1932-said-bin-taimur",
+    "data": "1932",
+    "titulo": "Said bin Taymur assume o sultanato",
+    "ponto": [
+      58.59,
+      23.61
+    ],
+    "paises": [
+      "OMN"
+    ],
+    "textoMdx": "Said bin Taymur sucede o pai no sultanato de Mascate e Omã. Durante um reinado de quase quarenta anos, ele mantém o país fechado: com pouquíssimas escolas e estradas e com pouca presença do Estado fora de Mascate. Rabi descreve esse isolamento, que segue até o crescimento da riqueza petrolífera e até a revolta de Dhofar.",
+    "fontes": [
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  },
+  {
+    "id": "omn-1957-jebel-akhdar",
+    "data": "1957",
+    "titulo": "Revolta do imamado no Jebel Akhdar",
+    "ponto": [
+      57.63,
+      23.12
+    ],
+    "paises": [
+      "OMN"
+    ],
+    "textoMdx": "Seguidores do imã Ghalib al-Hinai se levantam no Jebel Akhdar, no interior, e declaram o imamado independente do sultão. A revolta, que o governo só contém em 1959 com apoio militar britânico, mantém a região fora do controle da corte de Mascate. Rabi trata o episódio como parte da disputa entre o sultão e as lideranças do interior.",
+    "fontes": [
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  },
+  {
+    "id": "omn-1965-dhofar",
+    "data": "1965",
+    "titulo": "Início da revolta de Dhofar",
+    "ponto": [
+      54.09,
+      17.02
+    ],
+    "paises": [
+      "OMN"
+    ],
+    "textoMdx": "A Frente de Libertação de Dhofar inicia ataques em 1965 contra postos do sultanato na província do sul. A guerra, que dura até 1975, combina guerrilha de orientação marxista e apoio de países vizinhos. Rabi apresenta a revolta de Dhofar como o fator que precipita o golpe palaciano de 1970.",
+    "fontes": [
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  },
+  {
+    "id": "omn-1970-qaboos",
+    "data": "1970-07-23",
+    "titulo": "Qaboos bin Said depõe o pai",
+    "ponto": [
+      54.09,
+      17.02
+    ],
+    "paises": [
+      "OMN",
+      "GBR"
+    ],
+    "textoMdx": "Qaboos bin Said, filho do sultão Said bin Taymur, depõe o pai num golpe palaciano, com apoio de militares e do governo britânico. Ele assume o sultanato e promete modernizar o país. Com a receita do petróleo, o novo sultão inicia a construção de escolas, hospitais e estradas, e o país passa a se chamar Sultanato de Omã.",
+    "fontes": [
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  }
+]

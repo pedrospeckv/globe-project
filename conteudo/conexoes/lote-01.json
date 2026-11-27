@@ -1,0 +1,261 @@
+[
+  {
+    "de": "ago-1641-holandeses-luanda",
+    "para": "brasil-holandes",
+    "tipo": "parte-de",
+    "nota": "A frota da Companhia das Índias Ocidentais sai do Recife e toma Luanda para abastecer de escravizados os engenhos de Pernambuco.",
+    "fontes": [
+      "linda-heywood-njinga",
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "de": "ago-1648-salvador-correia",
+    "para": "brasil-holandes",
+    "tipo": "parte-de",
+    "nota": "A expedição armada no Rio de Janeiro retoma Luanda e corta o porto de escravizados de que a Companhia dependia no Nordeste, ainda sob ocupação neerlandesa.",
+    "fontes": [
+      "linda-heywood-njinga",
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "de": "ago-1641-holandeses-luanda",
+    "para": "ago-1648-salvador-correia",
+    "tipo": "levou-a",
+    "nota": "A ocupação neerlandesa de Luanda, feita para abastecer Pernambuco, é o que a expedição de Salvador Correia, saída do Rio, desfaz ao retomar o porto.",
+    "fontes": [
+      "linda-heywood-njinga"
+    ]
+  },
+  {
+    "de": "prt-1974-revolucao-dos-cravos",
+    "para": "ago-1975-independencia",
+    "tipo": "levou-a",
+    "nota": "A queda de Caetano abre a descolonização, e um ano e meio depois o MPLA proclama em Luanda a independência enquanto a guerra com a FNLA e a UNITA já está em curso.",
+    "fontes": [
+      "birmingham-historia-portugal",
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "de": "ago-1988-cuito-cuanavale",
+    "para": "nam-1990-independencia",
+    "tipo": "levou-a",
+    "nota": "O impasse de Cuito Cuanavale leva às negociações de 1988, que trocam a retirada cubana de Angola pela independência da Namíbia, proclamada em 1990.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "de": "ago-2002-morte-savimbi",
+    "para": "ago-2002-memorando-luena",
+    "tipo": "levou-a",
+    "nota": "Morto Savimbi, os comandantes da UNITA aceitam o cessar-fogo, e em abril assinam o memorando do Luena, que desmobiliza a guerrilha.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "de": "are-1820-tratado-maritimo-geral",
+    "para": "are-1853-tregua-maritima-perpetua",
+    "tipo": "levou-a",
+    "nota": "O tratado de 1820 proíbe a pirataria aos xeques da costa, as tréguas de 1835 suspendem a guerra no mar por estação, e o acordo de 1853 torna essa trégua perpétua.",
+    "fontes": [
+      "christopher-davidson-emirados"
+    ]
+  },
+  {
+    "de": "are-1968-anuncio-da-retirada-britanica",
+    "para": "are-1971-fundacao-da-federacao",
+    "tipo": "levou-a",
+    "nota": "O anúncio de que a Grã-Bretanha deixa o Golfo até 1971 abre a negociação da federação, que os seis emirados fundam em dezembro, já sem Bahrein e Catar.",
+    "fontes": [
+      "christopher-davidson-emirados"
+    ]
+  },
+  {
+    "de": "are-1968-anuncio-da-retirada-britanica",
+    "para": "qat-1971-independencia",
+    "tipo": "levou-a",
+    "nota": "O anúncio da retirada britânica e o fracasso da federação com Bahrein e os emirados da Trégua levam o Catar a declarar independência e encerrar o tratado de 1916.",
+    "fontes": [
+      "allen-fromherz-catar"
+    ]
+  },
+  {
+    "de": "alb-1468-morte-skanderbeg",
+    "para": "alb-1478-queda-kruja",
+    "tipo": "levou-a",
+    "nota": "Sem Skanderbeg a coalizão dos senhores se desfaz, e Kruja, que resistira a três cercos em vida dele, rende-se por fome em 1478.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "de": "alb-1478-queda-kruja",
+    "para": "alb-1479-rendicao-shkoder",
+    "tipo": "levou-a",
+    "nota": "A queda de Kruja deixa Mehmed II livre para cercar Shkodër, e a paz de 1479 faz Veneza entregar a cidade aos otomanos.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "de": "alb-1939-invasao-italiana",
+    "para": "alb-1944-libertacao-tirana",
+    "tipo": "levou-a",
+    "nota": "O desembarque italiano abre a ocupação, passada à Alemanha em 1943, que o Exército de Libertação Nacional encerra ao tomar Tirana em novembro de 1944.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "de": "aze-1804-tomada-ganja",
+    "para": "aze-1813-tratado-gulistan",
+    "tipo": "levou-a",
+    "nota": "A tomada de Ganja, canato sob suserania persa, provoca a primeira guerra russo-persa, encerrada em Gulistan com o reconhecimento da posse russa dos canatos ao norte do Araxes.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "de": "aze-1813-tratado-gulistan",
+    "para": "irn-1828-turcomenchai",
+    "tipo": "levou-a",
+    "nota": "A Pérsia reabre a guerra em 1826 para reverter Gulistan e, derrotada, cede em Turcomenchai Erevan e Nakhichevan, fixando a fronteira no Araxes.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao",
+      "abbas-amanat-ira"
+    ]
+  },
+  {
+    "de": "aze-1918-dias-de-marco",
+    "para": "aze-1918-exercito-islamico-baku",
+    "tipo": "levou-a",
+    "nota": "A matança de muçulmanos nos Dias de Março leva os líderes do Musavat a buscar o exército otomano, que em setembro toma Baku e instala ali o governo da república.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "de": "aze-1923-criacao-nkao",
+    "para": "arm-1988-movimento-karabakh",
+    "tipo": "levou-a",
+    "nota": "A região autônoma criada em 1923, de maioria armênia e sem ligação territorial com a Armênia, é a base do pedido de transferência que enche Erevan em 1988.",
+    "fontes": [
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "de": "arg-1806-reconquista",
+    "para": "arg-1810-revolucao-de-maio",
+    "tipo": "levou-a",
+    "nota": "As milícias criollas armadas para retomar Buenos Aires em 1806 são a força que, em maio de 1810, pressiona o cabildo a depor o vice-rei Cisneros.",
+    "fontes": [
+      "rock-argentina"
+    ]
+  },
+  {
+    "de": "arg-1810-revolucao-de-maio",
+    "para": "arg-1816-independencia-tucuman",
+    "tipo": "levou-a",
+    "nota": "A Junta de maio abre as guerras de independência, e o congresso de Tucumán declara independentes as Províncias Unidas que essa guerra já separava da Espanha.",
+    "fontes": [
+      "rock-argentina"
+    ]
+  },
+  {
+    "de": "arg-1976-golpe",
+    "para": "arg-1985-julgamento-juntas",
+    "tipo": "levou-a",
+    "nota": "A junta que depõe Isabel Perón em 1976 é a que a Câmara Federal condena em 1985, com base nos desaparecimentos documentados pela CONADEP.",
+    "fontes": [
+      "conadep-nunca-mais",
+      "romero-argentina-contemporanea"
+    ]
+  },
+  {
+    "de": "aus-1851-corrida-do-ouro",
+    "para": "aus-1854-eureka",
+    "tipo": "levou-a",
+    "nota": "A corrida do ouro enche Ballarat de mineiros sujeitos à licença, e a recusa de pagá-la é o que a tropa desfaz ao atacar a paliçada de Eureka.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "de": "aus-1901-federacao",
+    "para": "aus-1901-lei-restricao-imigracao",
+    "tipo": "levou-a",
+    "nota": "A federação cria o parlamento federal, e uma das primeiras leis dele impõe o ditado que barra imigrantes não brancos, base da Política da Austrália Branca.",
+    "fontes": [
+      "stuart-macintyre-australia"
+    ]
+  },
+  {
+    "de": "hun-1867-compromisso",
+    "para": "aut-1867-constituicao-de-dezembro",
+    "tipo": "levou-a",
+    "nota": "A coroação de Francisco José em Buda sela o Compromisso, e a Constituição de Dezembro dá à metade austríaca da monarquia dual as regras de governo que o acordo exigia.",
+    "fontes": [
+      "beller-historia-austria",
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "aut-1938-anschluss",
+    "para": "aut-1945-governo-provisorio",
+    "tipo": "levou-a",
+    "nota": "O governo de Renner restaura a república e anula a lei de anexação de março de 1938, reabrindo o Estado que o Anschluss tinha extinguido.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "de": "aut-1945-governo-provisorio",
+    "para": "aut-1955-tratado-de-estado",
+    "tipo": "levou-a",
+    "nota": "A restauração de 1945 deixa a Áustria ocupada em quatro zonas, e o Tratado de Estado de 1955 encerra essa ocupação em troca da neutralidade permanente.",
+    "fontes": [
+      "tratado-estado-austria-1955",
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "de": "afg-1973-golpe-daud",
+    "para": "afg-1978-revolucao-saur",
+    "tipo": "levou-a",
+    "nota": "Daud, que chegara ao poder com oficiais do Partido Democrático Popular, volta-se contra o partido, e a prisão dos dirigentes em abril de 1978 dispara o ataque ao palácio em que ele morre.",
+    "fontes": [
+      "thomas-barfield-afeganistao"
+    ]
+  },
+  {
+    "de": "bdi-1961-assassinato-rwagasore",
+    "para": "bdi-1965-tentativa-golpe",
+    "tipo": "levou-a",
+    "nota": "O assassinato de Rwagasore, que reunia hutus e tutsis na Uprona, abre a disputa étnica que em outubro de 1965 chega ao ataque de oficiais hutus ao palácio.",
+    "fontes": [
+      "rene-lemarchand-burundi"
+    ]
+  },
+  {
+    "de": "bdi-1965-tentativa-golpe",
+    "para": "bdi-1966-republica-micombero",
+    "tipo": "levou-a",
+    "nota": "Fracassado o golpe hutu, Micombero expurga os oficiais hutus e, com o exército sob controle tutsi, depõe Ntare V no ano seguinte e proclama a república.",
+    "fontes": [
+      "rene-lemarchand-burundi"
+    ]
+  },
+  {
+    "de": "bdi-1966-republica-micombero",
+    "para": "bdi-1972-genocidio",
+    "tipo": "levou-a",
+    "nota": "O regime militar instalado por Micombero em 1966 responde ao levante hutu de abril de 1972 com a matança dos hutus escolarizados.",
+    "fontes": [
+      "rene-lemarchand-burundi"
+    ]
+  }
+]

@@ -1,0 +1,237 @@
+[
+  {
+    "id": "bra-1500-carta-de-caminha",
+    "titulo": "Carta a el-rei dom Manuel sobre o achamento do Brasil",
+    "autor": "Pero Vaz de Caminha",
+    "data": "1500-05-01",
+    "paises": [
+      "BRA",
+      "PRT"
+    ],
+    "genero": "carta",
+    "textoMdx": "Escrita em Porto Seguro pelo escrivão da armada de Cabral, descreve a terra, os tupiniquins e a primeira missa. Ficou no arquivo da Torre do Tombo até 1817, quando Aires de Casal a imprimiu, e costuma ser chamada de certidão de nascimento do Brasil.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ],
+    "eventos": [
+      "chegada-cabral"
+    ]
+  },
+  {
+    "id": "bra-1769-o-uraguai",
+    "titulo": "O Uraguai",
+    "autor": "Basílio da Gama",
+    "data": "1769",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema em cinco cantos sobre a guerra de Portugal e Espanha contra as missões guaranis depois do Tratado de Madri. Publicado em Lisboa com apoio de Pombal, ataca os jesuítas e dá aos indígenas, como Cacambo e Lindoia, um lugar de heróis trágicos.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1792-marilia-de-dirceu",
+    "titulo": "Marília de Dirceu",
+    "autor": "Tomás Antônio Gonzaga",
+    "data": "1792",
+    "paises": [
+      "BRA",
+      "PRT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Liras de amor do ouvidor de Vila Rica, preso em 1789 como inconfidente. A primeira parte saiu em Lisboa em 1792, ano em que ele partiu para o degredo em Moçambique; a segunda, de 1799, traz as liras da prisão, em que o pastor árcade vira réu.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ],
+    "eventos": [
+      "bra-1789-inconfidencia"
+    ]
+  },
+  {
+    "id": "bra-1865-iracema",
+    "titulo": "Iracema",
+    "autor": "José de Alencar",
+    "data": "1865",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "A virgem tabajara se une ao português Martim e morre depois de dar à luz Moacir, o primeiro cearense. É o mito de origem que o Império queria: a nação nascida do encontro entre indígena e colonizador, com o indígena já ausente no fim da história.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1881-memorias-postumas",
+    "titulo": "Memórias póstumas de Brás Cubas",
+    "autor": "Machado de Assis",
+    "data": "1881",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um defunto narra a própria vida de proprietário ocioso no Rio do Segundo Reinado. Saiu em folhetim em 1880 e em livro em 1881, e expõe a elite escravista pelos seus gestos miúdos, como o do ex-escravo Prudêncio que compra um escravo e o chicoteia.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1890-o-cortico",
+    "titulo": "O cortiço",
+    "autor": "Aluísio Azevedo",
+    "data": "1890",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance naturalista sobre uma habitação coletiva no Rio, onde o português João Romão enriquece explorando a escrava Bertoleza. Publicado no ano seguinte à República e dois depois da Abolição, mostra a cidade que crescia com o trabalho de quem a lei acabara de libertar.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ],
+    "eventos": [
+      "bra-1888-lei-aurea"
+    ]
+  },
+  {
+    "id": "bra-1902-os-sertoes",
+    "titulo": "Os sertões",
+    "autor": "Euclides da Cunha",
+    "data": "1902",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Relato da guerra de Canudos, que Euclides cobriu como correspondente em 1897. Parte do determinismo racial da época para chegar à denúncia: a República massacrou o arraial de Antônio Conselheiro, e o livro chama a campanha de crime.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1928-macunaima",
+    "titulo": "Macunaíma",
+    "autor": "Mário de Andrade",
+    "data": "1928",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "O herói sem nenhum caráter nasce na Amazônia, vai a São Paulo atrás de um amuleto e volta para virar constelação. Montado com mitos indígenas, falas regionais e paródia, é o romance mais conhecido do modernismo de 1922 na busca de uma língua brasileira.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1933-casa-grande-e-senzala",
+    "titulo": "Casa-grande & senzala",
+    "autor": "Gilberto Freyre",
+    "data": "1933",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Lê a formação brasileira a partir do engenho de açúcar e trata a mistura de portugueses, indígenas e africanos como traço positivo. Serviu de base à ideia de democracia racial, que o Estado Novo levou ao discurso oficial; desde os anos 1950 Florestan Fernandes e outros a contestam por suavizar a escravidão.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1938-vidas-secas",
+    "titulo": "Vidas secas",
+    "autor": "Graciliano Ramos",
+    "data": "1938",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "A família de Fabiano foge da seca pelo sertão nordestino, com a cachorra Baleia e quase nenhuma palavra. Escrito por um autor que saíra em 1937 da prisão do governo Vargas, pertence ao romance regionalista que a década de 1930 fez do Nordeste o seu tema.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1955-morte-e-vida-severina",
+    "titulo": "Morte e vida severina",
+    "autor": "João Cabral de Melo Neto",
+    "data": "1955",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Auto de Natal em versos escrito em 1954 e 1955: o retirante Severino desce do sertão ao Recife seguindo o Capibaribe e só encontra enterros, até o nascimento de uma criança no mangue. Põe em cena o êxodo nordestino no auge da migração para as cidades.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1956-grande-sertao",
+    "titulo": "Grande sertão: veredas",
+    "autor": "João Guimarães Rosa",
+    "data": "1956",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "O ex-jagunço Riobaldo conta a um interlocutor mudo as guerras de bando no sertão de Minas e o amor por Diadorim. Recria a fala sertaneja numa língua inventada e transforma a disputa entre chefes armados numa pergunta sobre o diabo e a culpa.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1971-incidente-em-antares",
+    "titulo": "Incidente em Antares",
+    "autor": "Erico Verissimo",
+    "data": "1971",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Numa greve de coveiros em 1963, sete mortos sem enterro voltam à praça de uma cidade gaúcha e expõem os segredos dos vivos. Lançado no governo Médici, usa o fantástico para falar de tortura e de oligarquia num momento de censura à imprensa.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1977-a-hora-da-estrela",
+    "titulo": "A hora da estrela",
+    "autor": "Clarice Lispector",
+    "data": "1977",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um narrador hesitante conta a vida de Macabéa, datilógrafa alagoana no Rio que quase não existe para os outros. Último livro publicado em vida pela autora, junta a reflexão sobre escrever com a migrante pobre que a cidade grande não vê.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ]
+  },
+  {
+    "id": "bra-1997-cidade-de-deus",
+    "titulo": "Cidade de Deus",
+    "autor": "Paulo Lins",
+    "data": "1997",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Acompanha três décadas do conjunto habitacional carioca, da malandragem dos anos 1960 à guerra do tráfico nos 1980. Escrito por um morador que trabalhara numa pesquisa antropológica sobre o lugar, é a obra de partida do realismo da violência urbana que marcou a década.",
+    "fontes": [
+      "schollhammer-ficcao-contemporanea"
+    ]
+  },
+  {
+    "id": "bra-2000-dois-irmaos",
+    "titulo": "Dois irmãos",
+    "autor": "Milton Hatoum",
+    "data": "2000",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Os gêmeos Yaqub e Omar disputam a mãe e a casa de uma família libanesa em Manaus, dos anos 1920 ao fim dos 1960. Nael, filho da empregada indígena com um dos irmãos, narra, e a decadência da casa acompanha a cidade transformada pela Zona Franca e pela ditadura.",
+    "fontes": [
+      "schollhammer-ficcao-contemporanea"
+    ]
+  }
+]

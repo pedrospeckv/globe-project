@@ -1,0 +1,134 @@
+[
+  {
+    "id": "che-1859-tratado-de-zurique",
+    "data": "1859-11-10",
+    "titulo": "Tratados de Zurique",
+    "ponto": [
+      8.54,
+      47.37
+    ],
+    "paises": [
+      "CHE",
+      "AUT",
+      "FRA",
+      "ITA"
+    ],
+    "textoMdx": "Em Zurique, Áustria, França e Piemonte-Sardenha assinam os três tratados que transformam em paz os termos de Villafranca. A Lombardia passa ao Piemonte, menos as fortalezas de Mântua e Peschiera. Os tratados preveem uma confederação italiana presidida pelo papa, que não sai do papel: em março de 1860 os ducados do centro votam a anexação ao Piemonte.",
+    "fontes": [
+      "tratado-de-zurique-1859",
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "che-1315-morgarten",
+    "data": "1315-11-15",
+    "titulo": "Cantões vencem os Habsburgo em Morgarten",
+    "ponto": [
+      8.6,
+      47.1
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "Camponeses de Schwyz, Uri e Unterwalden, unidos por uma aliança de auxílio mútuo, emboscam a cavalaria do duque Leopoldo da Áustria no desfiladeiro de Morgarten. A derrota austríaca impede a tentativa de recuperar os territórios dos cantões e fortalece a confederação recém-formada. Nas décadas seguintes, outros cantões entram na aliança, que se torna o núcleo do que mais tarde será a Suíça.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1499-paz-de-basileia",
+    "data": "1499-09-22",
+    "titulo": "Paz de Basileia encerra a guerra com o Sacro Império",
+    "ponto": [
+      7.59,
+      47.56
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "Ao fim da Guerra da Suábia, o tratado firmado em Basileia separa na prática a Confederação dos tribunais e exigências do Império, embora a independência formal só seja reconhecida em 1648. A paz consolida a autonomia dos cantões, que já controlam o Aargau e a Turgóvia. A partir daí, a Confederação passa a se definir por alianças próprias e pelo serviço militar de mercenários contratados por potências estrangeiras.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1798-republica-helvetica",
+    "data": "1798-04-12",
+    "titulo": "Exército francês impõe a República Helvética",
+    "ponto": [
+      8.05,
+      47.39
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "Tropas francesas invadem a Confederação e impõem uma constituição unitária, que cria a República Helvética em 12 de abril de 1798, com capital em Aarau. O novo Estado acaba com privilégios de cantões e cidades e centraliza a administração. A resistência dos cantões de montanha, como Nidwalden, reprimida pelo exército francês ainda em 1798, mostra a dificuldade de impor a centralização, e a República se desfaz em 1803.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1815-pacto-federal",
+    "data": "1815-08-07",
+    "titulo": "Pacto Federal restaura a Confederação com 22 cantões",
+    "ponto": [
+      8.54,
+      47.37
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "Depois da queda de Napoleão, o Congresso de Viena reconhece a neutralidade da Suíça, e em agosto de 1815 os cantões firmam um pacto federal com 22 membros. O acordo devolve a maior parte dos poderes locais e mantém uma dieta federal sem governo central forte. A estrutura confederal sobrevive até 1848 e se mantém como referência para a organização posterior do país.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1847-guerra-do-sonderbund",
+    "data": "1847-11-29",
+    "titulo": "Guerra do Sonderbund opõe cantões católicos aos liberais",
+    "ponto": [
+      8.31,
+      47.05
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "A aliança separada de sete cantões católicos conservadores, o Sonderbund, é derrotada em novembro de 1847 por um exército federal sob o general Dufour. A guerra dura poucas semanas e termina com a capitulação de Lucerne. A derrota leva à dissolução da aliança e à expulsão dos jesuítas, e a vitória liberal cria as condições para a revisão da Constituição no ano seguinte.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1848-constituicao-federal",
+    "data": "1848-09-12",
+    "titulo": "Constituição federal de 1848 cria o Estado federal moderno",
+    "ponto": [
+      7.45,
+      46.95
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "A nova Constituição federal, aprovada em 12 de setembro de 1848, substitui a confederação por um Estado federal com governo central, Parlamento bicameral e capital em Berna. Os cantões mantêm poderes próprios, mas perdem parte das atribuições militares e aduaneiras. O texto é a base do modelo que a Suíça mantém, com revisões posteriores, até hoje.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  },
+  {
+    "id": "che-1971-voto-feminino",
+    "data": "1971-02-07",
+    "titulo": "Eleitores suíços aprovam o voto feminino nas eleições federais",
+    "ponto": [
+      7.45,
+      46.95
+    ],
+    "paises": [
+      "CHE"
+    ],
+    "textoMdx": "Em referendo federal de 7 de fevereiro de 1971, os eleitores aprovam o voto feminino nas eleições federais, depois de rejeitarem a proposta em 1959. Os cantões continuam a regular o voto local, e alguns só concedem o direito às mulheres décadas depois. Appenzell Rhodes-Interiores, por exemplo, só o faz em 1990, por decisão do Tribunal Federal.",
+    "fontes": [
+      "church-historia-suica"
+    ]
+  }
+]

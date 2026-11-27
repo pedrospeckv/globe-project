@@ -1,0 +1,238 @@
+[
+  {
+    "id": "pri-1508-caparra",
+    "data": "1508",
+    "titulo": "Juan Ponce de León funda Caparra",
+    "ponto": [
+      -66.1,
+      18.37
+    ],
+    "paises": [
+      "PRI"
+    ],
+    "textoMdx": "Juan Ponce de León funda Caparra, o primeiro povoado espanhol da ilha, nas proximidades da baía de San Juan. Os colonos dependem do trabalho forçado dos taínos, cuja população cai rapidamente com a violência, a fome e as doenças trazidas pelos europeus. Em poucas décadas, a sede da colônia passa para San Juan.",
+    "fontes": [
+      "morales-carrion-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1797-san-juan",
+    "data": "1797-04-17",
+    "titulo": "Ataque britânico frustrado a San Juan",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "GBR"
+    ],
+    "textoMdx": "Uma expedição britânica ataca San Juan em abril de 1797, e as defesas espanholas, reforçadas por milicianos da ilha, obrigam os invasores a se retirar em maio. A vitória mantém a ilha sob domínio espanhol por mais de cem anos, até a guerra com os Estados Unidos. Morales Carrión trata a defesa da capital como uma das bases do regime colonial.",
+    "fontes": [
+      "morales-carrion-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1815-cedula-gracias",
+    "data": "1815",
+    "titulo": "Real Cédula de Gracias",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "ESP"
+    ],
+    "textoMdx": "A Real Cédula de Gracias, expedida pela Coroa espanhola, abre os portos de Porto Rico ao comércio estrangeiro e concede terras a colonos católicos que chegam de outras colônias. A medida atrai famílias da Venezuela, da França e de outras ilhas do Caribe, e muda a composição da população e da economia. Morales Carrión registra a cédula como ponto de virada do século XIX.",
+    "fontes": [
+      "morales-carrion-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1868-lares",
+    "data": "1868-09-23",
+    "titulo": "Grito de Lares",
+    "ponto": [
+      -66.88,
+      18.3
+    ],
+    "paises": [
+      "PRI",
+      "ESP"
+    ],
+    "textoMdx": "Rebeldes independentistas tomam Lares e proclamam a República de Porto Rico em 23 de setembro de 1868. A revolta é reprimida em poucos dias, e os líderes são presos ou exilados. Morales Carrión liga o episódio ao crescimento do movimento autonomista, que passa a disputar com a Espanha a forma do governo colonial.",
+    "fontes": [
+      "morales-carrion-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1897-carta-autonomica",
+    "data": "1897-11-25",
+    "titulo": "Carta Autonômica da Coroa espanhola",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "ESP"
+    ],
+    "textoMdx": "A Coroa espanhola concede a Carta Autonômica, que cria um governo local com câmara eleita e ministros porto-riquenhos. O regime autonômico entra em vigor no início de 1898, mas é interrompido pela guerra com os Estados Unidos. A ilha passa para a administração americana antes de a carta completar um ano de vigência.",
+    "fontes": [
+      "morales-carrion-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1898-guanica",
+    "data": "1898-07-25",
+    "titulo": "Desembarque norte-americano em Guánica",
+    "ponto": [
+      -66.91,
+      17.97
+    ],
+    "paises": [
+      "PRI",
+      "USA",
+      "ESP"
+    ],
+    "textoMdx": "Forças norte-americanas desembarcam em Guánica, no sul da ilha, durante a guerra hispano-americana. A resistência espanhola é fraca, e a campanha avança pelo interior em direção a San Juan até o armistício de agosto. O desembarque inicia a ocupação militar que se converte em governo civil americano. Ayala e Bernabe tratam essa ocupação como a origem da relação colonial moderna.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1900-lei-foraker",
+    "data": "1900-04-12",
+    "titulo": "Lei Foraker estabelece o governo civil",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "O Congresso dos Estados Unidos aprova a Lei Foraker, que dá a Porto Rico um governo civil com governador nomeado por Washington. A lei cria uma câmara eleita de poder restrito e reserva ao Congresso a última palavra sobre as leis da ilha. Ayala e Bernabe analisam o regime que a lei instala como ponto de partida do estatuto colonial.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1917-jones-shafroth",
+    "data": "1917-03-02",
+    "titulo": "Lei Jones-Shafroth concede cidadania americana",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "A Lei Jones-Shafroth concede cidadania norte-americana aos porto-riquenhos e cria uma legislatura eleita na ilha, mas mantém o governador nomeado por Washington. Com a cidadania, os porto-riquenhos ficam sujeitos ao serviço militar obrigatório sem representação com voto no Congresso. A lei é a base do estatuto político que se discute no século XX.",
+    "fontes": [
+      "lei-jones-shafroth"
+    ]
+  },
+  {
+    "id": "pri-1937-ponce",
+    "data": "1937-03-21",
+    "titulo": "Massacre de Ponce",
+    "ponto": [
+      -66.61,
+      18.01
+    ],
+    "paises": [
+      "PRI"
+    ],
+    "textoMdx": "Policiais disparam contra uma passeata nacionalista em Ponce, num domingo de Ramos, e matam vários manifestantes. O episódio, conhecido como massacre de Ponce, aprofunda a radicalização do Partido Nacionalista, liderado por Pedro Albizu Campos, então preso. Ayala e Bernabe tratam o caso como marco da repressão política no período.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1948-munoz-marin",
+    "data": "1948-11-02",
+    "titulo": "Luis Muñoz Marín eleito governador",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI"
+    ],
+    "textoMdx": "Luis Muñoz Marín é eleito o primeiro governador porto-riquenho da ilha, pelo Partido Popular Democrático, que defende a autonomia com laços com os Estados Unidos. O governo dele inicia a industrialização por incentivos fiscais, conhecida como Operação Manos a la Obra. Ayala e Bernabe analisam essa política como base da economia do pós-guerra.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1950-jayuya",
+    "data": "1950-10-30",
+    "titulo": "Levante nacionalista em Jayuya",
+    "ponto": [
+      -66.59,
+      18.18
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "Nacionalistas porto-riquenhos iniciam um levante armado em Jayuya e em outras cidades do interior. A Guarda Nacional da ilha reprime a revolta, com bombardeio aéreo na região. Dois dias depois, dois nacionalistas atacam a residência oficial do presidente Truman, em Washington. Ayala e Bernabe tratam o levante como ponto de ruptura do movimento independentista.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1952-estado-livre",
+    "data": "1952-07-25",
+    "titulo": "Estado Livre Associado entra em vigor",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "A constituição do Estado Livre Associado entra em vigor em 25 de julho de 1952, e Porto Rico passa a ter governo próprio com autonomia interna, sob soberania dos Estados Unidos. O Congresso mantém poder sobre a ilha, e a política de defesa e a cidadania continuam nas mãos de Washington. Ayala e Bernabe tratam o novo estatuto como acordo de autonomia limitada.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-1967-plebiscito",
+    "data": "1967-07-23",
+    "titulo": "Plebiscito sobre o estatuto político",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "Em plebiscito, a maioria dos votantes escolhe manter o Estado Livre Associado, e a opção pela estadualidade fica em segundo lugar. O resultado não resolve o estatuto político, que segue como disputa entre partidos. A questão volta a ser pauta de plebiscitos nas décadas seguintes, como registram Ayala e Bernabe.",
+    "fontes": [
+      "ayala-bernabe-porto-rico"
+    ]
+  },
+  {
+    "id": "pri-2016-promesa",
+    "data": "2016-06-30",
+    "titulo": "Lei PROMESA cria a junta de supervisão fiscal",
+    "ponto": [
+      -66.11,
+      18.47
+    ],
+    "paises": [
+      "PRI",
+      "USA"
+    ],
+    "textoMdx": "O presidente Obama sanciona a lei PROMESA, que cria uma junta de supervisão fiscal com poder sobre o orçamento e a dívida de Porto Rico. Os membros da junta são nomeados pelo presidente dos Estados Unidos. A junta passa a decidir sobre a reestruturação da dívida da ilha e sobre cortes em serviços públicos, numa mudança que limita o governo eleito localmente.",
+    "fontes": [
+      "lei-promesa-2016"
+    ]
+  }
+]

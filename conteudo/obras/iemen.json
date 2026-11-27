@@ -1,0 +1,82 @@
+[
+  {
+    "id": "yem-945-al-iklil",
+    "titulo": "A coroa",
+    "tituloOriginal": "Al-Iklil",
+    "autor": "al-Hamdani",
+    "data": "945",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Enciclopédia de al-Hamdani, nascido em Sanaa, sobre o sul da Arábia. Reúne genealogia, topografia, história e uma antologia da poesia do sul. Foi escrita no século X, sob o imamado zaidita, e registra a memória dos reinos que haviam ocupado o Iêmen.",
+    "fontes": [
+      "britannica-al-hamdani"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "yem-1982-al-aqrab",
+    "titulo": "O escorpião",
+    "tituloOriginal": "Al-Aqrab",
+    "autor": "Zayd Mutee Dammaj",
+    "data": "1982",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Zayd Mutee Dammaj publicados em Beirute em 1982, pela Dar al-Awdah. Os registros de Columbia, Harvard e da Library of Congress datam o volume nesse ano e o descrevem como contos. A edição circula no Iêmen do Norte, antes da unificação de 1990.",
+    "fontes": [
+      "ol-al-aqrab"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "yem-1984-al-rahinah",
+    "titulo": "O refém",
+    "tituloOriginal": "Al-Rahinah",
+    "autor": "Zayd Mutee Dammaj",
+    "data": "1984",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Zayd Mutee Dammaj com primeira edição em 1984, em Beirute, pela Dar al-Adab, e em Sanaa, pelo ministério da Informação e da Cultura. Um menino é levado como refém para assegurar a lealdade do clã e passa a servir no palácio do imame. A história se passa nos anos 1940.",
+    "fontes": [
+      "ol-al-rahinah"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "yem-2000-al-inbihar",
+    "titulo": "Pasmo e espanto",
+    "tituloOriginal": "Al-Inbihar wa-al-dahshah",
+    "autor": "Zayd Mutee Dammaj",
+    "data": "2000",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Zayd Mutee Dammaj, primeira edição de Beirute em 2000, pela Riyad al-Rayyis. A ficha descreve recordações do escritor iemenita em Taiz e no Cairo. O livro sai uma década depois da unificação do Norte e do Sul.",
+    "fontes": [
+      "ol-al-inbihar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "yem-2001-al-midfa-al-asfar",
+    "titulo": "O canhão amarelo",
+    "tituloOriginal": "Al-Midfa al-asfar",
+    "autor": "Zayd Mutee Dammaj",
+    "data": "2001",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Zayd Mutee Dammaj publicados em Sanaa em 2001, em primeira edição da Autoridade Geral do Livro. A ficha registra o volume como contos. A edição é da capital do Iêmen unificado, onze anos depois da fusão do Norte e do Sul.",
+    "fontes": [
+      "ol-al-midfa"
+    ],
+    "eventos": []
+  }
+]

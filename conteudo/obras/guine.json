@@ -1,0 +1,129 @@
+[
+  {
+    "id": "gin-1953-enfant-noir",
+    "titulo": "O menino negro",
+    "tituloOriginal": "L'Enfant noir",
+    "autor": "Camara Laye",
+    "data": "1953",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memória da infância de Camara Laye numa família malinquê de Kouroussa, na Guiné francesa, escrita já na Europa. Saiu em 1953, ainda sob o império colonial, e põe lado a lado a escola francesa e a vida tradicional que o menino deixa para trás.",
+    "fontes": [
+      "britannica-camara-laye"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-1966-dramouss",
+    "titulo": "Dramouss",
+    "autor": "Camara Laye",
+    "data": "1966",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Continuação de O menino negro: o protagonista volta à Guiné depois dos estudos na França e encontra a violência política onde esperava os valores da família. Publicado em 1966, no governo de Sékou Touré, é o romance mais crítico do autor sobre o país que deixou.",
+    "fontes": [
+      "britannica-camara-laye"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-1950-poemas-africanos",
+    "titulo": "Poemas africanos",
+    "tituloOriginal": "Poèmes africains",
+    "autor": "Fodéba Keïta",
+    "data": "1950",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Fodéba Keïta, de Siguiri, publicada em Paris pela Seghers em 1950, na coleção Poésie 50. A Guiné ainda era colônia francesa. Os poemas entram na poesia africana de língua francesa do fim do império.",
+    "fontes": [
+      "blair-literatura-africana-francesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-1960-soundjata",
+    "titulo": "Soundjata ou a epopeia mandinga",
+    "tituloOriginal": "Soundjata ou l'Épopée mandingue",
+    "autor": "Djibril Tamsir Niane",
+    "data": "1960",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Djibril Tamsir Niane, nascido em Conacri, publica em 1960, pela Présence Africaine, a epopeia de Soundjata como a ouviu do griot Mamoudou Kouyaté. O fundador do Mali volta em livro dois anos depois da independência da Guiné, quando a tradição oral malinquê passa à página impressa.",
+    "fontes": [
+      "blair-literatura-africana-francesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-1972-circulo-dos-tropicos",
+    "titulo": "O círculo dos trópicos",
+    "tituloOriginal": "Le Cercle des tropiques",
+    "autor": "Alioum Fantouré",
+    "data": "1972",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Alioum Fantouré, nascido em Forécariah, saído em 1972 pela Présence Africaine, em Paris. Trata da violência de um governo que se instala depois da independência, num país africano de ficção. Recebeu em 1973 o Grande Prêmio Literário da África Negra.",
+    "fontes": [
+      "blair-literatura-africana-francesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-1986-escamas-do-ceu",
+    "titulo": "As escamas do céu",
+    "tituloOriginal": "Les Écailles du ciel",
+    "autor": "Tierno Monénembo",
+    "data": "1986",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tierno Monénembo, nascido em Porédaka, publicado em Paris pela editora Seuil em 1986. Ele tinha saído da Guiné em 1969, no governo de Sékou Touré, e o livro aparece dois anos depois da morte de Touré. Divide o Grande Prêmio Literário da África Negra de 1986.",
+    "fontes": [
+      "mara-estetica-monenembo"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-2004-fulas",
+    "titulo": "Fulas",
+    "tituloOriginal": "Peuls",
+    "autor": "Tierno Monénembo",
+    "data": "2004",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tierno Monénembo publicado em Paris pela editora Seuil em 2004, sobre a história do povo fula. O autor nasceu em Porédaka, no Futa Jalom, e escreve da França, onde vive desde 1973. O livro sai no governo de Lansana Conté, no poder desde o golpe de 1984.",
+    "fontes": [
+      "mara-estetica-monenembo"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gin-2008-rei-de-kahel",
+    "titulo": "O rei de Kahel",
+    "tituloOriginal": "Le Roi de Kahel",
+    "autor": "Tierno Monénembo",
+    "data": "2008",
+    "paises": [
+      "GIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tierno Monénembo publicado em Paris pela editora Seuil em 2008 e vencedor do prêmio Renaudot. Reconta Aimé Olivier de Sanderval, francês que no século XIX quis fazer-se rei no Futa Jalom. O volume circula no último ano de Lansana Conté.",
+    "fontes": [
+      "mara-estetica-monenembo"
+    ],
+    "eventos": []
+  }
+]

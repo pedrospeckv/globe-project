@@ -1,0 +1,49 @@
+[
+  {
+    "id": "hrv-1501-judita",
+    "titulo": "Judita",
+    "autor": "Marko Marulić",
+    "data": "1501",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em seis cantos, escrita em dialeto čakavo, sobre Judite, que salva a cidade de Betúlia do general assírio Holofernes. Marulić a concluiu em 22 de abril de 1501, e ela foi impressa em Veneza em 1521.",
+    "fontes": [
+      "britannica-judita"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hrv-1932-o-retorno-de-filip-latinovicz",
+    "titulo": "O retorno de Filip Latinovicz",
+    "tituloOriginal": "Povratak Filipa Latinovicza",
+    "autor": "Miroslav Krleža",
+    "data": "1932",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de um pintor que volta a Zagreb e reencontra a família e a cidade que a Áustria-Hungria deixou para trás. Publicado em Zagreb em 1932, catorze anos depois do fim do império, a crítica costuma apontá-lo como marco do romance moderno croata.",
+    "fontes": [
+      "britannica-krleza"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hrv-1997-muzej-bezuvjetne-predaje",
+    "titulo": "O museu da rendição incondicional",
+    "tituloOriginal": "Muzej bezuvjetne predaje",
+    "autor": "Dubravka Ugrešić",
+    "data": "1997",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Dubravka Ugrešić escrito entre 1991 e 1996, sobre exílio e identidade depois da dissolução da Iugoslávia. Publicado em croata em 1997, saiu em inglês em 1998 com o título The Museum of Unconditional Surrender.",
+    "fontes": [
+      "bnf-dubravka-ugresic"
+    ],
+    "eventos": []
+  }
+]

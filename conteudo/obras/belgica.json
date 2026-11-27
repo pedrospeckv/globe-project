@@ -1,0 +1,66 @@
+[
+  {
+    "id": "bel-1838-o-leao-de-flandres",
+    "titulo": "O leão de Flandres",
+    "tituloOriginal": "De Leeuw van Vlaanderen",
+    "autor": "Hendrik Conscience",
+    "data": "1838",
+    "paises": [
+      "BEL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico sobre a Batalha das Esporas de Ouro, em 1302, quando milícias camponesas de Flandres venceram cavaleiros franceses. Escrito em neerlandês, saiu em 1838 e costuma ser tido como fundador do romance flamengo. Inspirado em Walter Scott, deu à causa flamenga um símbolo nacional.",
+    "fontes": [
+      "britannica-conscience"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bel-1892-pelleas-e-melisanda",
+    "titulo": "Pelléas e Mélisande",
+    "tituloOriginal": "Pelléas et Mélisande",
+    "autor": "Maurice Maeterlinck",
+    "data": "1892",
+    "paises": [
+      "BEL"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça simbolista em prosa sobre uma princesa que chega ao reino do marido e se apaixona pelo irmão dele. Publicada em 1892 e encenada em Paris no ano seguinte, costuma ser apontada como marco do teatro simbolista; Debussy a transformou em ópera em 1902.",
+    "fontes": [
+      "britannica-maeterlinck"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bel-1931-pierre-o-letao",
+    "titulo": "Pierre, o letão",
+    "tituloOriginal": "Pietr-le-Letton",
+    "autor": "Georges Simenon",
+    "data": "1931",
+    "paises": [
+      "BEL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance com o comissário Maigret, publicado em folhetim em 1930 e em livro em 1931. Simenon nasceu em Liège em 1903 e escreveu em francês, como boa parte dos autores belgas da época; a série passou de setenta romances.",
+    "fontes": [
+      "britannica-simenon"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bel-1983-a-tristeza-da-belgica",
+    "titulo": "A tristeza da Bélgica",
+    "tituloOriginal": "Het verdriet van België",
+    "autor": "Hugo Claus",
+    "data": "1983",
+    "paises": [
+      "BEL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em duas partes sobre Louis Seynaeve, menino flamengo que vai dos onze aos vinte anos, entre 1939 e 1948. A família é de colaboracionistas, e a guerra e a ocupação aparecem pelo olhar do adolescente. Publicado em 1983, costuma ser lido como retrato da Flandres sob o nazismo.",
+    "fontes": [
+      "britannica-claus"
+    ],
+    "eventos": []
+  }
+]

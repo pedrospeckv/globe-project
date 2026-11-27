@@ -1,0 +1,148 @@
+[
+  {
+    "id": "fin-1640-academia-turku",
+    "data": "1640",
+    "titulo": "Academia Real de Turku",
+    "ponto": [
+      22.27,
+      60.45
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 1640, a Suécia funda em Turku a Academia Real, a primeira instituição de ensino superior do território finlandês. O ensino é em sueco e forma os quadros administrativos do reino. Depois do incêndio de Turku em 1827, a instituição se muda para Helsinque em 1828.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1809-dieta-porvoo",
+    "data": "1809-03-29",
+    "titulo": "Dieta de Porvoo",
+    "ponto": [
+      25.66,
+      60.39
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 29 de março de 1809, a Dieta de Porvoo jura fidelidade ao czar Alexandre I, depois da conquista russa de 1808. Os estamentos aceitam a Finlândia como grão-ducado com leis próprias e a religião luterana, sem a Suécia. O juramento transforma a conquista num arranjo político com instituições finlandesas.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1809-tratado-hamina",
+    "data": "1809-09-17",
+    "titulo": "Tratado de Hamina",
+    "ponto": [
+      27.19,
+      60.57
+    ],
+    "paises": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "textoMdx": "Em 17 de setembro de 1809, em Hamina, Suécia e Rússia assinam o tratado que cede a Finlândia e as ilhas Åland à Rússia. A fronteira com a Suécia passa a ser o rio Torne, e a Suécia renuncia a qualquer pretensão sobre o território finlandês. A Finlândia fica como grão-ducado russo até a independência de 1917.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1812-capital-helsinque",
+    "data": "1812",
+    "titulo": "Helsinque vira capital do grão-ducado",
+    "ponto": [
+      24.94,
+      60.17
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 1812, o czar transfere a capital do grão-ducado de Turku para Helsinque, uma cidade pequena cujo centro é replanejado pelo arquiteto Carl Ludvig Engel. A mudança aproxima a administração da fronteira com a Rússia. Helsinque se torna o centro político e cultural do país.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1863-igualdade-finlandes",
+    "data": "1863",
+    "titulo": "Finlandês ganha igualdade com o sueco",
+    "ponto": [
+      24.94,
+      60.17
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 1863, o czar Alexandre II assina um decreto que dá ao finlandês, ao longo de um período de transição de vinte anos, status igual ao do sueco em assuntos oficiais e na justiça. A medida abre caminho para o uso da língua no ensino e no Estado. O movimento nacional finlandês, com a Dieta e os jornais em finlandês, ganha peso na vida pública nas décadas seguintes.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1917-independencia",
+    "data": "1917-12-06",
+    "titulo": "Parlamento proclama a independência",
+    "ponto": [
+      24.94,
+      60.17
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 6 de dezembro de 1917, o Parlamento finlandês declara a independência, depois da Revolução Russa e do enfraquecimento do poder central russo. O governo soviético a reconhece na virada de 1917 para 1918. Os partidos se dividem entre socialistas e conservadores, e a divisão leva à guerra civil no ano seguinte.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1918-batalha-tampere",
+    "data": "1918-04-06",
+    "titulo": "Batalha de Tampere na guerra civil",
+    "ponto": [
+      23.76,
+      61.5
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em abril de 1918, o exército branco do general Mannerheim toma Tampere, centro industrial operário, depois de combates de rua na guerra civil. Os vermelhos perdem a cidade, e milhares de prisioneiros são levados a campos, onde muitos morrem de fome e doença nos meses seguintes. A vitória dos brancos é decisiva para o resultado da guerra, que termina em maio de 1918.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1939-guerra-inverno",
+    "data": "1939-11-30",
+    "titulo": "Início da Guerra de Inverno",
+    "ponto": [
+      24.94,
+      60.17
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 30 de novembro de 1939, a União Soviética ataca a Finlândia sem declaração de guerra prévia, e bombardeia Helsinque no primeiro dia. A Finlândia resiste por mais de três meses e cede o istmo da Carélia no tratado de março de 1940. O conflito aproxima o país da Alemanha na guerra seguinte.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "id": "fin-1956-kekkonen-presidente",
+    "data": "1956",
+    "titulo": "Kekkonen é eleito presidente",
+    "ponto": [
+      24.94,
+      60.17
+    ],
+    "paises": [
+      "FIN"
+    ],
+    "textoMdx": "Em 1956, Urho Kekkonen é eleito presidente da Finlândia e permanece no cargo por cerca de 26 anos. Ele conduz a política de neutralidade cautelosa diante da União Soviética, apoiada no pacto de amizade de 1948. Essa linha ficou associada ao termo finlandização, e a política externa do país seguiu esse equilíbrio até o fim da Guerra Fria.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  }
+]

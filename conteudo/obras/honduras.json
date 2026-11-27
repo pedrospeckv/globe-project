@@ -1,0 +1,69 @@
+[
+  {
+    "id": "hnd-1950-prision-verde",
+    "titulo": "Prisão verde",
+    "tituloOriginal": "Prisión verde",
+    "autor": "Ramón Amaya Amador",
+    "data": "1950",
+    "paises": [
+      "HND"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance escrito no exílio pelo jornalista e militante comunista Ramón Amaya Amador sobre as condições de trabalho nos bananais de Honduras nas décadas de 1930 e 1940. Dá voz ao trabalhador da plantação numa época em que a economia do país era dominada por empresas estrangeiras.",
+    "fontes": [
+      "britannica-prision-verde"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hnd-1908-blanca-olmedo",
+    "titulo": "Blanca Olmedo",
+    "tituloOriginal": "Blanca Olmedo",
+    "autor": "Lucila Gamero de Medina",
+    "data": "1908",
+    "paises": [
+      "HND"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Lucila Gamero de Medina, de Danlí, impresso em Honduras em 1908. A autora era médica e romancista no oriente do país. A história se passa em Danlí, cidade em que ela nasceu.",
+    "fontes": [
+      "umana-estudos-literatura-hondurenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hnd-1969-os-pobres",
+    "titulo": "Os pobres",
+    "tituloOriginal": "Los pobres",
+    "autor": "Roberto Sosa",
+    "data": "1969",
+    "paises": [
+      "HND"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Roberto Sosa, nascido em Yoro, publicado em 1969. O livro tinha recebido em 1968 o prêmio Adonáis, na Espanha. Sosa ensinava literatura em Honduras. O volume sai no governo militar aberto pelo golpe de 1963.",
+    "fontes": [
+      "poetry-foundation-roberto-sosa",
+      "umana-estudos-literatura-hondurenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hnd-1985-segredo-militar",
+    "titulo": "Segredo militar",
+    "tituloOriginal": "Secreto militar",
+    "autor": "Roberto Sosa",
+    "data": "1985",
+    "paises": [
+      "HND"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Roberto Sosa publicada em 1985 pela Editorial Guaymuras, em Tegucigalpa. O autor já tinha estreado em 1969 com Los pobres. O livro sai três anos depois da constituição de 1982, que devolveu o governo aos civis e manteve o comando militar autônomo.",
+    "fontes": [
+      "umana-estudos-literatura-hondurenha"
+    ],
+    "eventos": [
+      "hnd-1982-constituicao"
+    ]
+  }
+]

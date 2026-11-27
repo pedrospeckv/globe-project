@@ -1,0 +1,233 @@
+[
+  {
+    "id": "rou-1859-uniao-principados",
+    "data": "1859-01-24",
+    "titulo": "Cuza é eleito também na Valáquia e une os principados",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Em 5 de janeiro de 1859, a assembleia de Iași elege Alexandru Ioan Cuza príncipe da Moldávia; em 24 de janeiro, a de Bucareste o elege príncipe da Valáquia. A mesma pessoa ocupa os dois tronos, o que a convenção de Paris de 1858 não proibia de forma explícita. A fusão administrativa, com governo e assembleia comuns e capital em Bucareste, vem em 1862, e a suserania otomana segue nominal.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1866-carol",
+    "data": "1866-05-22",
+    "titulo": "Carol de Hohenzollern assume o trono romeno",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU",
+      "DEU"
+    ],
+    "textoMdx": "Em 23 de fevereiro de 1866 (11, pelo calendário juliano então vigente), uma coalizão de conservadores e liberais obriga Cuza a abdicar, depois de reformas que desagradaram aos boiardos. As lideranças convidam o príncipe alemão Carol de Hohenzollern-Sigmaringen, que presta juramento em Bucareste em 22 de maio (10, no calendário juliano). A constituição de julho de 1866 dá ao país monarquia hereditária, duas câmaras e voto censitário.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1877-independencia",
+    "data": "1877-05-09",
+    "titulo": "O parlamento proclama a independência",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU",
+      "TUR"
+    ],
+    "textoMdx": "Em 9 de maio de 1877 (21, pelo calendário gregoriano), o parlamento romeno declara o país independente do Império Otomano e recusa o tributo anual. O exército romeno entra na guerra ao lado da Rússia, cerca Plevna com tropas russas e sofre cerca de dez mil baixas na campanha. A independência é reconhecida no Congresso de Berlim em 1878, e a Romênia cede à Rússia a Bessarábia meridional.",
+    "fontes": [
+      "keith-hitchins-romenia",
+      "tratado-berlim-1878"
+    ]
+  },
+  {
+    "id": "rou-1881-reino",
+    "data": "1881-03-14",
+    "titulo": "Carol I é coroado rei da Romênia",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Em 14 de março de 1881 (calendário juliano), o parlamento eleva o país a reino. Carol I é coroado em Bucareste em 10 de maio, com coroa feita do aço de um canhão tomado em Plevna. O reino mantém a constituição de 1866, com voto censitário e duas câmaras. Nos anos seguintes o Estado financia ferrovias, o porto de Constança e a escola pública, e a questão agrária segue aberta, com camponeses sem terra após a reforma de 1864.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1916-entrada-guerra",
+    "data": "1916-08-27",
+    "titulo": "A Romênia entra na guerra ao lado da Entente",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU",
+      "AUT",
+      "DEU"
+    ],
+    "textoMdx": "Em 27 de agosto de 1916, depois de um tratado secreto que promete a Transilvânia, a Romênia declara guerra à Áustria-Hungria e envia o exército pelos passos dos Cárpatos. As potências centrais contra-atacam, tomam Bucareste em dezembro e ocupam dois terços do território, com trigo e petróleo sob controle alemão. O governo se retira para Iași, e a frente se estabiliza no rio Siret até 1917.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1918-alba-iulia",
+    "data": "1918-12-01",
+    "titulo": "Assembleia de Alba Iulia vota a união com a Romênia",
+    "ponto": [
+      23.57,
+      46.07
+    ],
+    "paises": [
+      "ROU",
+      "HUN"
+    ],
+    "textoMdx": "Em 1º de dezembro de 1918, 1.228 delegados reunidos em Alba Iulia aprovam a união da Transilvânia com a Romênia, com a promessa de plena liberdade nacional aos povos coabitantes, entre eles húngaros e alemães, e de liberdade religiosa. Dias antes, a Bucovina já se unira, e a Bessarábia votara a união em abril. O país quase dobra de território, e a população passa a incluir minorias húngara, alemã, judia e ucraniana.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1938-ditadura-real",
+    "data": "1938-02-10",
+    "titulo": "Carol II suspende a constituição e governa por decreto",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Em 10 de fevereiro de 1938, o rei Carol II demite o governo, suspende a constituição de 1923 e assume plenos poderes, depois de eleições sem maioria e de anos de violência entre a Guarda de Ferro e o governo. Em 27 de fevereiro ele outorga uma constituição corporativa e, em março, dissolve os partidos, passando a governar por decreto. Em 1940, a perda da Bessarábia, da Transilvânia do Norte e da Dobruja do Sul derruba o regime que ele montou.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1940-antonescu",
+    "data": "1940-09-06",
+    "titulo": "Antonescu assume com poderes ditatoriais",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "No fim de junho de 1940, a Romênia perde a Bessarábia e a Bucovina do Norte para a União Soviética; em 30 de agosto cede a Transilvânia do Norte à Hungria pela arbitragem de Viena. Em 6 de setembro, Carol II abdica em favor do filho Miguel, e o general Ion Antonescu assume como condutor do Estado, com a Guarda de Ferro no governo até janeiro de 1941, quando a afasta do poder.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1941-pogrom-iasi",
+    "data": "1941-06-29",
+    "titulo": "Pogrom de Iași",
+    "ponto": [
+      27.6,
+      47.16
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "A partir de 29 de junho de 1941, uma semana depois de a Romênia entrar na guerra ao lado da Alemanha, tropas romenas e alemãs, polícia e civis matam judeus em Iași, acusados de apoiar o inimigo. Milhares são fuzilados em casa ou na delegacia, e os sobreviventes são levados em trens selados, sem água, nos quais muitos morrem. Meses depois, judeus da Bessarábia e da Bucovina são deportados para a Transnístria.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1944-23-agosto",
+    "data": "1944-08-23",
+    "titulo": "Rei Miguel depõe Antonescu e muda de lado",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU",
+      "DEU"
+    ],
+    "textoMdx": "Em 23 de agosto de 1944, depois do avanço soviético até o Prut, o rei Miguel convoca Antonescu ao palácio, manda prendê-lo com o ministro das relações exteriores e anuncia pelo rádio o armistício com os Aliados e a guerra contra a Alemanha. Nas semanas seguintes o exército romeno passa a combater sob comando soviético e recupera o norte da Transilvânia em outubro, com milhares de baixas na campanha.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1947-abdicacao",
+    "data": "1947-12-30",
+    "titulo": "Abdicação de Miguel e proclamação da república",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Em 30 de dezembro de 1947, o rei Miguel assina o ato de abdicação sob pressão do governo dominado pelo Partido Comunista, e a mesma sessão do parlamento proclama a República Popular Romena. O rei deixa o país em janeiro. Em 1948, o partido se funde com os social-democratas, os partidos camponês e liberal são dissolvidos, a constituição consagra o regime e a indústria é nacionalizada em junho.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  },
+  {
+    "id": "rou-1965-ceausescu",
+    "data": "1965-03-22",
+    "titulo": "Ceaușescu assume a direção do partido",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Com a morte de Gheorghiu-Dej em 19 de março de 1965, o Comitê Central elege Nicolae Ceaușescu primeiro-secretário em 22 de março, e ele passa a acumular a presidência do Estado em 1974. Em 1968 ele condena a invasão soviética da Tchecoslováquia e recusa tropas do Pacto de Varsóvia no país, o que lhe rende empréstimos e crédito político no Ocidente até o fim dos anos 1970.",
+    "fontes": [
+      "dennis-deletant-ceausescu"
+    ]
+  },
+  {
+    "id": "rou-1989-revolucao",
+    "data": "1989-12-22",
+    "titulo": "Ceaușescu foge de Bucareste",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Os protestos começam em Timișoara em 16 de dezembro, depois da expulsão do pastor László Tőkés, e a repressão deixa mortos na cidade. Em 21 de dezembro, o comício convocado por Ceaușescu em Bucareste se converte em vaia; no dia seguinte, o casal foge de helicóptero do terraço do Comitê Central. Tropas e a Securitate se dividem, e em 25 de dezembro os dois são fuzilados em Târgoviște.",
+    "fontes": [
+      "dennis-deletant-ceausescu"
+    ]
+  },
+  {
+    "id": "rou-2007-uniao-europeia",
+    "data": "2007-01-01",
+    "titulo": "A Romênia entra na União Europeia",
+    "ponto": [
+      26.1,
+      44.43
+    ],
+    "paises": [
+      "ROU"
+    ],
+    "textoMdx": "Em 1º de janeiro de 2007, a Romênia e a Bulgária entram na União Europeia, três anos depois de aderirem à OTAN. A adesão vem com um mecanismo de acompanhamento da reforma judicial e do combate à corrupção, mantido nos anos seguintes. Cerca de três milhões de romenos já haviam saído do país desde 1990, e a emigração cresce com a livre circulação de trabalhadores.",
+    "fontes": [
+      "keith-hitchins-romenia"
+    ]
+  }
+]

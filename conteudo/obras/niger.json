@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ner-1959-grandes-aguas-negras",
+    "titulo": "Grandes águas negras",
+    "tituloOriginal": "Grandes eaux noires",
+    "autor": "Ibrahim Issa",
+    "data": "1959",
+    "paises": [
+      "NER"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ibrahim Issa publicado em Paris em 1959, pelas Éditions du Scorpion, quando o Níger ainda era colônia francesa. A reedição da L'Harmattan, em 2010, apresenta o livro como o primeiro da literatura nigerina escrita em francês.",
+    "fontes": [
+      "penel-literatura-do-niger"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ner-1968-kotia-nima",
+    "titulo": "Kotia-Nima",
+    "tituloOriginal": "Kotia-Nima",
+    "autor": "Boubou Hama",
+    "data": "1968",
+    "paises": [
+      "NER"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrativa de Boubou Hama, presidente da Assembleia Nacional do Níger de 1958 a 1974. O primeiro volume, Rencontre avec l'Europe, saiu em 1968 pela Présence africaine, e o conjunto recebeu em 1970 o Grand Prix littéraire d'Afrique noire.",
+    "fontes": [
+      "penel-boubou-hama"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ner-1973-tanimoune",
+    "titulo": "Tanimoune",
+    "tituloOriginal": "Tanimoune",
+    "autor": "André Salifou",
+    "data": "1973",
+    "paises": [
+      "NER"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama histórico em sete atos de André Salifou, publicado em 1973 pela Présence africaine. Leva à cena Tanimoune, sultão do Damagaram, no Zinder do século XIX, a partir do Níger independente.",
+    "fontes": [
+      "penel-literatura-do-niger"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ner-1980-sarraounia",
+    "titulo": "Sarraounia",
+    "tituloOriginal": "Sarraounia: Le drame de la reine magicienne",
+    "autor": "Abdoulaye Mamani",
+    "data": "1980",
+    "paises": [
+      "NER"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abdoulaye Mamani publicado em 1980 pela L'Harmattan, sob o regime militar de Seyni Kountché. Retoma a chefe azna de Lougou que enfrentou a coluna francesa de Voulet e Chanoine em 1899. Sarraounia, em hauçá, designa a função de rainha.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ner-1995-sete-febres-e-uma-lua",
+    "titulo": "Sete febres e uma lua",
+    "tituloOriginal": "Sept fièvres et une lune",
+    "autor": "Hawad",
+    "data": "1995",
+    "paises": [
+      "NER"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Hawad, tuaregue nascido em 1950 no Aïr, ao norte de Agadez, publicados em 1995 pela L'Aphélie. O autor escreve em tamajaght, e a tradução francesa é dele com Hélène Claudot-Hawad.",
+    "fontes": [
+      "penel-literatura-do-niger"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ner-2003-sahara-visoes-atomicas",
+    "titulo": "Saara: visões atômicas",
+    "tituloOriginal": "Sahara: visions atomiques",
+    "autor": "Hawad",
+    "data": "2003",
+    "paises": [
+      "NER"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Hawad publicados em 2003 pelas Éditions Paris-Méditerranée. O autor, tuaregue do Aïr, escreve em tamajaght e traduz para o francês com Hélène Claudot-Hawad. O título, Sahara: visions atomiques, aponta o deserto e o nuclear.",
+    "fontes": [
+      "penel-literatura-do-niger"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,243 @@
+[
+  {
+    "id": "magna-carta",
+    "data": "1215-06-15",
+    "titulo": "Selagem da Magna Carta",
+    "ponto": [
+      -0.56,
+      51.44
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em Runnymede, às margens do Tâmisa, barões rebelados impõem a João Sem-Terra um documento que submete o rei à lei. Anulado pelo papa poucas semanas depois, foi reeditado várias vezes e virou referência fundadora do constitucionalismo.",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg/1280px-Magna_Carta_%28British_Library_Cotton_MS_Augustus_II.106%29.jpg",
+      "alt": "Pergaminho da Magna Carta coberto de escrita latina miúda em colunas densas, com a borda inferior irregular e o selo ausente.",
+      "credito": "British Library, Cotton MS Augustus II.106",
+      "licenca": "Domínio público",
+      "origem": "https://commons.wikimedia.org/wiki/File:Magna_Carta_(British_Library_Cotton_MS_Augustus_II.106).jpg",
+      "legenda": "Uma das quatro cópias sobreviventes de 1215. O documento é uma lista de concessões arrancadas sob coação, não uma declaração de princípios — a leitura constitucional vem séculos depois."
+    }
+  },
+  {
+    "id": "acordo-lancaster-house",
+    "data": "1979-12-21",
+    "titulo": "Acordo de Lancaster House",
+    "ponto": [
+      -0.14,
+      51.5
+    ],
+    "paises": [
+      "GBR",
+      "ZWE"
+    ],
+    "textoMdx": "Negociado em Londres entre o governo britânico, o regime de Salisbury e a Frente Patriótica de Mugabe e Nkomo. Devolve o território brevemente à Grã-Bretanha, desarma as frentes e marca eleição com sufrágio universal. Também congela por dez anos a redistribuição de terras, admitindo apenas compra voluntária — cláusula que decidiria boa parte da história seguinte do país.",
+    "fontes": [
+      "acordo-lancaster-house-1979"
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Mugabe_1979_a.jpg/1920px-Mugabe_1979_a.jpg",
+      "alt": "Robert Mugabe em 1979, de terno, falando ao microfone durante entrevista.",
+      "credito": "Koen Suyk / Anefo — Nationaal Archief",
+      "licenca": "CC BY-SA 3.0 nl",
+      "origem": "https://commons.wikimedia.org/wiki/File:Mugabe_1979_a.jpg",
+      "legenda": "Mugabe em outubro de 1979, durante as negociações de Lancaster House. Estava havia treze anos comandando a guerrilha e em seis meses seria primeiro-ministro."
+    }
+  },
+  {
+    "id": "tratado-anglo-irlandes-assinatura",
+    "data": "1921-12-06",
+    "titulo": "Tratado Anglo-Irlandês",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR",
+      "IRL"
+    ],
+    "textoMdx": "Assinado em Londres, cria o Estado Livre Irlandês como domínio autônomo dentro do Império, com juramento de fidelidade à coroa, e formaliza a partição de seis condados do Ulster. Michael Collins, um dos signatários, descreveu o ato como assinar a própria sentença de morte; foi morto em emboscada oito meses depois, na guerra civil que o Tratado provocou.",
+    "fontes": [
+      "tratado-anglo-irlandes-1921"
+    ]
+  },
+  {
+    "id": "gbr-1534-ato-de-supremacia",
+    "data": "1534-11",
+    "titulo": "Ato de Supremacia",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em novembro de 1534 o Parlamento aprova o Ato de Supremacia, que declara o rei Henrique VIII chefe supremo da Igreja da Inglaterra e rompe com Roma. O motivo imediato é a recusa papal em anular o casamento com Catarina de Aragão. Entre 1536 e 1541 a Coroa dissolve os mosteiros e incorpora cerca de um quarto das terras do reino, que revende à nobreza e à pequena aristocracia rural para financiar guerra.",
+    "fontes": [
+      "schama-historia-gra-bretanha"
+    ]
+  },
+  {
+    "id": "gbr-1588-armada-espanhola",
+    "data": "1588-07",
+    "titulo": "Combates navais contra a Armada Espanhola",
+    "ponto": [
+      -4.14,
+      50.37
+    ],
+    "paises": [
+      "GBR",
+      "ESP"
+    ],
+    "textoMdx": "Em julho de 1588 a frota enviada por Filipe II para escoltar um exército de invasão é avistada na costa da Cornualha e atacada ao longo do Canal por navios ingleses mais manobráveis. Em Calais é dispersa por brulotes, e no retorno tempestades na costa da Irlanda e da Escócia destroem boa parte dos navios. A Inglaterra perde menos gente, mas a contra-armada enviada em 1589 fracassa de modo semelhante, e a supremacia naval britânica só se firma dois séculos depois.",
+    "fontes": [
+      "schama-historia-gra-bretanha"
+    ]
+  },
+  {
+    "id": "gbr-1600-companhia-das-indias",
+    "data": "1600-12-31",
+    "titulo": "Carta da Companhia das Índias Orientais",
+    "ponto": [
+      -0.09,
+      51.51
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 31 de dezembro de 1600 Elizabeth I assina a carta que dá à Companhia das Índias Orientais o monopólio do comércio inglês a leste do Cabo da Boa Esperança. A companhia é uma sociedade por ações com frota e tropa próprias e, um século e meio depois, arrecada tributo em Bengala e administra dezenas de milhões de pessoas, com exército maior que o do Estado britânico. O império da Índia nasce de uma empresa privada.",
+    "fontes": [
+      "schama-historia-gra-bretanha"
+    ]
+  },
+  {
+    "id": "gbr-1649-execucao-de-carlos-i",
+    "data": "1649-01-30",
+    "titulo": "Execução de Carlos I",
+    "ponto": [
+      -0.13,
+      51.51
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 30 de janeiro de 1649, em Whitehall, Carlos I é decapitado diante da multidão, depois de um julgamento em que recusou reconhecer a autoridade do tribunal. A Câmara dos Comuns havia criado o tribunal em janeiro, contra a rejeição dos Lordes. É a primeira vez que um monarca em exercício é julgado e condenado por um tribunal na Inglaterra. A monarquia é abolida, e Oliver Cromwell governa como Lorde Protetor de 1653 a 1658.",
+    "fontes": [
+      "schama-historia-gra-bretanha"
+    ]
+  },
+  {
+    "id": "gbr-1689-declaracao-de-direitos",
+    "data": "1689-12-16",
+    "titulo": "Declaração de Direitos",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 16 de dezembro de 1689 Guilherme III dá sanção real à Declaração de Direitos, aprovada pelo Parlamento depois da fuga de Jaime II. O texto proíbe o rei de suspender leis, cobrar impostos ou manter exército permanente sem consentimento parlamentar, garante eleições livres e liberdade de debate no Parlamento. Cinco anos depois é criado o Banco da Inglaterra, e com ele a dívida pública que financia guerras longas a juros baixos.",
+    "fontes": [
+      "bill-of-rights-1689"
+    ]
+  },
+  {
+    "id": "gbr-1707-uniao-em-vigor",
+    "data": "1707-05-01",
+    "titulo": "Entrada em vigor dos Atos de União",
+    "ponto": [
+      -3.19,
+      55.95
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 1º de maio de 1707 entram em vigor os Atos de União aprovados pelos parlamentos de Westminster e de Edimburgo, e os dois reinos passam a formar um só: o Reino da Grã-Bretanha, com um parlamento único em Westminster. O tratado inclui uma indenização em dinheiro inglês que cobre as perdas dos investidores escoceses no fracassado projeto colonial do Darién. A Escócia mantém direito, igreja e sistema de ensino próprios, e a união é ratificada em Edimburgo com protestos nas ruas.",
+    "fontes": [
+      "ato-de-uniao-1707"
+    ]
+  },
+  {
+    "id": "gbr-1807-abolicao-do-trafico",
+    "data": "1807-03-25",
+    "titulo": "Lei de abolição do tráfico de escravizados",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 25 de março de 1807 a lei que proíbe o tráfico de escravizados em navios britânicos recebe sanção real, depois de vinte anos de campanha e de uma campanha de Thomas Clarkson e de um debate parlamentar conduzido por William Wilberforce. A lei não liberta ninguém: proíbe o comércio. A Marinha passa a patrulhar o Atlântico, e a pressão britânica é o que arranca do Brasil o compromisso de 1826 e, descumprido por vinte anos, a lei de 1850.",
+    "fontes": [
+      "slavevoyages"
+    ]
+  },
+  {
+    "id": "gbr-1833-abolicao-da-escravidao",
+    "data": "1833-08-28",
+    "titulo": "Lei de abolição da escravidão",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 28 de agosto de 1833 a lei que abole a escravidão nas colônias britânicas recebe sanção real e entra em vigor em agosto do ano seguinte. O Estado paga vinte milhões de libras de indenização, perto de quarenta por cento do orçamento anual, não às pessoas libertadas e sim aos proprietários; o empréstimo só é quitado pelo Tesouro em 2015. Os libertos cumprem ainda quatro anos de trabalho compulsório sob outro nome.",
+    "fontes": [
+      "slavevoyages"
+    ]
+  },
+  {
+    "id": "gbr-1846-revogacao-das-leis-dos-cereais",
+    "data": "1846-06-26",
+    "titulo": "Revogação das Leis dos Cereais",
+    "ponto": [
+      -0.13,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 26 de junho de 1846 o primeiro-ministro Robert Peel obtém a sanção real da lei que revoga as tarifas sobre cereais importados, aprovada com votos dos dois partidos contra a maioria do próprio partido conservador. As leis protegiam o preço do trigo dos produtores britânicos desde 1815 e encareciam o pão. A revogação é decidida no segundo ano da fome na Irlanda e marca a passagem do país para o comércio livre, que orienta sua política econômica até a Primeira Guerra.",
+    "fontes": [
+      "kinealy-fome-irlandesa"
+    ]
+  },
+  {
+    "id": "gbr-1948-nhs",
+    "data": "1948-07-05",
+    "titulo": "Abertura do Serviço Nacional de Saúde",
+    "ponto": [
+      -0.12,
+      51.5
+    ],
+    "paises": [
+      "GBR"
+    ],
+    "textoMdx": "Em 5 de julho de 1948 entra em funcionamento o Serviço Nacional de Saúde, gratuito no ponto de uso e financiado por imposto, três anos depois de o governo trabalhista eleito em 1945 assumir o relatório Beveridge. Hospitais são nacionalizados e os médicos são incorporados por contrato, depois de negociação com a profissão. O racionamento de guerra só termina em 1954, e a saúde segue sendo o assunto que decide eleições setenta anos depois.",
+    "fontes": [
+      "beveridge-1942"
+    ]
+  },
+  {
+    "id": "gbr-1998-acordo-de-belfast",
+    "data": "1998-04-10",
+    "titulo": "Acordo de Belfast",
+    "ponto": [
+      -5.93,
+      54.6
+    ],
+    "paises": [
+      "GBR",
+      "IRL"
+    ],
+    "textoMdx": "Em 10 de abril de 1998, em Belfast, os partidos norte-irlandeses e os governos britânico e irlandês assinam o acordo que institui uma assembleia com partilha obrigatória de poder entre as comunidades e o princípio de que a união com a Grã-Bretanha depende do consentimento da maioria. Cria-se também um conselho ministerial entre as duas partes da ilha. O texto é aprovado em referendo dos dois lados da fronteira em maio, e o conflito de trinta anos, com cerca de 3.500 mortos, chega ao fim.",
+    "fontes": [
+      "acordo-sexta-feira-santa-1998"
+    ]
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "nzl-1872-ranolf-e-amohia",
+    "titulo": "Ranolf e Amohia",
+    "tituloOriginal": "Ranolf and Amohia: A South-Sea Day-Dream",
+    "autor": "Alfred Domett",
+    "data": "1872",
+    "paises": [
+      "NZL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Longo poema narrativo de Alfred Domett, quarto premier da Nova Zelândia. Ambientado no lago Taupō, conta o romance entre um pākehā e a heroína māori Amohia. Publicado em Londres em 1872, quase uma década depois das guerras de confisco de terras do Waikato.",
+    "fontes": [
+      "te-ara-ranolf-amohia",
+      "oleary-ranolf-amohia-2007"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nzl-1922-a-festa-no-jardim",
+    "titulo": "A festa no jardim",
+    "tituloOriginal": "The Garden Party and Other Stories",
+    "autor": "Katherine Mansfield",
+    "data": "1922",
+    "paises": [
+      "NZL"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Katherine Mansfield, neozelandesa que escreveu grande parte da obra na Europa. Publicada em 1922, perto da morte da autora por tuberculose, mostra a vida doméstica da classe média e a memória da infância colonial.",
+    "fontes": [
+      "britannica-nz-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nzl-1957-as-corujas-choram",
+    "titulo": "As corujas choram",
+    "tituloOriginal": "Owls Do Cry",
+    "autor": "Janet Frame",
+    "data": "1957",
+    "paises": [
+      "NZL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Janet Frame ambientado em Ōamaru, cidade da Ilha Sul onde a autora passou a infância. Publicado em 1957 pela neozelandesa Pegasus Press, acompanha uma família em que a doença mental e a morte atravessam a vida dos filhos.",
+    "fontes": [
+      "britannica-nz-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nzl-2013-os-luminares",
+    "titulo": "Os luminares",
+    "tituloOriginal": "The Luminaries",
+    "autor": "Eleanor Catton",
+    "data": "2013",
+    "paises": [
+      "NZL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance policial de Eleanor Catton, ambientado em Hokitika, na costa oeste da Ilha Sul, durante a corrida do ouro de 1866. Publicado em 2013, ganhou o Man Booker daquele ano e mostra a sociedade dos garimpos, com imigrantes chineses e a presença māori.",
+    "fontes": [
+      "booker-2013"
+    ],
+    "eventos": []
+  }
+]

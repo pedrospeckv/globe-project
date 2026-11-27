@@ -1,0 +1,66 @@
+[
+  {
+    "id": "aut-1857-o-verao-tardio",
+    "titulo": "O verão tardio",
+    "tituloOriginal": "Der Nachsommer",
+    "autor": "Adalbert Stifter",
+    "data": "1857",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de formação em três volumes sobre um jovem que cresce entre paisagens e estudos da natureza. Publicado em 1857 por Gustav Heckenast em Pest e Leipzig, foi escrito por um autor nascido na Boêmia que, depois de 1850, supervisionava escolas da Alta Áustria.",
+    "fontes": [
+      "britannica-stifter"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aut-1889-abaixo-as-armas",
+    "titulo": "Abaixo as armas",
+    "tituloOriginal": "Die Waffen nieder!",
+    "autor": "Bertha von Suttner",
+    "data": "1889",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrado pela condessa Martha, mulher de oficial do exército austríaco, que atravessa quatro guerras entre 1859 e 1871. Publicado em Dresden em 1889, virou best-seller e ajudou a levar a autora ao Nobel da Paz de 1905. É lido como marco do pacifismo em língua alemã.",
+    "fontes": [
+      "britannica-suttner"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aut-1930-o-homem-sem-qualidades",
+    "titulo": "O homem sem qualidades",
+    "tituloOriginal": "Der Mann ohne Eigenschaften",
+    "autor": "Robert Musil",
+    "data": "1930",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance inacabado sobre Viena às vésperas da guerra, quando o império se prepara para festejar o jubileu do seu imperador. O primeiro volume saiu em 1930, e os seguintes em 1933 e 1943, este já depois da morte do autor. Ironiza a burocracia imperial e o nacionalismo da Áustria-Hungria de 1913.",
+    "fontes": [
+      "britannica-musil"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aut-1963-frost",
+    "titulo": "Frost",
+    "tituloOriginal": "Frost",
+    "autor": "Thomas Bernhard",
+    "data": "1963",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Thomas Bernhard, escrito como anotações de um estudante de medicina que observa um pintor idoso nos últimos dias de vida. Publicado em 1963, causou polêmica e rendeu prêmios, e marcou a entrada do autor austríaco na literatura de língua alemã do pós-guerra.",
+    "fontes": [
+      "britannica-bernhard"
+    ],
+    "eventos": []
+  }
+]

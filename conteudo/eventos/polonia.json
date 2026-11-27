@@ -1,0 +1,239 @@
+[
+  {
+    "id": "pol-966-batismo",
+    "data": "966",
+    "titulo": "Batismo de Mieszko I",
+    "ponto": [
+      16.93,
+      52.41
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "Mieszko I, duque dos polanos, adota o cristianismo latino em 966 e aproxima seu Estado de Roma. Segundo a tradição, o batismo ocorre em Poznań, e a conversão abre caminho para a Igreja organizar dioceses e mosteiros no território. Davies mostra que essa escolha situa a Polônia no mundo cristão ocidental, e não no bizantino.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1410-grunwald",
+    "data": "1410-07-15",
+    "titulo": "Batalha de Grunwald",
+    "ponto": [
+      20.12,
+      53.48
+    ],
+    "paises": [
+      "POL",
+      "DEU",
+      "LTU"
+    ],
+    "textoMdx": "O rei Władysław II Jagiełło, com tropas polonesas e lituanas, derrota a Ordem Teutônica em Grunwald e mata o grão-mestre Ulrich von Jungingen. A vitória limita a expansão da Ordem para o leste e deixa a Polônia e a Lituânia como as principais potências da região. Davies trata o episódio como um dos marcos da sobrevivência polonesa entre potências vizinhas.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1569-lublin",
+    "data": "1569-07-01",
+    "titulo": "União de Lublin",
+    "ponto": [
+      22.57,
+      51.25
+    ],
+    "paises": [
+      "POL",
+      "LTU",
+      "UKR"
+    ],
+    "textoMdx": "A Polônia e a Lituânia se unem numa só república, com um rei comum, uma dieta única e uma moeda comum. Pela União de Lublin, Volínia, Bratslav e Kiev passam da Lituânia para a Coroa polonesa. A Comunidade Polaco-Lituana dura até as partilhas do fim do século XVIII, e Davies a trata como experimento constitucional único na Europa moderna.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1573-confederacao",
+    "data": "1573-01-28",
+    "titulo": "Confederação de Varsóvia",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "A Confederação de Varsóvia garante por lei a tolerância religiosa entre católicos, protestantes e ortodoxos, numa Europa marcada pelas guerras de religião. No mesmo ano, os artigos henricianos consolidam a eleição do rei pela assembleia dos nobres, o que dá ao sistema político sua forma característica. Davies registra essa tolerância como uma das marcas da Comunidade.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1791-constituicao",
+    "data": "1791-05-03",
+    "titulo": "Constituição de 3 de maio",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL",
+      "RUS",
+      "DEU"
+    ],
+    "textoMdx": "A Grande Dieta aprova a Constituição de 3 de maio, uma das primeiras constituições escritas da Europa, que acaba com o liberum veto e torna a monarquia hereditária. Em 1792 a Rússia invade o país para derrubá-la, e a Prússia abandona o aliado polonês. A segunda partilha vem em 1793. Davies aponta o liberum veto como a fraqueza estrutural que a constituição tenta corrigir.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1918-independencia",
+    "data": "1918-11-11",
+    "titulo": "Restauração da independência polonesa",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "Com o colapso dos impérios russo, austro-húngaro e alemão, Józef Piłsudski assume o comando em Varsóvia, e a Polônia restabelece o Estado independente em 11 de novembro de 1918. O país volta ao mapa europeu depois de 123 anos de partilhas. A nova república tem de definir fronteiras com a Rússia soviética, a Alemanha e a Ucrânia.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1926-pilsudski",
+    "data": "1926-05-12",
+    "titulo": "Golpe de Piłsudski contra o governo eleito",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "Józef Piłsudski marcha sobre Varsóvia com tropas leais e derruba o governo eleito da Segunda República em maio de 1926. Ele governa por meio de um regime autoritário, chamado sanação, até a morte em 1935. O golpe encerra a fase parlamentar da república, e o poder passa a ser exercido por um grupo ligado ao marechal.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1939-wielun",
+    "data": "1939-09-01",
+    "titulo": "Invasão alemã e bombardeio de Wieluń",
+    "ponto": [
+      18.57,
+      51.22
+    ],
+    "paises": [
+      "POL",
+      "DEU",
+      "RUS"
+    ],
+    "textoMdx": "A Alemanha invade a Polônia sem declaração de guerra e bombardeia Wieluń na manhã de 1º de setembro. O protocolo secreto do pacto Molotov-Ribbentrop, assinado em agosto, já havia dividido o país em esferas de influência entre Berlim e Moscou. A partilha se completa em setembro, com a entrada soviética pelo leste.",
+    "fontes": [
+      "protocolo-secreto-molotov-ribbentrop",
+      "snyder-terras-de-sangue"
+    ]
+  },
+  {
+    "id": "pol-1943-gueto",
+    "data": "1943-04-19",
+    "titulo": "Levante do Gueto de Varsóvia",
+    "ponto": [
+      20.98,
+      52.24
+    ],
+    "paises": [
+      "POL",
+      "DEU"
+    ],
+    "textoMdx": "Judeus armados enfrentam tropas alemãs no gueto de Varsóvia, depois das deportações em massa para o campo de Treblinka em 1942. A resistência começa em 19 de abril e dura cerca de um mês, até a destruição do bairro pelas forças da SS. Snyder mostra que a Polônia foi um dos territórios mais atingidos pela violência alemã e soviética.",
+    "fontes": [
+      "snyder-terras-de-sangue"
+    ]
+  },
+  {
+    "id": "pol-1944-levante-varsovia",
+    "data": "1944-08-01",
+    "titulo": "Levante de Varsóvia",
+    "ponto": [
+      21,
+      52.24
+    ],
+    "paises": [
+      "POL",
+      "DEU",
+      "RUS"
+    ],
+    "textoMdx": "O Exército da Pátria, clandestino e leal ao governo polonês em Londres, inicia a insurreição contra a ocupação alemã, enquanto o Exército Vermelho para do outro lado do Vístula. A revolta dura 63 dias e termina com a rendição dos insurgentes e a destruição de grande parte da cidade. Snyder analisa a espera soviética como parte da violência do período.",
+    "fontes": [
+      "snyder-terras-de-sangue"
+    ]
+  },
+  {
+    "id": "pol-1945-governo-unidade",
+    "data": "1945-06-28",
+    "titulo": "Governo de Unidade Nacional em Varsóvia",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL",
+      "RUS"
+    ],
+    "textoMdx": "Em Varsóvia, o Governo Provisório de Unidade Nacional toma posse com os comunistas no controle dos ministérios de segurança e da administração. O governo, reconhecido pela União Soviética e pelas potências ocidentais, dá início ao regime comunista que governa até 1989. Davies descreve a transição como a imposição de um sistema político sob influência de Moscou.",
+    "fontes": [
+      "davies-campo-de-jogo-deus"
+    ]
+  },
+  {
+    "id": "pol-1989-mesa-redonda",
+    "data": "1989-04-05",
+    "titulo": "Acordos da Mesa Redonda",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "Os acordos da Mesa Redonda, assinados em abril de 1989, legalizam o Solidariedade e preveem eleições parcialmente livres em junho. O acordo é o primeiro passo de uma transição negociada entre o governo comunista e a oposição, sem ruptura violenta. Ele se torna modelo para outras transições no bloco soviético.",
+    "fontes": [
+      "acordo-mesa-redonda-polonia-1989"
+    ]
+  },
+  {
+    "id": "pol-1989-eleicoes-semilivres",
+    "data": "1989-06-04",
+    "titulo": "Eleições semilivres de junho de 1989",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "Nas eleições semilivres, o Solidariedade vence quase todas as cadeiras disputadas no Senado e as cadeiras que o governo não podia reservar no Sejm. São as primeiras eleições semilivres do bloco soviético, e o resultado derruba o monopólio comunista do poder. O acordo da Mesa Redonda define as regras do pleito.",
+    "fontes": [
+      "acordo-mesa-redonda-polonia-1989"
+    ]
+  },
+  {
+    "id": "pol-1989-mazowiecki",
+    "data": "1989-08-24",
+    "titulo": "Mazowiecki, primeiro chefe de governo não comunista do bloco",
+    "ponto": [
+      21.01,
+      52.23
+    ],
+    "paises": [
+      "POL"
+    ],
+    "textoMdx": "O Sejm elege Tadeusz Mazowiecki primeiro-ministro, o primeiro chefe de governo não comunista da Europa do Leste desde a Segunda Guerra. A eleição encerra o domínio comunista no governo polonês e abre a transição para a república parlamentar. O acordo da Mesa Redonda é a base política desse governo.",
+    "fontes": [
+      "acordo-mesa-redonda-polonia-1989"
+    ]
+  }
+]

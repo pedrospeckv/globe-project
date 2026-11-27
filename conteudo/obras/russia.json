@@ -1,0 +1,178 @@
+[
+  {
+    "id": "rus-1393-zadonschina",
+    "titulo": "Zadonschina",
+    "tituloOriginal": "Задонщина",
+    "autor": "Sofônia de Riazan (atribuída)",
+    "data": "1393",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Narrativa épica russa atribuída a Sofônia de Riazan, composta entre cerca de 1383 e 1393. Celebra a vitória de Dmitri Donskoi sobre os tártaros em Kulikovo, em 1380, e mostra o principado de Moscou como líder da resistência à Horda.",
+    "fontes": [
+      "britannica-zadonshchina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1675-vida-do-arquipresbitero-avvakum",
+    "titulo": "Vida do arquipresbítero Avvakum",
+    "tituloOriginal": "Житие протопопа Аввакума",
+    "autor": "Avvakum Petrov",
+    "data": "1675",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia do arquipresbítero Avvakum Petrov, escrita na prisão de Pustozersk, para onde foi exilado por se opor às reformas litúrgicas do patriarca Nikon. Redigida em versões entre 1669 e 1675, mistura eslavo eclesiástico e linguagem popular, e só foi impressa em 1861.",
+    "fontes": [
+      "britannica-avvakum"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1833-eugenio-oneguin",
+    "titulo": "Eugênio Oneguin",
+    "tituloOriginal": "Евгений Онегин",
+    "autor": "Aleksandr Pushkin",
+    "data": "1833",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em versos de Pushkin, publicado por capítulos entre 1825 e 1832 e em volume em 1833. Acompanha um dândi da aristocracia de São Petersburgo, marcado pelo tédio e pelo fracasso amoroso, no período que se seguiu à revolta dezembrista de 1825.",
+    "fontes": [
+      "mirsky-history-russian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1842-almas-mortas",
+    "titulo": "Almas mortas",
+    "tituloOriginal": "Мёртвые души",
+    "autor": "Nikolai Gógol",
+    "data": "1842",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gógol sobre Tchítchikov, que percorre propriedades rurais comprando servos já mortos, mas ainda inscritos nos registros, para obter crédito. Publicado em 1842, no reinado de Nicolau I, expõe a burocracia e a servidão quase vinte anos antes da abolição de 1861.",
+    "fontes": [
+      "mirsky-history-russian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1866-crime-e-castigo",
+    "titulo": "Crime e castigo",
+    "tituloOriginal": "Преступление и наказание",
+    "autor": "Fiódor Dostoiévski",
+    "data": "1866",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Dostoiévski sobre Raskólnikov, estudante pobre de São Petersburgo que mata uma agiota. Publicado em 1866, nos anos das reformas de Alexandre II e dos debates sobre niilismo e jovens radicais, mostra a pobreza urbana e as ideias da nova geração.",
+    "fontes": [
+      "mirsky-history-russian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1918-os-doze",
+    "titulo": "Os doze",
+    "tituloOriginal": "Двенадцать",
+    "autor": "Aleksandr Blok",
+    "data": "1918",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Aleksandr Blok sobre doze soldados vermelhos que patrulham Petrogrado no inverno de 1918, com Cristo à frente. Escrito em janeiro daquele ano, logo depois da Revolução de Outubro, é lido como uma imagem ambígua da revolução e da violência.",
+    "fontes": [
+      "mirsky-history-russian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1921-150-milhoes",
+    "titulo": "150 000 000",
+    "tituloOriginal": "150 000 000",
+    "autor": "Vladímir Maiakóvski",
+    "data": "1921",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Maiakóvski publicado em 1921, em que o poeta fala em nome de cento e cinquenta milhões de russos e apresenta a revolução como voz coletiva. Escrito durante a guerra civil e a fome do Volga, mostra a poesia como propaganda de massas.",
+    "fontes": [
+      "mirsky-history-russian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1957-doutor-jivago",
+    "titulo": "Doutor Jivago",
+    "tituloOriginal": "Доктор Живаго",
+    "autor": "Boris Pasternak",
+    "data": "1957",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pasternak sobre um médico e poeta entre a revolução de 1917 e a guerra civil. Publicado em 1957 na Itália, depois de recusado pelas revistas soviéticas, foi proibido na União Soviética, e Pasternak, pressionado, recusou o Nobel de 1958.",
+    "fontes": [
+      "brown-russian-literature-since-revolution"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1962-um-dia-na-vida-de-ivan-denissovitch",
+    "titulo": "Um dia na vida de Ivan Denissovitch",
+    "tituloOriginal": "Один день Ивана Денисовича",
+    "autor": "Aleksandr Soljenítsin",
+    "data": "1962",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Soljenítsin sobre um dia de um prisioneiro de campo de trabalho na era stalinista, em 1951. Publicada em 1962 na revista Novy Mir com aval de Khrushchev, expõe o gulag depois da morte de Stálin e da denúncia de 1956, num momento de breve abertura.",
+    "fontes": [
+      "brown-russian-literature-since-revolution"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1967-o-mestre-e-margarida",
+    "titulo": "O mestre e Margarida",
+    "tituloOriginal": "Мастер и Маргарита",
+    "autor": "Mikhail Bulgákov",
+    "data": "1967",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Bulgákov escrito entre 1928 e 1940 e publicado em revista em 1966 e em livro em 1967. Mistura a Moscou dos anos 1930 com a história de Pôncio Pilatos e a visita do diabo à cidade. Circulou por décadas em cópias datilografadas, por ser proibido.",
+    "fontes": [
+      "brown-russian-literature-since-revolution"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rus-1999-generation-p",
+    "titulo": "Generation P",
+    "tituloOriginal": "Generation «П»",
+    "autor": "Viktor Pelevin",
+    "data": "1999",
+    "paises": [
+      "RUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Viktor Pelevin publicado em 1999, sobre um jovem que passa da literatura à publicidade e à propaganda política em Moscou pós-soviética. Descreve a televisão e os anúncios como moldes da política, num país que saía da década de 1990.",
+    "fontes": [
+      "britannica-pelevin"
+    ],
+    "eventos": []
+  }
+]

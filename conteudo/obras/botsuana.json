@@ -1,0 +1,50 @@
+[
+  {
+    "id": "bwa-1968-quando-as-nuvens-de-chuva-se-juntam",
+    "titulo": "Quando as nuvens de chuva se juntam",
+    "tituloOriginal": "When Rain Clouds Gather",
+    "autor": "Bessie Head",
+    "data": "1968",
+    "paises": [
+      "BWA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Bessie Head, sul-africana que chegou a Botsuana em 1964 como exilada e escreveu o livro lá. Makhaya, refugiado político sul-africano, chega à aldeia de Golema Mmidi, no leste do país, e tenta recomeçar entre os moradores, num retrato da vida rural botsuanesa.",
+    "fontes": [
+      "encyclopedia-when-rain-clouds-gather",
+      "virago-head-when-rain-and-maru"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bwa-1971-maru",
+    "titulo": "Maru",
+    "autor": "Bessie Head",
+    "data": "1971",
+    "paises": [
+      "BWA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Bessie Head, publicado em 1971. Trata do preconceito dos tswana contra os masarwa, o povo san, e não do racismo de brancos contra negros, como se poderia esperar. Head escreveu a partir da própria experiência de ser considerada racialmente inferior.",
+    "fontes": [
+      "virago-head-when-rain-and-maru"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bwa-2000-longe-e-alem",
+    "titulo": "Longe e além",
+    "tituloOriginal": "Far and Beyond",
+    "autor": "Unity Dow",
+    "data": "2000",
+    "paises": [
+      "BWA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Unity Dow, juíza botsuanesa, sobre a aids e o choque entre a cultura tradicional e os valores ocidentais. Dow disse que não conseguiria escrever um romance contemporâneo de Botsuana sem tratar da epidemia, e seguiu com The Screaming of the Innocent, de 2002.",
+    "fontes": [
+      "uow-postcolonialism-unity-dow"
+    ],
+    "eventos": []
+  }
+]

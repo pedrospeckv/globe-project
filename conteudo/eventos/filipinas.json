@@ -1,0 +1,212 @@
+[
+  {
+    "id": "phl-1521-magalhaes-mactan",
+    "data": "1521-04-27",
+    "titulo": "Magalhães morre em Mactan",
+    "ponto": [
+      123.97,
+      10.31
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 27 de abril de 1521, Fernão de Magalhães morre em combate na ilha de Mactan, perto de Cebu, depois de se envolver numa disputa entre chefes locais. A expedição, sem seu líder, segue até as Molucas e completa a volta ao mundo. É o primeiro contato europeu registrado com as ilhas, e Cebu fica no roteiro da conquista espanhola que começa em 1565.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1565-legazpi-cebu",
+    "data": "1565",
+    "titulo": "Legazpi funda o primeiro assentamento espanhol em Cebu",
+    "ponto": [
+      123.89,
+      10.31
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 1565, Miguel López de Legazpi chega a Cebu com uma expedição vinda do México e funda o primeiro assentamento espanhol permanente nas Filipinas. A colonização se apoia na rota dos galeões que ligam Acapulco às ilhas. O domínio espanhol dura até 1898.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1571-manila-capital",
+    "data": "1571-06-24",
+    "titulo": "Manila vira capital colonial",
+    "ponto": [
+      120.98,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 1571, Legazpi transfere a sede para Manila, às margens do rio Pasig, e começa a construir a cidade murada de Intramuros. Manila se torna a capital do domínio espanhol e o entreposto do comércio de prata que chega do México pelos galeões de Acapulco. A cidade concentra o governo colonial até o fim do domínio espanhol.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1898-independencia-kawit",
+    "data": "1898-06-12",
+    "titulo": "Aguinaldo proclama a independência em Kawit",
+    "ponto": [
+      120.9,
+      14.44
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 12 de junho de 1898, Emilio Aguinaldo proclama a independência filipina em Kawit, na província de Cavite. A proclamação ocorre durante a guerra contra a Espanha, antes de os Estados Unidos tomarem Manila. O governo revolucionário filipino não é reconhecido pelos americanos, que passam a disputar o controle do arquipélago.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1898-manila-rendicao",
+    "data": "1898-08-13",
+    "titulo": "Tropas americanas tomam Manila",
+    "ponto": [
+      120.98,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 13 de agosto de 1898, forças americanas tomam Manila depois de um simulacro de combate com as tropas espanholas, que se rendem a elas e não aos filipinos. Os revolucionários de Aguinaldo ficam fora da cidade. A tomada coloca as Filipinas sob controle americano antes da assinatura do tratado de paz.",
+    "fontes": [
+      "luis-francia-filipinas",
+      "tratado-paris-1898"
+    ]
+  },
+  {
+    "id": "phl-1899-constituicao-malolos",
+    "data": "1899-01-21",
+    "titulo": "Constituição de Malolos",
+    "ponto": [
+      120.81,
+      14.85
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 21 de janeiro de 1899, Aguinaldo promulga a constituição de Malolos, aprovada pelo Congresso em novembro de 1898, e inaugura a primeira república filipina com ele como presidente. O texto cria um governo nacional em plena tensão com os americanos. Os americanos ocupam Malolos em março, e o governo se dispersa para o interior da ilha de Luzon.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1899-guerra-filipino-americana",
+    "data": "1899-02-04",
+    "titulo": "Início da Guerra Filipino-Americana",
+    "ponto": [
+      121.02,
+      14.6
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 4 de fevereiro de 1899, um tiroteio na ponte de San Juan del Monte, nos arredores de Manila, inicia a guerra entre tropas americanas e filipinas. Aguinaldo é capturado em 1901. A guerra oficialmente termina em 1902, depois de anos de combates e de deslocamento forçado de populações civis.",
+    "fontes": [
+      "luis-francia-filipinas",
+      "tratado-paris-1898"
+    ]
+  },
+  {
+    "id": "phl-1899-tratado-bates-jolo",
+    "data": "1899-08-20",
+    "titulo": "Tratado Bates com o sultão de Sulu",
+    "ponto": [
+      121,
+      6.05
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 20 de agosto de 1899, o general americano John Bates assina em Jolo um acordo com o sultão Jamalul Kiram II. O acordo reconhece a autoridade do sultão sobre a população muçulmana das ilhas de Sulu, mas coloca o controle militar nas mãos dos Estados Unidos. Dezesseis anos depois, o acordo Carpenter encerra a soberania política do sultanato.",
+    "fontes": [
+      "acordo-carpenter-1915"
+    ]
+  },
+  {
+    "id": "phl-1915-acordo-carpenter",
+    "data": "1915-03-22",
+    "titulo": "Acordo Carpenter e fim da soberania política de Sulu",
+    "ponto": [
+      121,
+      6.05
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 22 de março de 1915, o governador americano Frank Carpenter e o sultão Jamalul Kiram II assinam o acordo que transfere a administração política de Sulu à autoridade colonial americana, mantendo o sultão apenas com autoridade religiosa nominal. O sultanato, que existia desde o século XV, perde a soberania política efetiva.",
+    "fontes": [
+      "acordo-carpenter-1915"
+    ]
+  },
+  {
+    "id": "phl-1935-comunidade-filipinas",
+    "data": "1935-11-15",
+    "titulo": "Inauguração da Comunidade das Filipinas",
+    "ponto": [
+      120.98,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 15 de novembro de 1935, a Comunidade das Filipinas é inaugurada em Manila, com Manuel Quezon como presidente e dez anos de autonomia antes da independência. O governo filipino ganha instituições próprias, mas a defesa e a política externa seguem sob controle americano. O calendário já tinha sido fixado pela lei americana de 1934.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1946-independencia",
+    "data": "1946-07-04",
+    "titulo": "Independência das Filipinas",
+    "ponto": [
+      120.98,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 4 de julho de 1946, os Estados Unidos concedem a independência às Filipinas, depois da ocupação japonesa de 1942 a 1945. O primeiro presidente, Manuel Roxas, assina acordos de bases militares e de comércio com Washington. A independência deixa a economia ligada aos Estados Unidos.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1972-lei-marcial-marcos",
+    "data": "1972-09-21",
+    "titulo": "Marcos decreta a lei marcial",
+    "ponto": [
+      120.98,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Em 21 de setembro de 1972, Ferdinand Marcos assina a lei marcial, alegando conter a guerrilha comunista e os separatistas muçulmanos. O Congresso é fechado, a imprensa é censurada e opositores, entre eles o senador Benigno Aquino, são presos. A lei marcial vigora até 1981, e Marcos continua no poder até 1986.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "id": "phl-1986-edsa-marcos-exilio",
+    "data": "1986-02-25",
+    "titulo": "Marcos deixa o país depois do Poder Popular",
+    "ponto": [
+      121.05,
+      14.59
+    ],
+    "paises": [
+      "PHL"
+    ],
+    "textoMdx": "Entre 22 e 25 de fevereiro de 1986, multidões ocupam a avenida EDSA, em Manila, e militares rompem com Marcos. Em 25 de fevereiro, Marcos deixa o país para o exílio no Havaí, e Corazon Aquino assume a presidência. A Constituição de 1987 organiza a república que existe até hoje.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  }
+]

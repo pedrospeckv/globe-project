@@ -1,0 +1,50 @@
+[
+  {
+    "id": "sau-1994-apartamento-chamado-liberdade",
+    "titulo": "Um apartamento chamado liberdade",
+    "tituloOriginal": "Shiqqat al-hurriyya",
+    "autor": "Ghazi al-Gosaibi",
+    "data": "1994",
+    "paises": [
+      "SAU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ghazi al-Gosaibi, nascido em Hofuf, publicado em árabe em 1994 com o título Shiqqat al-hurriyya. Acompanha jovens árabes que vão estudar no Cairo nos anos de Nasser. O autor estudou direito nessa cidade e formou-se em 1961.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sau-2011-o-castor",
+    "titulo": "O castor",
+    "tituloOriginal": "Al-Qundus",
+    "autor": "Mohammed Hasan Alwan",
+    "data": "2011",
+    "paises": [
+      "SAU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mohammed Hasan Alwan, nascido em Riade, publicado em árabe em 2011 com o título Al-Qundus, o castor. O autor tinha estreado em romance em 2002. Este livro sai ainda no reinado de Abdullah, com o petróleo no centro da economia saudita.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sau-2016-uma-pequena-morte",
+    "titulo": "Uma pequena morte",
+    "tituloOriginal": "Mawt saghir",
+    "autor": "Mohammed Hasan Alwan",
+    "data": "2016",
+    "paises": [
+      "SAU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mohammed Hasan Alwan publicado em árabe em 2016 com o título Mawt saghir. Narra a vida de Ibn Arabi. O autor, nascido em Riade em 1979, publica o livro no início do reinado de Salman.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  }
+]

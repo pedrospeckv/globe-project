@@ -1,0 +1,50 @@
+[
+  {
+    "id": "usa-1782-cartas-de-um-fazendeiro-americano",
+    "titulo": "Cartas de um fazendeiro americano",
+    "tituloOriginal": "Letters from an American Farmer",
+    "autor": "J. Hector St. John de Crèvecoeur",
+    "data": "1782",
+    "paises": [
+      "USA"
+    ],
+    "genero": "carta",
+    "textoMdx": "Coletânea de cartas de J. Hector St. John de Crèvecoeur, francês de nascimento, publicada em Londres em 1782. Um fazendeiro da América inglesa descreve a vida na colônia e pergunta o que é um americano, pergunta que a crítica costuma tomar como uma das primeiras formulações da identidade nacional.",
+    "fontes": [
+      "bercovitch-cambridge-american-1994"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "usa-1851-moby-dick",
+    "titulo": "Moby Dick",
+    "tituloOriginal": "Moby-Dick",
+    "autor": "Herman Melville",
+    "data": "1851",
+    "paises": [
+      "USA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Herman Melville sobre o capitão Ahab, que caça uma baleia branca, narrado por Ishmael, marinheiro de um navio baleeiro de Nantucket. Saiu em Londres e em Nova York em 1851, no auge da indústria baleeira da Nova Inglaterra, com uma tripulação vinda de todos os continentes.",
+    "fontes": [
+      "bercovitch-cambridge-american-1994"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "usa-1852-a-cabana-do-pai-tomas",
+    "titulo": "A cabana do Pai Tomás",
+    "tituloOriginal": "Uncle Tom's Cabin",
+    "autor": "Harriet Beecher Stowe",
+    "data": "1852",
+    "paises": [
+      "USA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance contra a escravidão de Harriet Beecher Stowe, publicado em folhetim no jornal abolicionista National Era, de junho de 1851 a abril de 1852, e em livro em Boston em março de 1852. O escravizado Tio Tom é o centro do enredo, que mostra o tráfico e a vida nas plantações do Sul.",
+    "fontes": [
+      "bercovitch-cambridge-american-1994"
+    ],
+    "eventos": []
+  }
+]

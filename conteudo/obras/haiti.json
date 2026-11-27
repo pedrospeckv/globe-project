@@ -1,0 +1,130 @@
+[
+  {
+    "id": "hti-1814-systeme-colonial-devoile",
+    "titulo": "O sistema colonial desvendado",
+    "tituloOriginal": "Le système colonial dévoilé",
+    "autor": "Baron de Vastey",
+    "data": "1814",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Panfleto político do secretário do rei Henri Christophe, que responde à tentativa francesa de reconquistar a colônia de Saint-Domingue. Publicado em 1814, no Haiti já independente, defende a soberania negra contra a memória da escravidão e do império.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1859-stella",
+    "titulo": "Stella",
+    "autor": "Émeric Bergeaud",
+    "data": "1859",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Émeric Bergeaud, que a crítica costuma apontar como um dos primeiros romances de um autor haitiano. Publicado em 1859, no período de Faustin Soulouque, quando a sociedade haitiana discutia cor, classe e identidade nacional.",
+    "fontes": [
+      "britannica-literatura-caribenha",
+      "dubois-haiti"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1928-ainsi-parla-loncle",
+    "titulo": "Assim falava o tio",
+    "tituloOriginal": "Ainsi parla l'oncle",
+    "autor": "Jean Price-Mars",
+    "data": "1928",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaio do etnólogo Jean Price-Mars sobre o folclore e a religião popular do Haiti, que defende as raízes africanas da cultura nacional. Publicado em 1928, durante a ocupação militar americana, abriu o movimento indigenista que pedia aos escritores que parassem de imitar a França.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1944-gouverneurs-de-la-rosee",
+    "titulo": "Os governadores do orvalho",
+    "tituloOriginal": "Gouverneurs de la rosée",
+    "autor": "Jacques Roumain",
+    "data": "1944",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um camponês que volta de Cuba, encontra água para uma aldeia castigada pela seca e tenta reconciliar famílias rivais. Publicado em 1944, meses depois da morte do autor, fundador do Partido Comunista Haitiano, costuma ser apontado como marco do romance camponês do país.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1955-compere-general-soleil",
+    "titulo": "Compadre General Sol",
+    "tituloOriginal": "Compère Général Soleil",
+    "autor": "Jacques Stephen Alexis",
+    "data": "1955",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um trabalhador de Port-au-Prince que vai cortar cana na República Dominicana e escapa do massacre de haitianos de 1937. Publicado em 1955, no governo de Magloire, dois anos antes da chegada de Duvalier ao poder.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1985-comment-faire-lamour",
+    "titulo": "Como fazer amor com um negro sem se cansar",
+    "tituloOriginal": "Comment faire l'amour avec un nègre sans se fatiguer",
+    "autor": "Dany Laferrière",
+    "data": "1985",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de um jovem haitiano em Montreal que observa as relações entre negros e brancos num quarto de cidade estrangeira. Publicado em 1985, no último ano do governo de Jean-Claude Duvalier, o livro foi escrito fora do país e trata da emigração em massa dos anos de ditadura.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1989-les-fous-de-saint-antoine",
+    "titulo": "Os loucos de Saint-Antoine",
+    "tituloOriginal": "Les Fous de Saint-Antoine",
+    "autor": "Lyonel Trouillot",
+    "data": "1989",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a vida de um bairro de Port-au-Prince sob a ditadura dos Duvalier e nos anos de transição que se seguiram à queda de Jean-Claude, em 1986. Publicado em 1989, entre golpes militares, trata a violência política a partir da rua.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hti-1994-breath-eyes-memory",
+    "titulo": "Respiração, olhos, memória",
+    "tituloOriginal": "Breath, Eyes, Memory",
+    "autor": "Edwidge Danticat",
+    "data": "1994",
+    "paises": [
+      "HTI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de uma jovem haitiana criada por tios em Nova York, que volta à família do Haiti e conhece a história das mulheres da sua casa. Publicado em 1994, já com a emigração haitiana para os Estados Unidos e a crise política dos anos 1990 no horizonte.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  }
+]

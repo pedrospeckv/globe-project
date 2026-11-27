@@ -1,0 +1,115 @@
+[
+  {
+    "id": "mmr-1832-cronica-do-palacio-de-vidro",
+    "titulo": "Crônica do Palácio de Vidro",
+    "tituloOriginal": "Hmannan Yazawin",
+    "autor": "Comissão Histórica Real da Birmânia",
+    "data": "1832",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica oficial da dinastia Konbaung, encomendada pelo rei Bagyidaw em 1829 e concluída em 1832 pela comissão histórica real. Foi escrita depois da primeira guerra anglo-birmanesa (1824-1826) e reúne as crônicas dos reinos anteriores numa só sequência de reis.",
+    "fontes": [
+      "pe-maung-tin-luce-glass-palace"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-1991-liberdade-do-medo",
+    "titulo": "Liberdade do medo",
+    "tituloOriginal": "Freedom from Fear",
+    "autor": "Aung San Suu Kyi",
+    "data": "1991",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Coletânea de discursos, cartas e entrevistas de Aung San Suu Kyi, em grande parte escritos sob prisão domiciliar em Rangum e organizada pelo marido, Michael Aris. Defende uma transição negociada depois do levante de 1988 e da repressão militar, e saiu em Londres e Nova York no ano do Nobel da Paz da autora.",
+    "fontes": [
+      "nobel-suu-kyi-biografia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-1455-cantiga-princesa-arakan",
+    "titulo": "Cantiga da princesa de Arakan",
+    "tituloOriginal": "Yakhaing minthami eigyin",
+    "autor": "Adu Min Nyo",
+    "data": "1455",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Cantiga de berço que as histórias da literatura birmanesa datam de 1455, composta por Adu Min Nyo para uma princesa de Arakan, no gênero eigyin. O verso acompanha um nascimento de corte, no tempo dos reinos rivais que se seguiram à queda de Pagan.",
+    "fontes": [
+      "herbert-linguas-literaturas-sudeste-asiatico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-1724-maha-yazawin",
+    "titulo": "A grande crônica",
+    "tituloOriginal": "Maha Yazawin",
+    "autor": "U Kala",
+    "data": "1724",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica em prosa concluída em 1724 por U Kala, levando os reis birmaneses até 1711. Foi escrita antes da dinastia Konbaung e entrou nas fontes da Crônica do Palácio de Vidro, reunida um século depois. Põe reinados, guerras e sucessões numa só sequência.",
+    "fontes": [
+      "herbert-linguas-literaturas-sudeste-asiatico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-1904-maung-yin-maung-ma-me-ma",
+    "titulo": "Maung Yin Maung e Ma Me Ma",
+    "tituloOriginal": "Maung Yin Maung Ma Me Ma",
+    "autor": "James Hla Kyaw",
+    "data": "1904",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1904 que as histórias da literatura birmanesa apontam entre os primeiros do país, armado sobre o Conde de Monte Cristo. James Hla Kyaw narra Maung Yin Maung e Ma Me Ma numa Birmânia em que a corte já não encomenda os livros e a imprensa de Rangum vende ficção a leitores comuns.",
+    "fontes": [
+      "herbert-linguas-literaturas-sudeste-asiatico",
+      "britannica-literatura-birmanesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-1955-diamante-de-treze-quilates",
+    "titulo": "O diamante de treze quilates",
+    "tituloOriginal": "The 13-Carat Diamond",
+    "autor": "Khin Myo Chit",
+    "data": "1955",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto de 1955 de Khin Myo Chit, escrito em inglês. Uma pedra preciosa passa de mão em mão e leva consigo o preço de cada troca. O texto observa dinheiro e prestígio na Birmânia dos anos seguintes à independência de 1948.",
+    "fontes": [
+      "herbert-linguas-literaturas-sudeste-asiatico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mmr-2012-ossos-hao-de-cantar",
+    "titulo": "Os ossos hão de cantar",
+    "tituloOriginal": "Bones Will Crow",
+    "autor": "Ko Ko Thett e James Byrne (orgs.)",
+    "data": "2012",
+    "paises": [
+      "MMR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Antologia de poetas birmaneses publicada em 2012, organizada por Ko Ko Thett e James Byrne. Reúne versos escritos sob a censura do governo militar e no exílio, quando o país começava a abrir a política e a poesia ainda respondia ao controle sobre o que se imprimia.",
+    "fontes": [
+      "thett-byrne-bones-will-crow"
+    ],
+    "eventos": []
+  }
+]

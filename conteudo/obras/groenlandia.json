@@ -1,0 +1,66 @@
+[
+  {
+    "id": "grl-1914-singnagtugaq",
+    "titulo": "Singnagtugaq",
+    "tituloOriginal": "Singnagtugaq",
+    "autor": "Mathias Storch",
+    "data": "1914",
+    "paises": [
+      "GRL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance em groenlandês, de Mathias Storch, impresso em Copenhague em 1914. Um jovem groenlandês sonha com a ilha modernizada e o livro critica o atraso da administração colonial dinamarquesa e da Igreja, numa colônia em que a prosa na língua do país começava.",
+    "fontes": [
+      "langgard-thisted-literatura-polar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grl-1921-mitos-e-lendas",
+    "titulo": "Mitos e lendas da Groenlândia",
+    "tituloOriginal": "Myter og sagn fra Grønland",
+    "autor": "Tradição oral, registrada por Knud Rasmussen",
+    "data": "1921",
+    "paises": [
+      "GRL"
+    ],
+    "genero": "oral",
+    "textoMdx": "Coletânea de mitos e lendas inuítes publicada em 1921 por Knud Rasmussen, nascido na Groenlândia. O livro passa ao papel a tradição oral da ilha no tempo em que ela ainda era colônia dinamarquesa e a prosa em groenlandês dava os primeiros passos.",
+    "fontes": [
+      "langgard-thisted-literatura-polar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grl-1976-sekqajuk",
+    "titulo": "Sekq'ajuk",
+    "tituloOriginal": "Sekq'ajuk",
+    "autor": "Hans Anthon Lynge",
+    "data": "1976",
+    "paises": [
+      "GRL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Livro em groenlandês de Hans Anthon Lynge, saído em 1976 pelo Det Grønlandske Forlag. Nesse intervalo a Groenlândia fazia parte do reino da Dinamarca, depois da integração de 1953 e antes do governo próprio de 1979.",
+    "fontes": [
+      "langgard-thisted-literatura-polar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "grl-2014-homo-sapienne",
+    "titulo": "Homo sapienne",
+    "tituloOriginal": "HOMO sapienne",
+    "autor": "Niviaq Korneliussen",
+    "data": "2014",
+    "paises": [
+      "GRL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Niviaq Korneliussen publicado em Nuuk em 2014, pela Milik Publishing. A edição reúne cinco jovens da capital em histórias entrelaçadas de desenraizamento, identidade e amor, escritas em groenlandês e vertidas pela autora para o dinamarquês.",
+    "fontes": [
+      "thisted-stemmer-groenlandia"
+    ],
+    "eventos": []
+  }
+]

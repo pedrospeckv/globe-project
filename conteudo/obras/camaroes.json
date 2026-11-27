@@ -1,0 +1,50 @@
+[
+  {
+    "id": "cmr-1956-o-pobre-christ-de-bomba",
+    "titulo": "O pobre Cristo de Bomba",
+    "tituloOriginal": "Le Pauvre Christ de Bomba",
+    "autor": "Mongo Beti",
+    "data": "1956",
+    "paises": [
+      "CMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance satírico sobre a missão católica de Bomba nos anos 1930, narrado por um menino. Publicado em Paris em 1956, quando o Camarões estava sob tutela francesa, provocou escândalo, e o arcebispo de Yaoundé impediu sua circulação no país.",
+    "fontes": [
+      "britannica-pauvre-christ-bomba"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cmr-1956-uma-vida-de-boy",
+    "titulo": "Uma vida de criado",
+    "tituloOriginal": "Une vie de boy",
+    "autor": "Ferdinand Oyono",
+    "data": "1956",
+    "paises": [
+      "CMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Diário de um criado africano de um administrador colonial francês, em primeira pessoa. Publicado em Paris em 1956, quando o autor ainda estudava na capital francesa, ataca o colonialismo no Camarões pela voz de um empregado doméstico que observa a hipocrisia dos brancos.",
+    "fontes": [
+      "universalis-oyono"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cmr-1967-o-filho-de-agatha-moudio",
+    "titulo": "O filho de Agatha Moudio",
+    "tituloOriginal": "Le Fils d'Agatha Moudio",
+    "autor": "Francis Bebey",
+    "data": "1967",
+    "paises": [
+      "CMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Francis Bebey sobre um jovem pescador de uma aldeia perto de Duala, dividido entre a noiva escolhida pelos anciãos e a moça que ele ama. Publicado em 1967, sete anos depois da independência, recebeu o Grand prix littéraire d'Afrique noire em 1968.",
+    "fontes": [
+      "britannica-agatha-moudio"
+    ],
+    "eventos": []
+  }
+]

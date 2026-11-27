@@ -1,0 +1,69 @@
+[
+  {
+    "id": "vut-1983-black-stone",
+    "titulo": "Pedra negra",
+    "tituloOriginal": "Black Stone",
+    "autor": "Grace Mera Molisa",
+    "data": "1983",
+    "paises": [
+      "VUT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de uma autora ni-vanuatu, publicada em Suva, nas Fiji, pela MANA Publications, três anos depois da independência do arquipélago. O título remete à rocha vulcânica negra que sustenta o país, e os poemas tratam de colonização e identidade.",
+    "fontes": [
+      "poetryfoundation-molisa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "vut-1987-colonised-people",
+    "titulo": "Povo colonizado",
+    "tituloOriginal": "Colonised People",
+    "autor": "Grace Mera Molisa",
+    "data": "1987",
+    "paises": [
+      "VUT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Grace Mera Molisa publicada em 1987, sete anos depois da independência. Aproxima a memória do condomínio anglo-francês da vida das mulheres ni-vanuatu no país já independente. Nesse ano a autora era porta-voz do primeiro-ministro Walter Lini.",
+    "fontes": [
+      "marsh-poesia-molisa",
+      "poetryfoundation-molisa"
+    ],
+    "eventos": [
+      "vut-1980-independencia"
+    ]
+  },
+  {
+    "id": "vut-1975-poesia-novas-hebridas",
+    "titulo": "Alguma poesia moderna das Novas Hébridas",
+    "tituloOriginal": "Some Modern Poetry from the New Hebrides",
+    "autor": "Poetas das Novas Hébridas (ed. Albert Wendt)",
+    "data": "1975",
+    "paises": [
+      "VUT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas em inglês e em bislama das Novas Hébridas, editada por Albert Wendt e publicada em Suva, nas Fiji, pela Mana Publications, em 1975. O arquipélago ainda era o condomínio anglo-francês, e essa poesia impressa circulava a partir das Fiji, antes da independência de 1980.",
+    "fontes": [
+      "ol-poesia-novas-hebridas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "vut-1987-mente-questionadora",
+    "titulo": "A mente questionadora",
+    "tituloOriginal": "The Questioning Mind",
+    "autor": "Mildred M. L. Sope",
+    "data": "1987",
+    "paises": [
+      "VUT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Mildred M. L. Sope, publicados em 1987 pela Media Masters (South Pacific). O catálogo os classifica como poesia sobre Vanuatu. O volume sai sete anos depois da independência, quando o país já era república e a poesia ni-vanuatu em inglês tinha livro próprio.",
+    "fontes": [
+      "ol-mente-questionadora"
+    ],
+    "eventos": []
+  }
+]

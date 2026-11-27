@@ -1,0 +1,98 @@
+[
+  {
+    "id": "per-1609-comentarios-reales",
+    "titulo": "Comentários reais dos incas",
+    "tituloOriginal": "Comentarios reales de los Incas",
+    "autor": "Inca Garcilaso de la Vega",
+    "data": "1609",
+    "paises": [
+      "PER"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História dos incas escrita em espanhol por um autor nascido no Peru, filho de mãe inca e pai espanhol. Impressa em Lisboa em 1609, corrige as crônicas espanholas sobre a conquista dos Andes e defende a civilização incaica contra a versão dos conquistadores.",
+    "fontes": [
+      "britannica-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "per-1615-nueva-coronica",
+    "titulo": "Nova crônica e bom governo",
+    "tituloOriginal": "Nueva corónica y buen gobierno",
+    "autor": "Felipe Guamán Poma de Ayala",
+    "data": "1615",
+    "paises": [
+      "PER"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Manuscrito de mais de mil páginas com centenas de desenhos, enviado ao rei Filipe III, em que um nobre andino denuncia os abusos dos funcionários espanhóis contra os índios. Redigido entre 1600 e 1615, ficou inédito por séculos e só foi lido com atenção no século XX.",
+    "fontes": [
+      "britannica-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "per-1872-tradiciones-peruanas",
+    "titulo": "Tradições peruanas",
+    "tituloOriginal": "Tradiciones peruanas",
+    "autor": "Ricardo Palma",
+    "data": "1872",
+    "paises": [
+      "PER"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de histórias curtas sobre a vida de Lima, contadas numa linguagem coloquial que reconstrói o passado vice-reinal. A primeira série saiu em Lima em 1872, em plena era do guano, quando a república buscava uma memória própria para o passado colonial.",
+    "fontes": [
+      "britannica-ricardo-palma"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "per-1928-siete-ensayos",
+    "titulo": "Sete ensaios de interpretação da realidade peruana",
+    "tituloOriginal": "Siete ensayos de interpretación de la realidad peruana",
+    "autor": "José Carlos Mariátegui",
+    "data": "1928",
+    "paises": [
+      "PER"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaios sobre economia, terra, questão indígena, educação, religião e literatura no Peru, reunidos a partir de artigos publicados em revistas de Lima. Saíram em 1928 pela Biblioteca Amauta e aplicam o materialismo histórico à realidade andina.",
+    "fontes": [
+      "britannica-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "per-1958-rios-profundos",
+    "titulo": "Os rios profundos",
+    "tituloOriginal": "Los ríos profundos",
+    "autor": "José María Arguedas",
+    "data": "1958",
+    "paises": [
+      "PER"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance ambientado na serra peruana, entre a escola de Abancay e os povoados quíchuas, que segue um menino dividido entre duas culturas. Publicado em Buenos Aires pela Losada em 1958, usa a língua andina dentro do castelhano.",
+    "fontes": [
+      "britannica-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "per-1993-lituma-en-los-andes",
+    "titulo": "Lituma nos Andes",
+    "tituloOriginal": "Lituma en los Andes",
+    "autor": "Mario Vargas Llosa",
+    "data": "1993",
+    "paises": [
+      "PER"
+    ],
+    "genero": "romance",
+    "textoMdx": "O cabo Lituma é transferido para Naccos, acampamento de obras nos Andes, onde três homens desaparecem, e a dúvida é se o Sendero Luminoso ou algo mais antigo está por trás. Publicado em 1993, um ano depois da captura de Abimael Guzmán, trata da violência que marcou a serra peruana.",
+    "fontes": [
+      "britannica-vargas-llosa"
+    ],
+    "eventos": []
+  }
+]

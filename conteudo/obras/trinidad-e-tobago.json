@@ -1,0 +1,66 @@
+[
+  {
+    "id": "tto-1936-minty-alley",
+    "titulo": "Minty Alley",
+    "autor": "C. L. R. James",
+    "data": "1936",
+    "paises": [
+      "TTO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Único romance de C. L. R. James, historiador e militante de Trinidad. Publicado em Londres em 1936, acompanha um jovem de classe média que aluga um quarto numa casa de cômodos e se aproxima dos trabalhadores pobres que vivem ali.",
+    "fontes": [
+      "britannica-cl-r-james"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tto-1952-um-sol-mais-brilhante",
+    "titulo": "Um sol mais brilhante",
+    "tituloOriginal": "A Brighter Sun",
+    "autor": "Samuel Selvon",
+    "data": "1952",
+    "paises": [
+      "TTO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Samuel Selvon, trinitário de origem indiana. Acompanha Tiger, um jovem indo-trinitário, pelo casamento e pelas expectativas sociais de Trinidad, onde a animosidade entre indianos e crioulos marca a vida da ilha em meados do século XX.",
+    "fontes": [
+      "britannica-selvon",
+      "britannica-brighter-sun"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tto-1961-uma-casa-para-o-sr-biswas",
+    "titulo": "Uma casa para o Sr. Biswas",
+    "tituloOriginal": "A House for Mr Biswas",
+    "autor": "V. S. Naipaul",
+    "data": "1961",
+    "paises": [
+      "TTO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de V. S. Naipaul, nascido em Trinidad numa família de origem indiana, sobre a luta de um homem por uma casa própria. Publicado em Londres pela André Deutsch em 1961, descreve a comunidade indo-trinitária ainda sob domínio britânico, com material da vida do pai do autor.",
+    "fontes": [
+      "britannica-naipaul-biswas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tto-1979-o-dragao-nao-pode-dancar",
+    "titulo": "O dragão não pode dançar",
+    "tituloOriginal": "The Dragon Can't Dance",
+    "autor": "Earl Lovelace",
+    "data": "1979",
+    "paises": [
+      "TTO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Earl Lovelace sobre Aldrick Prospect, que passa o ano inteiro refazendo sua fantasia de dragão para o Carnaval. Passado em Calvary Hill, favela na periferia de Port of Spain, mostra uma comunidade pobre num país independente desde 1962, onde o Carnaval pesa como forma de pertencimento.",
+    "fontes": [
+      "britannica-lovelace"
+    ],
+    "eventos": []
+  }
+]

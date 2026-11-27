@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gmb-1965-the-second-round",
+    "titulo": "A segunda rodada",
+    "tituloOriginal": "The Second Round",
+    "autor": "Lenrie Peters",
+    "data": "1965",
+    "paises": [
+      "GMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Único romance de Lenrie Peters, nascido em Bathurst, hoje Banjul. Um jovem médico volta de Londres a Freetown e tem dificuldade de se readaptar à África depois dos anos de estudo na Europa. Peters é tido como o fundador da literatura gambiana escrita em inglês.",
+    "fontes": [
+      "britannica-second-round"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gmb-1964-poemas",
+    "titulo": "Poemas",
+    "tituloOriginal": "Poems",
+    "autor": "Lenrie Peters",
+    "data": "1964",
+    "paises": [
+      "GMB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Lenrie Peters, médico nascido em Bathurst, hoje Banjul, publicada em 1964, um ano antes da independência. Ele ainda estava na Inglaterra, de onde só voltou à Gâmbia em 1969. Os poemas falam em esperança de que o bem prevaleça e criticam a ocidentalização e a política africana do fim da colônia.",
+    "fontes": [
+      "britannica-lenrie-peters"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gmb-1967-satelites",
+    "titulo": "Satélites",
+    "tituloOriginal": "Satellites",
+    "autor": "Lenrie Peters",
+    "data": "1967",
+    "paises": [
+      "GMB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Lenrie Peters publicada em 1967, dois anos depois da independência e do romance A segunda rodada. Ele ainda vivia na Inglaterra. Os poemas insistem na esperança de que o bem prevaleça e na crítica da ocidentalização e da política africana do Estado recém-independente.",
+    "fontes": [
+      "britannica-lenrie-peters"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gmb-1971-katchikali",
+    "titulo": "Katchikali",
+    "tituloOriginal": "Katchikali",
+    "autor": "Lenrie Peters",
+    "data": "1971",
+    "paises": [
+      "GMB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Lenrie Peters publicada em 1971, dois anos depois de ele voltar à Gâmbia. O volume sai no Estado independente, entre a independência de 1965 e a Confederação da Senegâmbia, e prolonga a crítica da ocidentalização e da política africana já presente nos livros de poesia de 1964 e de 1967.",
+    "fontes": [
+      "britannica-lenrie-peters"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "pry-1537-assuncao",
+    "data": "1537-08-15",
+    "titulo": "Fundação de Assunção",
+    "ponto": [
+      -57.64,
+      -25.28
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "Juan de Salazar de Espinosa funda Assunção às margens do rio Paraguai, base da colonização espanhola no Prata. Os colonos se unem aos guaranis, que oferecem alimento e mão de obra, e essa aliança define a sociedade colonial do território. Ganson mostra como o arranjo estrutura o domínio espanhol na região.",
+    "fontes": [
+      "ganson-guarani-rio-prata"
+    ]
+  },
+  {
+    "id": "pry-1609-missoes",
+    "data": "1609",
+    "titulo": "Primeiras reduções jesuíticas guaranis",
+    "ponto": [
+      -57.02,
+      -26.87
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "Os jesuítas fundam as primeiras reduções guaranis no Paraguai, aldeias organizadas em torno de uma igreja, de oficinas e de lavouras, com administração própria. As missões passam a abrigar milhares de guaranis, e a Coroa limita a entrada de colonos nelas, o que gera conflito com os encomenderos de Assunção. Ganson analisa essa autonomia missionária.",
+    "fontes": [
+      "ganson-guarani-rio-prata"
+    ]
+  },
+  {
+    "id": "pry-1811-revolucao",
+    "data": "1811-05-14",
+    "titulo": "Revolução de 14 de maio em Assunção",
+    "ponto": [
+      -57.64,
+      -25.28
+    ],
+    "paises": [
+      "PRY",
+      "ARG"
+    ],
+    "textoMdx": "Um grupo de criollos depõe o governador espanhol em Assunção, num movimento que deixa o Paraguai fora do governo de Buenos Aires. A revolução abre uma experiência de autonomia que dura até 1840, e define o território como Estado separado do rio da Prata. White estuda essa autonomia como processo próprio, e não como apêndice da independência argentina.",
+    "fontes": [
+      "white-paraguai-autonomia"
+    ]
+  },
+  {
+    "id": "pry-1816-francia",
+    "data": "1816",
+    "titulo": "Congresso nomeia Francia ditador perpétuo",
+    "ponto": [
+      -57.64,
+      -25.28
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "O congresso paraguaio nomeia José Gaspar Rodríguez de Francia ditador perpétuo. Francia governa até a morte, em 1840, sem eleições, restringe o comércio externo e confisca bens da Igreja. Sob seu comando, o Estado paraguaio se fecha e passa a controlar a produção e a circulação de mercadorias, como mostra White.",
+    "fontes": [
+      "white-paraguai-autonomia"
+    ]
+  },
+  {
+    "id": "pry-1866-tuiuti",
+    "data": "1866-05-24",
+    "titulo": "Batalha de Tuiuti",
+    "ponto": [
+      -58.4,
+      -27.15
+    ],
+    "paises": [
+      "PRY",
+      "BRA",
+      "ARG",
+      "URY"
+    ],
+    "textoMdx": "O exército paraguaio ataca o acampamento aliado de Brasil, Argentina e Uruguai em Tuiuti, e os aliados rechaçam a investida. O combate causa milhares de baixas de ambos os lados, mais entre os paraguaios. A vitória aliada não encerra a guerra, e a luta se prolonga por mais quatro anos.",
+    "fontes": [
+      "whigham-guerra-paraguai"
+    ]
+  },
+  {
+    "id": "pry-1866-curupayty",
+    "data": "1866-09-22",
+    "titulo": "Ataque aliado às trincheiras de Curupaiti",
+    "ponto": [
+      -58.57,
+      -27.11
+    ],
+    "paises": [
+      "PRY",
+      "BRA",
+      "ARG"
+    ],
+    "textoMdx": "Forças aliadas atacam as trincheiras de Curupaiti, perto da margem do rio Paraguai, e são repelidas com perdas pesadas. A derrota obriga o comando aliado a mudar de tática, e a campanha seguinte passa a mirar Humaitá, que só cai em 1868. A guerra continua por mais três anos e meio.",
+    "fontes": [
+      "whigham-guerra-paraguai"
+    ]
+  },
+  {
+    "id": "pry-1870-cerro-cora",
+    "data": "1870-03-01",
+    "titulo": "Morte de Solano López em Cerro Corá",
+    "ponto": [
+      -56.05,
+      -22.6
+    ],
+    "paises": [
+      "PRY",
+      "BRA"
+    ],
+    "textoMdx": "Francisco Solano López é morto por tropas brasileiras em Cerro Corá, no norte do país, em 1º de março de 1870, quando já não tem exército regular. A morte encerra a guerra, que deixou o Paraguai com a população e a economia devastadas. Whigham estuda as origens da guerra e a decisão paraguaia de entrar no conflito.",
+    "fontes": [
+      "whigham-guerra-paraguai"
+    ]
+  },
+  {
+    "id": "pry-1932-chaco",
+    "data": "1932",
+    "titulo": "Início da Guerra do Chaco com a Bolívia",
+    "ponto": [
+      -60.4,
+      -22.1
+    ],
+    "paises": [
+      "PRY",
+      "BOL"
+    ],
+    "textoMdx": "A disputa por fortins e poços de água no Chaco Boreal se transforma em guerra entre o Paraguai e a Bolívia, que dura de 1932 a 1935. A região quase não tem estradas e tem pouca água, e o conflito mata dezenas de milhares de soldados. O cessar-fogo de 1935 e o acordo de 1938 dão ao Paraguai a maior parte do Chaco.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "pry-1954-stroessner",
+    "data": "1954",
+    "titulo": "Alfredo Stroessner chega ao poder por golpe",
+    "ponto": [
+      -57.64,
+      -25.28
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "Alfredo Stroessner chega ao poder por golpe militar em 1954, com apoio das Forças Armadas e do Partido Colorado. Lewis descreve o regime como um sistema apoiado em três pilares: as Forças Armadas, o Partido Colorado e a administração pública. Com estado de sítio permanente e distribuição de terras e contrabando como moeda de lealdade, o regime governa até 1989.",
+    "fontes": [
+      "lewis-paraguai-stroessner"
+    ]
+  },
+  {
+    "id": "pry-1989-rodriguez",
+    "data": "1989-02-03",
+    "titulo": "Golpe de Andrés Rodríguez derruba Stroessner",
+    "ponto": [
+      -57.64,
+      -25.28
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "O general Andrés Rodríguez, parente de Stroessner por casamento dos filhos, lidera um golpe militar que derruba o ditador em 3 de fevereiro de 1989. O golpe, dentro das próprias Forças Armadas, abre a transição que leva ao fim da ditadura e a uma nova constituição em 1992. Os crimes do período de 1954 a 2003 são apurados depois pela Comissão de Verdade e Justiça.",
+    "fontes": [
+      "cvj-paraguai"
+    ]
+  },
+  {
+    "id": "pry-1992-arquivo-terror",
+    "data": "1992-12",
+    "titulo": "Achado do Arquivo do Terror em Lambaré",
+    "ponto": [
+      -57.61,
+      -25.34
+    ],
+    "paises": [
+      "PRY"
+    ],
+    "textoMdx": "Em dezembro de 1992, o Arquivo do Terror é encontrado num depósito em Lambaré, com toneladas de documentos da polícia política. Os papéis registram prisões, interrogatórios e a troca de informações entre os serviços de segurança do Cone Sul. Eles se tornam a principal prova documental da Operação Condor e base do trabalho da Comissão de Verdade e Justiça.",
+    "fontes": [
+      "arquivo-do-terror"
+    ]
+  }
+]

@@ -1,0 +1,123 @@
+[
+  {
+    "id": "cyp-1196-desgracas-de-chipre",
+    "titulo": "Sobre as desgraças da terra de Chipre",
+    "tituloOriginal": "Περὶ τῶν κατὰ χώραν Κύπρον σκαιῶν",
+    "autor": "Neófito, o Recluso",
+    "data": "1196",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Relato datado de 1196, escrito na cela rupestre acima de Pafos. Neófito, monge cipriota, descreve a tomada da ilha por Ricardo Coração de Leão, a perseguição a Isaac Comneno e os danos da conquista latina. O texto é hostil aos cruzados.",
+    "fontes": [
+      "galatariotou-neofito",
+      "coureas-conquista-chipre-1191"
+    ],
+    "eventos": [
+      "cyp-1191-ricardo-coracao-de-leao"
+    ]
+  },
+  {
+    "id": "cyp-1432-cronica-de-maqueras",
+    "titulo": "Narrativa da doce terra de Chipre",
+    "tituloOriginal": "Ἐξήγησις τῆς γλυκείας χώρας Κύπρου",
+    "autor": "Leôncio Maqueras",
+    "data": "1432",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica em grego cipriota medieval, composta por Leôncio Maqueras até cerca de 1432. Funcionário da corte dos Lusignan, narra o reino franco, a guerra com os genoveses e a batalha de Coirocoitia, em 1426, onde esteve. Chama o rei franco de regas e reserva basileu ao imperador bizantino.",
+    "fontes": [
+      "dawkins-cronica-machairas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cyp-1788-historia-cronologica-de-chipre",
+    "titulo": "História cronológica da ilha de Chipre",
+    "tituloOriginal": "Ἱστορία χρονολογικὴ τῆς νήσου Κύπρου",
+    "autor": "Arquimandrita Kiprianos",
+    "data": "1788",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História cronológica de Chipre, impressa em Veneza em 1788, na oficina de Nikolaos Glykys. O arquimandrita Kiprianos, nascido em Koilani e enviado a Veneza pelo arcebispo Crisanto, conta a ilha e insiste na herança ortodoxa e bizantina, em resposta à corografia latina de Stefano Lusignan.",
+    "fontes": [
+      "kitromilides-patriotismo-expatriados"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cyp-1882-a-lira-fraca",
+    "titulo": "A lira fraca",
+    "tituloOriginal": "Η Ασθενής Λύρα",
+    "autor": "Vasilis Michaelides",
+    "data": "1882",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeira coletânea de Vasilis Michaelides, publicada em 1882, quatro anos depois de a administração da ilha passar aos britânicos. Ele morava em Limassol e escrevia no jornal Alithia. Os poemas longos em dialeto cipriota, pelos quais passou a ser chamado de poeta nacional, vieram em seguida.",
+    "fontes": [
+      "greek-news-agenda-michaelides",
+      "ioannides-chipre-britanico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cyp-1911-poemas",
+    "titulo": "Poemas",
+    "tituloOriginal": "Ποιήματα",
+    "autor": "Vasilis Michaelides",
+    "data": "1911",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea publicada em 1911, em Limassol, onde Michaelides vivia desde o início da administração britânica e colaborava nos jornais da cidade. O volume reúne a poesia de quem estabeleceu o dialeto cipriota como língua de poema escrito na ilha.",
+    "fontes": [
+      "greek-news-agenda-michaelides",
+      "ioannides-chipre-britanico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cyp-1964-portas-fechadas",
+    "titulo": "Portas fechadas",
+    "tituloOriginal": "Κλειστές πόρτες",
+    "autor": "Costas Montis",
+    "data": "1964",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de 1964. Montis, que tomou parte na campanha da EOKA em Nicósia, escreve em fragmentos a ilha dos anos da luta armada contra os britânicos: as portas fechadas, o medo e a cidade vigiada. O livro sai quatro anos depois da independência.",
+    "fontes": [
+      "montis-bibliografia"
+    ],
+    "eventos": [
+      "cyp-1955-inicio-da-eoka"
+    ]
+  },
+  {
+    "id": "cyp-1976-chipre-em-aulide",
+    "titulo": "Chipre em Áulide",
+    "tituloOriginal": "Κύπρος εν Αυλίδι",
+    "autor": "Costas Montis",
+    "data": "1976",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas de 1976. O título coloca Chipre em Áulide, o porto de onde a frota grega partiu para Troia depois do sacrifício de Ifigênia. Montis publica os versos dois anos depois da invasão turca de 1974, que dividiu a ilha.",
+    "fontes": [
+      "montis-bibliografia"
+    ],
+    "eventos": [
+      "cyp-1974-invasao-turca"
+    ]
+  }
+]

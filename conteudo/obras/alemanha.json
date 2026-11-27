@@ -1,0 +1,114 @@
+[
+  {
+    "id": "deu-1835-a-morte-de-danton",
+    "titulo": "A morte de Danton",
+    "tituloOriginal": "Dantons Tod",
+    "autor": "Georg Büchner",
+    "data": "1835",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça sobre os últimos dias de Danton, escrita em cinco semanas no inverno de 1835 e publicada em Frankfurt pela Sauerländer. Büchner, autor de panfletos perseguidos pela polícia, mostra o Terror como violência que os próprios revolucionários já não controlam. Estreou só em 1902.",
+    "fontes": [
+      "britannica-buchner"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1827-livro-das-cancoes",
+    "titulo": "Livro das canções",
+    "tituloOriginal": "Buch der Lieder",
+    "autor": "Heinrich Heine",
+    "data": "1827",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de amor, ironia e melancolia, reunindo versos já publicados em jornais e almanaques. Saiu em Hamburgo pela Hoffmann und Campe, em 1827, sob a censura dos Estados alemães instituída depois de 1819.",
+    "fontes": [
+      "britannica-heine"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1901-buddenbrooks",
+    "titulo": "Buddenbrooks",
+    "tituloOriginal": "Buddenbrooks",
+    "autor": "Thomas Mann",
+    "data": "1901",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Saga de uma família de comerciantes de Lübeck de 1835 a 1877, da riqueza ao declínio. Publicado em duas partes pela S. Fischer, em Berlim, em 1901, é o primeiro romance de Mann e acompanha a passagem da burguesia mercantil para o mundo industrial do Império alemão.",
+    "fontes": [
+      "britannica-mann"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1929-berlin-alexanderplatz",
+    "titulo": "Berlin Alexanderplatz",
+    "tituloOriginal": "Berlin Alexanderplatz",
+    "autor": "Alfred Döblin",
+    "data": "1929",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Franz Biberkopf, pequeno criminoso que sai da prisão e tenta se reabilitar, é o centro do romance sobre Berlim no fim dos anos 1920. Publicado pela S. Fischer em 1929, mistura monólogo interior, montagem e vozes da rua, na cidade de desemprego e violência política da República de Weimar.",
+    "fontes": [
+      "britannica-doblin"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1947-do-lado-de-fora-da-porta",
+    "titulo": "Do lado de fora da porta",
+    "tituloOriginal": "Draußen vor der Tür",
+    "autor": "Wolfgang Borchert",
+    "data": "1947",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça sobre o soldado Beckmann, que volta da guerra para Hamburgo em ruínas e não encontra mais a casa nem a mulher. Escrita logo após a guerra, foi ao rádio em fevereiro de 1947 e chegou ao palco em novembro daquele ano, depois da morte do autor.",
+    "fontes": [
+      "britannica-borchert"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1959-o-tambor",
+    "titulo": "O tambor",
+    "tituloOriginal": "Die Blechtrommel",
+    "autor": "Günter Grass",
+    "data": "1959",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Oskar Matzerath decide parar de crescer aos três anos e narra a família e Danzig, do nazismo à guerra. Publicado pela Luchterhand em 1959, recebeu acusações de obscenidade e blasfêmia, e abre a trilogia de Danzig, num país que ainda evitava falar do passado nazista.",
+    "fontes": [
+      "britannica-grass"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1963-o-ceu-dividido",
+    "titulo": "O céu dividido",
+    "tituloOriginal": "Der geteilte Himmel",
+    "autor": "Christa Wolf",
+    "data": "1963",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um casal dividido entre a RDA e a Berlim Ocidental no fim dos anos 1950, às vésperas da construção do muro. Publicado em 1963 pela Mitteldeutscher Verlag, de Halle, teve grande circulação na RDA e recebeu o Prêmio Heinrich Mann.",
+    "fontes": [
+      "britannica-wolf"
+    ],
+    "eventos": []
+  }
+]

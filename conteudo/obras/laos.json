@@ -1,0 +1,85 @@
+[
+  {
+    "id": "lao-1650-sang-sinxay",
+    "titulo": "Sang Sinxay",
+    "tituloOriginal": "ສັງສິນໄຊ",
+    "autor": "Pang Kham",
+    "data": "1650",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia atribuída a Pang Kham e composta no Lan Xang entre meados do século XVI e o fim do século XVII. Sinxay, nascido com um arco na mão, sai em busca da tia raptada pelo gigante Koumphan. O poema, em laosiano antigo e páli, era recitado nas festas dos mosteiros.",
+    "fontes": [
+      "britannica-laos-artes",
+      "stuart-fox-dicionario-laos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lao-1944-imagem-sagrada-do-buda",
+    "titulo": "A imagem sagrada do Buda",
+    "tituloOriginal": "Phaphutthahup saksit",
+    "autor": "Somjin Nginn",
+    "data": "1944",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance curto de 1944, em laosiano, com introdução em francês. Um detetive de pai laosiano e mãe francesa investiga o sumiço de uma imagem do Buda. A história da literatura laosiana aponta este livro como a primeira ficção em prosa moderna na língua, num protetorado em que a imprensa chegou tarde.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lao-1989-avenida-lan-xang",
+    "titulo": "Entrando na avenida Lan Xang",
+    "tituloOriginal": "Long su Thanon Lan Xang",
+    "autor": "Bounthanong Somsaiphon",
+    "data": "1989",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Relato de 1989, em primeira pessoa, dos anos de estudante em Vientiane antes da tomada do poder pelo Pathet Lao. O narrador passa pela militância estudantil no fim da guerra civil, com a capital ainda repartida entre o governo real e as zonas da frente patriótica.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": [
+      "lao-1975-republica-popular"
+    ]
+  },
+  {
+    "id": "lao-1995-um-homem-como-o-tio-dam",
+    "titulo": "Um homem como o tio Dam",
+    "tituloOriginal": "Khon yang lung Dam",
+    "autor": "Viset Savaengseuksa",
+    "data": "1995",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto de 1995. Uma funcionária precisa de uma transfusão de sangue e os colegas do aparelho do Estado não se mexem. Quem a socorre é um velho que segue o preceito budista, não a palavra do partido. Viset Savaengseuksa, que teve assento na assembleia, assina o conto.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lao-1999-bem-amada-da-mae",
+    "titulo": "A bem-amada da mãe",
+    "tituloOriginal": "Mother's Beloved",
+    "autor": "Outhine Bounyavong",
+    "data": "1999",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea publicada em inglês em 1999 com o título Mother's Beloved. Reúne contos que Outhine Bounyavong escreveu em laosiano sobre a aldeia, o parentesco e o cuidado de todos os dias, no Laos governado pelo partido único desde 1975.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": []
+  }
+]

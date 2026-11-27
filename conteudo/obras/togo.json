@@ -1,0 +1,51 @@
+[
+  {
+    "id": "tgo-1929-o-escravo",
+    "titulo": "O escravo",
+    "tituloOriginal": "L'Esclave",
+    "autor": "Félix Couchoro",
+    "data": "1929",
+    "paises": [
+      "TGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro livro de Félix Couchoro, escritor togolês que também foi professor. Publicado em Paris em 1929, examina a escravidão no Daomé tradicional, vizinho de Togo. É apontado como um dos primeiros romances de autor africano em francês e ficou quase sem leitores até ser reeditado.",
+    "fontes": [
+      "britannica-african-literature-french"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tgo-1955-o-filho-do-feitico",
+    "titulo": "O filho do feitiço",
+    "tituloOriginal": "Le Fils du fétiche",
+    "autor": "David Ananou",
+    "data": "1955",
+    "paises": [
+      "TGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de David Ananou, escritor do Togo, publicado em 1955. O levantamento da Britannica sobre a literatura africana em francês diz que a sociedade tradicional africana é o assunto central do livro. Saiu no território sob tutela francesa, cinco anos antes da independência.",
+    "fontes": [
+      "britannica-african-literature-french"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tgo-2001-praca-das-festas",
+    "titulo": "Praça das Festas",
+    "tituloOriginal": "Place des Fêtes",
+    "autor": "Sami Tchak",
+    "data": "2001",
+    "paises": [
+      "TGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Sami Tchak publicado em Paris pela Gallimard em 2001. Um jovem filho de imigrantes africanos num subúrbio de Paris fala, num monólogo cru, da família, do sexo e da distância entre a França e a terra dos pais. Sai no fim do governo de Eyadéma, no poder no Togo desde 1967.",
+    "fontes": [
+      "gallimard-place-des-fetes",
+      "satra-audaces-tchak"
+    ],
+    "eventos": []
+  }
+]

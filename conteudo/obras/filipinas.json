@@ -1,0 +1,80 @@
+[
+  {
+    "id": "phl-1838-florante-at-laura",
+    "titulo": "Florante at Laura",
+    "autor": "Francisco Balagtas",
+    "data": "1838",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema narrativo em tagalo sobre um cavaleiro perseguido por um rival, que luta pela mulher que ama. Ainda lido nas escolas filipinas, usa a ficção para falar do poder de forma indireta, num período de domínio espanhol.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1887-noli-me-tangere",
+    "titulo": "Noli me tángere",
+    "autor": "José Rizal",
+    "data": "1887",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance escrito em espanhol por José Rizal, médico e escritor filipino, publicado na Europa em 1887. Acompanha Crisóstomo Ibarra, jovem filipino que volta de estudos no exterior e encontra a sociedade colonial de Manila, marcada pelo poder dos frades.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1891-el-filibusterismo",
+    "titulo": "O filibusterismo",
+    "tituloOriginal": "El filibusterismo",
+    "autor": "José Rizal",
+    "data": "1891",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Continuação de Noli me tángere, escrita em espanhol e publicada em 1891. Retoma Ibarra, agora disfarçado de Simoun, um rico mercador que volta a Manila. O livro expõe a corrupção da administração colonial e o debate sobre a revolta.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1961-the-woman-who-had-two-navels",
+    "titulo": "A mulher que tinha dois umbigos",
+    "tituloOriginal": "The Woman Who Had Two Navels",
+    "autor": "Nick Joaquin",
+    "data": "1961",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em inglês sobre personagens filipinos que buscam uma identidade depois da independência de 1946. A protagonista, Connie Escobar, foge para Hong Kong. O livro ganhou o prêmio Stonehill de romance filipino em inglês.",
+    "fontes": [
+      "britannica-navels"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1983-dekada-70",
+    "titulo": "Década de 70",
+    "tituloOriginal": "Dekada '70",
+    "autor": "Lualhati Bautista",
+    "data": "1983",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família de classe média de Manila durante a lei marcial de Ferdinand Marcos, narrado pela mãe, Amanda Bartolome, que cria cinco filhos. Recebeu o grande prêmio do Palanca em 1983 e virou filme em 2002, com roteiro da própria autora.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ],
+    "eventos": []
+  }
+]

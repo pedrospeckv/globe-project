@@ -1,0 +1,177 @@
+[
+  {
+    "id": "hun-1200-gesta-hungarorum",
+    "titulo": "Gesta dos húngaros",
+    "tituloOriginal": "Gesta Hungarorum",
+    "autor": "Anônimo, conhecido como Anonymus",
+    "data": "1200",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Crônica latina das origens dos húngaros, escrita por um notário anônimo de um rei húngaro, talvez Béla III. Conta a chegada dos magiares à Panônia e a origem dos chefes da conquista; costuma ser datada por volta de 1200, embora parte da crítica a situe no reinado de André II.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1651-szigeti-veszedelem",
+    "titulo": "O cerco de Sziget",
+    "tituloOriginal": "Szigeti veszedelem",
+    "autor": "Miklós Zrínyi",
+    "data": "1651",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em húngaro sobre a defesa de Szigetvár em 1566, quando o avô do autor, Miklós Zrínyi, resistiu ao exército de Solimão. Publicada em Viena em 1651, quando a Hungria estava dividida entre o domínio habsburgo e o otomano, usa a memória da fortaleza para falar da nação.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1829-himnusz",
+    "titulo": "Hino",
+    "tituloOriginal": "Himnusz",
+    "autor": "Ferenc Kölcsey",
+    "data": "1829",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema escrito por Kölcsey em 1823 e publicado no almanaque Aurora em 1829, sem o subtítulo do manuscrito. Tornou-se hino nacional, com música de Erkel, e lê a história húngara como provação, num tempo em que o país fazia parte do Império dos Habsburgo.",
+    "fontes": [
+      "britannica-kolcsey"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1861-az-ember-tragediaja",
+    "titulo": "A tragédia do homem",
+    "tituloOriginal": "Az ember tragédiája",
+    "autor": "Imre Madách",
+    "data": "1861",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama filosófico em quinze cenas que refaz o Fausto de Goethe em chave húngara, com Adão percorrendo a história da humanidade. Escrito entre 1859 e 1860 e datado de 1861, foi composto sob o absolutismo de Bach, depois da repressão à revolução de 1848.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1907-ver-es-arany",
+    "titulo": "Sangue e ouro",
+    "tituloOriginal": "Vér és arany",
+    "autor": "Endre Ady",
+    "data": "1907",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Quarta coletânea de Endre Ady, publicada em 1907. Reúne poemas sobre o dinheiro, o desejo e a morte, e sobre a Hungria rural e pobre, no tempo do dualismo austro-húngaro, quando Ady era o nome mais atacado e mais lido da nova poesia húngara.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1926-edes-anna",
+    "titulo": "Anna Doce",
+    "tituloOriginal": "Édes Anna",
+    "autor": "Dezső Kosztolányi",
+    "data": "1926",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma empregada doméstica que mata a família para quem trabalha, em Budapeste. Publicado em 1926, cinco anos depois do Tratado de Trianon, mostra a cidade burguesa e as tensões de classe e de origem social do período entre as guerras.",
+    "fontes": [
+      "britannica-kosztolanyi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1934-egy-polgar-vallomasai",
+    "titulo": "Confissões de um burguês",
+    "tituloOriginal": "Egy polgár vallomásai",
+    "autor": "Sándor Márai",
+    "data": "1934",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Sándor Márai sobre a infância e a juventude de um filho da burguesia de Kassa e Budapeste. Publicado em 1934, descreve a classe média húngara que perdeu terra e império depois de 1918 e não encontrou lugar no país que restou.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1975-sorstalansag",
+    "titulo": "Sem destino",
+    "tituloOriginal": "Sorstalanság",
+    "autor": "Imre Kertész",
+    "data": "1975",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance semiautobiográfico sobre um garoto judeu de Budapeste deportado para Auschwitz e Buchenwald em 1944, aos 14 anos. Publicado em 1975, na Hungria de Kádár, trata o Holocausto como experiência de quem voltou sem que o país quisesse ouvi-la.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1985-satantango",
+    "titulo": "O tango de Satanás",
+    "tituloOriginal": "Sátántangó",
+    "autor": "László Krasznahorkai",
+    "data": "1985",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma cooperativa agrícola em ruínas num vilarejo húngaro, onde o retorno de dois homens que haviam sumido desencadeia uma série de enganos. Publicado em 1985, nos anos finais do socialismo de Kádár, mostra a coletivização como ruína e não como projeto.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-1990-kaddis",
+    "titulo": "Kaddish pelo filho não nascido",
+    "tituloOriginal": "Kaddis a meg nem született gyermekért",
+    "autor": "Imre Kertész",
+    "data": "1990",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Monólogo de um sobrevivente de Auschwitz que se recusa a ter filhos, escrito por Imre Kertész em 1990. Fala de um judeu húngaro depois do Holocausto e do socialismo, num país que começava sua transição democrática no mesmo ano.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hun-2000-harmonia-caelestis",
+    "titulo": "Harmonia caelestis",
+    "autor": "Péter Esterházy",
+    "data": "2000",
+    "paises": [
+      "HUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Péter Esterházy sobre a história de uma família aristocrata húngara, do século XVII ao socialismo, em estilo de pastiche barroco. Publicado em 2000, no início da democracia, mostra a família como espelho da própria nação e da sua relação com o poder.",
+    "fontes": [
+      "britannica-literatura-hungara"
+    ],
+    "eventos": []
+  }
+]

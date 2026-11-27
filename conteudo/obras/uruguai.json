@@ -1,0 +1,96 @@
+[
+  {
+    "id": "ury-1820-cielitos",
+    "titulo": "Cielitos",
+    "autor": "Bartolomé Hidalgo",
+    "data": "1820",
+    "paises": [
+      "URY"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas em versos gauchescos, em forma de diálogo e cielito, escritos durante as guerras de independência do Prata. Hidalgo, nascido em Montevidéu, deu a voz do gaúcho à causa patriota, num momento em que a Banda Oriental passava pelo domínio português.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ury-1888-tabare",
+    "titulo": "Tabaré",
+    "autor": "Juan Zorrilla de San Martín",
+    "data": "1888",
+    "paises": [
+      "URY"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema romântico em dez cantos sobre Tabaré, mestiço de origem charrua que se apaixona por uma jovem da elite de Montevidéu. Escrito entre 1886 e 1888, virou poema nacional e lê-se como mito de origem do país depois das guerras civis.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ury-1903-m-hijo-el-dotor",
+    "titulo": "Meu filho, o doutor",
+    "tituloOriginal": "M'hijo el dotor",
+    "autor": "Florencio Sánchez",
+    "data": "1903",
+    "paises": [
+      "URY"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia em três atos sobre um pai de origem humilde que se esforça para ver o filho formado e os efeitos da ascensão social sobre a família. Estreou em Buenos Aires em agosto de 1903, pelo grupo de Gerónimo Podestá, e retrata a classe média urbana do Prata.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ury-1917-cuentos-de-amor",
+    "titulo": "Contos de amor, de loucura e de morte",
+    "tituloOriginal": "Cuentos de amor de locura y de muerte",
+    "autor": "Horacio Quiroga",
+    "data": "1917",
+    "paises": [
+      "URY"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos publicada em Buenos Aires em 1917, reunindo relatos antes saídos em revistas. Quiroga, nascido em Salto, leva para a prosa a selva do norte argentino e a figura do homem vencido pela natureza e pela doença.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ury-1971-venas-abiertas",
+    "titulo": "As veias abertas da América Latina",
+    "tituloOriginal": "Las venas abiertas de América Latina",
+    "autor": "Eduardo Galeano",
+    "data": "1971",
+    "paises": [
+      "URY"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaio histórico sobre a exploração econômica da América Latina desde a conquista europeia. Escrito no fim de 1970, saiu em 1971 pela Siglo XXI, dois anos antes do golpe que levou o Uruguai à ditadura e Galeano ao exílio.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ury-2005-novela-luminosa",
+    "titulo": "A novela luminosa",
+    "tituloOriginal": "La novela luminosa",
+    "autor": "Mario Levrero",
+    "data": "2005",
+    "paises": [
+      "URY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um narrador tenta escrever um romance e acaba registrando a própria vida cotidiana em Montevidéu, sem enredo fechado. Publicado em 2005, um ano depois da morte do autor, costuma ser lido como referência da prosa uruguaia recente.",
+    "fontes": [
+      "wwb-levrero-novela-luminosa"
+    ],
+    "eventos": []
+  }
+]

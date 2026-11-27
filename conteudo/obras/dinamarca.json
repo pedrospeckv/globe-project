@@ -1,0 +1,146 @@
+[
+  {
+    "id": "dnk-1722-jeppe-na-montanha",
+    "titulo": "Jeppe na montanha",
+    "tituloOriginal": "Jeppe paa Bjerget",
+    "autor": "Ludvig Holberg",
+    "data": "1722",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia em cinco atos de Ludvig Holberg, norueguês de nascimento que escreveu em dinamarquês, sobre um camponês que vira alvo de uma brincadeira de nobres. Estreou em Copenhague em 1722 e costuma ser apontada como a comédia mais conhecida do autor.",
+    "fontes": [
+      "snl-jeppe-paa-bjerget"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1943-a-rua-da-infancia",
+    "titulo": "A rua da infância",
+    "tituloOriginal": "Barndommens Gade",
+    "autor": "Tove Ditlevsen",
+    "data": "1943",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tove Ditlevsen sobre o bairro operário de Vesterbro, em Copenhague, no entreguerras, a partir da própria infância. Publicado em 1943, durante a ocupação alemã da Dinamarca, mostra a pobreza e o desemprego da classe trabalhadora dos anos 1930.",
+    "fontes": [
+      "lex-tove-ditlevsen"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1208-gesta-danorum",
+    "titulo": "Os feitos dos dinamarqueses",
+    "tituloOriginal": "Gesta Danorum",
+    "autor": "Saxo Grammaticus",
+    "data": "1208",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Saxo, clérigo da Zelândia a serviço do arcebispo Absalão, concluiu em Lund, em 1208, esta história em latim, em dezesseis livros, desde o rei lendário Dan até a submissão da Pomerânia em 1185. A primeira impressão saiu em Paris em 1514. O texto mistura cantos antigos e a política do reino de Valdemar.",
+    "fontes": [
+      "lex-saxo"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1591-cem-cancoes-dinamarquesas",
+    "titulo": "Cem canções dinamarquesas escolhidas",
+    "tituloOriginal": "It hundrede vduaalde Danske Viser",
+    "autor": "tradição oral, registrada por Anders Sørensen Vedel",
+    "data": "1591",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "oral",
+    "textoMdx": "O pároco Anders Sørensen Vedel imprimiu em Ribe, em 1591, na tipografia da própria casa, a primeira coletânea de baladas medievais dinamarquesas. O volume traz cem canções sobre guerras, reis e heróis, postas no papel depois da Reforma, quando essa tradição já não andava só de boca em boca.",
+    "fontes": [
+      "lex-vedel"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1835-contos-narrados-para-criancas",
+    "titulo": "Contos, narrados para crianças",
+    "tituloOriginal": "Eventyr, fortalte for Børn",
+    "autor": "Hans Christian Andersen",
+    "data": "1835",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "conto",
+    "textoMdx": "O primeiro caderno saiu em Copenhague em 8 de maio de 1835, com quatro contos: O isqueiro, O pequeno Claus e o grande Claus, A princesa e a ervilha e As flores da pequena Ida. Andersen publicou os contos em fascículos, para a leitura em casa, numa Dinamarca que, desde 1814, já não incluía a Noruega.",
+    "fontes": [
+      "andersen-centret-eventyr-1835"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1843-ou-ou",
+    "titulo": "Ou-ou",
+    "tituloOriginal": "Enten-Eller",
+    "autor": "Søren Kierkegaard",
+    "data": "1843",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Livro publicado em Copenhague em 1843, sob pseudônimo, com o subtítulo de um fragmento de vida. O rompimento do noivado com Regine Olsen abriu o período em que Kierkegaard pôs no prelo, em poucos anos, os livros que Copenhague passou a ler sem o nome dele na capa.",
+    "fontes": [
+      "britannica-kierkegaard"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1900-a-queda-do-rei",
+    "titulo": "A queda do rei",
+    "tituloOriginal": "Kongens Fald",
+    "autor": "Johannes V. Jensen",
+    "data": "1900",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Três volumes saídos em Copenhague, na editora de Ernst Bojesen, entre abril de 1900 e outubro de 1901. Em 1901 ganharam capa e folha de rosto comuns. O ferreiro Mikkel Thøgersen cruza o caminho de Cristiano II, do esforço de manter unidos Dinamarca, Noruega e Suécia até a prisão do rei no castelo de Sønderborg.",
+    "fontes": [
+      "lex-kongens-fald"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1942-contos-de-inverno",
+    "titulo": "Contos de inverno",
+    "tituloOriginal": "Vinter-Eventyr",
+    "autor": "Karen Blixen",
+    "data": "1942",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Onze contos saídos em dinamarquês em 1942, durante a ocupação alemã da Dinamarca, e postos em inglês no mesmo ano pela própria autora. A maior parte se passa numa Dinamarca antiga. Num deles, um senhor promete libertar o filho preso de uma camponesa se ela ceifar sozinha um campo de centeio num só dia.",
+    "fontes": [
+      "britannica-vinter-eventyr"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dnk-1992-senhorita-smilla",
+    "titulo": "A senhorita Smilla e a sensação de neve",
+    "tituloOriginal": "Frøken Smillas fornemmelse for sne",
+    "autor": "Peter Høeg",
+    "data": "1992",
+    "paises": [
+      "DNK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1992, um thriller em que gelo e neve organizam a narrativa. A protagonista vive a cisão entre a cultura europeia e a inuíte. O livro foi traduzido para muitas línguas e filmado em 1997 por Bille August.",
+    "fontes": [
+      "lex-peter-hoeg"
+    ],
+    "eventos": []
+  }
+]

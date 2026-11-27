@@ -1,0 +1,51 @@
+[
+  {
+    "id": "eri-1964-abidu-do-tibliwo",
+    "titulo": "Abidu'do Tibliwo",
+    "tituloOriginal": "Abidu'do Tibliwo",
+    "autor": "Beyene Haile",
+    "data": "1964",
+    "paises": [
+      "ERI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em tigrínia de Beyene Haile, publicado em 1964, dois anos depois de a Etiópia anexar a Eritreia e três depois do início da luta armada pela independência. A crítica costuma lê-lo como ficção modernista pioneira em tigrínia.",
+    "fontes": [
+      "negash-tigrinya-1999"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "eri-1950-o-recruta",
+    "titulo": "O recruta",
+    "autor": "Gebreyesus Hailu",
+    "data": "1950",
+    "paises": [
+      "ERI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em tigrínia de Gebreyesus Hailu. A Ohio University Press, que publicou a tradução de Ghirmai Negash, informa que o texto foi escrito em 1927 e impresso em 1950. Acompanha um recruta eritreu mandado pelo exército colonial italiano a combater na Líbia forças que também lutavam contra a Itália.",
+    "fontes": [
+      "oup-recruta-hailu",
+      "negash-tigrinya-1999"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "eri-2000-temos-a-nossa-voz",
+    "titulo": "Temos a nossa voz",
+    "tituloOriginal": "Dahayna alona",
+    "autor": "Reesom Haile",
+    "data": "2000",
+    "paises": [
+      "ERI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Seleção de poemas de Reesom Haile em tigrínia e inglês, publicada pela Red Sea Press em 2000, com tradução de Charles Cantalupo. A antologia Who Needs a Story?, impressa em Asmara em 2005 e organizada por Cantalupo e Ghirmai Negash, inclui Haile entre os poetas eritreus em tigrínia.",
+    "fontes": [
+      "red-sea-reesom-2000",
+      "cantalupo-negash-who-needs-a-story"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,253 @@
+[
+  {
+    "id": "sdn-543-missao-bizantina",
+    "data": "0543",
+    "titulo": "Missionários levam o cristianismo à Núbia",
+    "ponto": [
+      31.35,
+      21.8
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Por volta de 543, a imperatriz Teodora envia o sacerdote Júlião à Núbia, e o cristianismo se estabelece no reino de Nobácia, no norte; Makúria e Alódia se convertem nas décadas seguintes. Dongola vira mais tarde a capital de Makúria. A conversão funda uma cultura cristã que dura até o século XVI, quando o reino de Alódia cai.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-727ac-piye-egito",
+    "data": "-727",
+    "titulo": "Piye conquista o Egito a partir de Napata",
+    "ponto": [
+      31.83,
+      18.53
+    ],
+    "paises": [
+      "SDN",
+      "EGY"
+    ],
+    "textoMdx": "Por volta de 727 antes de Cristo, Piye, rei de Napata, na Núbia, desce o Nilo e conquista o Egito. Seus descendentes governam o Egito como a Vigésima Quinta Dinastia até serem expulsos pelos assírios, entre 671 e 656 antes de Cristo. A capital napatana, ao pé do monte Barkal, mostra que o centro do poder kushita fica no sul e não no Egito.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1504-funj-soba",
+    "data": "1504",
+    "titulo": "Funjes tomam Soba e fundam Sennar",
+    "ponto": [
+      32.52,
+      15.55
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Por volta de 1504, o sultanato funj, vindo do sul, toma Soba, capital do reino cristão de Alódia. Os funjes fundam Sennar, à margem do Nilo Azul, e ali erguem um sultanato islâmico que governa a região central do atual Sudão por mais de três séculos. O fim de Alódia encerra a era dos reinos cristãos núbios no vale do Nilo.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1821-ismail-sennar",
+    "data": "1821",
+    "titulo": "Ismail Pasha toma Sennar",
+    "ponto": [
+      33.6,
+      13.55
+    ],
+    "paises": [
+      "SDN",
+      "EGY"
+    ],
+    "textoMdx": "Em 1821, Ismail Pasha, filho do governante do Egito Muhammad Ali, invade o vale do Nilo e recebe a rendição do último sultão funj em Sennar. A conquista turco-egípcia põe fim ao sultanato funj, e a região passa a ser administrada a partir do Cairo. Cartum, fundada em seguida na confluência dos dois Nilos, torna-se a capital.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1881-batalha-aba",
+    "data": "1881-08-12",
+    "titulo": "Mádi vence tropas egípcias na ilha de Aba",
+    "ponto": [
+      32.4,
+      13.05
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 12 de agosto de 1881, forças de Muhammad Ahmad, que se proclamara o Mádi, derrotam tropas egípcias na ilha de Aba, no Nilo Branco. A vitória dá ao movimento mádi o primeiro êxito militar e atrai adeptos entre tribos árabes. Pouco depois, a revolta se espalha pelo Sudão central e chega às portas de Cartum.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1885-queda-cartum",
+    "data": "1885-01-26",
+    "titulo": "Mádi toma Cartum e Gordon morre",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN",
+      "GBR",
+      "EGY"
+    ],
+    "textoMdx": "Em 26 de janeiro de 1885, forças mádis tomam Cartum depois de um cerco de quase um ano. O governador britânico Charles Gordon é morto no palácio, e a notícia choca a Grã-Bretanha. O Estado mádi passa a governar o Sudão a partir de Omdurman, e o domínio turco-egípcio termina na capital.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1898-omdurman",
+    "data": "1898-09-02",
+    "titulo": "Batalha de Omdurman",
+    "ponto": [
+      32.48,
+      15.65
+    ],
+    "paises": [
+      "SDN",
+      "GBR",
+      "EGY"
+    ],
+    "textoMdx": "Em 2 de setembro de 1898, tropas anglo-egípcias comandadas por Herbert Kitchener derrotam o exército do califa Abdullah, sucessor do Mádi, na batalha de Omdurman. Milhares de sudaneses morrem no combate, e a capital mádi é tomada. A vitória abre caminho para a restauração do domínio sobre o Sudão, agora sob controle britânico e egípcio.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1899-condominio",
+    "data": "1899-01-19",
+    "titulo": "Acordo cria o Condomínio Anglo-Egípcio",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN",
+      "GBR",
+      "EGY"
+    ],
+    "textoMdx": "Em 19 de janeiro de 1899, Egito e Grã-Bretanha assinam o acordo que cria o Condomínio Anglo-Egípcio sobre o Sudão. Na prática, o governador-geral, nomeado pela Grã-Bretanha, governa o país, e o Egito tem papel formal. O arranjo dura até a independência de 1956, e a partir dos anos 1920 o Sul passa a ser administrado em separado do Norte, com poucos investimentos.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1925-represa-sennar",
+    "data": "1925",
+    "titulo": "Represa de Sennar inicia a irrigação de Gezira",
+    "ponto": [
+      33.6,
+      13.55
+    ],
+    "paises": [
+      "SDN",
+      "GBR"
+    ],
+    "textoMdx": "Em 1925, fica pronta a represa de Sennar, no Nilo Azul, que dá início ao sistema de irrigação da planície de Gezira. O algodão passa a ser cultivado em larga escala com água controlada, e a economia do centro do país se apoia na exportação. A obra é executada por empreiteiros britânicos durante o condomínio.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1956-independencia",
+    "data": "1956-01-01",
+    "titulo": "Sudão torna-se independente",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN",
+      "GBR",
+      "EGY"
+    ],
+    "textoMdx": "Em 1º de janeiro de 1956 entra em vigor a independência do Sudão, proclamada pelo Parlamento em Cartum e com a bandeira britânico-egípcia substituída. O Estado nasce com uma elite formada no norte e sem acordo com as regiões do Sul, que se revoltam desde 1955. A guerra civil que se segue, com breves pausas, dura até 2005 e divide o país.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1969-golpe-nimeiry",
+    "data": "1969-05-25",
+    "titulo": "Golpe de Nimeiry em Cartum",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 25 de maio de 1969, um grupo de oficiais liderado por Jafar Nimeiry derruba o governo civil e instala um conselho revolucionário. O regime se alia por algum tempo ao Partido Comunista e depois se volta contra ele. Nimeiry negocia com os rebeldes do Sul o acordo que cria uma região autônoma em 1972, e o regime dura até 1985.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-1989-golpe-bashir",
+    "data": "1989-06-30",
+    "titulo": "Golpe que instala Omar al-Bashir",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 30 de junho de 1989, militares ligados à Frente Nacional Islâmica tomam o poder em Cartum e instalam o brigadeiro Omar al-Bashir como chefe de Estado. O novo governo aprofunda a agenda islamista, e a guerra contra o Sul continua. O regime de Bashir dura trinta anos, até a queda de 2019.",
+    "fontes": [
+      "robert-collins-sudao"
+    ]
+  },
+  {
+    "id": "sdn-2019-bashir-cai",
+    "data": "2019-04-11",
+    "titulo": "Forças Armadas removem Omar al-Bashir",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 11 de abril de 2019, as Forças Armadas removem Omar al-Bashir da presidência depois de quatro meses de protestos em Cartum. O ministro da Defesa anuncia a dissolução do governo e do Parlamento, e Bashir é detido. Os militares prometem uma transição de dois anos, que depois se divide entre governo civil e militares.",
+    "fontes": [
+      "voa-sudao-2019"
+    ]
+  },
+  {
+    "id": "sdn-2021-golpe-burhan",
+    "data": "2021-10-25",
+    "titulo": "Golpe de Burhan dissolve o governo de transição",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 25 de outubro de 2021, o general Abdel Fattah al-Burhan dissolve o Conselho Soberano e o governo de transição. O primeiro-ministro Abdalla Hamdok é preso e ministros são detidos. Burhan declara estado de emergência e justifica o golpe para evitar uma guerra civil, e a União Africana suspende o Sudão. Em novembro, um acordo recoloca Hamdok como primeiro-ministro.",
+    "fontes": [
+      "aljazeera-sudao-2021"
+    ]
+  },
+  {
+    "id": "sdn-2023-guerra-cartum",
+    "data": "2023-04-15",
+    "titulo": "Guerra entre o Exército e as RSF começa em Cartum",
+    "ponto": [
+      32.55,
+      15.5
+    ],
+    "paises": [
+      "SDN"
+    ],
+    "textoMdx": "Em 15 de abril de 2023, combates entre o Exército, comandado por Burhan, e as Forças de Apoio Rápido, liderada por Mohamed Hamdan Dagalo, começam em Cartum. A disputa pelo poder entre os dois generais se espalha para Darfur e Cordofão. O conflito provoca dezenas de milhares de mortes e um dos maiores deslocamentos de população do mundo.",
+    "fontes": [
+      "hrw-sudao-2023"
+    ]
+  }
+]

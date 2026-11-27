@@ -1,0 +1,69 @@
+[
+  {
+    "id": "irq-1949-shazaya-wa-ramad",
+    "titulo": "Estilhaços e cinzas",
+    "tituloOriginal": "Shazaya wa ramad",
+    "autor": "Nazik al-Malaika",
+    "data": "1949",
+    "paises": [
+      "IRQ"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Nazik al-Malaika, poeta nascida em Bagdá, publicada em 1949 com um prefácio sobre a nova métrica do verso livre. Sai num Iraque que ainda era reino, quando a poesia árabe disputava com a tradição clássica o direito de mudar de forma.",
+    "fontes": [
+      "poetry-foundation-nazik-al-malaika"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irq-1960-cancao-da-chuva",
+    "titulo": "Canção da chuva",
+    "tituloOriginal": "Unshudat al-matar",
+    "autor": "Badr Shakir al-Sayyab",
+    "data": "1960",
+    "paises": [
+      "IRQ"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema e coletânea de Badr Shakir al-Sayyab, de 1960, com o mesmo nome. A crítica costuma apontá-la como marco da poesia árabe do período, que rompia com a métrica clássica enquanto o Iraque entrava no ciclo de golpes.",
+    "fontes": [
+      "arablit-jabra-sayyab"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irq-1980-regresso-distante",
+    "titulo": "O regresso distante",
+    "tituloOriginal": "al-Raj' al-ba'id",
+    "autor": "Fuad al-Takarli",
+    "data": "1980",
+    "paises": [
+      "IRQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Fuad al-Takarli, juiz nascido em Bagdá, publicado em 1980. Costuma ser lido como retrato de uma família bagdali nos governos posteriores à queda da monarquia, em 1958. O livro sai no segundo ano da presidência de Saddam Hussein.",
+    "fontes": [
+      "badawi-literatura-arabe-moderna"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irq-2013-frankenstein-em-bagda",
+    "titulo": "Frankenstein em Bagdá",
+    "tituloOriginal": "Frankenstein fi Baghdad",
+    "autor": "Ahmed Saadawi",
+    "data": "2013",
+    "paises": [
+      "IRQ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ahmed Saadawi, de Bagdá, sobre o ano de 2005, depois da queda da cidade em 2003. Hadi, um catador, junta partes de mortos de atentados e o corpo cosido passa a percorrer a cidade. O livro ganhou em 2014 o International Prize for Arabic Fiction.",
+    "fontes": [
+      "arablit-frankenstein-bagda",
+      "hassan-romance-arabe"
+    ],
+    "eventos": [
+      "irq-2003-queda-bagda"
+    ]
+  }
+]

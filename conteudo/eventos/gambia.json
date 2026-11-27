@@ -1,0 +1,131 @@
+[
+  {
+    "id": "gmb-1661-forte-james",
+    "data": "1661",
+    "titulo": "Forte James no rio Gâmbia",
+    "ponto": [
+      -16.35,
+      13.31
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 1661, os ingleses tomam um forte construído antes por uma companhia da Curlândia numa ilha do rio Gâmbia e o rebatizam Forte James, base do comércio com as comunidades da margem e do tráfico de escravizados. O forte é tomado e reconstruído mais de uma vez no século XVIII, por britânicos e franceses. A presença britânica no rio se mantém pelo comércio até o século XIX.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-1816-fundacao-bathurst",
+    "data": "1816",
+    "titulo": "Fundação de Bathurst",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 1816, os britânicos fundam Bathurst na ilha de Santa Maria, na foz do rio, para combater o tráfico transatlântico de escravizados. A cidade recebe libertos resgatados de navios capturados e se torna sede da colônia. Em 1973, Bathurst passa a se chamar Banjul.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-1965-independencia",
+    "data": "1965-02-18",
+    "titulo": "Independência da Gâmbia",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 18 de fevereiro de 1965, a Gâmbia torna-se independente do Reino Unido, com Dawda Jawara como primeiro-ministro. O país segue como domínio com a rainha britânica como chefe de Estado até 1970, quando se torna república e Jawara passa a presidente. O regime de Jawara funciona por eleições regulares por três décadas.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-1981-tentativa-golpe",
+    "data": "1981-07-30",
+    "titulo": "Tentativa de golpe contra Jawara",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 30 de julho de 1981, um grupo liderado por Kukoi Samba Sanyang tenta derrubar Jawara enquanto ele está fora do país. Tropas senegalesas chegam ao país a pedido do governo e restabelecem Jawara. O episódio leva a Gâmbia a aprofundar a ligação com o Senegal, e a confederação entre os dois países é acordada em dezembro de 1981.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-1982-confederacao-senegambia",
+    "data": "1982-02-01",
+    "titulo": "Confederação da Senegâmbia entra em vigor",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB",
+      "SEN"
+    ],
+    "textoMdx": "Em 1º de fevereiro de 1982, entra em vigor a confederação entre a Gâmbia e o Senegal, com instituições comuns de defesa e de relações exteriores. A união se apoia em Jawara e no presidente senegalês, mas os dois sistemas jurídicos e administrativos nunca são integrados. A confederação é dissolvida em 1989.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-1994-golpe-jammeh",
+    "data": "1994-07-22",
+    "titulo": "Jammeh toma o poder por golpe",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 22 de julho de 1994, jovens oficiais liderados por Yahya Jammeh derrubam o governo de Jawara, que se refugia num navio americano e depois segue para o Senegal. Jammeh tem 29 anos e governa por 22 anos, com repressão a opositores e à imprensa, segundo organizações de direitos humanos. O golpe encerra três décadas de governo civil eleito.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-2016-eleicao-barrow",
+    "data": "2016-12-02",
+    "titulo": "Barrow vence a eleição e Jammeh recusa a derrota",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 2 de dezembro de 2016, a comissão eleitoral proclama a vitória de Adama Barrow contra Jammeh. Jammeh reconhece o resultado no mesmo dia e volta atrás em 9 de dezembro. Em janeiro de 2017 declara estado de emergência. A crise se arrasta por semanas e leva à mediação regional.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  },
+  {
+    "id": "gmb-2017-saida-jammeh",
+    "data": "2017-01-21",
+    "titulo": "Jammeh deixa a Gâmbia",
+    "ponto": [
+      -16.58,
+      13.45
+    ],
+    "paises": [
+      "GMB"
+    ],
+    "textoMdx": "Em 21 de janeiro de 2017, Jammeh deixa a Gâmbia para o exílio na Guiné Equatorial, depois de uma intervenção militar regional que começa em 19 de janeiro, com tropas da Cedeao e do Senegal. O fim de Jammeh encerra 22 anos de regime e abre a transição sob Barrow.",
+    "fontes": [
+      "hughes-perfect-gambia"
+    ]
+  }
+]

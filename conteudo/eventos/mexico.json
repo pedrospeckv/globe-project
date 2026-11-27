@@ -1,0 +1,248 @@
+[
+  {
+    "id": "mex-500ac-monte-alban",
+    "data": "-500",
+    "titulo": "Começa a construção de Monte Albán",
+    "ponto": [
+      -96.767,
+      17.044
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "No alto de um cerro aplainado à força no vale de Oaxaca, os zapotecas começam a erguer Monte Albán: praça, templos e um edifício alinhado ao movimento dos astros. A cidade reúne a população dos três braços do vale e fica perto das rotas do sal e do milho. Ali estão alguns dos registros glíficos e dos calendários mais antigos da Mesoamérica, repertório que os mixtecas retomaram depois nos seus códices.",
+    "fontes": [
+      "coe-koontz-mexico-antigo"
+    ]
+  },
+  {
+    "id": "mex-1428-triplice-alianca",
+    "data": "1428",
+    "titulo": "Tenochtitlan, Texcoco e Tlacopan derrotam Azcapotzalco",
+    "ponto": [
+      -99.13,
+      19.43
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "Os mexicas de Tenochtitlan, com Texcoco e Tlacopan, derrubam o senhorio tepaneca de Azcapotzalco, a que a ilha do lago Texcoco pagava tributo. Do acordo sai a Excan Tlatoloyan, a Tríplice Aliança: as três cidades repartem conquistas e tributo, e Tenochtitlan fica com a maior parte. Em menos de um século a aliança alcança os dois oceanos, e o milho, o algodão e o cacau de dezenas de províncias passam a sustentar a capital erguida sobre chinampas.",
+    "fontes": [
+      "leon-portilla-visao-vencidos"
+    ]
+  },
+  {
+    "id": "mex-1521-queda-tenochtitlan",
+    "data": "1521-08-13",
+    "titulo": "Queda de Tenochtitlan",
+    "ponto": [
+      -99.13,
+      19.43
+    ],
+    "paises": [
+      "MEX",
+      "ESP"
+    ],
+    "textoMdx": "Depois de meses de cerco e da destruição do aqueduto, Cuauhtémoc se entrega aos espanhóis e a cidade do lago cai. Cortés venceu com poucas centenas de espanhóis e dezenas de milhares de guerreiros de Tlaxcala e de outros senhorios que pagavam tributo aos mexicas. A varíola, chegada em 1520, matara o tlatoani Cuitláhuac e seguiu matando dentro da cidade sitiada. Sobre as ruínas se ergue a capital da Nova Espanha.",
+    "fontes": [
+      "leon-portilla-visao-vencidos"
+    ]
+  },
+  {
+    "id": "mex-1546-prata-zacatecas",
+    "data": "1546-09-08",
+    "titulo": "Juan de Tolosa acampa sob o cerro de prata de Zacatecas",
+    "ponto": [
+      -102.58,
+      22.77
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "Juan de Tolosa, com um grupo pequeno de espanhóis e auxiliares indígenas, acampa aos pés de um cerro de crista nua no norte e encontra prata. As minas de Zacatecas, e depois as de Guanajuato, fazem da Nova Espanha a maior produtora mundial do metal. O peso de oito reales cunhado no México circula até a China pelo galeão de Manila e corre legalmente nos Estados Unidos até 1857.",
+    "fontes": [
+      "bakewell-prata-zacatecas"
+    ]
+  },
+  {
+    "id": "mex-1810-grito-dolores",
+    "data": "1810-09-16",
+    "titulo": "Hidalgo chama à insurreição em Dolores",
+    "ponto": [
+      -100.93,
+      21.16
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "De madrugada, o padre Miguel Hidalgo convoca os paroquianos de Dolores, índios e mestiços em sua maioria, a pegar em armas contra o governo espanhol. A coluna que sai dali chega a dezenas de milhares de pessoas, toma Guanajuato e marcha sobre a Cidade do México, e é derrotada em 1811; Hidalgo é executado. A revolta quebra a ordem colonial e põe na política a maioria que as reformas de Cádiz não alcançavam.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1821-entrada-trigarante",
+    "data": "1821-09-27",
+    "titulo": "Exército Trigarante entra na Cidade do México",
+    "ponto": [
+      -99.13,
+      19.43
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "O oficial realista Agustín de Iturbide, que combatera os insurgentes, pactua com Vicente Guerrero o Plano de Iguala e entra na capital à frente do Exército das Três Garantias. A independência sai de um acordo entre a elite colonial e os chefes insurgentes sobreviventes, e não da vitória militar deles: religião católica, união entre espanhóis e crioulos e igualdade de direitos. A ordem social que Hidalgo atacara fica de pé.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1847-chapultepec",
+    "data": "1847-09-13",
+    "titulo": "Batalha de Chapultepec",
+    "ponto": [
+      -99.181,
+      19.42
+    ],
+    "paises": [
+      "MEX",
+      "USA"
+    ],
+    "textoMdx": "Tropas norte-americanas tomam o castelo de Chapultepec, defendido por soldados e pelos cadetes do colégio militar, entre eles seis adolescentes mortos no combate, lembrados como os Niños Héroes. No dia seguinte a capital é ocupada. Fecha-se a campanha iniciada com o desembarque em Veracruz, e a derrota deixa claro que o país não sustenta a defesa do norte nem a das suas cidades.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1848-guadalupe-hidalgo",
+    "data": "1848-02-02",
+    "titulo": "Tratado de Guadalupe Hidalgo",
+    "ponto": [
+      -99.12,
+      19.48
+    ],
+    "paises": [
+      "MEX",
+      "USA"
+    ],
+    "textoMdx": "Assinado na vila de Guadalupe Hidalgo, o tratado encerra a guerra e cede aos Estados Unidos a Alta Califórnia e o Novo México, cerca de metade do território mexicano, mediante pagamento de quinze milhões de dólares. A fronteira sobe até o rio Grande. Cinco anos depois a venda de La Mesilla acrescenta a última faixa, e o país que resta concentra população e poder no centro, longe da linha nova.",
+    "fontes": [
+      "tratado-guadalupe-hidalgo"
+    ]
+  },
+  {
+    "id": "mex-1859-leis-reforma",
+    "data": "1859-07-12",
+    "titulo": "Lei de nacionalização dos bens do clero",
+    "ponto": [
+      -96.13,
+      19.2
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "No porto de Veracruz, onde o governo de Benito Juárez resiste à Guerra da Reforma, sai a lei que nacionaliza os bens eclesiásticos e separa a Igreja do Estado. Seguem-se o registro civil, o casamento civil, os cemitérios seculares e, em 1860, a liberdade de culto; em 1873 a Constituição incorpora as leis. A Lei Lerdo de 1856, que obrigara corporações a vender terras, já atingira também os bens comunais indígenas.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1867-maximiliano",
+    "data": "1867-06-19",
+    "titulo": "Fuzilamento de Maximiliano em Querétaro",
+    "ponto": [
+      -100.39,
+      20.59
+    ],
+    "paises": [
+      "MEX",
+      "AUT",
+      "FRA"
+    ],
+    "textoMdx": "Cercado em Querétaro, o arquiduque Fernando Maximiliano de Habsburgo, instalado como imperador em 1864 com apoio de Napoleão III, é preso e fuzilado no cerro de las Campanas com os generais Miramón e Mejía. A França retirara as tropas entre 1866 e 1867, com o fim da Guerra Civil norte-americana e a pressão de Washington. Juárez restaura a república, e o país não volta a ter monarquia nem tropa europeia em território próprio.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1906-cananea",
+    "data": "1906-06-01",
+    "titulo": "Greve de Cananea",
+    "ponto": [
+      -110.3,
+      31
+    ],
+    "paises": [
+      "MEX",
+      "USA"
+    ],
+    "textoMdx": "Mineiros da Cananea Consolidated Copper Company, empresa do norte-americano William Greene, cruzam os braços por salário mínimo de cinco pesos, jornada de oito horas e igualdade de tratamento com os estrangeiros. A direção pede ajuda ao governador, e voluntários armados vindos do Arizona cruzam a fronteira. O confronto deixa mortos, e a greve passa a ser lembrada como precursora da revolução de 1910.",
+    "fontes": [
+      "knight-revolucao-mexicana"
+    ]
+  },
+  {
+    "id": "mex-1917-constituicao",
+    "data": "1917-02-05",
+    "titulo": "Promulgação da Constituição de Querétaro",
+    "ponto": [
+      -100.39,
+      20.59
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "O congresso reunido em Querétaro promulga a Constituição que ainda governa o país. Costuma ser apontada como a primeira a inscrever direitos sociais: jornada de oito horas e direito de greve no artigo 123, propriedade da nação sobre o subsolo no artigo 27, educação laica e obrigatória e limites ao clero. Antecipa em dois anos a Constituição de Weimar e dá base jurídica à reforma agrária e à futura empresa estatal do petróleo.",
+    "fontes": [
+      "constituicao-mexico-1917"
+    ]
+  },
+  {
+    "id": "mex-1938-expropriacao-petroleo",
+    "data": "1938-03-18",
+    "titulo": "Cárdenas expropria as companhias de petróleo",
+    "ponto": [
+      -99.13,
+      19.43
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "Lázaro Cárdenas assina o decreto que toma para o Estado os bens das companhias britânicas e norte-americanas, depois de um conflito trabalhista que a Suprema Corte decidira contra elas. Nasce a Pemex, e o 18 de março vira feriado cívico. O boicote que se segue é contornado com a venda de petróleo à Alemanha e à Itália no fim da década. No mesmo governo, Cárdenas distribui mais de dezoito milhões de hectares de terra.",
+    "fontes": [
+      "krauze-mexico-biografia-poder"
+    ]
+  },
+  {
+    "id": "mex-1968-tlatelolco",
+    "data": "1968-10-02",
+    "titulo": "Massacre da praça das Três Culturas",
+    "ponto": [
+      -99.135,
+      19.451
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "Dez dias antes dos Jogos Olímpicos, tropas do Exército e franco-atiradores disparam contra uma concentração estudantil em Tlatelolco. O movimento vinha de julho, contra a repressão e por autonomia universitária. A versão oficial fala em poucos mortos, e o número real segue em disputa: as estimativas vão de algumas dezenas a mais de trezentos. O partido no poder perde a legitimidade junto a boa parte da juventude, e a guerra suja dos anos 1970 vem em seguida.",
+    "fontes": [
+      "femospp-informe-historico"
+    ]
+  },
+  {
+    "id": "mex-2014-ayotzinapa",
+    "data": "2014-09-26",
+    "titulo": "Desaparecimento dos 43 estudantes de Ayotzinapa",
+    "ponto": [
+      -99.54,
+      18.34
+    ],
+    "paises": [
+      "MEX"
+    ],
+    "textoMdx": "Estudantes da escola normal rural de Ayotzinapa são atacados pela polícia municipal de Iguala na noite de 26 para 27 de setembro, e quarenta e três deles desaparecem. Policiais e membros do grupo dos Guerreros Unidos são apontados nas investigações. A versão oficial, de incineração num lixão, é desmontada pelo grupo de especialistas independentes da Comissão Interamericana, que registra obstrução e tortura de detidos. O caso segue sem esclarecimento.",
+    "fontes": [
+      "giei-ayotzinapa"
+    ]
+  }
+]

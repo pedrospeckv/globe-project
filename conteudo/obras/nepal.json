@@ -1,0 +1,103 @@
+[
+  {
+    "id": "npl-1936-muna-madan",
+    "titulo": "Muna Madan",
+    "autor": "Laxmi Prasad Devkota",
+    "data": "1936",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema narrativo em nepali sobre um homem que deixa a mulher para ganhar dinheiro em Lhasa, no Tibete, e volta tarde demais. Escrito em linguagem comum, fora da lírica das cortes, mostra a emigração das colinas num tempo de oligarquia Rana, quando o Nepal era governado por primeiros-ministros hereditários.",
+    "fontes": [
+      "hutt-himalayan-voices-1991"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "npl-1964-shirishko-phool",
+    "titulo": "A flor do shirish",
+    "tituloOriginal": "Shirishko Phool",
+    "autor": "Parijat",
+    "data": "1964",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Parijat, a primeira mulher a receber o Madan Puraskar, publicado em 1964 pela Sajha Prakashan sob o sistema Panchayat, sem partidos. Põe no centro a vida das mulheres nepalesas e as escolhas que a sociedade lhes negava.",
+    "fontes": [
+      "hutt-himalayan-voices-1991"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "npl-1770-conselho-divino",
+    "titulo": "O conselho divino",
+    "tituloOriginal": "Dibya Upadesh",
+    "autor": "Prithvi Narayan Shah",
+    "data": "1770",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Prithvi Narayan Shah, o rei de Gorkha que tomou Catmandu em 1768. O verbete de literatura nepalesa da Britannica data o texto por volta de 1770 e vê nele a exceção do corpus anterior ao século XIX: o restante, crônicas e escrituras, tem interesse sobretudo histórico.",
+    "fontes": [
+      "britannica-literatura-nepalesa"
+    ],
+    "eventos": [
+      "npl-1768-catmandu"
+    ]
+  },
+  {
+    "id": "npl-1970-sumnima",
+    "titulo": "Sumnima",
+    "tituloOriginal": "Sumnimā",
+    "autor": "Bishweshwar Prasad Koirala",
+    "data": "1970",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Bishweshwar Prasad (B. P.) Koirala, em nepali, de 1970, no Panchayat sem partidos. O autor é o ex-primeiro-ministro que Mahendra prendeu em 1960. A tradução de Tara Nath Sharma saiu em Catmandu em 2005, pela Bagar Foundation Nepal, e a ficha classifica o livro como romance.",
+    "fontes": [
+      "sharma-sumnima-2005",
+      "britannica-literatura-nepalesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "npl-2005-palpasa-cafe",
+    "titulo": "Palpasa Café",
+    "tituloOriginal": "Palpasa Cafe",
+    "autor": "Narayan Wagle",
+    "data": "2005",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Narayan Wagle, em nepali, publicado em 2005 pela Publication Nepalaya, em Lalitpur. O artista Drishya se aproxima de Palpasa, criada nos Estados Unidos, e reencontra um amigo de escola na guerrilha maoista, depois do massacre real. Kunda Dixit, no Nepali Times de julho de 2005, descreve o livro como ficção da guerra.",
+    "fontes": [
+      "nepalitimes-palpasa-2005"
+    ],
+    "eventos": [
+      "npl-1996-guerra-civil",
+      "npl-2001-massacre-real"
+    ]
+  },
+  {
+    "id": "npl-2010-blues-do-karnali",
+    "titulo": "O blues do Karnali",
+    "tituloOriginal": "Karnāli bluja",
+    "autor": "Buddhisagar",
+    "data": "2010",
+    "paises": [
+      "NPL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Buddhisagar publicado em nepali em 2010, com o título Karnāli bluja. A tradução inglesa de Michael Hutt, Karnali Blues, saiu em 2022 pela Penguin, na Índia. O livro é dos primeiros anos da república federal, que a assembleia proclamou em 2008.",
+    "fontes": [
+      "hutt-karnali-blues-2022"
+    ],
+    "eventos": []
+  }
+]

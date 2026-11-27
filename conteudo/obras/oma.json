@@ -1,0 +1,66 @@
+[
+  {
+    "id": "omn-2010-corpos-celestes",
+    "titulo": "Corpos celestes",
+    "tituloOriginal": "Sayyidat al-Qamar",
+    "autor": "Jokha Alharthi",
+    "data": "2010",
+    "paises": [
+      "OMN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jokha Alharthi sobre três irmãs de Al-Awafi, aldeia de Omã, e os casamentos que as separam. Publicado em árabe em 2010, ganhou o Booker Internacional de 2019 na tradução de Marilyn Booth e mostra as mudanças do país ao longo de gerações.",
+    "fontes": [
+      "booker-2019-corpos-celestes"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "omn-1871-historia-imas-sayyids",
+    "titulo": "História dos imãs e sayyids de Omã",
+    "tituloOriginal": "Shu'a' al-sha'i' bi-al-lama'an fi dhikr asma' a'immat 'Uman",
+    "autor": "Salil ibn Razik",
+    "data": "1871",
+    "paises": [
+      "OMN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica dos imãs de Omã, do ano 661 a 1856, impressa em Londres em 1871 pela Hakluyt Society. George Percy Badger traduz o árabe e, na introdução, leva a história até 1870. A folha de rosto atribui o texto a Salil ibn Razik. A edição sai no sultanato de Mascate e Omã.",
+    "fontes": [
+      "ol-salil-imas-oma-1871"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "omn-2007-terra-chora-saturno-ri",
+    "titulo": "A terra chora, Saturno ri",
+    "tituloOriginal": "Tabki al-ard, yadhak Zuhal",
+    "autor": "Abdulaziz Al Farsi",
+    "data": "2007",
+    "paises": [
+      "OMN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abdulaziz Al Farsi. A primeira edição, em árabe, sai em Beirute em 2007 pela Mu'assasat al-Intishar al-Arabi. A tradução inglesa, Earth Weeps, Saturn Laughs, de Nancy Roberts, sai em 2013 pela American University in Cairo Press.",
+    "fontes": [
+      "ol-farsi-terra-chora-2007"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "omn-2016-naranjeira",
+    "titulo": "Naranjeira",
+    "tituloOriginal": "Narinjah",
+    "autor": "Jokha Alharthi",
+    "data": "2016",
+    "paises": [
+      "OMN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jokha Alharthi publicado em árabe em 2016 pela Dar al-Adab. Zuhur, estudante omani na Inglaterra, lembra a mulher que a criou, Bint Amir, que perdeu a terra e a família no Omã de antes do petróleo. É o livro seguinte a Sayyidat al-Qamar, da mesma autora.",
+    "fontes": [
+      "ol-alharthi-narinjah-2016"
+    ],
+    "eventos": []
+  }
+]

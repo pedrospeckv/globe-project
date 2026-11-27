@@ -1,0 +1,201 @@
+[
+  {
+    "id": "yem-25ac-expedicao-de-aelius-gallus",
+    "data": "-25",
+    "titulo": "Legião romana marcha sobre Ma'rib e se retira",
+    "ponto": [
+      45.33,
+      15.42
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "Em 25 a.C., o prefeito do Egito, Aelius Gallus, leva uma força romana com aliados nabateus até a Arábia Felix, com guias que o desviam do caminho. Estrabão conta que a coluna chega a Ma'rib depois de meses de marcha pelo deserto e cerca a cidade por seis dias, sem água para prosseguir. Volta ao Egito sem conquista: segundo Estrabão, só sete soldados morrem em combate, e as demais perdas vêm de doença e fadiga.",
+    "fontes": [
+      "estrabao-geografia"
+    ]
+  },
+  {
+    "id": "yem-280-himiar-reune-o-sul",
+    "data": "280",
+    "titulo": "Rei himiarita encerra Saba e a Hadramaute",
+    "ponto": [
+      44.4,
+      14.21
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "No fim do século III, o rei himiarita Shammar Yuhar'ish põe fim à existência independente de Saba e da Hadramaute e reúne o sul da Arábia sob um só título, \"rei de Saba, dhu-Raydan, Hadramaute e Yamanat\". A capital fica em Zafar, no planalto de Ibb. O reino controla a rota do incenso e cunha moeda própria. A data exata da conquista é incerta, em torno de 280 a 300.",
+    "fontes": [
+      "hoyland-arabia-e-os-arabes"
+    ]
+  },
+  {
+    "id": "yem-525-queda-de-himyar",
+    "data": "525",
+    "titulo": "Abissínios tomam Zafar e encerram o reino de Himyar",
+    "ponto": [
+      44.4,
+      14.21
+    ],
+    "paises": [
+      "YEM",
+      "ETH"
+    ],
+    "textoMdx": "Em 525, tropas do reino de Aksum, no planalto etíope, tomam Zafar e destroem o reino de Himyar, que controlava o sul da Arábia desde o fim do século III. O rei himiarita Dhu Nuwas é morto, e um governador abissínio passa a cobrar tributo em nome de Aksum. A ocupação dura cerca de 50 anos, até a intervenção sassânida, e muda a orientação religiosa do sul, com igrejas e conflitos entre cristãos e judeus locais.",
+    "fontes": [
+      "hoyland-arabia-e-os-arabes"
+    ]
+  },
+  {
+    "id": "yem-897-imamado-de-saada",
+    "data": "897",
+    "titulo": "al-Hadi funda o imamado zaidita em Saada",
+    "ponto": [
+      43.76,
+      16.94
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "Em 897, o imã al-Hadi ila al-Haqq Yahya, vindo de Medina, é chamado a arbitrar conflitos tribais em Saada, no norte do Iêmen, e ali estabelece um Estado zaidita. Ele cobra impostos, nomeia juízes e organiza a defesa da cidade. O imamado passa por fases de expansão e de retração, mas a legitimidade zaidita no norte se mantém até 1962, com os mesmos centros de estudo e as mesmas famílias de sayyids.",
+    "fontes": [
+      "hoyland-arabia-e-os-arabes"
+    ]
+  },
+  {
+    "id": "yem-1538-otomanos-tomam-aden",
+    "data": "1538",
+    "titulo": "Otomanos tomam Aden e criam a província do Iêmen",
+    "ponto": [
+      45.03,
+      12.79
+    ],
+    "paises": [
+      "YEM",
+      "TUR"
+    ],
+    "textoMdx": "Em 1538, o vizir Hadim Suleiman Pasha ocupa Aden e parte da planície costeira do Iêmen e inicia a província otomana do país, que depois se estende ao interior, com Sanaa tomada em 1547. A campanha responde ao avanço português no mar Vermelho e à rota das especiarias. Os otomanos cobram impostos nas cidades, mas o planalto continua com os imãs zaiditas, que retomam Sanaa em 1629 e expulsam a guarnição em 1635.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-1839-captura-de-aden",
+    "data": "1839-01-19",
+    "titulo": "Britânicos tomam Aden para servir à navegação a vapor",
+    "ponto": [
+      45.03,
+      12.79
+    ],
+    "paises": [
+      "YEM",
+      "GBR"
+    ],
+    "textoMdx": "Em 19 de janeiro de 1839, uma força da Companhia das Índias Orientais e da Marinha britânica desembarca em Aden e toma o porto depois de combates com as forças do sultão de Lahej. A intenção é ter uma estação de carvão na rota do vapor para a Índia. Aden passa a ser administrada de Bombaim, e em 1937 vira colônia da Coroa, com os protetorados tribais do interior sob influência britânica.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-1948-morte-do-ima-yahya",
+    "data": "1948-02-17",
+    "titulo": "Imã Yahya é morto numa emboscada perto de Sanaa",
+    "ponto": [
+      44.21,
+      15.35
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "Em 17 de fevereiro de 1948, o imã Yahya, que governava o norte desde 1904, é morto a tiros numa emboscada em Hizyaz, nos arredores de Sanaa, por conspiradores ligados a Abdullah al-Wazir. Seu filho Ahmad retoma a capital com apoio tribal em poucas semanas, e parte dos organizadores é executada. O imamado sobrevive ao golpe, mas é derrubado em 1962.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-1962-revolucao-de-setembro",
+    "data": "1962-09-26",
+    "titulo": "Oficiais proclamam a República Árabe do Iêmen",
+    "ponto": [
+      44.21,
+      15.35
+    ],
+    "paises": [
+      "YEM",
+      "EGY"
+    ],
+    "textoMdx": "Na noite de 26 de setembro de 1962, oficiais comandados por Abdullah al-Sallal cercam o palácio em Sanaa e proclamam a República Árabe do Iêmen, com apoio do Egito de Nasser. O novo imã, Muhammad al-Badr, foge para as montanhas e organiza a resistência com tribos zaiditas e ajuda saudita. A guerra civil dura até 1970, com tropas egípcias no lado republicano, e o imamado termina de fato.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-1967-independencia-do-sul",
+    "data": "1967-11-30",
+    "titulo": "Britânicos saem de Aden e nasce o Iêmen do Sul",
+    "ponto": [
+      45.03,
+      12.79
+    ],
+    "paises": [
+      "YEM",
+      "GBR"
+    ],
+    "textoMdx": "Em 30 de novembro de 1967, as últimas tropas britânicas deixam Aden, e a Frente Nacional de Libertação proclama a República Popular do Iêmen do Sul. A saída segue a decisão de Londres de abandonar a base em 1968, tomada depois de uma insurreição que começou em 1963. Em 1970, o país adota o nome de República Democrática Popular do Iêmen e se alinha à União Soviética, com partido único e economia planejada.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-1990-unificacao",
+    "data": "1990-05-22",
+    "titulo": "Os dois Iêmens se unem na República do Iêmen",
+    "ponto": [
+      45.03,
+      12.79
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "Em 22 de maio de 1990, Ali Abdullah Saleh, do norte, e Ali Salem al-Beidh, do sul, proclamam em Aden a República do Iêmen, com capital política em Sanaa e capital econômica em Aden. A unificação ocorre depois do enfraquecimento do bloco soviético, que sustentava o sul. A guerra civil de 1994 termina com a vitória do norte e a saída dos líderes do sul.",
+    "fontes": [
+      "paul-dresch-iemen"
+    ]
+  },
+  {
+    "id": "yem-2014-houthis-em-sanaa",
+    "data": "2014-09-21",
+    "titulo": "Houthis tomam Sanaa e assinam acordo de partilha",
+    "ponto": [
+      44.21,
+      15.35
+    ],
+    "paises": [
+      "YEM"
+    ],
+    "textoMdx": "Em 21 de setembro de 2014, combatentes houthis entram em Sanaa, tomam prédios do governo e assinam um acordo de partilha de poder mediado pela ONU. O avanço vem de meses de protestos contra o corte de subsídios ao combustível e de combates no norte. Em janeiro de 2015, o grupo toma o palácio presidencial, e o presidente Abdrabbuh Mansur Hadi deixa a capital e depois o país.",
+    "fontes": [
+      "acled-conflitos-armados"
+    ]
+  },
+  {
+    "id": "yem-2015-operacao-tempestade-decisiva",
+    "data": "2015-03-26",
+    "titulo": "Coalizão liderada pela Arábia Saudita bombardeia o país",
+    "ponto": [
+      44.21,
+      15.35
+    ],
+    "paises": [
+      "YEM",
+      "SAU",
+      "ARE"
+    ],
+    "textoMdx": "Em 26 de março de 2015, uma coalizão liderada pela Arábia Saudita começa a Operação Tempestade Decisiva, com bombardeios a alvos houthis e às unidades militares leais a Saleh. A intervenção responde ao pedido de Hadi, que estava em Aden e viajou à Arábia Saudita naquele dia. O bloqueio naval e aéreo passa a limitar a entrada de combustível e alimentos. Os Emirados apoiam forças no sul, e o país se fragmenta em áreas de controle rivais.",
+    "fontes": [
+      "acled-conflitos-armados"
+    ]
+  }
+]

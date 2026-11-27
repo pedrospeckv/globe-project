@@ -1,0 +1,49 @@
+[
+  {
+    "id": "eth-1300-kebra-nagast",
+    "titulo": "A glória dos reis",
+    "tituloOriginal": "Kebra Nagast",
+    "autor": "anônimo",
+    "data": "1300",
+    "paises": [
+      "ETH"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia nacional escrita em ge'ez, que liga a dinastia salomônica à rainha de Sabá e ao filho que ela teria tido com Salomão. Compilada no século XIV, com materiais mais antigos, é lida por estudiosos como legitimação da dinastia que tomou o poder no século XIII.",
+    "fontes": [
+      "britannica-literatura-etiope"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "eth-1908-historia-nascida-do-coracao",
+    "titulo": "História nascida do coração",
+    "tituloOriginal": "Ləbb wälläd tarik",
+    "autor": "Afäwärq Gäbrä-Iyyäsus",
+    "data": "1908",
+    "paises": [
+      "ETH"
+    ],
+    "genero": "romance",
+    "textoMdx": "Escrito pelo intelectual Afäwärq Gäbrä-Iyyäsus durante o exílio na Itália e publicado em Roma em 1908. É considerado o primeiro romance em amárico, embora essa condição seja discutida. Narra uma jovem que se disfarça para unir um país dividido por disputas religiosas.",
+    "fontes": [
+      "britannica-libb-wallad-tarik"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "eth-1965-oda-oak-oracle",
+    "titulo": "Oda Oak Oracle",
+    "autor": "Tsegaye Gabre-Medhin",
+    "data": "1965",
+    "paises": [
+      "ETH"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em versos escrita em inglês pelo dramaturgo etíope Tsegaye Gabre-Medhin e publicada em Londres em 1965. Trata de um conflito entre a tradição de um oráculo e o amor de dois jovens. O autor foi nomeado poeta laureado da Etiópia no ano seguinte.",
+    "fontes": [
+      "britannica-oda-oak"
+    ],
+    "eventos": []
+  }
+]

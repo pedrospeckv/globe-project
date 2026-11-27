@@ -1,0 +1,114 @@
+[
+  {
+    "id": "ind-0300-arthashastra",
+    "titulo": "Arthashastra",
+    "autor": "Kautilya (atribuído)",
+    "data": "-0300",
+    "paises": [
+      "IND"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Tratado sânscrito de governo atribuído a Kautilya, ministro ligado ao império maurya. A datação é debatida e vai do fim do século IV a.C. aos primeiros séculos da era cristã; o texto descreve impostos, espionagem, cidades e direito num reino grande e centralizado.",
+    "fontes": [
+      "arthashastra",
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-0400-shakuntala",
+    "titulo": "Shakuntala",
+    "tituloOriginal": "Abhijñānaśākuntalam",
+    "autor": "Kalidasa",
+    "data": "0400",
+    "paises": [
+      "IND"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama sânscrito sobre o rei Dushyanta e a jovem Shakuntala, atribuído a Kalidasa, poeta ligado à corte gupta. A data de composição é incerta, por volta do século V; a peça mostra o teatro de corte num período em que os reis patrocinavam as letras sânscritas.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-1574-ramcharitmanas",
+    "titulo": "O lago de feitos de Rama",
+    "tituloOriginal": "Ramcharitmanas",
+    "autor": "Tulsidas",
+    "data": "1574",
+    "paises": [
+      "IND"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema sobre Rama escrito por Tulsidas a partir de 1574 em awadhi, língua do norte da Índia, e não em sânscrito. Reconta a epopeia de Valmiki para a devoção popular no tempo do imperador Akbar, quando a corte mogol escrevia em persa.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-1910-gitanjali",
+    "titulo": "Oferenda lírica",
+    "tituloOriginal": "Gītāñjali",
+    "autor": "Rabindranath Tagore",
+    "data": "1910",
+    "paises": [
+      "IND"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas em bengali de Rabindranath Tagore, publicada em 1910 e traduzida pelo próprio autor para o inglês em 1912. Rendeu-lhe o Nobel de 1913 e mostra a poesia religiosa bengali na época em que Calcutá era a capital do Raj britânico.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-1936-godaan",
+    "titulo": "A doação da vaca",
+    "tituloOriginal": "Godaan",
+    "autor": "Premchand",
+    "data": "1936",
+    "paises": [
+      "IND"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em hindi sobre um camponês do norte da Índia que se endivida tentando comprar uma vaca. Publicado em 1936, ano da morte de Premchand, mostra a dívida, a casta e o latifúndio no campo sob o domínio britânico.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-1981-midnights-children",
+    "titulo": "Os filhos da meia-noite",
+    "tituloOriginal": "Midnight's Children",
+    "autor": "Salman Rushdie",
+    "data": "1981",
+    "paises": [
+      "IND"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre crianças nascidas à meia-noite da independência, em 1947. Publicado em 1981, conta a história da Índia e do Paquistão desde a partilha até o estado de emergência de 1975 a 1977, pelo olhar de uma geração nascida com o país.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ind-1997-god-of-small-things",
+    "titulo": "O deus das pequenas coisas",
+    "tituloOriginal": "The God of Small Things",
+    "autor": "Arundhati Roy",
+    "data": "1997",
+    "paises": [
+      "IND"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance ambientado em Ayemenem, no Kerala, sobre uma família cristã siríaca e a relação proibida entre Ammu e Velutha, um dalit. Publicado em 1997, com o Booker desse ano, expõe as regras de casta e de classe do sul da Índia dos anos 1960.",
+    "fontes": [
+      "britannica-literatura-indiana"
+    ],
+    "eventos": []
+  }
+]

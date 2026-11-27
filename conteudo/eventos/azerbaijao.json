@@ -1,0 +1,192 @@
+[
+  {
+    "id": "aze-1804-tomada-ganja",
+    "data": "1804-01",
+    "titulo": "Os russos tomam Ganja",
+    "ponto": [
+      46.36,
+      40.68
+    ],
+    "paises": [
+      "AZE",
+      "RUS",
+      "IRN"
+    ],
+    "textoMdx": "Tropas russas sob o general Tsitsianov tomam de assalto a fortaleza de Ganja, e o cã Javad morre na defesa. A cidade é rebatizada Elizavetpol. A tomada do canato, sob suserania persa, provoca a primeira guerra russo-persa, ao longo da qual a Rússia ocupa ou submete os demais canatos ao norte do Araxes.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "id": "aze-1813-tratado-gulistan",
+    "data": "1813-10",
+    "titulo": "Tratado de Gulistan",
+    "ponto": [
+      46.67,
+      40.42
+    ],
+    "paises": [
+      "AZE",
+      "RUS",
+      "IRN"
+    ],
+    "textoMdx": "Assinado na aldeia de Gulistan, no Karabakh, o tratado encerra a primeira guerra russo-persa: a Pérsia reconhece a posse russa dos canatos de Ganja, Karabakh, Sheki, Shirvan, Baku, Quba e Derbent. A segunda guerra, aberta pela Pérsia em 1826, termina com Turkmenchay em 1828, que acrescenta Erevan e Nakhichevan e fixa a fronteira no Araxes.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao",
+      "tratado-turkmenchay-1828"
+    ]
+  },
+  {
+    "id": "aze-1872-leilao-campos-petroleo",
+    "data": "1872",
+    "titulo": "Fim do monopólio estatal do petróleo de Baku",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE",
+      "RUS"
+    ],
+    "textoMdx": "O governo russo abole o sistema de arrendamento único dos poços de Baku e leiloa os terrenos petrolíferos a investidores privados. A perfuração mecânica se espalha, chegam capitais russos, armênios, dos irmãos Nobel e dos Rothschild, e no fim do século Baku produz metade do petróleo do mundo. A cidade atrai trabalhadores de todo o Cáucaso e da Pérsia.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "id": "aze-1918-dias-de-marco",
+    "data": "1918-03-30",
+    "titulo": "Os Dias de Março em Baku",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE"
+    ],
+    "textoMdx": "Combates entre o Soviete de Baku, apoiado pela milícia do partido armênio Dashnaktsutyun, e as forças do partido Musavat terminam em três dias de matança de muçulmanos na cidade, com milhares de mortos. Os bolcheviques ficam com o poder em Baku, e os líderes azerbaijanos passam a buscar apoio no exército otomano.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao",
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "id": "aze-1918-exercito-islamico-baku",
+    "data": "1918-09-15",
+    "titulo": "Exército do Islã toma Baku",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE",
+      "TUR"
+    ],
+    "textoMdx": "Tropas otomanas e azerbaijanas do Exército Islâmico do Cáucaso tomam Baku, defendida por armênios e por uma pequena força britânica, e nos dias seguintes milhares de armênios da cidade são mortos. O governo da República Democrática do Azerbaijão, proclamada em maio em Tiflis e instalado em Ganja, muda-se para Baku.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "id": "aze-1920-exercito-vermelho-baku",
+    "data": "1920-04-28",
+    "titulo": "O Exército Vermelho entra em Baku",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE",
+      "RUS"
+    ],
+    "textoMdx": "Com o exército azerbaijano deslocado para combater os armênios no Karabakh, o 11º Exército Vermelho entra em Baku sem resistência, e o parlamento entrega o poder aos comunistas locais. Proclama-se a República Socialista Soviética do Azerbaijão. A independência dura 23 meses, e o petróleo de Baku passa a abastecer a Rússia soviética.",
+    "fontes": [
+      "audrey-altstadt-azerbaijao"
+    ]
+  },
+  {
+    "id": "aze-1923-criacao-nkao",
+    "data": "1923-07-07",
+    "titulo": "Criação da Região Autônoma de Nagorno-Karabakh",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE",
+      "ARM"
+    ],
+    "textoMdx": "Dois anos depois de o Kavbiuro decidir manter o Karabakh montanhoso no Azerbaijão, o comitê executivo central da república cria por decreto a Região Autônoma de Nagorno-Karabakh, de maioria armênia, dentro do Azerbaijão soviético. A fronteira traçada deixa a região sem ligação territorial com a Armênia. Essa divisão administrativa serve de base ao pedido de transferência de 1988.",
+    "fontes": [
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "id": "aze-1990-janeiro-negro",
+    "data": "1990-01-20",
+    "titulo": "Janeiro Negro em Baku",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE",
+      "RUS"
+    ],
+    "textoMdx": "Depois de uma semana de ataques a armênios em Baku e com a Frente Popular do Azerbaijão perto de tomar o poder, tropas soviéticas entram na cidade à noite e matam mais de cem civis. O episódio rompe a lealdade da população a Moscou: milhares de pessoas rasgam carteiras do Partido Comunista, e a independência ganha apoio de massa.",
+    "fontes": [
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "id": "aze-1991-ato-independencia",
+    "data": "1991-10-18",
+    "titulo": "Ato constitucional de independência",
+    "ponto": [
+      49.87,
+      40.41
+    ],
+    "paises": [
+      "AZE"
+    ],
+    "textoMdx": "Dois meses depois do golpe fracassado em Moscou, o Soviete Supremo do Azerbaijão aprova o ato constitucional que restaura a independência e declara o novo Estado herdeiro da república de 1918. Em novembro, o parlamento abole a autonomia do Nagorno-Karabakh, e a guerra entre as forças azerbaijanas e armênias se intensifica.",
+    "fontes": [
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "id": "aze-1992-khojaly",
+    "data": "1992-02-26",
+    "titulo": "Massacre de Khojaly",
+    "ponto": [
+      46.79,
+      39.91
+    ],
+    "paises": [
+      "AZE",
+      "ARM"
+    ],
+    "textoMdx": "Forças armênias tomam Khojaly, cidade azerbaijana no Karabakh, e centenas de civis que fogem pelos campos nevados são mortos. Segundo a Human Rights Watch, é o maior massacre da guerra. A crise política que se segue derruba o presidente Ayaz Mutalibov. Até o cessar-fogo de 1994, as forças armênias ocupam o Karabakh e sete distritos vizinhos, com centenas de milhares de deslocados.",
+    "fontes": [
+      "thomas-de-waal-jardim-negro"
+    ]
+  },
+  {
+    "id": "aze-2020-retorno-agdam",
+    "data": "2020-11-20",
+    "titulo": "O exército azerbaijano entra em Agdam",
+    "ponto": [
+      46.93,
+      39.99
+    ],
+    "paises": [
+      "AZE",
+      "ARM",
+      "RUS"
+    ],
+    "textoMdx": "Pelo cronograma da declaração trilateral que encerra a guerra de 44 dias, a Armênia entrega o distrito de Agdam, ocupado desde 1993, e as tropas azerbaijanas entram na cidade em ruínas. Kalbajar e Lachin são devolvidos até o início de dezembro. Uma força de paz russa passa a guardar a parte do Karabakh ainda sob controle armênio e o corredor de Lachin.",
+    "fontes": [
+      "declaracao-trilateral-karabakh-2020"
+    ]
+  }
+]

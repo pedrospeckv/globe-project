@@ -1,0 +1,50 @@
+[
+  {
+    "id": "civ-1956-climbie",
+    "titulo": "Climbié",
+    "tituloOriginal": "Climbié",
+    "autor": "Bernard Binlin Dadié",
+    "data": "1956",
+    "paises": [
+      "CIV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance autobiográfico de Bernard Dadié, escrito em francês, que recria o meio social da Costa do Marfim colonial pelos olhos de um menino. Publicado em 1956, costuma ser apontado como o primeiro romance ivoiriano.",
+    "fontes": [
+      "britannica-bernard-dadie"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "civ-1968-os-sois-das-independencias",
+    "titulo": "Os sóis das independências",
+    "tituloOriginal": "Les soleils des indépendances",
+    "autor": "Ahmadou Kourouma",
+    "data": "1968",
+    "paises": [
+      "CIV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Ahmadou Kourouma, publicado em Montreal em 1968 depois de recusado na França. Um príncipe malinké arruinado vive a decepção dos Estados africanos recém-independentes, num francês moldado pela sintaxe do malinké.",
+    "fontes": [
+      "britannica-ahmadou-kourouma"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "civ-1998-a-espera-do-voto-das-feras",
+    "titulo": "À espera do voto das feras",
+    "tituloOriginal": "En attendant le vote des bêtes sauvages",
+    "autor": "Ahmadou Kourouma",
+    "data": "1998",
+    "paises": [
+      "CIV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance satírico de Ahmadou Kourouma sobre um ditador da África ocidental, narrado como a recitação de um griô, no tempo dos golpes e da Guerra Fria. Publicado pela Seuil em 1998, retrata os regimes de partido único que dominaram o continente depois da independência.",
+    "fontes": [
+      "britannica-ahmadou-kourouma"
+    ],
+    "eventos": []
+  }
+]

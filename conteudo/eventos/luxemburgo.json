@@ -1,0 +1,182 @@
+[
+  {
+    "id": "lux-963-castelo-lucilinburhuc",
+    "data": "963",
+    "titulo": "Siegfried adquire o sítio fortificado de Lucilinburhuc",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "O conde Siegfried, das Ardenas, adquire por troca com a abadia de São Maximino de Trier o sítio fortificado de Lucilinburhuc, rochedo sobre o vale do Alzette. A posição domina cruzamentos de estradas entre a Lotaríngia e a região do Reno. A fortaleza que ali se ergue dá origem à cidade e ao condado que, ao longo de séculos, se tornam o Luxemburgo.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1354-ducado",
+    "data": "1354",
+    "titulo": "Carlos IV eleva o condado a ducado",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "Carlos IV, rei dos Romanos e da Boêmia e membro da casa de Luxemburgo, eleva o condado a ducado em favor do meio-irmão Venceslau. O título dá ao domínio status superior dentro do Sacro Império e reforça o peso político da família, que passa a usar a cidade como base de alianças com vizinhos e com o trono imperial.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1443-cerco-borgonha",
+    "data": "1443",
+    "titulo": "Filipe o Bom toma a cidade de Luxemburgo",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "Tropas do duque Filipe o Bom, da Borgonha, tomam a cidade de Luxemburgo num ataque noturno, depois de a duquesa Isabel de Görlitz lhe ter cedido seus direitos sobre o ducado. A fortaleza, considerada uma das mais fortes da região, passa a ser controlada pelos borgonheses, e o território entra na órbita dos Estados borgonheses, que passam aos Habsburgo no fim do século.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1684-tomada-francesa",
+    "data": "1684-06",
+    "titulo": "Luís XIV toma Luxemburgo",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX",
+      "FRA"
+    ],
+    "textoMdx": "Luís XIV, rei da França, toma Luxemburgo depois de um cerco conduzido pelo engenheiro Vauban, que transforma a praça numa das fortalezas mais fortes da Europa. A cidade fica sob domínio francês até 1697, quando o Tratado de Ryswick a devolve aos Habsburgo.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1815-grao-ducado",
+    "data": "1815",
+    "titulo": "Luxemburgo se torna grão-ducado na Confederação Germânica",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "Pelas decisões do Congresso de Viena, o antigo ducado passa a grão-ducado, entra na Confederação Germânica e fica sob o rei dos Países Baixos. A cidade recebe guarnição prussiana numa fortaleza federal, e o território, ainda sem integração plena ao reino holandês, segue como peça estratégica entre França e Alemanha.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1839-tratado-londres-divisao",
+    "data": "1839-04-19",
+    "titulo": "Tratado de Londres divide o antigo ducado",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "O Tratado de Londres, assinado ao reconhecer a independência da Bélgica, divide o antigo grão-ducado. A parte oeste, de língua francesa, passa à Bélgica e forma a província belga de Luxemburgo, enquanto a parte leste, de língua alemã, permanece como grão-ducado sob o rei dos Países Baixos. O país perde cerca de dois terços do território.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1867-neutralidade-londres",
+    "data": "1867-05-11",
+    "titulo": "Tratado de Londres declara a neutralidade do Luxemburgo",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "O Tratado de Londres declara o Luxemburgo território neutro e garantido coletivamente pelas grandes potências. A fortaleza é desmontada e a guarnição prussiana se retira. O acordo encerra a crise de 1867, que começou com a proposta de venda do território a Napoleão III e quase levou à guerra franco-prussiana.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1890-fim-uniao-neerlandesa",
+    "data": "1890-11-23",
+    "titulo": "Fim da união pessoal com os Países Baixos",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "Com a morte de Guilherme III, rei dos Países Baixos, a lei sálica impede a sucessão de sua filha Guilhermina no grão-ducado. O trono passa a Adolfo, do ramo de Nassau-Weilburg, e a união pessoal entre Luxemburgo e os Países Baixos chega ao fim, porque a lei de sucessão do grão-ducado proibia mulheres no trono.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1940-invasao-alema",
+    "data": "1940-05-10",
+    "titulo": "Invasão alemã do Luxemburgo",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX",
+      "DEU"
+    ],
+    "textoMdx": "Na madrugada de 10 de maio, a Alemanha invade o Luxemburgo, apesar da neutralidade garantida em 1867, no mesmo dia do ataque à Bélgica e aos Países Baixos. A grã-duquesa Carlota deixa o país, e a ocupação alemã instala uma administração civil que, em 1942, anexa o território de fato ao Reich.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1944-libertacao",
+    "data": "1944-09-10",
+    "titulo": "Libertação da cidade do Luxemburgo",
+    "ponto": [
+      6.13,
+      49.61
+    ],
+    "paises": [
+      "LUX"
+    ],
+    "textoMdx": "Tropas norte-americanas entram na cidade do Luxemburgo em 10 de setembro e a libertam da ocupação alemã. A população sofre com a repressão, com a deportação de jovens para o serviço militar alemão e com a anexação de fato. A libertação abre o caminho da reconstrução e da integração econômica com os vizinhos.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  },
+  {
+    "id": "lux-1985-acordo-schengen",
+    "data": "1985-06-14",
+    "titulo": "Assinatura do Acordo de Schengen",
+    "ponto": [
+      6.36,
+      49.47
+    ],
+    "paises": [
+      "LUX",
+      "FRA",
+      "DEU"
+    ],
+    "textoMdx": "Num barco no rio Mosela, perto da aldeia de Schengen, representantes de Luxemburgo, Alemanha, França, Bélgica e Países Baixos assinam o acordo que prevê a eliminação gradual dos controles de fronteira entre eles. O texto é o ponto de partida do espaço Schengen, que hoje reúne boa parte dos países europeus.",
+    "fontes": [
+      "kreins-historia-luxemburgo"
+    ]
+  }
+]

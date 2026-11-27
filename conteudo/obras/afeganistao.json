@@ -1,0 +1,72 @@
+[
+  {
+    "id": "afg-2003-o-cacador-de-pipas",
+    "titulo": "O caçador de pipas",
+    "tituloOriginal": "The Kite Runner",
+    "autor": "Khaled Hosseini",
+    "data": "2003",
+    "paises": [
+      "AFG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Amir cresce em Cabul, deixa o Afeganistão com o pai na década de 1980 e volta anos depois para enfrentar a culpa de uma infância com o amigo Hassan. Publicado em 2003 pela Riverhead, mostra o país antes e depois da invasão soviética e do regime talibã.",
+    "fontes": [
+      "britannica-hosseini"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "afg-1912-az-har-dahan",
+    "titulo": "De cada boca uma palavra e de cada jardim um jasmim",
+    "tituloOriginal": "Az har dahan-i sukhanī va az pahr chaman-i samanī",
+    "autor": "Mahmud Tarzi",
+    "data": "1912",
+    "paises": [
+      "AFG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro em persa de Mahmud Tarzi impresso em Cabul em 1912, na Matba'ah-i Inayat, com 268 páginas. Sai no emirado afegão, antes da independência de 1919. Nushin Arbabzadah dedica um capítulo de Afghanistan in Ink ao lugar de Tarzi na literatura afegã do início do século XX.",
+    "fontes": [
+      "green-arbabzadah-afghanistan-in-ink",
+      "ol-tarzi-az-har-dahan"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "afg-1999-terra-e-cinzas",
+    "titulo": "Terra e cinzas",
+    "tituloOriginal": "Khākistar va khāk",
+    "autor": "Atiq Rahimi",
+    "data": "1999",
+    "paises": [
+      "AFG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrativa em dari de Atiq Rahimi, impressa em Paris em 1999. Um avô leva o neto, que ficou surdo num bombardeio, até a mina onde trabalha o filho, para contar que a aldeia foi destruída pelas tropas soviéticas. O autor deixou o Afeganistão em 1984.",
+    "fontes": [
+      "ol-khakistar-va-khak",
+      "ol-khakistar-teera-2002"
+    ],
+    "eventos": [
+      "afg-1979-invasao-sovietica"
+    ]
+  },
+  {
+    "id": "afg-2003-e-as-paredes-tinham-ouvidos",
+    "titulo": "E as paredes tinham ouvidos",
+    "tituloOriginal": "Va dīvārhā gūsh dāshtand",
+    "autor": "Spozhmai Zaryab",
+    "data": "2003",
+    "paises": [
+      "AFG"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos em persa de Spozhmai Zaryab, impressa em Teerã em 2003. A autora, nascida em Cabul, vive no exílio na França desde os anos da guerra civil. O livro sai dois anos depois da queda do primeiro regime talibã em Cabul.",
+    "fontes": [
+      "ol-zaryab-paredes"
+    ],
+    "eventos": [
+      "afg-2001-queda-taliba-cabul"
+    ]
+  }
+]

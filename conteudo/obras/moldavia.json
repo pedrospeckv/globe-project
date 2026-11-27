@@ -1,0 +1,114 @@
+[
+  {
+    "id": "mda-1705-istoria-ieroglifica",
+    "titulo": "História hieroglífica",
+    "tituloOriginal": "Istoria ieroglifică",
+    "autor": "Dimitrie Cantemir",
+    "data": "1705",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Alegoria escrita por Cantemir em Constantinopla, em que animais representam os boiardos da Valáquia. Satiriza as intrigas das famílias Brâncoveanu e Cantacuzino e ficou inédita até 1883. A crítica costuma apontá-la como primeiro romance em língua romena, escrito pelo príncipe moldavo.",
+    "fontes": [
+      "britannica-dmitry-kantemir"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1643-carte-romaneasca-de-invatatura",
+    "titulo": "Livro romeno de ensinamento",
+    "tituloOriginal": "Carte românească de învățătură",
+    "autor": "Varlaam",
+    "data": "1643",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Sermões sobre os evangelhos impressos em Iași em 1643, na tipografia do príncipe Vasile Lupu. O metropolita Varlaam escreve em romeno para a leitura nas igrejas do principado, num século em que o eslavo eclesiástico seguia nos livros de altar. O volume é conhecido como a Cazania de Varlaam.",
+    "fontes": [
+      "calinescu-istoria-literaturii-romane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1673-psaltirea-em-versos",
+    "titulo": "O saltério em versos",
+    "tituloOriginal": "Psaltirea în versuri",
+    "autor": "Dosoftei",
+    "data": "1673",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Psaltério em versos publicado em 1673 na Polônia, para onde o metropolita Dosoftei tinha ido durante a guerra entre poloneses e otomanos. O verbete da Britannica o aponta como a primeira poesia escrita em romeno. O bispo da Moldávia verte os salmos numa língua próxima da fala.",
+    "fontes": [
+      "britannica-literatura-romena"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1917-limba-noastra",
+    "titulo": "A nossa língua",
+    "tituloOriginal": "Limba noastră",
+    "autor": "Alexei Mateevici",
+    "data": "1917",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema escrito no verão de 1917 em Chișinău, no mesmo ano da morte do autor. Alexei Mateevici, nascido em Căinari, na Bessarábia sob o Império Russo, defende a língua romena do campo diante do russo da administração. Desde 1994 o texto é cantado como hino da Moldávia.",
+    "fontes": [
+      "cimpoi-literatura-basarabia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1957-frunze-de-dor",
+    "titulo": "Folhas de saudade",
+    "tituloOriginal": "Frunze de dor",
+    "autor": "Ion Druță",
+    "data": "1957",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de 1957. Ion Druță, nascido na Bessarábia, conta o afeto e a separação de dois jovens numa aldeia da Moldávia soviética. O livro sai em romeno no tempo em que a RSS Moldava escrevia essa língua em cirílico e a registrava como moldavo.",
+    "fontes": [
+      "cimpoi-literatura-basarabia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1966-zbor-frant",
+    "titulo": "Voo quebrado",
+    "tituloOriginal": "Zbor frânt",
+    "autor": "Vladimir Beșleagă",
+    "data": "1966",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1966 na RSS Moldava. Vladimir Beșleagă narra uma vida cortada ao meio, em romeno, ao lado da prosa de encomenda das editoras de Chișinău. As histórias da literatura moldava citam Zbor frânt entre a ficção da década de 1960.",
+    "fontes": [
+      "cimpoi-literatura-basarabia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-2008-aviao-cheirava-a-peixe",
+    "titulo": "O avião cheirava a peixe",
+    "tituloOriginal": "Avionul mirosea a pește",
+    "autor": "Nicolae Popa",
+    "data": "2008",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2008 de Nicolae Popa, saído na Moldávia independente. A narrativa acompanha o que a história recente fez com quem ficou no país depois da separação soviética. O título, O avião cheirava a peixe, nomeia esse livro escrito em romeno em Chișinău.",
+    "fontes": [
+      "alexe-prus-pos-modernos-moldavos"
+    ],
+    "eventos": []
+  }
+]

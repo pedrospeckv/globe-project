@@ -1,0 +1,202 @@
+[
+  {
+    "id": "nor-1030-stiklestad",
+    "data": "1030-07-29",
+    "titulo": "Batalha de Stiklestad e morte de Olavo II",
+    "ponto": [
+      11.48,
+      63.82
+    ],
+    "paises": [
+      "NOR"
+    ],
+    "textoMdx": "Olavo Haraldsson, rei que tentava impor o cristianismo a chefes do interior, perde a batalha de Stiklestad para uma coalizão de camponeses e tropas rebeldes, e morre em combate. Pouco depois, o culto ao morto como mártir se espalha pela Escandinávia e faz de Olavo o padroeiro do reino. Esse culto sustenta a Igreja de Nidaros como centro religioso da Noruega medieval.",
+    "fontes": [
+      "snorri-heimskringla"
+    ]
+  },
+  {
+    "id": "nor-1624-christiania",
+    "data": "1624",
+    "titulo": "Incêndio de Oslo e fundação de Christiania",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR"
+    ],
+    "textoMdx": "Um incêndio destrói quase toda a cidade medieval de Oslo, ao pé da fortaleza de Akershus. O rei Cristiano IV, da Dinamarca e da Noruega, manda reconstruir o núcleo num traçado novo e dá à cidade o nome de Christiania. A cidade nova, com ruas em quadrícula, torna-se o núcleo da capital norueguesa e mantém essa função no século XIX.",
+    "fontes": [
+      "gjerset-povo-noruegues"
+    ]
+  },
+  {
+    "id": "nor-1811-universidade",
+    "data": "1811",
+    "titulo": "Fundação da Universidade Real Frederico",
+    "ponto": [
+      10.73,
+      59.94
+    ],
+    "paises": [
+      "NOR"
+    ],
+    "textoMdx": "O rei Frederico VI, que governa a Noruega a partir de Copenhague, funda em Christiania a universidade que leva seu nome, a primeira do território. Até então, quem queria um diploma superior precisava estudar na Dinamarca. A nova instituição passa a formar juristas, médicos e clérigos dentro do país, e o ensino superior deixa de depender de Copenhague.",
+    "fontes": [
+      "gjerset-povo-noruegues"
+    ]
+  },
+  {
+    "id": "nor-1814-eidsvoll",
+    "data": "1814-05-17",
+    "titulo": "Constituição de Eidsvoll",
+    "ponto": [
+      11.2,
+      60.33
+    ],
+    "paises": [
+      "NOR",
+      "SWE",
+      "DNK"
+    ],
+    "textoMdx": "Pelo Tratado de Kiel, a Dinamarca cede a Noruega à Suécia, e os noruegueses rejeitam a troca. Em maio, cerca de cem representantes reunidos em Eidsvoll aprovam uma constituição e elegem Christian Frederik como rei. A Constituição de 17 de maio, ainda em vigor, funda a monarquia constitucional norueguesa, com um parlamento eleito e um rei que governa dentro dela.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1814-moss",
+    "data": "1814-08-14",
+    "titulo": "Convenção de Moss e a união com a Suécia",
+    "ponto": [
+      10.66,
+      59.43
+    ],
+    "paises": [
+      "NOR",
+      "SWE"
+    ],
+    "textoMdx": "Depois de uma guerra curta com a Suécia, os noruegueses assinam em Moss um armistício, a Convenção de Moss. O acordo mantém a constituição de Eidsvoll e o parlamento e prevê que Christian Frederik deixe o poder. Em 4 de novembro, o Storting emenda a constituição e elege Carlos XIII rei da Noruega, numa união pessoal com a Suécia, com governo separado, que dura até 1905.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1884-governo-parlamentar",
+    "data": "1884",
+    "titulo": "Primeiro governo parlamentar da Noruega",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR"
+    ],
+    "textoMdx": "Em 1884, o Storting obriga o rei a afastar um gabinete que não tinha maioria no parlamento. Johan Sverdrup, líder do partido Venstre, forma o primeiro governo parlamentar do país. A partir daí o gabinete responde ao Storting e não ao rei, e a prática prepara o terreno da separação da Suécia.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1905-dissolucao-uniao",
+    "data": "1905-06-07",
+    "titulo": "Storting declara o fim da união com a Suécia",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR",
+      "SWE"
+    ],
+    "textoMdx": "O Storting declara que o rei Oscar II deixou de exercer a função de rei da Noruega, e a união com a Suécia termina. A ruptura vem depois de anos de disputa sobre um serviço consular próprio, que o rei sueco recusava. A Suécia aceita a separação em outubro, pela Convenção de Karlstad, sem guerra.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1905-haakon",
+    "data": "1905-11-18",
+    "titulo": "Storting elege Haakon VII",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR",
+      "DNK"
+    ],
+    "textoMdx": "O Storting elege rei o príncipe Carlos da Dinamarca, que assume o nome de Haakon VII, depois de um referendo de 12 e 13 de novembro em que a monarquia vence a república. A escolha dá ao país uma dinastia nova, sem ligação com a Suécia. Haakon é coroado em Trondheim em 1906 e reina até 1957.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1940-invasao-alema",
+    "data": "1940-04-09",
+    "titulo": "Invasão alemã da Noruega",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR",
+      "DEU"
+    ],
+    "textoMdx": "Tropas alemãs desembarcam em Oslo, Bergen, Trondheim, Stavanger e Narvik no dia 9 de abril de 1940, e a Noruega, neutra, resiste por cerca de dois meses. O rei Haakon VII e o governo deixam o país e seguem para o exílio em Londres, de onde mantêm a resistência. A campanha termina em junho, e a ocupação alemã dura até a rendição de maio de 1945.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1945-libertacao",
+    "data": "1945-05-08",
+    "titulo": "Rendição alemã e fim da ocupação",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR",
+      "DEU"
+    ],
+    "textoMdx": "No dia 8 de maio de 1945, a guarnição alemã na Noruega capitula, e os cinco anos de ocupação chegam ao fim. Durante a guerra, o governo de Vidkun Quisling colabora com as autoridades de ocupação, e cerca de 770 judeus noruegueses são deportados, quase todos mortos nos campos. O rei volta a Oslo em junho.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1969-ekofisk",
+    "data": "1969",
+    "titulo": "Descoberta do campo de Ekofisk no Mar do Norte",
+    "ponto": [
+      3.21,
+      56.55
+    ],
+    "paises": [
+      "NOR",
+      "GBR"
+    ],
+    "textoMdx": "Uma sonda da Phillips Petroleum encontra petróleo no campo de Ekofisk, no Mar do Norte. Derry trata a descoberta como o evento que redefine a economia norueguesa. A renda do petróleo passa a sustentar o país a partir da década de 1970, e a Noruega se torna uma das maiores exportadoras de petróleo da Europa.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "id": "nor-1972-cee",
+    "data": "1972-09-25",
+    "titulo": "Referendo rejeita a adesão à Comunidade Europeia",
+    "ponto": [
+      10.75,
+      59.91
+    ],
+    "paises": [
+      "NOR"
+    ],
+    "textoMdx": "Em referendo, uma maioria de noruegueses vota contra a adesão à Comunidade Econômica Europeia, depois de o governo ter negociado a entrada. A recusa mantém o país fora do bloco, e a política de pesca e de petróleo segue sob controle nacional. O resultado é um dos pontos mais disputados da política externa norueguesa do século XX.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  }
+]

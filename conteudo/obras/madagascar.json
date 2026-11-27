@@ -1,0 +1,103 @@
+[
+  {
+    "id": "mdg-1934-presque-songes",
+    "titulo": "Quase-sonhos",
+    "tituloOriginal": "Presque-songes",
+    "autor": "Jean-Joseph Rabearivelo",
+    "data": "1934",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas bilíngues, em malgaxe e em francês, publicada em 1934, quase quarenta anos depois da anexação francesa da ilha. O poeta escreve na língua do colonizador sem abandonar a sua, e a crítica costuma ler isso como a posição de uma elite formada nas escolas coloniais.",
+    "fontes": [
+      "britannica-rabearivelo",
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mdg-1948-antsa",
+    "titulo": "Antsa",
+    "autor": "Jacques Rabemananjara",
+    "data": "1948",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema escrito clandestinamente na prisão de Antanimora durante a insurreição malgaxe de março de 1947, quando o autor, líder nacionalista, estava preso. Publicado em 1948, trata da revolta e da repressão francesa que a seguiu. Rabemananjara ficou detido até ser perdoado, em 1956.",
+    "fontes": [
+      "randrianja-ellis-madagascar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mdg-1947-sombra-e-vento",
+    "titulo": "A sombra e o vento",
+    "tituloOriginal": "L'ombre et le vent",
+    "autor": "Flavien Ranaivo",
+    "data": "1947",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Flavien Ranaivo publicados em Tananarive em 1947, pela Imprimerie officielle, com prefácio de O. Mannoni e ilustrações de Andriamampianina. Sai no ano da insurreição malgaxe, no Madagascar ainda sob administração francesa.",
+    "fontes": [
+      "hawkins-arquipelago-hibrido"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mdg-1984-dadabe",
+    "titulo": "Dadabé e outros contos",
+    "tituloOriginal": "Dadabé et autres nouvelles",
+    "autor": "Michèle Rakotoson",
+    "data": "1984",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Michèle Rakotoson, nascida em Antananarivo em 1948, publicados em Paris em 1984 pela Karthala, no volume Dadabé et autres nouvelles, de 100 páginas. Saem no governo de Didier Ratsiraka, que desde 1975 presidia a república de orientação socialista.",
+    "fontes": [
+      "hawkins-arquipelago-hibrido"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mdg-1988-banho-das-reliquias",
+    "titulo": "O banho das relíquias",
+    "tituloOriginal": "Le Bain des reliques",
+    "autor": "Michèle Rakotoson",
+    "data": "1988",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Michèle Rakotoson publicado em 1988 pela Karthala. Ranja, funcionário de uma televisão em Antananarivo, é chamado a filmar o banho das relíquias reais no noroeste, sete anos depois do início do governo socialista. No trajeto há epidemia, zebus vendidos para comprar comida e uma cerimônia que acaba na morte dele.",
+    "fontes": [
+      "modern-novel-rakotoson-bain",
+      "hawkins-arquipelago-hibrido"
+    ],
+    "eventos": [
+      "mdg-1975-ratsiraka"
+    ]
+  },
+  {
+    "id": "mdg-2012-alem-dos-arrozais",
+    "titulo": "Para além dos arrozais",
+    "tituloOriginal": "Au-delà des rizières",
+    "autor": "Naivo",
+    "data": "2012",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Naivo publicado em francês em março de 2012 pela Éditions Sépia, em Paris. Narra Tsito, escravo comprado depois que a aldeia dele foi destruída, e Fara, filha do senhor, quando chegam missionários britânicos e o início do século XIX malgaxe conhece mortes em massa. A edição inglesa é de 2017.",
+    "fontes": [
+      "restless-naivo-arrozais"
+    ],
+    "eventos": [
+      "mdg-1835-edito-anticristao"
+    ]
+  }
+]

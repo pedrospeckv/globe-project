@@ -1,0 +1,218 @@
+[
+  {
+    "id": "aut-1278-durnkrut",
+    "data": "1278-08-26",
+    "titulo": "Batalha de Dürnkrut e Jedenspeigen",
+    "ponto": [
+      16.85,
+      48.47
+    ],
+    "paises": [
+      "AUT",
+      "CZE"
+    ],
+    "textoMdx": "Em 26 de agosto de 1278, no campo do Marchfeld, o exército de Rodolfo I de Habsburgo, com cavalaria húngara e cumanos, derrota o rei Otacar II da Boêmia, que morre no combate. Rodolfo já havia sido eleito rei dos romanos em 1273 e, com a vitória, ganha margem para entregar os ducados austríacos à própria casa. Em 1282 a Áustria passa aos seus filhos, e a dinastia que sai dali governa o território até 1918.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1529-cerco-de-viena",
+    "data": "1529-09-27",
+    "titulo": "Primeiro cerco otomano a Viena",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT",
+      "TUR"
+    ],
+    "textoMdx": "Em 27 de setembro de 1529 o exército de Solimão, o Magnífico, monta cerco a Viena. A cidade resiste com uma guarnição pequena e com obras de terra levantadas às pressas; as minas otomanas são detectadas e a chuva atrasa a artilharia. O cerco é levantado em 14 de outubro, com a chegada do inverno. A Áustria passa a ser o ponto em que o avanço otomano na Europa central para, e a defesa da fronteira organiza a política da casa por dois séculos.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1683-segundo-cerco-de-viena",
+    "data": "1683-09-12",
+    "titulo": "Batalha de Viena e fim do segundo cerco",
+    "ponto": [
+      16.3,
+      48.25
+    ],
+    "paises": [
+      "AUT",
+      "POL"
+    ],
+    "textoMdx": "Em 12 de setembro de 1683 as forças do rei polaco João III Sobieski e do duque Carlos de Lorena atacam o acampamento otomano diante de Viena, que estava cercada desde julho. O exército do grão-vizir Kara Mustafá se dispersa, e a cidade é libertada. Segue-se a reconquista da Hungria e da Transilvânia nas décadas seguintes, com a fronteira Habsburgo empurrada para o sudeste dos Bálcãs.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1804-imperio-da-austria",
+    "data": "1804-08-11",
+    "titulo": "Proclamação do Império da Áustria",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 11 de agosto de 1804 Francisco II proclama-se imperador da Áustria, com o título de Francisco I, criando um título novo para os domínios hereditários dos Habsburgo. A medida responde à proclamação de Napoleão como imperador dos franceses, em maio e antecipa o fim do Sacro Império, dissolvido em 1806 sob pressão francesa. O novo império herda a administração e as dívidas do antigo, e a Áustria passa a se definir por um título que sobrevive à perda da coroa germânica.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1815-congresso-de-viena",
+    "data": "1815-06-09",
+    "titulo": "Ata Final do Congresso de Viena",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 9 de junho de 1815, em Viena, os representantes das potências que derrotaram Napoleão assinam a Ata Final do congresso aberto em setembro do ano anterior. Sob a direção de Metternich, o acordo redesenha as fronteiras da Europa, cria a Confederação Germânica sob presidência austríaca e restaura dinastias depostas. A Áustria troca territórios no sudoeste alemão e na Bélgica por domínios na Itália e no Adriático, e passa a administrar a ordem conservadora do continente.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1848-revolucao-de-viena",
+    "data": "1848-03-13",
+    "titulo": "Revolução de março em Viena",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 13 de março de 1848 uma manifestação de estudantes e trabalhadores diante da Dieta em Viena é reprimida a tiros, e o confronto se espalha pela cidade. Metternich, no poder desde 1809, renuncia e deixa o país. Em maio o imperador abandona a capital e vai para Innsbruck; em outubro Viena é bombardeada e retomada pelo exército. Fernando I abdica em dezembro, e Francisco José assume o trono que ocupa até 1916.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1867-constituicao-de-dezembro",
+    "data": "1867-12-21",
+    "titulo": "Constituição de Dezembro",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 21 de dezembro de 1867 Francisco José sanciona o conjunto de leis que passa a ser chamado Constituição de Dezembro: garantias de direitos dos cidadãos, Tribunal Imperial, lei eleitoral e delegações comuns com a Hungria. A parte austríaca da monarquia dual ganha regras de governo próprias logo depois do Compromisso com Budapeste. O sufrágio continua restrito por censo, e a ampliação ampla só vem em 1907, com o voto masculino geral.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1918-republica",
+    "data": "1918-11-12",
+    "titulo": "Proclamação da República da Áustria Alemã",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 12 de novembro de 1918, um dia depois de Carlos I renunciar a participar do governo, a Assembleia Provisória proclama a República da Áustria Alemã diante do parlamento em Viena. O texto afirma que o país faz parte da república alemã, formulação que os tratados de paz de 1919 proíbem. A república nasce com cerca de sete milhões de habitantes, sem acesso ao mar e com a administração de uma capital feita para cinquenta milhões de pessoas.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1934-guerra-civil",
+    "data": "1934-02-12",
+    "titulo": "Guerra Civil austríaca",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 12 de fevereiro de 1934 a polícia procura armas em alojamentos da Schutzbund social-democrata em Linz, e o confronto se espalha para Viena e para os centros industriais. Durante quatro dias o exército e a gendarmaria, com peças de artilharia, bombardeiam conjuntos residenciais como o Karl-Marx-Hof. O governo de Dollfuss proíbe o partido social-democrata, dissolve os sindicatos e governa por decreto até o Anschluss, quatro anos depois.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1938-anschluss",
+    "data": "1938-03-12",
+    "titulo": "Anschluss",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT",
+      "DEU"
+    ],
+    "textoMdx": "Em 12 de março de 1938 tropas alemãs cruzam a fronteira e entram em Viena sem encontrar resistência. No dia seguinte é promulgada a lei que anexa a Áustria ao Reich, e em abril um plebiscito sob controle nazista aprova a medida com margem superior a noventa e nove por cento. Multidões recebem Hitler na cidade onde passou a juventude, e a perseguição aos judeus austríacos começa nas semanas seguintes, com saques e prisões.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1945-governo-provisorio",
+    "data": "1945-04-27",
+    "titulo": "Declaração de independência e governo de Renner",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 27 de abril de 1945, com Viena já tomada pelo Exército Vermelho, o social-democrata Karl Renner forma um governo provisório que declara restaurada a República da Áustria e anula o Anschluss. O governo é reconhecido pelas quatro potências no segundo semestre do ano e organiza a eleição de novembro, a primeira desde 1930. A Áustria passa a apresentar-se como primeira vítima do nazismo, formulação da Declaração de Moscou de 1943.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "id": "aut-1955-tratado-de-estado",
+    "data": "1955-05-15",
+    "titulo": "Assinatura do Tratado de Estado Austríaco",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT",
+      "USA",
+      "GBR",
+      "FRA",
+      "RUS"
+    ],
+    "textoMdx": "Em 15 de maio de 1955, no Belvedere, os ministros de Áustria, União Soviética, Estados Unidos, Reino Unido e França assinam o Tratado de Estado, que encerra dez anos de ocupação em quatro zonas. Em troca da retirada, o parlamento aprova em outubro a neutralidade permanente como lei constitucional, com a Áustria fora de alianças militares. A soberania plena é restaurada em julho, e as últimas tropas deixam o país em outubro.",
+    "fontes": [
+      "tratado-estado-austria-1955"
+    ]
+  },
+  {
+    "id": "aut-1995-entrada-na-ue",
+    "data": "1995-01-01",
+    "titulo": "Entrada da Áustria na União Europeia",
+    "ponto": [
+      16.37,
+      48.21
+    ],
+    "paises": [
+      "AUT"
+    ],
+    "textoMdx": "Em 1º de janeiro de 1995 a Áustria entra na União Europeia, junto com Finlândia e Suécia, depois de um referendo em junho de 1994 em que dois terços dos votantes aprovaram a adesão. A entrada ocorre sem alteração formal da neutralidade: o país não adere à OTAN e mantém a lei constitucional de 1955. Viena se consolida como sede de organismos internacionais, e as fronteiras com a Alemanha e a Itália deixam de ter barreira alfandegária.",
+    "fontes": [
+      "beller-historia-austria"
+    ]
+  }
+]

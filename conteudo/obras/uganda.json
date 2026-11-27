@@ -1,0 +1,49 @@
+[
+  {
+    "id": "uga-1901-kings-of-buganda",
+    "titulo": "Os reis de Buganda",
+    "tituloOriginal": "Ekitabo kya Basekabaka be Buganda",
+    "autor": "Apolo Kagwa",
+    "data": "1901",
+    "paises": [
+      "UGA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "História das linhagens reais de Buganda, escrita em luganda pelo katikiro (primeiro-ministro) Apolo Kagwa durante o protetorado britânico. Reúne os reis desde o mito de origem até o fim do século XIX, num momento em que a elite local fixava a própria história por escrito.",
+    "fontes": [
+      "kiwanuka-kings-of-buganda"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "uga-1970-song-of-ocol",
+    "titulo": "Canção de Ocol",
+    "tituloOriginal": "Song of Ocol",
+    "autor": "Okot p'Bitek",
+    "data": "1970",
+    "paises": [
+      "UGA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema em inglês em que o político Ocol, de cultura acholi, fala em primeira pessoa e defende a modernização imposta pela elite de Milton Obote. Publicado em Nairobi em 1970, continua o Song of Lawino (1966) e saiu antes do golpe de Idi Amin.",
+    "fontes": [
+      "britannica-okot-pbitek"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "uga-2014-kintu",
+    "titulo": "Kintu",
+    "autor": "Jennifer Nansubuga Makumbi",
+    "data": "2014",
+    "paises": [
+      "UGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico que parte do mito de origem do povo ganda e chega à Uganda de hoje. Publicado pela Kwani Trust, de Nairobi, em 2014, depois de vencer o Kwani Manuscript Project em 2013, retrata o reino de Buganda antes e depois da colonização.",
+    "fontes": [
+      "eastafrican-kintu"
+    ],
+    "eventos": []
+  }
+]

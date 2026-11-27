@@ -1,0 +1,204 @@
+[
+  {
+    "id": "ury-1726-fundacao-montevideu",
+    "data": "1726",
+    "titulo": "Fundação de Montevidéu",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY",
+      "ESP"
+    ],
+    "textoMdx": "Entre 1724 e 1726, o governador de Buenos Aires, Bruno Mauricio de Zabala, expulsa os portugueses que tinham erguido um forte na baía em 1723, levanta praça militar no local e instala famílias das Canárias. A povoação recebe repartição de terras e privilégios fiscais, e o porto se torna escala do comércio com o interior. Montevidéu passa a rivalizar com Buenos Aires no controle da navegação do Prata e a concentrar a administração espanhola da Banda Oriental.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1811-las-piedras",
+    "data": "1811-05-18",
+    "titulo": "Batalha de Las Piedras",
+    "ponto": [
+      -56.22,
+      -34.73
+    ],
+    "paises": [
+      "URY",
+      "ESP"
+    ],
+    "textoMdx": "Em 18 de maio de 1811, José Gervasio Artigas derrota o destacamento espanhol do capitão José Posadas em Las Piedras, a poucos quilômetros de Montevidéu, e recebe a rendição dos soldados. A vitória permite aos patriotas cercar a cidade por terra, a partir de junho. Artigas lidera depois o êxodo do povo oriental, em que milhares de famílias deixam a campanha no fim de 1811 rumo a Entre Ríos, e só volta à Banda Oriental em 1813 para retomar a luta.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1817-toma-montevideu",
+    "data": "1817-01-20",
+    "titulo": "Os portugueses entram em Montevidéu",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY",
+      "BRA",
+      "PRT"
+    ],
+    "textoMdx": "Em 20 de janeiro de 1817, o general Carlos Frederico Lecor entra em Montevidéu com as tropas da Divisão de Voluntários Reais, vindas do Brasil, e o cabildo reconhece a autoridade portuguesa. A cidade cai cinco meses depois do início da invasão, e Artigas segue a guerra no interior até 1820. A ocupação leva à anexação da Banda Oriental ao Reino Unido de Portugal, Brasil e Algarves com o nome de Província Cisplatina, formalizada em 1821.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1825-declaratoria-independencia",
+    "data": "1825-08-25",
+    "titulo": "Declaratoria de la Independencia em Florida",
+    "ponto": [
+      -56.21,
+      -34.1
+    ],
+    "paises": [
+      "URY",
+      "BRA"
+    ],
+    "textoMdx": "Em 25 de agosto de 1825, a sala de representantes da Província Oriental, reunida na vila de San Fernando de la Florida, promulga três leis: a independência de todo poder estrangeiro, a união às Províncias Unidas do Rio da Prata e o pavilhão próprio. A decisão vem quatro meses depois do desembarque de Lavalleja e dos Trinta e Três na praia da Agraciada. O Brasil declara guerra, e o conflito termina em 1828 com a Convenção Preliminar de Paz, que cria o Estado independente.",
+    "fontes": [
+      "nahum-uruguai",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ury-1830-jura-constituicao",
+    "data": "1830-07-18",
+    "titulo": "Jura da primeira constituição",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 18 de julho de 1830, no cabildo de Montevidéu, as autoridades juram a primeira constituição do Estado Oriental, redigida pela assembleia constituinte reunida desde 1828. O texto cria um regime presidencial com quatro anos de mandato, um senado e a religião católica como oficial, e mantém a escravidão, que só será abolida em 1842. A jura formaliza o país nascido da Convenção de 1828, e Fructuoso Rivera assume em outubro como primeiro presidente constitucional.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1843-sitio-grande",
+    "data": "1843-02-16",
+    "titulo": "Começa o Cerco de Montevidéu",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY",
+      "ARG"
+    ],
+    "textoMdx": "Em 16 de fevereiro de 1843, o general Manuel Oribe, aliado do governador argentino Juan Manuel de Rosas, instala seu acampamento em Cerrito e põe Montevidéu sob cerco, que dura até 1851. A cidade resiste com o apoio de comerciantes estrangeiros, de uma legião italiana comandada por Giuseppe Garibaldi e de navios franceses e britânicos. A Guerra Grande divide o país entre o Cerrito e la Defensa, arruína a pecuária e termina em 1851, quando o Brasil intervém e Oribe capitula.",
+    "fontes": [
+      "nahum-uruguai",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ury-1904-masoller",
+    "data": "1904-09-01",
+    "titulo": "Batalha de Masoller",
+    "ponto": [
+      -56.08,
+      -31.06
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 1º de setembro de 1904, o exército do governo de José Batlle y Ordóñez enfrenta as forças do caudilho blanco Aparicio Saravia em Masoller, na fronteira com o Brasil. Saravia é ferido e morre dias depois, e seu movimento se rende com a paz de Aceguá, em setembro. O desfecho encerra a última das guerras civis e consolida a autoridade do Estado sobre os caudilhos do interior, abrindo o período das reformas de Batlle, com monopólios estatais e legislação trabalhista.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1915-oito-horas",
+    "data": "1915-11-17",
+    "titulo": "Lei das oito horas",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 17 de novembro de 1915, o parlamento aprova a Lei 5.350, que fixa em oito horas a jornada de trabalho em todo o país. A lei vem depois de greves no transporte e nos portos e de anos de propaganda anarquista e socialista, e é uma das primeiras do tipo na América Latina. Ela se soma ao programa de Batlle, que já criara empresas públicas e o divórcio por vontade da mulher, em 1913, e que leva à separação entre Igreja e Estado na constituição de 1917.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1917-constituicao",
+    "data": "1917-11-25",
+    "titulo": "Plebiscito da constituição colegiada",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 25 de novembro de 1917, um plebiscito aprova a nova constituição, que substitui o texto de 1830 e cria o Conselho Nacional de Administração, órgão colegiado de nove membros que divide com o presidente a chefia do governo. A reforma é o centro do projeto de Batlle, que quer impedir a concentração de poder na presidência, e separa Igreja e Estado. O sistema colegiado funciona com interrupções até 1967, e o texto é a base do Estado batllista que organiza a economia até os anos 1950.",
+    "fontes": [
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-1973-golpe",
+    "data": "1973-06-27",
+    "titulo": "Golpe de Estado de 1973",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 27 de junho de 1973, o presidente Juan María Bordaberry dissolve o parlamento com apoio das Forças Armadas e instaura um regime cívico-militar que dura doze anos. O golpe vem depois de anos de crise econômica, de greves gerais e da ação da guerrilha dos Tupamaros, combatida com tortura e prisões em massa. O governo suspende garantias e proíbe partidos e sindicatos. Em 1980, um plebiscito rejeita a constituição dos militares, com 57% de votos contrários.",
+    "fontes": [
+      "nahum-uruguai",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ury-1985-democratizacao",
+    "data": "1985-03-01",
+    "titulo": "Retorno à democracia",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 1º de março de 1985, Julio María Sanguinetti assume a presidência e o parlamento eleito em novembro de 1984 toma posse, encerrando doze anos de ditadura. O pacto do Clube Naval, negociado com os militares, abriu caminho à eleição, e a Lei de Caducidade de 1986 impediu o julgamento dos crimes da ditadura. A volta do regime civil coincide com a libertação dos presos políticos e a legalização dos partidos. Em 1989 e em 2009, consultas populares não revogam a anistia.",
+    "fontes": [
+      "comision-para-la-paz",
+      "nahum-uruguai"
+    ]
+  },
+  {
+    "id": "ury-2003-comissao-paz",
+    "data": "2003-04-10",
+    "titulo": "Informe da Comissão para a Paz",
+    "ponto": [
+      -56.19,
+      -34.9
+    ],
+    "paises": [
+      "URY"
+    ],
+    "textoMdx": "Em 10 de abril de 2003, a Comissão para a Paz, criada pelo presidente Jorge Batlle em 2000, entrega o relatório final sobre os desaparecidos da ditadura. O texto confirma 26 casos de desaparecimento no Uruguai, além de casos na Argentina, e registra a entrega de crianças e a cooperação entre as forças de segurança dos dois países. O governo aceita as conclusões por decreto, em abril, no primeiro reconhecimento oficial do Estado uruguaio sobre o tema; familiares criticaram a falta de investigação.",
+    "fontes": [
+      "comision-para-la-paz"
+    ]
+  }
+]

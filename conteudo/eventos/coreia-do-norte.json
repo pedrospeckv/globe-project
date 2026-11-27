@@ -1,0 +1,228 @@
+[
+  {
+    "id": "prk-1948-fundacao-da-rpdc",
+    "data": "1948-09-09",
+    "titulo": "Proclamação da República Popular Democrática da Coreia",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK",
+      "RUS",
+      "KOR"
+    ],
+    "textoMdx": "Menos de um mês depois da proclamação da República da Coreia em Seul, é proclamada em Pyongyang a República Popular Democrática da Coreia, com Kim Il-sung como primeiro-ministro. O regime, formado sob a ocupação soviética iniciada em 1945, já havia feito a reforma agrária de 1946 e nacionalizado a indústria. As tropas soviéticas deixam o norte no fim do mesmo ano.",
+    "fontes": [
+      "bruce-cumings-coreia"
+    ]
+  },
+  {
+    "id": "prk-1950-invasao-do-sul",
+    "data": "1950-06-25",
+    "titulo": "O norte ataca através do paralelo 38",
+    "ponto": [
+      126.55,
+      37.97
+    ],
+    "paises": [
+      "PRK",
+      "KOR",
+      "USA",
+      "CHN"
+    ],
+    "textoMdx": "Na madrugada de domingo, o Exército Popular da Coreia ataca ao longo do paralelo 38, de Ongjin e Kaesong à costa leste, e toma Seul três dias depois. O Conselho de Segurança da ONU, sem o delegado soviético, autoriza uma força internacional liderada pelos Estados Unidos. Os bombardeios americanos arrasam as cidades do norte, e a China entra na guerra em outubro, quando as tropas da ONU chegam ao rio Yalu.",
+    "fontes": [
+      "bruce-cumings-coreia"
+    ]
+  },
+  {
+    "id": "prk-1953-armisticio",
+    "data": "1953-07-27",
+    "titulo": "Assinatura do armistício em Panmunjom",
+    "ponto": [
+      126.68,
+      37.96
+    ],
+    "paises": [
+      "PRK",
+      "KOR",
+      "CHN",
+      "USA"
+    ],
+    "textoMdx": "Em Panmunjom, depois de dois anos de negociação, representantes do comando da ONU, do Exército Popular da Coreia e dos Voluntários do Povo Chinês assinam o armistício. A Coreia do Sul não assina. O acordo cria uma zona desmilitarizada de quatro quilômetros de largura ao longo da linha de frente e uma comissão militar de armistício. Nenhum tratado de paz o substitui até hoje.",
+    "fontes": [
+      "acordo-armisticio-coreano-1953",
+      "bruce-cumings-coreia"
+    ]
+  },
+  {
+    "id": "prk-1955-discurso-do-juche",
+    "data": "1955-12-28",
+    "titulo": "Kim Il-sung lança o juche",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "Num discurso a quadros do partido, Kim Il-sung critica os que imitam modelos soviéticos e chineses e defende o juche, a primazia das condições coreanas. A ideia, ampliada nos anos 1960 para independência na política, na economia e na defesa, se torna a ideologia oficial e entra na constituição de 1972. Serve a Kim para afastar rivais ligados a Moscou e a Pequim.",
+    "fontes": [
+      "bruce-cumings-coreia",
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-1956-incidente-de-agosto",
+    "data": "1956-08",
+    "titulo": "O Incidente da Facção de Agosto",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK",
+      "CHN",
+      "RUS"
+    ],
+    "textoMdx": "Numa reunião plenária do Comitê Central, dirigentes das facções ligadas à China e à União Soviética criticam o culto à personalidade de Kim Il-sung, na esteira do discurso de Kruschev contra Stalin. Kim derrota a tentativa e expulsa os críticos. Apesar de uma intervenção conjunta de Moscou e Pequim em setembro, faz nos anos seguintes um expurgo que elimina as facções rivais do partido.",
+    "fontes": [
+      "bruce-cumings-coreia"
+    ]
+  },
+  {
+    "id": "prk-1968-captura-do-pueblo",
+    "data": "1968-01-23",
+    "titulo": "Captura do USS Pueblo",
+    "ponto": [
+      127.5,
+      39.2
+    ],
+    "paises": [
+      "PRK",
+      "USA"
+    ],
+    "textoMdx": "Navios norte-coreanos capturam o navio-espião americano USS Pueblo ao largo de Wonsan, dois dias depois de um comando norte-coreano tentar matar o presidente sul-coreano Park Chung-hee em Seul. Os 82 tripulantes sobreviventes passam onze meses presos e são libertados em dezembro, depois que Washington assina um pedido de desculpas que repudia no mesmo ato. O navio fica em Pyongyang como museu.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-1972-constituicao-socialista",
+    "data": "1972-12-27",
+    "titulo": "Constituição Socialista e a presidência de Kim Il-sung",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "A Assembleia Popular Suprema adota a Constituição Socialista, que cria o cargo de presidente da república para Kim Il-sung e declara o juche guia do Estado. No mesmo ano, emissários das duas Coreias assinam o comunicado de 4 de julho, com princípios de reunificação que nenhum dos lados aplica. Em 1980, o congresso do partido apresenta Kim Jong-il como sucessor.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias",
+      "bruce-cumings-coreia"
+    ]
+  },
+  {
+    "id": "prk-1994-morte-de-kim-il-sung",
+    "data": "1994-07-08",
+    "titulo": "Morte de Kim Il-sung",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK",
+      "USA",
+      "KOR"
+    ],
+    "textoMdx": "Kim Il-sung morre de ataque cardíaco aos 82 anos, semanas depois de receber Jimmy Carter e de aceitar uma cúpula com o presidente sul-coreano. Kim Jong-il assume sem cargo novo durante três anos de luto oficial, e o pai é declarado presidente eterno na revisão constitucional de 1998. Em outubro, Pyongyang e Washington assinam o Acordo-Quadro que congela o programa de plutônio.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-1995-enchentes-e-fome",
+    "data": "1995",
+    "titulo": "Enchentes e o começo da Grande Fome",
+    "ponto": [
+      127.54,
+      39.92
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "Chuvas torrenciais no verão inundam lavouras num país que já racionava comida desde o fim da ajuda soviética, e o governo pede pela primeira vez ajuda alimentar internacional. A fome dos anos seguintes, chamada oficialmente de Marcha Árdua, mata, segundo as estimativas, de centenas de milhares a mais de um milhão de pessoas, atinge mais o nordeste do país e desfaz o sistema público de distribuição de alimentos.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias",
+      "relatorio-onu-direitos-humanos-rpdc-2014"
+    ]
+  },
+  {
+    "id": "prk-2000-cupula-intercoreana",
+    "data": "2000-06-13",
+    "titulo": "Primeira cúpula intercoreana em Pyongyang",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK",
+      "KOR"
+    ],
+    "textoMdx": "O presidente sul-coreano Kim Dae-jung desembarca em Pyongyang e é recebido no aeroporto por Kim Jong-il, no primeiro encontro entre os chefes das duas Coreias. A declaração de 15 de junho prevê reuniões de famílias separadas e cooperação econômica, de onde sai o complexo industrial de Kaesong. Depois se revela que a cúpula foi precedida de pagamentos secretos de Seul a Pyongyang.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-2006-primeiro-teste-nuclear",
+    "data": "2006-10-09",
+    "titulo": "Primeiro teste nuclear",
+    "ponto": [
+      129.08,
+      41.28
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "A Coreia do Norte detona o seu primeiro artefato nuclear em túneis sob o monte Mantap, em Punggye-ri, no nordeste do país, três anos depois de deixar o Tratado de Não Proliferação. O Conselho de Segurança da ONU responde com a resolução 1718, a primeira de uma série de sanções. Seguem-se novos testes no mesmo local em 2009 e 2013, dois em 2016 e um em 2017.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-2011-morte-de-kim-jong-il",
+    "data": "2011-12-17",
+    "titulo": "Morte de Kim Jong-il e a sucessão de Kim Jong-un",
+    "ponto": [
+      125.75,
+      39.03
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "Kim Jong-il morre, segundo a imprensa oficial, num trem durante uma viagem de inspeção. O filho mais novo, Kim Jong-un, então com menos de trinta anos, é apresentado como grande sucessor e, em poucos meses, recebe o comando supremo do Exército e a chefia do partido. Em 2013, ele anuncia a linha de desenvolvimento simultâneo da economia e das armas nucleares.",
+    "fontes": [
+      "don-oberdorfer-duas-coreias"
+    ]
+  },
+  {
+    "id": "prk-2017-sexto-teste-nuclear",
+    "data": "2017-09-03",
+    "titulo": "Sexto teste nuclear",
+    "ponto": [
+      129.08,
+      41.28
+    ],
+    "paises": [
+      "PRK"
+    ],
+    "textoMdx": "No sexto e maior teste nuclear do país, a Coreia do Norte detona em Punggye-ri um artefato que apresenta como bomba de hidrogênio, semanas depois de lançar os seus primeiros mísseis intercontinentais. Em 11 de setembro, o Conselho de Segurança aprova por unanimidade a resolução 2375, que proíbe as exportações norte-coreanas de têxteis e limita a entrada de derivados de petróleo no país.",
+    "fontes": [
+      "onu-resolucao-2375-2017"
+    ]
+  }
+]

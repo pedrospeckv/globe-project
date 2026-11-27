@@ -1,0 +1,206 @@
+[
+  {
+    "id": "cub-1511-fundacao-de-baracoa",
+    "data": "1511",
+    "titulo": "Diego Velázquez funda Baracoa",
+    "ponto": [
+      -74.5,
+      20.35
+    ],
+    "paises": [
+      "CUB",
+      "ESP"
+    ],
+    "textoMdx": "Diego Velázquez desembarca no extremo leste da ilha com cerca de trezentos homens e funda Baracoa, a primeira vila espanhola de Cuba. O cacique taíno Hatuey, vindo de Hispaniola, organiza a resistência e é queimado vivo em 1512. Em poucos anos surgem as sete primeiras vilas, entre elas Havana, e a população indígena, submetida à encomienda e às epidemias, cai a uma fração.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1868-grito-de-yara",
+    "data": "1868-10-10",
+    "titulo": "Céspedes abre a Guerra dos Dez Anos",
+    "ponto": [
+      -77.2,
+      20.3
+    ],
+    "paises": [
+      "CUB",
+      "ESP"
+    ],
+    "textoMdx": "No engenho La Demajagua, perto de Manzanillo, o proprietário Carlos Manuel de Céspedes liberta os seus escravizados e chama à guerra contra a Espanha. A Guerra dos Dez Anos, travada sobretudo no leste da ilha, termina com o Pacto de Zanjón, em 1878, sem independência nem abolição imediata. A escravidão em Cuba é abolida por etapas até 1886.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1895-morte-de-marti",
+    "data": "1895-05-19",
+    "titulo": "José Martí morre em Dos Ríos",
+    "ponto": [
+      -76.33,
+      20.33
+    ],
+    "paises": [
+      "CUB",
+      "ESP"
+    ],
+    "textoMdx": "Cinco semanas depois de desembarcar no leste para dirigir a guerra de independência que organizou no exílio, José Martí morre em combate em Dos Ríos. A guerra continua sob Máximo Gómez e Antonio Maceo, que levam a invasão até o extremo ocidental da ilha. A Espanha responde com a reconcentração dos camponeses nas cidades, que mata dezenas de milhares de pessoas de fome e doença.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1898-explosao-do-maine",
+    "data": "1898-02-15",
+    "titulo": "Explosão do Maine em Havana",
+    "ponto": [
+      -82.35,
+      23.14
+    ],
+    "paises": [
+      "CUB",
+      "USA",
+      "ESP"
+    ],
+    "textoMdx": "O encouraçado americano Maine explode no porto de Havana e mata 266 tripulantes. A causa nunca é estabelecida, mas a imprensa americana culpa a Espanha. Em abril, os Estados Unidos entram na guerra; em julho, a frota espanhola é destruída diante de Santiago, que se rende. Cuba passa à ocupação militar americana até 1902, e os rebeldes cubanos ficam fora da paz assinada em Paris.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1902-republica",
+    "data": "1902-05-20",
+    "titulo": "Instalação da República de Cuba",
+    "ponto": [
+      -82.35,
+      23.14
+    ],
+    "paises": [
+      "CUB",
+      "USA"
+    ],
+    "textoMdx": "Tomás Estrada Palma assume a presidência, e a bandeira cubana substitui a americana em Havana. A constituição de 1901 traz como apêndice a Emenda Platt, que dá aos Estados Unidos o direito de intervir na ilha e o arrendamento de bases navais, entre elas Guantánamo. Washington usa esse direito em 1906, quando ocupa Cuba de novo por três anos.",
+    "fontes": [
+      "emenda-platt",
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1912-massacre-dos-independientes",
+    "data": "1912-05-20",
+    "titulo": "Levante e massacre do Partido Independiente de Color",
+    "ponto": [
+      -75.65,
+      20.17
+    ],
+    "paises": [
+      "CUB"
+    ],
+    "textoMdx": "O Partido Independiente de Color, fundado por veteranos negros da independência e proibido por uma lei que vedava partidos de base racial, se levanta em armas no leste. O Exército e milícias reprimem a revolta em poucas semanas, com milhares de mortos, na maioria negros sem ligação com o levante, e o líder Evaristo Estenoz é morto. A repressão desfaz por décadas a organização política negra autônoma.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1933-revolta-dos-sargentos",
+    "data": "1933-09-04",
+    "titulo": "Revolta dos sargentos",
+    "ponto": [
+      -82.43,
+      23.08
+    ],
+    "paises": [
+      "CUB",
+      "USA"
+    ],
+    "textoMdx": "Semanas depois da queda do ditador Gerardo Machado, derrubado por uma greve geral, sargentos e cabos liderados por Fulgencio Batista tomam o quartel de Columbia, em Havana, e depõem o governo provisório. Com estudantes, instalam o governo de Ramón Grau San Martín, que Washington não reconhece; Batista o derruba em janeiro de 1934 e passa a dominar a política cubana. Em maio, os Estados Unidos renunciam à Emenda Platt.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1953-ataque-ao-moncada",
+    "data": "1953-07-26",
+    "titulo": "Ataque ao quartel Moncada",
+    "ponto": [
+      -75.82,
+      20.03
+    ],
+    "paises": [
+      "CUB"
+    ],
+    "textoMdx": "Cerca de 130 jovens liderados por Fidel Castro atacam o quartel Moncada, em Santiago de Cuba, contra a ditadura que Batista instalou no golpe de março de 1952. O ataque fracassa, e dezenas de presos são mortos depois dos combates. Castro, julgado, apresenta a defesa conhecida como A história me absolverá. Anistiado em 1955, parte para o México e dá ao grupo o nome de Movimento 26 de Julho.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1959-triunfo-da-revolucao",
+    "data": "1959-01-08",
+    "titulo": "Fidel Castro chega a Havana",
+    "ponto": [
+      -82.36,
+      23.13
+    ],
+    "paises": [
+      "CUB"
+    ],
+    "textoMdx": "Batista foge da ilha na madrugada de 1º de janeiro, depois da derrota do Exército em Santa Clara para a coluna de Che Guevara. Em 8 de janeiro, Fidel Castro chega a Havana ao fim de uma marcha pela ilha. Em meses, o novo governo faz a reforma agrária, que expropria latifúndios e usinas, inclusive americanas, e julga e fuzila centenas de agentes do regime anterior.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1961-playa-giron",
+    "data": "1961-04-17",
+    "titulo": "Invasão da baía dos Porcos",
+    "ponto": [
+      -81.13,
+      22.07
+    ],
+    "paises": [
+      "CUB",
+      "USA"
+    ],
+    "textoMdx": "Cerca de 1.400 exilados treinados e armados pela CIA desembarcam na baía dos Porcos e são derrotados em três dias pelas milícias e pelo Exército, que fazem mais de mil prisioneiros. Na véspera, Fidel Castro declarara pela primeira vez o caráter socialista da revolução. A invasão aproxima Cuba da União Soviética, cujos mísseis chegam à ilha no ano seguinte.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-1962-crise-dos-misseis",
+    "data": "1962-10-14",
+    "titulo": "Fotografias revelam mísseis soviéticos em Cuba",
+    "ponto": [
+      -83.05,
+      22.72
+    ],
+    "paises": [
+      "CUB",
+      "USA",
+      "RUS"
+    ],
+    "textoMdx": "Um avião espião U-2 fotografa perto de San Cristóbal, em Pinar del Río, bases de mísseis soviéticos de médio alcance em construção. Em treze dias de crise, Kennedy impõe uma quarentena naval à ilha. Kruschev retira os mísseis em troca da promessa americana de não invadir Cuba e da retirada, mantida em segredo, dos mísseis americanos na Turquia, sem consultar Fidel Castro.",
+    "fontes": [
+      "kennedy-tapes",
+      "perez-cuba"
+    ]
+  },
+  {
+    "id": "cub-2019-nova-constituicao",
+    "data": "2019-02-24",
+    "titulo": "Referendo aprova a Constituição de 2019",
+    "ponto": [
+      -82.36,
+      23.13
+    ],
+    "paises": [
+      "CUB"
+    ],
+    "textoMdx": "Em referendo, os cubanos aprovam a constituição que substitui a de 1976. O texto mantém o Partido Comunista como força política dirigente superior da sociedade e do Estado e declara o socialismo irrevogável, mas reconhece a propriedade privada entre as formas de propriedade, cria o cargo de primeiro-ministro e limita o presidente da república a dois mandatos de cinco anos.",
+    "fontes": [
+      "constituicao-cuba-2019"
+    ]
+  }
+]

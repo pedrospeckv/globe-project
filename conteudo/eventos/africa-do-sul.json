@@ -1,0 +1,232 @@
+[
+  {
+    "id": "zaf-1652-van-riebeeck",
+    "data": "1652-04-06",
+    "titulo": "Van Riebeeck instala o posto da VOC no Cabo",
+    "ponto": [
+      18.42,
+      -33.92
+    ],
+    "paises": [
+      "ZAF",
+      "NLD"
+    ],
+    "textoMdx": "Jan van Riebeeck desembarca na baía da Mesa com ordens da Companhia Holandesa das Índias Orientais para montar um posto de abastecimento de navios a caminho da Ásia. Em 1657 a Companhia libera colonos para cultivar terra própria, e a ocupação avança sobre as pastagens dos khoikhoi. Começa ali a colônia que dá origem à população africânder.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1806-blaauwberg",
+    "data": "1806-01-08",
+    "titulo": "Batalha de Blaauwberg",
+    "ponto": [
+      18.47,
+      -33.79
+    ],
+    "paises": [
+      "ZAF",
+      "GBR",
+      "NLD"
+    ],
+    "textoMdx": "Uma força britânica desembarca ao norte da Cidade do Cabo e derrota a guarnição da República Batava em Blaauwberg. Dez dias depois o governador Janssens capitula. A Grã-Bretanha já ocupara o Cabo entre 1795 e 1803; desta vez fica, e a posse é confirmada em 1814. O inglês passa a ser a língua do governo e dos tribunais.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1834-emancipacao-cabo",
+    "data": "1834-12-01",
+    "titulo": "Fim da escravidão na Colônia do Cabo",
+    "ponto": [
+      18.42,
+      -33.92
+    ],
+    "paises": [
+      "ZAF",
+      "GBR"
+    ],
+    "textoMdx": "Entra em vigor no Cabo a lei britânica que abole a escravidão no império. Os cerca de 39 mil escravizados da colônia passam a aprendizes por quatro anos, e os senhores recebem indenização paga em Londres. A perda da mão de obra e a regra britânica de igualdade legal estão entre os motivos que os voortrekkers dão para deixar a colônia a partir de 1835.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1838-blood-river",
+    "data": "1838-12-16",
+    "titulo": "Batalha do rio Ncome (Blood River)",
+    "ponto": [
+      30.54,
+      -28.1
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Um grupo de voortrekkers comandado por Andries Pretorius, protegido por um círculo de carroças, derrota o exército zulu do rei Dingane às margens do rio Ncome. A vitória abre o Natal à ocupação bôer, que os britânicos anexam em 1843. O dia 16 de dezembro vira data sagrada do nacionalismo africânder.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1886-ouro-witwatersrand",
+    "data": "1886",
+    "titulo": "Descoberta do ouro do Witwatersrand",
+    "ponto": [
+      28.05,
+      -26.2
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "A descoberta do recife aurífero do Witwatersrand, na República Sul-Africana do Transvaal, leva à fundação de Joanesburgo no mesmo ano. As minas profundas exigem capital estrangeiro e dezenas de milhares de trabalhadores africanos migrantes, alojados em compounds. A disputa pelo controle do Transvaal leva à guerra anglo-bôer de 1899.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1902-paz-vereeniging",
+    "data": "1902-05-31",
+    "titulo": "Paz de Vereeniging",
+    "ponto": [
+      28.19,
+      -25.75
+    ],
+    "paises": [
+      "ZAF",
+      "GBR"
+    ],
+    "textoMdx": "Em Pretória, os líderes bôeres assinam a rendição que encerra a guerra anglo-bôer. O Transvaal e o Estado Livre de Orange viram colônias britânicas. O tratado adia a decisão sobre o voto dos africanos para depois do autogoverno, o que na prática o entrega aos brancos. Mais de 25 mil civis bôeres e milhares de africanos morreram nos campos de concentração.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1910-uniao-sul-africana",
+    "data": "1910-05-31",
+    "titulo": "Criação da União Sul-Africana",
+    "ponto": [
+      28.19,
+      -25.75
+    ],
+    "paises": [
+      "ZAF",
+      "GBR"
+    ],
+    "textoMdx": "Oito anos depois de Vereeniging, as colônias do Cabo, Natal, Transvaal e Orange formam a União Sul-Africana, domínio autônomo do Império Britânico, com Louis Botha como primeiro-ministro. Pretória é a sede do governo e a Cidade do Cabo a do parlamento. O Cabo mantém seu voto qualificado para não brancos, mas só homens brancos podem ser eleitos.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1912-fundacao-sannc",
+    "data": "1912-01-08",
+    "titulo": "Fundação do Congresso Nacional Nativo",
+    "ponto": [
+      26.21,
+      -29.12
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Em Bloemfontein, advogados, professores e chefes africanos fundam o Congresso Nacional Nativo Sul-Africano, com John Dube como presidente e Sol Plaatje como secretário. A organização nasce em resposta à União, que excluiu os africanos do poder. Em 1923 passa a se chamar Congresso Nacional Africano, o ANC.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1913-lei-terras-nativas",
+    "data": "1913-06",
+    "titulo": "Lei de Terras Nativas",
+    "ponto": [
+      18.42,
+      -33.92
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "O parlamento da União aprova a lei que proíbe africanos de comprar ou arrendar terra fora das reservas, que somam cerca de 7% do território. A lei acaba com o arrendamento em parceria nas fazendas brancas e expulsa famílias inteiras do campo. Sol Plaatje descreve as consequências em Native Life in South Africa. A divisão de terras é a base sobre a qual o apartheid vai construir.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1960-sharpeville",
+    "data": "1960-03-21",
+    "titulo": "Massacre de Sharpeville",
+    "ponto": [
+      27.87,
+      -26.69
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Na campanha do Congresso Pan-Africanista contra a lei do passe, uma multidão se reúne diante da delegacia de Sharpeville. A polícia abre fogo e mata 69 pessoas, a maioria atingida pelas costas. O governo declara estado de emergência e proíbe o ANC e o PAC, que passam à clandestinidade e à luta armada.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1976-soweto",
+    "data": "1976-06-16",
+    "titulo": "Levante de Soweto",
+    "ponto": [
+      27.86,
+      -26.26
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Milhares de estudantes de Soweto marcham contra a imposição do africâner como língua de ensino nas escolas secundárias. A polícia atira, e entre os mortos do primeiro dia está Hector Pieterson, de 13 anos. Os protestos se espalham pelo país e deixam centenas de mortos até 1977. Milhares de jovens partem para o exílio e para os campos do ANC.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1990-libertacao-mandela",
+    "data": "1990-02-11",
+    "titulo": "Nelson Mandela sai da prisão",
+    "ponto": [
+      18.97,
+      -33.73
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Nove dias depois de F. W. de Klerk anunciar no parlamento a legalização do ANC e de outros movimentos proibidos, Nelson Mandela deixa a prisão Victor Verster, perto de Paarl, após 27 anos preso. No mesmo dia discursa na Cidade do Cabo. Começam as negociações que levam ao fim do apartheid e à constituição interina de 1993.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1994-primeira-eleicao",
+    "data": "1994-04-27",
+    "titulo": "Primeira eleição com voto universal",
+    "ponto": [
+      28.19,
+      -25.75
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Pela primeira vez sul-africanos de todas as raças votam numa eleição nacional, que se estende por vários dias, com filas de horas. O ANC obtém 62,6% dos votos, e Mandela toma posse como presidente nos Union Buildings, em Pretória, em 10 de maio, à frente de um governo de unidade nacional com o Partido Nacional e o Inkatha.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "id": "zaf-1996-constituicao-sharpeville",
+    "data": "1996-12-10",
+    "titulo": "Mandela assina a constituição em Sharpeville",
+    "ponto": [
+      27.87,
+      -26.69
+    ],
+    "paises": [
+      "ZAF"
+    ],
+    "textoMdx": "Mandela escolhe Sharpeville, lugar do massacre de 1960, para assinar a constituição definitiva aprovada pela Assembleia Constituinte. O texto traz uma carta de direitos com garantias sociais, cria um tribunal constitucional com poder de anular leis e reconhece onze línguas oficiais. Entra em vigor em fevereiro de 1997.",
+    "fontes": [
+      "leonard-thompson-africa-do-sul"
+    ]
+  }
+]

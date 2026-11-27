@@ -1,0 +1,169 @@
+[
+  {
+    "id": "ecu-1789-historia-do-reino-de-quito",
+    "titulo": "História do Reino de Quito",
+    "tituloOriginal": "Historia del Reino de Quito",
+    "autor": "Juan de Velasco",
+    "data": "1789",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Escrita na Itália, onde o padre Juan de Velasco vivia como jesuíta expulso, a história do Reino de Quito foi concluída em 1789 e só saiu entre 1841 e 1844, em edição de Quito que o editor Agustín Yeroví alterou e cortou em trechos inteiros.",
+    "fontes": [
+      "encyclopedia-com-velasco"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1879-cumanda",
+    "titulo": "Cumandá",
+    "tituloOriginal": "Cumandá",
+    "autor": "Juan León Mera",
+    "data": "1879",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Juan León Mera publicado em Quito em 1879, no governo conservador que sucedeu García Moreno. Carlos, filho de um fazendeiro, ama Cumandá, moça criada entre os jívaros que se revela sua irmã. Costuma ser apontado como o romance nacional equatoriano, à maneira do indianismo romântico.",
+    "fontes": [
+      "encyclopedia-com-mera"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1779-novo-luciano-de-quito",
+    "titulo": "O novo Luciano de Quito",
+    "tituloOriginal": "El nuevo Luciano de Quito",
+    "autor": "Eugenio Espejo",
+    "data": "1779",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Diálogo satírico de Eugenio Espejo, médico e advogado de Quito, com data de 1779. A Britannica diz que El nuevo Luciano de Quito e a continuação La ciencia blancardina (1780) circularam em manuscrito e só foram impressos no século XX. O texto zomba do ensino e da retórica dos letrados de Quito, então sede da audiência espanhola.",
+    "fontes": [
+      "britannica-espejo",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1825-canto-a-bolivar",
+    "titulo": "A vitória de Junín: canto a Bolívar",
+    "tituloOriginal": "La victoria de Junín: Canto a Bolívar",
+    "autor": "José Joaquín de Olmedo",
+    "data": "1825",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Ode de José Joaquín de Olmedo, poeta de Guayaquil, publicada em 1825. Celebra a vitória de Bolívar em Junín, no ano anterior, sobre os exércitos espanhóis. A Britannica descreve a ode como poesia heroica da independência, neoclássica na forma e romântica na imagem.",
+    "fontes": [
+      "britannica-olmedo",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1882-sete-tratados",
+    "titulo": "Sete tratados",
+    "tituloOriginal": "Siete tratados",
+    "autor": "Juan Montalvo",
+    "data": "1882",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaios de Juan Montalvo, de Ambato, publicados em 1882, nos anos em que ele vivia exilado e escrevia contra os governos do Equador. A Britannica apresenta Siete tratados como um conjunto de padrões morais dirigidos à pessoa educada.",
+    "fontes": [
+      "britannica-montalvo",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1927-um-homem-morto-a-pontapes",
+    "titulo": "Um homem morto a pontapés",
+    "tituloOriginal": "Un hombre muerto a puntapiés",
+    "autor": "Pablo Palacio",
+    "data": "1927",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Pablo Palacio impressa em Quito em 1927, na Imprenta de la Universidad Central, dois anos depois da Revolução Juliana. Reúne narrativas curtas urbanas, num momento em que o romance regionalista ocupava o centro da prosa hispano-americana.",
+    "fontes": [
+      "palacio-contos-1927",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1934-huasipungo",
+    "titulo": "Huasipungo",
+    "tituloOriginal": "Huasipungo",
+    "autor": "Jorge Icaza",
+    "data": "1934",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Jorge Icaza, publicado em 1934. Huasipungo é o lote que o dono da terra entrega ao trabalhador indígena em troca do serviço na fazenda. O livro mostra a tomada desse lote e a morte de quem se rebela, no Equador dos anos 1930.",
+    "fontes": [
+      "britannica-icaza",
+      "britannica-romance-hispano-americano"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1976-entre-marx-e-uma-mulher-nua",
+    "titulo": "Entre Marx e uma mulher nua",
+    "tituloOriginal": "Entre Marx y una mujer desnuda",
+    "autor": "Jorge Enrique Adoum",
+    "data": "1976",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jorge Enrique Adoum publicado na Cidade do México pela Siglo XXI em 1976. Circula no Equador dos governos militares da década, abertos em 1972 com a queda de Velasco Ibarra e o início da exportação de petróleo amazônico.",
+    "fontes": [
+      "siglo-xxi-adoum-1976",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-1979-po-e-cinza",
+    "titulo": "Pó e cinza",
+    "tituloOriginal": "Polvo y ceniza",
+    "autor": "Eliécer Cárdenas",
+    "data": "1979",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Eliécer Cárdenas publicado em Cuenca em 1979, sobre Naún Briones, bandoleiro da província de Loja nas primeiras décadas do século XX, que a memória popular transformou em justiceiro. Sai no ano da volta do Equador ao governo civil.",
+    "fontes": [
+      "crespo-polvo-y-ceniza",
+      "echevarria-historia-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ecu-2018-rinha-de-galos",
+    "titulo": "Rinha de galos",
+    "tituloOriginal": "Pelea de gallos",
+    "autor": "María Fernanda Ampuero",
+    "data": "2018",
+    "paises": [
+      "ECU"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de María Fernanda Ampuero, escritora equatoriana, publicada em Madri pela Páginas de Espuma em 2018. Os relatos acompanham violência dentro de casa e a desigualdade no Equador do século XXI. A tradução portuguesa, de 2021, saiu com o título Rinha de galos.",
+    "fontes": [
+      "paginas-espuma-pelea-de-gallos"
+    ],
+    "eventos": []
+  }
+]

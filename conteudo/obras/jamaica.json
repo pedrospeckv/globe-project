@@ -1,0 +1,85 @@
+[
+  {
+    "id": "jam-1857-aventuras-de-seacole",
+    "titulo": "As maravilhosas aventuras da senhora Seacole em muitas terras",
+    "tituloOriginal": "Wonderful Adventures of Mrs. Seacole in Many Lands",
+    "autor": "Mary Seacole",
+    "data": "1857",
+    "paises": [
+      "JAM"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Mary Seacole, de Kingston, publica em Londres, em 1857, o relato de quando a War Office recusou seu oferecimento de enfermeira e ela abriu mesmo assim o British Hotel na Crimeia, onde vendia comida e cuidava de feridos. O livro percorre a Jamaica, o Panamá e a guerra, escrito por uma mulher livre da colônia açucareira.",
+    "fontes": [
+      "britannica-seacole"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jam-1912-cancoes-da-jamaica",
+    "titulo": "Canções da Jamaica",
+    "tituloOriginal": "Songs of Jamaica",
+    "autor": "Claude McKay",
+    "data": "1912",
+    "paises": [
+      "JAM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Em 1912, ainda na Jamaica, Claude McKay publica Songs of Jamaica, poemas em crioulo, e no mesmo ano Constab Ballads, sobre o tempo dele na polícia, antes de partir para os Estados Unidos. Os versos registram trabalho, rua e fala da colônia no início do século XX. A crítica do Caribe costuma apontar esses volumes como marco da poesia em crioulo.",
+    "fontes": [
+      "britannica-mckay"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jam-1933-banana-bottom",
+    "titulo": "Banana Bottom",
+    "tituloOriginal": "Banana Bottom",
+    "autor": "Claude McKay",
+    "data": "1933",
+    "paises": [
+      "JAM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Em 1933, já fora da ilha, McKay publica Banana Bottom. Uma mulher volta de uma educação inglesa ao vale rural da Jamaica, e o romance descreve capela, mercado e culto do campo colonial no começo do século XX. O livro opõe essa vida à formação que a missão queria para a protagonista.",
+    "fontes": [
+      "britannica-mckay"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "jam-1949-dia-novo",
+    "titulo": "Dia novo",
+    "tituloOriginal": "New Day",
+    "autor": "V. S. Reid",
+    "data": "1949",
+    "paises": [
+      "JAM"
+    ],
+    "genero": "romance",
+    "textoMdx": "V. S. Reid publica New Day em 1949, pela Knopf, em Nova York. Um velho narra em crioulo modificado a rebelião de Morant Bay, em 1865, e chega à constituição de 1944, que estendeu o voto a toda a população adulta. O romance refaz Paul Bogle e George William Gordon, mortos após a rebelião, no caminho até essa eleição.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": [
+      "jam-1865-morant-bay",
+      "jam-1944-sufragio-universal"
+    ]
+  },
+  {
+    "id": "jam-1966-falatorio-jamaicano",
+    "titulo": "Falatório jamaicano",
+    "tituloOriginal": "Jamaica Labrish",
+    "autor": "Louise Bennett",
+    "data": "1966",
+    "paises": [
+      "JAM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Louise Bennett publica Jamaica Labrish em 1966, quatro anos depois da independência. Os poemas usam o crioulo que ela dizia no rádio e no palco, e falam de mercado, política e do dia a dia de Kingston. O livro sai quando a Jamaica já é um Estado e põe na página a fala que a poesia impressa da colônia deixava de fora.",
+    "fontes": [
+      "britannica-literatura-caribenha"
+    ],
+    "eventos": []
+  }
+]

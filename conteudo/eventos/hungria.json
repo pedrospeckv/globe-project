@@ -1,0 +1,250 @@
+[
+  {
+    "id": "hun-895-honfoglalas",
+    "data": "895",
+    "titulo": "Tribos magiares atravessam os Cárpatos com Árpád",
+    "ponto": [
+      20.5,
+      47.2
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Por volta de 895, as tribos magiares lideradas por Árpád atravessam os Cárpatos pelo passo de Verecke, segundo a tradição, e ocupam a bacia do Danúbio médio, onde viviam eslavos e restos de avaros. A federação tribal se instala na planície e passa a cobrar tributo das populações vizinhas. A ocupação dá ao futuro reino da Hungria o território que ele mantém até 1920.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1000-coroa-de-estevao",
+    "data": "1000",
+    "titulo": "Estêvão é coroado e o reino entra na cristandade latina",
+    "ponto": [
+      18.74,
+      47.79
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Por volta do ano 1000, ou em 1º de janeiro de 1001, Estêvão, da casa de Árpád, é coroado rei, segundo a tradição com uma coroa enviada pelo papa Silvestre II. Ele dissolve as unidades tribais e organiza o reino em condados, com bispos e mosteiros. A conversão ao rito latino, e não ao bizantino, liga a Hungria à Igreja de Roma e a separa dos vizinhos eslavos ortodoxos.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1241-invasao-mongol",
+    "data": "1241-04-11",
+    "titulo": "Exército mongol derrota Béla IV na planície de Muhi",
+    "ponto": [
+      20.95,
+      47.98
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 11 de abril de 1241, o exército mongol, comandado por Batu e Subotai, derrota o rei Béla IV na planície de Muhi, junto ao Sajó, e a cavalaria húngara sofre perdas pesadas. Nos meses seguintes, as tropas saqueiam a planície e a Transilvânia e matam parte da população. Os mongóis se retiram em 1242, e Béla IV reconstrói o reino com castelos de pedra e a convocação de colonos, mudando a defesa e a demografia do país.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1526-mohacs",
+    "data": "1526-08-29",
+    "titulo": "Derrota de Mohács mata o rei e divide o reino",
+    "ponto": [
+      18.68,
+      45.99
+    ],
+    "paises": [
+      "HUN",
+      "TUR"
+    ],
+    "textoMdx": "Em 29 de agosto de 1526, o exército de Solimão derrota a nobreza húngara em Mohács, no sul do reino. O rei Luís II morre na fuga, e com ele caem sete bispos e boa parte dos magnatas. A batalha não anexa o país, mas deixa o trono vago e as duas facções da nobreza elegem reis rivais. Em 1541 o centro do reino passa ao domínio direto otomano, e a Hungria fica partida em três.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1541-buda-otomana",
+    "data": "1541-08-29",
+    "titulo": "Solimão toma Buda e cria a província otomana do centro",
+    "ponto": [
+      19.04,
+      47.5
+    ],
+    "paises": [
+      "HUN",
+      "TUR"
+    ],
+    "textoMdx": "Em 29 de agosto de 1541, Solimão ocupa Buda e transforma a igreja de Matias em mesquita. O centro do reino vira um beilerbeylicato otomano com capital em Buda, e a Hungria Real, a oeste e ao norte, fica com os Habsburgo. A Transilvânia, a leste, passa a pagar tributo à Porta. A divisão dura quase 150 anos e reorganiza a propriedade, os impostos e as fronteiras da região.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1686-buda-reconquistada",
+    "data": "1686-09-02",
+    "titulo": "Liga Santa retoma Buda depois de 145 anos",
+    "ponto": [
+      19.04,
+      47.5
+    ],
+    "paises": [
+      "HUN",
+      "AUT",
+      "TUR"
+    ],
+    "textoMdx": "Em 2 de setembro de 1686, as tropas da Liga Santa, com imperiais, bávaros e voluntários de vários países, tomam Buda depois de um cerco de onze semanas. A cidade fica em ruínas, e grande parte da população muçulmana é morta ou expulsa. A campanha segue até 1699 e leva o centro do país de volta ao governo dos Habsburgo. A Dieta de 1687 aceita a coroa hereditária na casa de Áustria, e a nobreza perde o direito de eleger o rei.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1848-revolucao-de-pest",
+    "data": "1848-03-15",
+    "titulo": "Revolução de março toma Pest e promulga as leis de abril",
+    "ponto": [
+      19.06,
+      47.5
+    ],
+    "paises": [
+      "HUN",
+      "AUT"
+    ],
+    "textoMdx": "Em 15 de março de 1848, estudantes e artesãos ocupam a tipografia Landerer, em Pest, e imprimem os Doze Pontos, com liberdade de imprensa e governo nacional. A Dieta de Pressburg aprova as leis que acabam com a servidão e criam um ministério húngaro responsável, sancionadas em abril. A Áustria aceita no papel e reage com guerra em setembro, quando o exército entra na Hungria com auxílio croata.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1849-debrecen-independencia",
+    "data": "1849-04-14",
+    "titulo": "Dieta de Debrecen depõe os Habsburgo",
+    "ponto": [
+      21.63,
+      47.53
+    ],
+    "paises": [
+      "HUN",
+      "AUT"
+    ],
+    "textoMdx": "Em 14 de abril de 1849, a Dieta reunida na igreja calvinista de Debrecen declara a independência e depõe a casa de Habsburgo do trono húngaro. Kossuth assume como governador-presidente, depois das vitórias do exército húngaro na primavera. A Rússia envia tropas em junho, e em 13 de agosto o exército capitula em Világos. Os líderes são executados ou fogem, e a Hungria passa a ser governada diretamente de Viena até o compromisso de 1867.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1867-compromisso",
+    "data": "1867-06-08",
+    "titulo": "Coroação em Buda sela o compromisso austro-húngaro",
+    "ponto": [
+      19.04,
+      47.5
+    ],
+    "paises": [
+      "HUN",
+      "AUT"
+    ],
+    "textoMdx": "Em 8 de junho de 1867, Francisco José é coroado rei da Hungria em Buda, cumprindo o acordo negociado por Ferenc Deák e Gyula Andrássy. O compromisso cria a Monarquia Dual: dois parlamentos, dois governos e ministérios comuns de guerra, relações exteriores e finanças. A Hungria ganha autonomia interna, e a Croácia-Eslavônia fica sob a coroa húngara, nos termos do acordo croata-húngaro de 1868.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1918-revolucao-dos-asteres",
+    "data": "1918-10-31",
+    "titulo": "Revolução dos Ásteres leva Károlyi ao governo em Budapeste",
+    "ponto": [
+      19.05,
+      47.5
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 31 de outubro de 1918, soldados e manifestantes tomam os pontos estratégicos de Budapeste e o conde Mihály Károlyi assume o governo, depois de semanas de greves e de deserção no front. O governo assina o armistício de Pádua em 3 de novembro, e em 16 de novembro a república é proclamada no parlamento. Károlyi tenta manter o país inteiro, mas tropas sérvias, romenas e tchecas ocupam as regiões de fronteira.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1920-horthy-regente",
+    "data": "1920-03-01",
+    "titulo": "Assembleia elege Horthy regente do reino sem rei",
+    "ponto": [
+      19.05,
+      47.5
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 1º de março de 1920, a Assembleia Nacional elege Miklós Horthy regente do reino, cargo que ele ocupa até outubro de 1944. A Hungria segue formalmente monarquia, mas sem rei no trono. O regime restaura a ordem conservadora e, em setembro de 1920, aprova o numerus clausus, que limita a entrada de judeus nas universidades, a primeira lei desse tipo na Europa do pós-guerra. Em 1921, Carlos IV tenta duas vezes retomar o trono e fracassa.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1944-ocupacao-alema",
+    "data": "1944-03-19",
+    "titulo": "Tropas alemãs ocupam o país e prendem opositores",
+    "ponto": [
+      19.05,
+      47.5
+    ],
+    "paises": [
+      "HUN",
+      "DEU"
+    ],
+    "textoMdx": "Em 19 de março de 1944, a Wehrmacht entra na Hungria na Operação Margarethe, depois de contatos secretos do governo húngaro com os Aliados. O governo de Döme Sztójay assume com apoio alemão, e Adolf Eichmann chega com um grupo que organiza a deportação dos judeus do interior. Entre maio e julho, cerca de 437 mil pessoas são enviadas a Auschwitz. Horthy suspende as deportações em julho, depois de pressão externa.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1949-constituicao-republica-popular",
+    "data": "1949-08-20",
+    "titulo": "Constituição de 1949 cria a República Popular da Hungria",
+    "ponto": [
+      19.05,
+      47.51
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 20 de agosto de 1949, a Hungria promulga a constituição de modelo soviético, que muda o nome do Estado para República Popular e concentra o poder no Partido dos Trabalhadores Húngaros. A economia é nacionalizada, e a agricultura passa por coletivização forçada. As eleições de 1947 já tinham sido organizadas com pressão e fraude, e a partir de 1949 o país entra no bloco soviético, com indústria pesada e policiamento político.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "id": "hun-1956-revolucao",
+    "data": "1956-10-23",
+    "titulo": "Manifestação em Budapeste abre a revolução de 1956",
+    "ponto": [
+      19.07,
+      47.49
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 23 de outubro de 1956, estudantes e operários marcham por Budapeste em apoio a Imre Nagy e aos poloneses, e a manifestação cresce até dezenas de milhares de pessoas. À noite, agentes da polícia política atiram na multidão diante da rádio, e parte dos soldados passa para o lado dos insurgentes. Nagy assume a presidência do conselho e anuncia a saída do Pacto de Varsóvia em 1º de novembro. Os tanques soviéticos entram em 4 de novembro e tomam a cidade.",
+    "fontes": [
+      "victor-sebestyen-1956"
+    ]
+  },
+  {
+    "id": "hun-1989-republica",
+    "data": "1989-10-23",
+    "titulo": "República da Hungria é proclamada no parlamento",
+    "ponto": [
+      19.05,
+      47.51
+    ],
+    "paises": [
+      "HUN"
+    ],
+    "textoMdx": "Em 23 de outubro de 1989, o presidente interino Mátyás Szűrös proclama do balcão do parlamento a República da Hungria, e a constituição é revista para acabar com o papel dirigente do partido. A data repete o início da revolução de 1956. O partido se divide em 7 de outubro, e em 1990 a primeira eleição livre dá a maior bancada ao Fórum Democrático, que forma governo de coalizão e desmonta as empresas estatais.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  }
+]

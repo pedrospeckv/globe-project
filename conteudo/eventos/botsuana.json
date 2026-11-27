@@ -1,0 +1,154 @@
+[
+  {
+    "id": "bwa-1933-incidente-mcintosh",
+    "data": "1933-09",
+    "titulo": "Tshekedi Khama é suspenso",
+    "ponto": [
+      26.71,
+      -22.39
+    ],
+    "paises": [
+      "BWA",
+      "GBR"
+    ],
+    "textoMdx": "Depois de o regente dos bamangwato, Tshekedi Khama, mandar açoitar em Serowe o branco Phineas McIntosh, acusado de agredir mulheres da cidade, o alto-comissário interino, almirante Edward Evans, chega com fuzileiros e o suspende. A repercussão na imprensa britânica faz Londres reintegrá-lo em semanas. O caso expõe o choque entre a autoridade dos chefes e a administração do protetorado.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1949-kgotla-de-serowe",
+    "data": "1949-06",
+    "titulo": "A kgotla de Serowe aceita Seretse e Ruth",
+    "ponto": [
+      26.71,
+      -22.39
+    ],
+    "paises": [
+      "BWA",
+      "GBR",
+      "ZAF"
+    ],
+    "textoMdx": "Na terceira assembleia sobre o casamento de Seretse Khama, herdeiro dos bamangwato, com a inglesa Ruth Williams, a kgotla de Serowe o aceita como chefe com a esposa, contra o tio Tshekedi. Pressionado pela África do Sul do apartheid, o governo britânico exila Seretse em 1951. Ele volta em 1956 renunciando à chefia e entra na política partidária.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1965-primeira-eleicao",
+    "data": "1965-03-01",
+    "titulo": "Primeira eleição geral",
+    "ponto": [
+      25.91,
+      -24.65
+    ],
+    "paises": [
+      "BWA",
+      "GBR"
+    ],
+    "textoMdx": "Na primeira eleição com sufrágio universal da Bechuanalândia, o Partido Democrático de Seretse Khama conquista 28 das 31 cadeiras e Khama vira primeiro-ministro do autogoverno. No mesmo ano a administração deixa Mafeking, na África do Sul, onde funcionava desde 1895, e se instala em Gaborone, capital construída para a independência.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1966-independencia",
+    "data": "1966-09-30",
+    "titulo": "Independência de Botsuana",
+    "ponto": [
+      25.91,
+      -24.65
+    ],
+    "paises": [
+      "BWA",
+      "GBR"
+    ],
+    "textoMdx": "A Bechuanalândia se torna a República de Botsuana, com Seretse Khama como presidente. O país nasce como um dos mais pobres do mundo, cercado por regimes de minoria branca na África do Sul, no Sudoeste Africano e na Rodésia, e dependente da ajuda britânica e das remessas dos trabalhadores nas minas sul-africanas.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1967-diamantes-de-orapa",
+    "data": "1967",
+    "titulo": "Descoberta dos diamantes de Orapa",
+    "ponto": [
+      25.38,
+      -21.31
+    ],
+    "paises": [
+      "BWA",
+      "ZAF"
+    ],
+    "textoMdx": "Geólogos da De Beers localizam em Orapa, no centro do país, uma chaminé de kimberlito com diamantes, poucos meses depois da independência. A mina começa a produzir em 1971, numa sociedade entre o governo e a De Beers, hoje chamada Debswana. Os diamantes passam a sustentar o orçamento do Estado e mudam a posição de Botsuana entre os países mais pobres.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1976-pula",
+    "data": "1976-08-23",
+    "titulo": "Introdução da pula",
+    "ponto": [
+      25.91,
+      -24.65
+    ],
+    "paises": [
+      "BWA",
+      "ZAF"
+    ],
+    "textoMdx": "Botsuana deixa a área do rand sul-africano e lança a própria moeda, a pula, palavra tswana para chuva, emitida pelo Banco de Botsuana criado no ano anterior. Com a moeda própria, o governo passa a administrar o câmbio e as reservas que os diamantes acumulam, sem depender da política monetária de Pretória.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1980-morte-seretse-khama",
+    "data": "1980-07-13",
+    "titulo": "Morte de Seretse Khama",
+    "ponto": [
+      25.91,
+      -24.65
+    ],
+    "paises": [
+      "BWA"
+    ],
+    "textoMdx": "Seretse Khama morre de câncer em Gaborone, no quarto mandato como presidente. O vice-presidente Quett Masire é eleito pela Assembleia para sucedê-lo, numa transição dentro do Partido Democrático e da constituição. Masire governa até 1998 e mantém a política de gasto da renda mineral em estradas, escolas e saúde.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1982-mina-de-jwaneng",
+    "data": "1982",
+    "titulo": "Abertura da mina de Jwaneng",
+    "ponto": [
+      24.73,
+      -24.6
+    ],
+    "paises": [
+      "BWA"
+    ],
+    "textoMdx": "A Debswana inaugura a mina de diamantes de Jwaneng, no sul do país, descoberta sob a areia do Kalahari nos anos 1970. Jwaneng é tida como a mina de diamantes mais rica do mundo em valor. Com ela, Botsuana passa a ser um dos maiores produtores mundiais, e a receita mineral financia o crescimento da economia nas décadas seguintes.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  },
+  {
+    "id": "bwa-1985-raide-a-gaborone",
+    "data": "1985-06-14",
+    "titulo": "Ataque sul-africano a Gaborone",
+    "ponto": [
+      25.91,
+      -24.65
+    ],
+    "paises": [
+      "BWA",
+      "ZAF"
+    ],
+    "textoMdx": "Comandos da Força de Defesa da África do Sul atravessam a fronteira de madrugada e atacam casas em Gaborone que acusavam de abrigar militantes do Congresso Nacional Africano; morrem doze pessoas, entre elas botsuanos e uma criança. O ataque mostra a vulnerabilidade de Botsuana, que acolhia refugiados sem permitir bases armadas, diante de Pretória.",
+    "fontes": [
+      "morton-ramsay-mgadla-botsuana"
+    ]
+  }
+]

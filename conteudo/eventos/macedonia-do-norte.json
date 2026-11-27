@@ -1,0 +1,132 @@
+[
+  {
+    "id": "mkd-1941-anexacao-bulgara",
+    "data": "1941-04-19",
+    "titulo": "Tropas búlgaras entram em Skopje",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD",
+      "BGR"
+    ],
+    "textoMdx": "Em 19 de abril, tropas búlgaras entram em Skopje e anexam a região do Vardar, que a Bulgária reivindicava desde as guerras balcânicas. A ocupação do Eixo divide a Iugoslávia, e a população eslava local é submetida a políticas de assimilação búlgara até a derrota de 1944.",
+    "fontes": [
+      "andrew-rossos-macedonia"
+    ]
+  },
+  {
+    "id": "mkd-1944-libertacao-skopje",
+    "data": "1944-11-13",
+    "titulo": "Partisãos iugoslavos retomam Skopje",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Unidades partisãs iugoslavas entram em Skopje e retomam a cidade, que estava sob ocupação búlgara e depois alemã. A região é incorporada à Iugoslávia federal como república da Macedônia, e a identidade macedônia começa a ser formalizada pelo novo Estado comunista.",
+    "fontes": [
+      "andrew-rossos-macedonia"
+    ]
+  },
+  {
+    "id": "mkd-1963-terremoto-skopje",
+    "data": "1963-07-26",
+    "titulo": "Terremoto destrói grande parte de Skopje",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Um terremoto destrói grande parte de Skopje de madrugada e mata mais de mil pessoas, segundo as estimativas. A cidade é reconstruída com apoio internacional e com um plano urbano de arquitetos de vários países, coordenado pelas Nações Unidas, que lideram parte da reconstrução.",
+    "fontes": [
+      "andrew-rossos-macedonia"
+    ]
+  },
+  {
+    "id": "mkd-1991-referendo-independencia",
+    "data": "1991-09-08",
+    "titulo": "Referendo pela independência da Macedônia",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Em referendo, a maioria dos eleitores da república vota pela independência da Iugoslávia e por um Estado soberano. A proclamação ocorre quando a Eslovênia e a Croácia já se separam, e a Macedônia consegue a separação sem a guerra que atinge a Croácia e a Bósnia, mas com uma disputa de nome aberta com a Grécia.",
+    "fontes": [
+      "andrew-rossos-macedonia"
+    ]
+  },
+  {
+    "id": "mkd-1994-embargo-grego",
+    "data": "1994-02-16",
+    "titulo": "Embargo grego ao país recém-independente",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD",
+      "GRC"
+    ],
+    "textoMdx": "A Grécia fecha a fronteira e impõe embargo comercial ao país recém-independente, sob a alegação de que o nome e os símbolos sugerem pretensões sobre a sua própria província da Macedônia. O bloqueio, que dura até outubro de 1995, corta o acesso ao porto de Tessalônica e deixa a economia sob forte pressão.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "mkd-1999-refugiados-kosovo",
+    "data": "1999-04",
+    "titulo": "Refugiados albaneses de Kosovo chegam à Macedônia",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Durante os bombardeios da OTAN à Iugoslávia, a Macedônia recebe mais de 250 mil refugiados albaneses fugidos de Kosovo, segundo estimativas que chegam a mais de 340 mil. Os principais campos ficam no norte, perto de Blace, e o governo e a população local arcam com a pressão sobre serviços e moradia.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "mkd-2001-acordo-ohrid",
+    "data": "2001-08-13",
+    "titulo": "Acordo-marco de Ohrid",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Em Skopje, governo e partidos albaneses assinam o acordo-marco negociado em Ohrid, que põe fim ao conflito armado de 2001. O texto amplia direitos linguísticos e de representação para a população albanesa, reorganiza a administração local e mantém a unidade do Estado macedônio sob uma nova divisão de poderes.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "mkd-2019-nome-macedonia-norte",
+    "data": "2019-02-12",
+    "titulo": "País passa a se chamar República da Macedônia do Norte",
+    "ponto": [
+      21.43,
+      41.99
+    ],
+    "paises": [
+      "MKD"
+    ],
+    "textoMdx": "Entra em vigor a mudança do nome do país para República da Macedônia do Norte, prevista no acordo de Prespa com a Grécia, assinado em junho de 2018 e aprovado pelos parlamentos dos dois países em janeiro de 2019. A mudança encerra a disputa de nome aberta com a independência em 1991 e exige reformas nos documentos oficiais.",
+    "fontes": [
+      "andrew-rossos-macedonia"
+    ]
+  }
+]

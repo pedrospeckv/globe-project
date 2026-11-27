@@ -1,0 +1,52 @@
+[
+  {
+    "id": "bgd-1957-bengala-formosa",
+    "titulo": "Bengala formosa",
+    "tituloOriginal": "Rupasi Bangla",
+    "autor": "Jibanananda Das",
+    "data": "1957",
+    "paises": [
+      "BGD"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Sonetos de Jibanananda Das escritos em 1934 e publicados só depois da morte do poeta, em 1957. Ele nasceu em Barisal, e o livro saiu quando a cidade já estava no Paquistão Oriental, separada da Índia pela Partição; a coleção canta a paisagem e a memória da Bengala rural.",
+    "fontes": [
+      "britannica-jibanananda"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bgd-1986-os-dias-de-71",
+    "titulo": "Os dias de 71",
+    "tituloOriginal": "Ekattorer Dingulee",
+    "autor": "Jahanara Imam",
+    "data": "1986",
+    "paises": [
+      "BGD"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Diário escrito em Daca de março a dezembro de 1971, durante a ocupação do exército paquistanês. Narra a vida cotidiana na cidade e a espera pelo filho, que se juntou à Mukti Bahini e foi preso pelo exército, desaparecendo. Publicado em 1986, costuma ser lido como um dos principais relatos femininos da guerra de libertação.",
+    "fontes": [
+      "banglapedia-imam"
+    ],
+    "eventos": [
+      "rendicao-em-daca"
+    ]
+  },
+  {
+    "id": "bgd-1993-vergonha",
+    "titulo": "Vergonha",
+    "tituloOriginal": "Lajja",
+    "autor": "Taslima Nasrin",
+    "data": "1993",
+    "paises": [
+      "BGD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família hindu em Bangladesh, cercada pela violência religiosa do país. Publicado em 1993 e proibido pelo governo, levou a autora ao exílio. É lido como denúncia do fundamentalismo e da perseguição a minorias.",
+    "fontes": [
+      "britannica-nasrin"
+    ],
+    "eventos": []
+  }
+]

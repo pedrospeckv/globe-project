@@ -1,0 +1,243 @@
+[
+  {
+    "id": "gbr-1387-contos-de-canterbury",
+    "titulo": "Contos de Canterbury",
+    "tituloOriginal": "The Canterbury Tales",
+    "autor": "Geoffrey Chaucer",
+    "data": "1387",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Peregrinos saídos de Londres rumo ao túmulo de Thomas Becket em Canterbury contam histórias uns aos outros, em inglês médio. Escritos entre cerca de 1387 e 1400, mostram uma Inglaterra de mercadores, clérigos e cavaleiros, numa sociedade ainda marcada pelas pestes do século XIV.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1516-utopia",
+    "titulo": "Utopia",
+    "tituloOriginal": "De optimo rei publicae statu, deque nova insula Utopia",
+    "autor": "Thomas More",
+    "data": "1516",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Diálogo em latim entre um viajante, um humanista e um político sobre uma ilha onde a propriedade é comum e a religião é livre. Escrito por Thomas More em 1516, critica os cercamentos de terras que expulsavam camponeses da Inglaterra Tudor.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1590-a-rainha-das-fadas",
+    "titulo": "A rainha das fadas",
+    "tituloOriginal": "The Faerie Queene",
+    "autor": "Edmund Spenser",
+    "data": "1590",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Epopeia alegórica de Edmund Spenser dedicada a Isabel I, em que cavaleiros personificam virtudes. Os três primeiros livros saíram em 1590, em plena guerra com a Espanha, e tomam a corte da rainha como modelo de virtude política.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1597-romeu-e-julieta",
+    "titulo": "Romeu e Julieta",
+    "tituloOriginal": "Romeo and Juliet",
+    "autor": "William Shakespeare",
+    "data": "1597",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Tragédia de Shakespeare sobre dois jovens de Verona, filhos de famílias rivais. Impressa em 1597 numa edição em quarto, mostra o teatro londrino de público pagante, em que a rixa entre famílias ecoava a violência de rua e as disputas de honra da época.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1651-leviata",
+    "titulo": "Leviatã",
+    "tituloOriginal": "Leviathan",
+    "autor": "Thomas Hobbes",
+    "data": "1651",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Tratado político de Thomas Hobbes escrito no exílio em Paris e publicado em Londres em 1651. Depois da guerra civil e da execução de Carlos I, defende um soberano com poder absoluto para conter a guerra de todos contra todos, num país que acabara de viver a desordem.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1667-paraiso-perdido",
+    "titulo": "Paraíso perdido",
+    "tituloOriginal": "Paradise Lost",
+    "autor": "John Milton",
+    "data": "1667",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Epopeia em dez livros sobre a queda de Adão e Eva, ditada por John Milton já cego e publicada em 1667, depois da Restauração que derrubou a República que ele havia servido. Expõe a crise de um puritano na monarquia reconduzida de Carlos II.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1678-o-peregrino",
+    "titulo": "O peregrino",
+    "tituloOriginal": "The Pilgrim's Progress",
+    "autor": "John Bunyan",
+    "data": "1678",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Alegoria de John Bunyan sobre um homem que deixa a Cidade da Destruição rumo à Cidade Celestial. Bunyan, funileiro e pregador batista, passou anos preso por pregar sem licença, e a primeira parte, de 1678, reflete a perseguição aos dissidentes religiosos na Inglaterra da época.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1719-robinson-crusoe",
+    "titulo": "Robinson Crusoé",
+    "tituloOriginal": "Robinson Crusoe",
+    "autor": "Daniel Defoe",
+    "data": "1719",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Daniel Defoe sobre um marinheiro de York que naufraga numa ilha perto da foz do Orinoco e vive vinte e oito anos nela, trabalhando e rezando. Publicado em 1719, quando a Inglaterra consolidava o comércio colonial, mostra o trabalho disciplinado como virtude e o lucro como horizonte.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1726-as-viagens-de-gulliver",
+    "titulo": "As viagens de Gulliver",
+    "tituloOriginal": "Gulliver's Travels",
+    "autor": "Jonathan Swift",
+    "data": "1726",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Viagens do cirurgião Lemuel Gulliver a Lilliput, Brobdingnag, Laputa e à terra dos Houyhnhnms. Publicado em 1726, sob o governo de Robert Walpole, satiriza os partidos Whig e Tory, a corte e a ciência de seu tempo.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1818-frankenstein",
+    "titulo": "Frankenstein",
+    "tituloOriginal": "Frankenstein; or, The Modern Prometheus",
+    "autor": "Mary Shelley",
+    "data": "1818",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mary Shelley sobre um estudante que dá vida a uma criatura montada com partes de cadáveres. Escrito em 1816 e publicado em 1818, reflete o debate sobre eletricidade e anatomia nas universidades britânicas e o medo do que a ciência podia fazer com o corpo.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1897-dracula",
+    "titulo": "Drácula",
+    "tituloOriginal": "Dracula",
+    "autor": "Bram Stoker",
+    "data": "1897",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance epistolar de Bram Stoker, irlandês que administrava o Lyceum Theatre em Londres. Um conde da Transilvânia chega à cidade e a narrativa se faz de cartas, diários e recortes de jornal. Publicado em 1897, expõe os medos vitorianos sobre estrangeiros, sexualidade e a ordem da família.",
+    "fontes": [
+      "oxford-companion-english-literature",
+      "stoker-dracula-1897"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1899-coracao-das-trevas",
+    "titulo": "Coração das trevas",
+    "tituloOriginal": "Heart of Darkness",
+    "autor": "Joseph Conrad",
+    "data": "1899",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrativa de Joseph Conrad, polonês naturalizado britânico, sobre uma viagem fluvial ao interior do Congo, então um Estado controlado por Leopoldo II, da Bélgica. Publicada em 1899 na revista Blackwood's, mostra o comércio de marfim e a violência da exploração colonial pelo relato de um marinheiro.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1925-mrs-dalloway",
+    "titulo": "Mrs Dalloway",
+    "tituloOriginal": "Mrs Dalloway",
+    "autor": "Virginia Woolf",
+    "data": "1925",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Virginia Woolf que se passa num dia de junho de 1923 em Londres. Uma senhora da alta sociedade prepara uma festa enquanto um veterano da Primeira Guerra, em crise, sofre com o trauma. Publicado em 1925, retrata a cidade do pós-guerra, a classe e a loucura.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1949-1984",
+    "titulo": "1984",
+    "tituloOriginal": "Nineteen Eighty-Four",
+    "autor": "George Orwell",
+    "data": "1949",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de George Orwell sobre Winston Smith, que trabalha no Ministério da Verdade em Londres, numa Oceânia de vigilância, guerra permanente e Novafala. Publicado em 1949, no começo da Guerra Fria, reflete a propaganda do pós-guerra e a experiência de Orwell na Guerra Civil Espanhola.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gbr-1954-senhor-das-moscas",
+    "titulo": "O senhor das moscas",
+    "tituloOriginal": "Lord of the Flies",
+    "autor": "William Golding",
+    "data": "1954",
+    "paises": [
+      "GBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de William Golding sobre meninos que ficam numa ilha deserta depois de um acidente de avião e recriam, sem adultos, a violência de uma sociedade organizada. Publicado em 1954, com o autor vindo da Segunda Guerra, pergunta o que resta da civilização britânica.",
+    "fontes": [
+      "oxford-companion-english-literature"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,238 @@
+[
+  {
+    "id": "chegada-cabral",
+    "data": "1500-04-22",
+    "titulo": "Chegada da frota de Cabral à costa da Bahia",
+    "ponto": [
+      -39.42,
+      -16.89
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "fontes": [
+      "caminha-1500"
+    ],
+    "textoMdx": "A frota avista o Monte Pascoal e ancora dois dias depois em Porto Seguro. O relato de Pero Vaz de Caminha ao rei D. Manuel é o primeiro documento escrito sobre o território."
+  },
+  {
+    "id": "independencia-brasil",
+    "data": "1822-09-07",
+    "titulo": "Proclamação da Independência do Brasil",
+    "ponto": [
+      -46.61,
+      -23.59
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Às margens do riacho Ipiranga, o príncipe regente D. Pedro rompe com Portugal ao receber exigências das Cortes de Lisboa. A independência é declarada pelo herdeiro do trono português — razão pela qual o Brasil se torna um império, e não uma república."
+  },
+  {
+    "id": "bra-1549-fundacao-de-salvador",
+    "data": "1549-03-29",
+    "titulo": "Tomé de Sousa funda Salvador",
+    "ponto": [
+      -38.51,
+      -12.97
+    ],
+    "paises": [
+      "BRA",
+      "PRT"
+    ],
+    "textoMdx": "Tomé de Sousa chega à Bahia com cerca de mil pessoas e o regimento do primeiro governo-geral. Salvador é fundada como sede de uma administração central que a Coroa cria depois do fracasso da maior parte das capitanias hereditárias. Na mesma frota chegam os primeiros jesuítas, com Manuel da Nóbrega.",
+    "fontes": [
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1654-taborda",
+    "data": "1654-01-26",
+    "titulo": "Capitulação do Campo do Taborda",
+    "ponto": [
+      -34.88,
+      -8.06
+    ],
+    "paises": [
+      "BRA",
+      "NLD",
+      "PRT"
+    ],
+    "textoMdx": "Diante do Recife sitiado por terra e bloqueado por uma frota portuguesa, os neerlandeses assinam no Campo do Taborda a capitulação que encerra vinte e quatro anos de governo da Companhia das Índias Ocidentais no Nordeste. Os termos dão prazo a quem quiser partir, e a comunidade judaica do Recife sai quase inteira: parte volta a Amsterdã, parte segue para o Caribe e para Nova Amsterdã.",
+    "fontes": [
+      "boxer-holandeses-no-brasil",
+      "cabral-de-mello-olinda-restaurada",
+      "wiznitzer-exodus-1654"
+    ]
+  },
+  {
+    "id": "bra-1695-morte-de-zumbi",
+    "data": "1695-11-20",
+    "titulo": "Zumbi dos Palmares é morto",
+    "ponto": [
+      -36.03,
+      -9.16
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Zumbi, líder de Palmares, é morto numa emboscada depois de traído por um aliado capturado, e a cabeça dele é exposta em praça pública no Recife. Palmares resistia havia quase um século na serra da Barriga, em Alagoas, e era o maior quilombo da colônia; o mocambo principal tinha caído no ano anterior para as tropas do bandeirante Domingos Jorge Velho.",
+    "fontes": [
+      "schwarcz-starling-brasil",
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1789-inconfidencia",
+    "data": "1789-03",
+    "titulo": "A Inconfidência Mineira é denunciada",
+    "ponto": [
+      -43.5,
+      -20.39
+    ],
+    "paises": [
+      "BRA",
+      "PRT"
+    ],
+    "textoMdx": "Joaquim Silvério dos Reis denuncia ao governador de Minas a conspiração de magistrados, padres, militares e proprietários que planejavam aproveitar a cobrança da derrama para proclamar uma república na capitania. Os conjurados são presos; só o alferes Joaquim José da Silva Xavier, o Tiradentes, tem a pena de morte mantida, e é enforcado no Rio em 1792.",
+    "fontes": [
+      "maxwell-conflicts-conspiracies",
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1808-abertura-dos-portos",
+    "data": "1808-01-28",
+    "titulo": "Abertura dos portos",
+    "ponto": [
+      -38.51,
+      -12.97
+    ],
+    "paises": [
+      "BRA",
+      "PRT",
+      "GBR"
+    ],
+    "textoMdx": "Seis dias depois de desembarcar em Salvador, o príncipe regente D. João abre os portos do Brasil ao comércio das nações amigas de Portugal. Termina o monopólio metropolitano que vigorava desde o começo da colonização, e quem entra de fato é a Grã-Bretanha, cuja marinha tinha escoltado a corte na travessia do Atlântico.",
+    "fontes": [
+      "carta-regia-abertura-portos-1808",
+      "dias-interiorizacao-metropole"
+    ]
+  },
+  {
+    "id": "bra-1888-lei-aurea",
+    "data": "1888-05-13",
+    "titulo": "Lei Áurea",
+    "ponto": [
+      -43.18,
+      -22.9
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "A princesa Isabel, regente, sanciona a lei de dois artigos que extingue a escravidão no Brasil, o último país das Américas a fazê-lo. Pouco mais de 700 mil pessoas ainda estavam escravizadas. A lei não prevê indenização aos senhores, nem terra, escola ou trabalho para os libertos; dezoito meses depois, a monarquia cai.",
+    "fontes": [
+      "schwarcz-starling-brasil",
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1889-proclamacao-da-republica",
+    "data": "1889-11-15",
+    "titulo": "Proclamação da República",
+    "ponto": [
+      -43.19,
+      -22.9
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Um levante militar comandado pelo marechal Deodoro da Fonseca derruba a monarquia no Rio de Janeiro, sem participação popular: o povo assistiu \"bestializado\", escreveu o republicano Aristides Lobo. D. Pedro II e a família partem para o exílio dois dias depois. A Constituição de 1891 adota o federalismo e o voto aberto, restrito aos alfabetizados.",
+    "fontes": [
+      "carvalho-bestializados",
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1937-estado-novo",
+    "data": "1937-11-10",
+    "titulo": "Golpe do Estado Novo",
+    "ponto": [
+      -43.18,
+      -22.93
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Com o pretexto de um plano comunista forjado, o Plano Cohen, Getúlio Vargas fecha o Congresso, cancela a eleição presidencial de 1938 e outorga uma constituição redigida por Francisco Campos. Começa o Estado Novo: os partidos são extintos, os governadores trocados por interventores e, a partir de 1939, a imprensa passa pela censura do DIP.",
+    "fontes": [
+      "fausto-historia-brasil",
+      "gomes-invencao-trabalhismo"
+    ]
+  },
+  {
+    "id": "bra-1954-suicidio-de-vargas",
+    "data": "1954-08-24",
+    "titulo": "Suicídio de Getúlio Vargas",
+    "ponto": [
+      -43.18,
+      -22.93
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Pressionado por militares que exigiam a renúncia depois do atentado contra Carlos Lacerda, Getúlio Vargas se mata com um tiro no peito no Palácio do Catete. A carta-testamento, lida no rádio, vira a multidão contra os adversários: jornais de oposição e a embaixada americana são atacados, e o golpe que se armava fica para dez anos depois.",
+    "fontes": [
+      "fausto-historia-brasil"
+    ]
+  },
+  {
+    "id": "bra-1960-inauguracao-de-brasilia",
+    "data": "1960-04-21",
+    "titulo": "Inauguração de Brasília",
+    "ponto": [
+      -47.86,
+      -15.8
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Juscelino Kubitschek inaugura a nova capital no Planalto Central, construída em 41 meses sobre o plano de Lúcio Costa, com edifícios de Oscar Niemeyer. A mudança cumpre uma previsão da Constituição de 1891 e desloca o centro político para o interior. A conta da obra aparece na inflação e na dívida externa dos anos seguintes.",
+    "fontes": [
+      "fausto-historia-brasil",
+      "schwarcz-starling-brasil"
+    ]
+  },
+  {
+    "id": "bra-1968-ai-5",
+    "data": "1968-12-13",
+    "titulo": "Ato Institucional nº 5",
+    "ponto": [
+      -43.19,
+      -22.94
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "O Conselho de Segurança Nacional aprova no Rio o Ato Institucional nº 5: o Congresso é fechado por tempo indeterminado, o presidente pode cassar mandatos e suspender direitos políticos, e o habeas corpus deixa de valer para crimes políticos. O ato vigora até o fim de 1978 e abre o período de maior uso da tortura pelo regime, documentado pela Comissão Nacional da Verdade.",
+    "fontes": [
+      "cnv-relatorio"
+    ]
+  },
+  {
+    "id": "bra-1988-constituicao",
+    "data": "1988-10-05",
+    "titulo": "Promulgação da Constituição de 1988",
+    "ponto": [
+      -47.86,
+      -15.8
+    ],
+    "paises": [
+      "BRA"
+    ],
+    "textoMdx": "Ulysses Guimarães promulga a nova Constituição chamando-a de \"Constituição cidadã\". O texto restabelece a eleição direta para presidente, abre o voto facultativo aos jovens de 16 e 17 anos, cria o Sistema Único de Saúde e define o racismo como crime inafiançável e imprescritível. Desde então ela recebeu mais de cem emendas.",
+    "fontes": [
+      "constituicao-1988"
+    ]
+  }
+]

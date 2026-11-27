@@ -1,0 +1,225 @@
+[
+  {
+    "id": "bfa-1757-fundacao-ouahigouya",
+    "data": "1757",
+    "titulo": "Naba Kango funda Ouahigouya",
+    "ponto": [
+      -2.42,
+      13.58
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "O naba Kango, soberano do reino mossi de Yatenga, funda Ouahigouya e faz dela a sede da corte. A nova capital concentra o poder do rei diante das linhagens rivais que disputavam o trono. Yatenga mantém corte e soberano próprios, separados do mogho naba de Uagadugu, até a chegada dos franceses, e Ouahigouya continua sendo a principal cidade do norte do país.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso"
+    ]
+  },
+  {
+    "id": "bfa-1888-binger-uagadugu",
+    "data": "1888",
+    "titulo": "Louis-Gustave Binger na corte de Uagadugu",
+    "ponto": [
+      -1.53,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "FRA"
+    ],
+    "textoMdx": "O explorador francês Louis-Gustave Binger chega a Uagadugu, sede do mogho naba, o soberano do maior dos reinos mossi, e sai sem o tratado de proteção que buscava. A viagem faz parte da disputa entre França, Grã-Bretanha e Alemanha pelo interior da curva do Níger, que se resolve oito anos depois pela ocupação militar do reino.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso"
+    ]
+  },
+  {
+    "id": "bfa-1896-ocupacao-uagadugu",
+    "data": "1896-09",
+    "titulo": "França ocupa Uagadugu",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "FRA"
+    ],
+    "textoMdx": "Uma coluna militar francesa ocupa Uagadugu, e o mogho naba Wobgo foge da capital para o território da Costa do Ouro. Os franceses incendeiam parte da cidade e, em 1897, põem no trono um parente dele, que aceita o protetorado. A ocupação encerra a independência do principal reino mossi e põe o território sob administração militar francesa.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso"
+    ]
+  },
+  {
+    "id": "bfa-1919-colonia-alto-volta",
+    "data": "1919-03-01",
+    "titulo": "Criação da colônia do Alto Volta",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "FRA"
+    ],
+    "textoMdx": "Um decreto francês separa da colônia do Alto Senegal-Níger o país mossi e os territórios vizinhos e cria a colônia do Alto Volta, com capital em Uagadugu. O primeiro governador, Édouard Hesling, organiza a cobrança do imposto per capita e o recrutamento de trabalhadores para obras públicas e para as plantações da costa. A divisão desenha, em linhas gerais, a fronteira do país de hoje.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1932-dissolucao-alto-volta",
+    "data": "1932-09-05",
+    "titulo": "França extingue a colônia do Alto Volta",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "CIV",
+      "MLI",
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "Por decreto, a França extingue a colônia do Alto Volta e reparte o território entre a Costa do Marfim, o Sudão Francês e o Níger. A maior parte do país mossi passa a ser administrada a partir de Abidjan, e o trabalho forçado da região é dirigido para as plantações e as obras da Costa do Marfim. A dissolução dura quinze anos.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1947-reconstituicao-alto-volta",
+    "data": "1947-09-04",
+    "titulo": "Lei francesa restabelece o Alto Volta",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "FRA"
+    ],
+    "textoMdx": "Uma lei francesa restabelece o Alto Volta com as fronteiras de 1932. A reconstituição atende à campanha do mogho naba Saga II e dos chefes mossi pela unidade do território e ao interesse de Paris em conter o Reagrupamento Democrático Africano, forte na Costa do Marfim. O território reconstituído é o que chega à independência treze anos depois.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1960-independencia",
+    "data": "1960-08-05",
+    "titulo": "Independência do Alto Volta",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA",
+      "FRA"
+    ],
+    "textoMdx": "O Alto Volta proclama a independência em Uagadugu, com Maurice Yaméogo como presidente. Yaméogo, da União Democrática Voltaica, dissolve os partidos de oposição nos anos seguintes e governa com partido único. O país conserva o nome colonial e a dependência do trabalho migrante na Costa do Marfim e em Gana, de onde vem parte da renda das famílias do planalto mossi.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso"
+    ]
+  },
+  {
+    "id": "bfa-1966-levante-janeiro",
+    "data": "1966-01-03",
+    "titulo": "Levante de 3 de janeiro derruba Yaméogo",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "Os sindicatos convocam greve geral contra o plano de austeridade de Maurice Yaméogo, que cortava salários do funcionalismo. Milhares de manifestantes ocupam as ruas de Uagadugu, e o presidente entrega o poder ao chefe do Estado-Maior, tenente-coronel Sangoulé Lamizana. O levante inaugura o padrão das décadas seguintes: mobilização sindical nas ruas e o exército como árbitro do poder.",
+    "fontes": [
+      "mcfarland-rupley-burkina-faso",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1983-sankara-poder",
+    "data": "1983-08-04",
+    "titulo": "Thomas Sankara chega ao poder",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "Tropas comandadas pelo capitão Blaise Compaoré marcham de Pô até Uagadugu e derrubam o governo de Jean-Baptiste Ouédraogo. O capitão Thomas Sankara, em prisão domiciliar desde maio, assume a presidência do Conselho Nacional da Revolução. O novo regime cria os Comitês de Defesa da Revolução, faz campanhas de vacinação e de plantio de árvores e, um ano depois, troca o nome do país para Burkina Faso.",
+    "fontes": [
+      "ernest-harsch-sankara",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1987-assassinato-sankara",
+    "data": "1987-10-15",
+    "titulo": "Assassinato de Thomas Sankara",
+    "ponto": [
+      -1.51,
+      12.37
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "Um comando armado mata Thomas Sankara e doze colaboradores na sede do Conselho da Entente, em Uagadugu. Blaise Compaoré assume o poder e anuncia uma \"retificação\" da revolução, que desmonta os Comitês de Defesa da Revolução e reaproxima o país da França e do Fundo Monetário Internacional. Compaoré governa os 27 anos seguintes.",
+    "fontes": [
+      "ernest-harsch-sankara",
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-1998-assassinato-norbert-zongo",
+    "data": "1998-12-13",
+    "titulo": "Assassinato de Norbert Zongo",
+    "ponto": [
+      -1.77,
+      11.55
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "O jornalista Norbert Zongo, diretor do semanário L'Indépendant, é encontrado morto com três acompanhantes num carro incendiado perto de Sapouy. Zongo investigava a morte do motorista de François Compaoré, irmão do presidente. O crime provoca as maiores manifestações em uma década, e uma comissão independente aponta seis membros da guarda presidencial como suspeitos.",
+    "fontes": [
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-2014-queda-compaore",
+    "data": "2014-10-31",
+    "titulo": "Insurreição popular derruba Compaoré",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "Manifestantes invadem e incendeiam a Assembleia Nacional em 30 de outubro, dia em que os deputados iam votar a emenda que permitia a Blaise Compaoré disputar mais um mandato. No dia seguinte, Compaoré renuncia e foge para a Costa do Marfim. Um governo de transição chefiado por Michel Kafando assume e convoca eleições, vencidas em 2015 por Roch Marc Christian Kaboré.",
+    "fontes": [
+      "harsch-burkina-faso-2017"
+    ]
+  },
+  {
+    "id": "bfa-2015-golpe-rsp",
+    "data": "2015-09-16",
+    "titulo": "Golpe do Regimento de Segurança Presidencial",
+    "ponto": [
+      -1.52,
+      12.37
+    ],
+    "paises": [
+      "BFA"
+    ],
+    "textoMdx": "Soldados do Regimento de Segurança Presidencial, a antiga guarda de Compaoré, prendem o presidente interino Michel Kafando e o primeiro-ministro Isaac Zida durante uma reunião de gabinete em Uagadugu. O general Gilbert Diendéré se declara chefe do novo regime. Greves, barricadas e o avanço de unidades do exército vindas do interior obrigam os golpistas a recuar em uma semana, e o regimento é dissolvido.",
+    "fontes": [
+      "harsch-burkina-faso-2017"
+    ]
+  }
+]

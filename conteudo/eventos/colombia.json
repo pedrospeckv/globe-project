@@ -1,0 +1,257 @@
+[
+  {
+    "id": "col-1781-comuneros",
+    "data": "1781-03-16",
+    "titulo": "Revolta dos Comuneros em Socorro",
+    "ponto": [
+      -73.26,
+      6.47
+    ],
+    "paises": [
+      "COL",
+      "ESP"
+    ],
+    "textoMdx": "Em Socorro, uma multidão liderada por Manuela Beltrán rasga o edital de novos impostos do regente visitador Gutiérrez de Piñeres. A revolta dos Comuneros reúne milhares de pessoas, que marcham sobre Santa Fé. Em junho, as autoridades assinam em Zipaquirá capitulações que suspendem os impostos; o vice-rei as anula meses depois, e o líder José Antonio Galán é executado em 1782.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1810-grito-de-independencia",
+    "data": "1810-07-20",
+    "titulo": "O 20 de julho em Santa Fé",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL",
+      "ESP"
+    ],
+    "textoMdx": "Uma briga por um vaso emprestado entre o comerciante espanhol José González Llorente e criollos de Santa Fé vira tumulto na praça principal. À noite, o cabildo forma uma Junta Suprema, que dias depois depõe o vice-rei Antonio Amar y Borbón. Seguem-se anos de disputa entre centralistas e federalistas, a Pátria Boba, encerrada pela reconquista espanhola de Pablo Morillo em 1816.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1819-boyaca",
+    "data": "1819-08-07",
+    "titulo": "Batalha de Boyacá",
+    "ponto": [
+      -73.36,
+      5.45
+    ],
+    "paises": [
+      "COL",
+      "VEN",
+      "ESP"
+    ],
+    "textoMdx": "Depois de atravessar os Andes pelo páramo de Pisba, o exército de Simón Bolívar e Francisco de Paula Santander derrota as forças realistas de José María Barreiro na ponte de Boyacá. O vice-rei foge de Santa Fé, que os patriotas ocupam três dias depois. Em dezembro, o congresso de Angostura proclama a República da Colômbia, unindo Nova Granada e Venezuela.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1821-congresso-de-cucuta",
+    "data": "1821-08-30",
+    "titulo": "Constituição de Cúcuta",
+    "ponto": [
+      -72.47,
+      7.83
+    ],
+    "paises": [
+      "COL",
+      "VEN",
+      "ECU"
+    ],
+    "textoMdx": "O Congresso reunido em Villa del Rosario de Cúcuta aprova a constituição da Colômbia, a que os historiadores chamam Grã-Colômbia: república centralista com capital em Bogotá, unindo Nova Granada, Venezuela e, a partir de 1822, Quito. O mesmo congresso aprova a liberdade de ventre para os filhos de escravizadas e elege Bolívar presidente e Santander vice-presidente.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1851-abolicao-da-escravidao",
+    "data": "1851-05-21",
+    "titulo": "Lei de abolição da escravidão",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "O Congresso, no governo liberal de José Hilario López, aprova a lei que liberta todos os escravizados da república a partir de 1º de janeiro de 1852, com indenização paga aos proprietários. Escravistas do Cauca reagem com uma rebelião conservadora no mesmo ano, derrotada pelo governo. A abolição faz parte das reformas liberais de meados do século, com a expulsão dos jesuítas e o fim do monopólio do tabaco.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1863-constituicao-de-rionegro",
+    "data": "1863-05-08",
+    "titulo": "Constituição de Rionegro",
+    "ponto": [
+      -75.37,
+      6.15
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Depois de vencer a guerra civil de 1860 a 1862, os liberais de Tomás Cipriano de Mosquera reunidos em Rionegro aprovam uma constituição que cria os Estados Unidos da Colômbia: nove estados soberanos, com forças armadas próprias, um presidente federal com mandato de dois anos e ampla liberdade de imprensa e de comércio de armas. O regime federal dura até a Regeneração de 1886.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1886-constituicao",
+    "data": "1886-08-05",
+    "titulo": "Constituição da Regeneração",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Sob Rafael Núñez e o conservador Miguel Antonio Caro, a nova constituição substitui os estados soberanos por departamentos dirigidos de Bogotá, estende o mandato presidencial para seis anos e devolve à Igreja católica o lugar de religião da nação, com a educação sob a sua orientação a partir da concordata de 1887. Com reformas, vigora até 1991.",
+    "fontes": [
+      "bushnell-colombia",
+      "palacios-colombia"
+    ]
+  },
+  {
+    "id": "col-1928-massacre-das-bananeiras",
+    "data": "1928-12-06",
+    "titulo": "Massacre das bananeiras em Ciénaga",
+    "ponto": [
+      -74.25,
+      11.01
+    ],
+    "paises": [
+      "COL",
+      "USA"
+    ],
+    "textoMdx": "Tropas do Exército abrem fogo contra trabalhadores em greve contra a United Fruit Company reunidos na praça da estação de Ciénaga, no Magdalena. O número de mortos é discutido até hoje, de algumas dezenas a centenas. As denúncias do deputado Jorge Eliécer Gaitán no Congresso, em 1929, desgastam a hegemonia conservadora, que perde a presidência para os liberais em 1930.",
+    "fontes": [
+      "palacios-colombia",
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1948-bogotazo",
+    "data": "1948-04-09",
+    "titulo": "Assassinato de Gaitán e o Bogotazo",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "O líder liberal Jorge Eliécer Gaitán é morto a tiros no centro de Bogotá. A multidão lincha o assassino e passa dias saqueando e incendiando a cidade, com centenas de mortos ou mais, conforme a estimativa. O Bogotazo acelera a Violência, o conflito entre liberais e conservadores que mata, segundo as estimativas correntes, cerca de 200 mil pessoas até o começo dos anos 1960.",
+    "fontes": [
+      "palacios-colombia",
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1958-frente-nacional",
+    "data": "1958-08-07",
+    "titulo": "Posse do primeiro presidente da Frente Nacional",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Alberto Lleras Camargo toma posse como o primeiro presidente da Frente Nacional, o pacto entre os partidos Liberal e Conservador aprovado em plebiscito em dezembro de 1957. Por dezesseis anos, os dois partidos alternam a presidência e dividem meio a meio os cargos públicos, excluindo os demais. O arranjo encerra a violência partidária e fecha o sistema político a terceiras forças.",
+    "fontes": [
+      "palacios-colombia",
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1964-marquetalia",
+    "data": "1964-05",
+    "titulo": "Operação contra Marquetalia",
+    "ponto": [
+      -75.82,
+      3.12
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "O Exército lança uma operação contra Marquetalia, no sul do Tolima, um dos núcleos camponeses armados de origem comunista que o governo chama de repúblicas independentes. Os combatentes de Manuel Marulanda escapam do cerco. Em 1966, o grupo se organiza como Forças Armadas Revolucionárias da Colômbia, as FARC, guerrilha que só entrega as armas depois do acordo de 2016.",
+    "fontes": [
+      "palacios-colombia",
+      "comision-verdad-colombia"
+    ]
+  },
+  {
+    "id": "col-1985-palacio-da-justica",
+    "data": "1985-11-06",
+    "titulo": "Tomada e retomada do Palácio da Justiça",
+    "ponto": [
+      -74.076,
+      4.598
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Um comando do M-19 toma o Palácio da Justiça, na praça de Bolívar, e faz reféns juízes da Corte Suprema. O Exército retoma o prédio em cerca de 28 horas, com tanques e um incêndio que destrói o edifício e os seus arquivos. Morrem perto de cem pessoas, entre elas onze magistrados da Corte, e há pessoas desaparecidas desde a retomada, casos que a Justiça colombiana ainda investiga.",
+    "fontes": [
+      "comision-verdad-colombia",
+      "palacios-colombia"
+    ]
+  },
+  {
+    "id": "col-1991-constituicao",
+    "data": "1991-07-04",
+    "titulo": "Promulgada a Constituição de 1991",
+    "ponto": [
+      -74.07,
+      4.6
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "A Assembleia Nacional Constituinte, eleita em 1990 com a presença do M-19 desmobilizado, de indígenas e de evangélicos, promulga a constituição que substitui a de 1886. Ela define a Colômbia como Estado social de direito, cria a Corte Constitucional e a ação de tutela, reconhece a nação como pluriétnica e proíbe a extradição de colombianos, ponto revogado em 1997.",
+    "fontes": [
+      "palacios-colombia",
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "id": "col-1993-morte-de-escobar",
+    "data": "1993-12-02",
+    "titulo": "Morte de Pablo Escobar em Medellín",
+    "ponto": [
+      -75.57,
+      6.25
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Pablo Escobar, chefe do cartel de Medellín, é morto pela polícia num telhado de Medellín, dezesseis meses depois de fugir da prisão de La Catedral. Com ele termina a campanha de bombas do cartel contra o Estado, que incluiu a derrubada de um avião da Avianca em 1989. O negócio da cocaína passa ao cartel de Cali e, nos anos seguintes, a grupos armados como paramilitares e guerrilhas.",
+    "fontes": [
+      "palacios-colombia"
+    ]
+  },
+  {
+    "id": "col-2016-acordo-do-teatro-colon",
+    "data": "2016-11-24",
+    "titulo": "Assinatura do Acordo Final com as FARC",
+    "ponto": [
+      -74.075,
+      4.597
+    ],
+    "paises": [
+      "COL"
+    ],
+    "textoMdx": "Depois da rejeição do primeiro texto no plebiscito de 2 de outubro, por menos de um ponto percentual, o governo de Juan Manuel Santos e as FARC assinam no Teatro Colón, em Bogotá, um acordo revisado, aprovado pelo Congresso dias depois. Ele prevê a entrega das armas, a transformação das FARC em partido político, a Jurisdição Especial para a Paz e uma reforma rural integral.",
+    "fontes": [
+      "acordo-final-colombia-2016",
+      "comision-verdad-colombia"
+    ]
+  }
+]

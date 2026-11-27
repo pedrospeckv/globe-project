@@ -1,0 +1,130 @@
+[
+  {
+    "id": "gab-1849-fundacao-libreville",
+    "data": "1849",
+    "titulo": "Fundação de Libreville",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em 1849, a marinha francesa funda Libreville no estuário do rio Komo para receber africanos libertados de navios negreiros capturados. A cidade cresce como ponto de comércio e de fixação de ex-escravizados, que adotam o francês e o catolicismo. A fundação inaugura a presença francesa que dura até a independência.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-1960-independencia",
+    "data": "1960-08-17",
+    "titulo": "Independência do Gabão",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em 17 de agosto de 1960, o Gabão torna-se independente da França, com Léon M'ba como chefe de governo; ele se torna presidente em 1961. A independência mantém tropas e acordos econômicos franceses no país. A política se concentra em torno de M'ba e do partido que ele lidera, e o Gabão segue na zona de influência francesa da África Central.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-1964-golpe-m-ba",
+    "data": "1964-02",
+    "titulo": "Golpe contra Léon M'ba e restituição por tropas francesas",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em fevereiro de 1964, militares tomam Libreville e prendem Léon M'ba. Tropas francesas enviadas ao país o recolocam no cargo em poucos dias. A intervenção mostra a dependência do governo gabonês em relação à França e reforça o vínculo militar entre os dois países, que se mantém nas décadas seguintes.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-1967-omar-bongo",
+    "data": "1967-12-02",
+    "titulo": "Omar Bongo assume a presidência",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Depois da morte de M'ba, em novembro de 1967, o vice-presidente Albert-Bernard Bongo assume a presidência. Ele muda o nome para Omar Bongo e governa até a morte, em 2009. Seu regime se apoia no partido único e em acordos com a França, e a sucessão dele segue a lógica familiar.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-1968-partido-unico",
+    "data": "1968",
+    "titulo": "Partido único no Gabão",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em 1968, o Gabão passa a ter partido único, o Partido Democrático Gabonês, que concentra a vida política até 1990. A oposição é colocada na ilegalidade e os sindicatos perdem autonomia. O partido se torna a máquina de controle do regime de Omar Bongo.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-1990-conferencia-nacional",
+    "data": "1990-03",
+    "titulo": "Conferência Nacional e fim do partido único",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em março de 1990, a Conferência Nacional reúne partidos e sociedade civil em Libreville e aprova o fim do partido único e a transição ao pluripartidarismo. Bongo aceita as mudanças e legaliza a oposição, mas mantém a dominância eleitoral do partido governista. O regime sobrevive à abertura política.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-2009-ali-bongo-posse",
+    "data": "2009-10-16",
+    "titulo": "Ali Bongo toma posse depois da morte do pai",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em 16 de outubro de 2009, Ali Bongo, filho de Omar, toma posse como presidente depois de uma eleição disputada, realizada após a morte do pai. A sucessão dentro da família mantém a dinastia Bongo no poder. A oposição contesta o resultado, e protestos, sobretudo em Port-Gentil, são reprimidos.",
+    "fontes": [
+      "gardinier-yates-gabao"
+    ]
+  },
+  {
+    "id": "gab-2023-golpe-militar",
+    "data": "2023-08-30",
+    "titulo": "Golpe militar e prisão de Ali Bongo",
+    "ponto": [
+      9.45,
+      0.39
+    ],
+    "paises": [
+      "GAB"
+    ],
+    "textoMdx": "Em 30 de agosto de 2023, oficiais da Guarda Republicana anunciam a tomada do poder horas depois de a comissão eleitoral declarar a vitória de Ali Bongo, que buscava um terceiro mandato. Bongo é colocado em prisão domiciliar. Brice Oligui Nguema, comandante da Guarda Republicana e primo de Bongo, é designado chefe da transição, e o resultado eleitoral é anulado. Termina assim o domínio de 55 anos da família.",
+    "fontes": [
+      "pbs-golpe-gabao-2023"
+    ]
+  }
+]

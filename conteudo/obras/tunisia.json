@@ -1,0 +1,71 @@
+[
+  {
+    "id": "tun-1377-muqaddimah",
+    "titulo": "Muqaddimah (Introdução à história)",
+    "tituloOriginal": "المقدمة",
+    "autor": "Ibn Khaldun",
+    "data": "1377",
+    "paises": [
+      "TUN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ibn Khaldun, nascido em Túnis, escreveu a introdução de sua história universal em 1377, no castelo de Qal'at Ibn Salama, na atual Argélia. Propõe uma teoria da ascensão e queda das dinastias, em que a solidariedade de grupo aparece como motor do poder.",
+    "fontes": [
+      "britannica-ibn-khaldun"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tun-1953-estatua-de-sal",
+    "titulo": "A estátua de sal",
+    "tituloOriginal": "La Statue de sel",
+    "autor": "Albert Memmi",
+    "data": "1953",
+    "paises": [
+      "TUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance autobiográfico de Albert Memmi, judeu de Túnis, publicado em francês em 1953. Passa no bairro pobre da capital e na escola francesa do protetorado, entre muçulmanos, europeus e a família. Recebeu o Prêmio de Cartago e o Prêmio Fénéon.",
+    "fontes": [
+      "britannica-albert-memmi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tun-1957-retrato-do-colonizado",
+    "titulo": "Retrato do colonizado",
+    "tituloOriginal": "Portrait du colonisé",
+    "autor": "Albert Memmi",
+    "data": "1957",
+    "paises": [
+      "TUN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaio de Albert Memmi publicado em Paris em 1957, ano em que a Tunísia proclama a república. Descreve os papéis do colonizador e do colonizado e o modo como cada um fica preso ao outro. Saiu um ano depois da independência do protetorado francês.",
+    "fontes": [
+      "britannica-albert-memmi"
+    ],
+    "eventos": [
+      "tun-1956-independencia"
+    ]
+  },
+  {
+    "id": "tun-2014-o-italiano",
+    "titulo": "O italiano",
+    "tituloOriginal": "الطلياني",
+    "autor": "Shukri al-Mabkhout",
+    "data": "2014",
+    "paises": [
+      "TUN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de estreia de Shukri al-Mabkhout, publicado em 2014 pela Dar al-Tanweer. O protagonista, apelidado de Italiano, atravessa a passagem do governo de Bourguiba ao de Ben Ali. O autor disse tê-lo escrito a partir do levante de 2011. Ganhou o prêmio internacional de ficção árabe em 2015.",
+    "fontes": [
+      "guardian-mabkhout-italiano"
+    ],
+    "eventos": [
+      "tun-1987-golpe-ben-ali",
+      "tun-2011-fuga-ben-ali"
+    ]
+  }
+]

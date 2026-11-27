@@ -1,0 +1,97 @@
+[
+  {
+    "id": "pol-1455-annales-dlugosz",
+    "titulo": "Anais ou crônicas do ilustre reino da Polônia",
+    "tituloOriginal": "Annales seu cronici incliti regni Poloniae",
+    "autor": "Jan Długosz",
+    "data": "1455",
+    "paises": [
+      "POL"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica latina do reino da Polônia, composta por Jan Długosz entre cerca de 1455 e 1480, com a história dos reis desde as origens até o tempo do autor. Saiu impressa só depois da sua morte, em edições incompletas, e por séculos serviu de referência para a história nacional.",
+    "fontes": [
+      "britannica-annales-dlugosz"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-1580-treny",
+    "titulo": "Trenos",
+    "tituloOriginal": "Treny",
+    "autor": "Jan Kochanowski",
+    "data": "1580",
+    "paises": [
+      "POL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Dezenove poemas em forma de elegia sobre a morte de uma filha pequena do poeta, publicados em Cracóvia em 1580. Escritos em polonês, levaram a crítica da época a estranhar que uma dor privada usasse a forma reservada a grandes homens e grandes feitos.",
+    "fontes": [
+      "britannica-literatura-polonesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-1834-pan-tadeusz",
+    "titulo": "Pan Tadeusz",
+    "tituloOriginal": "Pan Tadeusz, czyli ostatni zajazd na Litwie",
+    "autor": "Adam Mickiewicz",
+    "data": "1834",
+    "paises": [
+      "POL"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em doze livros sobre a fidalguia polonesa e lituana às vésperas da guerra de 1812. Mickiewicz escreveu no exílio e publicou em Paris, em 1834, quando a Polônia estava partilhada entre Rússia, Prússia e Áustria. O poema fixa os solares da Lituânia como memória de um país sem Estado.",
+    "fontes": [
+      "britannica-mickiewicz"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-1937-ferdydurke",
+    "titulo": "Ferdydurke",
+    "autor": "Witold Gombrowicz",
+    "data": "1937",
+    "paises": [
+      "POL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um adulto arrastado de volta à escola, onde as formas sociais o prendem à imaturidade. Publicado em Varsóvia pela Rój em 1937, com capa e ilustrações de Bruno Schulz, saiu dois anos antes da invasão que levou Gombrowicz a ficar exilado na Argentina.",
+    "fontes": [
+      "britannica-literatura-polonesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-1948-popiol-i-diament",
+    "titulo": "Cinzas e diamantes",
+    "tituloOriginal": "Popiół i diament",
+    "autor": "Jerzy Andrzejewski",
+    "data": "1948",
+    "paises": [
+      "POL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre o último dia da guerra em uma cidadezinha polonesa, centrado num jovem guerrilheiro anticomunista encarregado de matar um dirigente comunista. Publicado em Varsóvia pela Czytelnik em 1948, depois de uma versão em folhetim em 1947, retrata a Polônia que se reorganizava sob o novo regime.",
+    "fontes": [
+      "britannica-ashes-and-diamonds"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-1953-mente-cativa",
+    "titulo": "Mente cativa",
+    "tituloOriginal": "Zniewolony umysł",
+    "autor": "Czesław Miłosz",
+    "data": "1953",
+    "paises": [
+      "POL"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Nove ensaios sobre intelectuais da Europa Central e Oriental que aceitaram a doutrina comunista depois de 1945, escritos em Paris em 1951 e 1952. Saiu em Paris em 1953 e, no mesmo ano, em inglês pela Secker & Warburg.",
+    "fontes": [
+      "britannica-literatura-polonesa"
+    ],
+    "eventos": []
+  }
+]

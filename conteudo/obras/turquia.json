@@ -1,0 +1,96 @@
+[
+  {
+    "id": "tur-1872-taassuk-i-talat-ve-fitnat",
+    "titulo": "Os amores de Talat e Fıtnat",
+    "tituloOriginal": "Taaşşuk-ı Talat ve Fıtnat",
+    "autor": "Şemseddin Sami",
+    "data": "1872",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em turco otomano, publicado em folhetim no jornal Hadika em 1872 e 1873 e em livro em 1875. Critica os casamentos arranjados e a condição das mulheres na sociedade muçulmana otomana da época das reformas do Tanzimat.",
+    "fontes": [
+      "britannica-turkish-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1922-atesten-gomlek",
+    "titulo": "A camisa de fogo",
+    "tituloOriginal": "Ateşten Gömlek",
+    "autor": "Halide Edib Adıvar",
+    "data": "1922",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a guerra da independência turca, escrito por uma autora que participou dela. Saiu em folhetim no jornal İkdam, de junho a agosto de 1922, e acompanha uma jovem que trabalha pela libertação do país e é disputada por dois homens.",
+    "fontes": [
+      "britannica-halide-edib"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1932-yaban",
+    "titulo": "Yaban",
+    "autor": "Yakup Kadri Karaosmanoğlu",
+    "data": "1932",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um oficial ferido na guerra da independência que vai viver numa aldeia da Anatólia e encontra camponeses que o tratam como estranho. Publicado em 1932, expõe a distância entre o intelectual kemalista e o campo que a República dizia representar.",
+    "fontes": [
+      "britannica-yakup-kadri"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1937-kuyucakli-yusuf",
+    "titulo": "Kuyucaklı Yusuf",
+    "autor": "Sabahattin Ali",
+    "data": "1937",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de uma pequena cidade do interior anatoliano, inspirado em um homem que o autor conheceu na prisão de Aydın, em 1931. Publicado em livro em 1937, costuma ser lido como crítica social de esquerda ao projeto kemalista.",
+    "fontes": [
+      "ktb-sabahattin-ali"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1955-ince-memed",
+    "titulo": "Memed, o magro",
+    "tituloOriginal": "İnce Memed",
+    "autor": "Yaşar Kemal",
+    "data": "1955",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um camponês da Anatólia foge para as montanhas depois de ser oprimido pelos senhores locais, os agas, e vira bandido. Primeiro romance longo de Yaşar Kemal, publicado em 1955, expõe a estrutura de poder do campo turco e teve duas sequências.",
+    "fontes": [
+      "britannica-turkish-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-2002-kar",
+    "titulo": "Neve",
+    "tituloOriginal": "Kar",
+    "autor": "Orhan Pamuk",
+    "data": "2002",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance ambientado em Kars, cidade de fronteira no nordeste turco, para onde um poeta exilado volta durante eleições locais e uma onda de suicídios. Publicado em 2002, mostra o embate entre laicos e islamitas no período em que o partido de Erdoğan chegava ao poder.",
+    "fontes": [
+      "britannica-turkish-literature"
+    ],
+    "eventos": []
+  }
+]

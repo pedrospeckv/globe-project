@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ukr-1798-eneida",
+    "titulo": "Eneida",
+    "tituloOriginal": "Енеїда",
+    "autor": "Ivan Kotliarevsky",
+    "data": "1798",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Paródia burlesca da Eneida de Virgílio, em que os heróis troianos viram cossacos e falam ucraniano popular. As três primeiras partes saíram em 1798, sob o Império Russo, e a obra costuma ser apontada como o início da literatura ucraniana moderna.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ukr-1840-kobzar",
+    "titulo": "Kobzar",
+    "tituloOriginal": "Кобзар",
+    "autor": "Taras Shevchenko",
+    "data": "1840",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeira coletânea de poemas de Taras Shevchenko, escrita em ucraniano por um ex-servo do Império Russo. Os poemas tratam da história cossaca e da opressão russa, e a crítica costuma apontar o livro como marco da poesia ucraniana do século XIX.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ukr-1928-misto",
+    "titulo": "A cidade",
+    "tituloOriginal": "Місто",
+    "autor": "Valerian Pidmohylny",
+    "data": "1928",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance urbano sobre um rapaz que vem do campo para Kiev no início da década de 1920 e sobe na vida literária da cidade. Publicado em 1928, mostra Kiev durante a política soviética de ucranização; o autor foi fuzilado em 1937.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ukr-2010-voroshilovgrad",
+    "titulo": "Voroshilovgrad",
+    "tituloOriginal": "Ворошиловград",
+    "autor": "Serhiy Zhadan",
+    "data": "2010",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Serhiy Zhadan, publicado em Kharkiv em 2010 e premiado naquele ano como livro ucraniano do ano pela BBC. Acompanha a juventude de uma cidade do leste ucraniano que, depois do fim da União Soviética, perde sua antiga identidade industrial.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": []
+  }
+]

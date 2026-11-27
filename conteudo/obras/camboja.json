@@ -1,0 +1,70 @@
+[
+  {
+    "id": "khm-2000-primeiro-mataram-meu-pai",
+    "titulo": "Primeiro mataram meu pai",
+    "tituloOriginal": "First They Killed My Father",
+    "autor": "Loung Ung",
+    "data": "2000",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Loung Ung, criança levada pelo regime do Khmer Vermelho entre os cinco e os nove anos. Publicada em 2000 nos Estados Unidos por uma autora cambojano-americana, descreve a evacuação de Phnom Penh, a perda da família e o período de 1975 a 1980.",
+    "fontes": [
+      "kirkus-first-they-killed"
+    ],
+    "eventos": [
+      "khm-1975-evacuacao-phnom-penh"
+    ]
+  },
+  {
+    "id": "khm-1987-as-folhas-que-caem-das-arvores",
+    "titulo": "As folhas que caem das árvores",
+    "tituloOriginal": "Slik jhoe cak maek",
+    "autor": "Kong Boun Chhouen",
+    "data": "1987",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Kong Boun Chhouen publicado em 1987, na República Popular do Kampuchea. A menina Vanny, de sete anos, vive o Khmer Vermelho e é salva da execução por tropas vietnamitas, como em outros romances desses anos sobre a guerra.",
+    "fontes": [
+      "britannica-literatura-khmer"
+    ],
+    "eventos": [
+      "khm-1979-tomada-phnom-penh"
+    ]
+  },
+  {
+    "id": "khm-1990-desastre-no-campo-de-batalha-do-amor",
+    "titulo": "Desastre no campo de batalha do amor",
+    "tituloOriginal": "Vipatti knun samarabhumi sneha",
+    "autor": "Duong Ratha",
+    "data": "1990",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Duong Ratha, escrito nos Estados Unidos e publicado em 1990. A Britannica o distingue de outros livros de exílio porque descreve a vida nas zonas de libertação do Khmer Vermelho antes da queda de Phnom Penh, em 1975.",
+    "fontes": [
+      "britannica-literatura-khmer"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "khm-1996-as-ondas",
+    "titulo": "As ondas",
+    "tituloOriginal": "Ralak pok khsac",
+    "autor": "Mao Somnang",
+    "data": "1996",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mao Somnang publicado em 1996 e premiado. Uma órfã pobre atravessa uma série de obstáculos até o amor, no enredo sentimental que ocupa o lugar da ficção política dos anos 1980. A autora, roteirista de televisão, apoia a história em diálogos e tramas laterais.",
+    "fontes": [
+      "britannica-literatura-khmer"
+    ],
+    "eventos": []
+  }
+]

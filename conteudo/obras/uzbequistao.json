@@ -1,0 +1,50 @@
+[
+  {
+    "id": "uzb-1485-khamsa",
+    "titulo": "Khamsa (Quinteto)",
+    "tituloOriginal": "Khamsa",
+    "autor": "Alisher Navoi",
+    "data": "1485",
+    "paises": [
+      "UZB"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Quinteto de poemas narrativos em turco chagatai, escrito como resposta aos grandes quintetos persas de Nizami e Amir Khusraw Dihlavi. Navoi completou a obra em 1485, e um manuscrito copiado no mesmo ano sobrevive, mostrando a poesia erudita da corte timúrida em língua turca.",
+    "fontes": [
+      "scitepress-navoi-khamsa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "uzb-1913-padarkush",
+    "titulo": "O parricida",
+    "tituloOriginal": "Padarkush",
+    "autor": "Mahmudkhoja Behbudi",
+    "data": "1913",
+    "paises": [
+      "UZB"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça sobre um filho que mata o pai, escrita em 1911 no Turquestão russo. A publicação atrasou dois anos por causa da censura, e a encenação, em 1913 ou 1914, marca o início do teatro moderno na Ásia Central de língua turca.",
+    "fontes": [
+      "iranica-behbudi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "uzb-1926-otkan-kunlar",
+    "titulo": "Os dias passados",
+    "tituloOriginal": "O'tkan kunlar",
+    "autor": "Abdulla Qodiriy",
+    "data": "1926",
+    "paises": [
+      "UZB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico ambientado no canato de Kokand do século XIX, sobre uma disputa amorosa e política entre famílias. Saiu em capítulos na revista Inqilob a partir de 1922 e em livro em 1926, e costuma ser apontado como o primeiro romance longo em uzbeque.",
+    "fontes": [
+      "calvert-qodiriy-bygone-days"
+    ],
+    "eventos": []
+  }
+]

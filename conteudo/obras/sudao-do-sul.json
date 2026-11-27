@@ -1,0 +1,71 @@
+[
+  {
+    "id": "ssd-1969-fixions",
+    "titulo": "Fixions e outras histórias",
+    "tituloOriginal": "Fixions, & other stories",
+    "autor": "Taban lo Liyong",
+    "data": "1969",
+    "paises": [
+      "SSD"
+    ],
+    "genero": "conto",
+    "textoMdx": "Narrativas curtas de Taban lo Liyong publicadas em Londres pela Heinemann em 1969, na African Writers Series. O autor nasceu em 1938 em Kajo Kaji, hoje no Sudão do Sul, e a Britannica descreve esses textos como narrativas imaginativas, escritas depois do mestrado na Universidade de Iowa.",
+    "fontes": [
+      "britannica-taban-lo-liyong",
+      "ol-fixions-outras-historias"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ssd-1972-outro-negro-morto",
+    "titulo": "Outro negro morto",
+    "tituloOriginal": "Another Nigger Dead",
+    "autor": "Taban lo Liyong",
+    "data": "1972",
+    "paises": [
+      "SSD"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Taban lo Liyong publicados em Londres pela Heinemann em 1972, número 116 da African Writers Series. O autor nasceu em Kajo Kaji, cresceu no norte de Uganda e, no fim dos anos 1960, trabalhava no departamento de literatura da Universidade de Nairóbi.",
+    "fontes": [
+      "britannica-taban-lo-liyong",
+      "ol-outro-negro-morto"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ssd-2013-ha-um-pais",
+    "titulo": "Há um país",
+    "tituloOriginal": "There Is a Country: New Fiction from the New Nation of South Sudan",
+    "autor": "Nyuol Lueth Tong (org.)",
+    "data": "2013",
+    "paises": [
+      "SSD"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de oito textos de autores do Sudão do Sul, organizada por Nyuol Lueth Tong e publicada em 2013 pela McSweeney's. A edição se apresenta como a primeira do gênero no país recém-independente e trata de guerra, deslocamento, juventude e morte.",
+    "fontes": [
+      "ol-ha-um-pais"
+    ],
+    "eventos": [
+      "ssd-2011-independencia"
+    ]
+  },
+  {
+    "id": "ssd-2021-depois-de-troia",
+    "titulo": "Depois de Troia",
+    "tituloOriginal": "After Troy",
+    "autor": "Taban lo Liyong",
+    "data": "2021",
+    "paises": [
+      "SSD"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Taban lo Liyong publicado em 2021 pela Deep South, em Grahamstown, na África do Sul. Reelabora a Odisseia e a Oresteia em torno do regresso de Odisseu e Agamêmnon. O autor, nascido em Kajo Kaji, publica o livro com o Sudão do Sul já independente.",
+    "fontes": [
+      "ol-depois-de-troia",
+      "britannica-taban-lo-liyong"
+    ],
+    "eventos": []
+  }
+]

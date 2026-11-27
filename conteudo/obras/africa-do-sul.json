@@ -1,0 +1,66 @@
+[
+  {
+    "id": "zaf-1883-historia-de-uma-fazenda-africana",
+    "titulo": "História de uma fazenda africana",
+    "tituloOriginal": "The Story of an African Farm",
+    "autor": "Olive Schreiner",
+    "data": "1883",
+    "paises": [
+      "ZAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre crianças e jovens numa fazenda do Karoo, na Colônia do Cabo. Publicado em Londres em 1883 sob o pseudônimo masculino de Ralph Iron, foi um sucesso imediato e discute religião, gênero e a vida numa sociedade colonial do interior sul-africano.",
+    "fontes": [
+      "britannica-schreiner"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zaf-1930-mhudi",
+    "titulo": "Mhudi",
+    "tituloOriginal": "Mhudi",
+    "autor": "Sol Plaatje",
+    "data": "1930",
+    "paises": [
+      "ZAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico sobre a migração e a guerra dos ndebele de Mzilikazi nos anos 1830. Escrito em 1919 e publicado em 1930, é um dos primeiros romances em inglês escritos por um sul-africano negro.",
+    "fontes": [
+      "britannica-plaatje"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zaf-1948-chore-amado-pais",
+    "titulo": "Chore, amado país",
+    "tituloOriginal": "Cry, the Beloved Country",
+    "autor": "Alan Paton",
+    "data": "1948",
+    "paises": [
+      "ZAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um pastor zulu viaja de Natal a Joanesburgo à procura do filho e encontra um país dividido pela segregação. Publicado no início de 1948, meses antes da vitória do Partido Nacional, que no mesmo ano começou a transformar essa segregação nas leis do apartheid.",
+    "fontes": [
+      "britannica-paton"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zaf-1999-desonra",
+    "titulo": "Desonra",
+    "tituloOriginal": "Disgrace",
+    "autor": "J. M. Coetzee",
+    "data": "1999",
+    "paises": [
+      "ZAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Um professor branco da Cidade do Cabo perde o emprego e vai morar na fazenda da filha, no interior, onde um ataque muda a relação entre os dois e com os vizinhos. Publicado em 1999, ganhou o Booker desse ano e trata da posse da terra depois do apartheid.",
+    "fontes": [
+      "britannica-coetzee"
+    ],
+    "eventos": []
+  }
+]

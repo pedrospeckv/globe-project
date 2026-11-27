@@ -1,0 +1,252 @@
+[
+  {
+    "id": "unificacao-qin",
+    "data": "-221",
+    "titulo": "Unificação da China sob os Qin",
+    "ponto": [
+      109,
+      34.38
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "O rei de Qin submete os últimos estados rivais e se proclama Primeiro Imperador, encerrando o período dos Reinos Combatentes. A capital é estabelecida em Xianyang, perto da atual Xi'an."
+  },
+  {
+    "id": "praca-paz-celestial",
+    "data": "1989-06-04",
+    "titulo": "Repressão na Praça da Paz Celestial",
+    "ponto": [
+      116.39,
+      39.9
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Após semanas de protestos por reformas políticas em Pequim, o Exército é enviado para desocupar a praça. O número de mortos é disputado e nunca foi divulgado oficialmente; estimativas variam de centenas a milhares. O tema permanece censurado na China."
+  },
+  {
+    "id": "chn-1250ac-yin-anyang",
+    "data": "-1250",
+    "titulo": "Corte Shang se fixa em Yin, perto de Anyang",
+    "ponto": [
+      114.31,
+      36.12
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Por volta de 1300 a.C., segundo a tradição, a corte Shang se estabelece em Yin, às margens do rio Huan, perto da atual Anyang; a arqueologia data a ocupação de Yinxu a partir de cerca de 1250 a.C. Dali os reis consultam os antepassados por meio de ossos de animais e cascos de tartaruga rachados pelo fogo, e as respostas são gravadas neles. São as inscrições oraculares, os mais antigos registros escritos chineses conservados.",
+    "fontes": [
+      "inscricoes-oraculares-anyang"
+    ]
+  },
+  {
+    "id": "chn-1046ac-muye",
+    "data": "-1046",
+    "titulo": "Zhou derrota os Shang na batalha de Muye",
+    "ponto": [
+      114.4,
+      35.6
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Wu Wang, líder da casa de Zhou, derrota o último rei Shang na planície de Muye, perto da atual Qixian, em Henan, em data que a cronologia oficial chinesa fixa em 1046 a.C. e outras propostas situam entre 1050 e 1020. O rei Shang se suicida, e a vitória inaugura a dinastia Zhou Ocidental. Os Zhou justificam a conquista com o Mandato do Céu. A capital é instalada em Hao, perto da atual Xi'an.",
+    "fontes": [
+      "projeto-cronologia-xsz"
+    ]
+  },
+  {
+    "id": "chn-770ac-luoyang",
+    "data": "-770",
+    "titulo": "Zhou transfere a capital para o leste, em Luoyi",
+    "ponto": [
+      112.45,
+      34.62
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Depois de tribos do noroeste atacarem Hao, o rei Ping transfere a corte para Luoyi, no vale do rio Luo. A mudança marca o início do período das Primaveras e Outonos, em que a autoridade real se enfraquece e os príncipes locais passam a disputar a hegemonia. Os anais do estado de Lu, base da crônica atribuída a Confúcio, registram os acontecimentos desse tempo.",
+    "fontes": [
+      "sima-qian-shiji"
+    ]
+  },
+  {
+    "id": "chn-356ac-reformas-shang-yang",
+    "data": "-356",
+    "titulo": "Shang Yang inicia as reformas legistas no estado de Qin",
+    "ponto": [
+      108.71,
+      34.33
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Shang Yang, ministro de Qin, organiza a população em grupos de vizinhança que se vigiam entre si, pune nobres e camponeses da mesma forma e premia a produção agrícola e o mérito militar. Ele também redistribui terras e cria um sistema de recompensas por cabeças de inimigos cortadas. As reformas tornam Qin o estado mais forte dos Reinos Combatentes, que depois unificará a China.",
+    "fontes": [
+      "livro-senhor-shang"
+    ]
+  },
+  {
+    "id": "chn-202ac-dinastia-han",
+    "data": "-202",
+    "titulo": "Liu Bang funda a dinastia Han",
+    "ponto": [
+      108.95,
+      34.26
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Depois de cinco anos de guerra contra Xiang Yu, Liu Bang, antigo funcionário de vila, é proclamado imperador em 202 a.C. e funda a dinastia Han. Ele mantém parte da estrutura administrativa de Qin, com comandos e distritos, mas entrega territórios a aliados e parentes como reinos semi-autônomos. Chang'an, na bacia do rio Wei, torna-se a capital e assim permanece por séculos.",
+    "fontes": [
+      "sima-qian-shiji"
+    ]
+  },
+  {
+    "id": "chn-280-jin-reunifica",
+    "data": "280",
+    "titulo": "Jin conquista Wu e reúne o país sob um só império",
+    "ponto": [
+      118.8,
+      32.06
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Em 280, tropas da dinastia Jin, fundada por Sima Yan, tomam Jianye, capital do reino de Wu, atual Nanjing, e unificam o país. A reunificação dura pouco: nas décadas seguintes, a Guerra dos Oito Príncipes, disputa entre membros da família imperial, abre caminho para a invasão de povos do norte e para a fuga das elites em direção ao sul do Yangzi.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-589-sui-reunifica",
+    "data": "589",
+    "titulo": "Sui conquista Chen e reúne norte e sul",
+    "ponto": [
+      118.8,
+      32.06
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Yang Jian, fundador da dinastia Sui, envia um exército pelo Yangzi e toma Jiankang, capital do reino de Chen, em 589. A conquista encerra quase quatro séculos de divisão entre dinastias do norte e do sul e unifica o país sob um único governo. A administração Sui reorganiza a cobrança de impostos com base em registros de população e terra, instrumento que os Tang herdam.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-755-rebeliao-an-lushan",
+    "data": "755-12-16",
+    "titulo": "Rebelião de An Lushan abala a dinastia Tang",
+    "ponto": [
+      116.4,
+      39.9
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "O general An Lushan, de origem sogdiana e comandante de tropas de fronteira no nordeste, se revolta em dezembro de 755 e marcha sobre as capitais Luoyang e Chang'an. A corte foge para o oeste, e a guerra dura até 763. Para pagar os exércitos, os Tang passam a depender de governadores militares regionais, o que enfraquece o poder imperial até a queda da dinastia em 907.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-907-zhu-wen",
+    "data": "907",
+    "titulo": "Zhu Wen depõe o último imperador Tang",
+    "ponto": [
+      114.3,
+      34.8
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Zhu Wen, antigo rebelde a serviço dos Tang, força a abdicação do último imperador em 907 e funda a dinastia Liang Posterior em Kaifeng. Começa o período das Cinco Dinastias no norte, enquanto no sul e no oeste surgem dez reinos independentes. Os governantes militares se sucedem em trocas rápidas de poder, e a capital muda várias vezes ao longo do século.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1127-jingkang",
+    "data": "1127",
+    "titulo": "Jurchen tomam Kaifeng e a corte Song foge para o sul",
+    "ponto": [
+      114.3,
+      34.8
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Depois de um cerco de meses, as tropas Jin, vindas da Manchúria, capturam Kaifeng em 1127 e levam os imperadores Huizong e Qinzong como prisioneiros para o norte. Um príncipe da família Zhao, Gaozong, é entronizado ainda em 1127 e fixa a corte em Lin'an, atual Hangzhou, em 1138, como dinastia Song do Sul. O norte fica sob domínio jurchen, e a fronteira entre os dois Estados se fixa no rio Huai.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1279-batalha-de-yamen",
+    "data": "1279",
+    "titulo": "Batalha de Yamen encerra a dinastia Song",
+    "ponto": [
+      113,
+      22.1
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Na costa de Guangdong, a frota Song é cercada e derrotada na baía de Yamen, perto de Hong Kong, em 1279. O jovem imperador morre no mar, levado nos braços pelo chanceler Lu Xiufu, que se afoga com ele. Kublai Khan, que proclamara a dinastia Yuan em 1271, passa a governar toda a China, e o sul entra no sistema administrativo mongol.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1368-dinastia-ming",
+    "data": "1368-01",
+    "titulo": "Zhu Yuanzhang funda a dinastia Ming em Nanjing",
+    "ponto": [
+      118.8,
+      32.06
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Zhu Yuanzhang, antigo monge budista e líder de uma rebelião contra os mongóis, proclama a dinastia Ming em Nanjing, em janeiro de 1368. Ele expulsa a corte Yuan para o norte, reorganiza a administração com base em registros de terra e população e institui exames de letrados para o funcionalismo. A capital permanece em Nanjing até 1421, quando passa a Pequim.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1644-tropas-qing-em-pequim",
+    "data": "1644-06",
+    "titulo": "Tropas Qing entram em Pequim após a queda dos Ming",
+    "ponto": [
+      116.4,
+      39.9
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Depois de a rebelião de Li Zicheng tomar Pequim e de o imperador Ming se matar, o general Wu Sangui abre aos manchus os portões do passo de Shanhai. Em junho de 1644, os Qing entram em Pequim, e apresentam a conquista como vingança pelo imperador morto. A ocupação do país dura décadas, com resistências no sul e a rendição de Taiwan só em 1683.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1919-movimento-de-4-de-maio",
+    "data": "1919-05-04",
+    "titulo": "Estudantes de Pequim protestam contra Versalhes",
+    "ponto": [
+      116.39,
+      39.91
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Estudantes de Pequim marcham contra as cláusulas do Tratado de Versalhes que transferem ao Japão os direitos alemães em Shandong. A manifestação, reprimida pela polícia, se torna um movimento nacional de boicotes e greves. Intelectuais passam a defender a língua falada, a ciência e a democracia, e o movimento cria o terreno para a fundação do Partido Comunista Chinês em 1921.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  }
+]

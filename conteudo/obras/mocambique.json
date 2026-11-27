@@ -1,0 +1,47 @@
+[
+  {
+    "id": "moz-1964-nos-matamos-o-cao-tinhoso",
+    "titulo": "Nós matámos o cão-tinhoso",
+    "autor": "Luís Bernardo Honwana",
+    "data": "1964",
+    "paises": [
+      "MOZ"
+    ],
+    "genero": "conto",
+    "textoMdx": "Sete contos sobre a violência colonial vista do bairro, da escola e da cadeia, publicados em Lourenço Marques em 1964, quando o autor tinha 22 anos. No mesmo ano a Frelimo começou a guerra de libertação, e Honwana foi preso pela PIDE, que o manteve encarcerado até 1967.",
+    "fontes": [
+      "britannica-honwana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "moz-1990-balada-de-amor-ao-vento",
+    "titulo": "Balada de amor ao vento",
+    "autor": "Paulina Chiziane",
+    "data": "1990",
+    "paises": [
+      "MOZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance publicado por uma mulher em Moçambique, acompanha a vida de uma mulher do sul do país numa sociedade patriarcal e poligâmica. Saiu em 1990 pela Associação dos Escritores Moçambicanos, em plena guerra civil entre a Frelimo e a Renamo, e é lido como marco da prosa feminina do país.",
+    "fontes": [
+      "britannica-african-literature-portugues"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "moz-1992-terra-sonambula",
+    "titulo": "Terra sonâmbula",
+    "autor": "Mia Couto",
+    "data": "1992",
+    "paises": [
+      "MOZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance que acompanha um velho e um menino por uma estrada de Moçambique durante a guerra civil, com a violência entrando pelo cotidiano de aldeias e de ônibus queimados. Saiu em 1992, e a crítica costuma apontá-lo como virada da prosa moçambicana depois da independência.",
+    "fontes": [
+      "britannica-mia-couto"
+    ],
+    "eventos": []
+  }
+]

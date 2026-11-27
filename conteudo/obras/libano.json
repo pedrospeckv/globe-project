@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lbn-1891-al-mamluk-al-sharid",
+    "titulo": "O mameluco fugitivo",
+    "tituloOriginal": "Al-Mamluk al-Shārid",
+    "autor": "Jurji Zaydan",
+    "data": "1891",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance histórico de Jurji Zaydan, cristão de Beirute radicado no Cairo, publicado em 1891, um ano antes de ele fundar a revista al-Hilal. Abre a série de romances com que Zaydan levou a história islâmica para a prosa popular árabe, numa Beirute ainda otomana.",
+    "fontes": [
+      "zaydan-romances-cambridge"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-1923-o-profeta",
+    "titulo": "O profeta",
+    "tituloOriginal": "The Prophet",
+    "autor": "Kahlil Gibran",
+    "data": "1923",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de 26 poemas em prosa escritos em inglês pelo libanês Kahlil Gibran e publicados pela Knopf em Nova York. Os textos tratam de amor, trabalho e morte na voz de um sábio que deixa a cidade. O livro saiu enquanto o Líbano era mandato francês.",
+    "fontes": [
+      "poets-org-gibran"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-1962-tuyur-aylul",
+    "titulo": "Pássaros de setembro",
+    "tituloOriginal": "Ṭuyūr Aylūl",
+    "autor": "Emily Nasrallah",
+    "data": "1962",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Emily Nasrallah, ambientado numa aldeia do sul do Líbano, sobre a vida no campo e a partida dos jovens que emigram por falta de oportunidades. Publicado em 1962, mostra o êxodo rural e a emigração libanesa nas décadas que antecederam a guerra civil.",
+    "fontes": [
+      "boell-emily-nasrallah"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-1977-al-jabal-al-saghir",
+    "titulo": "A pequena montanha",
+    "tituloOriginal": "Al-Jabal al-saghir",
+    "autor": "Elias Khoury",
+    "data": "1977",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Elias Khoury, escrito em fragmentos sobre a guerra civil. Os primeiros capítulos mostram a guerra vivida; o último reúne lembranças dispersas no metrô de Paris. O título nomeia um bairro cristão do leste de Beirute.",
+    "fontes": [
+      "lithub-khoury-little-mountain"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-1980-hikayat-zahra",
+    "titulo": "A história de Zahra",
+    "tituloOriginal": "Ḥikāyat Zahra",
+    "autor": "Hanan al-Shaykh",
+    "data": "1980",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre Zahra, jovem de Beirute, nos primeiros cinco anos da guerra civil. Nenhuma editora do Líbano aceitou o livro, e a autora o publicou às próprias custas. Em 1985 saiu a tradução francesa, que deu projeção internacional à escritora.",
+    "fontes": [
+      "encyclopedia-story-of-zahra"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-1998-bab-al-shams",
+    "titulo": "Porta do sol",
+    "tituloOriginal": "Bab al-Shams",
+    "autor": "Elias Khoury",
+    "data": "1998",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a Nakba de 1948, passado num hospital improvisado de campo de refugiados perto de Beirute. Um guerrilheiro palestino ferido está em coma e a narrativa reúne histórias colhidas em campos do Líbano. Saiu em Beirute, pela Dar al-Adab, em 1998.",
+    "fontes": [
+      "archipelago-gate-of-the-sun"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "pri-1937-tuntun-de-pasa-y-griferia",
+    "titulo": "Tuntún de pasa y grifería",
+    "autor": "Luis Palés Matos",
+    "data": "1937",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas afro-antilhanos em espanhol, publicada em 1937. Costuma ser lida em diálogo com o ensaio Insularismo, de Antonio S. Pedreira, de 1934, por propor uma identidade antilhana de raiz africana, mais ampla que a hispânica que Pedreira buscava.",
+    "fontes": [
+      "britannica-luis-pales-matos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1953-la-carreta",
+    "titulo": "A carreta",
+    "tituloOriginal": "La carreta",
+    "autor": "René Marqués",
+    "data": "1953",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça sobre uma família camponesa que emigra para Nova York em busca de fortuna, fracassa e volta a Porto Rico sem lugar em nenhum dos dois. Estreou em Nova York em maio de 1953, num porão de igreja, e depois foi encenada na ilha, no período do Estado Livre Associado.",
+    "fontes": [
+      "britannica-rene-marques"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1849-el-gibaro",
+    "titulo": "O jíbaro",
+    "tituloOriginal": "El gíbaro",
+    "autor": "Manuel A. Alonso",
+    "data": "1849",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Quadros de costumes da ilha de Porto Rico, de Manuel A. Alonso. A primeira edição saiu em Barcelona em 1849. A segunda, ampliada, impressa na ilha em 1882, diz na página de rosto que o livro fora publicado pela primeira vez em Barcelona naquele ano. Retrata a vida social da colônia espanhola.",
+    "fontes": [
+      "rivera-alvarez-literatura-porto-riquenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1894-la-charca",
+    "titulo": "A charca",
+    "tituloOriginal": "La charca",
+    "autor": "Manuel Zeno Gandía",
+    "data": "1894",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Manuel Zeno Gandía publicado em 1894, quando Porto Rico ainda era colônia da Espanha. Edições posteriores trazem o subtítulo Crónicas de un mundo enfermo. A ocupação pelos Estados Unidos começou em 1898, quatro anos depois deste livro.",
+    "fontes": [
+      "rivera-alvarez-literatura-porto-riquenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1934-insularismo",
+    "titulo": "Insularismo",
+    "tituloOriginal": "Insularismo: ensayos de interpretación puertorriqueña",
+    "autor": "Antonio S. Pedreira",
+    "data": "1934",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaios de Antonio S. Pedreira, primeira edição em Madrid, em 1934, com o subtítulo Ensayos de interpretación puertorriqueña. Tratam das características nacionais e da civilização de Porto Rico sob o domínio dos Estados Unidos, vigente desde 1898. A segunda edição saiu em San Juan em 1942.",
+    "fontes": [
+      "rivera-alvarez-literatura-porto-riquenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1976-la-guaracha-del-macho-camacho",
+    "titulo": "A guaracha do Macho Camacho",
+    "tituloOriginal": "La guaracha del Macho Camacho",
+    "autor": "Luis Rafael Sánchez",
+    "data": "1976",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Luis Rafael Sánchez publicado em 1976, durante o Estado Livre Associado, em vigor desde 1952. O título nomeia uma guaracha, forma musical do Caribe hispânico. É da geração posterior a La carreta, de René Marqués, estreada em 1953.",
+    "fontes": [
+      "rivera-alvarez-literatura-porto-riquenha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pri-1976-papeles-de-pandora",
+    "titulo": "Papéis de Pandora",
+    "tituloOriginal": "Papeles de Pandora",
+    "autor": "Rosario Ferré",
+    "data": "1976",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Rosario Ferré publicada em 1976. A autora nasceu em Ponce em 1938 e, nos anos 1970, fez com outros escritores da ilha a revista Zona de carga y descarga. Seus contos tratam de mulheres, de paixões violentas e de povoados porto-riquenhos.",
+    "fontes": [
+      "rivera-alvarez-literatura-porto-riquenha",
+      "britannica-rosario-ferre"
+    ],
+    "eventos": []
+  }
+]

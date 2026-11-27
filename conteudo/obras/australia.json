@@ -1,0 +1,50 @@
+[
+  {
+    "id": "aus-1870-pela-duracao-da-vida",
+    "titulo": "Pela duração de sua vida natural",
+    "tituloOriginal": "For the Term of His Natural Life",
+    "autor": "Marcus Clarke",
+    "data": "1870",
+    "paises": [
+      "AUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em folhetim sobre um inocente condenado à deportação para uma colônia penal britânica. Saiu num periódico australiano no início dos anos 1870 e em livro em 1874, com o final mudado. Mostra os presídios e o trabalho forçado que existiram antes da federação australiana.",
+    "fontes": [
+      "britannica-clarke"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aus-1938-capricornia",
+    "titulo": "Capricórnia",
+    "tituloOriginal": "Capricornia",
+    "autor": "Xavier Herbert",
+    "data": "1938",
+    "paises": [
+      "AUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance satírico sobre o Território do Norte australiano, com cidades e lugares renomeados. Acompanha a colonização branca e o tratamento dado aos aborígenes e aos mestiços. Publicado em Sydney em 1938, ganhou o prêmio Sesquicentenário de ficção do mesmo ano.",
+    "fontes": [
+      "britannica-herbert"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aus-1957-voss",
+    "titulo": "Voss",
+    "tituloOriginal": "Voss",
+    "autor": "Patrick White",
+    "data": "1957",
+    "paises": [
+      "AUS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma expedição ao interior australiano, inspirada no explorador alemão Ludwig Leichhardt, que desapareceu nos anos 1840. Publicado em 1957, trata o interior como espaço que o colonizador não domina. Ganhou o prêmio Miles Franklin do mesmo ano.",
+    "fontes": [
+      "britannica-white"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,183 @@
+[
+  {
+    "id": "ner-1449-sultanato-agades",
+    "data": "1449",
+    "titulo": "Casa tuaregue funda o Sultanato de Agadez",
+    "ponto": [
+      7.99,
+      16.97
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Segundo a tradição, uma casa tuaregue da confederação Kel Owey se instala em Agadez, no maciço do Aïr, e funda o sultanato que controla a encruzilhada das rotas transaarianas entre a África Ocidental, o Magrebe e o Egito. A cidade cresce como entreposto de sal, cereais, escravos e tecidos, e o sultão administra a cobrança de direito de passagem. Nos séculos seguintes o sultanato alterna autonomia e vassalagem ao Songai e ao Canem-Bornu.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1515-mesquita-agades",
+    "data": "1515",
+    "titulo": "Construção da grande mesquita de Agadez",
+    "ponto": [
+      7.99,
+      16.97
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Em 1515, com a cidade sob domínio do Songai, ergue-se a primeira grande mesquita de Agadez; o edifício atual, com minarete de tijolo de barro de vinte e sete metros, é de 1844. A mesquita e o traçado dos bairros de adobe formam o centro histórico que a Unesco inscreve em 2013. O conjunto fixa a cidade como centro religioso do Aïr e símbolo da fusão entre as confrarias islâmicas e a sociedade tuaregue.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1900-territorio-militar",
+    "data": "1900-12-20",
+    "titulo": "Decreto cria o Terceiro Território Militar, com sede em Zinder",
+    "ponto": [
+      8.99,
+      13.8
+    ],
+    "paises": [
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "Um decreto francês cria o Terceiro Território Militar da África Ocidental Francesa, com sede em Zinder, e separa o sul do Saara do Alto Senegal e Níger. O comando é militar, e a autoridade francesa é nominal ao norte de Tanout e a leste de Zinder, onde o Damagaram e as confederações tuaregues mantêm as suas próprias chefias. A fronteira com a Nigéria britânica é fixada por convenção em 1906, e em 1922 o território passa a colônia.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1916-kaocen",
+    "data": "1916-12-17",
+    "titulo": "Cerco de Agadez por Kaocen",
+    "ponto": [
+      7.99,
+      16.97
+    ],
+    "paises": [
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "Ag Mohammed Wau Teguidda Kaocen, chefe tuaregue ligado à confraria sanusita, cerca a guarnição francesa de Agadez com mais de mil combatentes armados com fuzis. Em três meses a revolta controla o Aïr e as cidades de Ingall, Assodé e Aouderas. Em 3 de março de 1917 uma coluna vinda de Zinder rompe o cerco, e a repressão francesa executa chefes e destrói povoados.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1922-colonia",
+    "data": "1922",
+    "titulo": "Níger se torna colônia da África Ocidental Francesa",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "O território deixa de ser dependência militar e passa a colônia do Níger, integrada à África Ocidental Francesa, com capital em Zinder até 1926, quando Niamey assume o posto. O investimento colonial é mínimo: escola, saúde e estradas ficam concentradas no sul, e o norte fica sob administração indireta dos chefes tuaregues. A economia se organiza em torno do amendoim e do trabalho forçado, e a população permanece majoritariamente fora do sistema escolar.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1960-independencia",
+    "data": "1960-08-03",
+    "titulo": "Independência do Níger",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "O Níger se torna independente com Hamani Diori na presidência, depois de dois anos como república autônoma dentro da Comunidade Francesa. O novo Estado herda uma economia de amendoim, gado e urânio não explorado, uma elite escolar pequena e uma assembleia única de partido dominante. Diori mantém relações estreitas com Paris, media conflitos no Biafra e no Chade, e proíbe a oposição, governando até 1974 com apoio militar francês.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1971-arlit",
+    "data": "1971",
+    "titulo": "Primeira mina de urânio em Arlit",
+    "ponto": [
+      7.39,
+      18.74
+    ],
+    "paises": [
+      "NER",
+      "FRA"
+    ],
+    "textoMdx": "A SOMAIR, criada em 1968 com capital francês e do Estado nigerino, começa a extrair urânio em Arlit, no sul do Saara, e o Níger passa a fornecer o minério que abastece a indústria nuclear francesa. Cidades operárias são construídas no deserto, com água e eletricidade que faltam ao resto do país. O urânio chega a representar mais da metade das exportações, sem que a receita se converta em escola, saúde ou estradas para a maioria da população.",
+    "fontes": [
+      "idrissa-dicionario-niger"
+    ]
+  },
+  {
+    "id": "ner-1974-golpe-kountche",
+    "data": "1974-04-15",
+    "titulo": "Golpe militar de Seyni Kountché",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Em meio à seca que mata o gado e esvazia os celeiros, um grupo de oficiais liderado pelo tenente-coronel Seyni Kountché depõe Hamani Diori, acusado de corrupção na ajuda alimentar. O Conselho Militar Supremo assume, suspende a constituição e dissolve o partido único, e o país entra em dezenove anos de governo militar. Kountché enfrenta novas tentativas de golpe, e a descoberta do urânio de Arlit passa a financiar o Estado.",
+    "fontes": [
+      "finn-fuglestad-niger"
+    ]
+  },
+  {
+    "id": "ner-1991-conferencia-nacional",
+    "data": "1991-07-29",
+    "titulo": "Conferência Nacional Soberana",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Depois de greves e protestos estudantis reprimidos em Niamey em 1990, o governo aceita uma conferência nacional aberta em 29 de julho de 1991, com delegados de partidos, sindicatos e associações, que se declara soberana, destitui o governo militar e cria um conselho de transição. O texto é aprovado em novembro, e em 1992 um referendo adota a constituição multipartidária. A abertura encerra duas décadas de domínio militar sem que a instabilidade termine.",
+    "fontes": [
+      "idrissa-dicionario-niger"
+    ]
+  },
+  {
+    "id": "ner-2011-transicao",
+    "data": "2011-04-07",
+    "titulo": "Issoufou assume a presidência e a junta devolve o poder aos civis",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Depois do golpe que depôs Mamadou Tandja em 2010, quando ele tentou um terceiro mandato, a junta de Salou Djibo organiza eleições e entrega o poder a Mahamadou Issoufou, que derrota Seyni Oumarou no segundo turno e toma posse em 7 de abril de 2011. O Níger volta ao governo civil depois de um ano de regime militar, o quarto período de transição desde a abertura de 1991.",
+    "fontes": [
+      "idrissa-dicionario-niger"
+    ]
+  },
+  {
+    "id": "ner-2023-golpe-tchiani",
+    "data": "2023-07-26",
+    "titulo": "Guarda presidencial depõe o presidente Bazoum",
+    "ponto": [
+      2.11,
+      13.51
+    ],
+    "paises": [
+      "NER"
+    ],
+    "textoMdx": "Militares da guarda presidencial, liderados por Abdourahamane Tchiani, detêm Mohamed Bazoum no palácio e anunciam na televisão a destituição do governo, com o argumento de que a segurança e a economia se deterioraram. A CEDEAO impõe sanções, fecha fronteiras e ameaça intervenção militar, que não se concretiza. A junta expulsa as tropas francesas, aproxima-se da Rússia e, com Mali e Burkina Faso, anuncia a saída dos três países do bloco em 2024.",
+    "fontes": [
+      "ecowas-comunicado-2023-niger"
+    ]
+  }
+]

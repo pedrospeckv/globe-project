@@ -1,0 +1,48 @@
+[
+  {
+    "id": "pak-1955-toba-tek-singh",
+    "titulo": "Toba Tek Singh",
+    "autor": "Saadat Hasan Manto",
+    "data": "1955",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto em urdu sobre internos de um asilo de Lahore que, na troca de populações entre Índia e Paquistão, são levados à fronteira sem entender a divisão. Manto deixou Bombaim e se mudou para o Paquistão em 1948. Publicou o conto em 1955, ano de sua morte.",
+    "fontes": [
+      "britannica-saadat-hasan-manto"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pak-1979-basti",
+    "titulo": "Basti",
+    "autor": "Intizar Husain",
+    "data": "1979",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em urdu em que a Partição de 1947 aparece como ferida que as crises seguintes reabrem. Ambientado em Lahore nos últimos meses de 1971, quando o Paquistão perdia Bangladesh, foi publicado em 1979, já sob a ditadura de Zia ul-Haq.",
+    "fontes": [
+      "britannica-literatura-urdu"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pak-1988-ice-candy-man",
+    "titulo": "Ice-Candy-Man",
+    "tituloOriginal": "Ice-Candy-Man",
+    "autor": "Bapsi Sidhwa",
+    "data": "1988",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em inglês narrado por uma menina parsi de Lahore que vê, em 1947, vizinhos de religiões diferentes se voltarem uns contra os outros. Publicado em Londres em 1988, saiu nos Estados Unidos em 1991 como Cracking India. A autora é paquistanesa, de família parsi de Lahore.",
+    "fontes": [
+      "britannica-literatura-urdu"
+    ],
+    "eventos": []
+  }
+]

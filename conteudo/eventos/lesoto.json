@@ -1,0 +1,202 @@
+[
+  {
+    "id": "lso-1822-moshoeshoe",
+    "data": "1822",
+    "titulo": "Moshoeshoe reúne clãs em torno de Butha-Buthe",
+    "ponto": [
+      28.25,
+      -28.77
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "No início da década de 1820, Moshoeshoe, chefe de um pequeno grupo sotho, reúne em Butha-Buthe, no alto do Caledon, famílias deslocadas pelas guerras que varrem o interior da África austral, conhecidas como mfecane. Ele incorpora clãs derrotados, distribui gado e terra e evita batalhas campais, preferindo negociar e pagar tributo quando é mais barato. O reino basoto nasce dessa reunião de sobreviventes numa região de montanhas.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1824-thaba-bosiu",
+    "data": "1824",
+    "titulo": "A corte se muda para Thaba Bosiu",
+    "ponto": [
+      27.7,
+      -29.35
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "Em 1824, Moshoeshoe transfere seu povo para o planalto de Thaba Bosiu, a montanha da noite, com paredes de arenito e uma única subida fácil de defender. O local tem água de nascentes e pasto, e a posição permite resistir a ataques de grupos nguni e depois a comandos bôeres. Thaba Bosiu permanece a capital e o depósito de gado do reino até a morte de Moshoeshoe, em 1870, e nunca é tomada por assalto.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1833-missionarios",
+    "data": "1833",
+    "titulo": "Missionários protestantes franceses chegam ao reino de Moshoeshoe",
+    "ponto": [
+      27.5,
+      -29.62
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "Em 1833, três missionários da Sociedade Missionária Evangélica de Paris, entre eles Eugène Casalis, chegam ao reino de Moshoeshoe a convite dele e fundam a missão de Morija. Eles abrem uma escola, transcrevem o sotho em alfabeto latino e publicam estudos sobre a língua. Moshoeshoe usa os missionários como secretários e intérpretes nas negociações com colonos e com autoridades britânicas, e a escrita passa a servir de registro dos tratados do reino.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1868-protetorado",
+    "data": "1868-03-12",
+    "titulo": "Moshoeshoe pede e obtém proteção britânica",
+    "ponto": [
+      27.7,
+      -29.35
+    ],
+    "paises": [
+      "LSO",
+      "GBR"
+    ],
+    "textoMdx": "Em 12 de março de 1868, o alto comissário britânico Philip Wodehouse proclama o território basoto sob proteção da Coroa, a pedido de Moshoeshoe, depois que os bôeres do Estado Livre de Orange tomam as terras a oeste do Caledon e a fome se espalha entre a população. A proteção preserva a existência separada do reino, e a fronteira com o Orange fica definida pelos tratados seguintes.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1870-morte-moshoeshoe",
+    "data": "1870-03-11",
+    "titulo": "Morre Moshoeshoe I em Thaba Bosiu",
+    "ponto": [
+      27.7,
+      -29.35
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "Em 11 de março de 1870, Moshoeshoe morre em Thaba Bosiu, depois de quase cinquenta anos à frente do reino que fundou. Ele deixa um território cercado por colônias britânicas e bôeres, com a maior parte das terras de pasto perdida, e uma chefia disputada entre seus filhos. Seu sucessor, Letsie I, herda a proteção britânica de 1868 e a tarefa de manter unido o povo basoto.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1880-guerra-das-armas",
+    "data": "1880-09-13",
+    "titulo": "Guerra das Armas contra o desarmamento do Cabo",
+    "ponto": [
+      27.24,
+      -29.82
+    ],
+    "paises": [
+      "LSO",
+      "GBR",
+      "ZAF"
+    ],
+    "textoMdx": "Em setembro de 1880, chefes basotos pegam em armas contra a ordem da Colônia do Cabo, que desde 1879 exigia a entrega de armas de fogo, e a guerra dura até abril de 1881, com combates em pontos de passagem e cercos a postos coloniais. A Basutolândia havia sido transferida ao Cabo em 1871, contra a vontade dos chefes. O conflito termina sem desarmamento efetivo e leva Londres a retomar o território sob controle direto da Coroa em 1884.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1884-colonia-da-coroa",
+    "data": "1884",
+    "titulo": "Basutolândia volta ao controle direto da Coroa",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO",
+      "GBR"
+    ],
+    "textoMdx": "Em 1884, a Basutolândia deixa de ser distrito da Colônia do Cabo e passa a colônia da Coroa, com um comissário residente e os chefes mantendo autoridade sobre a terra e os tribunais locais. A mudança atende ao pedido dos chefes, que resistiam a impostos e leis do Cabo. O arranjo é mantido quando a União Sul-Africana se forma em 1910, e a Basutolândia não é transferida a Pretória.",
+    "fontes": [
+      "elizabeth-eldredge-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1966-independencia",
+    "data": "1966-10-04",
+    "titulo": "Independência do Reino do Lesoto",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO",
+      "GBR"
+    ],
+    "textoMdx": "Em 4 de outubro de 1966, a Basutolândia se torna o Reino do Lesoto, com Moshoeshoe II como rei e Leabua Jonathan, do Partido Nacional Basoto, como primeiro-ministro, depois de eleições em 1965 e de uma constituição negociada com Londres. O país é um enclave inteiro dentro da África do Sul, sem acesso ao mar, e depende de remessas de mineiros e da agricultura de montanha. A constituição é suspensa pelo próprio governo em 1970.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1970-autogolpe",
+    "data": "1970-01-30",
+    "titulo": "Jonathan anula a eleição e prende a oposição",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "Nas eleições de 27 e 28 de janeiro de 1970, o Partido do Congresso Basoto, de oposição, vence a maioria, e em 30 de janeiro o primeiro-ministro Leabua Jonathan declara estado de emergência, anula o resultado, prende líderes da oposição e suspende a constituição. O rei Moshoeshoe II apoia a oposição e é mantido sob vigilância; em 1974, um levante armado do Congresso é reprimido. Jonathan governa por decreto até ser deposto pelo exército em 1986.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1982-ataque-maseru",
+    "data": "1982-12-09",
+    "titulo": "Forças sul-africanas atacam Maseru",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO",
+      "ZAF"
+    ],
+    "textoMdx": "Antes do amanhecer de 9 de dezembro de 1982, comandos das forças armadas sul-africanas entram em Maseru e atacam casas de refugiados sul-africanos ligados ao Congresso Nacional Africano, matando 42 pessoas, entre elas mulheres, crianças e cidadãos lesotos. O governo sul-africano diz que os alvos eram guerrilheiros. O ataque mostra a dependência do Lesoto em relação ao vizinho, que o cerca por todos os lados.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1986-golpe-militar",
+    "data": "1986-01-20",
+    "titulo": "O exército depõe Jonathan",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO"
+    ],
+    "textoMdx": "Em 20 de janeiro de 1986, depois de semanas de bloqueio de fronteira pela África do Sul e de conflito entre o governo e os militares, o general Justin Lekhanya depõe Leabua Jonathan, que morre em 1987. Um conselho militar assume o poder e devolve ao rei funções executivas, que retira de novo em 1990, quando Moshoeshoe II é forçado ao exílio e Letsie III é entronizado. A constituição de 1993 restaura o governo eleito e reduz o rei a funções cerimoniais.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto"
+    ]
+  },
+  {
+    "id": "lso-1998-intervencao-sadc",
+    "data": "1998-09-22",
+    "titulo": "Intervenção da SADC em Maseru",
+    "ponto": [
+      27.48,
+      -29.31
+    ],
+    "paises": [
+      "LSO",
+      "ZAF",
+      "BWA"
+    ],
+    "textoMdx": "Depois da eleição de maio de 1998, contestada pela oposição, protestos ocupam o palácio e o aeroporto, e em 22 de setembro tropas sul-africanas e botsuanesas entram em Maseru em nome da Comunidade de Desenvolvimento da África Austral. Os combates na capital destroem parte do centro comercial, e a intervenção só termina com um acordo que cria uma autoridade política provisória e novas eleições em 2002, com sistema eleitoral misto.",
+    "fontes": [
+      "rosenberg-weisfelder-lesoto"
+    ]
+  }
+]

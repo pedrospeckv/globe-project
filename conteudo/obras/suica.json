@@ -1,0 +1,99 @@
+[
+  {
+    "id": "che-1732-os-alpes",
+    "titulo": "Os Alpes",
+    "tituloOriginal": "Die Alpen",
+    "autor": "Albrecht von Haller",
+    "data": "1732",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema do médico bernês Albrecht von Haller sobre os Alpes, composto em 1729 e publicado em 1732. Ao descrever montanhas e vida de pastores, expõe o gosto do Iluminismo pela natureza numa Confederação ainda de antigo regime.",
+    "fontes": [
+      "britannica-albrecht-von-haller"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "che-1789-vida-do-pobre-do-toggenburg",
+    "titulo": "Vida e aventuras naturais do pobre homem do Toggenburg",
+    "tituloOriginal": "Lebensgeschichte und natürliche Ebentheuer des Armen Mannes im Tockenburg",
+    "autor": "Ulrich Bräker",
+    "data": "1789",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia de um camponês, fiandeiro, tecelão e salitreiro do Toggenburg, escrita entre 1781 e 1785 e publicada por partes em 1788 e 1789 em Zurique. Conta a pobreza rural e o serviço mercenário no exército prussiano, pela voz de quem ficou fora das elites cantonais.",
+    "fontes": [
+      "hls-braeker"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "che-1841-uli-o-criado",
+    "titulo": "Uli, o criado",
+    "tituloOriginal": "Uli der Knecht",
+    "autor": "Jeremias Gotthelf (Albert Bitzius)",
+    "data": "1841",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance do pastor bernês Albert Bitzius, que assinava Jeremias Gotthelf. Um criado de fazenda que muda de vida chega a posição de responsabilidade. Publicado dez anos depois da Regeneração liberal de Berna, mostra o campo como lugar de trabalho, dívida e moral protestante.",
+    "fontes": [
+      "britannica-gotthelf"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "che-1854-o-verde-henrique",
+    "titulo": "O verde Henrique",
+    "tituloOriginal": "Der grüne Heinrich",
+    "autor": "Gottfried Keller",
+    "data": "1854",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance autobiográfico de Gottfried Keller sobre um jovem pintor que deixa Zurique para estudar em Munique e volta à cidade natal. Publicado em 1854-1855 e revisto em 1879-1880, acompanha a formação de um cidadão suíço no tempo do Estado federal, criado em 1848.",
+    "fontes": [
+      "britannica-keller"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "che-1954-eu-nao-sou-stiller",
+    "titulo": "Eu não sou Stiller",
+    "tituloOriginal": "Stiller",
+    "autor": "Max Frisch",
+    "data": "1954",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Max Frisch sobre um escultor preso em Zurique que nega ser Stiller e tenta reconstruir a própria vida. Publicado em 1954, é lido como retrato da burguesia suíça do pós-guerra, que evita encarar o próprio passado.",
+    "fontes": [
+      "britannica-frisch"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "che-1956-a-visita-da-velha-senhora",
+    "titulo": "A visita da velha senhora",
+    "tituloOriginal": "Der Besuch der alten Dame",
+    "autor": "Friedrich Dürrenmatt",
+    "data": "1956",
+    "paises": [
+      "CHE"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Friedrich Dürrenmatt estreada no Schauspielhaus de Zurique em 29 de janeiro de 1956. Uma milionária volta à cidade natal e oferece riqueza em troca da morte de um homem que a traiu na juventude. Em forma de tragicomédia, mostra uma pequena cidade que aceita a oferta.",
+    "fontes": [
+      "britannica-durrenmatt",
+      "britannica-the-visit"
+    ],
+    "eventos": []
+  }
+]

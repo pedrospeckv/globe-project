@@ -1,0 +1,66 @@
+[
+  {
+    "id": "dza-1950-le-fils-du-pauvre",
+    "titulo": "O filho do pobre",
+    "tituloOriginal": "Le Fils du pauvre",
+    "autor": "Mouloud Feraoun",
+    "data": "1950",
+    "paises": [
+      "DZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de um menino da Cabília que frequenta a escola francesa e vê a família pagar o preço da colonização. Publicado pelo próprio autor em Le Puy, em 1950, e reeditado pelo Seuil em 1954, está entre os primeiros romances de um autor argelino em língua francesa.",
+    "fontes": [
+      "britannica-feraoun"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dza-1956-nedjma",
+    "titulo": "Nedjma",
+    "tituloOriginal": "Nedjma",
+    "autor": "Kateb Yacine",
+    "data": "1956",
+    "paises": [
+      "DZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de quatro narradores em torno de uma mulher chamada Nedjma, escrito na Argélia colonial e publicado pelo Seuil em 1956, em plena guerra de independência. A crítica costuma apontá-lo como marco da literatura argelina de língua francesa.",
+    "fontes": [
+      "britannica-kateb"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dza-1969-la-repudiation",
+    "titulo": "A repudiação",
+    "tituloOriginal": "La Répudiation",
+    "autor": "Rachid Boudjedra",
+    "data": "1969",
+    "paises": [
+      "DZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família de Argel dominada pela figura materna e pela religião. Publicado pela Denoël em 1969, quando a Argélia independente debatia o lugar do islã, causou escândalo pela linguagem direta e pela crítica ao tradicionalismo muçulmano.",
+    "fontes": [
+      "britannica-boudjedra"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dza-2024-houris",
+    "titulo": "Houris",
+    "tituloOriginal": "Houris",
+    "autor": "Kamel Daoud",
+    "data": "2024",
+    "paises": [
+      "DZA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a década negra da guerra civil argelina dos anos 1990, contado por uma mulher que sobreviveu a um massacre. Publicado pela Gallimard em agosto de 2024, ganhou o Goncourt e foi proibido na Argélia, cuja lei de reconciliação veda tratar daquela guerra.",
+    "fontes": [
+      "britannica-daoud"
+    ],
+    "eventos": []
+  }
+]

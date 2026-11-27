@@ -1,0 +1,140 @@
+[
+  {
+    "id": "bhs-1648-aventureiros-eleutheranos",
+    "data": "1648",
+    "titulo": "Chegada dos Aventureiros Eleutheranos",
+    "ponto": [
+      -76.25,
+      25.2
+    ],
+    "paises": [
+      "BHS",
+      "GBR"
+    ],
+    "textoMdx": "Um grupo de puritanos dissidentes das Bermudas, liderado por William Sayle, desembarca na ilha que chamam de Eleuthera, em busca de liberdade religiosa. O navio que os trazia naufraga nos recifes da costa norte. É o primeiro povoamento inglês permanente das Bahamas, ilhas vazias de gente desde que os espanhóis levaram os lucaios como escravizados no começo do século XVI.",
+    "fontes": [
+      "craton-bahamas"
+    ]
+  },
+  {
+    "id": "bhs-1718-woodes-rogers",
+    "data": "1718-07",
+    "titulo": "Woodes Rogers chega a Nassau",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS",
+      "GBR"
+    ],
+    "textoMdx": "Woodes Rogers, primeiro governador régio das Bahamas, entra no porto de Nassau com navios de guerra, soldados e o perdão do rei George I para os piratas que se rendessem. Centenas aceitam o perdão; alguns dos que voltam ao mar são enforcados em Nassau em dezembro. A base pirata de New Providence acaba, e as ilhas passam ao governo direto da Coroa.",
+    "fontes": [
+      "craton-bahamas"
+    ]
+  },
+  {
+    "id": "bhs-1783-retomada-de-nassau",
+    "data": "1783-04",
+    "titulo": "Retomada de Nassau e chegada dos legalistas",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS",
+      "GBR",
+      "ESP",
+      "USA"
+    ],
+    "textoMdx": "O legalista Andrew Deveaux, vindo da Flórida, toma Nassau da guarnição espanhola que ocupava a cidade desde 1782. A Paz de Versalhes, em setembro, confirma a posse britânica das ilhas. Nos anos seguintes chegam milhares de legalistas das colônias rebeldes com as pessoas que escravizavam, e as Out Islands ganham plantações de algodão e uma população de maioria negra escravizada.",
+    "fontes": [
+      "craton-bahamas"
+    ]
+  },
+  {
+    "id": "bhs-1834-emancipacao",
+    "data": "1834-08-01",
+    "titulo": "Abolição da escravidão nas Bahamas",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS",
+      "GBR"
+    ],
+    "textoMdx": "Entra em vigor a lei imperial de 1833 que abole a escravidão nas colônias britânicas. Nas Bahamas, os libertos passam por um regime de aprendizado que termina em 1838. Com o algodão já arruinado pela praga e pelo solo esgotado, muitos senhores tinham partido, e os libertos se fixam em pequenas lavouras, na pesca e na coleta de esponjas, sob uma Assembleia controlada pelos brancos de Nassau.",
+    "fontes": [
+      "craton-bahamas",
+      "knight-caribe"
+    ]
+  },
+  {
+    "id": "bhs-1942-revolta-burma-road",
+    "data": "1942-06-01",
+    "titulo": "Revolta da Burma Road",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS",
+      "GBR",
+      "USA"
+    ],
+    "textoMdx": "Trabalhadores bahamenses contratados para construir bases aéreas americanas em New Providence descobrem que recebem bem menos que os americanos no mesmo serviço. Marcham sobre Nassau e a revolta queima e saqueia lojas da Bay Street; há mortos na repressão. O protesto expõe o domínio da elite branca mercantil e abre o caminho dos sindicatos e dos partidos negros dos anos 1950.",
+    "fontes": [
+      "islanders-in-the-stream-2"
+    ]
+  },
+  {
+    "id": "bhs-1967-governo-da-maioria",
+    "data": "1967-01-10",
+    "titulo": "Eleição do governo da maioria",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS"
+    ],
+    "textoMdx": "Na eleição geral, o Partido Liberal Progressista de Lynden Pindling e o Partido Unido Bay Street empatam com 18 cadeiras cada. Com o apoio de um trabalhista e de um independente, Pindling forma o governo. Termina o controle político da minoria branca de Nassau, os Bay Street Boys, e o primeiro gabinete de maioria negra conduz as ilhas à independência seis anos depois.",
+    "fontes": [
+      "islanders-in-the-stream-2"
+    ]
+  },
+  {
+    "id": "bhs-1973-independencia",
+    "data": "1973-07-10",
+    "titulo": "Independência das Bahamas",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS",
+      "GBR"
+    ],
+    "textoMdx": "As Bahamas se tornam Estado independente dentro da Commonwealth, com a rainha Elizabeth II como chefe de Estado e Lynden Pindling como primeiro-ministro. A independência fecha mais de três séculos de colônia britânica. O país mantém o turismo e os serviços financeiros como base da economia, e Pindling governa sem interrupção até 1992.",
+    "fontes": [
+      "islanders-in-the-stream-2"
+    ]
+  },
+  {
+    "id": "bhs-1992-alternancia-ingraham",
+    "data": "1992-08-19",
+    "titulo": "Primeira alternância de poder",
+    "ponto": [
+      -77.35,
+      25.06
+    ],
+    "paises": [
+      "BHS"
+    ],
+    "textoMdx": "O Movimento Nacional Livre, de Hubert Ingraham, vence a eleição geral e encerra os 25 anos de governo de Lynden Pindling. Pesavam contra o governo as acusações de que ministros tinham sido coniventes com o trânsito de cocaína pelas ilhas nos anos 1980. É a primeira troca de partido no poder pelo voto desde o governo da maioria, e ela se repete sem ruptura nas eleições seguintes.",
+    "fontes": [
+      "islanders-in-the-stream-2"
+    ]
+  }
+]

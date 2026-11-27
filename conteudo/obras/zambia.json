@@ -1,0 +1,133 @@
+[
+  {
+    "id": "zmb-1971-the-tongue-of-the-dumb",
+    "titulo": "A língua dos mudos",
+    "tituloOriginal": "The Tongue of the Dumb",
+    "autor": "Dominic Mulaisho",
+    "data": "1971",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Dominic Mulaisho, publicado na série African Writers da Heinemann. Passa-se na época colonial, numa aldeia próxima de uma missão católica, onde a disputa pela chefia opõe tradição, feitiçaria e Igreja. Saiu em 1971, sete anos depois da independência.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-1951-lonely-village",
+    "titulo": "A aldeia solitária",
+    "tituloOriginal": "The Lonely Village",
+    "autor": "A. Silvester Masiye",
+    "data": "1951",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de A. Silvester Masiye, publicada em Londres pela Thomas Nelson and Sons em 1951. Figura entre os livros de ficção em inglês de autor do território saídos ainda na Rodésia do Norte, sob administração britânica, mais de uma década antes da independência.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-1962-zambia-shall-be-free",
+    "titulo": "A Zâmbia será livre",
+    "tituloOriginal": "Zambia Shall Be Free",
+    "autor": "Kenneth Kaunda",
+    "data": "1962",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia de Kenneth Kaunda, líder nacionalista, publicada em Londres pela Heinemann em 1962. Saiu dois anos antes da independência, quando a Rodésia do Norte ainda era protetorado britânico, e registra a vida dele na campanha pelo fim do domínio colonial.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": [
+      "zmb-1964-independencia"
+    ]
+  },
+  {
+    "id": "zmb-1968-point-of-no-return",
+    "titulo": "Um ponto sem retorno",
+    "tituloOriginal": "A Point of No Return",
+    "autor": "Fwanyanga M. Mulikita",
+    "data": "1968",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Fwanyanga M. Mulikita, publicada em Lusaka pela Neczam em 1968, quatro anos depois da independência. A prosa zambiana em inglês, nesse ano, já tinha impressão no próprio país, pela editora nacional, no começo do governo de Kaunda.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-1979-smoke-that-thunders",
+    "titulo": "A fumaça que troveja",
+    "tituloOriginal": "The Smoke that Thunders",
+    "autor": "Dominic Mulaisho",
+    "data": "1979",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Dominic Mulaisho, publicado em Londres pela Heinemann em 1979. O título traduz Mosi-oa-Tunya, o nome das cataratas do Zambeze. Saiu no tempo do partido único, oito anos depois de A língua dos mudos, o romance anterior do mesmo autor.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-2000-cowrie-of-hope",
+    "titulo": "Um búzio de esperança",
+    "tituloOriginal": "A Cowrie of Hope",
+    "autor": "Binwell Sinyangwe",
+    "data": "2000",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Binwell Sinyangwe publicado em Londres pela Heinemann em 2000. A viúva Nasula, nos anos 1990, não consegue pagar a escola da filha Sula e leva a Lusaka um saco de feijão de Mbala para vender. Na cidade encontra outros riscos, em anos de aperto econômico.",
+    "fontes": [
+      "primorac-overshadowed-literature",
+      "ol-sinyangwe-cowrie"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-2011-patchwork",
+    "titulo": "Retalhos",
+    "tituloOriginal": "Patchwork",
+    "autor": "Ellen Banda-Aaku",
+    "data": "2011",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ellen Banda-Aaku publicado pela Penguin na África do Sul em 2011. Pumpkin, filha de um homem rico e de uma mãe que bebe, conta a infância em Lusaka nos anos 1970 e a vida adulta nos anos 1990, vinte anos antes de o livro sair, já na Zâmbia pluripartidária.",
+    "fontes": [
+      "primorac-overshadowed-literature"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "zmb-2019-old-drift",
+    "titulo": "O Old Drift",
+    "tituloOriginal": "The Old Drift",
+    "autor": "Namwali Serpell",
+    "data": "2019",
+    "paises": [
+      "ZMB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Namwali Serpell, nascida na Zâmbia e levada aos Estados Unidos aos nove anos, publicado pela Hogarth em 2019. Segue três famílias em três gerações, de um assentamento colonial nas cataratas do Zambeze aos anos da independência e a um futuro próximo de drones médicos e vacinas.",
+    "fontes": [
+      "guardian-serpell-old-drift"
+    ],
+    "eventos": []
+  }
+]

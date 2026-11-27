@@ -1,0 +1,82 @@
+[
+  {
+    "id": "srb-1254-zitije-svetoga-save",
+    "titulo": "Vida de São Sava",
+    "tituloOriginal": "Život svetoga Save",
+    "autor": "Domentijan",
+    "data": "1254",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Biografia de São Sava, primeiro arcebispo da Igreja sérvia, escrita por um monge de Hilandar cerca de vinte anos depois da morte do santo. Liga a santidade do fundador à identidade política do Reino dos Nemânjidas, num gênero que a literatura sérvia manteve por séculos.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "srb-1783-zivot-i-prikljucenija",
+    "titulo": "Vida e aventuras",
+    "tituloOriginal": "Život i priključenija",
+    "autor": "Dositej Obradović",
+    "data": "1783",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia de Dositej Obradović, ex-monge que se tornou professor e viajante, publicada em Leipzig em 1783. Escrita em língua popular sérvia, costuma ser apontada como um dos primeiros livros dessa língua impressos, e mostra um intelectual que voltou da Europa para ensinar aos sérvios sob domínio otomano.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "srb-1929-seobe",
+    "titulo": "Migrações",
+    "tituloOriginal": "Seobe",
+    "autor": "Miloš Crnjanski",
+    "data": "1929",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance ambientado em 1744, durante a guerra de sucessão austríaca, sobre sérvios da Monarquia dos Habsburgo que buscam terra e abrigo. Publicado em 1929, quando a Iugoslávia era um reino, fala do desenraizamento de um povo em prosa expressionista.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "srb-1945-na-drini-cuprija",
+    "titulo": "A ponte sobre o Drina",
+    "tituloOriginal": "Na Drini ćuprija",
+    "autor": "Ivo Andrić",
+    "data": "1945",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance que segue a ponte de Višegrad do século XVI à Primeira Guerra, contado pela vizinhança entre sérvios, muçulmanos e judeus. Escrito durante a ocupação alemã de Belgrado e publicado em 1945, quando a Iugoslávia socialista se formava; o autor recebeu o Nobel em 1961.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "srb-1976-grobnica-za-borisa-davidovica",
+    "titulo": "Túmulo para Boris Davidovich",
+    "tituloOriginal": "Grobnica za Borisa Davidovića",
+    "autor": "Danilo Kiš",
+    "data": "1976",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Sete relatos ligados por um mesmo personagem, judeu revolucionário preso e morto nas purgas stalinistas do fim dos anos 1930. Publicado em Belgrado em 1976, mostra a violência de uma sociedade socialista que se dizia a primeira do mundo.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  }
+]

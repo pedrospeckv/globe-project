@@ -1,0 +1,308 @@
+[
+  {
+    "id": "esp-1200-cantar-de-mio-cid",
+    "titulo": "Cantar de mio Cid",
+    "tituloOriginal": "Cantar de mio Cid",
+    "autor": "anônimo",
+    "data": "1200",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em castelhano sobre Rodrigo Díaz, o Cid, nobre exilado pelo rei Alfonso VI que conquista Valência. Sobrevive num códice do século XIV cujo colofão nomeia Per Abbat e o ano de 1207; a data de composição segue em debate entre o século XII e o início do XIII.",
+    "fontes": [
+      "gies-cambridge-spanish-2004"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1876-dona-perfecta",
+    "titulo": "Doña Perfecta",
+    "tituloOriginal": "Doña Perfecta",
+    "autor": "Benito Pérez Galdós",
+    "data": "1876",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pérez Galdós publicado em 1876, logo depois da restauração dos Bourbon. Uma viúva devota de Orbajosa, cidade provinciana, se opõe ao casamento da filha com um engenheiro liberal vindo de Madri, e o livro expõe o choque entre a Espanha clerical e a liberal.",
+    "fontes": [
+      "gies-cambridge-spanish-2004"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1330-libro-de-buen-amor",
+    "titulo": "Livro de bom amor",
+    "tituloOriginal": "Libro de buen amor",
+    "autor": "Juan Ruiz",
+    "data": "1330",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Juan Ruiz, o arcipreste de Hita. A primeira redação é de 1330 e uma versão ampliada, de 1343. Mistura fábulas, liturgia e matéria amorosa no castelhano do século XIV, quando a poesia clerical e a prosa de Juan Manuel conviviam com os romances de cavalaria.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1444-laberinto-de-fortuna",
+    "titulo": "O labirinto da fortuna",
+    "tituloOriginal": "El laberinto de fortuna",
+    "autor": "Juan de Mena",
+    "data": "1444",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema alegórico de Juan de Mena, de 1444, que dispõe a história passada, presente e futura num labirinto. Escrito na corte de João II de Castela, latiniza a sintaxe e tenta medir-se com Dante, num século em que a nobreza cultivava a poesia como sinal de nascimento e de educação.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1499-la-celestina",
+    "titulo": "A Celestina",
+    "tituloOriginal": "Comedia de Calisto y Melibea",
+    "autor": "Fernando de Rojas",
+    "data": "1499",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Obra em diálogos atribuída a Fernando de Rojas, publicada em 1499 com o título Comedia de Calisto y Melibea. A personagem dominante é a alcoviteira Celestina, e o conflito nasce do desejo. Saiu no começo da união dinástica, e a história da literatura às vezes a considera o primeiro romance realista espanhol.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1554-lazarillo-de-tormes",
+    "titulo": "O Lazarilho de Tormes",
+    "tituloOriginal": "Lazarillo de Tormes",
+    "autor": "anônimo",
+    "data": "1554",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Relato anônimo publicado em 1554. Lázaro conta a vida que levou de amo em amo e olha a sociedade por baixo. A história da literatura espanhola marca com este livro o início do romance picaresco, gênero depois muito imitado, no século de ouro dos Habsburgo.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1605-dom-quixote",
+    "titulo": "Dom Quixote",
+    "tituloOriginal": "El ingenioso hidalgo don Quijote de la Mancha",
+    "autor": "Miguel de Cervantes",
+    "data": "1605",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeira parte do romance de Miguel de Cervantes, publicada em 1605. O fidalgo lê o mundo pelos livros de cavalaria e Sancho Pança o lê de outro modo: onde um vê um exército, o outro vê um rebanho. A história da literatura espanhola o trata como protótipo do romance moderno.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1844-don-juan-tenorio",
+    "titulo": "Don Juan Tenorio",
+    "tituloOriginal": "Don Juan Tenorio",
+    "autor": "José Zorrilla",
+    "data": "1844",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama de José Zorrilla, de 1844. Retoma a lenda de dom Juan, que Tirso de Molina tinha levado ao palco em 1630 com O burlador de Sevilha. Saiu no romantismo espanhol, depois da morte de Fernando VII, quando a cena voltou a misturar tons que o neoclassicismo separava.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1928-romancero-gitano",
+    "titulo": "Romanceiro cigano",
+    "tituloOriginal": "Romancero gitano",
+    "autor": "Federico García Lorca",
+    "data": "1928",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Federico García Lorca, publicada em 1928. Retoma o romance, a balada de oito sílabas, e o cruza com mitos e símbolos. Saiu no fim da monarquia, pouco antes da Segunda República, na geração de poetas que em 1927 homenageou os trezentos anos da morte de Góngora.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1933-bodas-de-sangre",
+    "titulo": "Bodas de sangue",
+    "tituloOriginal": "Bodas de sangre",
+    "autor": "Federico García Lorca",
+    "data": "1933",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Federico García Lorca datada de 1933. Abre a trilogia que a história da literatura completa com Yerma, de 1934, e A casa de Bernarda Alba, de 1936, sobre a honra e os efeitos violentos da paixão na vida das mulheres. Saiu na Segunda República.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1933-san-manuel-bueno",
+    "titulo": "São Manuel Bom, mártir",
+    "tituloOriginal": "San Manuel Bueno, mártir",
+    "autor": "Miguel de Unamuno",
+    "data": "1933",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Miguel de Unamuno, de 1933. A história da literatura espanhola vê nela a posição final do autor, próxima do existencialismo de Kierkegaard. Saiu na Segunda República, depois de ensaios e ficções em que Unamuno examinava a crença, a pessoa e a identidade espanhola.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1935-la-destruccion-o-el-amor",
+    "titulo": "A destruição ou o amor",
+    "tituloOriginal": "La destrucción o el amor",
+    "autor": "Vicente Aleixandre",
+    "data": "1935",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas de Vicente Aleixandre, publicado em 1935. A história da literatura espanhola o liga ao surrealismo e a uma visão de desespero humano e de violência cósmica. Saiu na Segunda República, na geração de 1927, pouco antes da guerra civil.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1942-pascual-duarte",
+    "titulo": "A família de Pascual Duarte",
+    "tituloOriginal": "La familia de Pascual Duarte",
+    "autor": "Camilo José Cela",
+    "data": "1942",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Camilo José Cela, publicado em 1942. A história da literatura espanhola o associa ao tremendismo, realismo que enfatiza a violência e o grotesco. Saiu no começo do franquismo; Cela tinha servido no exército de Franco durante a guerra civil.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1945-nada",
+    "titulo": "Nada",
+    "tituloOriginal": "Nada",
+    "autor": "Carmen Laforet",
+    "data": "1945",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Carmen Laforet, publicado em 1945. O título significa nada. A história da literatura espanhola o descreve pelo olhar atordoado de uma adolescente sobre o que a guerra deixou. Saiu no franquismo, na retomada da ficção espanhola ao lado dos livros de Cela.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": [
+      "esp-1939-fim-da-guerra-civil"
+    ]
+  },
+  {
+    "id": "esp-1962-tiempo-de-silencio",
+    "titulo": "Tempo de silêncio",
+    "tituloOriginal": "Tiempo de silencio",
+    "autor": "Luis Martín-Santos",
+    "data": "1962",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Luis Martín-Santos, publicado em 1962. Retoma a vida na Espanha do pós-guerra com monólogo interior e fluxo de consciência, técnicas que a história da literatura aproxima das de Joyce. Saiu no franquismo e rompeu o molde do realismo social da década anterior.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1976-la-piel-del-limon",
+    "titulo": "A pele do limão",
+    "tituloOriginal": "La piel del limón",
+    "autor": "Jaime Salom",
+    "data": "1976",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Jaime Salom, de 1976. A história da literatura espanhola a descreve como um apelo à reforma do divórcio. Saiu no começo da transição, depois da morte de Franco, quando o teatro comercial voltou a discutir o casamento no palco.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1978-el-cuarto-de-atras",
+    "titulo": "O quarto dos fundos",
+    "tituloOriginal": "El cuarto de atrás",
+    "autor": "Carmen Martín Gaite",
+    "data": "1978",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Carmen Martín Gaite, publicado em 1978. A história da literatura espanhola o inclui entre os livros em que ela acompanha os efeitos da sociedade franquista sobre a vida privada e os papéis de gênero. Saiu na transição democrática.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "esp-1978-el-mismo-mar",
+    "titulo": "O mesmo mar de todos os verões",
+    "tituloOriginal": "El mismo mar de todos los veranos",
+    "autor": "Esther Tusquets",
+    "data": "1978",
+    "paises": [
+      "ESP"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Esther Tusquets, de 1978, primeiro volume de uma trilogia. A história da literatura espanhola resume esses livros na solidão de mulheres de meia-idade e nas decepções amorosas. Saiu na transição democrática.",
+    "fontes": [
+      "gies-cambridge-spanish-2004",
+      "britannica-literatura-espanhola"
+    ],
+    "eventos": []
+  }
+]

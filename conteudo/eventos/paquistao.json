@@ -1,0 +1,162 @@
+[
+  {
+    "id": "publicacao-da-linha-radcliffe",
+    "data": "1947-08-17",
+    "titulo": "A linha Radcliffe é publicada",
+    "ponto": [
+      74.34,
+      31.55
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "O mapa que divide Punjab e Bengala é publicado dois dias DEPOIS da independência dos dois países. Foi traçado em cerca de cinco semanas por um advogado britânico que nunca havia estado na Índia, com base em censos religiosos desatualizados. Milhões de pessoas comemoraram a independência sem saber em qual país estavam.",
+    "fontes": [
+      "laudo-radcliffe-1947"
+    ]
+  },
+  {
+    "id": "morte-de-jinnah",
+    "data": "1948-09-11",
+    "titulo": "Morte de Muhammad Ali Jinnah",
+    "ponto": [
+      67.01,
+      24.86
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "O fundador do país morre treze meses depois da independência, de tuberculose que mantinha em segredo. O primeiro-ministro Liaquat Ali Khan é assassinado em 1951, e a primeira constituição só sai em 1956 — para ser suspensa dois anos depois.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "golpe-de-ayub-khan",
+    "data": "1958-10-27",
+    "titulo": "Golpe de Ayub Khan",
+    "ponto": [
+      67.01,
+      24.86
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "O primeiro golpe militar do país inaugura o padrão que define sua história. Ayub governa onze anos com crescimento forte e distribuição ruim — um economista do próprio governo denuncia que cerca de vinte e duas famílias controlam a maior parte da indústria e dos bancos. Islamabad é construída do zero para substituir Carachi como capital.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "execucao-de-zulfikar-bhutto",
+    "data": "1979-04-04",
+    "titulo": "Execução de Zulfikar Ali Bhutto",
+    "ponto": [
+      73.07,
+      33.6
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "O primeiro-ministro deposto em 1977 pelo general Zia-ul-Haq é enforcado após julgamento cuja lisura é contestada até hoje. Zia governa nove anos e muda o país por lei: as Ordenanças Hudood de 1979, o endurecimento da lei de blasfêmia e a multiplicação das madraças com financiamento externo.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "testes-nucleares-de-chagai",
+    "data": "1998-05-28",
+    "titulo": "Testes nucleares de Chagai",
+    "ponto": [
+      64.5,
+      28.5
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "Dezessete dias depois dos testes indianos, o Paquistão detona cinco dispositivos nas montanhas do Baluquistão, e um sexto dois dias mais tarde. Os dois países passam a ser potências nucleares declaradas com uma fronteira em disputa ativa. O cientista responsável pelo enriquecimento, Abdul Qadir Khan, foi depois identificado como centro de uma rede que vendeu tecnologia nuclear à Líbia, ao Irã e à Coreia do Norte.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "golpe-de-musharraf",
+    "data": "1999-10-12",
+    "titulo": "Golpe de Pervez Musharraf",
+    "ponto": [
+      73.06,
+      33.68
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "Depois da recriminação entre o primeiro-ministro e o comandante do exército pela operação de Kargil, na Caxemira, Musharraf depõe o governo enquanto Nawaz Sharif tentava impedir seu avião de aterrissar em Carachi. Duas semanas de governo militar depois, os ataques de 11 de setembro de 2001 transformam Musharraf em aliado indispensável de Washington.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "assassinato-de-benazir-bhutto",
+    "data": "2007-12-27",
+    "titulo": "Assassinato de Benazir Bhutto",
+    "ponto": [
+      73.07,
+      33.6
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "A ex-primeira-ministra é morta durante a campanha de retorno ao poder, no mesmo ano do cerco à Mesquita Vermelha, do estado de emergência e do Movimento dos Advogados que conseguiu reverter a demissão do presidente do Supremo — uma vitória de sociedade civil incomum na região.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "morte-de-bin-laden-em-abbottabad",
+    "data": "2011-05-02",
+    "titulo": "Bin Laden é morto em Abbottabad",
+    "ponto": [
+      73.22,
+      34.15
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "Forças americanas matam Osama bin Laden a poucas centenas de metros da principal academia militar do país, numa operação que não foi comunicada a Islamabad. As perguntas sobre o que as autoridades paquistanesas sabiam nunca foram respondidas.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "ataque-a-escola-de-peshawar",
+    "data": "2014-12-16",
+    "titulo": "Ataque à escola de Peshawar",
+    "ponto": [
+      71.58,
+      34.01
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "O Talibã paquistanês invade uma escola do exército e mata mais de cento e trinta crianças. É o episódio que vira a opinião pública contra a leniência do Estado com grupos armados, e que precede a primeira transferência de poder entre dois governos eleitos, ocorrida no ano anterior — a primeira em sessenta e seis anos de independência.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  },
+  {
+    "id": "enchentes-de-2022-paquistao",
+    "data": "2022-08",
+    "titulo": "As enchentes de 2022",
+    "ponto": [
+      73.06,
+      33.68
+    ],
+    "paises": [
+      "PAK"
+    ],
+    "textoMdx": "As monções alagam cerca de um terço do território e atingem trinta e três milhões de pessoas, num país responsável por menos de 1% das emissões globais. O Paquistão recorreu ao Fundo Monetário Internacional mais de vinte vezes desde 1958.",
+    "fontes": [
+      "ian-talbot-paquistao"
+    ]
+  }
+]

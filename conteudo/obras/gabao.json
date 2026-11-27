@@ -1,0 +1,57 @@
+[
+  {
+    "id": "gab-1980-elonga",
+    "titulo": "Elonga",
+    "tituloOriginal": "Elonga",
+    "autor": "Angèle Rawiri",
+    "data": "1980",
+    "paises": [
+      "GAB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Paris pela Editaf em 1980, com o nome Ntyugwetondo Rawiri na capa. Acompanha uma jovem gabonesa entre a exigência da família e a vida em Libreville, capital do Gabão sob o partido único de Omar Bongo. É o primeiro livro da autora.",
+    "fontes": [
+      "toman-escritoras-gabao",
+      "bekale-figuras-gabao"
+    ],
+    "eventos": [
+      "gab-1968-partido-unico"
+    ]
+  },
+  {
+    "id": "gab-1985-au-bout-du-silence",
+    "titulo": "No fim do silêncio",
+    "tituloOriginal": "Au bout du silence",
+    "autor": "Laurent Owondo",
+    "data": "1985",
+    "paises": [
+      "GAB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1985 pela Hatier, em Paris, e pelo CEDA, em Abidjan, na coleção Monde noir poche. Um jovem em Libreville enfrenta o silêncio em torno da família e a memória dos ritos, na cidade enriquecida pelo petróleo. O Gabão vivia então o regime de partido único de Omar Bongo.",
+    "fontes": [
+      "bekale-figuras-gabao",
+      "madebe-owondo"
+    ],
+    "eventos": [
+      "gab-1968-partido-unico"
+    ]
+  },
+  {
+    "id": "gab-2000-histoire-dawu",
+    "titulo": "História de Awu",
+    "tituloOriginal": "Histoire d'Awu",
+    "autor": "Justine Mintsa",
+    "data": "2000",
+    "paises": [
+      "GAB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Paris pela Gallimard, na coleção Continents noirs, em 2000. Viúva, Awu enfrenta a família do marido, que reclama a casa e o lugar dela segundo o costume fang. A narrativa põe esse conflito diante da lei escrita, no Gabão que Omar Bongo ainda presidia.",
+    "fontes": [
+      "toman-escritoras-gabao",
+      "bekale-figuras-gabao"
+    ],
+    "eventos": []
+  }
+]

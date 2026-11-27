@@ -1,0 +1,230 @@
+[
+  {
+    "id": "pearl-harbor",
+    "data": "1941-12-07",
+    "titulo": "Ataque a Pearl Harbor",
+    "ponto": [
+      -157.95,
+      21.36
+    ],
+    "paises": [
+      "USA",
+      "JPN"
+    ],
+    "textoMdx": "A Marinha japonesa ataca a base naval americana no Havaí, matando cerca de 2.400 pessoas. Os Estados Unidos declaram guerra no dia seguinte, encerrando a política de não intervenção e abrindo a frente do Pacífico."
+  },
+  {
+    "id": "usa-1654-chegada-a-nova-amsterda",
+    "data": "1654-09",
+    "titulo": "Refugiados do Recife chegam a Nova Amsterdã",
+    "ponto": [
+      -74.01,
+      40.7
+    ],
+    "paises": [
+      "USA",
+      "NLD"
+    ],
+    "textoMdx": "Vinte e três judeus que tinham deixado o Recife depois da capitulação desembarcam em Nova Amsterdã, a colônia neerlandesa na ponta da ilha de Manhattan. O governador Peter Stuyvesant tenta expulsá-los; a Companhia das Índias Ocidentais, que tinha acionistas judeus, manda que fiquem. É a origem da primeira comunidade judaica da América do Norte.",
+    "fontes": [
+      "wiznitzer-exodus-1654",
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1776-declaracao-de-independencia",
+    "data": "1776-07-04",
+    "titulo": "Declaração de Independência dos Estados Unidos",
+    "ponto": [
+      -75.15,
+      39.95
+    ],
+    "paises": [
+      "USA",
+      "GBR"
+    ],
+    "textoMdx": "O Segundo Congresso Continental aprova em Filadélfia a declaração redigida por Thomas Jefferson que rompe as treze colônias com a Coroa britânica. O texto funda a legitimidade do governo no consentimento dos governados e no direito de abolir o governo que o viola. A guerra segue até 1783, quando o Tratado de Paris reconhece a independência.",
+    "fontes": [
+      "declaracao-independencia-1776",
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1803-compra-da-louisiana",
+    "data": "1803-12-20",
+    "titulo": "Transferência da Louisiana em Nova Orleans",
+    "ponto": [
+      -90.07,
+      29.95
+    ],
+    "paises": [
+      "USA",
+      "FRA"
+    ],
+    "textoMdx": "Em 20 de dezembro de 1803, numa cerimônia em Nova Orleans, a bandeira francesa é baixada e a americana erguida. A compra fora acertada em abril, por quinze milhões de dólares, e dobra a área do país. Napoleão vendeu o território depois de perder Saint-Domingue para a revolução dos escravizados, de modo que a maior expansão territorial americana sai de uma derrota francesa no Caribe. O rio Mississippi passa a ser inteiramente americano.",
+    "fontes": [
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1830-lei-de-remocao",
+    "data": "1830-05-28",
+    "titulo": "Lei de Remoção Indígena",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 28 de maio de 1830 o presidente Andrew Jackson sanciona a lei que autoriza trocar terras indígenas a leste do Mississippi por terras a oeste e destinar verbas para a mudança. A lei não obriga ninguém a sair, e é aplicada por tratados assinados com facções minoritárias. Quando a nação cherokee vence na Suprema Corte, em 1832, o governo não executa a decisão. A marcha forçada de 1838 mata cerca de quatro mil cherokees no caminho.",
+    "fontes": [
+      "dunbar-ortiz-historia-indigena"
+    ]
+  },
+  {
+    "id": "usa-1848-convencao-de-seneca-falls",
+    "data": "1848-07-19",
+    "titulo": "Convenção de Seneca Falls",
+    "ponto": [
+      -76.8,
+      42.91
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 19 e 20 de julho de 1848, numa capela metodista em Seneca Falls, no estado de Nova York, cerca de trezentas pessoas se reúnem na primeira convenção pelos direitos das mulheres do país. A declaração de sentimentos, redigida por Elizabeth Cady Stanton, copia a forma da Declaração de Independência e inclui a reivindicação do voto. A resolução do voto é a única aprovada sem unanimidade. O sufrágio feminino só chega em 1920, com a Décima Nona Emenda.",
+    "fontes": [
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1857-dred-scott",
+    "data": "1857-03-06",
+    "titulo": "Decisão Dred Scott",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 6 de março de 1857 a Suprema Corte decide, por sete votos a dois, que pessoas de ascendência africana não podem ser cidadãs dos Estados Unidos e que o Congresso não tem poder para proibir a escravidão nos territórios. O caso nasce de um homem escravizado que processou pela própria liberdade depois de viver em território livre. A decisão anula o Compromisso de Missouri e retira do Legislativo a via de acordo que sustentava a política nacional desde 1820.",
+    "fontes": [
+      "dred-scott-1857"
+    ]
+  },
+  {
+    "id": "usa-1863-proclamacao-de-emancipacao",
+    "data": "1863-01-01",
+    "titulo": "Proclamação de Emancipação",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 1º de janeiro de 1863 Lincoln assina a proclamação que declara livres as pessoas escravizadas nos estados em rebelião, exatamente onde a autoridade federal não alcançava, e mantém a escravidão nos estados escravistas que ficaram na União. O efeito prático vem do alistamento: cerca de 180 mil homens negros servem no exército da União, perto de um décimo do efetivo. A partir dali cada avanço militar federal se torna emancipação no terreno.",
+    "fontes": [
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1865-decima-terceira-emenda",
+    "data": "1865-12-06",
+    "titulo": "Ratificação da Décima Terceira Emenda",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 6 de dezembro de 1865 a Décima Terceira Emenda é ratificada e abole a escravidão e a servidão involuntária em todo o país, exceto como punição por crime do qual a pessoa tenha sido condenada. A exceção de poucas palavras é usada logo depois para prender homens negros por vadiagem e arrendá-los a minas, siderúrgicas e fazendas, com o Estado recebendo pelo aluguel. A prática sobrevive até os anos 1940.",
+    "fontes": [
+      "blackmon-servidao-penal"
+    ]
+  },
+  {
+    "id": "usa-1896-plessy",
+    "data": "1896-05-18",
+    "titulo": "Decisão Plessy v. Ferguson",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 18 de maio de 1896 a Suprema Corte valida, por sete votos a um, a lei da Louisiana que separa brancos e negros em trens, com a fórmula de que instalações separadas podem ser iguais. O caso foi montado por comitês de cidadãos negros de Nova Orleans, que avisaram a companhia ferroviária da viagem de teste. A decisão dá cobertura constitucional à segregação por quase sessenta anos, até ser revertida em 1954.",
+    "fontes": [
+      "plessy-ferguson-1896"
+    ]
+  },
+  {
+    "id": "usa-1917-entrada-na-guerra",
+    "data": "1917-04-06",
+    "titulo": "Entrada dos Estados Unidos na Primeira Guerra",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA",
+      "DEU"
+    ],
+    "textoMdx": "Em 6 de abril de 1917 o Congresso declara guerra à Alemanha, quatro dias depois de o presidente Wilson pedir a medida, invocando o afundamento de navios mercantes e o telegrama Zimmermann. O país entra com um exército pequeno, que cresce por recrutamento, e com crédito que passa a sustentar os aliados. Termina a guerra credor da Europa e maior detentor de ouro do mundo, e recusa entrar na Liga das Nações que o próprio presidente propôs.",
+    "fontes": [
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-1935-seguridade-social",
+    "data": "1935-08-14",
+    "titulo": "Lei de Seguridade Social",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 14 de agosto de 1935 Roosevelt sanciona a lei que cria aposentadoria e seguro-desemprego federais, núcleo do New Deal. Segundo Ira Katznelson, para obter os votos de senadores do Sul o texto exclui trabalhadores agrícolas e domésticos, categorias que reuniam a maioria dos trabalhadores negros do país. O crédito habitacional do mesmo período usa mapas que classificam bairros negros como risco máximo e não empresta neles. O programa deixa parte da classe média de fora.",
+    "fontes": [
+      "katznelson-acao-afirmativa-branca"
+    ]
+  },
+  {
+    "id": "usa-1964-lei-dos-direitos-civis",
+    "data": "1964-07-02",
+    "titulo": "Lei dos Direitos Civis",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 2 de julho de 1964 o presidente Johnson sanciona a lei que proíbe discriminação por raça, cor, religião, sexo ou origem nacional em emprego, escolas e lugares públicos, e autoriza o governo federal a cortar verbas de programas que segreguem. O texto passa depois de uma obstrução de cinquenta e quatro dias no Senado. É a primeira lei de direitos civis de alcance amplo desde a Reconstrução, e a execução real leva mais de uma década.",
+    "fontes": [
+      "foner-give-me-liberty"
+    ]
+  },
+  {
+    "id": "usa-2021-invasao-do-capitolio",
+    "data": "2021-01-06",
+    "titulo": "Invasão do Capitólio",
+    "ponto": [
+      -77.01,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 6 de janeiro de 2021, durante a sessão que certificava o resultado da eleição presidencial, apoiadores do presidente derrotado invadem o Capitólio, interrompem a contagem e ocupam o plenário do Senado por horas. A sessão é retomada naquela noite e o resultado é certificado na madrugada seguinte. É a primeira interrupção violenta da transferência de poder na história do país. Mais de mil pessoas foram acusadas, e a comissão parlamentar publicou o relatório final em dezembro de 2022.",
+    "fontes": [
+      "comissao-6-janeiro-2022"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "dji-1994-o-pais-sem-sombra",
+    "titulo": "O país sem sombra",
+    "tituloOriginal": "Le pays sans ombre",
+    "autor": "Abdourahman Waberi",
+    "data": "1994",
+    "paises": [
+      "DJI"
+    ],
+    "genero": "conto",
+    "textoMdx": "Primeira coletânea de contos de Abdourahman Waberi, que escreve em francês, publicada em 1994, no fim da guerra civil entre o governo do Djibuti e a guerrilha afar. Abre a trilogia que o autor dedica ao país natal, independente desde 1977.",
+    "fontes": [
+      "sf-waberi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dji-1997-balbala",
+    "titulo": "Balbala",
+    "tituloOriginal": "Balbala",
+    "autor": "Abdourahman Waberi",
+    "data": "1997",
+    "paises": [
+      "DJI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Waberi, ambientado em Balbala, bairro de casas de pedra e zinco nos arredores da cidade do Djibuti. Publicado em 1997, acompanha jovens sob o regime de partido único e fecha uma trilogia sobre o país natal do autor.",
+    "fontes": [
+      "sf-waberi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dji-1959-khamsin",
+    "titulo": "Khamsin",
+    "tituloOriginal": "Khamsine",
+    "autor": "William J. F. Syad",
+    "data": "1959",
+    "paises": [
+      "DJI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de William J. F. Syad publicada em Paris pela Présence Africaine em 1959, com prefácio de Léopold Sédar Senghor. Os poemas saem em francês e inglês. Um estudo de 2007 de Garane A. Garane lê Syad ao lado de Daher Ahmed Farah e Abdourahman Waberi, escritores francófonos da África Oriental.",
+    "fontes": [
+      "presence-africaine-khamsine",
+      "garane-escritores-africa-oriental"
+    ],
+    "eventos": []
+  }
+]

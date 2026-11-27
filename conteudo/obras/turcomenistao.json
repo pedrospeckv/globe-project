@@ -1,0 +1,68 @@
+[
+  {
+    "id": "tkm-1940-aygitli-adim",
+    "titulo": "O passo decisivo",
+    "tituloOriginal": "Aygïtlï ädim",
+    "autor": "Berdi Kerbabayev",
+    "data": "1940",
+    "paises": [
+      "TKM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Berdi Kerbabayev sobre a revolução e a coletivização no Turcomenistão, publicado em 1940, quando a literatura do país já seguia o realismo socialista. Surgiu depois das purgas dos anos 1930, que dizimaram a primeira geração de intelectuais turcomenos.",
+    "fontes": [
+      "britannica-kerbabayev"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tkm-1957-nebit-dag",
+    "titulo": "Nebit-Dag",
+    "tituloOriginal": "Nebit-Dag",
+    "autor": "Berdi Kerbabayev",
+    "data": "1957",
+    "paises": [
+      "TKM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Berdi Kerbabayev publicado em 1957, dezessete anos depois de O passo decisivo. A vida cultural da república soviética turcomena ficava com escritores formados na escola soviética, depois que as purgas dos anos 1930 destruíram o núcleo de intelectuais da geração anterior.",
+    "fontes": [
+      "britannica-turcomenistao-cultura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tkm-2001-ruhnama",
+    "titulo": "Ruhnama",
+    "tituloOriginal": "Ruhnama",
+    "autor": "Saparmurat Niyazov",
+    "data": "2001",
+    "paises": [
+      "TKM"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Livro de Saparmurat Niyazov publicado em Asgabate em 2001, em turcomeno, pela editora estatal, assinado por Saparmyrat Türkmenbaşy. O catálogo o descreve como história e genealogia dos governantes. Por um tempo, a edição de outras obras foi sustada para promover este livro.",
+    "fontes": [
+      "ol-ruhnama-2001",
+      "britannica-turcomenistao-cultura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tkm-2003-andarilho-coroado",
+    "titulo": "O andarilho coroado",
+    "tituloOriginal": "Ventsenosnyi skitalets",
+    "autor": "Rakhim Esenov",
+    "data": "2003",
+    "paises": [
+      "TKM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de Rakhim Esenov sobre o turcomeno Muhammad Bayram Khan, publicado em Moscou em 2003 pela Literaturnaya Rossiya. Saiu fora do país, doze anos depois da independência, quando a publicação literária no Turcomenistão era controlada pelo Estado.",
+    "fontes": [
+      "ol-esenov-skitalets",
+      "britannica-turcomenistao-cultura"
+    ],
+    "eventos": []
+  }
+]

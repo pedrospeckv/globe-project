@@ -1,0 +1,51 @@
+[
+  {
+    "de": "ita-1859-solferino",
+    "para": "ita-1859-villafranca",
+    "tipo": "levou-a",
+    "nota": "As baixas de Solferino e a mobilização prussiana no Reno levam Napoleão III a negociar com Francisco José antes de tomar o Vêneto.",
+    "fontes": ["duggan-historia-italia"]
+  },
+  {
+    "de": "ita-1859-villafranca",
+    "para": "che-1859-tratado-de-zurique",
+    "tipo": "levou-a",
+    "nota": "Os tratados de Zurique transformam em paz os termos preliminares acertados em Villafranca.",
+    "fontes": ["tratado-de-zurique-1859"]
+  },
+  {
+    "de": "ita-1860-desembarque-dos-mil",
+    "para": "ita-1861-reino-da-italia",
+    "tipo": "levou-a",
+    "nota": "A conquista do Sul por Garibaldi e os plebiscitos de outubro de 1860 juntam a metade meridional ao Piemonte, que proclama o reino cinco meses depois.",
+    "fontes": ["duggan-historia-italia"]
+  },
+  {
+    "de": "ita-1870-tomada-de-roma",
+    "para": "ita-1929-pactos-de-latrao",
+    "tipo": "levou-a",
+    "nota": "A perda de Roma abre a questão romana — a Santa Sé não reconhece o Estado italiano —, e os Pactos de Latrão são o acordo que a fecha.",
+    "fontes": ["trattato-lateranense-1929", "duggan-historia-italia"]
+  },
+  {
+    "de": "bra-1654-taborda",
+    "para": "brasil-holandes",
+    "tipo": "parte-de",
+    "nota": "A capitulação do Recife fecha o episódio: encerra o governo da Companhia das Índias Ocidentais no Nordeste.",
+    "fontes": ["boxer-holandeses-no-brasil"]
+  },
+  {
+    "de": "bra-1654-taborda",
+    "para": "usa-1654-chegada-a-nova-amsterda",
+    "tipo": "deslocou-para",
+    "nota": "Os termos da capitulação dão prazo para a saída dos judeus do Recife; um grupo de vinte e três, depois de passar pelo Caribe, desembarca em Nova Amsterdã.",
+    "fontes": ["wiznitzer-exodus-1654"]
+  },
+  {
+    "de": "usa-1776-declaracao-de-independencia",
+    "para": "bra-1789-inconfidencia",
+    "tipo": "inspirou",
+    "nota": "O vetor é o Recueil des loix constitutives des colonies angloises, coletânea francesa das constituições americanas que circulava entre os conjurados e que Tiradentes procurava quem traduzisse.",
+    "fontes": ["maxwell-conflicts-conspiracies"]
+  }
+]

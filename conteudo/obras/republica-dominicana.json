@@ -1,0 +1,114 @@
+[
+  {
+    "id": "dom-1785-idea-del-valor-de-la-isla-espanola",
+    "titulo": "Idea del valor de la Isla Española",
+    "tituloOriginal": "Idea del valor de la Isla Española, y utilidades que de ella puede sacar su monarquía",
+    "autor": "Antonio Sánchez Valverde",
+    "data": "1785",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Estudo do padre santo-domingano Antonio Sánchez Valverde, publicado em Madri em 1785 e dedicado ao secretário de Estado José de Gálvez. Defende a colônia espanhola contra as críticas de Raynal e De Pauw, que atribuíam o atraso da ilha à indolência dos crioulos, e destaca o valor estratégico de seus portos.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-1882-enriquillo",
+    "titulo": "Enriquillo",
+    "tituloOriginal": "Enriquillo",
+    "autor": "Manuel de Jesús Galván",
+    "data": "1882",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de Manuel de Jesús Galván sobre o cacique taíno Enriquillo, que se rebelou contra os espanhóis na Hispaniola do século XVI. Publicado em dois tomos, de 1879 e 1882, segue de perto a história de Bartolomé de las Casas e é lido até hoje como defesa e crítica da Conquista.",
+    "fontes": [
+      "britannica-galvan"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-1939-over",
+    "titulo": "Over",
+    "tituloOriginal": "Over",
+    "autor": "Ramón Marrero Aristy",
+    "data": "1939",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ramón Marrero Aristy sobre os trabalhadores de uma usina de açúcar do leste do país, narrado por Daniel Comprés, um auxiliar de armazém. Publicado em 1939, quando a ditadura de Trujillo se consolidava, mostra a exploração dos cortadores de cana no batey.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-1949-ha-um-pais-no-mundo",
+    "titulo": "Há um país no mundo",
+    "tituloOriginal": "Hay un país en el mundo",
+    "autor": "Pedro Mir",
+    "data": "1949",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo de Pedro Mir escrito no exílio em Cuba, para onde o autor foi em 1947 fugindo do regime de Trujillo. Publicado em Havana em 1949, denuncia a concentração da terra pelos engenhos de açúcar e a miséria camponesa sob a ditadura.",
+    "fontes": [
+      "britannica-pedro-mir"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-1967-os-anjos-de-osso",
+    "titulo": "Os anjos de osso",
+    "tituloOriginal": "Los ángeles de hueso",
+    "autor": "Marcio Veloz Maggiolo",
+    "data": "1967",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Marcio Veloz Maggiolo publicado em 1967, num país que saía da ditadura de Trujillo e atravessava a guerra civil de 1965. Segundo a crítica, é um dos poucos romances de destaque do período, ao lado de experimentos narrativos que se afastam do realismo social.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-1970-escada-para-electra",
+    "titulo": "Escada para Electra",
+    "tituloOriginal": "Escalera para Electra",
+    "autor": "Aída Cartagena Portalatín",
+    "data": "1970",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance experimental de Aída Cartagena Portalatín publicado em 1970, que recria o mito de Electra num povoado dominicano. Saiu no governo de Balaguer, quando a narrativa do país buscava novas formas depois do realismo social da era Trujillo.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "dom-2007-oscar-wao",
+    "titulo": "A breve e maravilhosa vida de Oscar Wao",
+    "tituloOriginal": "The Brief Wondrous Life of Oscar Wao",
+    "autor": "Junot Díaz",
+    "data": "2007",
+    "paises": [
+      "DOM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Junot Díaz, dominicano criado em Nova Jersey, sobre um jovem obeso apaixonado por ficção científica e a história de sua família, da ditadura de Trujillo à diáspora. Publicado em 2007, recebeu o Pulitzer de ficção em 2008 e é lido como crônica da ditadura vista de fora.",
+    "fontes": [
+      "britannica-junot-diaz"
+    ],
+    "eventos": []
+  }
+]

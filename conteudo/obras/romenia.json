@@ -1,0 +1,114 @@
+[
+  {
+    "id": "rou-1879-uma-noite-tempestuosa",
+    "titulo": "Uma noite tempestuosa",
+    "tituloOriginal": "O noapte furtunoasă",
+    "autor": "Ion Luca Caragiale",
+    "data": "1879",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia de Ion Luca Caragiale, estreada em Bucareste em janeiro de 1879, meses depois de o Congresso de Berlim reconhecer a independência romena. Ri da pequena burguesia e da retórica patriótica da capital, numa cidade em rápida transformação.",
+    "fontes": [
+      "britannica-caragiale"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1883-luceafarul",
+    "titulo": "Luceafărul",
+    "tituloOriginal": "Luceafărul",
+    "autor": "Mihai Eminescu",
+    "data": "1883",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Mihai Eminescu publicado em 1883, em que um ser celeste se apaixona por uma jovem mortal e vive o dilema entre a eternidade e o amor. Surge no reino que a Romênia proclamara em 1881, e a crítica costuma lê-lo como marco da poesia romântica nacional.",
+    "fontes": [
+      "calinescu-istoria-literaturii-romane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1920-ion",
+    "titulo": "Ion",
+    "tituloOriginal": "Ion",
+    "autor": "Liviu Rebreanu",
+    "data": "1920",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Liviu Rebreanu sobre um camponês da Transilvânia que se casa para ficar com a terra de outra família. Publicado em 1920, um ano depois da união da Transilvânia com a Romênia, mostra o mundo rural que o novo Estado incorporava.",
+    "fontes": [
+      "calinescu-istoria-literaturii-romane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1932-rascoala",
+    "titulo": "A revolta",
+    "tituloOriginal": "Răscoala",
+    "autor": "Liviu Rebreanu",
+    "data": "1932",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Liviu Rebreanu sobre a revolta camponesa de 1907, reprimida pelo exército, e sobre a violência entre proprietários e camponeses. Publicado em 1932, quando a Romênia enfrentava crise agrária, mostra a memória de um levante que o Estado tratou como ameaça.",
+    "fontes": [
+      "calinescu-istoria-literaturii-romane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1955-morometi",
+    "titulo": "Moromeții",
+    "tituloOriginal": "Moromeții",
+    "autor": "Marin Preda",
+    "data": "1955",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Marin Preda sobre uma família camponesa da planície de Teleorman, no sul da Romênia, às vésperas da coletivização forçada. Escrito entre 1949 e 1955, é semiautobiográfico, e Preda recebeu o Prêmio do Estado em 1956 por ele.",
+    "fontes": [
+      "britannica-marin-preda"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1993-nostalgia",
+    "titulo": "Nostalgia",
+    "tituloOriginal": "Nostalgia",
+    "autor": "Mircea Cărtărescu",
+    "data": "1993",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos interligados de Mircea Cărtărescu sobre a vida em blocos de apartamento de Bucareste sob a ditadura de Ceaușescu, com narradores em primeira pessoa. A versão censurada saiu em 1989 com o título Visul; a edição completa é de 1993, e mistura infância, sexualidade e fantasia.",
+    "fontes": [
+      "snl-cartarescu"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "rou-1996-orbitor",
+    "titulo": "Orbitor",
+    "tituloOriginal": "Orbitor",
+    "autor": "Mircea Cărtărescu",
+    "data": "1996",
+    "paises": [
+      "ROU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro volume de Orbitor, trilogia de Mircea Cărtărescu publicada pela Humanitas em Bucareste em 1996. Narra a infância e a juventude de um aspirante a escritor num bairro de blocos da capital, nos últimos anos do comunismo, em tom autobiográfico e onírico.",
+    "fontes": [
+      "snl-cartarescu"
+    ],
+    "eventos": []
+  }
+]

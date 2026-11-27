@@ -1,0 +1,153 @@
+[
+  {
+    "id": "tls-1769-dili-capital",
+    "data": "1769-10",
+    "titulo": "Dili torna-se capital da colônia portuguesa",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS"
+    ],
+    "textoMdx": "Em outubro de 1769, o governador português António José Teles de Meneses começa a construir a nova sede em Dili, no litoral norte, depois de abandonar Lifau, pressionada por rebeldes locais e pela ascensão dos topasses. A transferência leva cerca de 1200 pessoas para o leste e torna Dili a capital da colônia por mais de dois séculos.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1942-invasao-japonesa",
+    "data": "1942-02-19",
+    "titulo": "Japoneses ocupam Timor",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS",
+      "JPN",
+      "AUS"
+    ],
+    "textoMdx": "Em fevereiro de 1942, tropas japonesas desembarcam em Dili e ocupam o território português, neutro na guerra mas ocupado por forças australianas e holandesas desde dezembro de 1941. Essas forças travam uma campanha de guerrilha no interior, e a ocupação dura até 1945. A população sofre com a fome e com represálias por apoiar os aliados.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1975-proclamacao-fretilin",
+    "data": "1975-11-28",
+    "titulo": "Fretilin proclama a República Democrática de Timor-Leste",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS"
+    ],
+    "textoMdx": "Em 28 de novembro de 1975, a Fretilin proclama em Dili a República Democrática de Timor-Leste, depois que a administração portuguesa abandona o território em meio à guerra civil entre partidos. A independência dura nove dias. A Indonésia cita a proclamação ao justificar a invasão.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1975-invasao-indonesia",
+    "data": "1975-12-07",
+    "titulo": "Invasão indonésia de Dili",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS",
+      "IDN"
+    ],
+    "textoMdx": "Em 7 de dezembro de 1975, tropas indonésias desembarcam em Dili e iniciam a invasão do território. A ofensiva combina ataques aéreos e o avanço por mar, e a ocupação que começa aí dura até 1999. Nos primeiros meses da invasão, a violência mata milhares de timorenses.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1976-provincia-indonesia",
+    "data": "1976-07-17",
+    "titulo": "Indonésia declara Timor-Leste sua 27ª província",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS",
+      "IDN"
+    ],
+    "textoMdx": "Em 17 de julho de 1976, a Indonésia declara o Timor-Leste sua 27ª província, com Dili como capital regional. A anexação não é reconhecida pela ONU, que mantém Portugal como potência administradora. A ocupação segue com resistência armada nas montanhas e repressão nas cidades.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1991-santa-cruz",
+    "data": "1991-11-12",
+    "titulo": "Massacre do cemitério de Santa Cruz",
+    "ponto": [
+      125.59,
+      -8.55
+    ],
+    "paises": [
+      "TLS",
+      "IDN"
+    ],
+    "textoMdx": "Em 12 de novembro de 1991, soldados indonésios atiram contra uma procissão de jovens que se dirige ao cemitério de Santa Cruz, em Dili, para lembrar um estudante morto. Centenas de pessoas são mortas ou feridas, e as imagens filmadas por estrangeiros chegam à imprensa internacional. O massacre muda a opinião pública mundial sobre a ocupação.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-1999-referendo",
+    "data": "1999-08-30",
+    "titulo": "Referendo dá mais de 78% à independência",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS",
+      "IDN"
+    ],
+    "textoMdx": "Em 30 de agosto de 1999, os timorenses votam em referendo sobre autonomia dentro da Indonésia ou independência, e mais de 78% optam pela independência. A consulta, prevista no Acordo de 5 de Maio, é seguida de violência de milícias pró-indonésias que incendeiam Dili e expulsam parte da população.",
+    "fontes": [
+      "acordo-5-maio-1999-timor"
+    ]
+  },
+  {
+    "id": "tls-1999-interfet",
+    "data": "1999-09-20",
+    "titulo": "Força internacional desembarca em Dili",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS",
+      "AUS"
+    ],
+    "textoMdx": "Em 20 de setembro de 1999, tropas da força internacional liderada pela Austrália desembarcam em Dili para pôr fim à violência das milícias. A força, autorizada pela ONU, passa o comando em 2000 à administração transitória da própria ONU. Dili, bastante destruída, começa a reconstrução.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "id": "tls-2002-independencia",
+    "data": "2002-05-20",
+    "titulo": "Timor-Leste torna-se independente",
+    "ponto": [
+      125.57,
+      -8.56
+    ],
+    "paises": [
+      "TLS"
+    ],
+    "textoMdx": "Em 20 de maio de 2002, o Timor-Leste torna-se independente, com Xanana Gusmão como presidente, em cerimônia em Dili diante de chefes de Estado estrangeiros. O país nasce sob administração da ONU desde 1999, com o nome de República Democrática de Timor-Leste. A independência fecha o processo iniciado pelo referendo.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  }
+]

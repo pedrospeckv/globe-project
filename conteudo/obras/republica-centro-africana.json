@@ -1,0 +1,84 @@
+[
+  {
+    "id": "caf-1972-princesa-mandapu",
+    "titulo": "A princesa Mandapu",
+    "tituloOriginal": "Princesse Mandapu",
+    "autor": "Pierre Makombo Bamboté",
+    "data": "1972",
+    "paises": [
+      "CAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pierre Makombo Bamboté publicado em Paris pela Présence africaine em 1972. János Riesz situa o livro, na sua história da literatura africana de língua francesa, entre as narrativas de depois de 1960, no capítulo sobre a sociedade e a política dos Estados novos.",
+    "fontes": [
+      "riesz-literatura-africana-francesa",
+      "bnf-princesa-mandapu"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "caf-1977-odisseia-de-mongou",
+    "titulo": "A odisseia de Mongou",
+    "tituloOriginal": "L'Odyssée de Mongou",
+    "autor": "Pierre Sammy-Mackfoy",
+    "data": "1977",
+    "paises": [
+      "CAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pierre Sammy-Mackfoy publicado em Paris pela Hatier em 1977, na coleção Monde noir, com 127 páginas. Sai quando Bokassa governa a República Centro-Africana, no ano em que ele se coroa imperador em Bangui.",
+    "fontes": [
+      "bnf-odisseia-de-mongou"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "caf-1979-crepusculo-e-desafio",
+    "titulo": "Crepúsculo e desafio",
+    "tituloOriginal": "Crépuscule et défi : kité na kité",
+    "autor": "Cyriaque Robert Yavoucko",
+    "data": "1979",
+    "paises": [
+      "CAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance centrafricano de Cyriaque Robert Yavoucko publicado em Paris pela Harmattan em 1979, na coleção Encres noires, com o subtítulo em sango kité na kité. O registo da Biblioteca Nacional da França é de junho de 1979, meses antes da queda de Bokassa.",
+    "fontes": [
+      "bnf-crepusculo-e-desafio"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "caf-1984-silencio-da-floresta",
+    "titulo": "O silêncio da floresta",
+    "tituloOriginal": "Le Silence de la forêt",
+    "autor": "Étienne Goyémidé",
+    "data": "1984",
+    "paises": [
+      "CAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Étienne Goyémidé publicado em Paris pela Hatier em 1984. Um funcionário de Bangui, cansado da vida de servidor, larga o posto e vai viver entre os pigmeus aka da floresta do sul. O livro sai no governo de André Kolingba, no poder desde o golpe de 1981.",
+    "fontes": [
+      "bnf-silencio-da-floresta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "caf-2018-paciencia-do-baoba",
+    "titulo": "A paciência do baobá",
+    "tituloOriginal": "La patience du baobab",
+    "autor": "Adrienne Yabouza",
+    "data": "2018",
+    "paises": [
+      "CAF"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Adrienne Yabouza publicado em 2018 pelas Éditions de l'Aube, na França. A autora, nascida em 1965 na República Centro-Africana, escreve em francês sobre a vida das mulheres de Bangui, cinco anos depois do golpe de 2013 que abriu a guerra civil no país.",
+    "fontes": [
+      "bnf-paciencia-do-baoba",
+      "bnf-yabouza-centrafrique"
+    ],
+    "eventos": []
+  }
+]

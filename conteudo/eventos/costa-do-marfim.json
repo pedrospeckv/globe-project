@@ -1,0 +1,172 @@
+[
+  {
+    "id": "civ-1893-criacao-da-colonia",
+    "data": "1893-03-10",
+    "titulo": "Criação da colônia da Costa do Marfim",
+    "ponto": [
+      -3.74,
+      5.2
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "Um decreto cria a colônia francesa da Costa do Marfim, com Louis-Gustave Binger como primeiro governador e capital em Grand-Bassam, onde a França mantinha postos comerciais desde a década de 1840. A conquista do interior leva mais de vinte anos: a resistência dos baulês e de outros povos só é quebrada nas campanhas do governador Gabriel Angoulvant, entre 1908 e 1915.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1946-fundacao-do-pdci",
+    "data": "1946-04-09",
+    "titulo": "Fundação do PDCI",
+    "ponto": [
+      -4.02,
+      5.3
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "Félix Houphouët-Boigny, médico e plantador de cacau eleito deputado à Assembleia Constituinte francesa, funda em Abidjan o Partido Democrático da Costa do Marfim, a partir do Sindicato Agrícola Africano. Dois dias depois, a Assembleia em Paris aprova a lei que leva o nome dele e abole o trabalho forçado nas colônias. O PDCI se torna a seção marfinense do Rassemblement Démocratique Africain, criado em outubro.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1950-dimbokro",
+    "data": "1950-01-30",
+    "titulo": "Tiros contra o RDA em Dimbokro",
+    "ponto": [
+      -4.7,
+      6.65
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "Forças coloniais abrem fogo contra manifestantes do RDA em Dimbokro, no auge da repressão francesa ao partido, então aliado dos comunistas franceses, e matam mais de dez pessoas. Meses depois, Houphouët-Boigny rompe com o Partido Comunista e se aproxima do governo francês, opção que define a cooperação estreita com Paris que ele mantém depois da independência.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1960-independencia",
+    "data": "1960-08-07",
+    "titulo": "Independência da Costa do Marfim",
+    "ponto": [
+      -4.02,
+      5.33
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "A Costa do Marfim proclama a independência, com Houphouët-Boigny na presidência e o PDCI como partido único de fato. O país mantém o franco CFA, acordos de defesa com a França e conselheiros franceses na administração. O cacau e o café, plantados com mão de obra de migrantes vindos do Alto Volta e de outras regiões, financiam as duas décadas de crescimento chamadas de milagre marfinense.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim",
+      "mike-mcgovern-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1983-capital-em-yamoussoukro",
+    "data": "1983-03",
+    "titulo": "Yamoussoukro se torna capital",
+    "ponto": [
+      -5.28,
+      6.82
+    ],
+    "paises": [
+      "CIV"
+    ],
+    "textoMdx": "Uma lei transfere a capital de Abidjan para Yamoussoukro, a aldeia natal de Houphouët-Boigny, onde o governo já havia construído palácios e avenidas e onde, a partir de 1985, se ergue a basílica de Nossa Senhora da Paz, consagrada por João Paulo II em 1990. Ministérios, embaixadas e a vida econômica do país continuam concentrados em Abidjan.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1990-primeira-eleicao-disputada",
+    "data": "1990-10-28",
+    "titulo": "Primeira eleição presidencial disputada",
+    "ponto": [
+      -4.02,
+      5.33
+    ],
+    "paises": [
+      "CIV"
+    ],
+    "textoMdx": "Depois de protestos contra cortes de salários na crise dos preços do cacau, Houphouët-Boigny aceita o pluripartidarismo, e o país tem a sua primeira eleição presidencial disputada. Ele vence o historiador Laurent Gbagbo, da Frente Popular Marfinense, com mais de 80% dos votos. Houphouët morre em dezembro de 1993, e a disputa pela sucessão entre Henri Konan Bédié e Alassane Ouattara abre a crise da ivoiridade.",
+    "fontes": [
+      "mundt-dicionario-costa-marfim",
+      "mike-mcgovern-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-1999-golpe-contra-bedie",
+    "data": "1999-12-24",
+    "titulo": "Golpe militar derruba Bédié",
+    "ponto": [
+      -4.02,
+      5.33
+    ],
+    "paises": [
+      "CIV"
+    ],
+    "textoMdx": "Soldados amotinados derrubam o presidente Henri Konan Bédié, que havia usado a noção de ivoiridade para afastar Alassane Ouattara da política, acusado de ser estrangeiro. O general Robert Guéï assume. Na eleição de outubro de 2000, com Ouattara excluído, Laurent Gbagbo vence, e Guéï tenta não reconhecer o resultado até ser derrubado por protestos nas ruas de Abidjan.",
+    "fontes": [
+      "mike-mcgovern-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-2002-rebeliao-do-norte",
+    "data": "2002-09-19",
+    "titulo": "Rebelião divide o país",
+    "ponto": [
+      -5.03,
+      7.69
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "Uma tentativa de golpe fracassa em Abidjan, mas os rebeldes tomam Bouaké e o norte do país; Robert Guéï é morto no primeiro dia. As Forças Novas passam a controlar metade do território, separadas do sul por uma zona vigiada por tropas francesas e, a partir de 2004, pela ONU. O acordo de Linas-Marcoussis, em janeiro de 2003, não reunifica o país.",
+    "fontes": [
+      "mike-mcgovern-costa-marfim",
+      "acordo-linas-marcoussis-2003"
+    ]
+  },
+  {
+    "id": "civ-2011-captura-de-gbagbo",
+    "data": "2011-04-11",
+    "titulo": "Gbagbo é preso em Abidjan",
+    "ponto": [
+      -4,
+      5.33
+    ],
+    "paises": [
+      "CIV",
+      "FRA"
+    ],
+    "textoMdx": "Depois de meses de conflito, aberto quando Laurent Gbagbo se recusa a deixar o cargo após perder o segundo turno de novembro de 2010 para Alassane Ouattara, forças leais a Ouattara prendem Gbagbo na residência presidencial em Abidjan, segundo a ONU. A captura vem depois de ataques de helicópteros da ONU e da França contra as armas pesadas das forças de Gbagbo; aliados dele afirmam que foram soldados franceses que o detiveram. Ouattara assume o governo do país.",
+    "fontes": [
+      "onu-rendicao-gbagbo-2011",
+      "daddieh-dicionario-costa-marfim"
+    ]
+  },
+  {
+    "id": "civ-2016-ataque-de-grand-bassam",
+    "data": "2016-03-13",
+    "titulo": "Ataque a Grand-Bassam",
+    "ponto": [
+      -3.74,
+      5.2
+    ],
+    "paises": [
+      "CIV"
+    ],
+    "textoMdx": "Homens armados atacam a praia e hotéis de Grand-Bassam, balneário a leste de Abidjan e primeira capital colonial, e matam pelo menos dezesseis pessoas. A Al-Qaeda no Magreb Islâmico reivindica o ataque, que segue os de Bamako, em novembro, e de Ouagadougou, em janeiro, e leva a violência jihadista do Sahel à costa do golfo da Guiné. O Conselho de Segurança da ONU condena o atentado no dia seguinte.",
+    "fontes": [
+      "onu-ataque-grand-bassam-2016"
+    ]
+  }
+]

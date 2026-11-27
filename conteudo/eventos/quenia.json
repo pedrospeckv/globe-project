@@ -1,0 +1,230 @@
+[
+  {
+    "id": "ken-1895-protetorado",
+    "data": "1895",
+    "titulo": "Reino Unido declara o protetorado da África Oriental",
+    "ponto": [
+      39.67,
+      -4.04
+    ],
+    "paises": [
+      "KEN",
+      "GBR"
+    ],
+    "textoMdx": "O Reino Unido declara o protetorado da África Oriental sobre o território do atual Quênia. A ferrovia de Uganda, que parte de Mombasa e é construída entre 1896 e 1901, torna-se o eixo da ocupação britânica do interior e da chegada de colonos europeus. Berman e Lonsdale tratam esse arranjo como o início do conflito colonial da região.",
+    "fontes": [
+      "berman-lonsdale-unhappy-valley"
+    ]
+  },
+  {
+    "id": "ken-1920-colonia",
+    "data": "1920",
+    "titulo": "Quênia se torna colônia britânica",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN",
+      "GBR"
+    ],
+    "textoMdx": "O protetorado passa a ser a Colônia do Quênia, com Nairóbi como capital administrativa. As terras férteis das terras altas são reservadas a colonos brancos, e os quicuios perdem terras e passam a trabalhar em fazendas europeias. Berman e Lonsdale analisam essa concentração fundiária como uma das raízes da revolta Mau Mau.",
+    "fontes": [
+      "berman-lonsdale-unhappy-valley"
+    ]
+  },
+  {
+    "id": "ken-1952-emergencia",
+    "data": "1952-10-20",
+    "titulo": "Estado de emergência e início da repressão ao Mau Mau",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN",
+      "GBR"
+    ],
+    "textoMdx": "O governo colonial decreta estado de emergência depois de uma série de ataques a africanos leais à Coroa, entre eles o assassinato do chefe Waruhiu. A repressão se apoia em detenções em massa e em campos de triagem, em que, segundo Caroline Elkins, a tortura é usada de forma sistemática. A emergência dura até 1960.",
+    "fontes": [
+      "caroline-elkins-mau-mau"
+    ]
+  },
+  {
+    "id": "ken-1953-lari",
+    "data": "1953-03-26",
+    "titulo": "Ataque e retaliação em Lari",
+    "ponto": [
+      36.67,
+      -1.1
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Militantes do Mau Mau matam dezenas de civis leais ao governo na aldeia de Lari, na região de Kiambu. A retaliação das forças britânicas e de milicianos locais mata muitos suspeitos nos dias seguintes. Elkins descreve o episódio como escalada, em que a revolta passa a ser enfrentada como guerra aberta de repressão.",
+    "fontes": [
+      "caroline-elkins-mau-mau"
+    ]
+  },
+  {
+    "id": "ken-1956-kimathi",
+    "data": "1956-10-21",
+    "titulo": "Captura de Dedan Kimathi",
+    "ponto": [
+      36.95,
+      -0.42
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Dedan Kimathi, principal líder militar do Mau Mau, é capturado pelas forças britânicas na região de Nyeri. Julgado e executado em 1957, ele tem sua captura como marco do fim da fase de combate da revolta, embora a emergência só termine em 1960. Elkins usa o caso para mostrar a extensão da repressão colonial.",
+    "fontes": [
+      "caroline-elkins-mau-mau"
+    ]
+  },
+  {
+    "id": "ken-1963-independencia",
+    "data": "1963-12-12",
+    "titulo": "Independência do Quênia",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN",
+      "GBR"
+    ],
+    "textoMdx": "O Quênia torna-se independente do Reino Unido em 12 de dezembro de 1963, com Jomo Kenyatta como primeiro-ministro e a Kanu, partido de maior base, no poder. O Estado independente mantém a estrutura administrativa colonial e a concentração de terras nas mãos de elites. Hornsby analisa essa continuidade como traço do período que se segue.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-1964-republica",
+    "data": "1964-12-12",
+    "titulo": "Quênia se torna república",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Um ano depois da independência, o Quênia se torna república e Kenyatta assume a presidência. A mudança concentra poder no Executivo, que mais tarde usa a lei para dissolver partidos de oposição. Hornsby mostra que essa concentração define o domínio de partido único sob Kenyatta e Moi.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-1969-mboya",
+    "data": "1969-07-05",
+    "titulo": "Assassinato de Tom Mboya em Nairóbi",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Tom Mboya, ministro e uma das principais figuras da Kanu, é assassinado a tiros numa rua de Nairóbi. O crime acirra as tensões étnicas entre quicuios e luos, e em outubro o governo proíbe o Partido do Povo do Quênia, de Oginga Odinga. Hornsby trata o caso como o começo do fechamento político do regime.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-1978-moi",
+    "data": "1978-08-22",
+    "titulo": "Morte de Kenyatta e ascensão de Moi",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Jomo Kenyatta morre no poder, e o vice-presidente Daniel arap Moi assume a presidência. Nos anos seguintes, Moi concentra poder no Executivo e reforça o controle sobre a oposição, os sindicatos e a imprensa. Hornsby descreve esse período como o do domínio de partido único sob Moi.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-1982-golpe",
+    "data": "1982-08-01",
+    "titulo": "Tentativa de golpe de militares da força aérea",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Em junho de 1982, uma emenda constitucional torna o Quênia oficialmente um Estado de partido único. Em 1º de agosto, militares da força aérea tentam tomar o poder em Nairóbi e ocupam a rádio estatal por algumas horas, até as forças leais ao presidente Moi retomarem o controle. Hornsby liga a tentativa à consolidação do regime de Moi.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-1991-multipartidarismo",
+    "data": "1991",
+    "titulo": "Fim do partido único no Quênia",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "O Parlamento revoga o dispositivo que dava à Kanu o monopólio político, e o multipartidarismo volta ao Quênia depois de pressão interna e externa. Moi vence a primeira eleição multipartidária, em 1992, com a oposição dividida em vários partidos. Hornsby registra esse momento como o início de uma nova fase política.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-2002-kibaki",
+    "data": "2002-12-27",
+    "titulo": "Kibaki vence e Moi deixa o poder",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Mwai Kibaki vence a eleição presidencial de dezembro com uma coalizão de partidos de oposição, e a transição pacífica põe fim a 24 anos de governo de Moi. A troca de governo é a primeira alternância de poder desde a independência. Hornsby trata a eleição como ponto de virada da política queniana.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-2007-eleicao",
+    "data": "2007-12-27",
+    "titulo": "Eleição contestada e violência pós-eleitoral",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "A contagem da eleição presidencial de dezembro, que declara Kibaki vencedor, é contestada pela oposição, e a violência se espalha por áreas urbanas e rurais. Os confrontos deixam mais de mil mortos e centenas de milhares de deslocados, até um acordo de partilha de poder em fevereiro de 2008. Hornsby registra a crise de 2007 e 2008 como marco do período.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  },
+  {
+    "id": "ken-2010-constituicao",
+    "data": "2010-08-27",
+    "titulo": "Promulgação da nova constituição do Quênia",
+    "ponto": [
+      36.82,
+      -1.29
+    ],
+    "paises": [
+      "KEN"
+    ],
+    "textoMdx": "Um referendo aprova a nova constituição do Quênia, que descentraliza o poder em condados, cria um Judiciário mais independente e limita os poderes do presidente. A promulgação ocorre em agosto de 2010, e o texto surge em parte como resposta à crise de 2007 e 2008. Hornsby descreve a constituição como a base institucional do Quênia contemporâneo.",
+    "fontes": [
+      "charles-hornsby-quenia"
+    ]
+  }
+]

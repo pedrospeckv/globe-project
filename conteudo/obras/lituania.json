@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ltu-1775-metai",
+    "titulo": "As estações",
+    "tituloOriginal": "Metai",
+    "autor": "Kristijonas Donelaitis",
+    "data": "1775",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema em hexâmetros sobre o ciclo do ano entre camponeses lituanos da Prússia Oriental, escrito por um pastor luterano entre 1765 e 1775. Só saiu em 1818, numa edição bilíngue de Ludwig Rhesa, e costuma ser apontado como o começo da poesia lituana.",
+    "fontes": [
+      "britannica-donelaitis",
+      "britannica-the-seasons"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1895-pavasario-balsai",
+    "titulo": "Vozes da primavera",
+    "tituloOriginal": "Pavasario balsai",
+    "autor": "Maironis (Jonas Mačiulis)",
+    "data": "1895",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeira coletânea de Maironis, impressa de forma ilegal em Tilsit, na Prússia, porque o império russo proibia a imprensa em lituano. Onze poemas já tinham circulado em jornais publicados no exterior e contrabandeados para o país.",
+    "fontes": [
+      "britannica-maironis",
+      "vle-maironis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1933-altoriu-seseley",
+    "titulo": "À sombra dos altares",
+    "tituloOriginal": "Altorių šešėly",
+    "autor": "Vincas Mykolaitis-Putinas",
+    "data": "1933",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em três partes sobre o seminarista Liudas Vasaris, que duvida da vocação até deixar o sacerdócio. Escrito em parte na França, causou escândalo na Lituânia; o próprio autor deixou o sacerdócio em 1935.",
+    "fontes": [
+      "semiotika-mykolaitis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1957-dievu-miskas",
+    "titulo": "A floresta dos deuses",
+    "tituloOriginal": "Dievų miškas",
+    "autor": "Balys Sruoga",
+    "data": "1957",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Sruoga sobre os anos de prisão no campo de concentração de Stutthof, onde os nazistas o mantiveram de 1943 a 1945. Ele começou a escrever em 1945 e morreu em 1947; o livro só saiu em 1957, numa versão censurada pelo regime soviético.",
+    "fontes": [
+      "journals-vu-sruoga-trauma"
+    ],
+    "eventos": []
+  }
+]

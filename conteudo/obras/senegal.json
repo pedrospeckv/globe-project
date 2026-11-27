@@ -1,0 +1,114 @@
+[
+  {
+    "id": "sen-1937-miragens-de-paris",
+    "titulo": "Miragens de Paris",
+    "tituloOriginal": "Mirages de Paris",
+    "autor": "Ousmane Socé",
+    "data": "1937",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ousmane Socé, senegalês que estudou em Paris, sobre um jovem africano que chega à capital francesa nos anos 1930. Publicado em 1937, costuma ser lido como um dos primeiros romances em francês de autor senegalês, com o choque entre a metrópole e a África colonial.",
+    "fontes": [
+      "kesteloot-ecrivains-noirs-1963"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-1945-cantos-de-sombra",
+    "titulo": "Cantos de sombra",
+    "tituloOriginal": "Chants d'ombre",
+    "autor": "Léopold Sédar Senghor",
+    "data": "1945",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Léopold Sédar Senghor, publicado em Paris em 1945, quando o Senegal era colônia francesa e o autor começava a carreira política como deputado. Reúne poemas sobre a África, a memória e a infância, centrais no movimento da negritude.",
+    "fontes": [
+      "kesteloot-ecrivains-noirs-1963"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-1947-contos-de-amadou-koumba",
+    "titulo": "Contos de Amadou Koumba",
+    "tituloOriginal": "Les contes d'Amadou Koumba",
+    "autor": "Birago Diop",
+    "data": "1947",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Birago Diop, publicada em 1947, baseada em histórias ouvidas na infância de Amadou Koumba, pessoa ligada à família do autor. Reúne narrativas da tradição oral wolof e peúle, levadas ao livro em francês.",
+    "fontes": [
+      "kesteloot-ecrivains-noirs-1963"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-1960-os-pedacos-de-madeira-de-deus",
+    "titulo": "Os pedaços de madeira de Deus",
+    "tituloOriginal": "Les bouts de bois de Dieu",
+    "autor": "Ousmane Sembène",
+    "data": "1960",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ousmane Sembène sobre a greve da ferrovia Dacar-Níger, de outubro de 1947 a março de 1948, narrada a partir das famílias dos grevistas. Publicado em 1960, no ano da independência, dá voz às mulheres que marcham de Thiès a Dacar e às reivindicações de salários e direitos iguais aos dos franceses.",
+    "fontes": [
+      "kesteloot-ecrivains-noirs-1963"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-1961-a-aventura-ambigua",
+    "titulo": "A aventura ambígua",
+    "tituloOriginal": "L'Aventure ambiguë",
+    "autor": "Cheikh Hamidou Kane",
+    "data": "1961",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Cheikh Hamidou Kane sobre Samba Diallo, jovem da elite fula educado na escola francesa e na tradição corânica. Publicado em 1961 e premiado em 1962 com o Grande Prêmio Literário da África Negra, trata do conflito entre fé muçulmana e educação ocidental no Senegal da independência.",
+    "fontes": [
+      "britannica-kane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-1979-uma-carta-tao-longa",
+    "titulo": "Uma carta tão longa",
+    "tituloOriginal": "Une si longue lettre",
+    "autor": "Mariama Bâ",
+    "data": "1979",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance epistolar de Mariama Bâ, publicado em Dacar em 1979. Ramatoulaye, viúva, escreve a uma amiga sobre o casamento poligâmico, o abandono e a vida de professora num Senegal em mudança, onde a condição das mulheres ainda era disputada entre costume e lei.",
+    "fontes": [
+      "encyclopedia-com-ba-mariama"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sen-2021-a-mais-secreta-memoria-dos-homens",
+    "titulo": "A mais secreta memória dos homens",
+    "tituloOriginal": "La plus secrète mémoire des hommes",
+    "autor": "Mohamed Mbougar Sarr",
+    "data": "2021",
+    "paises": [
+      "SEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Mohamed Mbougar Sarr, vencedor do Goncourt de 2021 e primeiro senegalês a receber o prêmio. Um narrador busca o autor desaparecido T. C. Elimane e seu romance de 1938. Publicado em 2021, é lido como homenagem à literatura, com título emprestado de Roberto Bolaño.",
+    "fontes": [
+      "britannica-mbougar-sarr"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,212 @@
+[
+  {
+    "id": "ago-1576-fundacao-luanda",
+    "data": "1576",
+    "titulo": "Paulo Dias de Novais funda Luanda",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "PRT"
+    ],
+    "textoMdx": "Com uma carta de doação que lhe dá direito de conquista sobre o reino de Ndongo, Paulo Dias de Novais transfere seus homens da ilha de Luanda para o continente e funda São Paulo de Luanda. A povoação vira o porto de onde partem as campanhas contra Ndongo e a maior parte dos escravizados embarcados para o Brasil nos dois séculos seguintes.",
+    "fontes": [
+      "david-birmingham-angola",
+      "linda-heywood-njinga"
+    ]
+  },
+  {
+    "id": "ago-1622-embaixada-njinga",
+    "data": "1622",
+    "titulo": "Embaixada de Njinga em Luanda",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "PRT"
+    ],
+    "textoMdx": "Enviada pelo irmão, o ngola Mbandi, Njinga negocia em Luanda com o governador João Correia de Sousa a retirada de um forte português e a devolução de súditos capturados. Segundo o relato do missionário Cavazzi, escrito décadas depois, recusa sentar no chão diante do governador e usa uma criada como assento. É batizada como Ana de Sousa. O acordo não é cumprido, e dois anos depois ela assume o governo de Ndongo.",
+    "fontes": [
+      "linda-heywood-njinga"
+    ]
+  },
+  {
+    "id": "ago-1641-holandeses-luanda",
+    "data": "1641-08",
+    "titulo": "A Companhia das Índias Ocidentais toma Luanda",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "NLD",
+      "PRT"
+    ],
+    "textoMdx": "Uma frota da Companhia das Índias Ocidentais, saída do Recife holandês, ocupa Luanda, e os portugueses recuam para Massangano, no interior. A Companhia quer os escravizados de Angola para os engenhos de Pernambuco. Njinga se alia aos neerlandeses e, com eles, impõe derrotas aos portugueses nos anos seguintes.",
+    "fontes": [
+      "linda-heywood-njinga",
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-1648-salvador-correia",
+    "data": "1648-08",
+    "titulo": "Salvador Correia de Sá retoma Luanda",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "PRT",
+      "NLD",
+      "BRA"
+    ],
+    "textoMdx": "Uma expedição armada no Rio de Janeiro e comandada por Salvador Correia de Sá cerca Luanda, e a guarnição neerlandesa se rende. A retomada devolve a Portugal o porto que abastece de escravizados os engenhos do Brasil e isola Njinga, que perde o aliado europeu e passa a negociar com os portugueses, até a paz de 1656.",
+    "fontes": [
+      "linda-heywood-njinga",
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-1671-pungo-andongo",
+    "data": "1671",
+    "titulo": "Portugueses tomam Pungo Andongo",
+    "ponto": [
+      15.58,
+      -9.67
+    ],
+    "paises": [
+      "AGO",
+      "PRT"
+    ],
+    "textoMdx": "Tropas portuguesas cercam a fortaleza natural das pedras de Pungo Andongo, último reduto do rei de Ndongo, e a tomam. O rei João Hari é capturado e executado, e o reino deixa de existir como Estado. No lugar, os portugueses instalam um presídio e passam a controlar o vale do Cuanza.",
+    "fontes": [
+      "david-birmingham-angola",
+      "linda-heywood-njinga"
+    ]
+  },
+  {
+    "id": "ago-1961-ataque-prisoes-luanda",
+    "data": "1961-02-04",
+    "titulo": "Ataque às prisões de Luanda",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "PRT"
+    ],
+    "textoMdx": "Grupos armados de catanas atacam a cadeia e um quartel em Luanda para libertar presos políticos. A repressão se estende aos musseques da cidade. Em março, a UPA de Holden Roberto lança no norte um levante em que morrem colonos e milhares de africanos. É o começo de uma guerra de independência de treze anos, travada por três movimentos rivais.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-1975-independencia",
+    "data": "1975-11-11",
+    "titulo": "Agostinho Neto proclama a independência",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO",
+      "PRT",
+      "CUB"
+    ],
+    "textoMdx": "Um ano e meio depois da Revolução dos Cravos em Lisboa, o MPLA proclama em Luanda a República Popular de Angola, com Agostinho Neto na presidência, enquanto a FNLA e a UNITA proclamam um governo rival no Huambo. Tropas cubanas já combatem ao lado do MPLA, e o exército sul-africano avança pelo sul. A independência começa em guerra civil.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-1988-cuito-cuanavale",
+    "data": "1988-03-23",
+    "titulo": "Último ataque sul-africano em Cuito Cuanavale",
+    "ponto": [
+      19.25,
+      -15.16
+    ],
+    "paises": [
+      "AGO",
+      "CUB",
+      "NAM"
+    ],
+    "textoMdx": "Depois de meses de cerco, as forças sul-africanas e da UNITA lançam o último ataque às posições angolanas e cubanas a leste de Cuito Cuanavale e recuam. O impasse militar leva às negociações que, em dezembro de 1988, trocam a retirada das tropas cubanas de Angola pela independência da Namíbia.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-1992-eleicoes",
+    "data": "1992-09-29",
+    "titulo": "Primeiras eleições multipartidárias",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO"
+    ],
+    "textoMdx": "Previstas nos acordos de Bicesse de 1991, as eleições dão maioria parlamentar ao MPLA e deixam José Eduardo dos Santos à frente de Jonas Savimbi na disputa presidencial. Savimbi rejeita o resultado. Entre 30 de outubro e 1º de novembro, combates em Luanda matam milhares de apoiantes da UNITA, e a guerra recomeça em escala maior do que antes.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-2002-morte-savimbi",
+    "data": "2002-02-22",
+    "titulo": "Jonas Savimbi morre em combate no Moxico",
+    "ponto": [
+      20.79,
+      -12.55
+    ],
+    "paises": [
+      "AGO"
+    ],
+    "textoMdx": "Perseguido pelo exército angolano depois do colapso do Protocolo de Lusaka, o líder da UNITA, Jonas Savimbi, é morto num combate perto de Lucusse, na província do Moxico. Sem ele, os comandantes da UNITA aceitam negociar, e em abril assinam o memorando de entendimento do Luena, que põe fim a 27 anos de guerra civil.",
+    "fontes": [
+      "david-birmingham-angola",
+      "protocolo-lusaka-1994"
+    ]
+  },
+  {
+    "id": "ago-2002-memorando-luena",
+    "data": "2002-04-04",
+    "titulo": "Memorando de entendimento do Luena",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO"
+    ],
+    "textoMdx": "Negociado no Luena e assinado em Luanda, o memorando entre as Forças Armadas Angolanas e os comandantes da UNITA estabelece o cessar-fogo, a desmobilização dos combatentes da UNITA e a integração de parte deles no exército. A paz abre uma década de reconstrução financiada pelo petróleo e por créditos chineses.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  },
+  {
+    "id": "ago-2010-constituicao",
+    "data": "2010-02-05",
+    "titulo": "Constituição de 2010",
+    "ponto": [
+      13.23,
+      -8.81
+    ],
+    "paises": [
+      "AGO"
+    ],
+    "textoMdx": "A Assembleia Nacional, dominada pelo MPLA, aprova uma constituição que extingue a eleição presidencial direta: o primeiro nome da lista do partido mais votado nas legislativas passa a ser o presidente da república. O texto concentra o poder executivo na presidência e permite a José Eduardo dos Santos governar até 2017.",
+    "fontes": [
+      "david-birmingham-angola"
+    ]
+  }
+]

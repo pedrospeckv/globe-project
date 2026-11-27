@@ -1,0 +1,115 @@
+[
+  {
+    "id": "arm-1002-livro-das-lamentacoes",
+    "titulo": "Livro das lamentações",
+    "tituloOriginal": "Matean Voghbergutian",
+    "autor": "Gregório de Narek",
+    "data": "1002",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coleção de meditações em verso escrita pelo monge Gregório de Narek perto do fim da vida, por volta de 1002. Fala a Deus em tom de lamento e confissão, em armênio literário. Composta no período bagratúnio, mostra uma língua de igreja que já tinha alfabeto próprio, criado no século V.",
+    "fontes": [
+      "britannica-narek"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-0905-historia-casa-artsruni",
+    "titulo": "História da casa de Artsruni",
+    "tituloOriginal": "Patmutʻiwn tann Artsruneatsʻ",
+    "autor": "Tovma Artsruni",
+    "data": "0905",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica encomendada pelos príncipes Artsruni de Vaspurakan. Tovma começou a escrever nas décadas de 870 e 880 e levou a narrativa até a década de 910. Os historiadores situam a composição depois de 905. O texto dele se interrompe no livro III; um anônimo seguiu até a década de 930, com as obras de Gagik em Aghtamar.",
+    "fontes": [
+      "britannica-literatura-armenia",
+      "thomson-cultura-literaria-armenia-1997"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-0925-historia-hovhannes",
+    "titulo": "História da Armênia",
+    "tituloOriginal": "Patmutʻiwn Hayotsʻ",
+    "autor": "Hovhannes Draskhanakerttsi",
+    "data": "0925",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica do católico Hovhannes, no cargo de 897 a 925, anos dos reis bagrátidas Smbat I e Ashot II na guerra contra o domínio árabe. Ele narra missões de que participou, a briga entre Ashot II e os vassalos e a mudança da sé de Dvin para Vaspurakan por volta de 924, diante do exército sajida. O relato vai até 925.",
+    "fontes": [
+      "britannica-literatura-armenia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-1079-aristaces-lastivert",
+    "titulo": "História dos sofrimentos causados pelos povos estrangeiros",
+    "tituloOriginal": "Patmutʻiwn Aristakisi Lastiverttsʻwoy",
+    "autor": "Aristaces de Lastivert",
+    "data": "1079",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica escrita entre 1072 e 1079 por um vardapet que afirma ter visto o que narra, sem mecenas. Vai das incursões seljúcidas de 1047-1048 à tomada de Ani em 1064 e à batalha de Manziquerta em 1071. Registra a queda do reino bagrátida, entregue a Bizâncio em 1045, e o avanço seljúcida sobre a Armênia.",
+    "fontes": [
+      "britannica-literatura-armenia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-1926-yerkir-nairi",
+    "titulo": "O país de Nairi",
+    "tituloOriginal": "Yerkir Nairi",
+    "autor": "Yeghishe Charents",
+    "data": "1926",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance satírico publicado em 1926. Na primeira parte, Charents descreve figuras e lugares de Kars, a cidade onde nasceu, então no Império Russo. A segunda acompanha Kars na Primeira Guerra; a terceira, a queda da cidade. O livro teve reedições em russo em Moscou. Em 1937 Charents morreu preso, no expurgo stalinista.",
+    "fontes": [
+      "hacikyan-heranca-literatura-armenia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-1933-livro-do-caminho",
+    "titulo": "O livro do caminho",
+    "tituloOriginal": "Girk chanaparhi",
+    "autor": "Yeghishe Charents",
+    "data": "1933",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Último livro de poemas de Charents, impresso em 1933. A distribuição foi retida e o volume reapareceu em 1934, com cortes. O conjunto percorre cenas da história armênia. Depois de 1934 ele não voltou a publicar livro. Preso em 1937, morreu na cadeia no mesmo ano. Os volumes foram proibidos até a reabilitação de 1955.",
+    "fontes": [
+      "hacikyan-heranca-literatura-armenia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arm-1967-agosto",
+    "titulo": "Agosto",
+    "tituloOriginal": "Ogostos",
+    "autor": "Hrant Matevosyan",
+    "data": "1967",
+    "paises": [
+      "ARM"
+    ],
+    "genero": "conto",
+    "textoMdx": "Primeiro livro de contos de Hrant Matevosyan, publicado em 1967. Os relatos partem da aldeia de Ahnidzor, no Lori, onde ele nasceu em 1935. A crítica do período o leu como prosa rural moderna, distinta do esquema do realismo socialista.",
+    "fontes": [
+      "hacikyan-heranca-literatura-armenia"
+    ],
+    "eventos": []
+  }
+]

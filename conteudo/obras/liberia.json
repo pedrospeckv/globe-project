@@ -1,0 +1,102 @@
+[
+  {
+    "id": "lbr-2009-this-child-will-be-great",
+    "titulo": "Esta criança será grande",
+    "tituloOriginal": "This Child Will Be Great",
+    "autor": "Ellen Johnson Sirleaf (com Kim McLarin)",
+    "data": "2009",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Ellen Johnson Sirleaf, da infância no interior da Libéria à prisão e ao exílio, até se tornar a primeira mulher eleita presidente de um país africano. Publicado em Nova York pela Harper em 2009, o título vem de uma profecia de um ancião.",
+    "fontes": [
+      "kirkus-sirleaf-memoir"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbr-1887-cristianismo-isla-raca-negra",
+    "titulo": "Cristianismo, islã e a raça negra",
+    "tituloOriginal": "Christianity, Islam and the Negro Race",
+    "autor": "Edward Wilmot Blyden",
+    "data": "1887",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaios de Edward Wilmot Blyden sobre cristianismo, islã e a raça negra, publicados em Londres em 1887 pela W. B. Whittingham, com introdução de Samuel Lewis. O volume sai na república americo-liberiana, quatro décadas depois da independência de 1847.",
+    "fontes": [
+      "lynch-blyden",
+      "cordor-literatura-liberia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbr-1891-guanya-pau",
+    "titulo": "Guanya Pau: história de uma princesa africana",
+    "tituloOriginal": "Guanya Pau: A Story of an African Princess",
+    "autor": "Joseph Jeffrey Walters",
+    "data": "1891",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Joseph Jeffrey Walters sobre uma princesa e o povo vai, publicado em Cleveland em 1891 pela Lauer and Mattill. A reedição da University of Nebraska Press, de 1994, com prefácio de Oyekan Owomoyela, registra essa primeira edição e classifica o livro como ficção sobre o povo vai.",
+    "fontes": [
+      "nebraska-guanya-pau",
+      "cordor-literatura-liberia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbr-1968-assassinato-mandiocal",
+    "titulo": "Assassinato no mandiocal",
+    "tituloOriginal": "Murder in the Cassava Patch",
+    "autor": "Bai T. Moore",
+    "data": "1968",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Bai T. Moore publicado em Monróvia em 1968, pela Ducor Publishing House, com 64 páginas. Sai no governo de William V. S. Tubman, presidente desde 1944, ainda na república dominada pelo Partido Whig Verdadeiro.",
+    "fontes": [
+      "cordor-literatura-liberia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbr-1998-antes-da-palmeira",
+    "titulo": "Antes que a palmeira florescesse",
+    "tituloOriginal": "Before the Palm Could Bloom: Poems of Africa",
+    "autor": "Patricia Jabbeh Wesley",
+    "data": "1998",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Patricia Jabbeh Wesley, nascida em Monróvia, na edição de 1998 da New Issues Press, em Kalamazoo. Ela deixou a Libéria em 1991 por causa da guerra civil. Os poemas tratam de família, comunidade e guerra, entre a eleição de Charles Taylor, em 1997, e a saída dele, em 2003.",
+    "fontes": [
+      "poetry-foundation-jabbeh-wesley"
+    ],
+    "eventos": [
+      "lbr-1989-taylor"
+    ]
+  },
+  {
+    "id": "lbr-2003-tornar-se-ebano",
+    "titulo": "Tornar-se ébano",
+    "tituloOriginal": "Becoming Ebony",
+    "autor": "Patricia Jabbeh Wesley",
+    "data": "2003",
+    "paises": [
+      "LBR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Patricia Jabbeh Wesley publicados em março de 2003 pela Southern Illinois University Press, na série Crab Orchard, em Carbondale. A ficha os classifica como poesia de liberianos nos Estados Unidos. Saem com a segunda guerra civil ainda aberta, meses antes da saída de Charles Taylor, em agosto.",
+    "fontes": [
+      "poetry-foundation-jabbeh-wesley"
+    ],
+    "eventos": []
+  }
+]

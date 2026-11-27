@@ -1,0 +1,103 @@
+[
+  {
+    "id": "svn-2000-katarina-pav-in-jezuit",
+    "titulo": "Catarina, o pavão e o jesuíta",
+    "tituloOriginal": "Katarina, pav in jezuit",
+    "autor": "Drago Jančar",
+    "data": "2000",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Drago Jančar publicado em 2000, sobre peregrinos eslovenos que partem em 1756 rumo a Kelmorajn, Colônia, e são apanhados pela Guerra dos Sete Anos. Saiu na Eslovênia independente e recebeu em 2001 o prêmio Kresnik de romance do ano.",
+    "fontes": [
+      "vle-jancar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svn-1938-alamut",
+    "titulo": "Alamut",
+    "tituloOriginal": "Alamut",
+    "autor": "Vladimir Bartol",
+    "data": "1938",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Vladimir Bartol publicado em 1938, no Reino da Iugoslávia. Hassan ibn Sabbah, senhor da fortaleza de Alamut no século XI, mantém o poder fazendo os seus fedayin acreditarem num paraíso encenado. O panorama da literatura eslovena o trata como livro à parte do realismo social que então dominava o romance.",
+    "fontes": [
+      "culture-si-panorama-esloveno",
+      "dlib-alamut-1939"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svn-1951-strah-in-pogum",
+    "titulo": "Medo e coragem",
+    "tituloOriginal": "Strah in pogum",
+    "autor": "Edvard Kocbek",
+    "data": "1951",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Edvard Kocbek publicados em 1951. O título esloveno, Strah in pogum, significa medo e coragem, e os textos retratam os partisanos da Segunda Guerra. A história da literatura eslovena registra que a carreira de Kocbek se quebrou, sob o controle comunista do pós-guerra, porque ele os mostrou de modo objetivo.",
+    "fontes": [
+      "britannica-literatura-eslovena"
+    ],
+    "eventos": [
+      "svn-1941-frente-de-libertacao"
+    ]
+  },
+  {
+    "id": "svn-1975-menuet-za-kitaro",
+    "titulo": "Minueto para guitarra",
+    "tituloOriginal": "Menuet za kitaro",
+    "autor": "Vitomil Zupan",
+    "data": "1975",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Vitomil Zupan publicado em 1975. O panorama da literatura eslovena o nomeia entre os narradores do pós-guerra que seguiram experimentando a prosa, ao lado de Lojze Kovačič e de Rudi Šeligo. Na Eslovênia socialista, a literatura já não estava sob o controle direto do Partido Comunista, suspenso no início dos anos 1950.",
+    "fontes": [
+      "culture-si-panorama-esloveno",
+      "dlib-menuet-zupan"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svn-1984-priseleki",
+    "titulo": "Os recém-chegados",
+    "tituloOriginal": "Prišleki",
+    "autor": "Lojze Kovačič",
+    "data": "1984",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Lojze Kovačič publicado entre 1984 e 1985. O título esloveno, Prišleki, nomeia recém-chegados, e a crítica acadêmica o discute como livro sobre estrangeiros. O panorama da literatura eslovena destaca essa prosa existencial e áspera no romance do pós-guerra, ainda na Iugoslávia socialista.",
+    "fontes": [
+      "culture-si-panorama-esloveno",
+      "dlib-priseleki"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svn-1992-pogled-angela",
+    "titulo": "O olhar do anjo",
+    "tituloOriginal": "Pogled angela",
+    "autor": "Drago Jančar",
+    "data": "1992",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Drago Jančar publicados em 1992. O panorama da literatura eslovena os agrupa com o romance Severni sij, de 1984, entre os sinais iniciais de prosa pós-moderna no país. Saíram no ano seguinte à independência, quando a Eslovênia deixava a federação iugoslava.",
+    "fontes": [
+      "culture-si-panorama-esloveno"
+    ],
+    "eventos": []
+  }
+]

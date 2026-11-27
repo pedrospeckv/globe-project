@@ -1,0 +1,49 @@
+[
+  {
+    "id": "bih-1611-doutrina-crista-para-o-povo-eslavo",
+    "titulo": "Doutrina cristã para o povo eslavo",
+    "tituloOriginal": "Nauk krstjanski za narod slovinski",
+    "autor": "Matija Divković",
+    "data": "1611",
+    "paises": [
+      "BIH"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Catecismo do franciscano bósnio Matija Divković, impresso em Veneza em 1611 em cirílico bósnio, a bosančica. Traduz para a língua do povo os catecismos de Ledesma e Bellarmino, com a intenção de servir a clérigos e leigos. É tido como o primeiro livro impresso na língua bósnia.",
+    "fontes": [
+      "ceeol-divkovic-mali-nauk"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bih-1918-ex-ponto",
+    "titulo": "Ex Ponto",
+    "autor": "Ivo Andrić",
+    "data": "1918",
+    "paises": [
+      "BIH"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de Ivo Andrić, publicado em Zagreb pela editora Književni jug em 1918, com poemas em prosa. O título vem de Ovídio e do exílio no Mar Negro, e parte dos textos foi escrita enquanto Andrić estava preso pelas autoridades austríacas durante a guerra.",
+    "fontes": [
+      "ceeol-andric-primeira-guerra"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bih-1966-derviche-e-morte",
+    "titulo": "Derviche e morte",
+    "tituloOriginal": "Derviš i smrt",
+    "autor": "Meša Selimović",
+    "data": "1966",
+    "paises": [
+      "BIH"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Meša Selimović, escrito entre 1962 e 1966 e publicado em Sarajevo pela editora Svjetlost. Recebeu os principais prêmios literários iugoslavos e foi adaptado para o cinema em 1974. Costuma ser lido como uma reflexão sobre a dúvida num mundo em que a fé se desfaz.",
+    "fontes": [
+      "rakic-dickey-death-dervish-1996"
+    ],
+    "eventos": []
+  }
+]

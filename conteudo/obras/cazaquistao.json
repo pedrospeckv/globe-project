@@ -1,0 +1,51 @@
+[
+  {
+    "id": "kaz-1942-abai",
+    "titulo": "Abai",
+    "tituloOriginal": "Абай",
+    "autor": "Mukhtar Auezov",
+    "data": "1942",
+    "paises": [
+      "KAZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a vida de Abai Qunanbaiuly, publicado a partir de 1942 e concluído em volumes até meados dos anos 1950. Escrito sob o realismo socialista soviético, fez do poeta do século XIX uma figura central da história nacional cazaque, e o primeiro volume recebeu o Prêmio do Estado em 1949.",
+    "fontes": [
+      "e-history-auezov"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "kaz-1975-az-i-ia",
+    "titulo": "Az i Ia",
+    "tituloOriginal": "Аз и Я",
+    "autor": "Olzhas Suleimenov",
+    "data": "1975",
+    "paises": [
+      "KAZ"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Estudo filológico do poeta Olzhas Suleimenov, publicado em russo em 1975, que defende influência turcomana na língua do Canto da campanha de Igor. Foi retirado de circulação em 1976 depois de críticas do Partido Comunista, por desafiar a leitura oficial da história russa.",
+    "fontes": [
+      "adebiportal-az-i-ia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "kaz-1886-verao",
+    "titulo": "Verão",
+    "tituloOriginal": "Жаз",
+    "autor": "Abai Qunanbaiuly",
+    "data": "1886",
+    "paises": [
+      "KAZ"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema com que Abai passou a assinar os próprios versos, em 1886, segundo a biografia do Instituto Abai. Até aí a poesia cazaque andava sobretudo na voz dos aqyn, os poetas orais. Abai escreve já sob o Império Russo, e essa lírica costuma ser apontada como o começo da literatura escrita moderna em cazaque.",
+    "fontes": [
+      "abai-institute-biografia",
+      "britannica-literatura-cazaque"
+    ],
+    "eventos": []
+  }
+]

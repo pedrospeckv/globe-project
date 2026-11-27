@@ -1,0 +1,66 @@
+[
+  {
+    "id": "arg-1845-facundo",
+    "titulo": "Facundo: civilização e barbárie",
+    "tituloOriginal": "Civilización i barbarie",
+    "autor": "Domingo Faustino Sarmiento",
+    "data": "1845",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Sarmiento escreveu no exílio chileno a biografia de Juan Facundo Quiroga, caudilho federal aliado de Rosas, para atacar a ditadura portenha. Opõe a civilização das cidades à barbárie do interior e do gaucho, e expõe a disputa entre Buenos Aires e as províncias que a organização nacional ainda não tinha resolvido.",
+    "fontes": [
+      "britannica-sarmiento"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1872-martin-fierro",
+    "titulo": "O gaucho Martín Fierro",
+    "tituloOriginal": "El gaucho Martín Fierro",
+    "autor": "José Hernández",
+    "data": "1872",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Gaucho perseguido pelo recrutamento e pela violência da autoridade conta a própria vida em versos. Saiu em 1872, no período de organização do Estado nacional, e ganhou a segunda parte em 1879. O campo que a cidade via como bárbaro aparece aqui com voz própria.",
+    "fontes": [
+      "britannica-martin-fierro"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1926-el-juguete-rabioso",
+    "titulo": "O brinquedo raivoso",
+    "tituloOriginal": "El juguete rabioso",
+    "autor": "Roberto Arlt",
+    "data": "1926",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de formação de Silvio Astier, adolescente pobre de Buenos Aires que sonha com crimes e invenções. Publicado em 1926, mostra o arrabal, as pensões e os pequenos golpes da cidade, longe da imagem idealizada do campo que dominava a literatura argentina.",
+    "fontes": [
+      "britannica-arlt"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1949-el-aleph",
+    "titulo": "O Aleph",
+    "tituloOriginal": "El Aleph",
+    "autor": "Jorge Luis Borges",
+    "data": "1949",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos publicada pela Losada em 1949, com relatos como 'O imortal' e 'Os teólogos'. Saiu no primeiro governo de Perón, quando Borges, afastado em 1946 do cargo na biblioteca municipal, vivia de aulas e traduções. Os contos são feitos de bibliotecas, labirintos e erudição.",
+    "fontes": [
+      "britannica-borges"
+    ],
+    "eventos": []
+  }
+]

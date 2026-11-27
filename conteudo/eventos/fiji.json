@@ -1,0 +1,130 @@
+[
+  {
+    "id": "fji-1874-cessao-levuka",
+    "data": "1874-10-10",
+    "titulo": "Cessão de Fiji à Grã-Bretanha",
+    "ponto": [
+      178.84,
+      -17.68
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 10 de outubro de 1874, em Levuka, chefes fijianos liderados por Cakobau assinam a escritura que cede a soberania do arquipélago à Coroa britânica. A cessão é negociada em nome de chefes rivais, cuja autoridade sobre o conjunto das ilhas não era reconhecida por todos. A colônia começa com um governo britânico pequeno e sem controle efetivo do interior.",
+    "fontes": [
+      "escritura-cessao-fiji-1874"
+    ]
+  },
+  {
+    "id": "fji-1879-chegada-indianos",
+    "data": "1879-05-14",
+    "titulo": "Chegam os primeiros trabalhadores indianos contratados",
+    "ponto": [
+      178.84,
+      -17.68
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 14 de maio de 1879, o navio Leonidas chega a Levuka com os primeiros trabalhadores indianos contratados para as plantações de cana-de-açúcar. Nas décadas seguintes, o governo colonial importa milhares deles sob contratos de cinco anos. Os descendentes, os indo-fijianos, formam o núcleo da divisão étnica que define a política de Fiji no século XX.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-1882-suva-capital",
+    "data": "1882",
+    "titulo": "Suva vira capital da colônia",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 1882, a administração colonial sai de Levuka e se instala em Suva, na ilha de Viti Levu, onde a baía oferece melhor porto e espaço para a cidade. A troca desloca o centro de poder da colônia do pequeno porto de Ovalau para a ilha principal. Suva segue como capital de Fiji até hoje.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-1970-independencia",
+    "data": "1970-10-10",
+    "titulo": "Independência de Fiji",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 10 de outubro de 1970, Fiji torna-se independente do Reino Unido e segue na Commonwealth. A constituição equilibra o poder entre fijianos e indo-fijianos e reserva lugares no Senado aos chefes tradicionais. O arranjo deixa a divisão étnica no centro da política nacional, e a população indo-fijiana é cerca de metade do total.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-1987-golpe-rabuka",
+    "data": "1987-05-14",
+    "titulo": "Primeiro golpe militar de Rabuka",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 14 de maio de 1987, o tenente-coronel Sitiveni Rabuka dá o primeiro golpe militar, que derruba o governo de coalizão eleito no mês anterior, apoiado sobretudo pelos indo-fijianos e com muitos ministros dessa comunidade. Rabuka se apresenta como defensor dos fijianos indígenas. O golpe rompe a primeira alternância de poder do país e abre a sequência de golpes que Fiji conhece depois.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-1987-republica-saida-commonwealth",
+    "data": "1987-09-25",
+    "titulo": "Segundo golpe e a república de Fiji",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 25 de setembro de 1987, Rabuka dá um segundo golpe, depois de negociações com o governo deposto que não avançam. Fiji se declara república e deixa a Commonwealth em outubro de 1987, e só é readmitida em 1997. A rainha britânica deixa de ser chefe de Estado do país.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-1990-constituicao-primazia",
+    "data": "1990-07-25",
+    "titulo": "Constituição de 1990 e a primazia fijiana",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "A constituição promulgada em julho de 1990 garante a maioria parlamentar aos fijianos indígenas e reserva a chefia do Estado a um fijiano. Os indo-fijianos, que são cerca de metade da população, ficam sub-representados no Parlamento. O desequilíbrio racial fixado no texto só é revisto na constituição de 1997.",
+    "fontes": [
+      "brij-lal-fiji"
+    ]
+  },
+  {
+    "id": "fji-2006-golpe-bainimarama",
+    "data": "2006-12-05",
+    "titulo": "Golpe de Bainimarama",
+    "ponto": [
+      178.44,
+      -18.14
+    ],
+    "paises": [
+      "FJI"
+    ],
+    "textoMdx": "Em 5 de dezembro de 2006, o comandante das Forças Armadas, Frank Bainimarama, assume o controle do governo, remove o primeiro-ministro Laisenia Qarase e dissolve o Parlamento, depois de semanas de ultimato ao governo. Bainimarama assume os poderes da presidência e instala um governo militar interino. É o quarto golpe em cerca de vinte anos.",
+    "fontes": [
+      "dawn-golpe-fiji-2006"
+    ]
+  }
+]

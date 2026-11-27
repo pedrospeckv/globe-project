@@ -1,0 +1,117 @@
+[
+  {
+    "id": "cog-1953-coracao-de-ariana",
+    "titulo": "Coração de ariana",
+    "tituloOriginal": "Cœur d'Aryenne",
+    "autor": "Jean Malonga",
+    "data": "1953",
+    "paises": [
+      "COG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jean Malonga cuja primeira edição é de 1953, quando o Médio Congo ainda era território da África Equatorial Francesa. A publicação costuma ser apontada como o marco inicial da literatura escrita do Congo, antes da independência de 1960.",
+    "fontes": [
+      "blair-literatura-africana-frances"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-1955-o-mau-sangue",
+    "titulo": "O mau sangue",
+    "tituloOriginal": "Le mauvais sang",
+    "autor": "Tchicaya U Tam'si",
+    "data": "1955",
+    "paises": [
+      "COG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Tchicaya U Tam'si, publicado em 1955. Ele nasceu em Mpili, no Médio Congo, e o volume sai em Paris, cinco anos antes da independência, quando o território ainda era francês.",
+    "fontes": [
+      "blair-literatura-africana-frances"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-1971-tribaliques",
+    "titulo": "Tribaliques",
+    "tituloOriginal": "Tribaliques",
+    "autor": "Henri Lopes",
+    "data": "1971",
+    "paises": [
+      "COG"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de Henri Lopes publicada em 1971 pelas Éditions CLE. O autor é escritor e político do Congo. O livro sai dois anos depois da proclamação da República Popular, em 1969, e o título aponta para as lealdades de grupo no Estado independente.",
+    "fontes": [
+      "blair-literatura-africana-frances"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-1979-a-vida-e-meia",
+    "titulo": "A vida e meia",
+    "tituloOriginal": "La Vie et demie",
+    "autor": "Sony Labou Tansi",
+    "data": "1979",
+    "paises": [
+      "COG",
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance publicado de Sony Labou Tansi, saído em 1979 pela Seuil. Sátira das ditaduras africanas, de um autor nascido no Congo belga e morto em Brazzaville em 1995. O livro circula nos anos da República Popular do Congo.",
+    "fontes": [
+      "devesa-sony-labou-tansi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-1982-o-choro-e-o-riso",
+    "titulo": "O choro e o riso",
+    "tituloOriginal": "Le Pleurer-rire",
+    "autor": "Henri Lopes",
+    "data": "1982",
+    "paises": [
+      "COG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Henri Lopes publicado em 1982 pela Présence Africaine. Acompanha Tonton Bwakamabé Na Sakkadé, antigo combatente que se torna presidente por um golpe e exerce um poder sem limite. O livro sai enquanto o Congo era uma república popular.",
+    "fontes": [
+      "corcoran-pleurer-rire"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-2005-copo-quebrado",
+    "titulo": "Copo quebrado",
+    "tituloOriginal": "Verre cassé",
+    "autor": "Alain Mabanckou",
+    "data": "2005",
+    "paises": [
+      "COG",
+      "FRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Alain Mabanckou publicado em 2005 pela Seuil. Ele nasceu em Pointe-Noire, no Congo, e o livro sai em Paris. São oito anos depois da guerra civil de 1997, com o país já de novo sob Denis Sassou Nguesso.",
+    "fontes": [
+      "corcoran-literatura-francofona"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cog-2006-memorias-de-porco-espinho",
+    "titulo": "Memórias de um porco-espinho",
+    "tituloOriginal": "Mémoires de porc-épic",
+    "autor": "Alain Mabanckou",
+    "data": "2006",
+    "paises": [
+      "COG",
+      "FRA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Alain Mabanckou publicado pela Seuil em 24 de agosto de 2006, ano em que recebeu o prêmio Renaudot. Como o livro do ano anterior, sai em Paris. O autor é franco-congolês, nascido em Pointe-Noire em 1966.",
+    "fontes": [
+      "corcoran-literatura-francofona"
+    ],
+    "eventos": []
+  }
+]

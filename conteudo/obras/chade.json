@@ -1,0 +1,50 @@
+[
+  {
+    "id": "tcd-2001-al-istifakh",
+    "titulo": "Al-Istifakh, ou o idílio dos meus amigos",
+    "tituloOriginal": "Al-istifakh ou l'idylle de mes amis",
+    "autor": "Marie-Christine Koundja",
+    "data": "2001",
+    "paises": [
+      "TCD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Marie-Christine Koundja, nascida em Iriba, no Chade, sobre dois jovens que querem casar apesar da oposição das famílias por diferenças de tribo e de religião. Publicado em 2001 em Yaoundé, pela editora Clé, costuma ser apontado como o primeiro livro publicado por uma autora chadiana.",
+    "fontes": [
+      "aflit-koundja"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tcd-1980-prisioneiro-de-tombalbaye",
+    "titulo": "Prisioneiro de Tombalbaye",
+    "tituloOriginal": "Prisonnier de Tombalbaye",
+    "autor": "Antoine Bangui-Rombaye",
+    "data": "1980",
+    "paises": [
+      "TCD"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Testemunho publicado em Paris, pela Hatier, em 1980, na coleção Monde noir poche. Antoine Bangui-Rombaye, preso político no Chade, conta os anos sob François Tombalbaye, no poder até o golpe de 1975. O registro do livro também o identifica como embaixador do país.",
+    "fontes": [
+      "ol-bangui-tombalbaye"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tcd-2001-as-pernas-de-alice",
+    "titulo": "As pernas de Alice",
+    "tituloOriginal": "Les jambes d'Alice",
+    "autor": "Nimrod",
+    "data": "2001",
+    "paises": [
+      "TCD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Nimrod publicado pela Actes Sud em 2001. Um professor chadiano, casado, apaixona-se por uma aluna, Alice, enquanto a guerra civil chega à cidade e os dois fogem juntos. O autor nasceu no Chade e vive na França; o livro sai no tempo de Idriss Déby, presidente desde 1990.",
+    "fontes": [
+      "actes-sud-nimrod"
+    ],
+    "eventos": []
+  }
+]

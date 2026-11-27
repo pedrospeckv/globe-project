@@ -1,0 +1,66 @@
+[
+  {
+    "id": "qat-1970-a-filha-do-golfo",
+    "titulo": "A filha do Golfo",
+    "tituloOriginal": "Bint al-Khaleej",
+    "autor": "Yousef Ni'ma",
+    "data": "1970",
+    "paises": [
+      "QAT"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de 1970, uma das duas primeiras de um autor catari. Yousef Ni'ma escreve no fim do protetorado britânico, quando a renda do petróleo já tinha levado gente do deserto para a cidade e as revistas de Doha começavam a publicar ficção.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "qat-1978-ania-floresta-do-silencio",
+    "titulo": "Ania e a floresta do silêncio e da hesitação",
+    "tituloOriginal": "Ania wa ghabat as-samt wa-t-taraddud",
+    "autor": "Kaltham Jaber",
+    "data": "1978",
+    "paises": [
+      "QAT"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de 1978, os primeiros publicados por uma mulher catari. Kaltham Jaber escreve o desejo das mulheres de mudar as regras da casa e da rua, quando a educação formal e o emprego na cidade já tinham chegado a Doha, depois da independência de 1971.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "qat-1993-lenda-do-homem-e-do-lago",
+    "titulo": "A lenda do homem e do lago",
+    "tituloOriginal": "Usturat al-insan wa-l-buhayra",
+    "autor": "Dalal Khalifa",
+    "data": "1993",
+    "paises": [
+      "QAT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1993, no grupo dos primeiros romances publicados por autores cataris. Dalal Khalifa examina os limites impostos às mulheres e a passagem de uma sociedade de porto e deserto para a riqueza do petróleo.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "qat-2011-o-corsario",
+    "titulo": "O corsário",
+    "tituloOriginal": "Al-Qursan",
+    "autor": "Abdulaziz Al-Mahmoud",
+    "data": "2011",
+    "paises": [
+      "QAT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de 2011. Rahmah ibn Jabir, pirata do Golfo no início do século XIX, move-se entre os xeiques árabes e os agentes britânicos que mapeavam a costa. Abdulaziz Al-Mahmoud publica o livro em Doha, sobre a pirataria que precedeu os protetorados.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  }
+]

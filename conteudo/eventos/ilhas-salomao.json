@@ -1,0 +1,173 @@
+[
+  {
+    "id": "slb-1568-mendana-em-santa-isabel",
+    "data": "1568-02-07",
+    "titulo": "Mendaña aporta em Santa Isabel e batiza o arquipélago",
+    "ponto": [
+      159.2,
+      -8.35
+    ],
+    "paises": [
+      "SLB",
+      "ESP"
+    ],
+    "textoMdx": "Em 7 de fevereiro de 1568, a expedição de Álvaro de Mendaña avista Santa Isabel, depois de cruzar o Pacífico desde o Peru. Ele batiza o arquipélago de Ilhas de Salomão, na esperança de que fossem a fonte do ouro do rei bíblico. A colônia que tenta montar fracassa em menos de dois anos, e as ilhas ficam fora dos mapas europeus por quase dois séculos, até as viagens de reconhecimento do século XVIII.",
+    "fontes": [
+      "judith-bennett-ilhas-salomao"
+    ]
+  },
+  {
+    "id": "slb-1893-protetorado",
+    "data": "1893-06",
+    "titulo": "Grã-Bretanha declara o protetorado sobre as ilhas",
+    "ponto": [
+      160.05,
+      -9.43
+    ],
+    "paises": [
+      "SLB",
+      "GBR"
+    ],
+    "textoMdx": "Em junho de 1893, o capitão Herbert Gibson, do HMS Curacoa, declara o protetorado britânico sobre as Ilhas Salomão, com sede em Tulagi a partir de 1896. A declaração responde ao comércio de trabalho forçado nas plantações de Queensland e Fiji e à concorrência alemã em Samoa e nas Salomão do Norte. A administração cobra impostos e tenta acabar com a vingança armada entre clãs, com pouco pessoal e quase nenhum dinheiro.",
+    "fontes": [
+      "judith-bennett-ilhas-salomao"
+    ]
+  },
+  {
+    "id": "slb-1927-morte-de-bell",
+    "data": "1927-10",
+    "titulo": "Assassinato de Bell em Malaita leva à expedição punitiva",
+    "ponto": [
+      160.9,
+      -8.9
+    ],
+    "paises": [
+      "SLB",
+      "GBR"
+    ],
+    "textoMdx": "Em outubro de 1927, o comissário distrital William Bell é morto em Sinalagu, em Malaita, com o cadete Kenneth Lillies e 13 outros membros da comitiva, na maioria policiais, durante a cobrança do imposto de capitação. O governo do protetorado envia uma expedição punitiva com o cruzador HMAS Adelaide e uma força de polícia, que mata dezenas de pessoas e queima aldeias da região kwaio. A cobrança do imposto recua, e a desconfiança contra o governo se mantém.",
+    "fontes": [
+      "judith-bennett-ilhas-salomao"
+    ]
+  },
+  {
+    "id": "slb-1942-batalha-de-guadalcanal",
+    "data": "1942-08-07",
+    "titulo": "Fuzileiros tomam o aeródromo em Guadalcanal",
+    "ponto": [
+      160.05,
+      -9.43
+    ],
+    "paises": [
+      "SLB",
+      "USA",
+      "JPN"
+    ],
+    "textoMdx": "Em 7 de agosto de 1942, fuzileiros norte-americanos desembarcam em Guadalcanal e tomam o aeródromo que os japoneses construíam, batizado de Henderson Field. A campanha dura seis meses e destrói plantações, vilas e a administração colonial em Tulagi. Milhares de homens de Malaita e de outras ilhas trabalham como carregadores e batedores do lado aliado. A guerra muda a economia do arquipélago e a percepção local do poder britânico.",
+    "fontes": [
+      "judith-bennett-ilhas-salomao"
+    ]
+  },
+  {
+    "id": "slb-1944-maasina-rule",
+    "data": "1944",
+    "titulo": "Maasina Rule organiza governo próprio em Malaita",
+    "ponto": [
+      161,
+      -9.4
+    ],
+    "paises": [
+      "SLB"
+    ],
+    "textoMdx": "Em 1944, no sul de Malaita, surge o movimento Maasina Rule, que organiza aldeias em povoados maiores, com chefes, tribunais e roças próprias, e reivindica do governo britânico salários, serviços e autogoverno. O movimento se espalha a Guadalcanal e a outras ilhas e reúne dezenas de milhares de pessoas. Em 1947, a administração prende os líderes e o movimento perde força, mas o programa de autogoverno passa a orientar a política local.",
+    "fontes": [
+      "judith-bennett-ilhas-salomao"
+    ]
+  },
+  {
+    "id": "slb-1978-independencia",
+    "data": "1978-07-07",
+    "titulo": "Ilhas Salomão se tornam independentes",
+    "ponto": [
+      160.05,
+      -9.43
+    ],
+    "paises": [
+      "SLB",
+      "GBR"
+    ],
+    "textoMdx": "Em 7 de julho de 1978, as Ilhas Salomão se tornam independentes, com Peter Kenilorea como primeiro-ministro e Honiara como capital. A independência vem depois de uma constituição de 1974 e de eleições com sufrágio universal, e o país entra na Commonwealth. O novo Estado herda uma economia de copra, madeira e pesca, com a administração concentrada em Honiara e pouca presença nas províncias periféricas.",
+    "fontes": [
+      "lei-independencia-ilhas-salomao-1978"
+    ]
+  },
+  {
+    "id": "slb-2000-golpe-da-mef",
+    "data": "2000-06-05",
+    "titulo": "Malaita Eagle Force toma pontos de Honiara",
+    "ponto": [
+      159.97,
+      -9.43
+    ],
+    "paises": [
+      "SLB"
+    ],
+    "textoMdx": "Em 5 de junho de 2000, a Malaita Eagle Force, milícia de malaitanos, toma a delegacia central de Honiara e mantém o primeiro-ministro Bartholomew Ulufa'alu sob custódia; ele renuncia semanas depois. O grupo se formara em resposta à milícia de Guadalcanal que desde 1998 expulsava malaitanos da ilha. O confronto deixa dezenas de mortos e milhares de deslocados, e a ordem só volta com a intervenção regional de 2003.",
+    "fontes": [
+      "bbc-golpe-salomao-2000"
+    ]
+  },
+  {
+    "id": "slb-2003-ramsi",
+    "data": "2003-07-24",
+    "titulo": "Missão regional desembarca e desarma as milícias",
+    "ponto": [
+      159.97,
+      -9.43
+    ],
+    "paises": [
+      "SLB",
+      "AUS",
+      "NZL",
+      "PNG",
+      "FJI"
+    ],
+    "textoMdx": "Em 24 de julho de 2003, uma força de 15 países do Fórum das Ilhas do Pacífico desembarca em Honiara para a Missão de Assistência Regional às Ilhas Salomão, apoiada por tropas e polícia australianas e neozelandesas. A missão prende líderes das milícias, recolhe armas e assume as finanças do Estado. A presença dura 14 anos e sai em 2017, deixando a polícia local treinada e a economia dependente de madeira e ajuda externa.",
+    "fontes": [
+      "ramsi-missao-regional-2003"
+    ]
+  },
+  {
+    "id": "slb-2019-troca-de-reconhecimento",
+    "data": "2019-09-21",
+    "titulo": "Governo troca o reconhecimento de Taiwan pela China",
+    "ponto": [
+      159.97,
+      -9.43
+    ],
+    "paises": [
+      "SLB",
+      "CHN"
+    ],
+    "textoMdx": "Em 21 de setembro de 2019, o governo de Manasseh Sogavare assina com Pequim o comunicado que estabelece relações diplomáticas com a República Popular da China e rompe com Taiwan. A decisão é tomada pelo gabinete, com oposição de parlamentares de Malaita. Nos anos seguintes, o país recebe empréstimos e obras chinesas e assina um pacto de segurança com Pequim em 2022, que provoca críticas de Austrália e Estados Unidos.",
+    "fontes": [
+      "comunicado-china-salomao-2019"
+    ]
+  },
+  {
+    "id": "slb-2021-motins-de-honiara",
+    "data": "2021-11-24",
+    "titulo": "Motins incendeiam Chinatown e o parlamento é cercado",
+    "ponto": [
+      159.97,
+      -9.43
+    ],
+    "paises": [
+      "SLB"
+    ],
+    "textoMdx": "Entre 24 e 26 de novembro de 2021, manifestantes contrários ao governo de Sogavare marcham sobre Honiara, incendeiam lojas de comerciantes chineses na Chinatown e cercam o parlamento. Quatro pessoas morrem, segundo a Reuters, e a Austrália envia policiais e soldados a pedido do governo. A revolta tem forte participação de moradores de Malaita e protesta contra a aproximação com Pequim e a distribuição de recursos entre as províncias.",
+    "fontes": [
+      "reuters-motins-honiara-2021"
+    ]
+  }
+]

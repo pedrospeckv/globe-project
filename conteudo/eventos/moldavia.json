@@ -1,0 +1,156 @@
+[
+  {
+    "id": "mda-1499-fortaleza-soroca",
+    "data": "1499",
+    "titulo": "Estêvão o Grande ergue a fortaleza de Soroca",
+    "ponto": [
+      28.28,
+      48.16
+    ],
+    "paises": [
+      "MDA"
+    ],
+    "textoMdx": "Na margem do Dniestre, no ponto em que a rota comercial do norte cruza o rio, Estêvão o Grande manda construir uma fortaleza de madeira em Soroca. A posição controla a passagem entre a Moldávia e os campos tártaros e protege as feiras de cereais e gado que descem para o Mar Negro. Na década de 1540, sob Petru Rareș, a estrutura é refeita em pedra, com cinco torres, quatro redondas e uma na entrada, e pátio interno.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1812-bessarabia-russia",
+    "data": "1812-05-28",
+    "titulo": "Bessarábia passa ao Império Russo",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA",
+      "RUS",
+      "TUR"
+    ],
+    "textoMdx": "O tratado assinado em Bucareste, ao fim da guerra russo-turca, cede ao czar a metade oriental do principado, entre o Prut e o Dniestre, mais a foz do Danúbio. A região passa a se chamar Bessarábia, nome que antes designava só a faixa sul. O centro político moldavo fica em Iași, do outro lado do Prut, e a parte cedida entra como província do Império Russo, com administração própria e depois russificação.",
+    "fontes": [
+      "tratado-bucareste-1812",
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1903-pogrom-chisinau",
+    "data": "1903-04-19",
+    "titulo": "Pogrom de Chișinău",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA"
+    ],
+    "textoMdx": "No domingo de Páscoa ortodoxa, multidões percorrem a capital da província por dois dias, saqueiam e incendeiam casas e lojas judaicas; quarenta e nove pessoas morrem e centenas ficam feridas. O jornal Bessarabets, que recebia subsídio do governo russo, publicara acusações de crime ritual. O pogrom tem ampla cobertura de imprensa internacional e provoca protestos nos Estados Unidos, além de estimular redes de autodefesa judaicas e a emigração em massa.",
+    "fontes": [
+      "judge-pascoa-kishinev"
+    ]
+  },
+  {
+    "id": "mda-1918-uniao-romenia",
+    "data": "1918-04-09",
+    "titulo": "Sfatul Țării vota a união com a Romênia",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA",
+      "ROU"
+    ],
+    "textoMdx": "O conselho criado em dezembro de 1917 proclama a República Democrática Moldava e, em 9 de abril de 1918, aprova a união com o Reino da Romênia por 86 votos a 3, com 36 abstenções. A votação inclui condições de autonomia, reforma agrária e respeito às instituições locais. A Rússia soviética não reconhece o ato, e o território passa a ser província romena até 1940, com a fronteira soviética correndo pelo Dniestre.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1940-ultimato-sovietico",
+    "data": "1940-06-28",
+    "titulo": "Ultimato soviético e ocupação da Bessarábia",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA",
+      "ROU",
+      "RUS"
+    ],
+    "textoMdx": "A União Soviética entrega à Romênia, em 26 de junho, um ultimato exigindo a Bessarábia e a Bucovina do Norte, e, com a aceitação romena no dia seguinte, as tropas atravessam a fronteira em 28 de junho. O protocolo secreto do Pacto Molotov-Ribbentrop, de agosto de 1939, já atribuíra a região à esfera soviética. A Romênia cede sem combater. Entre 1941 e 1944 o território é reocupado por tropas romenas e alemãs.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1940-rss-moldava",
+    "data": "1940-08-02",
+    "titulo": "Criação da República Socialista Soviética Moldava",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA",
+      "RUS",
+      "UKR"
+    ],
+    "textoMdx": "O Soviete Supremo cria a RSS Moldava, juntando a Bessarábia anexada a uma faixa da margem esquerda do Dniestre que já era soviética, com capital em Chișinău. Décadas de sovietização trazem deportações para a Sibéria e o Cazaquistão, coletivização forçada e imigração russa e ucraniana concentrada na margem leste. A língua oficial é grafada em alfabeto cirílico, e a história do principado romeno sai dos livros escolares.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1989-idioma",
+    "data": "1989-08-31",
+    "titulo": "Lei do idioma e volta do alfabeto latino",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA"
+    ],
+    "textoMdx": "Sob pressão de manifestações na praça central de Chișinău, o Soviete Supremo da república aprova o moldavo como língua de Estado, grafado em alfabeto latino, e reconhece a identidade linguística entre moldavo e romeno. Funcionários têm prazo para aprender. A lei é a primeira vitória do movimento nacional e passa a ser comemorada em 31 de agosto, mas também afasta a Transnístria, de maioria russófona, que se opõe ao texto e começa a organizar greves.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1991-independencia",
+    "data": "1991-08-27",
+    "titulo": "Declaração de independência da Moldávia",
+    "ponto": [
+      28.86,
+      47.01
+    ],
+    "paises": [
+      "MDA",
+      "RUS"
+    ],
+    "textoMdx": "Depois do fracasso do golpe em Moscou, o parlamento de Chișinău aprova a declaração de independência, que condena o pacto de 1939 e a anexação de 1940. A Moldávia entra na ONU em março de 1992. Na margem leste do Dniestre, onde está a 14ª Guarda soviética e boa parte da indústria, a Transnístria proclamara uma república própria em 1990 e declara independência em 25 de agosto, e o novo Estado nasce sem controle sobre cerca de 12% do território.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  },
+  {
+    "id": "mda-1992-tighina",
+    "data": "1992-06-19",
+    "titulo": "Batalha de Tighina",
+    "ponto": [
+      29.47,
+      46.83
+    ],
+    "paises": [
+      "MDA",
+      "RUS"
+    ],
+    "textoMdx": "Em Bender, na margem direita do Dniestre, forças da Transnístria com apoio da 14ª Guarda russa tomam a cidade e enfrentam a polícia e o exército moldavo por vários dias, com artilharia e tanques. É o pior combate da guerra iniciada em março. O cessar-fogo assinado em Moscou em 21 de julho de 1992 congela a linha, e uma força tripartite com russos fica entre as partes. A Transnístria permanece fora do controle de Chișinău.",
+    "fontes": [
+      "charles-king-moldova"
+    ]
+  }
+]

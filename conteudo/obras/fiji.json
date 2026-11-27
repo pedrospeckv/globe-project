@@ -1,0 +1,117 @@
+[
+  {
+    "id": "fji-1991-the-wounded-sea",
+    "titulo": "O mar ferido",
+    "tituloOriginal": "The Wounded Sea",
+    "autor": "Satendra Nandan",
+    "data": "1991",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance semiautobiográfico sobre a infância do autor na comunidade de origem indiana de Fiji. Também trata do golpe militar do fim dos anos 1980, que mudou o rumo político do país e atingiu essa comunidade.",
+    "fontes": [
+      "span-mishra-nandan"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fji-1988-the-fantasy-eaters",
+    "titulo": "Os comedores de fantasia",
+    "tituloOriginal": "The Fantasy Eaters",
+    "autor": "Subramani",
+    "data": "1988",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Subramani, professor de literatura em Suva, publicados em 1988 no volume The Fantasy Eaters, de histórias de Fiji. A edição saiu no país já independente, depois dos golpes militares de 1987.",
+    "fontes": [
+      "britannica-literatura-oceanica",
+      "openlibrary-fantasy-eaters"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fji-1904-tales-from-old-fiji",
+    "titulo": "Contos de Fiji antiga",
+    "tituloOriginal": "Tales from Old Fiji",
+    "autor": "tradição oral, registrada por Lorimer Fison",
+    "data": "1904",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "oral",
+    "textoMdx": "Lorimer Fison publicou em Londres, em 1904, pela De La More Press, contos ouvidos em Fiji. O volume nomeia narradores como o senhor de Naiau e reúne a chegada dos tonganeses, a origem das canoas e o começo da morte, impressos na colônia britânica.",
+    "fontes": [
+      "ol-tales-old-fiji"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fji-1942-flight-of-the-chiefs",
+    "titulo": "A fuga dos chefes",
+    "tituloOriginal": "The Flight of the Chiefs",
+    "autor": "tradição oral, registrada por Buell H. Quain",
+    "data": "1942",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poesia épica fijiana traduzida por Buell H. Quain e publicada em Nova York em 1942, pela J. J. Augustin, com prefácio de William Ellery Leonard. O volume reúne cantos de chefes e linhagens, impressos quando Fiji ainda era colônia britânica.",
+    "fontes": [
+      "ol-flight-of-the-chiefs"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fji-2002-diaspora-difficult-art",
+    "titulo": "A diáspora e a difícil arte de morrer",
+    "tituloOriginal": "Diaspora and the Difficult Art of Dying",
+    "autor": "Sudesh Mishra",
+    "data": "2002",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Sudesh Mishra publicados em Dunedin em 2002, pela University of Otago Press. A Library of Congress classifica o volume como poesia de Fiji. A edição sai no período da independência, depois dos golpes de 1987 e antes do golpe de 2006.",
+    "fontes": [
+      "ol-diaspora-mishra"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fji-2014-home-after-dark",
+    "titulo": "Em casa depois do escuro",
+    "tituloOriginal": "Home after Dark",
+    "autor": "Kavita Nandan",
+    "data": "2014",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Kavita Nandan publicado em Suva em 2014. A ficha catalográfica situa a história em Fiji, na Austrália e na Índia, com o primeiro golpe fijiano, o de 1987, ao fundo, e classifica o livro como ficção fijiana em inglês.",
+    "fontes": [
+      "ol-home-after-dark"
+    ],
+    "eventos": [
+      "fji-1987-golpe-rabuka"
+    ]
+  },
+  {
+    "id": "fji-2016-lives-of-coat-hangers",
+    "titulo": "Vidas de cabides",
+    "tituloOriginal": "Lives of Coat Hangers",
+    "autor": "Sudesh Mishra",
+    "data": "2016",
+    "paises": [
+      "FJI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Sudesh Mishra publicados em 2016 pela Otago University Press. A contracapa apresenta o poema de abertura como uma sequência de frases sobre o que cabe num poema. O autor é o mesmo da coletânea de poesia de Fiji saída em 2002.",
+    "fontes": [
+      "ol-coat-hangers"
+    ],
+    "eventos": []
+  }
+]

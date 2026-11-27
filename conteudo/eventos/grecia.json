@@ -1,0 +1,211 @@
+[
+  {
+    "id": "grc-1821-inicio-independencia",
+    "data": "1821-03-25",
+    "titulo": "Início da guerra de independência",
+    "ponto": [
+      22.18,
+      37.99
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "A tradição fixa em 25 de março de 1821 o início da revolta grega, com o bispo Germanos erguendo a bandeira no mosteiro de Agia Lavra, perto de Kalavryta, embora o levante já tivesse começado em março em outros pontos. Chefes locais e bandos de klephts expulsam o domínio otomano de vastas áreas do Peloponeso em semanas. A guerra se prolonga até 1829, e a data vira o dia nacional.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1824-morte-byron",
+    "data": "1824-04-19",
+    "titulo": "Morte de Byron em Missolonghi",
+    "ponto": [
+      21.44,
+      38.37
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 19 de abril de 1824, o poeta inglês Lord Byron morre em Missolonghi, onde se juntara aos revoltosos e financiava tropas. A cidade já resistira a um cerco otomano em 1822-1823 e voltaria a ser sitiada em 1825. A morte do poeta dá ao conflito grande repercussão na Europa, e as potências passam a discutir a intervenção.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1827-batalha-navarino",
+    "data": "1827-10-20",
+    "titulo": "Batalha naval de Navarino",
+    "ponto": [
+      21.69,
+      36.92
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 20 de outubro de 1827, uma esquadra britânica, francesa e russa destrói a frota turco-egípcia na baía de Navarino, no sudoeste do Peloponeso. É uma intervenção armada das potências europeias a favor dos gregos. A vitória enfraquece a posição otomana e abre caminho para a independência grega, reconhecida pelo Protocolo de Londres de 1830.",
+    "fontes": [
+      "richard-clogg-grecia",
+      "protocolo-londres-1830"
+    ]
+  },
+  {
+    "id": "grc-1863-rei-jorge-atenas",
+    "data": "1863-10-30",
+    "titulo": "Rei Jorge I chega a Atenas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em outubro de 1863, Jorge I, príncipe dinamarquês eleito rei pela Assembleia, chega a Atenas depois da deposição de Otão em 1862. Sua chegada inaugura a dinastia dos Glücksburg, que governa a Grécia até 1973. Ele reina por cinquenta anos, até ser assassinado em Salônica em 1913, e a monarquia sobrevive a várias crises de regime.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1912-tomada-salonica",
+    "data": "1912-11-08",
+    "titulo": "Tropas gregas tomam Salônica",
+    "ponto": [
+      22.94,
+      40.64
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 8 de novembro de 1912 (26 de outubro no calendário juliano então em uso na Grécia), o exército grego entra em Salônica, durante a Primeira Guerra dos Bálcãs, pouco antes da chegada das tropas búlgaras. A cidade, com grandes comunidades judaica e turca, passa ao domínio grego e permanece grega desde então. A conquista amplia o reino de forma decisiva.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1923-chegada-refugiados",
+    "data": "1923",
+    "titulo": "Chegada de refugiados da Anatólia a Atenas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Entre 1922 e 1923, mais de um milhão de gregos da Anatólia chegam à Grécia, muitos deles a Atenas e ao Pireu, depois da Catástrofe de Esmirna. O governo instala os refugiados em bairros construídos às pressas, e a convenção de Lausanne, de janeiro de 1923, estabelece a troca compulsória de populações entre Grécia e Turquia.",
+    "fontes": [
+      "convencao-lausanne-1923"
+    ]
+  },
+  {
+    "id": "grc-1936-ditadura-metaxas",
+    "data": "1936-08-04",
+    "titulo": "Ditadura de Metaxas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 4 de agosto de 1936, o general Ioannis Metaxas, com apoio do rei Jorge II, suspende a constituição e instala uma ditadura. O regime proíbe partidos, impõe censura e cria organizações de juventude inspiradas em modelos fascistas. Metaxas governa até morrer, em janeiro de 1941, com a Grécia já em guerra contra a Itália.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1941-ocupacao-atenas",
+    "data": "1941-04-27",
+    "titulo": "Tropas alemãs entram em Atenas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 27 de abril de 1941, tropas alemãs entram em Atenas, depois da invasão da Grécia e da rendição do exército grego. O governo se refugia em Creta e depois no Cairo. A ocupação é dividida entre Alemanha, Itália e Bulgária, e o país passa por repressão e fome.",
+    "fontes": [
+      "mark-mazower-grecia-ocupacao"
+    ]
+  },
+  {
+    "id": "grc-1941-fome-atenas",
+    "data": "1941-12",
+    "titulo": "Fome de 1941-1942 em Atenas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "No inverno de 1941 para 1942, a fome mata dezenas de milhares de pessoas em Atenas e no Pireu, depois de a ocupação requisitar alimentos e bloquear o comércio. As mortes se concentram nos bairros pobres. A ajuda internacional de alimentos, negociada com as potências ocupantes, só chega a reduzir a mortalidade a partir de 1942.",
+    "fontes": [
+      "mark-mazower-grecia-ocupacao"
+    ]
+  },
+  {
+    "id": "grc-1943-deportacao-salonica",
+    "data": "1943-03-15",
+    "titulo": "Deportação dos judeus de Salônica",
+    "ponto": [
+      22.94,
+      40.64
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "A partir de 15 de março de 1943, as autoridades alemãs deportam judeus de Salônica para Auschwitz. Em poucos meses, cerca de 46 mil pessoas são levadas, a maior parte da comunidade judaica sefardita da cidade. A deportação encerra uma presença sefardita que vinha do fim do século XV.",
+    "fontes": [
+      "mark-mazower-grecia-ocupacao"
+    ]
+  },
+  {
+    "id": "grc-1949-fim-guerrilha",
+    "data": "1949-10-16",
+    "titulo": "Fim da luta armada comunista",
+    "ponto": [
+      21,
+      40.18
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 16 de outubro de 1949, o Partido Comunista anuncia a cessação temporária da luta armada, depois das derrotas nas montanhas do Grammos e do Vitsi no verão. A guerra civil de 1946 a 1949 deixa dezenas de milhares de mortos e centenas de milhares de deslocados. A vitória do governo consolida a aliança com o Ocidente.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1967-golpe-coroneis",
+    "data": "1967-04-21",
+    "titulo": "Golpe dos coronéis",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 21 de abril de 1967, um grupo de coronéis liderado por Georgios Papadopoulos toma o poder, às vésperas de eleições marcadas para maio, nas quais a União do Centro era favorita. O regime suspende liberdades civis, prende opositores e reprime a oposição. A ditadura dura até 1974.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "id": "grc-1974-metapolitefsi",
+    "data": "1974-07-24",
+    "titulo": "Karamanlis volta a Atenas",
+    "ponto": [
+      23.73,
+      37.98
+    ],
+    "paises": [
+      "GRC"
+    ],
+    "textoMdx": "Em 24 de julho de 1974, Constantino Karamanlis volta do exílio em Paris e assume o governo, depois de a junta provocar o golpe em Chipre e a invasão turca. A transição, chamada metapolitefsi, legaliza partidos e anistia presos. Em dezembro, um referendo abole a monarquia, e a Grécia se torna república parlamentar.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "nld-1654-lucifer",
+    "titulo": "Lúcifer",
+    "tituloOriginal": "Lucifer",
+    "autor": "Joost van den Vondel",
+    "data": "1654",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Tragédia em versos sobre a revolta dos anjos no céu, escrita por Vondel aos 67 anos e encenada em Amsterdã em fevereiro de 1654. Segundo relatos da época, saiu de cartaz após duas récitas, por pedido das autoridades religiosas.",
+    "fontes": [
+      "schama-riqueza-embaracosa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nld-1860-max-havelaar",
+    "titulo": "Max Havelaar",
+    "tituloOriginal": "Max Havelaar",
+    "autor": "Multatuli (Eduard Douwes Dekker)",
+    "data": "1860",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance satírico de Multatuli, pseudônimo de Eduard Douwes Dekker, ex-funcionário colonial nas Índias Orientais Holandesas. Publicado em 1860, denuncia os leilões de café da Sociedade de Comércio Neerlandesa e a exploração dos cultivadores de Java.",
+    "fontes": [
+      "canon-nl-max-havelaar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nld-1982-o-atentado",
+    "titulo": "O atentado",
+    "tituloOriginal": "De aanslag",
+    "autor": "Harry Mulisch",
+    "data": "1982",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a ocupação nazista da Holanda e uma traição entre duas famílias durante a guerra, que a narrativa acompanha até a memória do conflito. Publicado em 1982, virou filme em 1986, dirigido por Fons Rademakers.",
+    "fontes": [
+      "britannica-mulisch"
+    ],
+    "eventos": []
+  }
+]

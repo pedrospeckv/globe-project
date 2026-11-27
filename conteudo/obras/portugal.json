@@ -1,0 +1,123 @@
+[
+  {
+    "id": "prt-1344-cronica-geral-de-espanha",
+    "titulo": "Crónica Geral de Espanha de 1344",
+    "tituloOriginal": "Crónica Geral de Espanha de 1344",
+    "autor": "D. Pedro, conde de Barcelos",
+    "data": "1344",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica da história peninsular escrita em 1344 pelo conde D. Pedro, filho de D. Dinis, que também compôs o Livro de Linhagens. Só se conserva a versão portuguesa da segunda redação, ao lado de traduções castelhanas, e mostra o reino português como parte da Península.",
+    "fontes": [
+      "britannica-literatura-portuguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1517-auto-da-barca-do-inferno",
+    "titulo": "Auto da Barca do Inferno",
+    "autor": "Gil Vicente",
+    "data": "1517",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Auto em que um diabo recolhe, numa barca, nobres, clérigos e outros tipos da sociedade, e só os que não devem nada, como o Parvo, sobem na barca do anjo. Representado em 1517 para a rainha D. Maria, enquanto ela estava doente, é uma sátira à corte de D. Manuel.",
+    "fontes": [
+      "britannica-gil-vicente"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1572-os-lusiadas",
+    "titulo": "Os Lusíadas",
+    "autor": "Luís de Camões",
+    "data": "1572",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em dez cantos sobre a viagem de Vasco da Gama à Índia e a história de Portugal, impressa em Lisboa em 1572. Camões a escreveu depois de anos no Oriente. O poema dá ao reino a voz épica que buscava, e a crítica costuma ler nela a glória do império ao lado das suas dúvidas.",
+    "fontes": [
+      "britannica-literatura-portuguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1791-rimas",
+    "titulo": "Rimas",
+    "autor": "Manuel Maria Barbosa du Bocage",
+    "data": "1791",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro volume dos poemas de Bocage, impresso em Lisboa em 1791, na oficina de Simão Tadeu Ferreira. Publicado logo depois de o poeta aderir à Nova Arcádia, traz sonetos e poemas de tom satírico sobre a sociedade lisboeta do fim do século XVIII.",
+    "fontes": [
+      "britannica-manuel-bocage"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1888-os-maias",
+    "titulo": "Os Maias",
+    "autor": "Eça de Queirós",
+    "data": "1888",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a família Maia, de Coimbra a Lisboa, em três gerações. Escrito em boa parte durante a estadia do autor em Bristol, foi publicado só em 1888, e mostra a classe alta lisboeta entre o romantismo e a ironia, com a decadência da família como retrato do país.",
+    "fontes": [
+      "britannica-eca-de-queiros"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1934-mensagem",
+    "titulo": "Mensagem",
+    "autor": "Fernando Pessoa",
+    "data": "1934",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas organizado em três partes sobre o mito histórico de Portugal, publicado em Lisboa pela Parceria António Maria Pereira em 1934. Saiu sob o Estado Novo, instalado em 1933, e é lido como resposta poética ao discurso oficial sobre a glória nacional.",
+    "fontes": [
+      "britannica-fernando-pessoa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1979-os-cus-de-judas",
+    "titulo": "Os cus de Judas",
+    "autor": "António Lobo Antunes",
+    "data": "1979",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em forma de monólogo de um médico português que serviu em Angola durante a guerra colonial, escrito a partir da experiência do próprio autor. Publicado em 1979, mostra a guerra vista do hospital militar e a dificuldade de voltar para casa depois dela.",
+    "fontes": [
+      "britannica-literatura-portuguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1982-memorial-do-convento",
+    "titulo": "Memorial do convento",
+    "autor": "José Saramago",
+    "data": "1982",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a construção do convento de Mafra no século XVIII, com a vida dos operários, do rei D. João V e do padre Bartolomeu de Gusmão. Publicado em Lisboa pela Caminho em outubro de 1982, é uma das obras de Saramago que reescrevem a história portuguesa depois de 1974.",
+    "fontes": [
+      "britannica-literatura-portuguesa"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "swe-1320-erikskronikan",
+    "titulo": "Crônica de Erik",
+    "tituloOriginal": "Erikskrönikan",
+    "autor": "Anônimo",
+    "data": "1320",
+    "paises": [
+      "SWE"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Crônica rimada em sueco antigo sobre os governantes da Suécia de 1229 a 1319, escrita por autor desconhecido, provavelmente na corte de Magnus Eriksson. É a crônica sueca mais antiga conservada e mostra a monarquia contando a própria história na língua do reino.",
+    "fontes": [
+      "britannica-literatura-sueca"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "swe-1658-hercules",
+    "titulo": "Hércules",
+    "tituloOriginal": "Hercules",
+    "autor": "Georg Stiernhielm",
+    "data": "1658",
+    "paises": [
+      "SWE"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema épico em hexâmetros que toma Hércules como herói, com palavras antigas do sueco para mostrar que a língua nacional aceitava a métrica clássica. Escrito por volta de 1647 e publicado em 1658, quando a Suécia era grande potência do Báltico, costuma ser lido como início da poesia sueca.",
+    "fontes": [
+      "britannica-literatura-sueca"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "swe-1790-fredmans-epistlar",
+    "titulo": "Epístolas de Fredman",
+    "tituloOriginal": "Fredmans epistlar",
+    "autor": "Carl Michael Bellman",
+    "data": "1790",
+    "paises": [
+      "SWE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Canções em forma de cartas de Fredman, relojoeiro boêmio de Estocolmo, com humor e cenas de taberna. Publicado em 1790, sob Gustavo III, retrata a Estocolmo popular do século XVIII e costuma ser apontado como a obra central de Bellman.",
+    "fontes": [
+      "britannica-literatura-sueca"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "swe-1891-gosta-berlings-saga",
+    "titulo": "A saga de Gösta Berling",
+    "tituloOriginal": "Gösta Berlings saga",
+    "autor": "Selma Lagerlöf",
+    "data": "1891",
+    "paises": [
+      "SWE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre Gösta Berling, padre destituído, e um grupo de cavaleiros que vive na fazenda de Ekeby, em Värmland. Publicado em 1891, mistura a tradição popular da província com a narrativa romântica, e rendeu à autora o Nobel de 1909, o primeiro dado a uma mulher.",
+    "fontes": [
+      "britannica-literatura-sueca"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "swe-1888-froken-julie",
+    "titulo": "Senhorita Júlia",
+    "tituloOriginal": "Fröken Julie",
+    "autor": "August Strindberg",
+    "data": "1888",
+    "paises": [
+      "SWE"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça em um ato que une a filha de um conde e o criado da casa numa noite de São João, na cozinha de uma propriedade rural. Publicada em 1888, expõe a hierarquia de classe como jogo de poder e é um dos textos centrais do naturalismo no teatro sueco.",
+    "fontes": [
+      "britannica-literatura-sueca"
+    ],
+    "eventos": []
+  }
+]

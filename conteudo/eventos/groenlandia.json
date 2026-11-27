@@ -1,0 +1,148 @@
+[
+  {
+    "id": "grl-985-brattahlid",
+    "data": "985",
+    "titulo": "Erik, o Vermelho, funda Brattahlid",
+    "ponto": [
+      -45.52,
+      61.15
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Por volta de 985, Erik, o Vermelho, banido da Islândia, funda a colônia de Brattahlid no fiorde sul da Groenlândia. Segundo as sagas, ele deu à terra o nome de Groenlândia, terra verde, para atrair colonos nórdicos. A colônia vive de criação de gado e caça de focas, e é o núcleo do povoamento escandinavo na ilha.",
+    "fontes": [
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1126-bispado-gardar",
+    "data": "1126",
+    "titulo": "Criação do bispado de Garðar",
+    "ponto": [
+      -45.42,
+      60.99
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 1126, a Igreja cria o bispado de Garðar, na colônia do sul, e o primeiro bispo chega à Groenlândia. A sede religiosa liga os colonos nórdicos à cristandade europeia e à Noruega. Garðar tem catedral de pedra, e a diocese passa a organizar a vida dos colonos.",
+    "fontes": [
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1261-coroa-norueguesa",
+    "data": "1261",
+    "titulo": "Colonos aceitam a coroa norueguesa",
+    "ponto": [
+      -45.43,
+      61
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 1261, os colonos da Groenlândia aceitam a soberania do rei norueguês Haakon IV, que passa a nomear governantes e a cobrar tributos. A união com a coroa vincula a colônia ao comércio de marfim de morsa e de peles, e a Groenlândia permanece sob a Noruega e depois a Dinamarca.",
+    "fontes": [
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1408-casamento-hvalsey",
+    "data": "1408-09",
+    "titulo": "Último casamento registrado em Hvalsey",
+    "ponto": [
+      -45.49,
+      60.84
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em setembro de 1408, uma cerimônia de casamento na igreja de Hvalsey é o último registro escrito dos colonos nórdicos da Groenlândia. Depois dessa data, as fontes se calam sobre as colônias. As causas do desaparecimento, entre clima, fome e contato com os Thule, seguem em debate entre historiadores.",
+    "fontes": [
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1721-egede-chega",
+    "data": "1721-07-03",
+    "titulo": "Hans Egede chega à Groenlândia",
+    "ponto": [
+      -51.72,
+      64.18
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 3 de julho de 1721, o missionário norueguês Hans Egede desembarca na ilha de Håbets Ø, perto da atual Nuuk, com a missão de reconverter os descendentes dos colonos. Em 1728 ele muda o assentamento para Godthåb, hoje Nuuk, que vira sede administrativa. A missão inaugura a presença dinamarquesa permanente na ilha.",
+    "fontes": [
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1951-base-thule",
+    "data": "1951-04-27",
+    "titulo": "Acordo de defesa e a base americana de Thule",
+    "ponto": [
+      -68.7,
+      76.53
+    ],
+    "paises": [
+      "GRL",
+      "USA"
+    ],
+    "textoMdx": "Em 27 de abril de 1951, Dinamarca e Estados Unidos assinam o acordo de defesa que dá aos americanos direito de operar áreas militares na Groenlândia. A base aérea de Thule, hoje Pituffik, é construída em segredo na Operação Blue Jay, com obras iniciadas em julho de 1951 e concluídas em 1953. A base fica na costa noroeste da ilha.",
+    "fontes": [
+      "lex-dk-forsvarsaftale-1951"
+    ]
+  },
+  {
+    "id": "grl-1953-remocao-qaanaaq",
+    "data": "1953",
+    "titulo": "Comunidade de Pituffik é transferida para Qaanaaq",
+    "ponto": [
+      -68.7,
+      76.53
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 1953, a comunidade inuíte que vivia em Uummannaq, perto da base de Thule, é transferida para Qaanaaq, cerca de 150 km ao norte, para dar lugar à ampliação da base americana. Os moradores tiveram poucos dias para se mudar. A remoção é até hoje tema de disputa entre Groenlândia, Dinamarca e Estados Unidos.",
+    "fontes": [
+      "lex-dk-forsvarsaftale-1951",
+      "gad-historia-groenlandia"
+    ]
+  },
+  {
+    "id": "grl-1979-autogoverno-inicio",
+    "data": "1979-05-01",
+    "titulo": "Início do autogoverno da Groenlândia",
+    "ponto": [
+      -51.72,
+      64.18
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 1º de maio de 1979, entra em vigor o primeiro regime de autonomia da Groenlândia, com parlamento e governo próprios dentro do Reino da Dinamarca. O regime transfere para Nuuk a maior parte dos assuntos internos. A defesa e a política externa seguem com Copenhague, e o arranjo vigora até a lei de 2009.",
+    "fontes": [
+      "lei-autogoverno-groenlandia-2009"
+    ]
+  },
+  {
+    "id": "grl-2009-lei-autogoverno",
+    "data": "2009-06-21",
+    "titulo": "Entra em vigor a Lei de Autogoverno",
+    "ponto": [
+      -51.72,
+      64.18
+    ],
+    "paises": [
+      "GRL"
+    ],
+    "textoMdx": "Em 21 de junho de 2009, entra em vigor a Lei de Autogoverno, aprovada pelo parlamento dinamarquês e confirmada por referendo groenlandês de novembro de 2008. A lei reconhece o povo groenlandês como sujeito de direito internacional e prevê que a independência depende de decisão dos groenlandeses. O governo local passa a controlar os recursos naturais.",
+    "fontes": [
+      "lei-autogoverno-groenlandia-2009"
+    ]
+  }
+]

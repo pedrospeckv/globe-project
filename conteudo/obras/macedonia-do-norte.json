@@ -1,0 +1,82 @@
+[
+  {
+    "id": "mkd-1952-sete-freixos",
+    "titulo": "A aldeia para além dos sete freixos",
+    "tituloOriginal": "Selo zad sedumte jaseni",
+    "autor": "Slavko Janevski",
+    "data": "1952",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1952 de Slavko Janevski. A história da literatura macedônia aponta-o como o primeiro romance na língua. Foi escrito no macedônio padrão codificado em 1945, na república iugoslava, depois de décadas em que a administração sérvia tratara a língua como dialeto.",
+    "fontes": [
+      "britannica-literatura-macedoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mkd-1960-crnila",
+    "titulo": "Coisas negras",
+    "tituloOriginal": "Crnila",
+    "autor": "Kole Čašule",
+    "data": "1960",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de 1960 sobre o assassinato, no começo do século XX, de um líder nacional macedônio por outros macedônios. Põe em cena a vítima e os executores. Foi escrita na república iugoslava, quando o teatro de Skopje passava a dispor de uma dramaturgia em macedônio.",
+    "fontes": [
+      "britannica-literatura-macedoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mkd-1971-grande-agua",
+    "titulo": "A grande água",
+    "tituloOriginal": "Golemata voda",
+    "autor": "Živko Čingo",
+    "data": "1971",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1971 passado num orfanato. As crianças crescem sob a disciplina da instituição, com os pais ausentes no pós-guerra. Živko Čingo já tinha publicado Paskvelija (1962), contos de uma terra imaginária em que o costume antigo e a consciência revolucionária se cruzam.",
+    "fontes": [
+      "britannica-literatura-macedoniana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mkd-2007-irma-de-freud",
+    "titulo": "A irmã de Freud",
+    "tituloOriginal": "Sestrata na Sigmund Frojd",
+    "autor": "Goce Smilevski",
+    "data": "2007",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em macedônio. Adolfina, irmã de Sigmund Freud, narra a família em Viena até o campo de Theresienstadt, em 1942. Goce Smilevski, de Skopje, publicou o livro na Macedônia já independente e recebeu por ele o prêmio literário da União Europeia.",
+    "fontes": [
+      "eupl-sestrata-freud"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mkd-2012-vida-de-reserva",
+    "titulo": "Uma vida de reserva",
+    "tituloOriginal": "Rezerven zhivot",
+    "autor": "Lidija Dimkovska",
+    "data": "2012",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2012, em macedônio. Zlata narra a vida das gêmeas siamesas Srebra e Zlata, unidas pela cabeça, de um subúrbio de Skopje em 1984 a agosto de 2012. A morte de uma delas é posta ao lado do fim da Iugoslávia. A autora escreveu o livro morando em Liubliana.",
+    "fontes": [
+      "eupl-rezerven-zivot"
+    ],
+    "eventos": []
+  }
+]

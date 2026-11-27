@@ -1,0 +1,66 @@
+[
+  {
+    "id": "blr-1970-sotnikov",
+    "titulo": "Sotnikov",
+    "tituloOriginal": "Сотников",
+    "autor": "Vasil Bykaŭ",
+    "data": "1970",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Vasil Bykaŭ, escritor bielorrusso que escreveu em bielorrusso e traduziu parte da obra para o russo. Saiu na revista Novy Mir em 1970 e trata de guerrilheiros soviéticos capturados pelos alemães na Bielorrússia ocupada. Larisa Shepitko a filmou em 1977, como Subida.",
+    "fontes": [
+      "partisan-review-1972-bykau"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blr-1919-duas-almas",
+    "titulo": "Duas almas",
+    "tituloOriginal": "Дзве душы",
+    "autor": "Maksim Haretski",
+    "data": "1919",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Maksim Haretski, de 1919. Um jovem de família nobre bielorrussa hesita entre os lados da guerra civil, dividido entre duas lealdades, nos anos em que o território era disputado pela Rússia soviética e pela Polônia. Haretski foi fuzilado em 1938, no expurgo stalinista.",
+    "fontes": [
+      "britannica-belarus-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blr-1922-os-locais",
+    "titulo": "Os locais",
+    "tituloOriginal": "Тутэйшыя",
+    "autor": "Yanka Kupala",
+    "data": "1922",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Comédia de Yanka Kupala, de 1922. Um funcionário de Minsk troca de bandeira a cada novo ocupante, alemães, poloneses e bolcheviques, enquanto estudiosos de fora discutem se os bielorrussos existem como povo. A peça foi proibida pelo poder soviético poucos anos depois.",
+    "fontes": [
+      "britannica-belarus-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blr-1997-vozes-de-chernobyl",
+    "titulo": "Vozes de Chernobyl",
+    "tituloOriginal": "Чернобыльская молитва",
+    "autor": "Svetlana Alexievich",
+    "data": "1997",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica de Svetlana Alexievich publicada em 1997. A jornalista bielorrussa, que escreve em russo, reúne vozes de testemunhas do acidente nuclear de 1986. O livro sai já na Bielorrússia independente, com o título Chernobylskaya molitva.",
+    "fontes": [
+      "britannica-alexievich"
+    ],
+    "eventos": []
+  }
+]

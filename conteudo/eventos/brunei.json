@@ -1,0 +1,177 @@
+[
+  {
+    "id": "brn-1578-guerra-castelhana",
+    "data": "1578-04",
+    "titulo": "Guerra Castelhana",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "ESP",
+      "PHL"
+    ],
+    "textoMdx": "Uma frota espanhola enviada de Manila pelo governador Francisco de Sande toma a capital de Brunei, que disputava com a Espanha a influência sobre as ilhas do sul das Filipinas. Doenças obrigam os espanhóis a se retirar em cerca de dois meses e meio, e o sultão retoma a cidade. Brunei não recupera o domínio sobre Manila e Luzon, e seu império passa a se limitar a Bornéu e Sulu.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1846-ataque-britanico",
+    "data": "1846-07",
+    "titulo": "Bombardeio britânico da capital",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR",
+      "MYS"
+    ],
+    "textoMdx": "Depois do assassinato do pengiran Muda Hashim, aliado de James Brooke, uma esquadra britânica comandada pelo almirante Thomas Cochrane ataca e ocupa a capital de Brunei. O sultão Omar Ali Saifuddin II foge para o interior e, ao voltar, aceita ceder a ilha de Labuan à Grã-Bretanha. Começa a série de perdas de território para Londres e para os Brooke de Sarawak.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1888-protetorado-britanico",
+    "data": "1888-09-17",
+    "titulo": "Acordo de protetorado britânico",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR"
+    ],
+    "textoMdx": "O sultão Hashim Jalilul Alam Aqamaddin e o enviado britânico Hugh Low assinam o acordo que põe Brunei sob proteção britânica: Londres passa a controlar as relações exteriores e não interfere na administração interna. O sultão esperava frear os Brooke, mas em 1890 Sarawak anexa Limbang e corta o sultanato em duas partes.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1906-residente-britanico",
+    "data": "1906",
+    "titulo": "Chegada do residente britânico",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR"
+    ],
+    "textoMdx": "Pelo acordo suplementar de 1905 e 1906, o sultão aceita um residente britânico cujo conselho é obrigatório em tudo, exceto religião e costumes malaios. O sultanato, reduzido a dois enclaves, deixa de ser absorvido por Sarawak. O residente reorganiza a administração, a cobrança de impostos e as terras, e governa de fato até 1959.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1929-petroleo-de-seria",
+    "data": "1929-04",
+    "titulo": "Petróleo em Seria",
+    "ponto": [
+      114.32,
+      4.61
+    ],
+    "paises": [
+      "BRN",
+      "GBR",
+      "NLD"
+    ],
+    "textoMdx": "A British Malayan Petroleum Company, ligada à Shell, encontra petróleo em quantidade comercial em Seria, no distrito de Belait. A produção e as primeiras exportações começam no início dos anos 1930 e o petróleo passa a ser a principal receita do sultanato. Brunei, que dependia de ajuda externa, se torna superavitário e constrói a riqueza que sustenta o Estado de hoje.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1941-invasao-japonesa",
+    "data": "1941-12-16",
+    "titulo": "Desembarque japonês em Kuala Belait",
+    "ponto": [
+      114.19,
+      4.58
+    ],
+    "paises": [
+      "BRN",
+      "JPN",
+      "GBR"
+    ],
+    "textoMdx": "Tropas japonesas desembarcam em Kuala Belait, perto dos campos de Seria, que os britânicos tinham inutilizado, e ocupam Brunei quase sem resistência. A ocupação dura até junho de 1945, quando forças australianas desembarcam na baía de Brunei. Depois da guerra os britânicos restabelecem a residência e os poços de petróleo são reconstruídos.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1959-constituicao",
+    "data": "1959-09-29",
+    "titulo": "Primeira constituição escrita",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR"
+    ],
+    "textoMdx": "O sultão Omar Ali Saifuddien III promulga a primeira constituição escrita de Brunei, negociada com Londres. O cargo de residente britânico acaba e o sultão retoma o governo interno, com um alto-comissário britânico para defesa e relações exteriores. O texto faz do islã a religião oficial e cria conselhos executivo e legislativo com membros eleitos.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1962-revolta-de-brunei",
+    "data": "1962-12-08",
+    "titulo": "Revolta de Brunei",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR",
+      "MYS"
+    ],
+    "textoMdx": "O Exército Nacional de Kalimantan do Norte, braço armado do Partido Popular de A. M. Azahari, que tinha vencido todas as cadeiras eleitas naquele ano, ataca a capital, Seria e postos policiais para impedir a entrada de Brunei na Malásia. Tropas britânicas trazidas de Singapura sufocam a revolta em dias. O sultão governa por estado de emergência e não entra na Malásia.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1967-abdicacao",
+    "data": "1967-10-04",
+    "titulo": "Abdicação de Omar Ali Saifuddien III",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR"
+    ],
+    "textoMdx": "O sultão Omar Ali Saifuddien III abdica em favor do filho mais velho, Hassanal Bolkiah, de 21 anos, e continua a influir nos bastidores até a morte. O novo sultão é coroado em 1968. A troca preserva o poder da família real; o motivo da abdicação é debatido, e ela ocorre no meio das negociações sobre a retirada britânica e a entrada na Malásia.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  },
+  {
+    "id": "brn-1984-independencia",
+    "data": "1984-01-01",
+    "titulo": "Independência de Brunei",
+    "ponto": [
+      114.94,
+      4.89
+    ],
+    "paises": [
+      "BRN",
+      "GBR"
+    ],
+    "textoMdx": "Pelo tratado de 1979 com o Reino Unido, Brunei Darussalam se torna Estado plenamente independente, com o sultão Hassanal Bolkiah como chefe de Estado e primeiro-ministro. O estado de emergência de 1962 continua em vigor e não há eleições. Uma semana depois o país entra na ASEAN, e um batalhão gurkha britânico permanece perto dos campos de petróleo.",
+    "fontes": [
+      "graham-saunders-brunei"
+    ]
+  }
+]

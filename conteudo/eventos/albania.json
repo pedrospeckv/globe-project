@@ -1,0 +1,201 @@
+[
+  {
+    "id": "alb-1444-liga-lezhe",
+    "data": "1444-03-02",
+    "titulo": "Fundação da Liga de Lezhë",
+    "ponto": [
+      19.64,
+      41.78
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "Na catedral de São Nicolau, em Lezhë, então sob domínio veneziano, os principais senhores albaneses formam uma aliança militar sob o comando de Gjergj Kastrioti, Skanderbeg, que desertara do exército otomano no ano anterior. A liga dá aos clãs um comando único e um tesouro comum, e com ela Skanderbeg resiste aos otomanos por 25 anos.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1468-morte-skanderbeg",
+    "data": "1468-01-17",
+    "titulo": "Morte de Skanderbeg em Lezhë",
+    "ponto": [
+      19.64,
+      41.78
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "Skanderbeg morre de febre em Lezhë, durante uma reunião com aliados contra os otomanos. Sem ele, a coalizão de senhores albaneses se desfaz, e a defesa passa a depender de Veneza, que controla as cidades costeiras. Quando os otomanos tomam Lezhë, dez anos depois, os restos de Skanderbeg são retirados do túmulo.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1478-queda-kruja",
+    "data": "1478-06",
+    "titulo": "Kruja cai diante dos otomanos",
+    "ponto": [
+      19.79,
+      41.51
+    ],
+    "paises": [
+      "ALB",
+      "TUR"
+    ],
+    "textoMdx": "Depois de resistir a três cercos otomanos em vida de Skanderbeg, a fortaleza de Kruja, sede do seu poder, se rende por fome em junho, bloqueada por tropas de Ahmed Bey Evrenosoğlu na campanha de Mehmed II. A queda deixa o sultão livre para cercar Shkodër e marca o fim da resistência organizada nas montanhas do centro do país.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1479-rendicao-shkoder",
+    "data": "1479",
+    "titulo": "Veneza entrega Shkodër aos otomanos",
+    "ponto": [
+      19.51,
+      42.07
+    ],
+    "paises": [
+      "ALB",
+      "TUR",
+      "ITA"
+    ],
+    "textoMdx": "Pela paz de 1479 com o Império Otomano, Veneza cede Shkodër, que resistira ao cerco de 1478, e a guarnição e parte dos moradores deixam a cidade. Com isso quase toda a Albânia passa ao domínio otomano por mais de quatro séculos. Nas décadas seguintes, milhares de albaneses emigram para o sul da Itália, onde formam as comunidades arbëreshë.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1912-independencia-vlora",
+    "data": "1912-11-28",
+    "titulo": "Declaração de independência em Vlorë",
+    "ponto": [
+      19.49,
+      40.47
+    ],
+    "paises": [
+      "ALB",
+      "TUR"
+    ],
+    "textoMdx": "Com os exércitos sérvio, montenegrino e grego avançando na Primeira Guerra Balcânica, delegados reunidos em Vlorë por Ismail Qemali proclamam a independência da Albânia e hasteiam a bandeira de Skanderbeg. A Conferência de Londres reconhece o novo Estado em 1913, mas deixa fora dele Kosovo e outras áreas de maioria albanesa.",
+    "fontes": [
+      "miranda-vickers-albania",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "id": "alb-1920-congresso-lushnje",
+    "data": "1920-01",
+    "titulo": "Congresso de Lushnjë",
+    "ponto": [
+      19.7,
+      40.94
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "Com o país ocupado por tropas estrangeiras desde a Primeira Guerra e ameaçado de partilha na Conferência de Paz de Paris, delegados reunidos em Lushnjë rejeitam qualquer mandato estrangeiro, formam um novo governo e escolhem Tirana como capital. No mesmo ano, a Albânia entra na Liga das Nações, e os italianos deixam Vlorë.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1928-zog-rei",
+    "data": "1928-09-01",
+    "titulo": "Ahmet Zogu se proclama rei",
+    "ponto": [
+      19.82,
+      41.33
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "Presidente desde 1925, Ahmet Zogu faz uma assembleia constituinte transformar a república em reino e assume o título de Zog I, rei dos albaneses. O regime depende de empréstimos e acordos com a Itália de Mussolini, assinados em 1926 e 1927, que dão a Roma influência sobre o exército e a economia albanesa.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1939-invasao-italiana",
+    "data": "1939-04-07",
+    "titulo": "Invasão italiana em Durrës",
+    "ponto": [
+      19.45,
+      41.32
+    ],
+    "paises": [
+      "ALB",
+      "ITA"
+    ],
+    "textoMdx": "Tropas italianas desembarcam em Durrës e em outros portos e chegam a Tirana em um dia. Zog foge para a Grécia. Uma assembleia oferece a coroa a Vítor Emanuel III, e a Albânia é unida à Itália. Depois do armistício italiano de setembro de 1943, a Alemanha ocupa o país até o fim de 1944.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1944-libertacao-tirana",
+    "data": "1944-11-17",
+    "titulo": "Partisans comunistas entram em Tirana",
+    "ponto": [
+      19.82,
+      41.33
+    ],
+    "paises": [
+      "ALB",
+      "DEU"
+    ],
+    "textoMdx": "As tropas alemãs deixam Tirana depois de semanas de combate, e o Exército de Libertação Nacional, dirigido pelo Partido Comunista de Enver Hoxha, toma a capital. A Albânia é libertada sem exército aliado em seu território. Os comunistas eliminam as forças nacionalistas rivais e proclamam a República Popular em janeiro de 1946.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1967-estado-ateu",
+    "data": "1967",
+    "titulo": "Hoxha proíbe a religião",
+    "ponto": [
+      19.82,
+      41.33
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "No embalo de uma campanha inspirada na Revolução Cultural chinesa, o regime fecha as 2.169 mesquitas, igrejas e mosteiros do país e declara a Albânia o primeiro Estado ateu do mundo. Clérigos são presos ou executados, e templos viram armazéns, ginásios ou cinemas. A proibição dura até 1990, num país de maioria muçulmana com minorias ortodoxa e católica.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1992-eleicao-partido-democratico",
+    "data": "1992-03-22",
+    "titulo": "Partido Democrático vence a eleição",
+    "ponto": [
+      19.82,
+      41.33
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "Um ano depois da primeira eleição pluripartidária, vencida pelos ex-comunistas, o Partido Democrático de Sali Berisha obtém maioria no parlamento em meio à fome e à emigração em massa para a Itália e a Grécia. Berisha é eleito presidente em abril. É a primeira troca de governo pelo voto na história do país.",
+    "fontes": [
+      "miranda-vickers-albania"
+    ]
+  },
+  {
+    "id": "alb-1997-colapso-piramides",
+    "data": "1997-03",
+    "titulo": "Colapso das pirâmides financeiras e levante de Vlorë",
+    "ponto": [
+      19.49,
+      40.47
+    ],
+    "paises": [
+      "ALB"
+    ],
+    "textoMdx": "A quebra de esquemas de pirâmide em que boa parte das famílias aplicara as economias leva a protestos que começam em Vlorë e tomam o sul do país. Arsenais do exército são saqueados, e o Estado perde o controle de várias cidades. O governo decreta estado de emergência, uma força multinacional liderada pela Itália desembarca em abril, e eleições antecipadas tiram Berisha do poder.",
+    "fontes": [
+      "misha-glenny-balcas"
+    ]
+  }
+]

@@ -1,0 +1,207 @@
+[
+  {
+    "id": "queda-muro-berlim",
+    "data": "1989-11-09",
+    "titulo": "Queda do Muro de Berlim",
+    "ponto": [
+      13.38,
+      52.516
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Um anúncio confuso sobre novas regras de viagem leva multidões aos postos de controle, que acabam abertos sem ordem formal. O muro separava a cidade havia vinte e oito anos. A reunificação alemã se concretiza menos de um ano depois."
+  },
+  {
+    "id": "deu-1834-zollverein",
+    "data": "1834-01-01",
+    "titulo": "Entrada em vigor da união aduaneira alemã",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 1º de janeiro de 1834 entra em vigor o Zollverein, a união aduaneira liderada pela Prússia que suprime as tarifas internas entre dezoito estados alemães. A Áustria fica de fora. Mercadoria, trilho e moeda passam a circular num mercado contínuo antes de existir qualquer integração política, e o peso econômico da confederação se desloca para Berlim. A Dieta de Frankfurt, que reúne embaixadores, não participa da decisão.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "id": "deu-1848-assembleia-de-frankfurt",
+    "data": "1848-05-18",
+    "titulo": "Assembleia Nacional de Frankfurt",
+    "ponto": [
+      8.68,
+      50.11
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Os deputados eleitos para a Assembleia Nacional abrem sessão na igreja de São Paulo, em Frankfurt, para escrever uma constituição para a Alemanha. A assembleia declara direitos fundamentais e discute se o novo país inclui ou exclui a Áustria. Em abril de 1849 oferece a coroa imperial a Frederico Guilherme IV, que recusa por não aceitar coroa vinda de eleitos. A revolução é derrotada e centenas de milhares de alemães emigram.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "id": "deu-1867-reichstag-confederacao-norte",
+    "data": "1867-02-12",
+    "titulo": "Eleição do Reichstag da Confederação do Norte",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 12 de fevereiro de 1867 os homens dos estados ao norte do rio Meno elegem, por sufrágio universal masculino, o Reichstag constituinte da Confederação da Alemanha do Norte. O texto que sai dali dá ao parlamento base eleitoral ampla e reserva ao chanceler, que responde ao rei da Prússia, a decisão de governo. Vota-se muito e decide-se pouco, arranjo que passa inteiro ao Império em 1871.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "id": "deu-1883-seguro-doenca",
+    "data": "1883-06-15",
+    "titulo": "Lei do seguro-doença de Bismarck",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 15 de junho de 1883 o Reichstag aprova a lei do seguro-doença dos trabalhadores, primeiro sistema estatal de seguro social do mundo. Seguem-se o seguro de acidentes, em 1884, e a aposentadoria, em 1889. O governo de Bismarck monta o sistema enquanto mantém, desde 1878, a lei que proíbe o partido social-democrata: o benefício é oferecido para retirar do movimento operário a bandeira que o sustentava.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "id": "deu-1919-constituicao-de-weimar",
+    "data": "1919-08-11",
+    "titulo": "Promulgação da Constituição de Weimar",
+    "ponto": [
+      11.19,
+      50.65
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 11 de agosto de 1919, em Schwarzburg, o presidente Friedrich Ebert assina a constituição da primeira república alemã, aprovada pela Assembleia em Weimar em 31 de julho. O texto institui sufrágio universal, inclusive feminino, representação proporcional e direitos sociais, e no artigo 48 autoriza o presidente a suspender direitos fundamentais e legislar por decreto em caso de emergência. Previsto como exceção, o dispositivo vira método de governo a partir de 1930.",
+    "fontes": [
+      "constituicao-weimar-1919"
+    ]
+  },
+  {
+    "id": "deu-1923-putsch-de-munique",
+    "data": "1923-11-08",
+    "titulo": "Putsch da cervejaria em Munique",
+    "ponto": [
+      11.58,
+      48.14
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Na noite de 8 de novembro de 1923, numa cervejaria de Munique, Hitler e o general Ludendorff anunciam a derrubada do governo de Berlim. A marcha do dia seguinte é dispersada pela polícia, com quatro policiais mortos. O putsch fracassa, o partido é proibido por um tempo e o processo termina com Hitler condenado a cinco anos, dos quais cumpre nove meses, tempo em que ditou o Mein Kampf.",
+    "fontes": [
+      "kershaw-hitler"
+    ]
+  },
+  {
+    "id": "deu-1933-lei-de-plenos-poderes",
+    "data": "1933-03-24",
+    "titulo": "Lei de Concessão de Plenos Poderes",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 24 de março de 1933 o Reichstag aprova por 444 votos a 94 a lei que transfere ao gabinete o poder de legislar sem o parlamento e contra a constituição. Os deputados comunistas estão presos ou foragidos, o Partido de Centro vota a favor e apenas os social-democratas presentes votam contra. A partir dali a ditadura é montada por decreto, e as garantias da constituição de 1919 perdem efeito prático.",
+    "fontes": [
+      "lei-habilitacao-1933"
+    ]
+  },
+  {
+    "id": "deu-1935-leis-de-nuremberg",
+    "data": "1935-09-15",
+    "titulo": "Leis de Nuremberg",
+    "ponto": [
+      11.08,
+      49.45
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 15 de setembro de 1935, durante o congresso do partido em Nuremberg, o Reichstag aprova duas leis que retiram a cidadania dos judeus alemães e proíbem casamentos e relações entre judeus e não judeus. A definição de quem é judeu passa a ser burocrática, por número de avós. A exclusão jurídica antecede a espoliação econômica e serve de base para as deportações que começam anos depois.",
+    "fontes": [
+      "evans-terceiro-reich"
+    ]
+  },
+  {
+    "id": "deu-1942-conferencia-de-wannsee",
+    "data": "1942-01-20",
+    "titulo": "Conferência de Wannsee",
+    "ponto": [
+      13.18,
+      52.42
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 20 de janeiro de 1942, numa villa em Wannsee, nos arredores de Berlim, quinze funcionários do Estado e da polícia se reúnem sob a direção de Reinhard Heydrich para coordenar a deportação e o extermínio dos judeus da Europa. A ata que sobrevive lista onze milhões de pessoas, país por país. O genocídio já estava em curso no leste, e a reunião alinha ministérios e repartições para executá-lo.",
+    "fontes": [
+      "protocolo-wannsee-1942"
+    ]
+  },
+  {
+    "id": "deu-1945-abertura-do-tribunal-de-nuremberg",
+    "data": "1945-11-20",
+    "titulo": "Abertura do Tribunal de Nuremberg",
+    "ponto": [
+      11.08,
+      49.45
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 20 de novembro de 1945, no palácio de justiça de Nuremberg, começa o julgamento de vinte e dois dirigentes (vinte e quatro foram indiciados) do regime nazista por um tribunal militar formado por Estados Unidos, Reino Unido, França e União Soviética. Em outubro de 1946, doze são condenados à morte e três são absolvidos. O tribunal fixa que pessoas respondem penalmente por crimes contra a humanidade e que ordens superiores não excluem responsabilidade.",
+    "fontes": [
+      "julgamento-nuremberg-1946"
+    ]
+  },
+  {
+    "id": "deu-1948-bloqueio-de-berlim",
+    "data": "1948-06-24",
+    "titulo": "Bloqueio de Berlim",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 24 de junho de 1948 a União Soviética corta os acessos ferroviários e rodoviários a Berlim Ocidental, quatro dias depois da reforma monetária nas zonas ocidentais. Durante quase um ano a cidade é abastecida por avião, em cerca de 280 mil voos, e o bloqueio é suspenso em maio de 1949. No mesmo intervalo nascem a Lei Fundamental, em maio de 1949, e a República Democrática Alemã, em outubro.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "id": "deu-1990-reunificacao",
+    "data": "1990-10-03",
+    "titulo": "Reunificação da Alemanha",
+    "ponto": [
+      13.4,
+      52.52
+    ],
+    "paises": [
+      "DEU"
+    ],
+    "textoMdx": "Em 3 de outubro de 1990 os cinco estados do leste aderem à República Federal, e a Alemanha volta a ser um só Estado. O caminho jurídico foi aberto pelo Tratado Dois Mais Quatro, assinado em setembro, que devolveu a soberania suspensa desde 1945 e reconheceu a fronteira do Oder-Neisse. A adoção em bloco das instituições e da moeda ocidentais faz da reunificação uma ampliação da RFA, não a fundação de um país novo.",
+    "fontes": [
+      "tratado-dois-mais-quatro-1990"
+    ]
+  }
+]

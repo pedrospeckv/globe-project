@@ -1,0 +1,349 @@
+[
+  {
+    "de": "phl-1565-legazpi-cebu",
+    "para": "phl-1571-manila-capital",
+    "tipo": "levou-a",
+    "nota": "Legazpi transfere para Manila a sede do assentamento que fundara em Cebu, e a cidade passa a ser a capital do domínio espanhol e o porto dos galeões de Acapulco.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "de": "phl-1898-independencia-kawit",
+    "para": "phl-1899-constituicao-malolos",
+    "tipo": "levou-a",
+    "nota": "A proclamação de Kawit cria o governo revolucionário, e a constituição de Malolos organiza essa república, com Aguinaldo como presidente.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "de": "phl-1898-manila-rendicao",
+    "para": "phl-1899-guerra-filipino-americana",
+    "tipo": "levou-a",
+    "nota": "O simulacro de combate entrega Manila aos americanos e deixa as tropas de Aguinaldo fora da cidade; em fevereiro o tiroteio na ponte de San Juan abre a guerra entre os dois exércitos.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "de": "phl-1899-constituicao-malolos",
+    "para": "phl-1899-guerra-filipino-americana",
+    "tipo": "levou-a",
+    "nota": "A constituição inaugura uma república que os americanos não reconhecem, e duas semanas depois o choque na ponte de San Juan del Monte abre a guerra.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "de": "phl-1899-tratado-bates-jolo",
+    "para": "phl-1915-acordo-carpenter",
+    "tipo": "levou-a",
+    "nota": "O acordo Bates deixa ao sultão a autoridade sobre a população de Sulu e o controle militar aos Estados Unidos; o de Carpenter, em 1915, tira-lhe a soberania política e conserva só a autoridade religiosa.",
+    "fontes": [
+      "acordo-carpenter-1915"
+    ]
+  },
+  {
+    "de": "phl-1935-comunidade-filipinas",
+    "para": "phl-1946-independencia",
+    "tipo": "levou-a",
+    "nota": "A Comunidade inaugura o prazo de autonomia que a lei americana de 1934 já fixara, e a independência de 4 de julho de 1946 é o termo desse calendário, adiado pela ocupação japonesa.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ]
+  },
+  {
+    "de": "npl-1816-sugauli",
+    "para": "npl-1923-tratado-britanico",
+    "tipo": "levou-a",
+    "nota": "O tratado de 1923 substitui o de Sugauli e troca o residente britânico pelo reconhecimento do Nepal como Estado soberano.",
+    "fontes": [
+      "john-whelpton-nepal"
+    ]
+  },
+  {
+    "de": "npl-1990-jana-andolan",
+    "para": "npl-1996-guerra-civil",
+    "tipo": "levou-a",
+    "nota": "A constituição de 1990 restaura o parlamento sem resolver o campo, e o Partido Maoista inicia a guerra pedindo o fim dessa constituição e da monarquia.",
+    "fontes": [
+      "john-whelpton-nepal"
+    ]
+  },
+  {
+    "de": "npl-1996-guerra-civil",
+    "para": "npl-2006-acordo-paz",
+    "tipo": "levou-a",
+    "nota": "Os ataques de 1996 abrem a guerra de dez anos, e o Acordo Geral de Paz encerra os combates, confina os combatentes e marca a eleição da constituinte.",
+    "fontes": [
+      "acordo-paz-nepal-2006"
+    ]
+  },
+  {
+    "de": "npl-2006-acordo-paz",
+    "para": "npl-2008-republica",
+    "tipo": "levou-a",
+    "nota": "O acordo entrega à assembleia constituinte a decisão sobre a monarquia, e na primeira sessão, em 2008, os deputados votam o fim do trono.",
+    "fontes": [
+      "acordo-paz-nepal-2006"
+    ]
+  },
+  {
+    "de": "nor-1814-eidsvoll",
+    "para": "nor-1814-moss",
+    "tipo": "levou-a",
+    "nota": "Eidsvoll aprova a constituição e elege Christian Frederik; depois da guerra curta, a Convenção de Moss mantém essa constituição e prevê a saída dele, para a união com a Suécia.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "de": "nor-1905-dissolucao-uniao",
+    "para": "nor-1905-haakon",
+    "tipo": "levou-a",
+    "nota": "Dissolvida a união, o referendo de novembro escolhe a monarquia, e o Storting elege o príncipe Carlos da Dinamarca, que assume como Haakon VII.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "de": "nor-1940-invasao-alema",
+    "para": "nor-1945-libertacao",
+    "tipo": "levou-a",
+    "nota": "O desembarque de 9 de abril abre a ocupação, e a capitulação da guarnição alemã em 8 de maio de 1945 encerra esses cinco anos.",
+    "fontes": [
+      "derry-historia-noruega"
+    ]
+  },
+  {
+    "de": "nzl-1858-kingitanga",
+    "para": "nzl-1863-invasao-waikato",
+    "tipo": "levou-a",
+    "nota": "O Kingitanga afirma uma autoridade maori para travar a venda de terras, e em 1863 as tropas britânicas cruzam o Mangatāwhiri e entram no território do rei.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1863-invasao-waikato",
+    "para": "nzl-1863-lei-assentamento",
+    "tipo": "levou-a",
+    "nota": "A campanha de Waikato toma o centro do Kingitanga, e a Lei de Assentamento autoriza o governo a confiscar as terras das tribos tratadas como rebeldes.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1863-lei-assentamento",
+    "para": "nzl-1975-waitangi-lei",
+    "tipo": "levou-a",
+    "nota": "O confisco de 1863 torna-se uma das queixas maori do século seguinte, e o Tribunal de Waitangi, criado em 1975, passa a julgá-las tendo o tratado como referência.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1840-tratado-waitangi",
+    "para": "nzl-1975-waitangi-lei",
+    "tipo": "levou-a",
+    "nota": "Os textos inglês e maori do tratado não coincidem, e a lei de 1975 cria o tribunal que examina as queixas maori contra a Coroa tendo esse texto como referência.",
+    "fontes": [
+      "tratado-waitangi-1840",
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1935-trabalhista",
+    "para": "nzl-1938-seguridade",
+    "tipo": "levou-a",
+    "nota": "A vitória trabalhista de 1935 leva Savage ao governo com o programa de pensões e seguro, e a Lei de Seguridade Social de 1938 reúne esses benefícios, pagos com impostos gerais.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1984-lange",
+    "para": "nzl-1985-buchanan",
+    "tipo": "levou-a",
+    "nota": "A eleição põe Lange no governo, e em fevereiro de 1985 esse governo recusa o USS Buchanan porque Washington não diz se o navio traz armas nucleares.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "nzl-1985-buchanan",
+    "para": "nzl-1987-zona-livre",
+    "tipo": "levou-a",
+    "nota": "A recusa do Buchanan barra o navio que não declara armas nucleares, e a lei de 1987 transforma essa recusa em proibição de entrada de navios nucleares nos portos.",
+    "fontes": [
+      "michael-king-nova-zelandia"
+    ]
+  },
+  {
+    "de": "omn-1624-nasir",
+    "para": "omn-1650-mascate",
+    "tipo": "levou-a",
+    "nota": "A eleição de Nasir bin Murshid inicia a dinastia Ya'ariba, que passa a disputar Mascate, e o imã Sultão bin Sayf toma a fortaleza portuguesa em 1650.",
+    "fontes": [
+      "john-wilkinson-imamado-oma"
+    ]
+  },
+  {
+    "de": "omn-1920-seeb",
+    "para": "omn-1957-jebel-akhdar",
+    "tipo": "levou-a",
+    "nota": "Seeb reparte o interior ao imã e a costa ao sultão; em 1957 os seguidores de Ghalib al-Hinai levantam-se no Jebel Akhdar e declaram o imamado independente do sultão.",
+    "fontes": [
+      "john-wilkinson-imamado-oma",
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  },
+  {
+    "de": "omn-1965-dhofar",
+    "para": "omn-1970-qaboos",
+    "tipo": "levou-a",
+    "nota": "A revolta de Dhofar, que Said bin Taymur não contém, é o fator que precipita o golpe de 23 de julho de 1970, em que Qaboos depõe o pai.",
+    "fontes": [
+      "uzi-rabi-oma-said-bin-taimur"
+    ]
+  },
+  {
+    "de": "nld-1572-brielle",
+    "para": "nld-1581-ato-de-abjuracao",
+    "tipo": "levou-a",
+    "nota": "A tomada de Brielle dá aos rebeldes a primeira base no delta, e os Estados Gerais dessa revolta depõem Felipe II no Ato de Abjuração.",
+    "fontes": [
+      "israel-republica-holandesa"
+    ]
+  },
+  {
+    "de": "nld-1602-voc",
+    "para": "zaf-1652-van-riebeeck",
+    "tipo": "deslocou-para",
+    "nota": "A carta da VOC dá o monopólio a partir do Cabo, e Van Riebeeck desembarca na baía da Mesa com ordens da companhia para montar o posto de abastecimento da rota da Ásia.",
+    "fontes": [
+      "israel-republica-holandesa",
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "de": "nld-1602-voc",
+    "para": "idn-1621-banda",
+    "tipo": "levou-a",
+    "nota": "O monopólio e a força armada que a carta de 1602 dá à VOC são o que Coen usa em Banda: toma as ilhas e mata ou deporta a população para fechar a noz-moscada a outro comprador.",
+    "fontes": [
+      "israel-republica-holandesa",
+      "mc-ricklefs-indonesia"
+    ]
+  },
+  {
+    "de": "nld-1795-republica-batava",
+    "para": "nld-1806-luis-bonaparte",
+    "tipo": "levou-a",
+    "nota": "A República Batava nasce sob ocupação francesa, e em 1806 Napoleão extingue essa república, cria o Reino da Holanda e põe no trono o irmão Luís.",
+    "fontes": [
+      "israel-republica-holandesa"
+    ]
+  },
+  {
+    "de": "pan-1903-independencia",
+    "para": "pan-1904-obras",
+    "tipo": "levou-a",
+    "nota": "A separação, com navios americanos ao largo, torna possível o tratado Hay-Bunau-Varilla, e em maio de 1904 os Estados Unidos assumem a obra do canal que a companhia francesa deixara.",
+    "fontes": [
+      "mccullough-caminho-entre-mares",
+      "tratado-hay-bunau-varilla"
+    ]
+  },
+  {
+    "de": "pan-1904-obras",
+    "para": "pan-1914-inauguracao",
+    "tipo": "levou-a",
+    "nota": "Os engenheiros americanos adotam o canal de eclusas, e essa escolha é a obra que o Ancon inaugura em 15 de agosto de 1914.",
+    "fontes": [
+      "mccullough-caminho-entre-mares"
+    ]
+  },
+  {
+    "de": "per-1532-cajamarca",
+    "para": "per-1533-atahualpa-execucao",
+    "tipo": "levou-a",
+    "nota": "A emboscada de Cajamarca entrega Atahualpa aos espanhóis, e o tribunal que o condena manda executá-lo por garrote em julho de 1533.",
+    "fontes": [
+      "hemming-conquista-incas"
+    ]
+  },
+  {
+    "de": "per-1821-lima",
+    "para": "per-1824-ayacucho",
+    "tipo": "levou-a",
+    "nota": "San Martín proclama a independência, mas o vice-rei recua para a serra; em Ayacucho, Sucre derrota o exército de La Serna e a força espanhola no continente se rende.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "de": "per-1880-tacna",
+    "para": "per-1883-ancon",
+    "tipo": "levou-a",
+    "nota": "A derrota de Tacna abre a ocupação chilena do sul e depois de Lima, e o Tratado de Ancón, assinado sob essa ocupação, encerra a guerra e cede Tarapacá.",
+    "fontes": [
+      "collier-sater-chile"
+    ]
+  },
+  {
+    "de": "per-1980-chuschi",
+    "para": "per-2003-cvr",
+    "tipo": "levou-a",
+    "nota": "A queima das urnas em Chuschi abre a guerra que o Informe Final da Comissão da Verdade apura, de 1980 a 2000, em cerca de 69 mil mortos e desaparecidos.",
+    "fontes": [
+      "cvr-informe-final"
+    ]
+  },
+  {
+    "de": "png-1888-protetorado-britanico",
+    "para": "png-1906-papua-australia",
+    "tipo": "levou-a",
+    "nota": "A anexação de 1888 faz do sudeste a colônia da Nova Guiné Britânica, e em 1906 a Grã-Bretanha transfere essa administração à Commonwealth australiana, que a chama Papua.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "de": "png-1914-rabaul-australia",
+    "para": "png-1920-mandato",
+    "tipo": "levou-a",
+    "nota": "A ocupação australiana encerra a colônia alemã, e em 1920 a Liga das Nações entrega à Austrália o mandato sobre esse nordeste, administrado à parte de Papua.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "de": "png-1920-mandato",
+    "para": "png-1949-unificacao",
+    "tipo": "levou-a",
+    "nota": "O mandato deixa a ilha em duas administrações, e a unificação de 1949 encerra essa divisão: Papua e Nova Guiné passam a um só governo, em Port Moresby.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "de": "png-1942-rabaul-japao",
+    "para": "png-1942-kokoda",
+    "tipo": "levou-a",
+    "nota": "A tomada de Rabaul transforma a ilha em frente, e a ofensiva que sai daí desembarca em Gona e sobe a trilha de Kokoda em direção a Port Moresby.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  },
+  {
+    "de": "png-1949-unificacao",
+    "para": "png-1975-independencia",
+    "tipo": "levou-a",
+    "nota": "A administração única de 1949 é a base do território que a Austrália conduz até 16 de setembro de 1975, quando Somare assume o país independente.",
+    "fontes": [
+      "john-waiko-papua-nova-guine"
+    ]
+  }
+]

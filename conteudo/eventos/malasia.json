@@ -1,0 +1,198 @@
+[
+  {
+    "id": "mys-1400-fundacao-malaca",
+    "data": "1400",
+    "titulo": "Parameswara funda Malaca",
+    "ponto": [
+      102.25,
+      2.19
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "Por volta de 1400, o príncipe Parameswara, que chega de Palembang, funda Malaca na costa do estreito. A cidade vira porto central do comércio entre a China, a Índia e o arquipélago, e o sultanato que governa a região se converte ao islã nas décadas seguintes. Malaca concentra o comércio de especiarias e tecidos que chegam pelo estreito.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1511-conquista-portuguesa",
+    "data": "1511-08-24",
+    "titulo": "Afonso de Albuquerque toma Malaca",
+    "ponto": [
+      102.25,
+      2.19
+    ],
+    "paises": [
+      "MYS",
+      "FRA"
+    ],
+    "textoMdx": "Afonso de Albuquerque toma Malaca com uma frota portuguesa, e o sultão foge para o interior e para Johor. A conquista dá a Portugal o controle do estreito, e os sucessores do sultanato disputam a região com as potências europeias durante os séculos seguintes.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1641-conquista-holandesa",
+    "data": "1641-01-14",
+    "titulo": "Companhia Holandesa toma Malaca dos portugueses",
+    "ponto": [
+      102.25,
+      2.19
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "A Companhia Holandesa das Índias Orientais toma Malaca dos portugueses, depois de um cerco feito com apoio do sultanato de Johor. A cidade permanece holandesa até 1824, e o comércio do estreito passa ao controle da Companhia, que impõe monopólios e restringe o acesso de outras frotas.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1874-tratado-pangkor",
+    "data": "1874-01-20",
+    "titulo": "Tratado de Pangkor e a presença britânica em Perak",
+    "ponto": [
+      100.56,
+      4.23
+    ],
+    "paises": [
+      "MYS",
+      "GBR"
+    ],
+    "textoMdx": "O Tratado de Pangkor, assinado pelo governador britânico e chefes de Perak, aceita um residente britânico no sultanato em troca de apoio contra rivais. Em 1875, o residente é assassinado, e a resposta britânica estende o controle aos demais sultanatos malaios do estreito.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1895-estados-federados",
+    "data": "1896-07-01",
+    "titulo": "Formação dos Estados Federados Malaios",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS",
+      "GBR"
+    ],
+    "textoMdx": "Pelo acordo assinado em 1895, que entra em vigor em 1º de julho de 1896, Pahang, Negeri Sembilan, Selangor e Perak passam a formar os Estados Federados Malaios, sob um residente-geral britânico que sedia a administração em Kuala Lumpur. A estrutura unifica a administração de estados protegidos que até então tinham leis e impostos próprios.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1941-invasao-japonesa",
+    "data": "1941-12-08",
+    "titulo": "Desembarque japonês em Kota Bharu",
+    "ponto": [
+      102.24,
+      6.13
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "Tropas japonesas desembarcam em Kota Bharu, na costa de Kelantan, pouco depois da meia-noite de 8 de dezembro de 1941, cerca de uma hora antes do ataque a Pearl Harbor. A campanha leva as forças britânicas a recuar até a rendição de Singapura em fevereiro de 1942, e a ocupação japonesa dura até 1945.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1948-emergencia-malaia",
+    "data": "1948-06-16",
+    "titulo": "Governo colonial declara Estado de Emergência",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS",
+      "GBR"
+    ],
+    "textoMdx": "O governo colonial declara estado de emergência depois de guerrilheiros do Partido Comunista da Malaia matarem plantadores britânicos. A guerrilha se estende por doze anos, e a estratégia de reassentar a população rural em novos povoados, para cortar o apoio aos guerrilheiros, muda a vida de milhares de famílias.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1957-independencia",
+    "data": "1957-08-31",
+    "titulo": "Independência da Federação da Malaia",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "Em Kuala Lumpur, a Federação da Malaia torna-se independente sob Tunku Abdul Rahman, líder da Aliança entre partidos malaios, chineses e indianos. A coalizão, que vence as eleições de 1955, é a base da política de partidos multiétnicos que governa o país por décadas.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1963-formacao-malasia",
+    "data": "1963-09-16",
+    "titulo": "Formação da Malásia com Sabah, Sarawak e Singapura",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "A Federação da Malaia, com Sabah, Sarawak e Singapura, forma a Malásia, um Estado multiétnico com malaios, chineses, indianos e os povos nativos de Bornéu. Singapura se separa em 1965, depois de conflitos políticos e raciais com o governo federal em Kuala Lumpur.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1969-motins-13-maio",
+    "data": "1969-05-13",
+    "titulo": "Motins de 13 de maio em Kuala Lumpur",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "Depois de eleições em que partidos de oposição ganham terreno, a violência entre malaios e chineses em Kuala Lumpur deixa 196 mortos segundo o número oficial, e estimativas independentes apontam muitos mais. O governo suspende o parlamento, impõe estado de emergência e, nos anos seguintes, adota a política de cotas que favorece a população malaia.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-1998-demissao-anwar",
+    "data": "1998-09-02",
+    "titulo": "Mahathir demite Anwar Ibrahim",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "Mahathir Mohamad demite Anwar Ibrahim do cargo de vice-primeiro-ministro e das funções partidárias, depois de divergências sobre a resposta à crise financeira asiática. Anwar é preso e condenado por corrupção e por sodomia, em processos que a oposição classifica como motivados politicamente.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  },
+  {
+    "id": "mys-2018-eleicao-pakatan-harapan",
+    "data": "2018-05-09",
+    "titulo": "Pakatan Harapan vence a eleição geral",
+    "ponto": [
+      101.69,
+      3.14
+    ],
+    "paises": [
+      "MYS"
+    ],
+    "textoMdx": "A coalizão Pakatan Harapan vence a eleição geral e encerra a hegemonia da Barisan Nasional, que governava o país desde a independência. Mahathir Mohamad, de 92 anos, volta a ser primeiro-ministro, e Anwar Ibrahim, ainda preso, é perdoado dias depois.",
+    "fontes": [
+      "andaya-andaya-malasia"
+    ]
+  }
+]

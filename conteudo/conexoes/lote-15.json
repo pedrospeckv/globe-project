@@ -1,0 +1,407 @@
+[
+  {
+    "de": "tcd-1900-fundacao-fort-lamy",
+    "para": "tcd-1909-tomada-abeche",
+    "tipo": "levou-a",
+    "nota": "Fort-Lamy é a base da conquista francesa do Chade, e a coluna que ocupa Abéché em 1909 completa esse avanço ao tomar a capital do Uadai.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "de": "tcd-1979-batalha-ndjamena",
+    "para": "tcd-1982-habre-toma-ndjamena",
+    "tipo": "levou-a",
+    "nota": "A batalha de fevereiro desfaz o Estado e reparte o país entre facções, e em 1982 as forças de Habré tomam N'Djamena e expulsam Goukouni.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "de": "svn-1918-conselho-nacional-em-liubliana",
+    "para": "svn-1918-maister-em-maribor",
+    "tipo": "levou-a",
+    "nota": "O Conselho Nacional de 29 de outubro é a autoridade em cujo nome Maister desarma a guarda alemã e ocupa a Baixa Estíria.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "svn-1918-conselho-nacional-em-liubliana",
+    "para": "srb-1918-reino-scs",
+    "tipo": "levou-a",
+    "nota": "O Estado proclamado em Liubliana dura semanas e, sem exército, aceita em dezembro a união que Alexandre proclama em Belgrado.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia",
+      "dejan-djokic-iugoslavia"
+    ]
+  },
+  {
+    "de": "srb-1941-bombardeio-belgrado",
+    "para": "svn-1941-frente-de-libertacao",
+    "tipo": "levou-a",
+    "nota": "O bombardeio de 6 de abril abre a invasão e a partilha do país, e três semanas depois a Frente de Libertação se forma em Liubliana contra essa ocupação.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia",
+      "tim-judah-servios"
+    ]
+  },
+  {
+    "de": "svn-1941-frente-de-libertacao",
+    "para": "svn-1943-assembleia-de-kocevje",
+    "tipo": "levou-a",
+    "nota": "A Frente organiza os comitês e as unidades partisanas, e a assembleia de Kočevje reúne os delegados eleitos no território que essa resistência controla.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "svn-1943-assembleia-de-kocevje",
+    "para": "svn-1945-tomada-de-liubliana",
+    "tipo": "levou-a",
+    "nota": "A assembleia decide a união com os outros povos da Iugoslávia, e a entrada em Liubliana integra o país à federação que essa resolução tinha escolhido.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "svn-1941-frente-de-libertacao",
+    "para": "svn-1945-tomada-de-liubliana",
+    "tipo": "levou-a",
+    "nota": "A Frente fundada sob a ocupação é a força partisana que, com a rendição alemã, entra em Liubliana e reconstitui o poder.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "svn-1988-julgamento-de-jbtz",
+    "para": "svn-1990-plebiscito",
+    "tipo": "levou-a",
+    "nota": "O julgamento militar a portas fechadas, em sérvio-croata, torna a soberania uma causa de rua, e o plebiscito converte essa mobilização em mandato.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "svn-1990-plebiscito",
+    "para": "svn-1991-declaracao-de-independencia",
+    "tipo": "levou-a",
+    "nota": "O plebiscito manda declarar a independência em seis meses se não houver acordo com Belgrado, e em junho a assembleia declara e assume as fronteiras.",
+    "fontes": [
+      "leopoldina-plut-pregelj-eslovenia"
+    ]
+  },
+  {
+    "de": "swz-1889-morte-de-mbandzeni",
+    "para": "swz-1894-convencao-com-o-transvaal",
+    "tipo": "levou-a",
+    "nota": "A morte de Mbandzeni deixa o reino preso a concessões sobrepostas, e a convenção de 1894 entrega a Pretória a administração que esse litígio pusera nas mãos das potências.",
+    "fontes": [
+      "alan-booth-essuatini"
+    ]
+  },
+  {
+    "de": "swz-1894-convencao-com-o-transvaal",
+    "para": "swz-1903-protetorado-britanico",
+    "tipo": "levou-a",
+    "nota": "A convenção dá a Pretória a administração do reino, e a derrota bôer encerra o arranjo: em 1903 o território passa ao alto comissário britânico.",
+    "fontes": [
+      "alan-booth-essuatini"
+    ]
+  },
+  {
+    "de": "zaf-1902-paz-vereeniging",
+    "para": "swz-1903-protetorado-britanico",
+    "tipo": "levou-a",
+    "nota": "A paz de Vereeniging extingue a República Sul-Africana, que administrava o reino desde 1894, e no ano seguinte a administração suázi passa ao alto comissário britânico.",
+    "fontes": [
+      "alan-booth-essuatini",
+      "leonard-thompson-africa-do-sul"
+    ]
+  },
+  {
+    "de": "swz-1903-protetorado-britanico",
+    "para": "swz-1907-partilha-das-terras",
+    "tipo": "levou-a",
+    "nota": "Já sob o comissário residente britânico, a proclamação de 1907 reparte a terra e deixa à nação suázi cerca de um terço do território.",
+    "fontes": [
+      "alan-booth-essuatini"
+    ]
+  },
+  {
+    "de": "swz-1968-independencia",
+    "para": "swz-1973-abolicao-da-constituicao",
+    "tipo": "levou-a",
+    "nota": "A independência traz a constituição de tipo Westminster, e em 1973 Sobhuza a revoga, dissolve o parlamento e passa a governar por decreto.",
+    "fontes": [
+      "alan-booth-essuatini"
+    ]
+  },
+  {
+    "de": "swz-1982-morte-de-sobhuza-ii",
+    "para": "swz-1986-coracao-de-mswati-iii",
+    "tipo": "levou-a",
+    "nota": "A morte de Sobhuza abre a regência e a disputa na família real, e a coroação de Mswati III em 1986 encerra essa vacância.",
+    "fontes": [
+      "alan-booth-essuatini"
+    ]
+  },
+  {
+    "de": "syr-1920-maysalun",
+    "para": "lbn-1920-grande-libano",
+    "tipo": "levou-a",
+    "nota": "Derrotado o reino de Faisal em Maysalun, Gouraud proclama o Grande Líbano, recortado do território que esse reino incluía.",
+    "fontes": [
+      "john-mchugo-siria",
+      "fawwaz-traboulsi-libano"
+    ]
+  },
+  {
+    "de": "syr-1958-republica-arabe-unida",
+    "para": "syr-1961-ruptura-rau",
+    "tipo": "levou-a",
+    "nota": "A união concentra o poder no Cairo e as nacionalizações de julho de 1961 desagradam as elites sírias, e em setembro oficiais tiram a Síria da República Árabe Unida.",
+    "fontes": [
+      "john-mchugo-siria"
+    ]
+  },
+  {
+    "de": "jor-1970-setembro-negro",
+    "para": "syr-1970-movimento-corretivo",
+    "tipo": "levou-a",
+    "nota": "A intervenção síria fracassa no Setembro Negro, e Assad, ministro da defesa, usa a crise para prender Jadid e Atassi e tomar o Estado.",
+    "fontes": [
+      "john-mchugo-siria"
+    ]
+  },
+  {
+    "de": "syr-2024-queda-damasco",
+    "para": "syr-2025-acordo-sdf",
+    "tipo": "levou-a",
+    "nota": "A queda de Damasco põe al-Sharaa à frente da transição, e em março ele assina com as Forças Democráticas Sírias a integração do nordeste ao Estado.",
+    "fontes": [
+      "ap-queda-assad-2024",
+      "reuters-acordo-sdf-2025"
+    ]
+  },
+  {
+    "de": "syr-2011-daraa",
+    "para": "jor-2012-zaatari",
+    "tipo": "deslocou-para",
+    "nota": "A guerra aberta pela repressão em Daraa empurra famílias sírias através da fronteira, e o ACNUR abre Zaatari para receber quem já não cabia nos acampamentos de passagem.",
+    "fontes": [
+      "john-mchugo-siria",
+      "acnur-zaatari-2012"
+    ]
+  },
+  {
+    "de": "swe-1520-banho-sangue",
+    "para": "swe-1523-gustavo-vasa",
+    "tipo": "levou-a",
+    "nota": "O massacre de nobres e clérigos em Estocolmo transforma a resistência em revolta, e o Riksdag elege Gustavo Vasa, que a liderava, e encerra a união com a Dinamarca.",
+    "fontes": [
+      "scott-suecia-historia"
+    ]
+  },
+  {
+    "de": "swe-1523-gustavo-vasa",
+    "para": "swe-1527-riksdag-vasteras",
+    "tipo": "levou-a",
+    "nota": "Eleito rei ao fim da união, Gustavo Vasa obtém em Västerås o controle da Igreja e de parte dos bens dela, e a coroa passa a dispor dessa renda.",
+    "fontes": [
+      "scott-suecia-historia"
+    ]
+  },
+  {
+    "de": "swe-1809-golpe-gustavo-iv",
+    "para": "fin-1809-tratado-hamina",
+    "tipo": "levou-a",
+    "nota": "Deposto Gustavo IV, que conduzia a guerra já perdida, o governo que o substitui assina em Hamina a cessão da Finlândia à Rússia.",
+    "fontes": [
+      "scott-suecia-historia",
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "de": "tha-1767-queda-ayutthaya",
+    "para": "tha-1782-rattanakosin",
+    "tipo": "levou-a",
+    "nota": "O saque birmanês destrói Ayutthaya e dispersa a corte, e a dinastia Chakri, depois de derrubar Taksin, funda em Bangcoc a capital que substitui a cidade arrasada.",
+    "fontes": [
+      "david-wyatt-tailandia"
+    ]
+  },
+  {
+    "de": "tha-1932-revolucao-constitucional",
+    "para": "tha-1939-nome-tailandia",
+    "tipo": "levou-a",
+    "nota": "O Partido do Povo tira do rei o governo absoluto e entrega a política aos oficiais, e Phibun, saído desse grupo, troca o nome do país pelo nacionalismo de Estado.",
+    "fontes": [
+      "david-wyatt-tailandia"
+    ]
+  },
+  {
+    "de": "tha-1973-14-outubro",
+    "para": "tha-1976-massacre-thammasat",
+    "tipo": "levou-a",
+    "nota": "Os protestos de 14 de outubro abrem um período de governo civil, e o massacre na Thammasat, quando Thanom volta, o encerra no mesmo dia em que uma junta assume.",
+    "fontes": [
+      "david-wyatt-tailandia"
+    ]
+  },
+  {
+    "de": "uzb-1920-bukhara-sovietica",
+    "para": "tjk-1921-emir-deixa-dushanbe",
+    "tipo": "levou-a",
+    "nota": "O Exército Vermelho toma Bukhara e derruba o emir, que se refugia em Dushanbe e, em março de 1921, deixa a cidade rumo ao Afeganistão.",
+    "fontes": [
+      "adeeb-khalid-asia-central"
+    ]
+  },
+  {
+    "de": "tjk-1924-republica-autonoma",
+    "para": "tjk-1929-republica-sovietica",
+    "tipo": "levou-a",
+    "nota": "A república autônoma criada dentro do Uzbequistão em 1924 é separada cinco anos depois e elevada a república soviética plena, com capital em Stalinabad.",
+    "fontes": [
+      "adeeb-khalid-asia-central"
+    ]
+  },
+  {
+    "de": "tjk-1991-independencia",
+    "para": "tjk-1992-guerra-civil",
+    "tipo": "levou-a",
+    "nota": "A independência chega com a elite comunista ainda no poder e a economia presa à União, e em meses o protesto em Dushanbe vira guerra.",
+    "fontes": [
+      "nourzhanov-bleuer-tajiquistao"
+    ]
+  },
+  {
+    "de": "tjk-1992-guerra-civil",
+    "para": "tjk-1992-rahmon-presidente",
+    "tipo": "levou-a",
+    "nota": "A guerra desloca o poder para as facções do sul, e o Soviete Supremo reunido em Khujand elege Rakhmonov chefe de Estado.",
+    "fontes": [
+      "nourzhanov-bleuer-tajiquistao"
+    ]
+  },
+  {
+    "de": "prt-1974-revolucao-dos-cravos",
+    "para": "tls-1975-proclamacao-fretilin",
+    "tipo": "levou-a",
+    "nota": "A queda de Caetano abre a descolonização e a administração portuguesa abandona Timor; em novembro a Fretilin proclama a república no vazio dessa saída.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "de": "tls-1975-invasao-indonesia",
+    "para": "tls-1976-provincia-indonesia",
+    "tipo": "levou-a",
+    "nota": "O desembarque em Dili inicia a ocupação, e em julho de 1976 a Indonésia a formaliza ao declarar o território sua 27ª província.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "de": "tls-1999-referendo",
+    "para": "tls-1999-interfet",
+    "tipo": "levou-a",
+    "nota": "O referendo dá mais de 78% à independência, e a violência das milícias que se segue leva ao desembarque da força internacional em Dili.",
+    "fontes": [
+      "acordo-5-maio-1999-timor",
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "de": "tls-1999-interfet",
+    "para": "tls-2002-independencia",
+    "tipo": "levou-a",
+    "nota": "A força internacional passa o comando à administração da ONU, e a independência de 2002 encerra a tutela que esse desembarque tinha instalado.",
+    "fontes": [
+      "james-dunn-timor-leste"
+    ]
+  },
+  {
+    "de": "tls-1999-referendo",
+    "para": "tls-2002-independencia",
+    "tipo": "levou-a",
+    "nota": "O referendo de agosto escolhe a independência, e a proclamação de maio de 2002 fecha o processo que essa votação abriu.",
+    "fontes": [
+      "james-dunn-timor-leste",
+      "acordo-5-maio-1999-timor"
+    ]
+  },
+  {
+    "de": "tgo-1897-lome-capital",
+    "para": "tgo-1905-ferrovia-lome-aneho",
+    "tipo": "levou-a",
+    "nota": "Transferida a capital para Lomé, a linha até Aného escoa para o porto novo o coco e o óleo de palma do litoral.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tgo-1914-invasao-anglo-francesa",
+    "para": "tgo-1922-mandato-anglo-frances",
+    "tipo": "levou-a",
+    "nota": "A rendição de Kamina entrega a colônia aos aliados, e em 1922 a Liga confirma a partilha entre o mandato britânico, a oeste, e o francês, com capital em Lomé.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tgo-1956-republica-autonoma",
+    "para": "tgo-1958-eleicoes-cut",
+    "tipo": "levou-a",
+    "nota": "O estatuto de 1956 abre a disputa eleitoral, e em 1958 o Comitê de Unidade Togolesa derrota o partido da administração.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tgo-1958-eleicoes-cut",
+    "para": "tgo-1960-independencia",
+    "tipo": "levou-a",
+    "nota": "A vitória de 1958 põe Olympio no governo, e em 1960 ele conduz a saída da tutela francesa que essa eleição tinha posto em negociação.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tgo-1963-assassinato-olympio",
+    "para": "tgo-1967-golpe-eyadema",
+    "tipo": "levou-a",
+    "nota": "O golpe que mata Olympio instala Grunitzky, e Eyadéma, que participara do assassinato, depõe esse governo quatro anos depois.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tgo-1967-golpe-eyadema",
+    "para": "tgo-1969-rpt",
+    "tipo": "levou-a",
+    "nota": "Eyadéma dissolve os partidos ao tomar o poder e, em 1969, funda o Reagrupamento do Povo Togolês como partido único.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "de": "tkm-1881-geok-tepe",
+    "para": "tkm-1884-anexacao-merv",
+    "tipo": "levou-a",
+    "nota": "A tomada de Geok Tepe acaba com a resistência teke, e em 1884 os chefes de Merv aceitam a autoridade russa do Transcáspio sem novo combate.",
+    "fontes": [
+      "adeeb-khalid-asia-central"
+    ]
+  },
+  {
+    "de": "tkm-1884-anexacao-merv",
+    "para": "tkm-1885-penjdeh",
+    "tipo": "levou-a",
+    "nota": "A anexação de Merv leva a fronteira russa ao Murghab, diante do Afeganistão, e no ano seguinte o combate de Penjdeh expulsa os afegãos do oásis.",
+    "fontes": [
+      "adeeb-khalid-asia-central"
+    ]
+  }
+]

@@ -1,0 +1,241 @@
+[
+  {
+    "id": "lva-1621-riga-sueca",
+    "data": "1621-09-15",
+    "titulo": "Riga se rende a Gustavo Adolfo",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA",
+      "SWE",
+      "POL"
+    ],
+    "textoMdx": "Em 15 de setembro de 1621, depois de um cerco de um mês, Riga se rende ao exército sueco de Gustavo Adolfo, e a cidade passa a ser a principal praça da Suécia no Báltico. A corte sueca confirma os privilégios do comércio e da administração municipal e instala um governador. O ducado da Curlândia, ao sul, continua vassalo da Polônia-Lituânia, e a divisão entre o norte sueco e o sul polonês marca o território letão até 1710.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1710-capitulacao-riga",
+    "data": "1710-07",
+    "titulo": "Riga capitula diante da Rússia",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA",
+      "RUS",
+      "SWE"
+    ],
+    "textoMdx": "Em julho de 1710, durante a Grande Guerra do Norte, a nobreza da Livônia e a cidade de Riga assinam a capitulação diante das tropas de Pedro I, que cercavam a cidade havia meses, com peste e fome dentro das muralhas. A Rússia confirma os privilégios da nobreza báltico-alemã, que mantém o alemão como língua da administração e da justiça. O domínio sueco sobre o norte letão termina, e a incorporação é reconhecida em 1721.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1795-absorcao-russa",
+    "data": "1795",
+    "titulo": "O ducado da Curlândia é incorporado ao Império Russo",
+    "ponto": [
+      23.72,
+      56.65
+    ],
+    "paises": [
+      "LVA",
+      "RUS",
+      "POL"
+    ],
+    "textoMdx": "Na terceira partilha da Polônia, em 1795, o ducado da Curlândia e Semigália deixa de existir como Estado vassalo e o território é incorporado ao Império Russo como província, com a nobreza alemã mantendo terras e privilégios. O ducado havia sido governado pelos Kettler e depois pelos Biron, com uma frota mercante e colônias em Tobago e na foz do Gâmbia no século XVII. A partir daí, todo o território letão está sob o czar.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1817-fim-servidao",
+    "data": "1817",
+    "titulo": "Fim da servidão na Curlândia",
+    "ponto": [
+      23.72,
+      56.65
+    ],
+    "paises": [
+      "LVA",
+      "RUS"
+    ],
+    "textoMdx": "Em 1817, a dieta da nobreza da Curlândia aprova e o czar Alexandre I confirma a lei que liberta os camponeses da servidão, dois anos antes da Livônia e décadas antes do resto do império. A lei garante liberdade pessoal, mas não distribui terra: o camponês continua a arrendar do senhor e a cumprir obrigações em trabalho, e o acesso à propriedade só vem com as leis agrárias de meados do século. A mudança cria um campesinato livre e sem terra.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1873-festival-cancao",
+    "data": "1873",
+    "titulo": "Primeiro festival geral de canto em Riga",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA"
+    ],
+    "textoMdx": "Em 1873, sociedades de canto da Livônia e da Curlândia se reúnem em Riga no primeiro festival geral de canto letão, com coros de camponeses e artesãos e um repertório em letão. O evento nasce do movimento dos jovens letões, que publicam jornais, recolhem canções populares e fundam associações culturais. A língua e o canto passam a marcar a vida pública fora das igrejas, e os festivais seguintes, a cada cinco anos ou pouco mais, mantêm o movimento nacional.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1905-massacre-riga",
+    "data": "1905-01-13",
+    "titulo": "Tropas atiram em manifestantes às margens do Daugava",
+    "ponto": [
+      24.1,
+      56.94
+    ],
+    "paises": [
+      "LVA",
+      "RUS"
+    ],
+    "textoMdx": "Em 13 de janeiro de 1905, tropas russas atiram numa manifestação de trabalhadores às margens do Daugava, em Riga, e matam cerca de setenta pessoas. O episódio, no mesmo mês do Domingo Sangrento de São Petersburgo, abre um ano de greves, comícios e ataques a propriedades da nobreza báltico-alemã em todo o campo letão. A repressão de 1906 e 1907 deixa centenas de executados e milhares de presos e exilados.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1918-independencia",
+    "data": "1918-11-18",
+    "titulo": "Proclamação da República da Letônia",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA"
+    ],
+    "textoMdx": "Em 18 de novembro de 1918, o Conselho do Povo, reunido no Teatro Nacional de Riga, proclama a República da Letônia independente, com governo provisório de Kārlis Ulmanis. O país nasce no fim da Primeira Guerra Mundial, entre a retirada alemã e o avanço bolchevique, e passa os dois anos seguintes em guerra contra o Exército Vermelho e contra corpos francos alemães, que cercam Riga em 1919. A independência é reconhecida pela Rússia soviética em 1920.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1920-reforma-agraria",
+    "data": "1920-09-16",
+    "titulo": "A reforma agrária expropria as propriedades báltico-alemãs",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA"
+    ],
+    "textoMdx": "Em 16 de setembro de 1920, a Assembleia Constituinte aprova a lei agrária que expropria as propriedades da nobreza báltico-alemã, cerca de metade da terra do país, e as reparte em lotes para famílias camponesas e para cooperativas. As terras passam ao Estado, que as transfere aos novos proprietários com pagamento a prazo. A medida reduz o peso econômico da minoria alemã, amplia a base de apoio da república e transforma o país numa economia de pequenas fazendas.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1934-golpe-ulmanis",
+    "data": "1934-05-15",
+    "titulo": "Ulmanis dissolve o parlamento",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA"
+    ],
+    "textoMdx": "Na noite de 15 para 16 de maio de 1934, o primeiro-ministro Kārlis Ulmanis, com a polícia e unidades da guarda nacional, ocupa os prédios do governo e dos sindicatos, prende deputados e dirigentes de partidos e suspende o Saeima. O regime declara estado de emergência, proíbe partidos, controla a imprensa e passa a governar por decreto, com uma política de letificação da economia e da administração. O Saeima não volta a funcionar.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1941-rumbula",
+    "data": "1941-11-30",
+    "titulo": "Massacre de Rumbula",
+    "ponto": [
+      24.28,
+      56.88
+    ],
+    "paises": [
+      "LVA",
+      "DEU"
+    ],
+    "textoMdx": "Em 30 de novembro e 8 de dezembro de 1941, cerca de 25 mil judeus são levados do gueto de Riga para a floresta de Rumbula, a poucos quilômetros da cidade, e fuzilados em valas abertas, sob comando de unidades alemãs com a participação de auxiliares letões. Entre as vítimas estão judeus deportados do Reich naquele mês. O massacre é um dos maiores episódios de execução em massa do Holocausto, e a comunidade judaica da Letônia é quase toda destruída.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1949-priboi",
+    "data": "1949-03-25",
+    "titulo": "Operação Priboi deporta milhares para a Sibéria",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA",
+      "RUS"
+    ],
+    "textoMdx": "Entre 25 e 28 de março de 1949, tropas e agentes do Ministério da Segurança soviético retiram famílias inteiras de suas casas em toda a Letônia e as levam em trens de carga para a Sibéria, sob a acusação de apoiar a resistência armada. Cerca de 42 mil letões são deportados em quatro dias, a maioria mulheres e crianças, junto com dezenas de milhares de lituanos e estonianos. A operação acompanha a coletivização forçada das fazendas.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-1989-via-baltica",
+    "data": "1989-08-23",
+    "titulo": "Via Báltica une Tallinn, Riga e Vilnius",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA",
+      "EST",
+      "LTU",
+      "RUS"
+    ],
+    "textoMdx": "Em 23 de agosto de 1989, no cinquentenário do pacto Molotov-Ribbentrop, cerca de dois milhões de pessoas dão as mãos numa corrente de cerca de 675 quilômetros entre Tallinn, Riga e Vilnius, exigindo o reconhecimento dos pactos secretos de 1939 e a independência. A manifestação é organizada pelos movimentos de massa dos três países, entre eles a Frente Popular da Letônia. O governo soviético reconhece a existência dos protocolos secretos em dezembro.",
+    "fontes": [
+      "andres-kasekamp-baltico",
+      "protocolo-secreto-molotov-ribbentrop"
+    ]
+  },
+  {
+    "id": "lva-1991-barricadas",
+    "data": "1991-01-20",
+    "titulo": "Barricadas de Riga",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA",
+      "RUS"
+    ],
+    "textoMdx": "Em janeiro de 1991, depois que tropas soviéticas do OMON tomam o prédio da imprensa em Riga, milhares de pessoas constroem barricadas com caminhões, blocos de concreto e troncos para proteger o parlamento, o rádio e a televisão. Na noite de 20 de janeiro, o OMON ataca o Ministério do Interior e mata cinco pessoas, entre elas policiais e um cinegrafista. A resistência civil e a condenação internacional isolam a ação soviética, e a independência é restaurada em agosto.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "id": "lva-2004-ue-otan",
+    "data": "2004-05-01",
+    "titulo": "A Letônia entra na União Europeia",
+    "ponto": [
+      24.1,
+      56.95
+    ],
+    "paises": [
+      "LVA"
+    ],
+    "textoMdx": "Em 1º de maio de 2004, a Letônia entra na União Europeia, um mês depois de aderir à OTAN, em 29 de março, quando aviões de caça aliados passam a patrulhar o espaço aéreo do Báltico a partir de Siauliai. O país havia concluído as negociações de adesão em 2002 e aprovado a entrada em referendo. A adesão consolida o comércio com o ocidente, e o país adota o euro em 2014, depois da crise de 2008-2009.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  }
+]

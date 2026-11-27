@@ -1,0 +1,214 @@
+[
+  {
+    "id": "tgo-1884-protetorado",
+    "data": "1884-07-05",
+    "titulo": "Tratado de protetorado em Togoville",
+    "ponto": [
+      1.48,
+      6.23
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 5 de julho de 1884, o cônsul alemão Gustav Nachtigal e o chefe Mlapa III assinam, na costa perto de Togoville, um tratado que põe a faixa litorânea sob proteção do Império Alemão. A assinatura vem depois de comerciantes de Hamburgo pedirem amparo contra britânicos e franceses, e antes de qualquer ocupação militar do interior. As fronteiras com a Costa do Ouro e com o Daomé só são fixadas nos anos seguintes, por acordo entre as três potências.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1897-lome-capital",
+    "data": "1897",
+    "titulo": "Lomé passa a capital da colônia",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "O governo alemão transfere a capital da colônia de Aného, cidade antiga do litoral leste, para Lomé, no extremo oeste, junto à fronteira com a Costa do Ouro. Lomé cresce como porto de trânsito do comércio com a colônia britânica vizinha, e os alemães constroem ali o cais, a alfândega e a administração. A troca fixa o centro político no litoral ocidental e faz da cidade a capital que o país herda em 1960.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1905-ferrovia-lome-aneho",
+    "data": "1905-07-18",
+    "titulo": "Aberta a ferrovia Lomé–Aného",
+    "ponto": [
+      1.25,
+      6.15
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 18 de julho de 1905 é aberto o tráfego na linha de 44 quilômetros entre Lomé e Aného, a primeira ferrovia da Togolândia. A linha corre paralela à praia, entre a lagoa e o mar, e escoa para o porto de Lomé o coco e o óleo de palma colhidos na faixa litorânea. Seguem-se os ramais para Kpalimé e para Atakpamé, que levam o algodão e o cacau do interior até a costa.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1914-invasao-anglo-francesa",
+    "data": "1914-08-26",
+    "titulo": "Rendição alemã em Kamina",
+    "ponto": [
+      1.15,
+      7.53
+    ],
+    "paises": [
+      "TGO",
+      "GBR",
+      "FRA"
+    ],
+    "textoMdx": "Em 26 de agosto de 1914, três semanas e meia depois do início da guerra na Europa, a guarnição alemã entrega a colônia perto de Kamina, onde fica a estação radiotelegráfica que liga Berlim à África. Tropas britânicas vindas da Costa do Ouro e francesas do Daomé entram pelo litoral e pelo norte ao mesmo tempo. A Togolândia é o primeiro território alemão a cair na Primeira Guerra, e os próprios alemães destroem a estação de Kamina antes de se renderem.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1922-mandato-anglo-frances",
+    "data": "1922-07-20",
+    "titulo": "A Liga das Nações parte a Togolândia",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO",
+      "GBR",
+      "FRA"
+    ],
+    "textoMdx": "Em 20 de julho de 1922, a Liga das Nações confirma a divisão da ex-colônia alemã: a oeste, um mandato britânico administrado a partir da Costa do Ouro; a leste, um mandato francês com capital em Lomé. A linha de partilha corta territórios e povos, separando famílias ewe em duas administrações. A porção francesa é a que chega à independência em 1960; a britânica é incorporada a Gana em 1957.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1956-republica-autonoma",
+    "data": "1956-08-24",
+    "titulo": "Estatuto de república autônoma",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 24 de agosto de 1956, um decreto francês dá ao Togo o estatuto de república autônoma dentro da União Francesa, com assembleia territorial eleita e governo próprio. A tutela da ONU continua, agora com prazo curto, e a França mantém a defesa e a moeda. O estatuto abre a disputa eleitoral que opõe o Comitê de Unidade Togolesa, de Sylvanus Olympio, ao partido apoiado pela administração, e antecipa a independência de 1960.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1958-eleicoes-cut",
+    "data": "1958-04-27",
+    "titulo": "O Comitê de Unidade Togolesa vence as eleições",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 27 de abril de 1958, as eleições para a assembleia legislativa dão 29 das 46 cadeiras ao Comitê de Unidade Togolesa, de Sylvanus Olympio, e o partido que a administração francesa apoiava perde a maioria. Olympio forma governo e passa a negociar a independência direto com Paris, pedindo também o fim da tutela da ONU. A votação encerra o período em que o poder local dependia do governador francês e define quem conduz a independência.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1960-independencia",
+    "data": "1960-04-27",
+    "titulo": "Independência do Togo",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 27 de abril de 1960 o Togo deixa a tutela francesa e se torna Estado independente, e entra na ONU em setembro. Sylvanus Olympio, que dirigira a campanha pela autonomia desde os anos 1940, chefia o governo e é eleito presidente em 1961. A independência chega sem guerra e sem ruptura com a moeda francesa, mas com uma disputa aberta sobre a fronteira com Gana, cujo governo reivindica a unificação das duas porções da antiga Togolândia.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1963-assassinato-olympio",
+    "data": "1963-01-13",
+    "titulo": "Olympio é morto em golpe militar",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Na madrugada de 13 de janeiro de 1963, um grupo de militares, entre eles o sargento Étienne Eyadéma, cerca a residência do presidente e mata Sylvanus Olympio, perto da embaixada dos Estados Unidos, onde ele tentava se refugiar. Eyadéma reivindicou mais tarde o disparo, o que é contestado. É tido como o primeiro assassinato de um chefe de Estado em golpe na África subsaariana depois das independências. Nicolas Grunitzky, exilado no Daomé, assume a presidência.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1967-golpe-eyadema",
+    "data": "1967-01-13",
+    "titulo": "Eyadéma toma o poder",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 13 de janeiro de 1967, o tenente-coronel Étienne Eyadéma depõe Grunitzky num golpe sem mortes e assume o poder, quatro anos depois de participar do assassinato de Olympio. Dissolve os partidos, governa por decreto e cria, em 1969, o partido único. A troca fecha o período dos dois primeiros governos civis e abre o domínio militar que atravessa o resto do século, com Eyadéma no cargo até 2005.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-1969-rpt",
+    "data": "1969-11",
+    "titulo": "Fundação do partido único",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em novembro de 1969, Eyadéma funda o Reagrupamento do Povo Togolês e transforma o Togo num Estado de partido único. A constituição de 1979 e as eleições presidenciais seguintes passam pelo partido, e o opositor fica fora do boletim. O partido ocupa a administração, as cooperativas e as escolas. O regime de partido único dura até 1991, e a constituição de 1992 reabre o sistema ao multipartidarismo, com o RPT ainda no poder.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-2005-faure",
+    "data": "2005-02-05",
+    "titulo": "Morte de Eyadéma e sucessão do filho",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 5 de fevereiro de 2005 morre Eyadéma, no cargo havia 38 anos. Os militares suspendem a constituição, o parlamento emenda o texto para permitir a sucessão e empossam o filho, Faure Gnassingbé, que tinha 38 anos. A pressão da União Africana e da Cedeao obriga a convocar eleição em abril, vencida por Faure com denúncias de fraude e protestos que deixam centenas de mortos, segundo a ONU. A dinastia continua, agora sob um governo civil eleito.",
+    "fontes": [
+      "samuel-decalo-togo"
+    ]
+  },
+  {
+    "id": "tgo-2024-constituicao",
+    "data": "2024-05-06",
+    "titulo": "Nova constituição troca o regime presidencial",
+    "ponto": [
+      1.22,
+      6.13
+    ],
+    "paises": [
+      "TGO"
+    ],
+    "textoMdx": "Em 6 de maio de 2024, Faure Gnassingbé promulga uma constituição que troca o regime presidencial por um sistema parlamentar. O texto cria o cargo de presidente do Conselho de Ministros, que chefia o governo, e deixa a presidência como função de representação escolhida pelo parlamento, sem eleição direta. A oposição aponta que a mudança permite a Gnassingbé seguir no comando sem contar mandatos presidenciais. A constituição anterior era de 1992.",
+    "fontes": [
+      "loc-togo-constituicao-2024"
+    ]
+  }
+]

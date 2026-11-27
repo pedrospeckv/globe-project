@@ -1,0 +1,53 @@
+[
+  {
+    "id": "lka-0500-mahavamsa",
+    "titulo": "Mahavamsa, a Grande Crônica",
+    "tituloOriginal": "Mahāvaṃsa",
+    "autor": "Mahanama (atribuída)",
+    "data": "0500",
+    "paises": [
+      "LKA"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Crônica em páli escrita por um monge do Mahavihara de Anuradhapura por volta do século V ou VI. Narra os reis do Ceilão desde a chegada de Vijaya até Mahasena, no século IV, com o budismo no centro, e costuma ser lida como base da identidade cingalesa.",
+    "fontes": [
+      "km-de-silva-sri-lanka",
+      "britannica-literatura-cingalesa"
+    ],
+    "eventos": [
+      "lka-0477-sigiriya-kashyapa"
+    ]
+  },
+  {
+    "id": "lka-1944-gamperaliya",
+    "titulo": "A transformação de uma aldeia",
+    "tituloOriginal": "Gamperaliya",
+    "autor": "Martin Wickramasinghe",
+    "data": "1944",
+    "paises": [
+      "LKA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre a aldeia de Koggala, no sul do Ceilão, e a fortuna oscilante de uma família diante da economia de mercado que chega ao interior. Publicado em 1944, ainda sob domínio britânico, costuma ser lido como um dos primeiros romances realistas em sinhala.",
+    "fontes": [
+      "britannica-literatura-cingalesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lka-2022-seven-moons-maali-almeida",
+    "titulo": "As sete luas de Maali Almeida",
+    "tituloOriginal": "The Seven Moons of Maali Almeida",
+    "autor": "Shehan Karunatilaka",
+    "data": "2022",
+    "paises": [
+      "LKA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Sátira ambientada na guerra civil do Sri Lanka, em que um fotógrafo de guerra morto acorda numa repartição burocrática do pós-vida e tenta descobrir quem o matou. Vencedor do Booker de 2022, mostra o conflito com humor negro e sem heroísmo.",
+    "fontes": [
+      "booker-sete-luas-maali-almeida"
+    ],
+    "eventos": []
+  }
+]

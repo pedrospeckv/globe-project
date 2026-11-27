@@ -1,0 +1,203 @@
+[
+  {
+    "id": "cod-1485-cao-ielala",
+    "data": "1485",
+    "titulo": "Diogo Cão sobe o rio Congo até Ielala",
+    "ponto": [
+      13.6,
+      -5.75
+    ],
+    "paises": [
+      "COD",
+      "PRT"
+    ],
+    "textoMdx": "Na segunda viagem à foz do Congo, Diogo Cão sobe o rio com a tripulação até as cachoeiras de Ielala, cerca de 150 quilômetros a montante da foz, e manda gravar a chegada numa rocha da margem. As quedas marcam o ponto em que o rio deixa de ser navegável, e por isso a rota para o interior passa a ser feita por terra, com carregadores. O contato abre o canal diplomático entre Lisboa e o manicongo.",
+    "fontes": [
+      "john-thornton-reino-congo"
+    ]
+  },
+  {
+    "id": "cod-1893-tomada-nyangwe",
+    "data": "1893",
+    "titulo": "A Force Publique toma Nyangwe",
+    "ponto": [
+      26.18,
+      -4.28
+    ],
+    "paises": [
+      "COD"
+    ],
+    "textoMdx": "Em março de 1893, colunas da Force Publique comandadas por Francis Dhanis tomam Nyangwe, no rio Lualaba, depois de seis semanas de impasse, e desmontam os postos de marfim e escravos de comerciantes suaílis, que Tippu Tip deixara a cargo do filho Sefu ao voltar a Zanzibar em 1890. A campanha custou milhares de mortos entre soldados e portadores. Com as rotas do marfim sob controle do Estado, a borracha passa a ser explorada com quotas cobradas à força.",
+    "fontes": [
+      "hochschild-fantasma-rei-leopoldo"
+    ]
+  },
+  {
+    "id": "cod-1898-ferrovia-matadi",
+    "data": "1898",
+    "titulo": "A ferrovia Matadi–Léopoldville é inaugurada",
+    "ponto": [
+      13.45,
+      -5.82
+    ],
+    "paises": [
+      "COD"
+    ],
+    "textoMdx": "Em 1898 é concluída a linha de 366 quilômetros entre Matadi, no estuário, e Léopoldville, acima das cachoeiras. As obras, iniciadas em 1890, mobilizaram milhares de trabalhadores recrutados à força, muitos vindos da África Ocidental, com mortos por acidentes, doenças e desnutrição. A ferrovia leva a borracha do interior ao porto, e a produção despachada pelo Congo cresce muito nas duas décadas seguintes.",
+    "fontes": [
+      "hochschild-fantasma-rei-leopoldo"
+    ]
+  },
+  {
+    "id": "cod-1908-anexacao-belgica",
+    "data": "1908-11-15",
+    "titulo": "A Bélgica assume o Congo",
+    "ponto": [
+      13.05,
+      -5.85
+    ],
+    "paises": [
+      "COD",
+      "BEL"
+    ],
+    "textoMdx": "Em 15 de novembro de 1908, depois de um ano de debate no parlamento, a Bélgica assume a soberania sobre o Estado Livre do Congo, que era propriedade pessoal de Leopoldo II. A carta colonial de 1908 cria um governador-geral em Boma, e o trabalho obrigatório continua sob outras formas, como o imposto em trabalho e o recrutamento. A mudança troca o dono do território; o Reino Unido só reconhece a anexação em 1913.",
+    "fontes": [
+      "hochschild-fantasma-rei-leopoldo",
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1921-kimbangu",
+    "data": "1921-09-12",
+    "titulo": "Prisão de Simon Kimbangu em Nkamba",
+    "ponto": [
+      14.59,
+      -5.03
+    ],
+    "paises": [
+      "COD"
+    ],
+    "textoMdx": "Em 12 de setembro de 1921, cinco meses depois de começar a pregar e a curar em Nkamba, Simon Kimbangu é preso. Um tribunal militar o condena à morte em outubro, pena comutada em prisão perpétua, e ele morre em Élisabethville em 1951. O movimento que leva seu nome se espalha pelas missões protestantes e se torna, décadas depois, uma das maiores igrejas do país.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1959-levante-leopoldville",
+    "data": "1959-01-04",
+    "titulo": "A polícia dispersa comício da Abako em Léopoldville",
+    "ponto": [
+      15.31,
+      -4.32
+    ],
+    "paises": [
+      "COD",
+      "BEL"
+    ],
+    "textoMdx": "Em 4 de janeiro de 1959, a administração colonial proíbe um comício da Aliança dos Bakongo e a polícia dispersa a multidão a tiros no bairro de Kalamu. A contagem oficial aponta 49 mortos congoleses. Nos dias seguintes, lojas e escolas são atacadas, e Bruxelas, que falava em independência em trinta anos, anuncia em 13 de janeiro a intenção de conceder autonomia e eleições.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1960-independencia",
+    "data": "1960-06-30",
+    "titulo": "Independência do Congo em Léopoldville",
+    "ponto": [
+      15.31,
+      -4.32
+    ],
+    "paises": [
+      "COD",
+      "BEL"
+    ],
+    "textoMdx": "Em 30 de junho de 1960 o Congo se torna independente, com Joseph Kasavubu na presidência e Patrice Lumumba como primeiro-ministro, depois de eleições em que nenhum partido obtém maioria. O rei Balduíno assiste à cerimônia, e Lumumba responde ao discurso dele com uma fala sobre o domínio colonial. Cinco dias depois, a tropa se amotina contra os oficiais belgas que continuam nos postos de comando.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1961-morte-lumumba",
+    "data": "1961-01-17",
+    "titulo": "Lumumba é morto perto de Élisabethville",
+    "ponto": [
+      27.48,
+      -11.66
+    ],
+    "paises": [
+      "COD",
+      "BEL"
+    ],
+    "textoMdx": "Preso em dezembro de 1960 depois de tentar alcançar Stanleyville, Patrice Lumumba é entregue em janeiro às autoridades de Catanga, que se declarara independente sob Moise Tshombe. Ele é fuzilado em 17 de janeiro de 1961 perto de Élisabethville, com a presença de oficiais belgas. Em 2001 uma comissão do parlamento belga conclui pela responsabilidade moral do governo da Bélgica, e em 2002 o governo pede desculpas à família.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1965-golpe-mobutu",
+    "data": "1965-11-24",
+    "titulo": "Mobutu toma o poder pelo segundo golpe",
+    "ponto": [
+      15.31,
+      -4.32
+    ],
+    "paises": [
+      "COD"
+    ],
+    "textoMdx": "Em 24 de novembro de 1965, o tenente-general Joseph-Désiré Mobutu depõe o presidente Kasavubu e assume a chefatura do Estado, encerrando cinco anos de disputa entre presidente e primeiro-ministro. Ele suspende a constituição, dissolve o parlamento e governa por decreto. Em 1967 cria o Movimento Popular da Revolução, que se torna o partido único e controla a administração.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1971-zaire",
+    "data": "1971-10-27",
+    "titulo": "O Congo passa a se chamar Zaire",
+    "ponto": [
+      15.31,
+      -4.32
+    ],
+    "paises": [
+      "COD"
+    ],
+    "textoMdx": "Em 27 de outubro de 1971, Mobutu muda o nome do país para Zaire e o do rio também, dentro da campanha que chama de autenticidade. Em 1972 ele próprio passa a se chamar Mobutu Sese Seko. Nomes cristãos são substituídos por nomes africanos, e o traje ocidental é proibido no serviço público. A nacionalização de empresas, de 1973, atinge pequenos comerciantes, cujas lojas passam a mãos de dirigentes do partido.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-1997-queda-mobutu",
+    "data": "1997-05-17",
+    "titulo": "A Aliança de Kabila entra em Kinshasa",
+    "ponto": [
+      15.31,
+      -4.32
+    ],
+    "paises": [
+      "COD",
+      "RWA",
+      "UGA"
+    ],
+    "textoMdx": "Em 17 de maio de 1997, depois de sete meses de avanço pelo leste, as forças de Laurent-Désiré Kabila entram em Kinshasa e Mobutu deixa o país. A Aliança Democrática para a Libertação do Congo, formada em Kivu com apoio de Ruanda e Uganda, toma o Estado com estrutura montada fora do país. Kabila rebatiza o território de República Democrática do Congo e rompe com os aliados em 1998.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "id": "cod-2025-goma-m23",
+    "data": "2025-01-26",
+    "titulo": "M23 e tropas ruandesas entram em Goma",
+    "ponto": [
+      29.22,
+      -1.68
+    ],
+    "paises": [
+      "COD",
+      "RWA"
+    ],
+    "textoMdx": "Em 26 de janeiro de 2025, o Movimento 23 de Março entra em Goma, capital do Kivu do Norte, e a cidade cai em poucos dias, com a fuga de parte do exército e de funcionários. Segundo a ONU, o grupo contava com apoio de tropas ruandesas, o que Kigali nega. O Conselho de Segurança pede a retirada das forças ruandesas e a volta ao processo de Luanda. Centenas de milhares de deslocados já viviam em campos ao redor da cidade.",
+    "fontes": [
+      "aljazeera-unsc-ruanda-2025"
+    ]
+  }
+]

@@ -1,0 +1,188 @@
+[
+  {
+    "id": "gtm-1554-popol-vuh",
+    "titulo": "Popol Vuh",
+    "tituloOriginal": "Popol Vuh",
+    "autor": "Anônimo",
+    "data": "1554",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Livro quiché escrito no alfabeto latino entre 1554 e 1558, na Guatemala já sob domínio espanhol. Conta a criação, os deuses, a origem do povo quiché e os reis até 1550. O padre Francisco Ximénez, em Chichicastenango, copiou o manuscrito no século XVIII.",
+    "fontes": [
+      "britannica-popol-vuh"
+    ],
+    "eventos": [
+      "gtm-1524-santiago-em-iximche"
+    ]
+  },
+  {
+    "id": "gtm-1781-rusticatio-mexicana",
+    "titulo": "Rusticação mexicana",
+    "tituloOriginal": "Rusticatio Mexicana",
+    "autor": "Rafael Landívar",
+    "data": "1781",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema em latim de Rafael Landívar, nascido em Santiago de Guatemala, impresso em Módena em 1781. Descreve o campo da Nova Espanha e, em segundo plano, o da Guatemala, escrito na Itália por um jesuíta que já não vivia na Audiência.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-1915-homem-que-parecia-um-cavalo",
+    "titulo": "O homem que parecia um cavalo",
+    "tituloOriginal": "El hombre que parecía un caballo",
+    "autor": "Rafael Arévalo Martínez",
+    "data": "1915",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto de Rafael Arévalo Martínez publicado em 1915, em Quetzaltenango. O narrador descreve um poeta com gestos de cavalo, retrato que os leitores ligaram ao colombiano Porfirio Barba Jacob. Sai na ditadura de Manuel Estrada Cabrera, no poder desde 1898.",
+    "fontes": [
+      "cambridge-literatura-latino-americana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-1930-lendas-da-guatemala",
+    "titulo": "Lendas da Guatemala",
+    "tituloOriginal": "Leyendas de Guatemala",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1930",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "conto",
+    "textoMdx": "Narrativas de Miguel Ángel Asturias publicadas em 1930, escritas em Paris, onde ele vivia desde 1923. Reúnem a vida e a cultura maias de antes da chegada espanhola, no momento em que a Guatemala seguia sob as ditaduras do café.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-1946-senhor-presidente",
+    "titulo": "O senhor presidente",
+    "tituloOriginal": "El señor presidente",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1946",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1946 em que Miguel Ángel Asturias trata do ditador Manuel Estrada Cabrera. Saiu dois anos depois da revolução de outubro de 1944, na década em que a Guatemala abria o que as ditaduras anteriores tinham fechado.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": [
+      "gtm-1944-revolucao-de-outubro"
+    ]
+  },
+  {
+    "id": "gtm-1949-homens-de-milho",
+    "titulo": "Homens de milho",
+    "tituloOriginal": "Hombres de maíz",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1949",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1949 sobre o camponês indígena e o milho. Asturias acompanha comunidades maias diante da perda da terra, ainda na década aberta em 1944, quando a questão da terra estava no centro da política guatemalteca.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-1950-vento-forte",
+    "titulo": "Vento forte",
+    "tituloOriginal": "Viento fuerte",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1950",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1950, primeiro da trilogia de Asturias sobre a companhia bananeira. Mostra o plantio e o poder da empresa sobre os trabalhadores indígenas, na Guatemala da década revolucionária, antes da queda de Árbenz.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-1954-papa-verde",
+    "titulo": "O papa verde",
+    "tituloOriginal": "El papa verde",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1954",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1954, volume da trilogia de Asturias sobre a banana. Saiu no ano da queda de Jacobo Árbenz e trata do poder da companhia fruteira sobre a terra e o trabalho dos indígenas na Guatemala.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": [
+      "gtm-1954-queda-de-arbenz"
+    ]
+  },
+  {
+    "id": "gtm-1960-olhos-dos-enterrados",
+    "titulo": "Os olhos dos enterrados",
+    "tituloOriginal": "Los ojos de los enterrados",
+    "autor": "Miguel Ángel Asturias",
+    "data": "1960",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1960, terceiro da trilogia de Asturias sobre a exploração dos indígenas nos bananais. Seis anos depois da queda de Árbenz, o livro sai com a Guatemala já no conflito armado que se seguiu ao golpe.",
+    "fontes": [
+      "britannica-asturias"
+    ],
+    "eventos": [
+      "gtm-1954-queda-de-arbenz"
+    ]
+  },
+  {
+    "id": "gtm-1983-rigoberta-menchu",
+    "titulo": "Meu nome é Rigoberta Menchú",
+    "tituloOriginal": "Me llamo Rigoberta Menchú y así me nació la conciencia",
+    "autor": "Rigoberta Menchú",
+    "data": "1983",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Depoimento publicado em espanhol em 1983, a partir de entrevistas de Rigoberta Menchú com Elisabeth Burgos-Debray em Paris, em 1982. Uma mulher quiché conta a comunidade e a violência da guerra no altiplano. Ela o defendeu como testemunho da família quando detalhes autobiográficos foram contestados.",
+    "fontes": [
+      "britannica-menchu"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "gtm-2009-material-humano",
+    "titulo": "O material humano",
+    "tituloOriginal": "El material humano",
+    "autor": "Rodrigo Rey Rosa",
+    "data": "2009",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Rodrigo Rey Rosa publicado em Barcelona em 2009, pela Anagrama. O narrador lê fichas do arquivo da Polícia Nacional, e a Guatemala do pós-guerra aparece pelo que a polícia registrou durante o conflito encerrado em 1996.",
+    "fontes": [
+      "cortez-estetica-cinismo"
+    ],
+    "eventos": [
+      "gtm-1996-acordo-de-paz"
+    ]
+  }
+]

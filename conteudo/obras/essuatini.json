@@ -1,0 +1,37 @@
+[
+  {
+    "id": "swz-1989-dores-de-uma-empregada",
+    "titulo": "Dores de uma empregada",
+    "tituloOriginal": "Pains of a Maid",
+    "autor": "Sarah Mkhonza",
+    "data": "1989-04-12",
+    "paises": [
+      "SWZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Sarah Mkhonza publicado pela Macmillan Education em 1989, na coleção Pacesetters. Thembani ama Jan na África do Sul antiga, e a lei e o costume interditam o par. No mesmo ano, em outubro, a autora lança outro romance, sobre uma moça suázi e as minas de Joanesburgo.",
+    "fontes": [
+      "macmillan-dores-mkhonza",
+      "macmillan-futuro-mkhonza",
+      "loc-mkhonza-manzini"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "swz-1989-o-que-o-futuro-reserva",
+    "titulo": "O que o futuro reserva",
+    "tituloOriginal": "What the Future Holds",
+    "autor": "Sarah Mkhonza",
+    "data": "1989-10-10",
+    "paises": [
+      "SWZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Sarah Mkhonza publicado pela Macmillan Education em 1989, na coleção Pacesetters. Kiki Mkhatshwa, moça suázi, cobra o sustento da criança. A narrativa volta a 1961: o pai, Gezani, deixa o vale de Maphakane e regressa às minas de Joanesburgo para pagar os estudos da filha, confiada à irmã dele, professora numa missão.",
+    "fontes": [
+      "macmillan-futuro-mkhonza",
+      "loc-mkhonza-manzini"
+    ],
+    "eventos": []
+  }
+]

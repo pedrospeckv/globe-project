@@ -1,0 +1,116 @@
+[
+  {
+    "id": "syr-1961-aghani-mihyar-al-dimashqi",
+    "titulo": "Cantos de Mihyar, o damasceno",
+    "tituloOriginal": "Aghānī Mihyār al-Dimashqī",
+    "autor": "Adonis",
+    "data": "1961",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas escritos em Paris, entre 1960 e 1961, por um poeta sírio-libanês que coeditava a revista Shiʿr. Com verso livre, métrica variável e poema em prosa, costuma ser lido como marco da poesia árabe moderna, publicado quando a Síria já passara pela República Árabe Unida.",
+    "fontes": [
+      "britannica-adonis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "syr-2006-madih-al-karahiya",
+    "titulo": "Em louvor do ódio",
+    "tituloOriginal": "Madih al-karahiya",
+    "autor": "Khaled Khalifa",
+    "data": "2006",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família de Alepo durante o confronto entre o governo de Hafez al-Assad e a Irmandade Muçulmana, no fim dos anos 1970 e nos 1980. Publicado em 2006, foi proibido na Síria e reeditado em Beirute, e mostra a violência do regime e do sectarismo dentro das casas.",
+    "fontes": [
+      "john-mchugo-siria"
+    ],
+    "eventos": [
+      "syr-1982-hama"
+    ]
+  },
+  {
+    "id": "syr-1956-qasaid-min-nizar-qabbani",
+    "titulo": "Poemas de Nizar Qabbani",
+    "tituloOriginal": "Qaṣāʾid min Nizār Qabbānī",
+    "autor": "Nizar Qabbani",
+    "data": "1956",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Nizar Qabbani, Qasāʾid min Nizār Qabbānī, publicada em 1956. O verbete da Britannica aponta o volume como virada depois de quatro livros de verso amoroso: nele há o ataque ao machismo e o poema Pão, haxixe e lua, sobre sociedades árabes empobrecidas. A Síria já era independente.",
+    "fontes": [
+      "britannica-nizar-qabbani"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "syr-1961-habibati",
+    "titulo": "Minha amada",
+    "tituloOriginal": "Ḥabībatī",
+    "autor": "Nizar Qabbani",
+    "data": "1961",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas de Nizar Qabbani, Ḥabībatī (Minha amada), publicado em 1961. O verbete da Britannica lista o volume entre os mais notados do poeta de Damasco. Sai no ano em que a Síria rompeu a República Árabe Unida com o Egito.",
+    "fontes": [
+      "britannica-nizar-qabbani"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "syr-1966-al-rasm-bi-al-kalimat",
+    "titulo": "O desenho com palavras",
+    "tituloOriginal": "Al-rasm bi-al-kalimāt",
+    "autor": "Nizar Qabbani",
+    "data": "1966",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Al-rasm bi-al-kalimāt (O desenho com palavras), de Nizar Qabbani, publicado em 1966, ano em que ele deixou a diplomacia e fundou em Beirute a editora Manshurāt Nizār Qabbānī. O Baath governava a Síria desde o golpe de 1963.",
+    "fontes": [
+      "britannica-nizar-qabbani"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "syr-1967-ala-hamish-daftar-al-naksa",
+    "titulo": "À margem do caderno da derrota",
+    "tituloOriginal": "ʿAlā hāmish daftar al-naksa",
+    "autor": "Nizar Qabbani",
+    "data": "1967",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Nizar Qabbani publicados em 1967 com o título ʿAlā hāmish daftar al-naksa, À margem do caderno da derrota. O verbete da Britannica descreve o livro como crítica à liderança árabe na Guerra dos Seis Dias.",
+    "fontes": [
+      "britannica-nizar-qabbani"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "syr-1969-haflat-samar-khamsa-huzayran",
+    "titulo": "Sarau para o 5 de junho",
+    "tituloOriginal": "Ḥaflat samar min ajl 5 Ḥuzayrān",
+    "autor": "Sa'dallah Wannous",
+    "data": "1969",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Sa'dallah Wannous, Ḥaflat samar min ajl 5 Ḥuzayrān (Sarau para o 5 de junho). A Yale University Press, na coletânea de 2019, data a peça de 1969 e a descreve como acusação à duplicidade dos líderes árabes na guerra de 1967.",
+    "fontes": [
+      "yale-wannous-sentence-to-hope"
+    ],
+    "eventos": []
+  }
+]

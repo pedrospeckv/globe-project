@@ -1,0 +1,86 @@
+[
+  {
+    "id": "sle-1868-west-african-countries-and-peoples",
+    "titulo": "Países e povos da África Ocidental",
+    "tituloOriginal": "West African Countries and Peoples, British and Native",
+    "autor": "James Africanus Beale Horton",
+    "data": "1868",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Médico militar nascido na Serra Leoa, Horton publicou em Londres este livro contra as teorias raciais que apresentavam os africanos como inferiores. Discute o autogoverno possível nas colônias britânicas da costa oeste, numa época em que a Serra Leoa era colônia da Coroa desde 1808.",
+    "fontes": [
+      "cambridge-horton-1868"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sle-1965-mulher-verdadeiramente-casada",
+    "titulo": "A mulher verdadeiramente casada e outros contos",
+    "tituloOriginal": "The Truly Married Woman and Other Stories",
+    "autor": "Abioseh Nicol",
+    "data": "1965",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos ambientados na Serra Leoa antes da independência, sobre a vida no serviço público e o contato de africanos com administradores coloniais. Publicado em 1965, quatro anos depois da independência, mostra a burocracia que o novo Estado herdou do protetorado.",
+    "fontes": [
+      "currey-literatura-serra-leoa-2025"
+    ],
+    "eventos": [
+      "sle-1961-independencia"
+    ]
+  },
+  {
+    "id": "sle-1990-ultimo-harmattan-alusine-dunbar",
+    "titulo": "O último harmattan de Alusine Dunbar",
+    "tituloOriginal": "The Last Harmattan of Alusine Dunbar",
+    "autor": "Syl Cheney-Coker",
+    "data": "1990",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de realismo mágico que percorre a história da Serra Leoa desde os libertos de 1787, narrado por um profeta de além-túmulo. Publicado em 1990, mostra o país como uma sequência de promessas traídas, pouco antes da invasão da RUF em 1991.",
+    "fontes": [
+      "currey-literatura-serra-leoa-2025"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sle-2002-devil-that-danced-on-the-water",
+    "titulo": "O diabo que dançava sobre a água",
+    "tituloOriginal": "The Devil That Danced on the Water",
+    "autor": "Aminatta Forna",
+    "data": "2002",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memória de Aminatta Forna sobre o pai, ex-ministro das Finanças executado em 1975 sob acusação de traição. Publicada em 2002, quando a guerra civil terminava, mostra a Serra Leoa de Stevens antes do conflito e a violência política que o antecedeu.",
+    "fontes": [
+      "currey-literatura-serra-leoa-2025"
+    ],
+    "eventos": [
+      "sle-2002-fim-da-guerra"
+    ]
+  },
+  {
+    "id": "sle-2007-long-way-gone",
+    "titulo": "Uma longa caminhada: memórias de um menino-soldado",
+    "tituloOriginal": "A Long Way Gone",
+    "autor": "Ishmael Beah",
+    "data": "2007",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Ishmael Beah conta como perdeu a família aos doze anos, quando a RUF atacou sua aldeia, e depois foi levado a lutar como menino-soldado na guerra civil dos anos 1990. Publicado em 2007, já na reconstrução, é o relato de quem sobreviveu ao conflito por dentro.",
+    "fontes": [
+      "currey-literatura-serra-leoa-2025"
+    ],
+    "eventos": []
+  }
+]

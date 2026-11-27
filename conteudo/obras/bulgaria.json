@@ -1,0 +1,68 @@
+[
+  {
+    "id": "bgr-863-sobre-as-letras",
+    "titulo": "Sobre as letras",
+    "tituloOriginal": "O pismeneh",
+    "autor": "Chernorizets Hrabar",
+    "data": "863",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Tratado curto de um monge conhecido como Hrabar, que defende a escrita eslava, segundo a leitura dominante, contra críticas gregas. O texto traz a data 6363 do calendário bizantino, lida como 855 ou 863. O manuscrito mais antigo é de 1348, copiado para o czar Ivan Alexandre.",
+    "fontes": [
+      "marti-hrabar-hrcak-2023"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bgr-1889-sob-o-jugo",
+    "titulo": "Sob o jugo",
+    "tituloOriginal": "Pod igoto",
+    "autor": "Ivan Vazov",
+    "data": "1889",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ivan Vazov, publicado em partes em 1889 e 1890 numa coletânea de folclore, ciência e literatura, e em livro em 1894. Passa-se nos meses anteriores ao Levante de Abril de 1876, contra o domínio otomano, e costuma ser apontado como o romance nacional búlgaro.",
+    "fontes": [
+      "britannica-vazov"
+    ],
+    "eventos": [
+      "bgr-1876-levante-de-abril"
+    ]
+  },
+  {
+    "id": "bgr-1951-tabaco",
+    "titulo": "Tabaco",
+    "tituloOriginal": "Тютюн",
+    "autor": "Dimitar Dimov",
+    "data": "1951",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Dimitar Dimov sobre a indústria do tabaco na Bulgária antes do comunismo, com o jovem Boris, de origem pobre, como figura central. A crítica oficial o acusou de desvio ideológico, e Dimov reescreveu a segunda edição, de 1954, em tom mais marxista. Virou filme em 1962.",
+    "fontes": [
+      "suvilehto-dimov-tabaco"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bgr-1999-romance-natural",
+    "titulo": "Romance natural",
+    "tituloOriginal": "Естествен роман",
+    "autor": "Georgi Gospodinov",
+    "data": "1999",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance metaficcional de Georgi Gospodinov, publicado em búlgaro em 1999. Um escritor divorciado e um manuscrito de um sem-teto com o mesmo nome do autor se misturam num livro sem enredo convencional, escrito na Bulgária da transição pós-comunista.",
+    "fontes": [
+      "pw-natural-novel"
+    ],
+    "eventos": []
+  }
+]

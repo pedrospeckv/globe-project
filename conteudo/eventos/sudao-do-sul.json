@@ -1,0 +1,130 @@
+[
+  {
+    "id": "ssd-1955-motim-torit",
+    "data": "1955-08",
+    "titulo": "Motim de Torit inicia a primeira guerra sulista",
+    "ponto": [
+      32.57,
+      4.41
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em agosto de 1955, soldados sulistas do batalhão de Torit se amotinam, pouco antes da independência sudanesa. O motim reúne a revolta contra a administração de Cartum e o temor de que o Sul fique à margem do novo Estado. Dali sai o primeiro núcleo da guerra que, com uma pausa entre 1972 e 1983, acompanha o Sudão até 2005.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "id": "ssd-1972-regiao-autonoma-juba",
+    "data": "1972-02-27",
+    "titulo": "Região autônoma do Sul tem Juba como capital",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 27 de fevereiro de 1972, é assinado o Acordo de Adis Abeba, que cria uma região autônoma no sul do Sudão, com parlamento, presidente do conselho executivo e governo próprios. Juba, às margens do Nilo Branco, é escolhida como capital. A autonomia dura até 1983, e é a primeira vez que o Sul tem um governo com sede na própria região.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "id": "ssd-1983-motim-bor",
+    "data": "1983-05-16",
+    "titulo": "Batalhão 105 se rebela perto de Bor",
+    "ponto": [
+      31.56,
+      6.21
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 16 de maio de 1983, o 105º batalhão do exército sudanês se revolta em Malualchat, perto de Bor, depois de receber ordem de transferência para o norte. A revolta é liderada pelo major Kerubino Kuanyin Bol, e a unidade reage a um ataque de tropas de Cartum. O episódio é lembrado como ponto de partida da segunda guerra civil e do SPLA, liderado por John Garang.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "id": "ssd-2011-referendo",
+    "data": "2011-01-09",
+    "titulo": "Referendo sobre a independência do Sul",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 9 de janeiro de 2011, os eleitores do Sul do Sudão votam em referendo, previsto no Acordo de Paz Abrangente, sobre a separação. O resultado, com mais de 98% a favor da independência, é anunciado em fevereiro. A consulta cumpre a cláusula central do acordo de 2005, que encerrou a segunda guerra civil.",
+    "fontes": [
+      "acordo-paz-abrangente-2005-sudao"
+    ]
+  },
+  {
+    "id": "ssd-2011-independencia",
+    "data": "2011-07-09",
+    "titulo": "Sudão do Sul torna-se independente em Juba",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 9 de julho de 2011, o Sudão do Sul torna-se independente em cerimônia em Juba, com a bandeira nova hasteada diante de chefes de Estado estrangeiros. O país nasce com um Estado ainda sem instituições consolidadas e com a maior parte do petróleo do antigo Sudão unificado em seu território. A independência fecha o processo iniciado pelo referendo.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "id": "ssd-2013-combates-juba",
+    "data": "2013-12-15",
+    "titulo": "Combates em Juba abrem a guerra de 2013",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 15 de dezembro de 2013, combates entre guardas presidenciais leais ao presidente Salva Kiir e tropas ligadas a Riek Machar estouram em Juba. O governo fala em tentativa de golpe, e Machar nega. Os confrontos se espalham por parte dos estados do país, e milhares de pessoas buscam abrigo em bases da ONU. A guerra que começa aí dura, com acordos frustrados, até 2018.",
+    "fontes": [
+      "rolandsen-daly-sul-sudao"
+    ]
+  },
+  {
+    "id": "ssd-2016-combates-juba",
+    "data": "2016-07-08",
+    "titulo": "Combates em Juba derrubam o acordo de 2015",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 8 de julho de 2016, combates entre forças leais a Kiir e a Machar estouram em Juba, quando os dois se reúnem no palácio presidencial; tiroteios já tinham começado na véspera. Os confrontos duram cerca de quatro dias, deixam centenas de mortos e forçam Machar a deixar a cidade. No fim de julho, Kiir substitui Machar como vice-presidente por Taban Deng Gai, e o acordo de paz de 2015 colapsa.",
+    "fontes": [
+      "dailysabah-juba-2016"
+    ]
+  },
+  {
+    "id": "ssd-2020-governo-unidade",
+    "data": "2020-02-22",
+    "titulo": "Governo de unidade nacional toma posse em Juba",
+    "ponto": [
+      31.58,
+      4.85
+    ],
+    "paises": [
+      "SSD"
+    ],
+    "textoMdx": "Em 22 de fevereiro de 2020, Kiir continua presidente e Machar toma posse como primeiro vice-presidente de um governo de unidade em Juba, depois de dois adiamentos do prazo. O acordo, assinado em 2018, divide os cargos entre os dois lados. A formação do governo ocorre sem que as forças de segurança dos dois lados tenham sido unificadas em um só exército.",
+    "fontes": [
+      "aljazeera-sudao-do-sul-2020"
+    ]
+  }
+]

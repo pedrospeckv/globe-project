@@ -1,0 +1,66 @@
+[
+  {
+    "id": "can-1836-o-relojoeiro",
+    "titulo": "O relojoeiro",
+    "tituloOriginal": "The Clockmaker",
+    "autor": "Thomas Chandler Haliburton",
+    "data": "1836",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Esquetes de humor de um vendedor de relógios americano que percorre a Nova Escócia, então colônia britânica. Publicado em Halifax em 1836, nasceu de crônicas de jornal e deu a Haliburton fama internacional, no tempo da América Britânica anterior à Confederação.",
+    "fontes": [
+      "klinck-literary-history-canada"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "can-1908-anne-de-green-gables",
+    "titulo": "Anne de Green Gables",
+    "tituloOriginal": "Anne of Green Gables",
+    "autor": "L. M. Montgomery",
+    "data": "1908",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma órfã adotada por irmãos idosos na Ilha do Príncipe Eduardo, uma das províncias que entraram na confederação canadense depois de 1867. Publicado em Boston em 1908 por uma autora canadense, foi traduzido para mais de 30 línguas.",
+    "fontes": [
+      "britannica-anne-green-gables"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "can-1945-bonheur-doccasion",
+    "titulo": "Felicidade de ocasião",
+    "tituloOriginal": "Bonheur d'occasion",
+    "autor": "Gabrielle Roy",
+    "data": "1945",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre famílias pobres do bairro operário de Saint-Henri, em Montreal, durante a Segunda Guerra Mundial, quando o alistamento era saída para o desemprego. Publicado em 1945, recebeu o Prix Femina de 1947, o primeiro dado a um autor canadense.",
+    "fontes": [
+      "britannica-gabrielle-roy"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "can-1985-o-conto-da-aia",
+    "titulo": "O conto da aia",
+    "tituloOriginal": "The Handmaid's Tale",
+    "autor": "Margaret Atwood",
+    "data": "1985",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance distópico passado em Gilead, Estado teocrático que substitui os Estados Unidos e reduz as mulheres à reprodução. Publicado em 1985, quando a direita religiosa ganhava força na política americana vizinha, recebeu o Governor General's Award no mesmo ano.",
+    "fontes": [
+      "britannica-atwood-handmaids-tale"
+    ],
+    "eventos": []
+  }
+]

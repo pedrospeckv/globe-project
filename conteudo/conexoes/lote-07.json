@@ -1,0 +1,313 @@
+[
+  {
+    "de": "hun-1526-mohacs",
+    "para": "hrv-1527-eleicao-de-cetin",
+    "tipo": "levou-a",
+    "nota": "A morte de Luís II em Mohács deixa o trono vago, e o Sabor elege Fernando de Habsburgo em troca da defesa contra os otomanos.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "hun-1526-mohacs",
+    "para": "hun-1541-buda-otomana",
+    "tipo": "levou-a",
+    "nota": "Mohács mata o rei e divide a nobreza; em 1541 Solimão ocupa Buda e faz do centro do reino uma província otomana.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "hun-1526-mohacs",
+    "para": "svk-1536-bratislava-capital-do-reino",
+    "tipo": "levou-a",
+    "nota": "Depois de Mohács e da divisão do reino, a dieta e os órgãos de governo da Hungria que resta se instalam em Pressburg.",
+    "fontes": [
+      "stanislav-kirschbaum-eslovaquia",
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "aut-1683-segundo-cerco-de-viena",
+    "para": "hun-1686-buda-reconquistada",
+    "tipo": "levou-a",
+    "nota": "A derrota otomana diante de Viena em 1683 abre a reconquista da Hungria, e a Liga Santa toma Buda em 1686.",
+    "fontes": [
+      "beller-historia-austria",
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "aut-1848-revolucao-de-viena",
+    "para": "hun-1848-revolucao-de-pest",
+    "tipo": "levou-a",
+    "nota": "A queda de Metternich em 13 de março chega a Pest, e no dia 15 a cidade imprime os Doze Pontos e impõe as leis de abril.",
+    "fontes": [
+      "laszlo-kontler-hungria",
+      "beller-historia-austria"
+    ]
+  },
+  {
+    "de": "hun-1848-revolucao-de-pest",
+    "para": "hun-1849-debrecen-independencia",
+    "tipo": "levou-a",
+    "nota": "As leis de abril e a guerra que se segue levam a Dieta, reunida em Debrecen, a depor os Habsburgo em abril de 1849.",
+    "fontes": [
+      "laszlo-kontler-hungria"
+    ]
+  },
+  {
+    "de": "hrv-1918-rompimento-com-a-austria-hungria",
+    "para": "srb-1918-reino-scs",
+    "tipo": "levou-a",
+    "nota": "O Sabor entrega o poder ao Conselho Nacional, e em 1º de dezembro a delegação de Zagreb aceita em Belgrado a união sob os Karađorđević.",
+    "fontes": [
+      "dejan-djokic-iugoslavia",
+      "marcus-tanner-croacia"
+    ]
+  },
+  {
+    "de": "srb-1941-bombardeio-belgrado",
+    "para": "hrv-1941-estado-independente",
+    "tipo": "levou-a",
+    "nota": "O bombardeio de 6 de abril abre a invasão que ocupa a Iugoslávia, e em 10 de abril Kvaternik proclama em Zagreb o Estado dos ustaše.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "hrv-1941-estado-independente",
+    "para": "hrv-1941-jasenovac",
+    "tipo": "levou-a",
+    "nota": "O Estado proclamado em abril abre em agosto o complexo de Jasenovac, onde o regime mata sérvios, judeus, roma e opositores croatas.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "hrv-1990-primeiro-sabor-multipartidario",
+    "para": "hrv-1991-declaracao-de-independencia",
+    "tipo": "levou-a",
+    "nota": "A maioria da HDZ no primeiro Sabor multipartidário conduz a constituição nacional, e no ano seguinte o Sabor declara a independência.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "hrv-1991-declaracao-de-independencia",
+    "para": "hrv-1991-queda-de-vukovar",
+    "tipo": "levou-a",
+    "nota": "A declaração é suspensa em Brioni enquanto o Exército Iugoslavo e milícias sérvias cercam Vukovar, que cai em novembro.",
+    "fontes": [
+      "marcus-tanner-croacia",
+      "misha-glenny-balcas"
+    ]
+  },
+  {
+    "de": "grc-1821-inicio-independencia",
+    "para": "grc-1827-batalha-navarino",
+    "tipo": "levou-a",
+    "nota": "A guerra aberta em 1821 leva as potências a intervir, e a esquadra britânica, francesa e russa destrói a frota turco-egípcia em Navarino.",
+    "fontes": [
+      "richard-clogg-grecia"
+    ]
+  },
+  {
+    "de": "grc-1941-ocupacao-atenas",
+    "para": "grc-1941-fome-atenas",
+    "tipo": "levou-a",
+    "nota": "A ocupação requisita alimentos e bloqueia o comércio, e no inverno de 1941-1942 a fome mata dezenas de milhares em Atenas e no Pireu.",
+    "fontes": [
+      "mark-mazower-grecia-ocupacao"
+    ]
+  },
+  {
+    "de": "grc-1941-ocupacao-atenas",
+    "para": "grc-1943-deportacao-salonica",
+    "tipo": "levou-a",
+    "nota": "As autoridades alemãs da ocupação deportam, a partir de março de 1943, os judeus de Salônica para Auschwitz.",
+    "fontes": [
+      "mark-mazower-grecia-ocupacao"
+    ]
+  },
+  {
+    "de": "grl-1951-base-thule",
+    "para": "grl-1953-remocao-qaanaaq",
+    "tipo": "levou-a",
+    "nota": "O acordo de 1951 entrega a base de Thule aos americanos, e em 1953 a comunidade de Pituffik é transferida para Qaanaaq para ampliá-la.",
+    "fontes": [
+      "lex-dk-forsvarsaftale-1951"
+    ]
+  },
+  {
+    "de": "grl-1979-autogoverno-inicio",
+    "para": "grl-2009-lei-autogoverno",
+    "tipo": "levou-a",
+    "nota": "O autogoverno de 1979 transfere os assuntos internos a Nuuk, e a lei de 2009 amplia esse regime, com os recursos naturais e a via da independência.",
+    "fontes": [
+      "lei-autogoverno-groenlandia-2009"
+    ]
+  },
+  {
+    "de": "gtm-1821-independencia",
+    "para": "hnd-1821-pliegos-de-independencia",
+    "tipo": "levou-a",
+    "nota": "Os pliegos com a ata de 15 de setembro assinada na Cidade da Guatemala chegam a Comayagua, e as autoridades aderem sem combate.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "gtm-1823-provincias-unidas",
+    "para": "gtm-1840-carrera-entra-na-capital",
+    "tipo": "levou-a",
+    "nota": "A federação criada em 1823 deixa de funcionar quando Carrera derrota Morazán na capital e o general se retira para El Salvador.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "gtm-1823-provincias-unidas",
+    "para": "hnd-1838-separacao-da-federacao",
+    "tipo": "levou-a",
+    "nota": "A assembleia de Comayagua rompe com as Províncias Unidas criadas em 1823 e declara Honduras Estado soberano.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "gtm-1840-carrera-entra-na-capital",
+    "para": "slv-1841-constituicao-republicana",
+    "tipo": "levou-a",
+    "nota": "Derrotado Morazán e desfeita a federação, a assembleia de San Salvador promulga em 1841 a constituição que faz de El Salvador um Estado soberano.",
+    "fontes": [
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "gtm-1954-queda-de-arbenz",
+    "para": "gtm-1996-acordo-de-paz",
+    "tipo": "levou-a",
+    "nota": "A queda de Árbenz abre os 36 anos de conflito armado que o Acordo de Paz Firme e Duradoura, assinado com a URNG, encerra em 1996.",
+    "fontes": [
+      "gleijeses-esperanca-destrocada",
+      "ceh-memoria-do-silencio"
+    ]
+  },
+  {
+    "de": "hnd-1982-constituicao",
+    "para": "hnd-2009-deposicao-de-zelaya",
+    "tipo": "levou-a",
+    "nota": "A constituição de 1982 proíbe a reeleição, e os militares depõem Zelaya no conflito sobre a consulta que mudaria essa regra.",
+    "fontes": [
+      "bbc-deposicao-zelaya-2009",
+      "perez-brignoli-america-central"
+    ]
+  },
+  {
+    "de": "guy-1803-ocupacao-britanica",
+    "para": "guy-1831-colonia-unificada",
+    "tipo": "levou-a",
+    "nota": "A ocupação de 1803, confirmada em 1814, é o que permite à ordem do Conselho de 1831 unir Berbice, Demerara e Essequibo numa só colônia.",
+    "fontes": [
+      "rodney-guiana-trabalhadores",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "de": "gbr-1833-abolicao-da-escravidao",
+    "para": "guy-1838-chegada-dos-contratados",
+    "tipo": "levou-a",
+    "nota": "A lei de 1833 abole a escravidão, com aprendizado até 1838, e os plantadores trazem de Calcutá os primeiros contratados indianos no lugar dos libertos.",
+    "fontes": [
+      "rodney-guiana-trabalhadores"
+    ]
+  },
+  {
+    "de": "hti-1791-revolta-do-norte",
+    "para": "hti-1803-batalha-de-vertieres",
+    "tipo": "levou-a",
+    "nota": "A revolta de agosto de 1791 abre a guerra que Vertières encerra, quando o exército de Dessalines toma as posições de Rochambeau.",
+    "fontes": [
+      "james-jacobinos-negros"
+    ]
+  },
+  {
+    "de": "hti-1803-batalha-de-vertieres",
+    "para": "hti-1804-independencia",
+    "tipo": "levou-a",
+    "nota": "Vertières deixa o território nas mãos das tropas de libertos, e em 1º de janeiro Dessalines lê em Gonaïves a ata de independência.",
+    "fontes": [
+      "james-jacobinos-negros",
+      "dubois-haiti"
+    ]
+  },
+  {
+    "de": "hti-1806-morte-de-dessalines",
+    "para": "hti-1820-reunificacao",
+    "tipo": "levou-a",
+    "nota": "O assassinato divide o país entre Christophe e Pétion, e a divisão acaba quando Boyer ocupa o norte depois do suicídio de Christophe.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "de": "hti-1957-duvalier-no-poder",
+    "para": "hti-1964-presidente-vitalicio",
+    "tipo": "levou-a",
+    "nota": "Duvalier, no poder desde 1957, usa o plebiscito de candidatura única de 1964 para gravar na constituição a presidência vitalícia.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "de": "hti-1964-presidente-vitalicio",
+    "para": "hti-1986-queda-de-duvalier",
+    "tipo": "levou-a",
+    "nota": "A constituição vitalícia permite a Duvalier nomear o filho, e a dinastia governa até Jean-Claude deixar o país em fevereiro de 1986.",
+    "fontes": [
+      "dubois-haiti"
+    ]
+  },
+  {
+    "de": "ind-1947-independencia-e-particao",
+    "para": "publicacao-da-linha-radcliffe",
+    "tipo": "levou-a",
+    "nota": "A partição de 15 de agosto põe em vigor a divisão cujo mapa, o laudo de Radcliffe, só é publicado dois dias depois e traça Punjab e Bengala.",
+    "fontes": [
+      "lei-independencia-india-1947",
+      "laudo-radcliffe-1947"
+    ]
+  },
+  {
+    "de": "idn-1955-conferencia-de-bandung",
+    "para": "srb-1961-nao-alinhados",
+    "tipo": "levou-a",
+    "nota": "Bandung condena o colonialismo e propõe a neutralidade, e o Movimento dos Não Alinhados se formaliza em Belgrado em 1961, com Sukarno entre os chefes.",
+    "fontes": [
+      "mc-ricklefs-indonesia"
+    ]
+  },
+  {
+    "de": "idn-1965-movimento-de-30-de-setembro",
+    "para": "idn-1966-supersemar",
+    "tipo": "levou-a",
+    "nota": "O sequestro e a morte dos generais dão a Suharto o pretexto da repressão, e a Supersemar entrega-lhe o poder de dissolver o Partido Comunista.",
+    "fontes": [
+      "vincent-bevins-metodo-jacarta"
+    ]
+  },
+  {
+    "de": "idn-1998-queda-de-suharto",
+    "para": "tls-1999-referendo",
+    "tipo": "levou-a",
+    "nota": "A renúncia de Suharto leva Habibie a oferecer o referendo, e em agosto de 1999 mais de 78% dos timorenses votam pela independência.",
+    "fontes": [
+      "mc-ricklefs-indonesia"
+    ]
+  }
+]

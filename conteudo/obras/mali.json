@@ -1,0 +1,50 @@
+[
+  {
+    "id": "mli-1596-nayl-al-ibtihaj",
+    "titulo": "Nayl al-ibtihaj",
+    "tituloOriginal": "Nayl al-ibtihaj bi-tatriz al-dibaj",
+    "autor": "Ahmad Baba al-Massufi",
+    "data": "1596",
+    "paises": [
+      "MLI"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Suplemento ao dicionário biográfico de Ibn Farhun, com eruditos malikitas do Magrebe e da África Ocidental. Ahmad Baba, de Tombuctu, o escreveu em Marraquexe, para onde foi levado preso depois da conquista marroquina do Songai, em 1591.",
+    "fontes": [
+      "imperato-dicionario-mali"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mli-1969-kaidara",
+    "titulo": "Kaïdara",
+    "tituloOriginal": "Kaïdara, récit initiatique peul",
+    "autor": "Amadou Hampâté Bâ",
+    "data": "1969",
+    "paises": [
+      "MLI"
+    ],
+    "genero": "oral",
+    "textoMdx": "Narrativa iniciática do povo peul, registrada e publicada por Amadou Hampâté Bâ em 1969. Conta uma viagem a um lugar de provas e riquezas, em que o ouro vem com o preço da sabedoria. O autor nasceu em Bandiagara, no atual Mali, e a obra fixa por escrito uma tradição que se transmitia oralmente.",
+    "fontes": [
+      "imperato-dicionario-mali"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mli-1973-wangrin",
+    "titulo": "O estranho destino de Wangrin",
+    "tituloOriginal": "L'Étrange destin de Wangrin",
+    "autor": "Amadou Hampâté Bâ",
+    "data": "1973",
+    "paises": [
+      "MLI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre um intérprete africano na administração colonial francesa da África Ocidental, que enriquece manipulando brancos e chefes locais. Publicado em 1973 por um autor nascido no atual Mali, mostra a burocracia colonial por dentro e as astúcias que o subtítulo promete.",
+    "fontes": [
+      "imperato-dicionario-mali"
+    ],
+    "eventos": []
+  }
+]

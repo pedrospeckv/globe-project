@@ -1,0 +1,131 @@
+[
+  {
+    "id": "chegada-portuguesa-ao-geba",
+    "data": "1446",
+    "titulo": "Portugueses alcançam o rio Geba",
+    "ponto": [
+      -15.6,
+      11.86
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "Um dos primeiros pontos de presença europeia sustentada em toda a África Ocidental — e que permanece limitado à beira d'água por mais de quatro séculos. A costa é ocupada por sociedades sem Estado centralizado, difíceis de conquistar justamente por não haver um centro que se possa tomar.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "fundacao-de-cacheu",
+    "data": "1588",
+    "titulo": "Fortificação de Cacheu",
+    "ponto": [
+      -16.16,
+      12.27
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "O entreposto de Cacheu é fortificado como base de embarque de escravos, seguido por Bissau em 1687. Nenhum dos dois comanda o que está a trinta quilômetros de distância, e até 1879 a Guiné não é uma colônia: é um apêndice administrativo de Cabo Verde, governado de outro arquipélago a mais de seiscentos quilômetros.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "cerco-de-kansala",
+    "data": "1867",
+    "titulo": "Cerco de Kansala e o fim de Kaabu",
+    "ponto": [
+      -14.2,
+      12.6
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "O reino mandinga de Kaabu, consolidado por volta de 1537 como Estado sucessor do Império do Mali, cai não para europeus mas para a jihad fula vinda do Futa Jalom. Cercado em Kansala, o último mansa manda explodir o próprio depósito de pólvora em vez de se render. Só depois disso, com o interior sem poder organizado, Portugal começa a tentar ocupar o que reivindicava havia quatro séculos.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "massacre-de-pidjiguiti",
+    "data": "1959-08-03",
+    "titulo": "Massacre de Pidjiguiti",
+    "ponto": [
+      -15.6,
+      11.86
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "A repressão a uma greve de estivadores no porto de Bissau mata dezenas de trabalhadores. O PAIGC conclui que a luta urbana pacífica não tem saída, e passa às armas quatro anos depois.",
+    "fontes": [
+      "lobban-mendy-guine-bissau",
+      "patrick-chabal-cabral"
+    ]
+  },
+  {
+    "id": "independencia-da-guine-bissau",
+    "data": "1974-09-10",
+    "titulo": "Portugal reconhece a independência",
+    "ponto": [
+      -14.3,
+      12.1
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "A independência havia sido declarada unilateralmente em setembro de 1973 e reconhecida por dezenas de países antes de Portugal. Em 1973 o PAIGC já controlava a maior parte do campo e administrava escolas, clínicas, tribunais e lojas do povo nas zonas libertadas. O general que comandara na Guiné, António de Spínola, foi quem encabeçou a mudança de regime em Lisboa.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "golpe-de-nino-vieira",
+    "data": "1980-11-14",
+    "titulo": "Golpe de Nino Vieira",
+    "ponto": [
+      -15.6,
+      11.86
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "João Bernardo Vieira depõe Luís Cabral, meio-irmão de Amílcar e primeiro presidente, e enterra o projeto de união política com Cabo Verde herdado do partido único que os dois países compartilhavam. Começa o padrão que define o país: desde 1974 houve quatro golpes bem-sucedidos e mais de uma dezena de tentativas.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "assassinato-de-nino-vieira",
+    "data": "2009-03-02",
+    "titulo": "Assassinato de Nino Vieira",
+    "ponto": [
+      -15.6,
+      11.86
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "Vieira, de volta à presidência pelo voto em 2005, é assassinado horas depois de o chefe do estado-maior das forças armadas morrer numa explosão — cada morte apresentada como retaliação pela outra. Nenhum dos dois casos foi julgado.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  },
+  {
+    "id": "prisao-do-chefe-da-marinha-gnb",
+    "data": "2013-04-02",
+    "titulo": "O chefe da Marinha é preso por tráfico",
+    "ponto": [
+      -15.6,
+      11.86
+    ],
+    "paises": [
+      "GNB"
+    ],
+    "textoMdx": "O antigo chefe da Marinha guineense é detido em alto-mar numa operação disfarçada da agência antidrogas americana e levado a julgamento em Nova York. A partir de meados dos anos 2000 o país tornou-se ponto de trânsito da cocaína sul-americana rumo à Europa — e a hierarquia militar não estava contornando o tráfico, estava dentro dele.",
+    "fontes": [
+      "lobban-mendy-guine-bissau"
+    ]
+  }
+]

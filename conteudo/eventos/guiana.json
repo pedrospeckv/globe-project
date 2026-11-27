@@ -1,0 +1,173 @@
+[
+  {
+    "id": "guy-1616-assentamento-essequibo",
+    "data": "1616",
+    "titulo": "Feitoria holandesa se instala no Essequibo",
+    "ponto": [
+      -58.63,
+      6.38
+    ],
+    "paises": [
+      "GUY",
+      "NLD"
+    ],
+    "textoMdx": "Por volta de 1616, comerciantes da Zelândia estabelecem uma feitoria no rio Essequibo, na foz do rio Mazaruni, para trocar facas, contas e aguardente por urucum e madeira. O posto fica longe da costa vigiada por espanhóis e portugueses. Dele saem os primeiros engenhos de cana e a ocupação holandesa que, um século depois, se estende ao Demerara e ao Berbice.",
+    "fontes": [
+      "rodney-guiana-trabalhadores"
+    ]
+  },
+  {
+    "id": "guy-1763-rebeliao-de-berbice",
+    "data": "1763-02",
+    "titulo": "Rebelião de Berbice toma plantações e proclama a liberdade",
+    "ponto": [
+      -57.4,
+      6
+    ],
+    "paises": [
+      "GUY",
+      "NLD"
+    ],
+    "textoMdx": "No fim de fevereiro de 1763, escravizados da plantação Magdalenenberg, no rio Canje, tomam as armas e, em poucas semanas, dominam quase todo o Berbice. Cuffy assume o comando de milhares de rebeldes e organiza governo próprio em plantações ocupadas. Reforços holandeses e de colônias vizinhas retomam a colônia em 1764. A rebelião é lembrada como a maior revolta de escravizados nas Guianas.",
+    "fontes": [
+      "kars-sangue-no-rio"
+    ]
+  },
+  {
+    "id": "guy-1803-ocupacao-britanica",
+    "data": "1803-09",
+    "titulo": "Britânicos ocupam Demerara, Essequibo e Berbice",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY",
+      "GBR",
+      "NLD"
+    ],
+    "textoMdx": "Em setembro de 1803, uma esquadra britânica toma Stabroek, futura Georgetown, e as colônias holandesas de Demerara, Essequibo e Berbice, no contexto da guerra contra Napoleão. O Reino Unido fica com elas no tratado de 1814, e a Holanda confirma a cessão em 1815. A troca de soberania liga o açúcar da região ao mercado britânico.",
+    "fontes": [
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "guy-1823-rebeliao-do-demerara",
+    "data": "1823-08-18",
+    "titulo": "Rebelião do Demerara reúne milhares de escravizados",
+    "ponto": [
+      -58.15,
+      6.5
+    ],
+    "paises": [
+      "GUY",
+      "GBR"
+    ],
+    "textoMdx": "Em 18 de agosto de 1823, cerca de dez mil escravizados do Demerara abandonam as plantações, convencidos de que a Coroa já os tinha libertado. Quamina e seu filho Jack Gladstone lideram o movimento. A repressão mata centenas, e o missionário John Smith morre na prisão, à espera de execução. O Parlamento britânico abole a escravidão nas colônias em 1834, com um período de aprendizado até 1838.",
+    "fontes": [
+      "costa-coroa-de-gloria"
+    ]
+  },
+  {
+    "id": "guy-1831-colonia-unificada",
+    "data": "1831-07-21",
+    "titulo": "Três colônias viram a Guiana Britânica",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY",
+      "GBR"
+    ],
+    "textoMdx": "Em 21 de julho de 1831, uma ordem do Conselho une Berbice, Demerara e Essequibo numa só colônia, a Guiana Britânica, com capital em Georgetown e um único governador. A unificação chega três anos antes da abolição da escravidão, quando a assembleia local ainda controlava o trabalho nas plantações. A partir de 1835, o governo importa trabalhadores contratados para substituir os libertos.",
+    "fontes": [
+      "rodney-guiana-trabalhadores"
+    ]
+  },
+  {
+    "id": "guy-1838-chegada-dos-contratados",
+    "data": "1838-05-05",
+    "titulo": "Primeiros trabalhadores contratados da Índia chegam à Guiana Britânica",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY",
+      "GBR",
+      "IND"
+    ],
+    "textoMdx": "Em 5 de maio de 1838, os navios Whitby e Hesperus chegam à Guiana Britânica, o primeiro ao Berbice e o segundo a Demerara, com cerca de 400 trabalhadores contratados trazidos de Calcutá. A importação de mão de obra indiana cresce depois de 1845 e muda a composição da população: no censo de 1911, os indo-guianenses somam mais de 40% dos habitantes. A divisão entre grupos étnicos passa a organizar a política do país.",
+    "fontes": [
+      "rodney-guiana-trabalhadores"
+    ]
+  },
+  {
+    "id": "guy-1966-independencia",
+    "data": "1966-05-26",
+    "titulo": "Guiana se torna independente com Burnham no governo",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY",
+      "GBR"
+    ],
+    "textoMdx": "Em 26 de maio de 1966, a Guiana Britânica se torna independente, e o primeiro-ministro Forbes Burnham assume o novo Estado. A independência vem depois de anos de greves e de distúrbios entre os partidos de base indiana e africana. Em 1970, o país se declara República Cooperativa, e Burnham aprofunda o controle estatal sobre a bauxita, o açúcar e o comércio externo.",
+    "fontes": [
+      "lei-independencia-guiana-1966"
+    ]
+  },
+  {
+    "id": "guy-1978-jonestown",
+    "data": "1978-11-18",
+    "titulo": "Massacre de Jonestown muda a imagem do interior do país",
+    "ponto": [
+      -59.93,
+      7.68
+    ],
+    "paises": [
+      "GUY",
+      "USA"
+    ],
+    "textoMdx": "Em 18 de novembro de 1978, seguidores do Templo do Povo matam o congressista norte-americano Leo Ryan, três jornalistas e um desertor na pista de Port Kaituma. Em seguida, mais de 900 pessoas morrem na comunidade de Jonestown, a maioria por veneno, mais de 270 delas crianças; o primeiro balanço divulgado, da BBC, falava em 914 corpos. O assentamento ficava em terras arrendadas do governo de Burnham.",
+    "fontes": [
+      "bbc-jonestown-1978"
+    ]
+  },
+  {
+    "id": "guy-1992-jagan-presidente",
+    "data": "1992-10",
+    "titulo": "PPP vence a eleição de outubro e volta ao governo",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY"
+    ],
+    "textoMdx": "Em 5 de outubro de 1992, a eleição geral dá maioria ao Partido Progressista do Povo, e Cheddi Jagan assume a presidência no dia 9, encerrando 28 anos de governo do Congresso Nacional do Povo. A votação é acompanhada por observadores internacionais e corre com menos incidentes que as anteriores. O novo governo privatiza empresas estatais e reabre a economia, e a eleição passa a ser o caminho normal de troca de poder.",
+    "fontes": [
+      "ipu-eleicoes-guiana-1992",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "guy-2020-ali-presidente",
+    "data": "2020-08-02",
+    "titulo": "Irfaan Ali toma posse cinco meses depois da eleição",
+    "ponto": [
+      -58.16,
+      6.8
+    ],
+    "paises": [
+      "GUY"
+    ],
+    "textoMdx": "Em 2 de agosto de 2020, Irfaan Ali toma posse como presidente, cinco meses depois da votação de 2 de março e de uma recontagem dos votos da região 4, feita sob observação da CARICOM. O governo anterior, de David Granger, contesta o resultado até a posse. O novo governo assume com a produção de petróleo em alto-mar já em curso e com a receita do setor a financiar o orçamento.",
+    "fontes": [
+      "dpi-ali-posse-2020"
+    ]
+  }
+]

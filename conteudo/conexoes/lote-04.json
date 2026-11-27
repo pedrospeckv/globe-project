@@ -1,0 +1,371 @@
+[
+  {
+    "de": "queda-muro-berlim",
+    "para": "deu-1990-reunificacao",
+    "tipo": "levou-a",
+    "nota": "A abertura do muro derruba o controle da RDA sobre a saída dos seus cidadãos, e menos de um ano depois os cinco estados do leste aderem à República Federal.",
+    "fontes": [
+      "winkler-caminho-oeste"
+    ]
+  },
+  {
+    "de": "cze-1419-primeira-defenestracao",
+    "para": "cze-1434-lipany",
+    "tipo": "levou-a",
+    "nota": "A defenestração abre as guerras hussitas, e em Lipany a nobreza e os utraquistas derrotam os taboritas, abrindo caminho aos Compactata.",
+    "fontes": [
+      "derek-sayer-boemia"
+    ]
+  },
+  {
+    "de": "cze-1618-segunda-defenestracao",
+    "para": "cze-1620-montanha-branca",
+    "tipo": "levou-a",
+    "nota": "A defenestração inicia a revolta dos estados boêmios, e o exército imperial esmaga essa revolta na Montanha Branca.",
+    "fontes": [
+      "derek-sayer-boemia"
+    ]
+  },
+  {
+    "de": "cze-1918-independencia",
+    "para": "svk-1918-declaracao-da-nacao-eslovaca",
+    "tipo": "levou-a",
+    "nota": "A proclamação do Estado em Praga, em 28 de outubro, é o ato a que os líderes eslovacos aderem dois dias depois, na declaração de Martin.",
+    "fontes": [
+      "mary-heimann-czechoslovaquia"
+    ]
+  },
+  {
+    "de": "cze-1938-ocupacao-sudetos",
+    "para": "svk-1938-acordo-de-zilina",
+    "tipo": "levou-a",
+    "nota": "A ocupação dos Sudetos, no dia seguinte a Munique, desmonta o Estado, e em 6 de outubro o acordo de Žilina impõe a autonomia eslovaca.",
+    "fontes": [
+      "mary-heimann-czechoslovaquia"
+    ]
+  },
+  {
+    "de": "cze-1938-ocupacao-sudetos",
+    "para": "cze-1939-protetorado",
+    "tipo": "levou-a",
+    "nota": "O acordo de Munique, executado pela ocupação dos Sudetos, retira as fortificações e não impede que a Wehrmacht ocupe o resto do país em março de 1939.",
+    "fontes": [
+      "acordo-munique-1938"
+    ]
+  },
+  {
+    "de": "svk-1939-estado-eslovaco",
+    "para": "cze-1939-protetorado",
+    "tipo": "levou-a",
+    "nota": "A independência eslovaca, declarada em 14 de março sob pressão alemã, é o passo imediatamente anterior à entrada das tropas em Praga e à proclamação do protetorado.",
+    "fontes": [
+      "mary-heimann-czechoslovaquia"
+    ]
+  },
+  {
+    "de": "cmr-1914-queda-de-duala",
+    "para": "cmr-1916-rendicao-mora",
+    "tipo": "levou-a",
+    "nota": "A tomada de Duala corta o porto da colônia, e a rendição de Mora, depois de mais de um ano de cerco, encerra a resistência alemã que restava no interior.",
+    "fontes": [
+      "delancey-camaroes"
+    ]
+  },
+  {
+    "de": "cmr-1960-independencia",
+    "para": "cmr-1961-plebiscito",
+    "tipo": "levou-a",
+    "nota": "A independência da parte francesa deixa a parte britânica sob tutela, e o plebiscito da ONU decide a união do sul com a nova república e a ida do norte para a Nigéria.",
+    "fontes": [
+      "delancey-camaroes"
+    ]
+  },
+  {
+    "de": "cmr-1961-plebiscito",
+    "para": "cmr-1972-estado-unitario",
+    "tipo": "levou-a",
+    "nota": "O plebiscito cria a federação de dois estados, e o referendo de Ahidjo extingue esses estados e passa o antigo Camarões ocidental a províncias governadas de Yaoundé.",
+    "fontes": [
+      "delancey-camaroes"
+    ]
+  },
+  {
+    "de": "cmr-1972-estado-unitario",
+    "para": "cmr-2017-corte-internet-anglofono",
+    "tipo": "levou-a",
+    "nota": "A extinção da federação impõe o direito civil francês às regiões anglófonas, e a repressão ao protesto de advogados e professores em 2017 empurra o movimento para a secessão.",
+    "fontes": [
+      "delancey-camaroes"
+    ]
+  },
+  {
+    "de": "cyp-1570-queda-de-nicosia",
+    "para": "cyp-1571-rendicao-de-famagusta",
+    "tipo": "levou-a",
+    "nota": "A queda de Nicósia abre o resto da ilha, e Famagusta, cercada desde então, rende-se em agosto de 1571, completando a conquista otomana.",
+    "fontes": [
+      "caroline-finkel-otomanos"
+    ]
+  },
+  {
+    "de": "cyp-1955-inicio-da-eoka",
+    "para": "cyp-1960-independencia",
+    "tipo": "levou-a",
+    "nota": "A campanha da EOKA e a violência entre gregos e turcos da ilha levam aos acordos de Zurique e Londres, de onde sai a república independente de 1960.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "cyp-1960-independencia",
+    "para": "cyp-1963-natal-sangrento",
+    "tipo": "levou-a",
+    "nota": "Makarios propõe treze emendas à constituição de 1960, com os vetos e a cota de 70 para 30, e a violência em Nicósia tira os turco-cipriotas do governo.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "grc-1967-golpe-coroneis",
+    "para": "cyp-1974-golpe-contra-makarios",
+    "tipo": "levou-a",
+    "nota": "A junta dos coronéis, no poder desde 1967, usa oficiais gregos da Guarda Nacional para derrubar Makarios e instalar Nikos Sampson.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "cyp-1974-golpe-contra-makarios",
+    "para": "cyp-1974-invasao-turca",
+    "tipo": "levou-a",
+    "nota": "Cinco dias depois do golpe, a Turquia invoca o tratado de garantia e desembarca tropas a oeste de Kyrenia.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "cyp-1974-invasao-turca",
+    "para": "grc-1974-metapolitefsi",
+    "tipo": "levou-a",
+    "nota": "O desembarque turco transforma o golpe num desastre militar, e a junta entrega o governo: Karamanlis assume em Atenas em 24 de julho.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "cyp-1974-invasao-turca",
+    "para": "cyp-2004-referendo-annan",
+    "tipo": "levou-a",
+    "nota": "A linha de cessar-fogo de 1974 é a divisão que o plano Annan tenta fechar, e os referendos de 2004 a rejeitam no sul.",
+    "fontes": [
+      "william-mallinson-chipre"
+    ]
+  },
+  {
+    "de": "col-1819-boyaca",
+    "para": "col-1821-congresso-de-cucuta",
+    "tipo": "levou-a",
+    "nota": "Boyacá entrega Santa Fé aos patriotas e permite a república proclamada em Angostura, cuja constituição o congresso de Cúcuta aprova em 1821.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "ven-1821-carabobo",
+    "para": "col-1821-congresso-de-cucuta",
+    "tipo": "levou-a",
+    "nota": "Carabobo garante a Venezuela na união, e dois meses depois Cúcuta dá a essa Colômbia a constituição centralista.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "col-1821-congresso-de-cucuta",
+    "para": "ven-1830-separacao",
+    "tipo": "levou-a",
+    "nota": "O centralismo da constituição de Cúcuta não segura a Venezuela, e o congresso de Valência dissolve a união em 1830.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "col-1821-congresso-de-cucuta",
+    "para": "ecu-1830-nascimento-do-equador",
+    "tipo": "levou-a",
+    "nota": "A mesma constituição centralista perde Quito: em maio de 1830 o Equador se separa da república fundada em Cúcuta.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "col-1863-constituicao-de-rionegro",
+    "para": "col-1886-constituicao",
+    "tipo": "levou-a",
+    "nota": "A constituição de Rionegro cria os estados soberanos, e a Regeneração de 1886 os substitui por departamentos dirigidos de Bogotá.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "col-1948-bogotazo",
+    "para": "col-1958-frente-nacional",
+    "tipo": "levou-a",
+    "nota": "O assassinato de Gaitán acelera a Violência entre liberais e conservadores, e a Frente Nacional é o pacto com que os dois partidos encerram essa guerra.",
+    "fontes": [
+      "bushnell-colombia"
+    ]
+  },
+  {
+    "de": "col-1964-marquetalia",
+    "para": "col-2016-acordo-do-teatro-colon",
+    "tipo": "levou-a",
+    "nota": "Os combatentes que escapam de Marquetalia formam as FARC, e o acordo de 2016 é a entrega das armas dessa guerrilha.",
+    "fontes": [
+      "comision-verdad-colombia"
+    ]
+  },
+  {
+    "de": "gtm-1821-independencia",
+    "para": "cri-1821-acta-de-independencia",
+    "tipo": "levou-a",
+    "nota": "A notícia da ata da Guatemala chega por correio, e seis semanas depois a junta de Cartago proclama a independência da Costa Rica em relação à Espanha.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "de": "cri-1821-acta-de-independencia",
+    "para": "cri-1823-ochomogo",
+    "tipo": "levou-a",
+    "nota": "A independência abre a disputa entre as cidades: Cartago e Heredia querem o México de Iturbide, e em Ochomogo os republicanos de San José decidem o contrário.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "de": "cri-1948-guerra-civil",
+    "para": "cri-1948-abolicao-do-exercito",
+    "tipo": "levou-a",
+    "nota": "Figueres, vencedor da guerra civil, chefia a junta e em dezembro abole o Exército no quartel Bellavista.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "de": "cri-1948-abolicao-do-exercito",
+    "para": "cri-1949-constituicao",
+    "tipo": "levou-a",
+    "nota": "A junta que aboliu o Exército faz a constituinte inscrever a proibição na constituição de 1949 e, no dia seguinte, entrega o poder a Ulate.",
+    "fontes": [
+      "molina-palmer-costa-rica"
+    ]
+  },
+  {
+    "de": "cub-1898-explosao-do-maine",
+    "para": "cub-1902-republica",
+    "tipo": "levou-a",
+    "nota": "A explosão serve de pretexto à guerra que deixa Cuba sob ocupação americana, e a república de 1902 nasce com a Emenda Platt, que reserva a Washington o direito de intervir.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "de": "cub-1953-ataque-ao-moncada",
+    "para": "cub-1959-triunfo-da-revolucao",
+    "tipo": "levou-a",
+    "nota": "O ataque fracassado dá nome ao Movimento 26 de Julho, e é esse grupo, anistiado em 1955, que entra em Havana em janeiro de 1959.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "de": "cub-1959-triunfo-da-revolucao",
+    "para": "cub-1961-playa-giron",
+    "tipo": "levou-a",
+    "nota": "A reforma agrária expropria usinas americanas, e a CIA arma o desembarque de exilados na baía dos Porcos.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "de": "cub-1961-playa-giron",
+    "para": "cub-1962-crise-dos-misseis",
+    "tipo": "levou-a",
+    "nota": "A derrota da invasão aproxima Havana de Moscou, e no ano seguinte os mísseis soviéticos são fotografados em Pinar del Río.",
+    "fontes": [
+      "perez-cuba"
+    ]
+  },
+  {
+    "de": "tcd-1940-adesao-franca-livre",
+    "para": "cog-1940-brazzaville-franca-livre",
+    "tipo": "levou-a",
+    "nota": "A adesão do Chade, em 26 de agosto, abre o alinhamento da África Equatorial Francesa à França Livre, e em outubro de Gaulle lança em Brazzaville o manifesto.",
+    "fontes": [
+      "decalo-congo"
+    ]
+  },
+  {
+    "de": "dji-1862-compra-de-obock",
+    "para": "dji-1888-fundacao-de-djibuti",
+    "tipo": "levou-a",
+    "nota": "Obock não tem porto abrigado, e Lagarde transfere a administração para a margem sul, onde funda a cidade de Djibuti.",
+    "fontes": [
+      "alwan-mibrathu-djibuti"
+    ]
+  },
+  {
+    "de": "dji-1888-fundacao-de-djibuti",
+    "para": "dji-1896-colonia-da-costa-francesa-dos-somalis",
+    "tipo": "levou-a",
+    "nota": "A cidade fundada por Lagarde vira a sede do governador quando o decreto de 1896 reúne as possessões do golfo na Costa Francesa dos Somalis.",
+    "fontes": [
+      "alwan-mibrathu-djibuti"
+    ]
+  },
+  {
+    "de": "dji-1981-partido-unico",
+    "para": "dji-1991-insurgencia-da-frud",
+    "tipo": "levou-a",
+    "nota": "O partido único deixa a oposição afar fora dos cargos, e em 1991 a FRUD pega em armas no norte contra essa exclusão.",
+    "fontes": [
+      "alwan-mibrathu-djibuti"
+    ]
+  },
+  {
+    "de": "dji-1991-insurgencia-da-frud",
+    "para": "dji-1994-acordo-de-paz-com-a-frud",
+    "tipo": "levou-a",
+    "nota": "Três anos de guerra no norte obrigam o governo a assinar com a ala majoritária da FRUD a anistia e a entrada de quadros afares na administração.",
+    "fontes": [
+      "alwan-mibrathu-djibuti"
+    ]
+  },
+  {
+    "de": "cod-1959-levante-leopoldville",
+    "para": "cod-1960-independencia",
+    "tipo": "levou-a",
+    "nota": "Os tiros contra o comício da Abako derrubam o calendário de trinta anos de Bruxelas, e a independência vem dezoito meses depois.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "de": "cod-1960-independencia",
+    "para": "cod-1961-morte-lumumba",
+    "tipo": "levou-a",
+    "nota": "Cinco dias depois da independência a tropa se amotina, a crise depõe Lumumba, e em janeiro ele é entregue a Catanga e fuzilado.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  },
+  {
+    "de": "rwa-1994-queda-kigali",
+    "para": "cod-1997-queda-mobutu",
+    "tipo": "levou-a",
+    "nota": "A queda de Kigali empurra o exército derrotado e os campos de refugiados para o leste do Zaire, e Ruanda arma a Aliança de Kabila que entra em Kinshasa.",
+    "fontes": [
+      "nzongola-ntalaja-congo"
+    ]
+  }
+]

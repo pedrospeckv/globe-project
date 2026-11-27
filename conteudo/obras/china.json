@@ -1,0 +1,130 @@
+[
+  {
+    "id": "chn-1088-ensaios-do-riacho-dos-sonhos",
+    "titulo": "Ensaios do Riacho dos Sonhos",
+    "tituloOriginal": "Mengxi bitan",
+    "autor": "Shen Kuo",
+    "data": "1088",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Ensaios escritos por Shen Kuo depois de se retirar do governo, em 1088, para uma propriedade perto de Zhenjiang. Tratam da bússola magnética, da impressão com tipos móveis e da origem dos fósseis, além de matemática, astronomia e medicina, na China da dinastia Song.",
+    "fontes": [
+      "britannica-shen-kuo"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1522-romance-dos-tres-reinos",
+    "titulo": "Romance dos Três Reinos",
+    "tituloOriginal": "Sanguo yanyi",
+    "autor": "Luo Guanzhong (atribuído)",
+    "data": "1522",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico atribuído a Luo Guanzhong, impresso pela primeira vez em 1522 sob outro título. Trata das disputas entre os reinos de Wei, Shu e Wu depois do fim da dinastia Han, misturando fatos históricos e lendas. A narrativa se organiza em torno de estratégias militares e alianças.",
+    "fontes": [
+      "britannica-romance-tres-reinos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1592-jornada-ao-oeste",
+    "titulo": "Jornada ao Oeste",
+    "tituloOriginal": "Xiyouji",
+    "autor": "Wu Cheng'en (atribuído)",
+    "data": "1592",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance atribuído a Wu Cheng'en, cuja edição mais antiga conhecida é de 1592. Narra a viagem de um monge budista à Índia em busca de escrituras, acompanhado por discípulos, entre eles o Rei Macaco. Mistura religião, sátira e folclore, e é lido como romance cômico.",
+    "fontes": [
+      "britannica-jornada-oeste"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1766-contos-do-estudio-liaozhai",
+    "titulo": "Contos extraordinários do estúdio Liaozhai",
+    "tituloOriginal": "Liaozhai zhiyi",
+    "autor": "Pu Songling",
+    "data": "1766",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de cerca de quinhentos contos em chinês clássico, publicada em 1766, sobre fantasmas, raposas e espíritos. Pu Songling usa o gênero antigo para tratar de temas do cotidiano dos letrados chineses do período Qing.",
+    "fontes": [
+      "britannica-pu-songling"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1791-o-sonho-da-camara-vermelha",
+    "titulo": "O sonho da câmara vermelha",
+    "tituloOriginal": "Hong lou meng",
+    "autor": "Cao Xueqin",
+    "data": "1791",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma grande família aristocrática de Pequim, impresso pela primeira vez em 1791 por Gao E e Cheng Weiyuan. Cao Xueqin deixou a obra inacabada, e os quarenta capítulos finais não são dele. Retrata a decadência de uma casa nobre e a vida de mulheres e servos.",
+    "fontes": [
+      "britannica-sonho-camara-vermelha"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1918-diario-de-um-louco",
+    "titulo": "Diário de um louco",
+    "tituloOriginal": "Kuangren riji",
+    "autor": "Lu Xun",
+    "data": "1918",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto publicado em 1918, escrito em chinês vernáculo e inspirado em Gogol. O narrador, que acredita viver numa sociedade de canibais, lê a tradição confuciana como uma forma de devorar as pessoas. Ajudou a firmar o conto moderno na literatura chinesa.",
+    "fontes": [
+      "britannica-lu-xun-diario"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1931-familia",
+    "titulo": "Família",
+    "tituloOriginal": "Jia",
+    "autor": "Ba Jin",
+    "data": "1931",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro volume da trilogia Torrente Turbulenta, serializado em 1931 e 1932 e publicado em livro em 1933. Acompanha três irmãos de uma família rica e patriarcal, presos à autoridade do clã. Mostra o choque entre a tradição e as ideias de liberdade da juventude na China republicana.",
+    "fontes": [
+      "britannica-ba-jin-familia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-1987-sorgo-vermelho",
+    "titulo": "Sorgo vermelho",
+    "tituloOriginal": "Hong gaoliang jiazu",
+    "autor": "Mo Yan",
+    "data": "1987",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1987 que reúne cinco histórias de 1986 sobre uma família camponesa durante a ocupação japonesa. Zhang Yimou o adaptou ao cinema. Mistura violência, memória e paisagem rural, e tornou o autor conhecido fora da China.",
+    "fontes": [
+      "britannica-mo-yan-sorgo"
+    ],
+    "eventos": []
+  }
+]

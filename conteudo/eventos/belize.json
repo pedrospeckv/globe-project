@@ -1,0 +1,185 @@
+[
+  {
+    "id": "blz-1798-batalha-st-georges-caye",
+    "data": "1798-09-10",
+    "titulo": "Batalha de St. George's Caye",
+    "ponto": [
+      -88.07,
+      17.55
+    ],
+    "paises": [
+      "BLZ",
+      "GBR",
+      "ESP"
+    ],
+    "textoMdx": "Uma flotilha espanhola vinda de Yucatán tenta expulsar os madeireiros britânicos da Baía de Honduras e é repelida perto de St. George's Caye por colonos, escravizados e uma corveta britânica. Foi a última tentativa espanhola de tomar o assentamento. A Espanha nunca cedeu a área por tratado, e essa lacuna sustenta mais tarde a reivindicação da Guatemala.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1862-colonia-honduras-britanica",
+    "data": "1862",
+    "titulo": "Criação da colônia de Honduras Britânica",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ",
+      "GBR"
+    ],
+    "textoMdx": "A Grã-Bretanha transforma o assentamento madeireiro de Belize na colônia de Honduras Britânica, subordinada ao governador da Jamaica. Três anos antes, o tratado de 1859 com a Guatemala tinha fixado as fronteiras. Em 1871 a assembleia dos colonos abre mão do autogoverno e a colônia passa ao regime de colônia da Coroa, sob controle de Londres e das grandes companhias de terras.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1931-furacao-belize",
+    "data": "1931-09-10",
+    "titulo": "Furacão destrói Belize City",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "No dia das comemorações de St. George's Caye, um furacão atinge Belize City sem aviso e derruba boa parte da cidade; as estimativas de mortos vão de 1.500 a 2.500. Em plena Depressão, a ajuda da Coroa chega na forma de empréstimos e de mais poder para o governador. A miséria que se segue alimenta o movimento de desempregados de Antonio Soberanis, primeiro protesto operário organizado da colônia, em 1934.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1950-fundacao-pup",
+    "data": "1950-09-29",
+    "titulo": "Fundação do Partido Unido do Povo",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "Nove meses depois de o governador desvalorizar o dólar de Honduras Britânica, em dezembro de 1949, contra a vontade do conselho legislativo, o Comitê do Povo que liderou os protestos se transforma no Partido Unido do Povo. George Price e seus companheiros exigem autogoverno e sufrágio universal. O partido domina a política da colônia por três décadas e conduz a independência.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1954-sufragio-universal",
+    "data": "1954-04-28",
+    "titulo": "Primeira eleição com sufrágio universal",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ",
+      "GBR"
+    ],
+    "textoMdx": "Honduras Britânica vota pela primeira vez com sufrágio universal adulto, sob a constituição que troca o conselho legislativo por uma assembleia com nove membros eleitos. O Partido Unido do Povo conquista oito das nove cadeiras. A partir daí a pressão por autogoverno passa pelas urnas e não pelos protestos de rua dos anos 1930 e 1940.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1961-furacao-hattie",
+    "data": "1961-10-31",
+    "titulo": "Furacão Hattie",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "O furacão Hattie atinge a costa com ventos e maré de tempestade que inundam e destroem grande parte de Belize City e matam centenas de pessoas. Pela segunda vez em trinta anos a capital litorânea é arrasada. O governo decide construir uma nova capital no interior, longe do mar, e escolhe o lugar que vira Belmopan.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1964-autogoverno",
+    "data": "1964-01",
+    "titulo": "Constituição do autogoverno",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ",
+      "GBR"
+    ],
+    "textoMdx": "Entra em vigor a constituição que dá a Honduras Britânica governo interno próprio, com Assembleia Nacional de duas câmaras e um gabinete responsável perante ela. George Price passa a premiê. Londres fica com a defesa, as relações exteriores e a segurança interna. A independência plena fica travada pela reivindicação da Guatemala sobre o território, que Londres não quer deixar sem proteção militar.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1970-belmopan",
+    "data": "1970",
+    "titulo": "Belmopan vira capital",
+    "ponto": [
+      -88.77,
+      17.25
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "O governo se transfere de Belize City para Belmopan, capital planejada no vale do rio Belize, a cerca de 70 quilômetros do litoral, construída depois do furacão Hattie. Os ministérios e a Assembleia mudam para a nova cidade. Belize City continua a ser o centro comercial e a maior cidade, e Belmopan cresce devagar como cidade de funcionários públicos.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1973-nome-belize",
+    "data": "1973-06-01",
+    "titulo": "Honduras Britânica passa a se chamar Belize",
+    "ponto": [
+      -88.77,
+      17.25
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "A colônia troca oficialmente o nome de Honduras Britânica por Belize, nome usado desde o século XVIII para o assentamento e o rio. A mudança separa a identidade do país da vizinha Honduras e da condição colonial. Belize segue colônia, à espera de uma saída para a reivindicação guatemalteca que permita a independência com garantia de defesa.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1981-independencia",
+    "data": "1981-09-21",
+    "titulo": "Independência de Belize",
+    "ponto": [
+      -88.77,
+      17.25
+    ],
+    "paises": [
+      "BLZ",
+      "GBR",
+      "GTM"
+    ],
+    "textoMdx": "Belize se torna independente, com George Price como primeiro-ministro. A Assembleia Geral da ONU tinha apoiado em 1980 a independência com o território inteiro, e o Reino Unido aceita manter tropas no país para dissuadir a Guatemala, que não reconhece o novo Estado. A guarnição britânica fica até 1994, e a disputa territorial continua aberta.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  },
+  {
+    "id": "blz-1984-alternancia-esquivel",
+    "data": "1984-12-14",
+    "titulo": "Primeira derrota do PUP",
+    "ponto": [
+      -88.19,
+      17.5
+    ],
+    "paises": [
+      "BLZ"
+    ],
+    "textoMdx": "O Partido Democrático Unido, de Manuel Esquivel, vence a primeira eleição geral depois da independência e tira o Partido Unido do Povo do governo pela primeira vez desde 1954. George Price perde a própria cadeira. A troca pacífica de governo inaugura a alternância entre os dois partidos que marca a política de Belize desde então.",
+    "fontes": [
+      "shoman-treze-capitulos-belize"
+    ]
+  }
+]

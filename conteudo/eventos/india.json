@@ -1,0 +1,232 @@
+[
+  {
+    "id": "massacre-amritsar",
+    "data": "1919-04-13",
+    "titulo": "Massacre de Amritsar",
+    "ponto": [
+      74.88,
+      31.62
+    ],
+    "paises": [
+      "IND",
+      "GBR"
+    ],
+    "textoMdx": "Tropas sob comando britânico abrem fogo contra uma multidão desarmada reunida no Jallianwala Bagh, recinto com saída única. As estimativas de mortos variam entre 379, no relatório oficial britânico, e cerca de mil, segundo o Congresso Nacional Indiano. O episódio radicaliza o movimento pela independência.",
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Bullets_signs_of_firing_during_Jallianwala_Bagh_massacre_%2C_Amritsar.jpg/1280px-Bullets_signs_of_firing_during_Jallianwala_Bagh_massacre_%2C_Amritsar.jpg",
+      "alt": "Parede de tijolo no Jallianwala Bagh com marcas de tiro preservadas, cada uma cercada por um pequeno anel branco de sinalização.",
+      "credito": "Wikimedia Commons",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Bullets_signs_of_firing_during_Jallianwala_Bagh_massacre_,_Amritsar.jpg",
+      "legenda": "As marcas de bala preservadas na parede do recinto. O Jallianwala Bagh tinha uma saída única, e é isso que separa o episódio de uma dispersão de multidão."
+    }
+  },
+  {
+    "id": "ind-322ac-chandragupta-maurya",
+    "data": "-322",
+    "titulo": "Chandragupta funda a dinastia Máuria em Pataliputra",
+    "ponto": [
+      85.14,
+      25.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Por volta de 322 a.C., Chandragupta toma o trono de Magadha e funda a dinastia Máuria, com capital em Pataliputra, na confluência do Ganges. Em poucas décadas, o império se estende do noroeste, até a região de Candarar, ao Decão. A tradição descreve um rei de exército grande e administração minuciosa, e a associa a um conselheiro chamado Kautilya, atribuição que os historiadores discutem.",
+    "fontes": [
+      "thapar-early-india"
+    ]
+  },
+  {
+    "id": "ind-261ac-kalinga-asoka",
+    "data": "-261",
+    "titulo": "Asoka conquista Kalinga e muda sua política",
+    "ponto": [
+      85.83,
+      20.2
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Asoka conquista Kalinga, no litoral do atual Odisha. Segundo o Édito Rupestre XIII, gravado em rocha em Kalsi, Girnar e Shahbazgarhi, cem mil pessoas morreram na guerra e cento e cinquenta mil foram deportadas. O próprio rei declara arrependimento e passa a adotar a política de dharma, com éditos gravados em pedra e pilares pelo império. Os historiadores discutem os números e o alcance da conversão.",
+    "fontes": [
+      "editos-asoka"
+    ]
+  },
+  {
+    "id": "ind-185ac-shunga",
+    "data": "-185",
+    "titulo": "Pushyamitra Shunga derruba o último rei Máuria",
+    "ponto": [
+      85.14,
+      25.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Pushyamitra Shunga, comandante militar do último rei Máuria, mata o soberano durante uma revista de tropas e se torna o chefe da dinastia Shunga. A tradição budista acusa-o de perseguir monges, relato que os historiadores discutem. O império Máuria, que cobrira a maior parte do subcontinente, se fragmenta em reinos regionais, e o norte passa a ser disputado por dinastias locais e por povos vindos do noroeste.",
+    "fontes": [
+      "thapar-early-india"
+    ]
+  },
+  {
+    "id": "ind-320-gupta",
+    "data": "320",
+    "titulo": "Chandragupta I funda a dinastia Gupta",
+    "ponto": [
+      85.14,
+      25.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Chandragupta I, chefe de uma família de pequena realeza no médio Ganges, se casa com a princesa Licchavi Kumaradevi e funda a dinastia Gupta, com base em Pataliputra. A aliança dá prestígio político e controle de território no vale do Ganges. Seu filho Samudragupta amplia o domínio por campanhas no leste e no sul, e a corte Gupta se torna centro de uma época de produção literária, artística e matemática.",
+    "fontes": [
+      "thapar-early-india"
+    ]
+  },
+  {
+    "id": "ind-643-assembleia-de-kanauj",
+    "data": "643",
+    "titulo": "Harsha convoca assembleia religiosa em Kanauj",
+    "ponto": [
+      79.92,
+      27.05
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Harsha, rei de Kanauj, convoca em 643 uma grande assembleia religiosa às margens do Ganges, onde o monge chinês Xuanzang expõe perante brâmanes e monges de várias escolas as doutrinas budistas que estudara na Índia. Harsha governa boa parte do norte até morrer, em 647, e o reino se fragmenta de novo. O relato de Xuanzang registra a cidade, as divisões religiosas e a cobrança de impostos da época.",
+    "fontes": [
+      "xuanzang-relato"
+    ]
+  },
+  {
+    "id": "ind-1025-somnath",
+    "data": "1025",
+    "titulo": "Mahmud de Ghazni ataca o santuário de Somnath",
+    "ponto": [
+      70.42,
+      20.89
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Mahmud de Ghazni ataca o santuário de Somnath, na costa de Gujarat, entre o fim de 1025 e o início de 1026, conforme o calendário adotado. As crônicas persas descrevem o saque do templo e a destruição da imagem principal, relato que os historiadores discutem em detalhe. A incursão expõe a fragilidade dos reinos vizinhos, que lutam entre si, e se soma a um ciclo de invasões a partir do Afeganistão que culmina no sultanato de Délhi.",
+    "fontes": [
+      "thapar-early-india"
+    ]
+  },
+  {
+    "id": "ind-1206-sultanato-de-delhi",
+    "data": "1206",
+    "titulo": "Qutb-ud-din Aibak funda o Sultanato de Délhi",
+    "ponto": [
+      77.21,
+      28.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Qutb-ud-din Aibak, antigo escravo militar de Muhammad de Ghur, assume o poder em 1206, governando de Lahore, e dá início ao Sultanato de Délhi, cuja capital passa a ser Délhi no governo de seu sucessor Iltutmish. O Estado se apoia em cavalaria turca e afegã e na cobrança de impostos por concessões de terra, as iqta. Ao longo de três séculos, até 1526, sucedem-se cinco dinastias, entre elas a dos escravos e a dos Khalji.",
+    "fontes": [
+      "thapar-early-india"
+    ]
+  },
+  {
+    "id": "ind-1556-ascensao-de-akbar",
+    "data": "1556-02-14",
+    "titulo": "Akbar é proclamado imperador em Kalanaur",
+    "ponto": [
+      75.14,
+      32
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Akbar tem cerca de treze anos quando é proclamado imperador em Kalanaur, no Punjab, após a morte de seu pai, Humayun. Um regente, Bairam Khan, governa até 1560. Akbar amplia o império por campanhas no norte e no centro, organiza a nobreza em postos graduados, os mansabs, e fixa um imposto calculado sobre a produção agrícola. Seu reinado é descrito no Ain-i-Akbari, o manual administrativo do império mogol.",
+    "fontes": [
+      "ain-i-akbari"
+    ]
+  },
+  {
+    "id": "ind-1757-plassey",
+    "data": "1757-06-23",
+    "titulo": "Clive derrota o nababo de Bengala em Plassey",
+    "ponto": [
+      88.27,
+      23.79
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Robert Clive, à frente de tropas da Companhia das Índias Orientais, derrota o nababo Siraj-ud-Daula em Plassey, na Bengala, em 23 de junho de 1757, graças em parte à traição de Mir Jafar, que a companhia põe no trono. A vitória faz da companhia árbitro político no nordeste. Em 1765 ela obtém o direito de cobrar as receitas da província, redefine a tributação e transforma a Bengala no centro de sua administração na Índia.",
+    "fontes": [
+      "roy-economia-india-colonial"
+    ]
+  },
+  {
+    "id": "ind-1876-fome-de-madras",
+    "data": "1876",
+    "titulo": "Seca do El Niño leva à grande fome de 1876 a 1878",
+    "ponto": [
+      80.27,
+      13.08
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "A seca associada ao El Niño de 1876 a 1878 atinge Madras, Mysore, Bombaim e outras regiões. O governo colonial mantém as exportações de grão e organiza obras de socorro com salários baixos e rações insuficientes, o que deixa a população sem reserva. Mike Davis estima que milhões morreram na fome, e a discussão sobre a responsabilidade do governo britânico continua aberta entre historiadores.",
+    "fontes": [
+      "davis-holocaustos-vitorianos"
+    ]
+  },
+  {
+    "id": "ind-1947-independencia-e-particao",
+    "data": "1947-08-15",
+    "titulo": "Índia se torna independente e é dividida",
+    "ponto": [
+      77.23,
+      28.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "À meia-noite de 14 para 15 de agosto de 1947, a Índia se torna um domínio independente, e o Paquistão, criado pela Indian Independence Act de julho, é separado em duas alas. As fronteiras são traçadas às pressas e provocam migrações de milhões de hindus, sikhs e muçulmanos, com massacres no Punjab e na Bengala. A soberania é transferida a dois governos, e Nehru assume o cargo de primeiro-ministro.",
+    "fontes": [
+      "lei-independencia-india-1947"
+    ]
+  },
+  {
+    "id": "ind-1950-constituicao",
+    "data": "1950-01-26",
+    "titulo": "Constituição entra em vigor e a Índia se torna república",
+    "ponto": [
+      77.23,
+      28.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "A Constituição entra em vigor em 26 de janeiro de 1950, data em que a Índia se declara república. O texto é elaborado por uma Assembleia Constituinte cujo comitê de redação é presidido por B. R. Ambedkar. Ele cria uma federação com direitos fundamentais, abole a intocabilidade e institui o voto universal de adultos, o que torna a Índia a maior democracia eleitoral do mundo.",
+    "fontes": [
+      "constituicao-indiana-1950"
+    ]
+  },
+  {
+    "id": "ind-1975-emergencia",
+    "data": "1975-06-25",
+    "titulo": "Indira Gandhi decreta estado de emergência",
+    "ponto": [
+      77.23,
+      28.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "A primeira-ministra Indira Gandhi decreta estado de emergência em 25 de junho de 1975, suspende liberdades civis e prende milhares de opositores. A imprensa passa a sofrer censura, e o governo governa por decreto por 21 meses. A emergência termina com eleições em 1977, em que o Congresso perde o governo federal pela primeira vez desde a independência.",
+    "fontes": [
+      "guha-india-after-gandhi"
+    ]
+  }
+]

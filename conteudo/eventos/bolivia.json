@@ -1,0 +1,251 @@
+[
+  {
+    "id": "bol-1545-prata-de-potosi",
+    "data": "1545-04",
+    "titulo": "Descoberta da prata do Cerro Rico",
+    "ponto": [
+      -65.75,
+      -19.59
+    ],
+    "paises": [
+      "BOL",
+      "ESP"
+    ],
+    "textoMdx": "Espanhóis registram as primeiras minas de prata do Cerro Rico de Potosí, a mais de 4 mil metros de altitude. Em poucas décadas a vila se torna uma das maiores cidades das Américas, abastecida pelo trabalho forçado da mita, que o vice-rei Toledo organiza nos anos 1570. A prata de Potosí sustenta a Audiência de Charcas e as finanças da Coroa espanhola.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1781-cerco-de-la-paz",
+    "data": "1781-03",
+    "titulo": "Túpac Katari cerca La Paz",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Forças aimarás lideradas por Julián Apaza, o Túpac Katari, cercam La Paz em março, em paralelo à rebelião de Túpac Amaru no Peru. O cerco dura com uma interrupção até outubro e mata de fome milhares de moradores. Tropas vindas de Buenos Aires o rompem; Katari é capturado e executado em novembro. A repressão desfaz a autoridade dos caciques indígenas no altiplano.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1809-junta-tuitiva",
+    "data": "1809-07-16",
+    "titulo": "Levante de La Paz",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL",
+      "ESP",
+      "PER"
+    ],
+    "textoMdx": "Dois meses depois do motim de Chuquisaca, criollos de La Paz liderados por Pedro Domingo Murillo depõem as autoridades e formam a Junta Tuitiva. Tropas enviadas pelo vice-rei do Peru esmagam o levante e Murillo é enforcado em janeiro de 1810. Abre-se em Charcas uma guerra de guerrilhas que só termina com a chegada dos exércitos de Bolívar e Sucre.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1825-independencia",
+    "data": "1825-08-06",
+    "titulo": "Declaração de independência da Bolívia",
+    "ponto": [
+      -65.26,
+      -19.04
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Depois da vitória de Sucre em Ayacucho, uma assembleia reunida em Chuquisaca declara a independência das províncias do Alto Peru, recusando a união tanto com Lima quanto com Buenos Aires. A nova república toma o nome de Bolívar, que a chefia nos primeiros meses e redige sua primeira constituição. Sucre assume a presidência, e a cidade de Chuquisaca passa a se chamar Sucre em 1839.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1899-guerra-federal",
+    "data": "1899-04",
+    "titulo": "Fim da Guerra Federal",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Os liberais de La Paz, liderados por José Manuel Pando e aliados a comunidades aimarás comandadas por Zárate Willka, derrotam o governo conservador de Sucre. A sede do governo passa para La Paz, onde fica desde então, e Sucre conserva só a capital formal. Pando reprime em seguida os aliados indígenas. A mudança acompanha a troca da prata do sul pelo estanho do altiplano.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1934-corralito-de-villamontes",
+    "data": "1934-11-27",
+    "titulo": "Corralito de Villamontes",
+    "ponto": [
+      -63.47,
+      -21.26
+    ],
+    "paises": [
+      "BOL",
+      "PRY"
+    ],
+    "textoMdx": "Em Villamontes, no Chaco, comandantes militares liderados pelo general Enrique Peñaranda prendem o presidente Daniel Salamanca, que tinha ido ao front afastá-los, e o obrigam a renunciar. O exército boliviano já tinha perdido a maior parte do Chaco para o Paraguai. A guerra termina em 1935 com a derrota, e os oficiais da geração do Chaco dominam a política seguinte.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1937-nacionalizacao-standard-oil",
+    "data": "1937-03-13",
+    "titulo": "Confisco da Standard Oil",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL",
+      "USA"
+    ],
+    "textoMdx": "O governo militar de David Toro anula as concessões da Standard Oil of New Jersey, acusada de contrabandear petróleo para a Argentina durante a Guerra do Chaco, e passa seus campos à estatal YPFB, criada no ano anterior. É a primeira nacionalização de petróleo de uma empresa americana na América Latina, um ano antes da mexicana.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1942-massacre-de-catavi",
+    "data": "1942-12-21",
+    "titulo": "Massacre de Catavi",
+    "ponto": [
+      -66.58,
+      -18.4
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Tropas do exército disparam contra mineiros em greve e suas famílias na mina de estanho de Catavi, da empresa de Simón Patiño; os mortos são 19 nas cifras oficiais e centenas nas estimativas sindicais. O massacre aproxima os sindicatos mineiros do Movimento Nacionalista Revolucionário, que o denuncia no Congresso. A aliança entre o MNR e os mineiros é a força que faz a revolução de 1952.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1952-revolucao-nacional",
+    "data": "1952-04-09",
+    "titulo": "Revolução Nacional",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Militantes do MNR, mineiros armados e a polícia derrotam o exército em três dias de combate em La Paz e Oruro. Víctor Paz Estenssoro, vencedor anulado da eleição de 1951, volta do exílio como presidente. Em meses o governo decreta o voto universal, inclusive dos analfabetos, e nacionaliza as minas dos três grandes barões do estanho.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1953-reforma-agraria",
+    "data": "1953-08-02",
+    "titulo": "Decreto da reforma agrária em Ucureña",
+    "ponto": [
+      -65.97,
+      -17.55
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Diante de milhares de camponeses em Ucureña, no vale de Cochabamba, Paz Estenssoro assina o decreto-lei 3464 da reforma agrária. O decreto extingue o trabalho servil nas fazendas e entrega as terras a quem as cultiva. No altiplano e nos vales, a hacienda tradicional desaparece e os sindicatos camponeses passam a ser base do governo.",
+    "fontes": [
+      "klein-bolivia",
+      "decreto-reforma-agraria-1953"
+    ]
+  },
+  {
+    "id": "bol-1964-golpe-barrientos",
+    "data": "1964-11-04",
+    "titulo": "Golpe de René Barrientos",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "O vice-presidente, general René Barrientos, e o comandante do exército, Alfredo Ovando, derrubam Paz Estenssoro, recém-reeleito. Termina o governo do MNR iniciado em 1952. Barrientos se apoia num pacto militar-camponês, ocupa as minas com tropas e reduz salários. O golpe abre dezoito anos de governos militares, interrompidos só por breves intervalos.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1967-morte-de-guevara",
+    "data": "1967-10-09",
+    "titulo": "Execução de Che Guevara em La Higuera",
+    "ponto": [
+      -64.29,
+      -18.79
+    ],
+    "paises": [
+      "BOL",
+      "CUB",
+      "ARG",
+      "USA"
+    ],
+    "textoMdx": "Capturado na véspera pelo exército boliviano na quebrada do Churo, Ernesto Guevara é executado na escola de La Higuera por ordem do alto comando. Sua guerrilha, instalada no sudeste do país desde 1966, não tinha conseguido apoio dos camponeses, beneficiados pela reforma agrária. A derrota fortalece Barrientos e os militares treinados com apoio americano.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-1985-decreto-21060",
+    "data": "1985-08-29",
+    "titulo": "Decreto 21060",
+    "ponto": [
+      -68.15,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Com a inflação na casa de milhares por cento ao ano, Paz Estenssoro, em seu quarto mandato, decreta a Nova Política Econômica: câmbio livre, corte de gastos e fim dos controles de preços. A inflação cai em meses. Com a queda do preço do estanho, a estatal Comibol demite a maior parte dos mineiros, que migram para El Alto e para as plantações de coca do Chapare.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-2000-guerra-da-agua",
+    "data": "2000-04",
+    "titulo": "Guerra da Água em Cochabamba",
+    "ponto": [
+      -66.16,
+      -17.39
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Bloqueios e protestos tomam Cochabamba contra a concessão do serviço de água ao consórcio Aguas del Tunari, com participação da Bechtel, que tinha elevado as tarifas. Depois de dias de choques com a polícia e a decretação de estado de sítio, o governo rompe o contrato. A vitória dos protestos abre um ciclo de mobilizações contra o modelo econômico de 1985.",
+    "fontes": [
+      "klein-bolivia"
+    ]
+  },
+  {
+    "id": "bol-2009-constituicao-plurinacional",
+    "data": "2009-02-07",
+    "titulo": "Promulgação da Constituição plurinacional",
+    "ponto": [
+      -68.19,
+      -16.5
+    ],
+    "paises": [
+      "BOL"
+    ],
+    "textoMdx": "Em El Alto, o presidente Evo Morales, primeiro chefe de Estado indígena do país, promulga a constituição aprovada no referendo de 25 de janeiro. A República da Bolívia passa a se chamar Estado Plurinacional da Bolívia, com 36 povos indígenas reconhecidos, autonomias territoriais, justiça indígena originária e propriedade estatal sobre os recursos naturais.",
+    "fontes": [
+      "constituicao-bolivia-2009"
+    ]
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": "lby-2016-the-return",
+    "titulo": "O retorno",
+    "tituloOriginal": "The Return: Fathers, Sons and the Land in Between",
+    "autor": "Hisham Matar",
+    "data": "2016",
+    "paises": [
+      "LBY"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de Hisham Matar sobre o pai, opositor de Gaddafi que desapareceu em 1990 numa prisão líbia. Em 2012, depois da queda do regime, o autor voltou à Líbia para descobrir o que tinha acontecido com ele.",
+    "fontes": [
+      "wlt-matar-return"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lby-1990-nazif-al-hajar",
+    "titulo": "O sangramento da pedra",
+    "tituloOriginal": "Nazif al-hajar",
+    "autor": "Ibrahim al-Koni",
+    "data": "1990",
+    "paises": [
+      "LBY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ibrahim al-Koni, nascido em 1948 no deserto de Fezã, em família tuaregue. O original árabe, Nazif al-hajar, é de 1990: um pastor guarda as pinturas rupestres do Akakus enquanto caçadores matam as gazelas e o carneiro selvagem. O livro sai sob o regime de Gaddafi, no poder desde o golpe de 1969.",
+    "fontes": [
+      "diana-letteratura-libia",
+      "modern-novel-al-koni"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lby-2006-no-pais-dos-homens",
+    "titulo": "No país dos homens",
+    "tituloOriginal": "In the Country of Men",
+    "autor": "Hisham Matar",
+    "data": "2006",
+    "paises": [
+      "LBY"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Hisham Matar publicado em 2006. Em Trípoli, em 1979, o menino Suleiman vê o pai no mercado quando ele devia estar em viagem, a mãe queima os livros do pai e o pai de um amigo some, para reaparecer interrogado na televisão do Estado. A ação corre sob o regime aberto em 1969.",
+    "fontes": [
+      "dial-matar-pais-dos-homens"
+    ],
+    "eventos": []
+  }
+]

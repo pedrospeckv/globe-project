@@ -1,0 +1,239 @@
+[
+  {
+    "id": "egy-3100ac-unificacao",
+    "data": "-3100",
+    "titulo": "Narmer unifica o Alto e o Baixo Egito",
+    "ponto": [
+      31.25,
+      29.85
+    ],
+    "paises": [
+      "EGY"
+    ],
+    "textoMdx": "A paleta de Narmer, achada em Hieracômpolis, mostra o rei com a coroa branca do Alto Egito golpeando um inimigo e, no verso, com a coroa vermelha do Delta. A mesma figura aparece em selos de Abidos. Segundo a leitura corrente, o objeto registra a junção dos dois reinos num só, com capital em Mênfis, no ponto onde o vale se abre para o Delta: daí em diante há um faraó, um tesouro e um calendário únicos. A data é aproximada.",
+    "fontes": [
+      "ian-shaw-egito-antigo"
+    ]
+  },
+  {
+    "id": "egy-2560ac-piramide-de-gize",
+    "data": "-2560",
+    "titulo": "A Grande Pirâmide de Quéops fica pronta em Gizé",
+    "ponto": [
+      31.13,
+      29.98
+    ],
+    "paises": [
+      "EGY"
+    ],
+    "textoMdx": "Sob a Quarta Dinastia, a pirâmide de Quéops é concluída no planalto de Gizé, com 146 metros de altura e cerca de 2,3 milhões de blocos. O canteiro exige recrutamento de mão de obra de todo o vale, celeiros, transporte fluvial de calcário de Tura e uma administração capaz de contar rações. Com ela, o Estado faraônico mostra o que sabe fazer: arrecadar, distribuir e organizar trabalho em escala que nenhum outro reino da época alcança.",
+    "fontes": [
+      "ian-shaw-egito-antigo"
+    ]
+  },
+  {
+    "id": "egy-1259ac-tratado-hitita",
+    "data": "-1259",
+    "titulo": "Egito e Hati assinam o tratado de paz mais antigo que se conhece",
+    "ponto": [
+      32.66,
+      25.7
+    ],
+    "paises": [
+      "EGY",
+      "TUR"
+    ],
+    "textoMdx": "Depois da batalha de Kadesh, em que nem Ramsés II nem Muwatalli II obtêm vitória decisiva, Egito e Hati negociam por volta de 1259 a.C. um tratado de paz e aliança, firmado por Ramsés e por Hattusili III. O texto, com versões em egípcio e em acádio, prevê entrega de fugitivos e auxílio militar mútuo. A versão egípcia foi gravada em paredes de Karnak e do Ramesseum, e a hitita foi achada em tabuinhas de argila em Hattusa. A paz dura até o colapso hitita.",
+    "fontes": [
+      "ian-shaw-egito-antigo"
+    ]
+  },
+  {
+    "id": "egy-331ac-fundacao-de-alexandria",
+    "data": "-331",
+    "titulo": "Alexandre funda Alexandria",
+    "ponto": [
+      29.92,
+      31.2
+    ],
+    "paises": [
+      "EGY",
+      "GRC"
+    ],
+    "textoMdx": "Depois de tomar o Egito do domínio persa sem combate, Alexandre escolhe um cordão de dunas entre o mar e o lago Mareotis para fundar uma cidade com dois portos, um para o Mediterrâneo e outro para o Nilo pelo canal. O traçado fica a cargo do arquiteto Dinócrates, em grelha regular. Alexandria cresce como capital ptolomaica, sede da biblioteca e do comércio de trigo, e desloca para o litoral o centro do país que estivera no vale. O Egito passa a ser governado por uma dinastia grega.",
+    "fontes": [
+      "ian-shaw-egito-antigo"
+    ]
+  },
+  {
+    "id": "egy-641-conquista-arabe",
+    "data": "641",
+    "titulo": "Os árabes tomam o Egito bizantino",
+    "ponto": [
+      31.23,
+      30.01
+    ],
+    "paises": [
+      "EGY",
+      "SAU"
+    ],
+    "textoMdx": "O exército de Amr ibn al-As cerca a fortaleza de Babilônia, no ponto onde depois se ergue o Cairo antigo, e a rende em abril de 641; Alexandria cai no fim do ano e é entregue por tratado. A administração continua grega por algumas décadas, com dois sistemas de escrita e de imposto, mas a língua árabe e o islã avançam sobre uma população majoritariamente copta. O Egito deixa de olhar para Constantinopla e passa a fazer parte do mundo islâmico.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-969-fundacao-do-cairo",
+    "data": "969",
+    "titulo": "Os fatímidas fundam o Cairo",
+    "ponto": [
+      31.24,
+      30.04
+    ],
+    "paises": [
+      "EGY",
+      "TUN"
+    ],
+    "textoMdx": "O general Jawhar, a serviço do califa fatímida al-Muizz, entra em Fustat em 969 e começa a construir ao norte uma cidade murada, al-Qahira, para a dinastia e para o exército. No ano seguinte começa a mesquita de al-Azhar, que se torna centro de ensino. Com os fatímidas, o Egito passa de província a sede de um califado xiita rival do abássida de Bagdá, com frota, tesouro e comércio no mar Vermelho próprios.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1171-saladino-depoe-os-fatimidas",
+    "data": "1171",
+    "titulo": "Saladino derruba o califado fatímida",
+    "ponto": [
+      31.24,
+      30.04
+    ],
+    "paises": [
+      "EGY",
+      "SYR"
+    ],
+    "textoMdx": "Em setembro de 1171, Saladino manda ler a oração de sexta em nome do califa abássida de Bagdá, e o califa fatímida al-Adid, doente, morre dias depois, encerrando dois séculos de califado xiita no Cairo. Saladino restaura o sunismo como religião do Estado, reorganiza o exército em torno de tropas curdas e turcas e abre escolas de direito. Dali parte a campanha que retoma Jerusalém dos cruzados em 1187 e faz do Egito a base da dinastia aiúbida.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1517-conquista-otomana",
+    "data": "1517",
+    "titulo": "Selim I toma o Cairo e o Egito entra no império otomano",
+    "ponto": [
+      31.24,
+      30.04
+    ],
+    "paises": [
+      "EGY",
+      "TUR"
+    ],
+    "textoMdx": "Depois de vencer os mamelucos em Marj Dabiq, na Síria, Selim I entra no Cairo em 1517 e manda enforcar o sultão Tumanbay. O sultanato mameluco, que governava o país desde 1250, acaba como Estado. O Egito vira província otomana, mas os mamelucos sobrevivem como beis que cobram impostos e mantêm tropas próprias, e a Porta governa o vale por meio deles. A província paga tributo e fornece trigo, mas mantém administração e elites locais.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1798-invasao-francesa",
+    "data": "1798-07-21",
+    "titulo": "Napoleão vence a batalha das Pirâmides e ocupa o Egito",
+    "ponto": [
+      31.21,
+      30.03
+    ],
+    "paises": [
+      "EGY",
+      "FRA"
+    ],
+    "textoMdx": "Diante de Embabeh, com as pirâmides ao fundo, as divisões de Napoleão destroem a cavalaria mameluca em quadrados de infantaria. Em 1º de agosto, a frota francesa é afundada por Nelson em Abuquir, e o exército fica isolado. A ocupação dura três anos e termina com a retirada em 1801, mas deixa a expedição científica, o Instituto do Egito e a pedra de Roseta, achada em Rashid em 1799, que permitiria ler os hieróglifos duas décadas depois.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1869-canal-de-suez",
+    "data": "1869-11-17",
+    "titulo": "Inauguração do canal de Suez",
+    "ponto": [
+      32.27,
+      30.59
+    ],
+    "paises": [
+      "EGY",
+      "FRA",
+      "GBR"
+    ],
+    "textoMdx": "Em Ismailia, o quediva Ismail recebe a imperatriz Eugênia e representantes das casas reinantes da Europa para a abertura do canal que liga o Mediterrâneo ao mar Vermelho. A obra, construída por uma companhia francesa com trabalho forçado de camponeses recrutados em massa, encurta a rota para a Índia em semanas. O empréstimo para pagá-la endivida o país e em poucos anos entrega as finanças egípcias a credores europeus e a seus consulados.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1882-ocupacao-britanica",
+    "data": "1882-09-13",
+    "titulo": "Tell el-Kebir e o começo da ocupação britânica",
+    "ponto": [
+      31.93,
+      30.67
+    ],
+    "paises": [
+      "EGY",
+      "GBR"
+    ],
+    "textoMdx": "Antes do amanhecer, a força de Wolseley atravessa as trincheiras de Ahmed Urabi em Tell el-Kebir e dispersa o exército egípcio em uma hora. O Cairo é ocupado no dia seguinte e Urabi, exilado no Ceilão. A Grã-Bretanha não anexa o país: mantém o quediva, a dívida e os tribunais mistos, e passa a controlar finanças, exército e política externa por meio de um agente consular. A ocupação que devia ser temporária dura setenta anos.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1956-nacionalizacao-do-canal",
+    "data": "1956-07-26",
+    "titulo": "Nasser nacionaliza o canal de Suez",
+    "ponto": [
+      29.92,
+      31.2
+    ],
+    "paises": [
+      "EGY",
+      "GBR",
+      "FRA"
+    ],
+    "textoMdx": "Num discurso na praça Manshiya, em Alexandria, Nasser anuncia a nacionalização da Companhia do Canal de Suez para financiar a barragem de Assuã, depois de os Estados Unidos e o Banco Mundial retirarem o financiamento. Israel invade o Sinai em outubro e tropas britânicas e francesas desembarcam em Port Said em novembro, mas a pressão soviética e norte-americana força a retirada. O canal fica com o Egito e Nasser sai como líder do nacionalismo árabe.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "id": "egy-1973-travessia-do-canal",
+    "data": "1973-10-06",
+    "titulo": "O Egito atravessa o canal e rompe a linha Bar Lev",
+    "ponto": [
+      32.32,
+      30.3
+    ],
+    "paises": [
+      "EGY"
+    ],
+    "textoMdx": "No Yom Kippur, a artilharia egípcia abre fogo sobre a margem leste do canal e engenheiros abrem passagens nos diques de areia com canhões de água. Milhares de soldados cruzam em poucas horas e o exército toma trechos da linha Bar Lev. A contraofensiva israelense cerca o Terceiro Exército, e a guerra termina em cessar-fogo. O choque do primeiro dia altera o cálculo dos dois lados e antecede a negociação que devolve o Sinai ao Egito até 1982.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno",
+      "tratado-paz-egito-israel-1979"
+    ]
+  },
+  {
+    "id": "egy-2013-dispersao-de-rabaa",
+    "data": "2013-08-14",
+    "titulo": "A dispersão da praça Rabaa",
+    "ponto": [
+      31.28,
+      30.07
+    ],
+    "paises": [
+      "EGY"
+    ],
+    "textoMdx": "Ao amanhecer, a polícia e o exército entram nos acampamentos de apoio a Mohamed Morsi em Rabaa al-Adawiya e em al-Nahda. A Human Rights Watch conta ao menos 817 mortos em Rabaa naquele dia, e provavelmente mais de mil. O governo contesta o número e fala em cerca de seiscentos mortos nos dois locais. O país entra em estado de emergência, milhares são presos e a Irmandade Muçulmana é declarada organização terrorista em dezembro.",
+    "fontes": [
+      "hrw-massacre-rabaa-2023"
+    ]
+  }
+]

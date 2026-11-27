@@ -1,0 +1,119 @@
+[
+  {
+    "id": "cri-1920-contos-da-tia-panchita",
+    "titulo": "Contos da tia Panchita",
+    "tituloOriginal": "Cuentos de mi tía Panchita",
+    "autor": "Carmen Lyra",
+    "data": "1920",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos infantis de Carmen Lyra, narrados por uma tia a crianças do campo da Costa Rica. Publicado em 1920, é lido como o início da literatura infantil do país e ainda é ensinado em cursos de literatura nacional.",
+    "fontes": [
+      "sinabi-carmen-lyra"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1941-mamita-yunai",
+    "titulo": "Mamita Yunai",
+    "tituloOriginal": "Mamita Yunai",
+    "autor": "Carlos Luis Fallas",
+    "data": "1941",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Carlos Luis Fallas, ex-trabalhador das bananeiras conhecido como Calufa, sobre a vida nas plantações da United Fruit Company, a Yunai. Publicado em San José em 1941, é lido como romance proletário e denúncia do enclave bananeiro na Costa Rica.",
+    "fontes": [
+      "sinabi-carlos-luis-fallas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1905-concherias",
+    "titulo": "Concherías",
+    "tituloOriginal": "Concherías",
+    "autor": "Aquileo J. Echeverría",
+    "data": "1905",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas impressos em San José em 1905, pela Imprenta Nacional. Bodas, velórios, visitas de pêsames e a lida do campo entram em versos na fala rural do Vale Central. As cenas ficam na casa, no povoado e na roça, longe do gesto heroico, no país que o café já tinha organizado em torno da capital.",
+    "fontes": [
+      "quesada-breve-historia-cr",
+      "ol-concherias-1905"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1947-manglar",
+    "titulo": "Manguezal",
+    "tituloOriginal": "Manglar",
+    "autor": "Joaquín Gutiérrez",
+    "data": "1947",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela publicada em Santiago do Chile em 1947, pela editora Nascimento. Uma jovem professora vai dar aula num povoado do litoral do Pacífico costarriquenho, entre o mangue, a pobreza e o mando dos fazendeiros. O livro antecede em três anos Porto Limón, do mesmo autor e da mesma editora chilena.",
+    "fontes": [
+      "quesada-breve-historia-cr",
+      "ol-manglar-1947"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1950-porto-limon",
+    "titulo": "Porto Limón",
+    "tituloOriginal": "Puerto Limón",
+    "autor": "Joaquín Gutiérrez",
+    "data": "1950",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Joaquín Gutiérrez publicada em Santiago do Chile em 1950. Passa-se em Limón durante a greve bananeira de 1934 contra a United Fruit, vista por um rapaz de família de fazendeiros. O livro sai no ano seguinte à constituição de 1949, que aboliu o exército.",
+    "fontes": [
+      "quesada-breve-historia-cr",
+      "ol-puerto-limon-1950"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1950-a-rota-de-sua-evasao",
+    "titulo": "A rota de sua evasão",
+    "tituloOriginal": "La ruta de su evasión",
+    "autor": "Yolanda Oreamuno",
+    "data": "1950",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Yolanda Oreamuno publicado na Guatemala em 1950, onde a autora vivia. Acompanha uma família de San José dominada pelo pai e o desgaste da mãe e dos filhos, em monólogos interiores. A edição saiu fora do país, um ano depois da constituição de 1949.",
+    "fontes": [
+      "quesada-breve-historia-cr",
+      "ol-ruta-evasion-1950"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cri-1992-a-louca-de-gandoca",
+    "titulo": "A louca de Gandoca",
+    "tituloOriginal": "La loca de Gandoca",
+    "autor": "Anacristina Rossi",
+    "data": "1992",
+    "paises": [
+      "CRI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Anacristina Rossi publicado em San José em 1992. A narradora luta contra um projeto turístico no refúgio de Gandoca-Manzanillo, no litoral caribenho, e o livro cruza a denúncia ambiental com o luto pessoal, quatro décadas depois da abolição do exército.",
+    "fontes": [
+      "quesada-breve-historia-cr",
+      "ol-loca-gandoca-1992"
+    ],
+    "eventos": []
+  }
+]

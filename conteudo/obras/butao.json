@@ -1,0 +1,82 @@
+[
+  {
+    "id": "btn-1994-contos-populares-do-butao",
+    "titulo": "Contos populares do Butão",
+    "tituloOriginal": "Folktales of Bhutan",
+    "autor": "tradição oral, registrada por Kunzang Choden",
+    "data": "1994",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "oral",
+    "textoMdx": "Coletânea de 1994. Kunzang Choden registra contos orais do Butão que circulavam nas aldeias, num país em que a letra impressa tinha sido sobretudo religiosa, em tibetano clássico. O livro sai no reinado de Jigme Singye, quando a escola moderna já formava leitores.",
+    "fontes": [
+      "choden-contos-butao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "btn-2005-o-circulo-do-carma",
+    "titulo": "O círculo do carma",
+    "tituloOriginal": "The Circle of Karma",
+    "autor": "Kunzang Choden",
+    "data": "2005",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2005, o primeiro publicado em inglês por uma mulher butanesa. A protagonista sai da aldeia, trabalha na abertura de estradas e atravessa o norte da Índia, entre a regra antiga sobre as mulheres e o Butão que, desde os anos 1950, abria estradas e escolas. A edição é da Zubaan, com a Penguin India.",
+    "fontes": [
+      "choden-circulo-do-carma"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "btn-1995-o-heroi-de-mil-olhos",
+    "titulo": "O herói de mil olhos",
+    "tituloOriginal": "The Hero with a Thousand Eyes",
+    "autor": "Karma Ura",
+    "data": "1995",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de Karma Ura publicado em Thimphu em 1995. Um cortesão narra o serviço junto ao segundo, ao terceiro e ao quarto reis, da corte à administração real, no tempo em que a monarquia Wangchuck ainda concentrava o governo do país.",
+    "fontes": [
+      "ura-heroi-mil-olhos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "btn-2008-no-reino-da-felicidade",
+    "titulo": "No reino da felicidade",
+    "tituloOriginal": "Within the Realm of Happiness",
+    "autor": "Kinley Dorji",
+    "data": "2008",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Peças autobiográficas do jornalista Kinley Dorji, publicadas em Thimphu em 2008. Reúnem observações dele sobre a vida no país. O livro sai no ano da primeira eleição para a Assembleia Nacional, quando a monarquia Wangchuck passa a dividir o governo com um parlamento.",
+    "fontes": [
+      "dorji-reino-da-felicidade"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "btn-2009-contos-em-cor",
+    "titulo": "Contos em cor e outras histórias",
+    "tituloOriginal": "Tales in Colour and Other Stories",
+    "autor": "Kunzang Choden",
+    "data": "2009",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Kunzang Choden publicados em Nova Délhi em 2009, pela editora Zubaan. O volume reúne histórias tomadas da vida das mulheres no Butão contemporâneo. Sai no ano seguinte à primeira eleição, já sob a monarquia constitucional.",
+    "fontes": [
+      "choden-contos-em-cor"
+    ],
+    "eventos": []
+  }
+]

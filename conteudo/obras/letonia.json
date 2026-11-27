@@ -1,0 +1,49 @@
+[
+  {
+    "id": "lva-1694-biblia-glueck",
+    "titulo": "Bíblia em letão",
+    "autor": "Ernst Glück",
+    "data": "1694",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Tradução integral da Bíblia para o letão feita pelo pastor luterano alemão Ernst Glück em Marienburg, atual Alūksne. Concluída em 1689, a obra foi impressa em Riga em 1694 e é tida como a primeira Bíblia completa em letão.",
+    "fontes": [
+      "kingscollections-glueck-biblia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1888-lacplesis",
+    "titulo": "O matador de ursos",
+    "tituloOriginal": "Lāčplēsis",
+    "autor": "Andrejs Pumpurs",
+    "data": "1888",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Epopeia em versos que reúne lendas letãs e a luta contra os cavaleiros alemães da Livônia. Pumpurs trabalhou nela entre 1872 e 1887 e a publicou em 1888, no auge do movimento Jovem Letônia, que buscava uma literatura nacional fora da elite báltico-alemã.",
+    "fontes": [
+      "britannica-lacplesis"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1894-latvju-dainas",
+    "titulo": "Canções populares letãs",
+    "tituloOriginal": "Latvju dainas",
+    "autor": "tradição oral, registrada por Krišjānis Barons",
+    "data": "1894",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "oral",
+    "textoMdx": "Coleção de milhares de cantos populares letões, organizada por Krišjānis Barons em fases da vida. Saiu em seis volumes entre 1894 e 1915, com textos enviados por coletores locais, e virou base da identidade nacional letã.",
+    "fontes": [
+      "kulturaskanons-latvju-dainas"
+    ],
+    "eventos": []
+  }
+]

@@ -1,0 +1,287 @@
+[
+  {
+    "de": "dza-1827-golpe-de-leque",
+    "para": "dza-1830-capitulacao-argel",
+    "tipo": "levou-a",
+    "nota": "O tapa com o mata-moscas no cônsul Deval serve de pretexto a Carlos X: o bloqueio de três anos termina no desembarque de 1830 e na capitulação do dei.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "de": "dza-1830-capitulacao-argel",
+    "para": "dza-1847-rendicao-abd-el-kader",
+    "tipo": "levou-a",
+    "nota": "A capitulação abre a ocupação do interior, e Abd el-Kader a combate à frente de um Estado próprio até render-se, em 1847, sem o apoio do sultão do Marrocos.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "de": "dza-1945-setif",
+    "para": "dza-1954-toussaint-rouge",
+    "tipo": "levou-a",
+    "nota": "A repressão de Sétif convence parte dos nacionalistas de que a independência não virá por reforma, e a FLN abre a guerra em novembro de 1954 com os ataques simultâneos.",
+    "fontes": [
+      "alistair-horne-guerra-argelia",
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "de": "fra-1962-evian",
+    "para": "dza-1962-independencia",
+    "tipo": "levou-a",
+    "nota": "Os acordos de Évian preveem o cessar-fogo e o referendo de autodeterminação, e o reconhecimento do resultado é o que permite a proclamação de julho.",
+    "fontes": [
+      "acordos-evian-1962",
+      "stora-guerra-argelia"
+    ]
+  },
+  {
+    "de": "mar-1147-tomada-almohada",
+    "para": "dza-1152-almoadas-bejaia",
+    "tipo": "levou-a",
+    "nota": "Abd al-Mu'min, dono de Marraquexe desde 1147, segue para o leste e em 1152 toma Béjaïa, encerra os hammadidas e avança a unificação almôada do Magrebe.",
+    "fontes": [
+      "james-mcdougall-argelia"
+    ]
+  },
+  {
+    "de": "dnk-1658-paz-de-roskilde",
+    "para": "dnk-1660-monarquia-absoluta",
+    "tipo": "levou-a",
+    "nota": "A derrota de Roskilde e o cerco de Copenhague que a Suécia reabre desacreditam a nobreza, e em 1660 o clero e os burgueses impõem a Frederico III a monarquia hereditária.",
+    "fontes": [
+      "jespersen-historia-dinamarca"
+    ]
+  },
+  {
+    "de": "dnk-1940-ocupacao-alema",
+    "para": "dnk-1943-fuga-dos-judeus",
+    "tipo": "levou-a",
+    "nota": "A ocupação segue em cooperação até agosto de 1943; quando os alemães assumem o controle direto e marcam a batida, a travessia pelo Øresund tira os judeus para a Suécia.",
+    "fontes": [
+      "jespersen-historia-dinamarca"
+    ]
+  },
+  {
+    "de": "dnk-1940-ocupacao-alema",
+    "para": "isl-1940-ocupacao-britanica",
+    "tipo": "levou-a",
+    "nota": "Com a Dinamarca ocupada e a ilha sem defesa, a Grã-Bretanha desembarca em Reykjavík para impedir que a Alemanha use a Islândia como base no Atlântico Norte.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "de": "dnk-1940-ocupacao-alema",
+    "para": "isl-1944-republica",
+    "tipo": "levou-a",
+    "nota": "A Lei da União previa revisão em 25 anos; com a Dinamarca ocupada e sem condições de negociar, o referendo de 1944 rompe a união e o Althing proclama a república.",
+    "fontes": [
+      "karlsson-historia-islandia"
+    ]
+  },
+  {
+    "de": "egy-1869-canal-de-suez",
+    "para": "egy-1882-ocupacao-britanica",
+    "tipo": "levou-a",
+    "nota": "O empréstimo do canal entrega as finanças aos credores europeus; a crise que daí sai, com a revolta de Urabi, termina na vitória britânica de Tell el-Kebir e na ocupação.",
+    "fontes": [
+      "al-sayyid-marsot-egito-moderno"
+    ]
+  },
+  {
+    "de": "ecu-1895-revolucao-liberal",
+    "para": "ecu-1908-ferrovia-guayaquil-quito",
+    "tipo": "levou-a",
+    "nota": "A Revolução Liberal faz da ferrovia a obra que liga o porto de Guayaquil à capital serrana, e o primeiro trem chega a Quito em 1908, no governo de Alfaro.",
+    "fontes": [
+      "ayala-mora-equador"
+    ]
+  },
+  {
+    "de": "eri-1890-proclamacao-da-colonia",
+    "para": "eth-1896-batalha-adwa",
+    "tipo": "levou-a",
+    "nota": "A colônia da Eritreia é a base de que parte a invasão italiana, e em Adwa Menelique II derrota esse exército e encerra o protetorado pretendido em Uccialli.",
+    "fontes": [
+      "harold-marcus-etiopia",
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eri-1935-invasao-da-etiopia",
+    "para": "eth-1936-ocupacao-italiana",
+    "tipo": "levou-a",
+    "nota": "O exército italiano cruza o Mareb a partir da Eritreia, usa gás mostarda e, em maio de 1936, entra em Adis Abeba, de onde Haile Selassie parte para o exílio.",
+    "fontes": [
+      "harold-marcus-etiopia",
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eri-1952-federacao-com-a-etiopia",
+    "para": "eri-1961-inicio-da-luta-armada",
+    "tipo": "levou-a",
+    "nota": "Haile Selassie esvazia a autonomia prevista na federação, da bandeira ao parlamento, e Awate abre a luta armada no monte Adal antes mesmo da anexação formal.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eri-1952-federacao-com-a-etiopia",
+    "para": "eri-1962-anexacao-pela-etiopia",
+    "tipo": "levou-a",
+    "nota": "Depois de anos a restringir as instituições da federação, a assembleia eritreia, sob pressão, vota o fim do arranjo, e a Eritreia vira província etíope sem referendo.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eri-1988-batalha-de-afabet",
+    "para": "eri-1991-tomada-de-asmara",
+    "tipo": "levou-a",
+    "nota": "A destruição do comando Nadew em Afabet quebra o exército etíope no norte, e três anos depois, com o Derg em colapso, a FPLE entra em Asmara.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eri-1991-tomada-de-asmara",
+    "para": "eri-1993-referendo-e-independencia",
+    "tipo": "levou-a",
+    "nota": "Ao tomar Asmara, a FPLE forma um governo provisório e condiciona a independência a um referendo; em 1993 o sim chega a 99,8% e o Estado é proclamado.",
+    "fontes": [
+      "ruth-iyob-eritreia"
+    ]
+  },
+  {
+    "de": "eth-1974-derg-deposicao",
+    "para": "eth-1977-terror-vermelho",
+    "tipo": "levou-a",
+    "nota": "O Derg, que depõe Haile Selassie, passa ao controle de Mengistu em 1977, e ele lança o Terror Vermelho contra a oposição de esquerda, sobretudo o EPRP.",
+    "fontes": [
+      "harold-marcus-etiopia"
+    ]
+  },
+  {
+    "de": "eth-1991-eprdf-addis",
+    "para": "eth-1994-constituicao-federal",
+    "tipo": "levou-a",
+    "nota": "A coalizão que toma Adis Abeba em 1991 redige o texto de 1994, que faz da Etiópia uma federação de base étnica com direito de secessão.",
+    "fontes": [
+      "harold-marcus-etiopia"
+    ]
+  },
+  {
+    "de": "esp-1492-decreto-de-expulsao-dos-judeus",
+    "para": "prt-1496-decreto-de-expulsao",
+    "tipo": "levou-a",
+    "nota": "Milhares de expulsos buscam Portugal, e o casamento de Manuel I com Isabel de Aragão impõe como condição a expulsão, que o decreto de 1496 cumpre.",
+    "fontes": [
+      "marques-historia-portugal",
+      "kamen-inquisicao-espanhola"
+    ]
+  },
+  {
+    "de": "esp-1808-levante-de-madri",
+    "para": "esp-1812-constituicao-de-cadiz",
+    "tipo": "levou-a",
+    "nota": "O levante de Madri abre a guerra contra José Bonaparte; com a península ocupada, as Cortes reunidas em Cádiz aprovam a constituição que limita o rei.",
+    "fontes": [
+      "carr-espanha"
+    ]
+  },
+  {
+    "de": "esp-1947-lei-de-sucessao",
+    "para": "esp-1975-juan-carlos-proclamado-rei",
+    "tipo": "levou-a",
+    "nota": "A Lei de Sucessão é o que permite a Franco designar Juan Carlos, e dois dias depois da morte do ditador as Cortes o proclamam rei.",
+    "fontes": [
+      "carr-espanha"
+    ]
+  },
+  {
+    "de": "esp-1975-juan-carlos-proclamado-rei",
+    "para": "esp-1978-constituicao",
+    "tipo": "levou-a",
+    "nota": "Juan Carlos nomeia Suárez, cuja reforma legaliza os partidos e leva às eleições de 1977; a Constituição de 1978 fecha essa transição com a monarquia parlamentar.",
+    "fontes": [
+      "carr-espanha"
+    ]
+  },
+  {
+    "de": "est-1918-declaracao-de-independencia",
+    "para": "est-1920-tratado-de-tartu",
+    "tipo": "levou-a",
+    "nota": "A guerra que se segue ao manifesto de fevereiro termina no Tratado de Tartu, em que a Rússia soviética reconhece de jure a independência proclamada em 1918.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "est-1918-declaracao-de-independencia",
+    "para": "est-1991-restauracao-da-independencia",
+    "tipo": "levou-a",
+    "nota": "Na noite do golpe em Moscou, o Soviete Supremo restaura a independência com base na continuidade jurídica do Estado proclamado em 1918, e não como país novo.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "est-1939-pacto-molotov-ribbentrop",
+    "para": "est-1941-deportacao-de-junho",
+    "tipo": "levou-a",
+    "nota": "O pacto de assistência e o ultimato de junho de 1940 instalam o poder soviético, e em junho de 1941 o NKVD deporta mais de dez mil estonianos para a Sibéria.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "est-1988-frente-popular",
+    "para": "est-1989-via-baltica",
+    "tipo": "levou-a",
+    "nota": "A Frente Popular, nascida em 1988, organiza a mobilização da Revolução Cantante, que no aniversário do pacto Molotov-Ribbentrop forma a corrente humana até Vilnius.",
+    "fontes": [
+      "andres-kasekamp-baltico"
+    ]
+  },
+  {
+    "de": "fin-1809-tratado-hamina",
+    "para": "fin-1812-capital-helsinque",
+    "tipo": "levou-a",
+    "nota": "Hamina cede a Finlândia à Rússia como grão-ducado, e em 1812 o czar tira a capital de Turku e a põe em Helsinque, mais perto da fronteira russa.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
+  },
+  {
+    "de": "hti-1820-reunificacao",
+    "para": "dom-1822-ocupacao-haitiana",
+    "tipo": "levou-a",
+    "nota": "Reunificado o Haiti depois da morte de Christophe, Boyer segue para o leste e em fevereiro de 1822 entra em Santo Domingo, incorporando a parte espanhola da ilha.",
+    "fontes": [
+      "dubois-haiti",
+      "moya-pons-republica-dominicana"
+    ]
+  },
+  {
+    "de": "dom-1822-ocupacao-haitiana",
+    "para": "dom-1844-independencia",
+    "tipo": "levou-a",
+    "nota": "Vinte e dois anos de unificação, com imposto e serviço militar, alimentam a oposição criolla, e a Trinitária toma a porta do Conde e separa a república do Haiti.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ]
+  },
+  {
+    "de": "dom-1861-anexacao-espanhola",
+    "para": "dom-1863-restauracao",
+    "tipo": "levou-a",
+    "nota": "A anexação de Santana traz imposto, tropa espanhola e o temor de que a escravidão volte, e o grito de Capotillo abre a guerra que força a saída da Espanha em 1865.",
+    "fontes": [
+      "moya-pons-republica-dominicana"
+    ]
+  }
+]

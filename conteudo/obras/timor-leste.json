@@ -1,0 +1,87 @@
+[
+  {
+    "id": "tls-1965-sete-poemas-de-timor",
+    "titulo": "7 poemas de Timor",
+    "autor": "Fernando Sylvan",
+    "data": "1965",
+    "paises": [
+      "TLS"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de Fernando Sylvan publicada em Lisboa pela Livraria Portugal em 1965, com 22 páginas, sob o título 7 poemas de Timor. Os textos saem em português no Timor ainda sob administração de Lisboa, uma década antes da invasão indonésia.",
+    "fontes": [
+      "ol-sete-poemas-timor"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tls-1976-poesias-revolucionarias",
+    "titulo": "Poesias revolucionárias e de luta contra o colonialismo",
+    "tituloOriginal": "Revolutionary poems in the struggle against colonialism",
+    "autor": "Francisco Borja da Costa",
+    "data": "1976",
+    "paises": [
+      "TLS"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas nacionalistas de Francisco Borja da Costa, em tétum e em português, com tradução inglesa ao lado, editados em Sydney pela Wild & Woolley em 1976. Jill Jolliffe organiza o volume. O autor tinha sido morto em 7 de dezembro de 1975, no dia da invasão indonésia de Díli, nove dias depois da proclamação da independência.",
+    "fontes": [
+      "ol-borja-poemas"
+    ],
+    "eventos": [
+      "tls-1975-proclamacao-fretilin",
+      "tls-1975-invasao-indonesia"
+    ]
+  },
+  {
+    "id": "tls-1997-cronica-de-uma-travessia",
+    "titulo": "Crónica de uma travessia",
+    "autor": "Luís Cardoso",
+    "data": "1997",
+    "paises": [
+      "TLS"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crónica de Luís Cardoso publicada em Lisboa pela Dom Quixote em 1997, na coleção Autores de língua portuguesa, com prefácio de José Eduardo Agualusa. O subtítulo é A época do ai-dik-funam. O catálogo trata o livro como descrição e viagem de Timor-Leste, ainda sob ocupação indonésia.",
+    "fontes": [
+      "ol-cardoso-cronica"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tls-2000-resistir-e-vencer",
+    "titulo": "Resistir é vencer",
+    "tituloOriginal": "To Resist Is to Win!",
+    "autor": "Xanana Gusmão",
+    "data": "2000",
+    "paises": [
+      "TLS"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia de Xanana Gusmão publicada em inglês em janeiro de 2000, pela Aurora Books e pela David Lovell Publishing, com cartas e discursos escolhidos. O volume aparece entre o referendo de 1999 e a independência de 2002. As cartas e os discursos selecionados documentam a resistência timorense nesse intervalo.",
+    "fontes": [
+      "ol-gusmao-resistir"
+    ],
+    "eventos": [
+      "tls-1975-invasao-indonesia",
+      "tls-1999-referendo"
+    ]
+  },
+  {
+    "id": "tls-2002-olhos-de-coruja",
+    "titulo": "Olhos de coruja, olhos de gato bravo",
+    "autor": "Luís Cardoso",
+    "data": "2002",
+    "paises": [
+      "TLS"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Luís Cardoso publicado em Lisboa pela Dom Quixote em 2002, ano da independência de Timor-Leste. O autor, nascido em Cailaco em 1958, escreve em português a partir de Portugal, onde vive desde os anos da ocupação indonésia.",
+    "fontes": [
+      "ol-cardoso-olhos"
+    ],
+    "eventos": [
+      "tls-2002-independencia"
+    ]
+  }
+]

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "tcd-1850-abeche-capital",
+    "data": "1850",
+    "titulo": "Abéché torna-se a capital do Uadai",
+    "ponto": [
+      20.83,
+      13.83
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "O sultão Muhammad Sharif transfere a capital do sultanato de Uadai de Wara para Abéché. A nova sede consolida o Uadai como o principal Estado entre o lago Chade e o Darfur, apoiado no comércio transaariano de escravos e marfim com a costa líbia pela rota de Benghazi. Abéché continua capital do sultanato até a conquista francesa de 1909.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1900-fundacao-fort-lamy",
+    "data": "1900-05-29",
+    "titulo": "Fundação de Fort-Lamy",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD",
+      "FRA"
+    ],
+    "textoMdx": "Um mês depois da batalha de Kousseri, em que tropas francesas matam o conquistador Rabih az-Zubayr, o comissário Émile Gentil funda à margem do rio Chari o posto de Fort-Lamy, em homenagem ao comandante François Lamy, morto na mesma batalha. O posto é a base da conquista francesa do Chade e torna-se a capital da colônia e depois do país, rebatizada N'Djamena em 1973.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1909-tomada-abeche",
+    "data": "1909-06",
+    "titulo": "Franceses ocupam Abéché",
+    "ponto": [
+      20.83,
+      13.83
+    ],
+    "paises": [
+      "TCD",
+      "FRA"
+    ],
+    "textoMdx": "Uma coluna francesa ocupa Abéché, capital do Uadai, e o sultão Dud Murra foge para o leste. A resistência continua até 1911, quando Dud Murra se rende, e os franceses instalam no trono um sultão de sua escolha. A conquista do Uadai põe sob controle colonial o centro-leste do país, e a fronteira com o Darfur só é fixada depois da Primeira Guerra.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1917-massacre-abeche",
+    "data": "1917-11-15",
+    "titulo": "Massacre dos cortadores em Abéché",
+    "ponto": [
+      20.83,
+      13.83
+    ],
+    "paises": [
+      "TCD",
+      "FRA"
+    ],
+    "textoMdx": "Depois de boatos de um levante, tropas coloniais francesas matam a golpes de facão dezenas de notáveis e religiosos muçulmanos em Abéché, no episódio chamado massacre dos \"coupe-coupe\". Muitos ulemás e comerciantes deixam a cidade rumo ao Sudão, e o ensino corânico local se desorganiza. O massacre alimenta a desconfiança do norte e do leste muçulmanos contra a administração francesa.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1940-adesao-franca-livre",
+    "data": "1940-08-26",
+    "titulo": "Chade adere à França Livre",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD",
+      "FRA"
+    ],
+    "textoMdx": "O governador Félix Éboué, nascido na Guiana Francesa, anuncia em Fort-Lamy a adesão do Chade à França Livre de Charles de Gaulle, a primeira colônia a romper com o governo de Vichy. A decisão leva o resto da África Equatorial Francesa a seguir o mesmo caminho e faz do Chade a base da coluna de Leclerc, que parte dali para atacar as posições italianas na Líbia.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1960-independencia",
+    "data": "1960-08-11",
+    "titulo": "Independência do Chade",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD",
+      "FRA"
+    ],
+    "textoMdx": "O Chade torna-se independente com François Tombalbaye, do Partido Progressista Chadiano, como presidente. Tombalbaye, cristão do sul, proíbe os outros partidos em 1962 e envia funcionários sulistas para administrar o norte e o leste muçulmanos, onde a administração direta, até então em mãos de oficiais franceses, passa ao novo Estado.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1965-revolta-mangalme",
+    "data": "1965-11",
+    "titulo": "Revolta de Mangalmé",
+    "ponto": [
+      19.62,
+      12.36
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "Camponeses de Mangalmé, no Guéra, revoltam-se contra o aumento dos impostos cobrados pelos funcionários do governo, e a repressão deixa centenas de mortos. O levante se espalha pelo centro e pelo leste e é tido como o começo da guerra civil chadiana. No ano seguinte, opositores no exílio fundam no Sudão a Frente de Libertação Nacional do Chade, a Frolinat.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1975-golpe-tombalbaye",
+    "data": "1975-04-13",
+    "titulo": "Golpe militar mata Tombalbaye",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "Militares atacam o palácio presidencial em N'Djamena, e Tombalbaye é morto no combate. O general Félix Malloum, preso pelo próprio Tombalbaye, é libertado e assume a chefia do Conselho Militar Supremo. O golpe vem depois de anos de \"chadianização\", campanha de retorno às tradições que obrigava funcionários a passar pelo rito de iniciação yondo.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1979-batalha-ndjamena",
+    "data": "1979-02-12",
+    "titulo": "Batalha de N'Djamena",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "Combates entre as tropas do presidente Malloum e as forças de Hissène Habré, então primeiro-ministro, tomam N'Djamena e destroem parte da cidade. Milhares de civis atravessam o rio para Kousseri. O Estado central se desfaz: nos meses seguintes, facções do norte e do sul repartem o país, e a guerra entre elas atrai a intervenção da Líbia.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-1982-habre-toma-ndjamena",
+    "data": "1982-06-07",
+    "titulo": "Hissène Habré toma N'Djamena",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "As Forças Armadas do Norte, de Hissène Habré, entram em N'Djamena, e o presidente Goukouni Oueddei foge. Habré governa até 1990 com uma polícia política, a Direção de Documentação e Segurança, responsável por prisões, tortura e execuções. Em 2016, um tribunal especial em Dacar o condena à prisão perpétua por crimes contra a humanidade, tortura e crimes de guerra.",
+    "fontes": [
+      "mario-azevedo-chade",
+      "camaras-africanas-habre-2016"
+    ]
+  },
+  {
+    "id": "tcd-1987-ouadi-doum",
+    "data": "1987-03-22",
+    "titulo": "Tomada da base líbia de Ouadi Doum",
+    "ponto": [
+      20.22,
+      18.5
+    ],
+    "paises": [
+      "TCD",
+      "LBY"
+    ],
+    "textoMdx": "Forças chadianas montadas em picapes Toyota tomam a base aérea líbia de Ouadi Doum, no norte. A derrota, depois da queda de Fada em janeiro, leva a Líbia a abandonar o norte do Chade, exceto a faixa de Aouzou, e deixa no local aviões, blindados e mais de mil mortos líbios. A disputa sobre Aouzou vai à Corte Internacional de Justiça, que em 1994 dá a faixa ao Chade.",
+    "fontes": [
+      "mario-azevedo-chade",
+      "cij-aouzou-1994"
+    ]
+  },
+  {
+    "id": "tcd-1990-deby-toma-ndjamena",
+    "data": "1990-12-01",
+    "titulo": "Idriss Déby toma N'Djamena",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "O Movimento Patriótico de Salvação, de Idriss Déby, ex-comandante do exército de Habré, entra em N'Djamena vindo do Darfur, e Habré foge para o Senegal. Déby restabelece o pluripartidarismo, vence as eleições presidenciais a partir de 1996 e se mantém no poder sustentado pelo exército e pelo apoio militar francês.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-2003-oleoduto-doba",
+    "data": "2003",
+    "titulo": "Começa a exportação do petróleo de Doba",
+    "ponto": [
+      16.8,
+      8.6
+    ],
+    "paises": [
+      "TCD",
+      "CMR"
+    ],
+    "textoMdx": "O petróleo da bacia de Doba, no sul, começa a ser exportado pelo oleoduto de mais de mil quilômetros até o porto camaronês de Kribi, construído por um consórcio liderado pela ExxonMobil com financiamento do Banco Mundial. O Banco condicionou o empréstimo a uma lei de 1999 que destinava a maior parte da receita a saúde, educação e infraestrutura.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  },
+  {
+    "id": "tcd-2021-morte-deby",
+    "data": "2021-04-20",
+    "titulo": "Morte de Idriss Déby e conselho militar",
+    "ponto": [
+      15.04,
+      12.11
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "O exército anuncia em N'Djamena a morte de Idriss Déby, ferido ao visitar tropas que combatiam rebeldes no norte, um dia depois de ser declarado vencedor da eleição para um sexto mandato. Déby governava o país desde 1990. Um conselho militar de transição põe na presidência o filho dele, o general Mahamat Idriss Déby.",
+    "fontes": [
+      "aljazeera-morte-deby-2021"
+    ]
+  },
+  {
+    "id": "tcd-1085-conversao-do-kanem",
+    "data": "1085",
+    "titulo": "O mai do Kanem se converte ao islã",
+    "ponto": [
+      15.31,
+      14.12
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "Por volta de 1085 o mai Hummay se converte ao islã e abre a dinastia sefaua, que governa o Kanem, a nordeste do lago Chade, e depois o Bornu, até 1846. A conversão liga o reino às rotas de caravana que atravessam o Saara até a Líbia e o Egito, por onde passam sal, cavalos e escravizados.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
+  }
+]

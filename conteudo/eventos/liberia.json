@@ -1,0 +1,199 @@
+[
+  {
+    "id": "lbr-1822-providence-island",
+    "data": "1822-01-07",
+    "titulo": "Colonos afro-americanos desembarcam em Providence Island",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR",
+      "USA"
+    ],
+    "textoMdx": "Em 7 de janeiro de 1822, um grupo de negros livres vindos dos Estados Unidos, enviado pela Sociedade Americana de Colonização, desembarca na ilha de Providence, na foz do rio Mesurado, depois de tentativas fracassadas em Sherbro. A terra é obtida de chefes locais num acordo assinado sob pressão de oficiais americanos armados, e os colonos fundam o assentamento que, em 1824, recebe o nome de Monróvia, em homenagem ao presidente James Monroe.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1847-independencia",
+    "data": "1847-07-26",
+    "titulo": "Declaração de independência da República da Libéria",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 26 de julho de 1847, a convenção constitucional em Monróvia adota a declaração de independência, redigida por Hilary Teague, e o país se torna a primeira república independente da África. A decisão é tomada pelos colonos afro-americanos, diante da pressão britânica sobre as tarifas do porto e da recusa do governo americano em assumir a colônia. A constituição copia o modelo americano, e o direito de voto fica restrito aos proprietários de terra.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1878-whig",
+    "data": "1878-01",
+    "titulo": "O Partido Whig Verdadeiro assume o poder",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em janeiro de 1878, Anthony W. Gardiner assume a presidência, e o Partido Whig Verdadeiro passa a ocupar a Presidência e o Legislativo sem interrupção até 1980. O partido, formado pela elite de colonos de pele mais escura, controla o funcionalismo, a polícia e as eleições, que eram vencidas com fraude e violência. A população indígena, majoritária, fica fora da cidadania até 1904 e só obtém direito de voto amplo em 1946.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1926-firestone",
+    "data": "1926",
+    "titulo": "A concessão da Firestone e o empréstimo americano",
+    "ponto": [
+      -10.35,
+      6.28
+    ],
+    "paises": [
+      "LBR",
+      "USA"
+    ],
+    "textoMdx": "Em 1926, o governo liberiano assina com a Firestone um contrato de arrendamento de terras por 99 anos para plantar seringueiras, junto com um empréstimo de 5 milhões de dólares concedido por uma subsidiária da empresa. A plantação de Harbel ocupa terras de comunidades locais, e o trabalho é recrutado com contratos e metas de produção. A Libéria passa a depender da borracha como principal exportação, e o país entra na órbita econômica americana.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1944-tubman",
+    "data": "1944-01-03",
+    "titulo": "Tubman assume e abre a política de Porta Aberta",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 3 de janeiro de 1944, William V. S. Tubman toma posse como presidente, depois de vencer a eleição de 1943 pelo Partido Whig Verdadeiro. Ele adota a política de Porta Aberta, com incentivos a empresas estrangeiras de mineração de ferro e de borracha, e uma política de unificação que amplia a representação dos habitantes do interior no Legislativo e no funcionalismo. Tubman governa até 1971, com sucessivas reeleições e um aparato de segurança que reprime a oposição.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1980-golpe",
+    "data": "1980-04-12",
+    "titulo": "Golpe de Doe e o fim do domínio americano-liberiano",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Na madrugada de 12 de abril de 1980, um grupo de soldados de baixa patente liderado pelo sargento Samuel Doe invade o palácio presidencial em Monróvia e mata o presidente William Tolbert. Dez dias depois, 13 membros do governo são executados em público numa praia. Doe se torna o primeiro chefe de Estado de origem indígena, promete o fim do domínio da elite de colonos e instala um conselho militar. O regime passa a favorecer o grupo krahn e reprime a oposição.",
+    "fontes": [
+      "gus-liebenow-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1989-taylor",
+    "data": "1989-12-24",
+    "titulo": "Charles Taylor entra no país por Nimba",
+    "ponto": [
+      -8.9,
+      7.3
+    ],
+    "paises": [
+      "LBR",
+      "CIV"
+    ],
+    "textoMdx": "Em 24 de dezembro de 1989, um grupo armado da Frente Patriótica Nacional da Libéria, formada por Charles Taylor, que recebeu apoio militar da Líbia e de Burkina Faso, atravessa a fronteira vindo da Costa do Marfim, no condado de Nimba, e ataca postos do exército. A rebelião cresce com recrutas locais e chega perto de Monróvia em 1990. Começa a Primeira Guerra Civil, que dura até 1997 e usa crianças-soldado em várias facções.",
+    "fontes": [
+      "colin-waugh-taylor-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1990-doe",
+    "data": "1990-09-09",
+    "titulo": "Doe é capturado e morto em Monróvia",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 9 de setembro de 1990, Samuel Doe visita o quartel-general da força de paz da Comunidade Econômica dos Estados da África Ocidental no porto de Monróvia e é capturado por homens de uma facção da Frente Patriótica Nacional Independente, comandada por Prince Johnson, que o tortura diante de uma câmera. Doe morre em seguida, e a cena é divulgada fora do país. A guerra continua entre as facções, e a força de paz tenta conter os combates até o acordo de 1996.",
+    "fontes": [
+      "colin-waugh-taylor-liberia"
+    ]
+  },
+  {
+    "id": "lbr-1997-eleicao",
+    "data": "1997-07-19",
+    "titulo": "Taylor vence a eleição de 1997",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 19 de julho de 1997, Charles Taylor vence a eleição presidencial com cerca de 75% dos votos, e a eleição encerra formalmente sete anos de guerra. O pleito ocorre sob supervisão internacional, mas em ambiente de intimidação: o slogan de que Taylor matara o pai e a mãe dos eleitores e ainda assim receberia o voto, atribuído a eleitores, resumia o medo da volta dos combates. Ele governa até 2003 e é condenado em 2012 por apoiar a Frente Revolucionária Unida de Serra Leoa em troca de diamantes.",
+    "fontes": [
+      "colin-waugh-taylor-liberia"
+    ]
+  },
+  {
+    "id": "lbr-2003-saida-taylor",
+    "data": "2003-08-11",
+    "titulo": "Taylor renuncia e sai do país",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 11 de agosto de 2003, com a segunda guerra civil em curso e os rebeldes do LURD dentro de Monróvia, Charles Taylor renuncia em cerimônia no palácio e parte para o exílio na Nigéria, deixando o vice-presidente Moses Blah no cargo. A saída segue a pressão dos Estados Unidos e da Comunidade Econômica dos Estados da África Ocidental, que envia força de paz. Um governo de transição assume em outubro e prepara as eleições de 2005.",
+    "fontes": [
+      "colin-waugh-taylor-liberia"
+    ]
+  },
+  {
+    "id": "lbr-2005-sirleaf",
+    "data": "2005-11-08",
+    "titulo": "Ellen Johnson Sirleaf é eleita presidente",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR"
+    ],
+    "textoMdx": "Em 8 de novembro de 2005, no segundo turno, Ellen Johnson Sirleaf vence o ex-jogador George Weah por 59% a 40% e se torna a primeira mulher eleita chefe de Estado na África. O comparecimento passa de 60% dos eleitores registrados, e a eleição é a primeira depois da guerra, organizada pela comissão nacional com apoio da missão da ONU. Ela toma posse em janeiro de 2006 e recebe o Nobel da Paz em 2011.",
+    "fontes": [
+      "ellen-johnson-sirleaf-memoria"
+    ]
+  },
+  {
+    "id": "lbr-2014-ebola",
+    "data": "2014-03",
+    "titulo": "A epidemia de Ebola chega a Monróvia",
+    "ponto": [
+      -10.8,
+      6.31
+    ],
+    "paises": [
+      "LBR",
+      "GIN",
+      "SLE"
+    ],
+    "textoMdx": "Em março de 2014, os primeiros casos de Ebola são confirmados na Libéria, depois de a epidemia começar na Guiné. A doença se espalha por Monróvia, onde faltam leitos, luvas e equipes de enterro, e o governo decreta estado de emergência em agosto e fecha escolas. A Libéria, com Serra Leoa e Guiné, concentra a epidemia, que mata mais de 11 mil pessoas nos três países e deixa milhares de órfãos. A OMS declara o fim da transmissão em janeiro de 2016.",
+    "fontes": [
+      "oms-ebola-2014-2016"
+    ]
+  }
+]

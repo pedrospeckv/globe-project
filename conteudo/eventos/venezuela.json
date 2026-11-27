@@ -1,0 +1,239 @@
+[
+  {
+    "id": "ven-1777-capitania",
+    "data": "1777-09-08",
+    "titulo": "Criação da Capitania Geral da Venezuela",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN",
+      "ESP"
+    ],
+    "textoMdx": "Em 8 de setembro de 1777, uma cédula real cria a Capitania Geral da Venezuela, separando de Bogotá e de Santo Domingo as províncias de Caracas, Cumaná, Guiana, Maracaibo e Margarita. A medida unifica o território sob um governador militar em Caracas e responde ao crescimento do cacau e do comércio com a Espanha. A Intendência do Exército e do Tesouro, que organiza os impostos, já existia desde 1776, e a Audiência de Caracas vem em 1786. A unidade de 1777 é a base territorial da república depois de 1811.",
+    "fontes": [
+      "ewell-venezuela"
+    ]
+  },
+  {
+    "id": "ven-1811-independencia",
+    "data": "1811-07-05",
+    "titulo": "Declaração de independência",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 5 de julho de 1811, o Primeiro Congresso Nacional, reunido na capela de Santa Rosa de Lima, em Caracas, aprova a Ata de Declaração de Independência e proclama a república, primeiro país da América espanhola a romper formalmente com a Coroa. A decisão vem depois do 19 de abril de 1810, quando a Junta Suprema depôs o capitão-general, e divide os deputados entre independência plena e autonomia. A república cai em 1812, depois do terremoto de Caracas e da ofensiva realista.",
+    "fontes": [
+      "ewell-venezuela",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ven-1821-carabobo",
+    "data": "1821-06-24",
+    "titulo": "Batalha de Carabobo",
+    "ponto": [
+      -68.15,
+      10.15
+    ],
+    "paises": [
+      "VEN",
+      "COL"
+    ],
+    "textoMdx": "Em 24 de junho de 1821, Simón Bolívar derrota o exército realista de Miguel de la Torre na savana de Carabobo, perto de Valencia, e abre o caminho para Caracas. A batalha envolve a divisão de José Antonio Páez, com llaneros e cavalaria, e a Legião Britânica, formada por veteranos europeus. A vitória consolida a independência da Venezuela dentro da Gran Colombia e deixa os realistas concentrados em Puerto Cabello e na costa, de onde só saem em 1823, depois da batalha naval do lago de Maracaibo.",
+    "fontes": [
+      "ewell-venezuela",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ven-1830-separacao",
+    "data": "1830-05-06",
+    "titulo": "Congresso de Valência separa a Venezuela",
+    "ponto": [
+      -68,
+      10.17
+    ],
+    "paises": [
+      "VEN",
+      "COL",
+      "ECU"
+    ],
+    "textoMdx": "Em 6 de maio de 1830, um congresso reunido em Valência declara a separação da Venezuela da Gran Colombia e organiza o Estado independente, com José Antonio Páez na chefia. A decisão vem depois de guerras regionais e do descontentamento dos llaneros e das oligarquias locais com o governo de Bogotá. A constituição de 1830 cria uma república presidencial com voto censitário, e o país passa a viver de café e cacau.",
+    "fontes": [
+      "ewell-venezuela",
+      "halperin-donghi-america-latina"
+    ]
+  },
+  {
+    "id": "ven-1859-guerra-federal",
+    "data": "1859-02-20",
+    "titulo": "Começa a Guerra Federal",
+    "ponto": [
+      -69.67,
+      11.4
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 20 de fevereiro de 1859, em Coro, liberais federalistas se levantam contra o governo de Julián Castro, e Ezequiel Zamora desembarca na região dias depois. A guerra civil que segue dura quatro anos e deixa, segundo estimativas, mais de cem mil mortos. Os federais mobilizam camponeses e llaneros com a promessa de terra e de eleições. A guerra termina em 1863 com o Tratado de Coche, que entrega o poder a Juan Crisóstomo Falcón e promete a federação, sem mudar a estrutura da posse da terra.",
+    "fontes": [
+      "ewell-venezuela"
+    ]
+  },
+  {
+    "id": "ven-1908-golpe-gomez",
+    "data": "1908-12-19",
+    "titulo": "Gómez toma o poder",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 19 de dezembro de 1908, enquanto o presidente Cipriano Castro está na Europa para tratamento médico, o vice-presidente Juan Vicente Gómez assume o poder em Caracas com apoio do exército, num momento de conflito com as potências estrangeiras por dívidas e com os Países Baixos. Gómez governa até 1935, com censura, polícia política e uma constituição reescrita várias vezes. Ele centraliza o Estado em Caracas e começa a distribuir concessões de petróleo, sobretudo depois do poço de Los Barrosos, em 1922.",
+    "fontes": [
+      "ewell-venezuela",
+      "coronil-estado-magico"
+    ]
+  },
+  {
+    "id": "ven-1922-barroso",
+    "data": "1922-12-14",
+    "titulo": "O poço Los Barrosos 2 jorra petróleo",
+    "ponto": [
+      -71.45,
+      10.4
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 14 de dezembro de 1922, o poço Los Barrosos 2, no campo de La Rosa, perto de Cabimas, jorra óleo por dias e produz cerca de 100 mil barris diários, num fluxo que as equipes levam nove dias para fechar. O episódio mostra a dimensão da reserva do lago de Maracaibo e atrai companhias americanas, britânicas e holandesas, que passam a disputar concessões. Em poucos anos o petróleo supera o café como principal exportação, e a receita fiscal do Estado muda de base.",
+    "fontes": [
+      "ewell-venezuela",
+      "coronil-estado-magico"
+    ]
+  },
+  {
+    "id": "ven-1935-morte-gomez",
+    "data": "1935-12-17",
+    "titulo": "Morte de Juan Vicente Gómez",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 17 de dezembro de 1935 morre em Maracay Juan Vicente Gómez, que governara o país desde 1908 por meio de presidentes de fachada, com o exército, a polícia e as concessões de petróleo nas mãos. A morte abre uma semana de saques e protestos em Caracas, e leva ao poder o general Eleazar López Contreras, que inicia uma abertura limitada e depois reprime a esquerda. A renda do petróleo passa a financiar estradas e escolas por um Estado que se apresenta como dono da riqueza.",
+    "fontes": [
+      "ewell-venezuela",
+      "coronil-estado-magico"
+    ]
+  },
+  {
+    "id": "ven-1943-lei-hidrocarbonetos",
+    "data": "1943-03-13",
+    "titulo": "Lei de Hidrocarbonetos de 1943",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 13 de março de 1943, o Congresso aprova a Lei de Hidrocarbonetos, que unifica as regras das concessões petrolíferas no país, estende os prazos para 40 anos e aumenta a parcela que o Estado cobra sobre a produção. O texto é negociado com as empresas americanas e britânicas, que aceitam o novo marco em troca de segurança jurídica. A receita fiscal cresce e sustenta a construção de estradas, hospitais e escolas no governo de Medina Angarita.",
+    "fontes": [
+      "ewell-venezuela",
+      "coronil-estado-magico"
+    ]
+  },
+  {
+    "id": "ven-1958-punto-fijo",
+    "data": "1958-10-31",
+    "titulo": "Pacto de Punto Fijo",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 31 de outubro de 1958, na casa de Rafael Caldera, em Caracas, os dirigentes de Ação Democrática, Copei e União Republicana Democrática assinam o Pacto de Punto Fijo, em que se comprometem a respeitar o resultado eleitoral e a formar governo de coalizão. O acordo vem depois da queda de Pérez Jiménez em 23 de janeiro e exclui o partido comunista. As eleições de dezembro dão a vitória a Rómulo Betancourt, e o pacto sustenta a democracia de partidos por quatro décadas.",
+    "fontes": [
+      "ewell-venezuela",
+      "coronil-estado-magico"
+    ]
+  },
+  {
+    "id": "ven-1976-nacionalizacao",
+    "data": "1976-01-01",
+    "titulo": "Nacionalização do petróleo",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 1º de janeiro de 1976, o governo de Carlos Andrés Pérez assume o controle das concessões das companhias estrangeiras, e a Petróleos de Venezuela, criada em 1975, passa a operar a indústria. A nacionalização vem depois do primeiro choque do petróleo, quando a receita por barril multiplica por quatro, e é apresentada como a recuperação do subsolo. O Estado passa a usar a renda para subsidiar alimentos, gasolina e câmbio, e a dívida externa cresce para financiar obras e importações.",
+    "fontes": [
+      "coronil-estado-magico",
+      "ewell-venezuela"
+    ]
+  },
+  {
+    "id": "ven-1989-caracazo",
+    "data": "1989-02-27",
+    "titulo": "O Caracazo",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 27 de fevereiro de 1989, depois do anúncio de aumento da gasolina e das passagens dentro do pacote de ajuste do governo de Carlos Andrés Pérez, protestos começam em Guarenas e se espalham por Caracas e outras cidades. Saques e confrontos levam o governo a suspender as garantias constitucionais e a enviar o exército às ruas, e o número de mortos é estimado em centenas, com versões que passam de mil. O episódio abala o pacto de Punto Fijo, e a partir dele cresce a rejeição aos partidos que o sustentavam.",
+    "fontes": [
+      "ewell-venezuela"
+    ]
+  },
+  {
+    "id": "ven-1992-fevereiro",
+    "data": "1992-02-04",
+    "titulo": "Tentativa de golpe de 4 de fevereiro",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Na madrugada de 4 de fevereiro de 1992, o tenente-coronel Hugo Chávez e outros oficiais tentam tomar o palácio de Miraflores e bases militares em várias cidades, num golpe que fracassa em poucas horas com dezenas de mortos. Chávez aparece na televisão pedindo aos companheiros que se rendam e diz que os objetivos não foram alcançados \"por ahora\", frase que o torna conhecido. Ele é preso e anistiado em 1994, e a tentativa mostra o desgaste do sistema de partidos que o Caracazo tinha exposto.",
+    "fontes": [
+      "ewell-venezuela"
+    ]
+  },
+  {
+    "id": "ven-1999-constituicao",
+    "data": "1999-12-15",
+    "titulo": "Referendo aprova a constituição bolivariana",
+    "ponto": [
+      -66.9,
+      10.49
+    ],
+    "paises": [
+      "VEN"
+    ],
+    "textoMdx": "Em 15 de dezembro de 1999, um referendo aprova a nova constituição redigida pela Assembleia Constituinte eleita em julho, com cerca de 72% dos votos válidos. O texto muda o nome do país para República Bolivariana da Venezuela, amplia o mandato presidencial para seis anos com reeleição imediata, cria o referendo revogatório e reconhece direitos dos povos indígenas. Chávez, eleito em 1998 com 56% dos votos, assume em fevereiro de 1999 e passa a governar com base no texto novo.",
+    "fontes": [
+      "coronil-estado-magico"
+    ]
+  }
+]

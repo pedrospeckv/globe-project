@@ -1,0 +1,237 @@
+[
+  {
+    "id": "can-1608-fundacao-quebec",
+    "data": "1608-07-03",
+    "titulo": "Champlain funda Quebec",
+    "ponto": [
+      -71.21,
+      46.81
+    ],
+    "paises": [
+      "CAN",
+      "FRA"
+    ],
+    "textoMdx": "Samuel de Champlain desembarca junto ao antigo sítio de Stadaconé, no rio São Lourenço, e ergue a \"Habitation\", posto fortificado de comércio de peles. Quebec é o primeiro assentamento francês permanente no vale do São Lourenço e a capital da Nova França. A aliança que Champlain faz com wendats, algonquinos e montanheses contra os haudenosaunee orienta a política da colônia no século seguinte.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1759-planicies-abraao",
+    "data": "1759-09-13",
+    "titulo": "Batalha das Planícies de Abraão",
+    "ponto": [
+      -71.22,
+      46.8
+    ],
+    "paises": [
+      "CAN",
+      "GBR",
+      "FRA"
+    ],
+    "textoMdx": "O exército britânico de James Wolfe sobe as falésias a oeste de Quebec durante a noite e derrota as tropas de Montcalm nas Planícies de Abraão, numa batalha de menos de uma hora em que os dois generais morrem. A cidade se rende dias depois, e Montreal cai em 1760. Pelo Tratado de Paris de 1763, a França cede o Canadá à Grã-Bretanha.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1783-legalistas-saint-john",
+    "data": "1783-05-18",
+    "titulo": "Legalistas desembarcam na foz do Saint John",
+    "ponto": [
+      -66.06,
+      45.27
+    ],
+    "paises": [
+      "CAN",
+      "USA",
+      "GBR"
+    ],
+    "textoMdx": "Uma frota vinda de Nova York desembarca na foz do rio Saint John milhares de colonos fiéis à Coroa britânica, que deixam os Estados Unidos depois da independência. Cerca de 30 mil legalistas chegam à Nova Escócia, e a pressão deles leva à criação da província de Nova Brunswick em 1784. Outros se instalam às margens do lago Ontário, origem do Alto Canadá anglófono.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1837-batalha-saint-denis",
+    "data": "1837-11-23",
+    "titulo": "Batalha de Saint-Denis",
+    "ponto": [
+      -73.16,
+      45.78
+    ],
+    "paises": [
+      "CAN",
+      "GBR"
+    ],
+    "textoMdx": "Patriotas do Baixo Canadá, comandados por Wolfred Nelson, repelem em Saint-Denis uma coluna do exército britânico, na primeira batalha da rebelião contra o governo colonial. As derrotas seguintes, em Saint-Charles e Saint-Eustache, encerram o levante. Londres envia Lorde Durham, cujo relatório recomenda unir as duas colônias, o que o Ato de União, em vigor desde 1841, realiza.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1867-confederacao",
+    "data": "1867-07-01",
+    "titulo": "Nasce o Domínio do Canadá",
+    "ponto": [
+      -75.7,
+      45.42
+    ],
+    "paises": [
+      "CAN",
+      "GBR"
+    ],
+    "textoMdx": "Entra em vigor o Ato da América do Norte Britânica, que une a Província do Canadá, dividida em Ontário e Quebec, à Nova Escócia e à Nova Brunswick no Domínio do Canadá, com capital em Ottawa. O ato reparte as competências entre o governo federal e as províncias e garante o uso do francês no Parlamento e nos tribunais de Quebec. John A. Macdonald é o primeiro primeiro-ministro.",
+    "fontes": [
+      "ato-britanico-america-norte-1867",
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1876-lei-dos-indios",
+    "data": "1876-04-12",
+    "titulo": "Aprovação da Lei dos Índios",
+    "ponto": [
+      -75.7,
+      45.42
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "O Parlamento aprova a Lei dos Índios, que reúne num só texto o controle federal sobre as Primeiras Nações: define quem tem o status de \"índio\", administra as reservas e substitui governos tradicionais por conselhos sob tutela do governo. A lei é a base legal das escolas residenciais, que emendas posteriores tornam obrigatórias, e continua em vigor.",
+    "fontes": [
+      "trc-canada"
+    ]
+  },
+  {
+    "id": "can-1885-ultimo-cravo",
+    "data": "1885-11-07",
+    "titulo": "Último cravo da Canadian Pacific Railway",
+    "ponto": [
+      -118.63,
+      50.98
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "Donald Smith crava o último prego da Canadian Pacific Railway em Craigellachie, nas montanhas da Colúmbia Britânica, e completa a ligação ferroviária entre Montreal e o Pacífico. A ferrovia era a condição posta pela Colúmbia Britânica para entrar na confederação, em 1871, e abre as pradarias à imigração em massa das décadas seguintes.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1885-execucao-riel",
+    "data": "1885-11-16",
+    "titulo": "Enforcamento de Louis Riel",
+    "ponto": [
+      -104.62,
+      50.45
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "Louis Riel, líder métis da resistência do Noroeste, é enforcado em Regina depois de condenado por alta traição. A revolta de março a maio de 1885 tinha sido derrotada em Batoche por tropas enviadas pela nova ferrovia. O enforcamento divide o país entre o Quebec francófono e católico, que vê Riel como mártir, e o Ontário protestante, e enfraquece os conservadores de Macdonald no Quebec.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1949-terra-nova",
+    "data": "1949-03-31",
+    "titulo": "Terra Nova entra na confederação",
+    "ponto": [
+      -52.71,
+      47.56
+    ],
+    "paises": [
+      "CAN",
+      "GBR"
+    ],
+    "textoMdx": "A Terra Nova, domínio britânico que tinha entregado o autogoverno a uma comissão nomeada por Londres em 1934, depois da falência, entra na confederação como décima província. A união vem depois de dois referendos em 1948, o segundo vencido pela confederação com 52% dos votos, em campanha liderada por Joey Smallwood, que se torna o primeiro premier da província.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1980-referendo-quebec",
+    "data": "1980-05-20",
+    "titulo": "Primeiro referendo sobre a soberania do Quebec",
+    "ponto": [
+      -71.21,
+      46.81
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "O governo do Partido Quebequense, de René Lévesque, pede aos eleitores mandato para negociar com Ottawa a \"soberania-associação\". O não vence com 59,6% dos votos. Durante a campanha, Pierre Trudeau promete renovar o federalismo, promessa que ele apresenta como cumprida com a repatriação da constituição em 1982, feita sem o acordo do Quebec.",
+    "fontes": [
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1982-ato-constitucional",
+    "data": "1982-04-17",
+    "titulo": "Proclamação do Ato Constitucional de 1982",
+    "ponto": [
+      -75.7,
+      45.42
+    ],
+    "paises": [
+      "CAN",
+      "GBR"
+    ],
+    "textoMdx": "A rainha Elizabeth II proclama em Ottawa o Ato Constitucional de 1982, que transfere ao Canadá o poder de emendar a própria constituição, até então exercido pelo Parlamento britânico. O ato inclui a Carta de Direitos e Liberdades e reconhece os direitos ancestrais e de tratado dos povos aborígenes. O governo do Quebec recusa o acordo, firmado entre Ottawa e as outras nove províncias.",
+    "fontes": [
+      "ato-constitucional-1982",
+      "morton-historia-canada"
+    ]
+  },
+  {
+    "id": "can-1995-referendo-quebec",
+    "data": "1995-10-30",
+    "titulo": "Segundo referendo sobre a soberania do Quebec",
+    "ponto": [
+      -71.21,
+      46.81
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "No segundo referendo sobre a soberania do Quebec, o não vence por 50,58% contra 49,42%, diferença de cerca de 54 mil votos. Em resposta, o governo federal pede um parecer à Suprema Corte, que decide em 1998 que o Quebec não pode se separar de forma unilateral, mas que uma maioria clara a uma pergunta clara obriga as partes a negociar.",
+    "fontes": [
+      "corte-suprema-secessao-quebec"
+    ]
+  },
+  {
+    "id": "can-1999-nunavut",
+    "data": "1999-04-01",
+    "titulo": "Criação do território de Nunavut",
+    "ponto": [
+      -68.52,
+      63.75
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "Entra em vigor a divisão prevista na Lei do Nunavut, de 1993, que separa dos Territórios do Noroeste a porção oriental do Ártico e cria o território de Nunavut, com capital em Iqaluit. A divisão acompanha o acordo de reivindicação territorial firmado no mesmo ano com os inuit, maioria da população da região, que passam a eleger uma assembleia e um governo territorial próprios.",
+    "fontes": [
+      "lei-nunavut-1993"
+    ]
+  },
+  {
+    "id": "can-2008-pedido-desculpas",
+    "data": "2008-06-11",
+    "titulo": "Pedido de desculpas pelas escolas residenciais",
+    "ponto": [
+      -75.7,
+      45.42
+    ],
+    "paises": [
+      "CAN"
+    ],
+    "textoMdx": "Na Câmara dos Comuns, o primeiro-ministro Stephen Harper pede desculpas em nome do governo aos ex-alunos das escolas residenciais, por onde passaram cerca de 150 mil crianças indígenas desde o século XIX. O pedido vem depois do acordo de indenização de 2006 e antecede o trabalho da Comissão da Verdade e Reconciliação, que em 2015 descreve o sistema como genocídio cultural.",
+    "fontes": [
+      "trc-canada"
+    ]
+  }
+]

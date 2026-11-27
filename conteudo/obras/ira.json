@@ -1,0 +1,65 @@
+[
+  {
+    "id": "irn-1937-buf-e-kur",
+    "titulo": "A coruja cega",
+    "tituloOriginal": "Buf-e kur",
+    "autor": "Sadegh Hedayat",
+    "data": "1937",
+    "paises": [
+      "IRN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Monólogo de um homem solitário em Teerã, impresso em Bombaim em edição limitada e marcado como não destinado à venda no Irã. Só circulou em Teerã em 1941, depois da abdicação de Reza Xá, e é um dos clássicos da prosa persa do período Pahlavi.",
+    "fontes": [
+      "iranica-buf-e-kur"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irn-1968-mahi-siyah-kuchulu",
+    "titulo": "O pequeno peixe negro",
+    "tituloOriginal": "Mahi-ye siyah-e kuchulu",
+    "autor": "Samad Behrangi",
+    "data": "1968",
+    "paises": [
+      "IRN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Fábula de um peixe pequeno que deixa o lago para conhecer o mundo, escrita por Samad Behrangi, professor. Publicada em 1968, costuma ser lida como crítica ao atraso das aldeias sob a monarquia Pahlavi.",
+    "fontes": [
+      "iranica-behrangi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irn-1969-savushun",
+    "titulo": "Savushun",
+    "autor": "Simin Daneshvar",
+    "data": "1969",
+    "paises": [
+      "IRN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre uma família de proprietários de Shiraz durante a ocupação aliada do sul do Irã na Segunda Guerra, narrado pela mulher do proprietário. Simin Daneshvar, frequentemente chamada de primeira romancista iraniana, o publicou em 1969, sob a monarquia Pahlavi.",
+    "fontes": [
+      "iranica-savushun"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irn-1989-zanan-bedun-e-mardan",
+    "titulo": "Mulheres sem homens",
+    "tituloOriginal": "Zanan-e bedun-e mardan",
+    "autor": "Shahrnush Parsipur",
+    "data": "1989",
+    "paises": [
+      "IRN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Cinco mulheres fogem de casamentos violentos e de uma sociedade que as sufoca, e montam um refúgio num jardim fora de Teerã. Novela de treze partes encadeadas, publicada em persa em 1989, com título tomado de Hemingway; a autora foi presa depois da publicação.",
+    "fontes": [
+      "booker-mulheres-sem-homens"
+    ],
+    "eventos": []
+  }
+]

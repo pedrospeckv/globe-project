@@ -1,0 +1,50 @@
+[
+  {
+    "id": "svk-1824-slavy-dcera",
+    "titulo": "A filha de Sláva",
+    "tituloOriginal": "Slávy dcera",
+    "autor": "Ján Kollár",
+    "data": "1824",
+    "paises": [
+      "SVK"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de sonetos do pastor luterano Ján Kollár, impressa em Pest em 1824 com cerca de 150 peças, a partir dos 86 sonetos de 1821. Escrita sob o Reino da Hungria, traz o ideal de uma unidade eslava, e costuma ser lida como marco do romantismo eslavo.",
+    "fontes": [
+      "universalis-kollar"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svk-1927-zivy-bic",
+    "titulo": "O chicote vivo",
+    "tituloOriginal": "Živý bič",
+    "autor": "Milo Urban",
+    "data": "1927-12",
+    "paises": [
+      "SVK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Milo Urban publicado em dezembro de 1927 na coleção de jovens autores da editora Mazáč, com ajuda de Ján Smrek. Trata da aldeia e da mudança social na primeira República da Tchecoslováquia, e a crítica costuma apontá-lo como início do romance eslovaco moderno.",
+    "fontes": [
+      "litcentrum-urban"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svk-1959-smrt-engelchen",
+    "titulo": "A morte se chama Engelchen",
+    "tituloOriginal": "Smrť sa volá Engelchen",
+    "autor": "Ladislav Mňačko",
+    "data": "1959",
+    "paises": [
+      "SVK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ladislav Mňačko sobre a guerrilha antinazista na fronteira eslovaco-morávia no fim da Segunda Guerra, narrado por um partisan ferido. Publicado em 1959, na Tchecoslováquia socialista, foi levado ao cinema em 1963 por Ján Kadár e Elmar Klos.",
+    "fontes": [
+      "vle-mnacko"
+    ],
+    "eventos": []
+  }
+]

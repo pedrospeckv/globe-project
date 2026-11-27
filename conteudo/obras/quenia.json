@@ -1,0 +1,102 @@
+[
+  {
+    "id": "ken-1977-petals-of-blood",
+    "titulo": "Pétalas de sangue",
+    "tituloOriginal": "Petals of Blood",
+    "autor": "Ngũgĩ wa Thiong'o",
+    "data": "1977",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance sobre personagens de uma cidade do Quênia independente, em que camponeses e operários são explorados por empresas estrangeiras e por uma burguesia local. Publicado pela Heinemann em 1977, saiu pouco antes de o autor ser preso, em 1977 e 1978.",
+    "fontes": [
+      "britannica-petals-of-blood"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ken-1980-caitaani-mutharaba-ini",
+    "titulo": "O diabo na cruz",
+    "tituloOriginal": "Caitaani Mutharaba-ini",
+    "autor": "Ngũgĩ wa Thiong'o",
+    "data": "1980",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance escrito em gikuyu, língua em que o autor passou a escrever depois de 1977. Segundo relatos dele, foi redigido na prisão, em papel higiênico. Publicado em 1980 e traduzido para o inglês em 1982, é lido como crítica ao neocolonialismo do Quênia pós-independência.",
+    "fontes": [
+      "britannica-ngugi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ken-1938-facing-mount-kenya",
+    "titulo": "Diante do monte Quênia",
+    "tituloOriginal": "Facing Mount Kenya",
+    "autor": "Jomo Kenyatta",
+    "data": "1938",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Estudo de Jomo Kenyatta sobre a vida tradicional dos quicuio, publicado em 1938. Nasceu da tese que ele reviu ao estudar antropologia com Bronisław Malinowski, em Londres. O Quênia era colônia britânica, e em 1932 Kenyatta já tinha testemunhado sobre as reivindicações de terra dos quicuio.",
+    "fontes": [
+      "britannica-jomo-kenyatta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ken-1967-a-grain-of-wheat",
+    "titulo": "Um grão de trigo",
+    "tituloOriginal": "A Grain of Wheat",
+    "autor": "Ngũgĩ wa Thiong'o",
+    "data": "1967",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ngũgĩ wa Thiong'o publicado em 1967. Segue Mugo, sozinho, lavrando a terra depois de ter atuado na revolta Mau Mau, com um segredo: ele chegou a se ver como o Moisés do seu povo. O livro trata das questões sociais, morais e raciais da luta pela independência e do que veio a seguir.",
+    "fontes": [
+      "gikandi-mwangi-literatura-africana-oriental",
+      "britannica-ngugi"
+    ],
+    "eventos": [
+      "ken-1952-emergencia",
+      "ken-1963-independencia"
+    ]
+  },
+  {
+    "id": "ken-2004-murogi-wa-kagogo",
+    "titulo": "O mago do corvo",
+    "tituloOriginal": "Mũrogi wa Kagogo",
+    "autor": "Ngũgĩ wa Thiong'o",
+    "data": "2004",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ngũgĩ wa Thiong'o publicado em gikuyu em 2004, com o título Mũrogi wa Kagogo, e vertido ao inglês como Wizard of the Crow. A fantasia e a sátira incidem sobre a herança colonial, numa república africana imaginária, a Aburíria, e numa cultura que se apresenta como descolonizada. Naquele ano ele voltou do exílio para promover o livro.",
+    "fontes": [
+      "britannica-ngugi"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ken-2010-dreams-in-a-time-of-war",
+    "titulo": "Sonhos em tempo de guerra",
+    "tituloOriginal": "Dreams in a Time of War",
+    "autor": "Ngũgĩ wa Thiong'o",
+    "data": "2010",
+    "paises": [
+      "KEN"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias de infância de Ngũgĩ wa Thiong'o, publicadas em 2010, sobre Limuru, onde ele nasceu em 1938. Saíram no Quênia já multipartidário. A peça Ngaahika Ndeenda (1977), escrita com Ngũgĩ wa Mirii, levou a um ano de detenção sem julgamento; outra peça proibida, depois, o levou ao exílio.",
+    "fontes": [
+      "britannica-ngugi"
+    ],
+    "eventos": []
+  }
+]

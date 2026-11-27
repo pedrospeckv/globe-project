@@ -1,0 +1,237 @@
+[
+  {
+    "id": "acordo-geral-de-paz-de-roma",
+    "data": "1992-10-04",
+    "titulo": "Acordo Geral de Paz de Roma",
+    "ponto": [
+      12.48,
+      41.9
+    ],
+    "paises": [
+      "ITA",
+      "MOZ"
+    ],
+    "textoMdx": "O fim de quinze anos de guerra é negociado em Roma com mediação inesperada: a Comunidade de Santo Egídio, associação leiga católica, conduz as conversas. O acordo desmobiliza as duas forças e abre caminho para as eleições de 1994.",
+    "fontes": [
+      "acordo-roma-mocambique-1992"
+    ]
+  },
+  {
+    "id": "ita-962-coroacao-de-otao",
+    "data": "962-02-02",
+    "titulo": "Otão I é coroado imperador em Roma",
+    "ponto": [
+      12.45,
+      41.9
+    ],
+    "paises": [
+      "ITA",
+      "DEU"
+    ],
+    "textoMdx": "O papa João XII coroa o rei saxão Otão I imperador na basílica de São Pedro. A coroa imperial passa a acompanhar a do reino germânico, e o norte da península entra na órbita de um império com sede do outro lado dos Alpes. A disputa entre imperador e papa pelo controle da Itália começa aqui e atravessa os quatro séculos seguintes, entre guelfos e gibelinos.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1527-saque-de-roma",
+    "data": "1527-05-06",
+    "titulo": "O Saque de Roma",
+    "ponto": [
+      12.48,
+      41.9
+    ],
+    "paises": [
+      "ITA",
+      "ESP",
+      "DEU"
+    ],
+    "textoMdx": "Tropas de Carlos V, sem soldo e sem comando depois que o seu general morre no assalto às muralhas, tomam Roma e a saqueiam por meses. O papa Clemente VII se refugia no Castelo de Sant'Angelo e se rende em junho. Três anos depois, o mesmo papa coroa Carlos V imperador em Bolonha, e a Espanha dos Habsburgo passa a dominar a península até o começo do século XVIII.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1859-solferino",
+    "data": "1859-06-24",
+    "titulo": "Batalha de Solferino",
+    "ponto": [
+      10.57,
+      45.37
+    ],
+    "paises": [
+      "ITA",
+      "FRA",
+      "AUT"
+    ],
+    "textoMdx": "França e Piemonte-Sardenha derrotam o exército austríaco em Solferino e San Martino, ao sul do lago de Garda, com Napoleão III e Francisco José no comando. São quase 300 mil homens em campo num só dia, e as baixas dos dois lados chegam perto de 40 mil. Henry Dunant, que socorre feridos na cidade vizinha de Castiglione, escreve o relato que propõe sociedades neutras de socorro: a origem da Cruz Vermelha.",
+    "fontes": [
+      "duggan-historia-italia",
+      "dunant-souvenir-solferino-1862"
+    ]
+  },
+  {
+    "id": "ita-1859-villafranca",
+    "data": "1859-07-11",
+    "titulo": "Armistício de Villafranca",
+    "ponto": [
+      10.84,
+      45.35
+    ],
+    "paises": [
+      "ITA",
+      "FRA",
+      "AUT"
+    ],
+    "textoMdx": "Dezessete dias depois de Solferino, Napoleão III e Francisco José acertam a paz em Villafranca sem consultar o aliado piemontês. A Áustria entrega quase toda a Lombardia à França, que a repassa ao Piemonte; o Vêneto continua com Viena. Cavour, que contava com as duas províncias, deixa o governo em protesto. Os italianos queriam mais, e o Vêneto só muda de mãos em 1866.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1860-desembarque-dos-mil",
+    "data": "1860-05-11",
+    "titulo": "Os Mil desembarcam em Marsala",
+    "ponto": [
+      12.44,
+      37.8
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Garibaldi desembarca em Marsala, no oeste da Sicília, com pouco mais de mil voluntários de camisa vermelha, para apoiar uma revolta contra o Reino das Duas Sicílias. Em quatro meses toma a ilha e entra em Nápoles. Em outubro, plebiscitos aprovam a anexação ao Piemonte, e Garibaldi entrega a conquista a Vítor Emanuel II no encontro de Teano.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1861-reino-da-italia",
+    "data": "1861-03-17",
+    "titulo": "Proclamação do Reino da Itália",
+    "ponto": [
+      7.69,
+      45.07
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "O parlamento reunido em Turim proclama Vítor Emanuel II rei da Itália. O novo Estado estende ao resto da península as leis, a moeda e a administração centralizada do Piemonte, e o voto fica restrito a cerca de 2% da população. Ficam de fora o Vêneto, ainda austríaco, e Roma, protegida por uma guarnição francesa.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1870-tomada-de-roma",
+    "data": "1870-09-20",
+    "titulo": "Tomada de Roma pela Porta Pia",
+    "ponto": [
+      12.5,
+      41.91
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Com a guarnição francesa chamada de volta para a guerra contra a Prússia, tropas italianas abrem uma brecha na muralha junto à Porta Pia e entram em Roma. Um plebiscito em outubro aprova a anexação, e a cidade vira capital em 1871. Pio IX não reconhece o novo Estado, declara-se prisioneiro no Vaticano, e a Santa Sé orienta os católicos a não votar nas eleições nacionais.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1915-entrada-na-guerra",
+    "data": "1915-05-23",
+    "titulo": "A Itália entra na Primeira Guerra",
+    "ponto": [
+      12.48,
+      41.9
+    ],
+    "paises": [
+      "ITA",
+      "AUT"
+    ],
+    "textoMdx": "Depois de negociar com os dois lados, a Itália declara guerra à Áustria-Hungria em troca das promessas territoriais do Tratado de Londres, assinado em segredo em abril. A maioria do parlamento era neutralista: a entrada sai do rei, do governo Salandra e das manifestações de rua do \"maio radioso\". A guerra custa à Itália mais de 600 mil mortos.",
+    "fontes": [
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1922-marcha-sobre-roma",
+    "data": "1922-10-28",
+    "titulo": "Marcha sobre Roma",
+    "ponto": [
+      12.48,
+      41.9
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Colunas de camisas-negras convergem para Roma. O primeiro-ministro Facta pede estado de sítio, e o rei Vítor Emanuel III se recusa a assiná-lo; no dia seguinte, encarrega Mussolini de formar governo. A marcha não toma o poder pela força: o poder é entregue a um partido com 35 deputados, e Mussolini chega de Milão de trem.",
+    "fontes": [
+      "gilbert-mussolini-fascismo",
+      "duggan-historia-italia"
+    ]
+  },
+  {
+    "id": "ita-1929-pactos-de-latrao",
+    "data": "1929-02-11",
+    "titulo": "Pactos de Latrão",
+    "ponto": [
+      12.51,
+      41.89
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Mussolini e o cardeal Gasparri assinam no Palácio de Latrão os acordos que criam o Estado da Cidade do Vaticano, fazem do catolicismo a religião do Estado e indenizam a Santa Sé pelos territórios perdidos em 1870. Fecha-se a questão romana, aberta havia quase sessenta anos, e o regime ganha o apoio da Igreja.",
+    "fontes": [
+      "trattato-lateranense-1929"
+    ]
+  },
+  {
+    "id": "ita-1943-queda-de-mussolini",
+    "data": "1943-07-25",
+    "titulo": "Queda de Mussolini",
+    "ponto": [
+      12.5,
+      41.93
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Duas semanas depois do desembarque aliado na Sicília, o Grande Conselho do Fascismo aprova de madrugada uma moção contra Mussolini. Horas mais tarde, o rei o destitui e manda prendê-lo na saída da audiência. O governo do marechal Badoglio negocia em segredo o armistício com os Aliados, anunciado em 8 de setembro, e a Alemanha ocupa o centro e o norte do país.",
+    "fontes": [
+      "ginsborg-italia-contemporanea"
+    ]
+  },
+  {
+    "id": "ita-1946-referendo-republica",
+    "data": "1946-06-02",
+    "titulo": "Referendo escolhe a república",
+    "ponto": [
+      12.48,
+      41.89
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "No primeiro voto nacional aberto às mulheres, os italianos escolhem a república contra a monarquia por 54% a 46%. O país se divide ao meio: o norte vota república, o sul vota monarquia, com maioria monárquica em Nápoles. Humberto II, rei havia um mês, parte para o exílio em Portugal.",
+    "fontes": [
+      "ginsborg-italia-contemporanea"
+    ]
+  },
+  {
+    "id": "ita-1992-mani-pulite",
+    "data": "1992-02-17",
+    "titulo": "Prisão de Mario Chiesa abre a Mani Pulite",
+    "ponto": [
+      9.19,
+      45.46
+    ],
+    "paises": [
+      "ITA"
+    ],
+    "textoMdx": "Mario Chiesa, dirigente socialista de um asilo de Milão, é preso em flagrante com uma propina. A investigação que começa ali, Mani Pulite, atinge em dois anos milhares de políticos e empresários e expõe o financiamento dos partidos por propina, a Tangentopoli. A Democracia Cristã, no governo desde 1946, e o Partido Socialista se dissolvem em 1994.",
+    "fontes": [
+      "ginsborg-italy-discontents"
+    ]
+  }
+]

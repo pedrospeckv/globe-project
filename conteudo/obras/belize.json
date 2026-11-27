@@ -1,0 +1,102 @@
+[
+  {
+    "id": "blz-1982-beka-lamb",
+    "titulo": "Beka Lamb",
+    "tituloOriginal": "Beka Lamb",
+    "autor": "Zee Edgell",
+    "data": "1982",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Zee Edgell, passado na Cidade de Belize nos anos 1950, quando o país era a colônia de Honduras Britânica. Acompanha Beka Lamb, de 14 anos, enquanto o movimento nacionalista cresce. Saiu em 1982, um ano depois da independência.",
+    "fontes": [
+      "britannica-edgell"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blz-1969-knocking-our-own-ting",
+    "titulo": "A bater no que é nosso",
+    "tituloOriginal": "Knocking Our Own Ting",
+    "autor": "Evan X Hyde",
+    "data": "1969",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Sátira histórica de 1969 sobre a Batalha de St. George's Caye, de 1798, que o calendário de Honduras Britânica comemorava como origem da nação. Hyde tinha voltado de Dartmouth em 1968 e presidia a United Black Association for Development. O texto discute essa festa dos baymen no autogoverno, com a reivindicação da Guatemala ainda aberta.",
+    "fontes": [
+      "twigg-understanding-belize"
+    ],
+    "eventos": [
+      "blz-1798-batalha-st-georges-caye"
+    ]
+  },
+  {
+    "id": "blz-1971-north-amerikkkan-blues",
+    "titulo": "Blues norte-americano",
+    "tituloOriginal": "North Amerikkkan Blues",
+    "autor": "Evan X Hyde",
+    "data": "1971",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Relato de 1971 sobre os anos de Hyde no Dartmouth College, em New Hampshire, onde entrou em 1966 e se formou em 1968. O triplo k do título vem do Black Power que ele conheceu nos Estados Unidos. De volta a Belize City, presidia a UBAD e editava o Amandala, fundado em 1969. O livro sai no autogoverno, antes da independência.",
+    "fontes": [
+      "twigg-understanding-belize"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blz-1975-feelings",
+    "titulo": "Sentimentos",
+    "tituloOriginal": "Feelings",
+    "autor": "Evan X Hyde",
+    "data": "1975",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "conto",
+    "textoMdx": "Volume de peças de ficção publicado em 1975, depois do fim da UBAD em 1974. Hyde tinha passado a se dedicar ao jornal Amandala, de Belize City. O livro reúne narrativas curtas, distinto dos panfletos de 1969 a 1972. Alan Twigg registra esses títulos no guia histórico de Belize, nas páginas em que trata de Hyde e da imprensa.",
+    "fontes": [
+      "twigg-understanding-belize"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blz-1991-em-tempos-como-estes",
+    "titulo": "Em tempos como estes",
+    "tituloOriginal": "In Times Like These",
+    "autor": "Zee Edgell",
+    "data": "1991",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Segundo romance de Zee Edgell, de 1991. A protagonista dirige a pasta de assuntos da mulher num Belize à beira da independência, cargo que a autora ocupou de 1981 a 1987. O livro sai dez anos depois de Beka Lamb, com o país já independente, a capital em Belmopan desde 1970 e o nome Belize desde 1973.",
+    "fontes": [
+      "moody-freeman-edgell-2016"
+    ],
+    "eventos": [
+      "blz-1981-independencia"
+    ]
+  },
+  {
+    "id": "blz-2007-o-tempo-e-o-rio",
+    "titulo": "O tempo e o rio",
+    "tituloOriginal": "Time and the River",
+    "autor": "Zee Edgell",
+    "data": "2007",
+    "paises": [
+      "BLZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2007, na coleção Caribbean Writers da Heinemann. Acompanha Leah Lawson, escravizada nos campos de corte de mogno, que pelo casamento passa a ser senhora de escravos, inclusive de parentes. O enredo usa revoltas de cativos da antiga colonização madeireira, o trabalho que sustentou o assentamento britânico antes de Honduras Britânica.",
+    "fontes": [
+      "moody-freeman-edgell-2016"
+    ],
+    "eventos": []
+  }
+]
