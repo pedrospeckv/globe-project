@@ -12,6 +12,8 @@ import { Evento } from "./evento";
 import { Episodio } from "./episodio";
 import { Eleicao } from "./eleicao";
 import { Nota } from "./nota";
+import { Conexao } from "./conexao";
+import { Obra } from "./obra";
 import type { Acervo } from "./integridade";
 
 async function lerJsonDoDiretorio<T extends z.ZodTypeAny>(
@@ -74,6 +76,8 @@ export async function carregarAcervo(raiz: string): Promise<Acervo> {
     notas,
     ilhas,
     nacoes,
+    conexoes,
+    obras,
   ] = await Promise.all([
     lerJsonDoDiretorio(path.join(raiz, "fontes"), Fonte),
     lerJsonDoDiretorio(path.join(raiz, "paises"), Pais),
@@ -86,6 +90,8 @@ export async function carregarAcervo(raiz: string): Promise<Acervo> {
     lerJsonDoDiretorio(path.join(raiz, "notas"), Nota),
     lerJsonDoDiretorio(path.join(raiz, "ilhas"), Ilha),
     lerJsonDoDiretorio(path.join(raiz, "nacoes"), Nacao),
+    lerJsonDoDiretorio(path.join(raiz, "conexoes"), Conexao),
+    lerJsonDoDiretorio(path.join(raiz, "obras"), Obra),
   ]);
   return {
     fontes,
@@ -99,5 +105,7 @@ export async function carregarAcervo(raiz: string): Promise<Acervo> {
     notas,
     ilhas,
     nacoes,
+    conexoes,
+    obras,
   };
 }

@@ -61,6 +61,11 @@ describe("dossiê de país", () => {
     // O detalhe dos Estados mora na página do período; aqui só a marca.
     const { container } = await dossie("DEU");
     expect(container.textContent).toContain("Estados neste território");
+    // Os eventos citam a RDA pelo nome (fundação, queda do Muro); a regra
+    // vale para o índice de períodos, então a seção de eventos sai da conta.
+    [...container.querySelectorAll("section")]
+      .find((s) => s.querySelector("h2")?.textContent === "Eventos")
+      ?.remove();
     expect(container.textContent).not.toContain("República Democrática Alemã");
   });
 

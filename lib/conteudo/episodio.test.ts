@@ -139,6 +139,7 @@ describe("integridade cruzando arquivos", () => {
     notas: [],
     ilhas: [],
   nacoes: [],
+  conexoes: [],
   };
 
   it("acusa país que não está no atlas", () => {
@@ -198,6 +199,7 @@ describe("o episódio no espaço de nomes das ligações", () => {
       notas: [],
       ilhas: [],
   nacoes: [],
+  conexoes: [],
     });
     expect(alvos["teste"]).toEqual({
       id: "teste",
@@ -229,6 +231,7 @@ describe("o episódio no espaço de nomes das ligações", () => {
       notas: [],
       ilhas: [],
   nacoes: [],
+  conexoes: [],
     });
     expect(erros.some((er) => er.includes("lugar-nenhum"))).toBe(true);
   });

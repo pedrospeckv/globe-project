@@ -7,6 +7,7 @@ import { Prosa } from "@/components/conteudo/Prosa";
 import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { eventosDoPeriodo } from "@/lib/conteudo/evento";
+import { obrasDoPeriodo, ROTULO_GENERO } from "@/lib/conteudo/obra";
 import { episodiosDoPeriodo, imagensDe } from "@/lib/conteudo/episodio";
 import { nacoesDoPeriodo } from "@/lib/conteudo/nacao";
 import { figurasDoPeriodo } from "@/lib/conteudo/figura";
@@ -53,6 +54,7 @@ export default async function PeriodoPage({
 
   const fontes = acervo.fontes.filter((f) => periodo.fontes.includes(f.id));
   const eventos = eventosDoPeriodo(acervo.eventos, iso, periodo);
+  const obras = obrasDoPeriodo(acervo.obras ?? [], iso, periodo);
   const figuras = figurasDoPeriodo(acervo.figuras, iso, periodo);
   const notas = notasDoAlvo(acervo.notas, periodo.id);
   const episodios = episodiosDoPeriodo(acervo.episodios, periodo.id);
@@ -175,6 +177,52 @@ export default async function PeriodoPage({
                 ))}
               </ol>
             </div>
+          </section>
+        )}
+
+        {obras.length > 0 && (
+          /*
+            O que se escrevia no período, não o que se escreveu depois sobre
+            ele: a obra mora no ano da publicação. Cartão sem link, como o de
+            episódio, porque a obra não tem página própria — ainda.
+          */
+          <section className="mb-16 md:mb-20">
+            <div className="mb-6 border-b border-zinc-800 pb-4">
+              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
+                Literatura
+              </h2>
+              <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
+                ESCRITA NESTE PERÍODO
+              </p>
+            </div>
+            <ul className="space-y-3">
+              {obras.map((o) => (
+                <li
+                  key={o.id}
+                  className="rounded-lg border border-zinc-800 bg-zinc-900/60 p-5"
+                >
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <span className="font-serif text-xl text-zinc-50 [text-wrap:balance]">
+                      {o.titulo}
+                      {o.tituloOriginal && (
+                        <span className="ml-2 text-base italic text-zinc-500">
+                          {o.tituloOriginal}
+                        </span>
+                      )}
+                    </span>
+                    <span className="shrink-0 font-mono text-[10px] tracking-wider text-amber-500/70">
+                      {rotuloDeData(o.data)} · {ROTULO_GENERO[o.genero].toUpperCase()}
+                    </span>
+                  </div>
+                  <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
+                    {o.autor}
+                  </p>
+                  <div className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-400 [text-wrap:balance]">
+                    <Prosa texto={o.textoMdx} alvos={alvos} />
+                  </div>
+                </li>
+              ))}
+            </ul>
           </section>
         )}
 

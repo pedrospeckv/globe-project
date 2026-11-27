@@ -3,14 +3,18 @@ import type { Figura } from "./figura";
 import type { Pais } from "./pais";
 import type { Viagem } from "./viagem";
 import type { Indicador } from "./indicador";
-import type { Evento } from "./evento";
+import { eventosDoPais, eventosDoPeriodo, type Evento } from "./evento";
+import { anoDe } from "./primitivos";
 import type { Episodio } from "./episodio";
 import type { Eleicao } from "./eleicao";
 import type { Nota } from "./nota";
 import type { Ilha } from "./ilha";
 import type { Nacao } from "./nacao";
-// `ligacoes` importa só o TIPO Acervo daqui, então o ciclo some na compilação.
+// `ligacoes` e `conexao` importam só o TIPO Acervo daqui, então o ciclo some na
+// compilação.
 import { verificarLigacoes, indexarAlvos } from "./ligacoes";
+import { verificarConexoes, type Conexao } from "./conexao";
+import { verificarObras, type Obra } from "./obra";
 
 export interface Acervo {
   fontes: Fonte[];
@@ -24,6 +28,9 @@ export interface Acervo {
   notas: Nota[];
   ilhas: Ilha[];
   nacoes: Nacao[];
+  conexoes: Conexao[];
+  /** Opcional: os fixtures de teste anteriores à literatura não a declaram. */
+  obras?: Obra[];
 }
 
 function duplicados(ids: string[]): string[] {
@@ -398,8 +405,11 @@ export function verificarIntegridade(acervo: Acervo): string[] {
   for (const e of acervo.eleicoes) reivindicar(e.id, "eleição");
   for (const v of acervo.viagens) reivindicar(v.id, "viagem");
   for (const n of acervo.nacoes) reivindicar(n.id, "nação");
+  for (const o of acervo.obras ?? []) reivindicar(o.id, "obra");
 
   erros.push(...verificarLigacoes(acervo));
+  erros.push(...verificarConexoes(acervo));
+  erros.push(...verificarObras(acervo));
 
   return erros;
 }
@@ -498,4 +508,61 @@ export function coberturaDeImagens(acervo: Acervo): CoberturaDeImagens {
   }
 
   return { completos, vazios, pelaMetade, periodos, comImagem };
+}
+
+/** A faixa decidida em 2026-11-25: ~10 por país, e ao menos um por período. */
+export const EVENTOS_POR_PAIS = { minimo: 8, maximo: 15 } as const;
+
+export interface EventosDoPais {
+  iso: string;
+  nome: string;
+  eventos: number;
+  /** Teto do país: 15, ou o número de períodos quando ele passa disso (China, 16). */
+  teto: number;
+  /** Ids dos períodos que ainda não têm nenhum evento. */
+  periodosSemEvento: string[];
+  /** Eventos do último século — o lote sobrepesa o XX, e é aqui que aparece. */
+  ultimoSeculo: number;
+}
+
+/**
+ * Quantos eventos cada país tem, contra a meta do lote de eventos.
+ *
+ * Mede e não reprova, como o registro da prosa: quantidade é meta editorial,
+ * não invariante. Um país com sete eventos bons não está quebrado; está na
+ * fila. Ver `docs/superpowers/specs/2026-11-25-eventos-e-ligacoes-design.md` §1.
+ *
+ * A META conta só os eventos de que o país é dono (`paises[0]`); a COBERTURA de
+ * períodos conta qualquer envolvimento. Contar envolvimento na meta inflava os
+ * vizinhos: a Turquia chegava a 30 só por aparecer em eventos de Armênia,
+ * Chipre e Bulgária. Já a coroação de Leão I em Tarso mora na Turquia e cobre,
+ * com justiça, o período da Armênia Ciliciana.
+ */
+export function coberturaDeEventos(
+  acervo: Acervo,
+  anoAtual = new Date().getFullYear()
+): EventosDoPais[] {
+  return acervo.paises.map((pais) => {
+    const doPais = eventosDoPais(acervo.eventos, pais.iso);
+    const proprios = doPais.filter((e) => e.paises[0] === pais.iso);
+    return {
+      iso: pais.iso,
+      nome: pais.nome,
+      eventos: proprios.length,
+      teto: Math.max(EVENTOS_POR_PAIS.maximo, pais.periodos.length),
+      periodosSemEvento: pais.periodos
+        .filter((p) => eventosDoPeriodo(doPais, pais.iso, p).length === 0)
+        .map((p) => p.id),
+      ultimoSeculo: proprios.filter((e) => anoDe(e.data) >= anoAtual - 100).length,
+    };
+  });
+}
+
+/** Dentro da faixa e com todo período coberto. */
+export function eventosEmDia(p: EventosDoPais): boolean {
+  return (
+    p.eventos >= EVENTOS_POR_PAIS.minimo &&
+    p.eventos <= p.teto &&
+    p.periodosSemEvento.length === 0
+  );
 }

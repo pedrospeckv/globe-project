@@ -57,6 +57,7 @@ const vazio = {
   notas: [],
   ilhas: [],
   nacoes: [],
+  conexoes: [],
 };
 
 describe("schema da eleição", () => {

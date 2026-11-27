@@ -63,7 +63,7 @@ export interface Resposta {
  * pedido, aliás, pede. Recusar por causa da cerca faria a pessoa editar à mão
  * exatamente o arquivo que este script existe para não ser editado à mão.
  */
-export function lerResposta(bruto: string): Resposta {
+export function extrairJson(bruto: string): unknown {
   const cerca = bruto.match(/```(?:json)?\s*\n([\s\S]*?)\n```/);
   const alvo = cerca ? cerca[1] : bruto;
 
@@ -82,8 +82,11 @@ export function lerResposta(bruto: string): Resposta {
     }
     dados = JSON.parse(alvo.slice(inicio, fim + 1));
   }
+  return dados;
+}
 
-  const { periodos, imagens } = (dados ?? {}) as Resposta;
+export function lerResposta(bruto: string): Resposta {
+  const { periodos, imagens } = (extrairJson(bruto) ?? {}) as Resposta;
   if (!periodos && !imagens) {
     throw new Error('o JSON não tem "periodos" nem "imagens"');
   }
@@ -284,6 +287,8 @@ async function main(): Promise<void> {
   );
 }
 
-if (process.argv[1]?.includes("aplicar-lote")) {
+// `endsWith`, como em `preparar-lote.ts`: "aplicar-lote-eventos" contém
+// "aplicar-lote", e o `includes` rodaria este main quando aquele importa daqui.
+if (process.argv[1]?.endsWith("aplicar-lote.ts")) {
   void main();
 }

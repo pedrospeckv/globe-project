@@ -1,4 +1,5 @@
 #!/usr/bin/env tsx
+import { obrasDoPeriodo } from "../lib/conteudo/obra";
 import path from "node:path";
 import { carregarAcervo } from "../lib/conteudo/carregar";
 import {
@@ -6,6 +7,9 @@ import {
   coberturaDeFontes,
   coberturaDeNotas,
   coberturaDeImagens,
+  coberturaDeEventos,
+  eventosEmDia,
+  EVENTOS_POR_PAIS,
 } from "../lib/conteudo/integridade";
 import {
   coberturaDeEstilo,
@@ -14,6 +18,7 @@ import {
 } from "../lib/conteudo/estilo";
 import { FATIAS } from "../lib/geo/fatias";
 import { carregarMundo, conferirCodigosDePais } from "../lib/geo/mundo";
+import { candidatosDoMundo, conferirDonos } from "../lib/geo/dono";
 import { conferirFatiasLocais, lerManifesto } from "./fatias-locais";
 
 /**
@@ -67,6 +72,19 @@ async function main() {
 ✗ ${codigos.problemas.length} problema(s) de código de país
 `);
     for (const erro of codigos.problemas) console.error(`  • ${erro}`);
+    console.error("");
+    process.exit(1);
+  }
+
+  /*
+   * O dono de cada evento (`paises[0]`) é o país de hoje mais próximo do
+   * ponto. É o que deixa subagentes escreverem um arquivo por país em paralelo
+   * sem que dois escrevam o mesmo acontecimento — ver `lib/geo/dono.ts`.
+   */
+  const donos = conferirDonos(candidatosDoMundo(mundo, acervo.paises), acervo.eventos);
+  if (donos.problemas.length > 0) {
+    console.error(`\n✗ ${donos.problemas.length} evento(s) com dono errado\n`);
+    for (const erro of donos.problemas) console.error(`  • ${erro}`);
     console.error("");
     process.exit(1);
   }
@@ -170,6 +188,50 @@ async function main() {
    * ordenada do pior para o melhor porque, se a fila voltar a existir, essa é
    * a ordem em que a mesma hora de trabalho muda mais a leitura.
    */
+  /*
+   * Eventos contra a meta do lote (8 a 15 por país, um em cada período).
+   * Mede e não reprova: quantidade é meta editorial. A fila detalhada sai do
+   * `pnpm lote-eventos`; aqui basta o tamanho dela.
+   */
+  /*
+   * Literatura: de 1 a 3 obras por período (2026-11-26). O teto reprova, no
+   * integridade; a cobertura só mede, como os eventos.
+   */
+  {
+    const obras = acervo.obras ?? [];
+    const comObra = acervo.paises.reduce(
+      (n, p) => n + p.periodos.filter((per) => obrasDoPeriodo(obras, p.iso, per).length > 0).length,
+      0
+    );
+    console.log(`· literatura: ${obras.length} obras · ${comObra}/${periodos} períodos com obra`);
+  }
+  const evs = coberturaDeEventos(acervo);
+  const emDia = evs.filter(eventosEmDia).length;
+  const semEvento = evs.reduce((n, p) => n + p.periodosSemEvento.length, 0);
+  const recentes = evs.filter((p) => p.eventos > 0 && p.ultimoSeculo > p.eventos / 2);
+  const conexoes = `${acervo.conexoes.length} conexões entre eventos`;
+  if (emDia === evs.length) {
+    console.log(`✓ os ${evs.length} países têm eventos na faixa e em todo período · ${conexoes}`);
+  } else {
+    console.log(
+      `\n⚠ eventos: ${emDia}/${evs.length} países em dia ` +
+        `(${EVENTOS_POR_PAIS.minimo} a ${EVENTOS_POR_PAIS.maximo}, um em cada período) · ` +
+        `${semEvento}/${periodos} períodos sem evento · ${conexoes}`
+    );
+    if (recentes.length > 0) {
+      console.log(
+        `  mais da metade dos eventos no último século: ` +
+          recentes.map((p) => `${p.iso} ${p.ultimoSeculo}/${p.eventos}`).join(", ")
+      );
+    }
+    console.log("");
+  }
+  if (donos.aDecidir.length > 0) {
+    console.log(`⚠ dono a decidir (feição sem ISO ou disputada) — confira o declarado:`);
+    for (const d of donos.aDecidir) console.log(`  · ${d}`);
+    console.log("");
+  }
+
   const est = coberturaDeEstilo(acervo);
   if (est.fora.length === 0) {
     console.log(

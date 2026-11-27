@@ -53,6 +53,8 @@ describe("carregarAcervo", () => {
       notas: [],
       ilhas: [],
   nacoes: [],
+  conexoes: [],
+      obras: [],
     });
   });
 });

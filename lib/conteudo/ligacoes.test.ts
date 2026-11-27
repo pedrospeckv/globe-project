@@ -25,6 +25,7 @@ function acervoVazio(): Acervo {
     notas: [],
     ilhas: [],
   nacoes: [],
+  conexoes: [],
   };
 }
 

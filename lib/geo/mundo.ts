@@ -38,7 +38,7 @@ export async function carregarMundo(): Promise<PaisFeature[]> {
  */
 export const SEPARACAO_ULTRAMAR = 20;
 
-function paraPoligonos(g: Geometry): Position[][][] {
+export function paraPoligonos(g: Geometry): Position[][][] {
   if (g.type === "MultiPolygon") return g.coordinates as Position[][][];
   if (g.type === "Polygon") return [(g as Polygon).coordinates as Position[][]];
   return [];

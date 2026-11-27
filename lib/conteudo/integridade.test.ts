@@ -56,6 +56,7 @@ function acervoBase(): Acervo {
     notas: [],
     ilhas: [],
     nacoes: [],
+    conexoes: [],
   };
 }
 

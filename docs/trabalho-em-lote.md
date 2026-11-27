@@ -287,7 +287,146 @@ depois. Se caiu abaixo de 5 e de 1 sem perder informação, o lote presta.
 
 ---
 
-## 9. O resumo, se você só for ler um parágrafo
+## 9. Eventos — o lote de acontecimentos datados
+
+*Padrão de 2026-11-25. O desenho completo, com o porquê de cada regra, está em
+`docs/superpowers/specs/2026-11-25-eventos-e-ligacoes-design.md`.*
+
+Cada país do atlas ganha cerca de dez acontecimentos datados, num ponto do
+mapa. Você recebe um lote de países e escreve **só os eventos deles**. As
+conexões entre eventos de países diferentes vêm numa segunda rodada, depois que
+todos os eventos existirem. Nesta rodada você apenas as anota.
+
+### O que é um evento
+
+Acontecimento **datado**, **num lugar**, que mudou ao menos uma de quatro coisas:
+
+| muda | exemplos |
+|---|---|
+| quem manda | golpe, coroação, independência, armistício |
+| a fronteira | tratado, anexação, partilha |
+| quem vive ali | migração, expulsão, epidemia, massacre, fome |
+| como se vive | lei, técnica, moeda, religião oficial |
+
+- **Ponto, não processo.** "Revolução Industrial" não é evento. "Inauguração
+  da linha Liverpool–Manchester, 15 de setembro de 1830" é.
+- **Disputado não é evento.** Se as fontes divergem sobre o que aconteceu,
+  deixe de fora e diga por quê em `fora`.
+- **O teste de corte:** se este evento sumisse, o período seguinte do dossiê
+  teria de ser reescrito? Se não, ele não está entre os dez.
+
+### Quantos
+
+De **8 a 15 por país**, e **ao menos um em cada período** do dossiê. Quando o
+país tem mais de 15 períodos, vale o número de períodos. O pacote mostra quais
+períodos estão sem evento.
+
+Cuidado com o século XX. Modelos de linguagem o sobrepesam, e o `pnpm validar`
+mede isso: hoje o Paquistão tem 13 eventos e os 13 são do último século.
+Prefira o evento que explica um período ao que só enfeita o mais recente.
+
+### Onde o evento mora: o país onde aconteceu
+
+`paises[0]` é o **dono**, e ele tem de ser o país de hoje onde o ponto cai. Os
+outros países envolvidos vêm depois, na mesma lista. A máquina confere isso
+pela distância no mapa, com folga para cidade costeira e fronteira grosseira.
+
+- **Aconteceu fora do país?** Não escreva aqui. O Acordo de Lancaster House
+  (1979) é evento do Zimbábue, mas aconteceu em Londres, então mora no Reino
+  Unido. Anote-o em `candidatas` e a segunda rodada faz a conexão.
+- **Caiu num território sem dossiê** (Israel, Palestina, Taiwan, Saara
+  Ocidental, Malvinas, Nova Caledônia, Antártida)? Não escreva. Registre em
+  `fora`, com o motivo.
+- **Caiu em Kosovo, Chipre do Norte, Somalilândia ou na Crimeia?** Declare o
+  dono que a sua fonte usa. A máquina não decide esses e lista o caso para
+  revisão humana.
+
+### O formato
+
+```json
+{
+  "id": "ita-1859-villafranca",
+  "data": "1859-07-11",
+  "titulo": "Armistício de Villafranca",
+  "ponto": [10.84, 45.35],
+  "paises": ["ITA", "FRA", "AUT"],
+  "textoMdx": "Dezessete dias depois de Solferino, Napoleão III e Francisco José acertam a paz em Villafranca sem consultar o aliado piemontês. …",
+  "fontes": ["duggan-historia-italia"]
+}
+```
+
+| campo | regra |
+|---|---|
+| `id` | `<iso3 minúsculo>-<ano>-<assunto>`. Antes de Cristo, `ac`: `chn-221ac-unificacao-qin` |
+| `data` | a mais precisa que a fonte sustentar: `AAAA`, `AAAA-MM` ou `AAAA-MM-DD` |
+| `ponto` | **[longitude, latitude]**, nessa ordem. Inverter põe Roma na Etiópia |
+| `paises` | o dono primeiro, depois os outros envolvidos |
+| `textoMdx` | **250 a 500 caracteres**: o que aconteceu e por que mudou o período. Regras do §3 |
+| `fontes` | **ao menos uma**. Reaproveite as do dossiê antes de criar outra |
+| `imagem` | opcional. Só peça de época, com crédito e licença (§2 e §5). Sem imagem é melhor que imagem aproximada |
+
+### O que você devolve
+
+```json
+{
+  "eventos": { "ITA": [ … ], "BRA": [ … ] },
+  "fontesNovas": [ { "id": "…", "tipo": "livro", "titulo": "…", "autor": "…", "data": "…", "citacao": "…" } ],
+  "candidatas": [
+    { "de": "zwe-…", "tipo": "levou-a", "alvo": "Acordo de Lancaster House, 1979-12-21, Londres", "nota": "…" }
+  ],
+  "fora": [ { "titulo": "…", "data": "…", "motivo": "…" } ]
+}
+```
+
+`fontesNovas` segue o formato do §5, com `citacao` dizendo o que a fonte
+sustenta. `candidatas` são as conexões que você conhece e não pode gravar,
+porque o outro lado é de outro país ou ainda não existe. `fora` é o que ficou
+de fora e por quê. Os dois alimentam a segunda rodada; deixá-los vazios é
+perder o que você sabia.
+
+### O que o script recusa, e o que só você segura
+
+`scripts/aplicar-lote-eventos.ts` recusa o lote inteiro, antes de gravar, quando:
+
+- um evento não passa no schema;
+- o id não tem o prefixo do país ou já existe no acervo;
+- o dono está errado;
+- falta fonte, ou a fonte citada não existe;
+- o texto está fora de 250 a 500 caracteres.
+
+Quantidade e cobertura de períodos são impressas, não recusadas. O que nenhuma
+máquina confere é o mesmo da §4: **se a fonte sustenta a frase.**
+
+### As conexões (segunda rodada)
+
+Quando a segunda rodada chegar, a conexão liga dois eventos (ou um evento a um
+episódio) e mora em `conteudo/conexoes/`. É lista fechada de quatro tipos:
+
+| tipo | quando | exemplo |
+|---|---|---|
+| `levou-a` | causa direta documentada | Solferino → armistício de Villafranca |
+| `parte-de` | o evento é um momento de um **episódio** | capitulação do Recife → `brasil-holandes` |
+| `deslocou-para` | gente, capital ou técnica sai daqui e chega lá | capitulação do Recife → chegada a Nova Amsterdã |
+| `inspirou` | modelo copiado noutro lugar | independência dos EUA → Inconfidência Mineira |
+
+```json
+{ "de": "ita-1859-solferino", "para": "ita-1859-villafranca", "tipo": "levou-a",
+  "nota": "…", "fontes": ["duggan-historia-italia"] }
+```
+
+- **Fonte é obrigatória**, porque conexão afirma um "por quê".
+- **A `nota` nomeia o mecanismo.** "Isso influenciou aquilo" não é nota.
+- **Em `inspirou`, a nota nomeia o vetor**: a pessoa, o texto ou o documento
+  que levou o modelo. Na Inconfidência, é o exemplar das constituições
+  americanas que circulava entre os conjurados.
+- **Tese disputada não vira conexão.** "A abolição derrubou a monarquia" é
+  explicação concorrente entre historiadores. Fica no texto, não vira
+  `levou-a`.
+- **A causa não anda para trás.** O validador recusa `para` anterior a `de`.
+
+---
+
+## 10. O resumo, se você só for ler um parágrafo
 
 Escreva em português direto, sem futuro-do-pretérito e sem advérbio de
 intensidade. Toda afirmação contestada leva fonte, e a fonte leva URL sempre
