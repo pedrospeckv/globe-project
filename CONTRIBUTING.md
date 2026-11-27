@@ -33,7 +33,7 @@ Três consequências práticas:
 |---|---|---|
 | **um país novo** | `conteudo/paises/` | escrever muito, programar quase nada |
 | um período novo num país que já existe | `conteudo/paises/<pais>.json` | menor ainda |
-| corrigir erro de fato, com fonte | qualquer lugar | pequena |
+| corrigir erro de fato, com fonte ([abrir issue](https://github.com/pedrospeckv/globe-project/issues/new?template=erro-de-fato.yml)) | qualquer lugar | pequena |
 | nota, figura, evento, ilha | `conteudo/notas/`, `figuras/`, ... | pequena |
 | fatia de fronteira de uma data que falta | `conteudo/fatias/` | precisa de base real, ver abaixo |
 | mapa, interface, desempenho | `lib/geo/`, `components/` | precisa de TypeScript |

@@ -1,0 +1,77 @@
+name: Erro de fato
+description: Uma data, um nome, uma afirmação ou uma conexão que a fonte não sustenta
+title: "Erro: "
+labels: ["erro de fato"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado. Este é o canal de errata do atlas, e ele só funciona com
+        **fonte**: a correção precisa de uma, do mesmo jeito que o texto
+        original precisava.
+
+        Não precisa ser historiador nem saber programar. Diga onde está, o que
+        está errado e onde você leu o certo. Livro sem link serve: autor,
+        título e página bastam.
+
+  - type: input
+    id: onde
+    attributes:
+      label: Onde está o erro
+      description: O link da página, e se possível a seção (o texto do período, um acontecimento, uma conexão, uma obra).
+      placeholder: https://globe-project-roan.vercel.app/pais/MEX/mx-revolucao — acontecimento de 1917
+    validations:
+      required: true
+
+  - type: textarea
+    id: atual
+    attributes:
+      label: O que o atlas diz
+      description: Copie a frase ou o dado como está.
+    validations:
+      required: true
+
+  - type: textarea
+    id: correto
+    attributes:
+      label: O que deveria dizer
+    validations:
+      required: true
+
+  - type: textarea
+    id: fonte
+    attributes:
+      label: A fonte que sustenta a correção
+      description: >
+        Livro (autor, título, editora, ano, página), artigo acadêmico, documento
+        primário ou base de dados. Wikipédia não serve como fonte, mas as
+        referências dela servem.
+      placeholder: |
+        Enrique Krauze, Mexico: Biography of Power (HarperCollins, 1997), p. 438.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: tipo
+    attributes:
+      label: Que tipo de erro
+      options:
+        - Data errada
+        - Fato errado ou que não aconteceu
+        - Anacronismo (nome, lugar ou conceito fora de época)
+        - Conexão sem base (A não levou a B)
+        - Fonte errada ou que não diz isso
+        - Fronteira ou país errado no mapa
+        - Outro
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: regras
+    attributes:
+      label: Antes de enviar
+      options:
+        - label: >
+            Entendi que, se a correção entrar, o texto dela fica sob CC BY-SA
+            4.0, como o resto do conteúdo.
+          required: true

@@ -146,7 +146,7 @@ export default function SobrePage() {
             </a>
             . Erro de fato que você encontrou?{" "}
  <a
-   href="https://github.com/pedrospeckv/globe-project/issues/new/choose"
+   href="https://github.com/pedrospeckv/globe-project/issues/new?template=erro-de-fato.yml"
    className="text-sky-400 hover:underline"
  >
    Abra uma issue
