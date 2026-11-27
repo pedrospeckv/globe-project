@@ -15,20 +15,20 @@ export default async function Home() {
         quantos nomes de país cabem escritos nele. A prosa não estica junto —
         cada bloco de texto do Atlas carrega o seu próprio `max-w`.
       */}
-      <div className="mx-auto flex max-w-[1700px] flex-col items-center gap-6 px-4">
+      <div className="mx-auto flex max-w-[1700px] flex-col items-center gap-6 overflow-x-clip px-4">
         <header className="flex w-full items-end justify-between gap-4">
           <div>
-            <h1 className="font-serif text-5xl leading-none tracking-tight">Atlas</h1>
+            <h1 className="font-serif text-4xl leading-none tracking-tight sm:text-5xl">Atlas</h1>
             {/*
               Sem contagem de acervo no subtítulo: "9 PAÍSES" media o que falta,
               não o que existe. O que o atlas cobre com dossiê se vê ao clicar.
             */}
-            <p className="mt-2 font-mono text-xs tracking-widest text-amber-500/80">
+            <p className="mt-2 font-mono text-[10px] tracking-widest text-amber-500/80 sm:text-xs">
               HISTÓRIA E GEOGRAFIA, POR PAÍS E POR PERÍODO
             </p>
           </div>
-          <Link href="/sobre" className="text-sm text-slate-400 hover:text-slate-100">
-            Sobre o projeto
+          <Link href="/sobre" className="shrink-0 text-sm text-slate-400 hover:text-slate-100">
+            Sobre
           </Link>
         </header>
 

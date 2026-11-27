@@ -452,8 +452,12 @@ describe("Atlas", () => {
       expect(cheia.altura).toBeGreaterThan(normal.altura);
     });
 
-    it("não encolhe abaixo do tamanho do globo", () => {
-      expect(tamanhoDoMapa(600, 500).largura).toBe(900);
+    it("não encolhe abaixo do tamanho do globo quando a página tem espaço", () => {
+      expect(tamanhoDoMapa(1000, 500).largura).toBe(900);
+    });
+
+    it("no celular cabe na largura da tela, sem rolar de lado", () => {
+      expect(tamanhoDoMapa(343, 812).largura).toBe(343);
     });
 
     it("mantém a proporção que deixa o mapa 2:1 caber com folga", () => {

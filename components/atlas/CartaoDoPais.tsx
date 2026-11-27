@@ -28,7 +28,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, onFechar }: Props) 
   return (
     <section
       aria-label="País selecionado"
-      className="absolute right-3 top-3 z-10 w-80 max-w-[calc(100%-1.5rem)] overflow-hidden rounded-2xl border border-slate-700/60 bg-slate-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
+      className="fixed inset-x-3 bottom-3 z-30 max-h-[70dvh] overflow-auto rounded-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-3 sm:top-3 sm:max-h-none sm:w-80 sm:max-w-[calc(100%-1.5rem)] sm:overflow-hidden border border-slate-700/60 bg-slate-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
     >
       {periodo?.imagem && (
         // eslint-disable-next-line @next/next/no-img-element -- imagem do Commons, já hospedada lá

@@ -121,7 +121,9 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   cena.add(camera);
   /* Distância em que o raio na tela é largura/4, o mesmo do globo 2D: a troca não dá salto. */
   const tg = Math.tan(THREE.MathUtils.degToRad(35 / 2));
-  const inicial = Math.min(DISTANCIA * 1.6, Math.hypot(p0.altura / 2 / ((p0.largura / 4) * tg), 1));
+  /* No celular a caixa é quase quadrada e o globo pode ocupar quase toda ela. */
+  const raioNaTela = p0.largura < 768 ? Math.min(p0.largura * 0.44, p0.altura * 0.44) : p0.largura / 4;
+  const inicial = Math.min(DISTANCIA * 1.6, Math.hypot(p0.altura / 2 / (raioNaTela * tg), 1));
   camera.position.copy(vetor(-p0.rotacao[0], -p0.rotacao[1], inicial));
 
   const controles = new OrbitControls(camera, renderer.domElement);

@@ -98,11 +98,11 @@ export function TimeScrubber({
       className={largura ? "w-full" : "w-full max-w-3xl"}
       style={largura ? { maxWidth: largura } : undefined}
     >
-      <div className="mb-1 flex items-baseline justify-between">
+      <div className="mb-1 flex flex-wrap items-baseline justify-between gap-2">
         <span className="font-mono text-lg text-amber-400">
           {rotuloDeAno(valor, amplitude)}
         </span>
-        <div className="flex items-center gap-2 text-xs">
+        <div className="flex flex-wrap items-center gap-2 text-xs">
           <form onSubmit={irPara} className="flex items-center gap-1">
             <input
               value={texto}
@@ -113,7 +113,7 @@ export function TimeScrubber({
               placeholder="1206, 221 a.C., 1500-04-22"
               aria-label="Ir para a data"
               aria-invalid={erro}
-              className={`w-44 rounded border bg-slate-900/60 px-2 py-1 font-mono text-slate-200 placeholder:text-slate-600 focus:outline-none ${
+              className={`w-36 rounded border sm:w-44 bg-slate-900/60 px-2 py-1 font-mono text-slate-200 placeholder:text-slate-600 focus:outline-none ${
                 erro
                   ? "border-rose-500/70 text-rose-300"
                   : "border-slate-600 focus:border-amber-500/70"

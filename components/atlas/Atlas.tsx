@@ -22,6 +22,7 @@ const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr:
 const semAssinatura = () => () => {};
 /** Sem WebGL (navegador antigo, jsdom dos testes) o globo continua o 2D de sempre. */
 const temWebGL = () => typeof window !== "undefined" && "WebGLRenderingContext" in window;
+const em3DPossivel = (webgl: boolean, modo: string) => webgl && modo === "globo";
 import { prepararMundo, separarPaises, type PaisFeature } from "@/lib/geo/mundo";
 import {
   DISPUTAS,
@@ -112,8 +113,15 @@ export function tamanhoDoMapa(
   reserva: number = RESERVA_VERTICAL
 ): { largura: number; altura: number } {
   const cabeNaAltura = (alturaJanela - reserva) / PROPORCAO_MAPA;
+  /*
+   * O piso de 900 px vale só quando a página tem 900 px. No celular o mapa
+   * encolhe até a largura da tela: maior que ela, a página inteira rolava de lado.
+   */
   const largura = Math.round(
-    Math.max(LARGURA_GLOBO, Math.min(disponivel, LARGURA_MAPA_MAX, cabeNaAltura))
+    Math.max(
+      Math.min(LARGURA_GLOBO, disponivel),
+      Math.min(disponivel, LARGURA_MAPA_MAX, cabeNaAltura)
+    )
   );
   return { largura, altura: Math.round(largura * PROPORCAO_MAPA) };
 }
@@ -301,6 +309,17 @@ export function Atlas({
           )
         : { largura: LARGURA_GLOBO, altura: ALTURA_GLOBO },
     [modo, espaco, telaCheia, webgl]
+  );
+  /*
+   * No celular a faixa 2:1 do mapa deixaria o globo minúsculo: no modo globo a
+   * caixa fica quase quadrada, até 62% da altura da janela.
+   */
+  const ALTURA_DO_PALCO = useMemo(
+    () =>
+      em3DPossivel(webgl, modo) && LARGURA < 768
+        ? Math.round(Math.max(ALTURA, Math.min(LARGURA, espaco.alturaJanela * 0.62)))
+        : ALTURA,
+    [webgl, modo, LARGURA, ALTURA, espaco.alturaJanela]
   );
 
   /*
@@ -940,7 +959,7 @@ export function Atlas({
             ? "cursor-grab active:cursor-grabbing"
             : "cursor-default"
         }`}
-        style={{ width: LARGURA, height: ALTURA }}
+        style={{ width: LARGURA, height: em3D ? ALTURA_DO_PALCO : ALTURA }}
         onPointerDown={em3D ? undefined : aoPressionar}
         onPointerMove={
           em3D
@@ -959,7 +978,7 @@ export function Atlas({
         {em3D ? (
           <Globo3D
             largura={LARGURA}
-            altura={ALTURA}
+            altura={ALTURA_DO_PALCO}
             fatia={fatia}
             claro={claro}
             rotacao={rotacao}
