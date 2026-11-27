@@ -1,5 +1,6 @@
 import path from "node:path";
 import Link from "next/link";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { coberturaDeNotas } from "@/lib/conteudo/integridade";
@@ -19,12 +20,9 @@ export default async function NotasPage() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-950 py-10 text-slate-100">
-      <div className="mx-auto max-w-2xl space-y-6 px-4">
-        <Link href="/" className="font-mono text-xs text-sky-400 hover:underline">
-          ← globo
-        </Link>
-
+    <main className="min-h-screen bg-slate-950 text-slate-100">
+      <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/", rotulo: "globo" }} />
+      <div className="mx-auto py-10 max-w-2xl space-y-6 px-4">
         <header>
           <h1 className="font-serif text-4xl tracking-tight">Anotações</h1>
           <p className="mt-1 font-mono text-xs tracking-widest text-slate-500">

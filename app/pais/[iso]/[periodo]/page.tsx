@@ -4,8 +4,9 @@ import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { ParagrafoDeLeitura, Prosa } from "@/components/conteudo/Prosa";
-import { SeletorDeTema } from "@/components/conteudo/SeletorDeTema";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { AbrirEventoDoHash } from "@/components/conteudo/AbrirEventoDoHash";
+import { IndiceDeEventos } from "@/components/conteudo/IndiceDeEventos";
 import type { Evento } from "@/lib/conteudo/evento";
 import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
@@ -116,19 +117,9 @@ export default async function PeriodoPage({
   );
 
   return (
-    <main className="atlas-tema min-h-screen bg-zinc-950 text-zinc-100">
+    <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <AbrirEventoDoHash />
-      <div className="sticky top-0 z-20 border-b border-zinc-800 bg-zinc-950/85 backdrop-blur-md">
-        <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-3">
-          <Link
-            href={`/pais/${pais.iso}`}
-            className="text-sm text-zinc-400 transition-colors hover:text-amber-500"
-          >
-            ← {pais.nome}
-          </Link>
-          <SeletorDeTema />
-        </div>
-      </div>
+      <BarraDoTopo voltar={{ href: `/pais/${pais.iso}`, rotulo: pais.nome }} />
 
       <div className="mx-auto max-w-6xl px-6">
         {/* Onde este período cai na história do país; cada trecho leva ao seu período. */}
@@ -193,23 +184,17 @@ export default async function PeriodoPage({
           a margem desce para baixo do parágrafo, em cartões. Antes os eventos
           vinham numa lista longa depois do texto, longe do parágrafo que os conta.
         */}
-        <div className="mt-20 grid gap-x-12 lg:grid-cols-[11rem_minmax(0,1fr)]">
+        <div className="mt-20 grid gap-x-12 lg:grid-cols-[12.5rem_minmax(0,1fr)]">
           {eventos.length > 0 ? (
-            <aside className="sticky top-20 hidden max-h-[calc(100dvh-6rem)] self-start overflow-auto lg:block">
-              <p className="mb-3 font-mono text-[11px] tracking-widest text-zinc-500">ACONTECIMENTOS</p>
-              <ol className="space-y-0.5">
-                {eventos.map((e) => (
-                  <li key={e.id}>
-                    <a
-                      href={`#${e.id}`}
-                      className="grid grid-cols-[2.6rem_1fr] gap-1.5 rounded-md px-1.5 py-1 text-xs leading-snug text-zinc-500 transition-colors hover:bg-amber-500/10 hover:text-zinc-100"
-                    >
-                      <span className="font-mono text-[10px] text-zinc-600">{rotuloDeData(e.data).slice(0, 4)}</span>
-                      <span>{e.titulo}</span>
-                    </a>
-                  </li>
-                ))}
-              </ol>
+            <aside className="sticky top-20 hidden max-h-[calc(100dvh-6rem)] self-start lg:flex lg:flex-col">
+              <p className="mb-3 flex items-baseline justify-between font-mono text-[11px] tracking-widest text-zinc-500">
+                ACONTECIMENTOS <span className="text-zinc-600">{eventos.length}</span>
+              </p>
+              <div className="rolagem-fina min-h-0 overflow-y-auto pb-6">
+                <IndiceDeEventos
+                  itens={eventos.map((e) => ({ id: e.id, ano: rotuloDeData(e.data).slice(0, 4), titulo: e.titulo }))}
+                />
+              </div>
             </aside>
           ) : (
             <div className="hidden lg:block" />

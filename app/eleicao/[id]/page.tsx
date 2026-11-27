@@ -1,5 +1,6 @@
 import path from "node:path";
 import Link from "next/link";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
@@ -54,17 +55,9 @@ export default async function EleicaoPage({
 
   return (
     <main className="min-h-screen bg-zinc-950 text-zinc-100">
+      <BarraDoTopo largura="max-w-4xl" voltar={pais ? { href: `/pais/${pais.iso}`, rotulo: pais.nome } : undefined} />
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
-        {pais && (
-          <Link
-            href={`/pais/${pais.iso}`}
-            className="font-mono text-xs tracking-wider text-zinc-500 transition-colors hover:text-amber-500"
-          >
-            ← {pais.nome}
-          </Link>
-        )}
-
-        <header className="mt-8 mb-12 md:mb-16">
+        <header className="mb-12 md:mb-16">
           <p className="font-mono text-[10px] tracking-[0.2em] text-zinc-600">
             ELEIÇÃO
           </p>

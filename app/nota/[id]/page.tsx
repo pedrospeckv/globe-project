@@ -1,5 +1,6 @@
 import path from "node:path";
 import Link from "next/link";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
@@ -31,12 +32,9 @@ export default async function NotaPage({
   const revisada = fontes.length > 0;
 
   return (
-    <main className="min-h-screen bg-slate-950 py-10 text-slate-100">
-      <div className="mx-auto max-w-2xl space-y-6 px-4">
-        <Link href="/notas" className="font-mono text-xs text-sky-400 hover:underline">
-          ← anotações
-        </Link>
-
+    <main className="min-h-screen bg-slate-950 text-slate-100">
+      <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/notas", rotulo: "anotações" }} />
+      <div className="mx-auto py-10 max-w-2xl space-y-6 px-4">
         <header>
           <p className="font-mono text-xs tracking-widest text-slate-500">
             {nota.pasta.toUpperCase()}

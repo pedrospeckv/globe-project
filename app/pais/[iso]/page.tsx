@@ -24,7 +24,10 @@ import {
   type FiguraNaGrade,
 } from "@/components/conteudo/GradeDeFiguras";
 import { cargoMaisRecente, type Figura } from "@/lib/conteudo/figura";
-import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { anoFracionarioDe, periodoVigente, rotuloDeData } from "@/lib/conteudo/tempo";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
+import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
+import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { livros } from "@/lib/conteudo/nota";
 import { resumoDe } from "@/lib/conteudo/pais";
 import { DISPUTAS, paisesDaDisputa } from "@/lib/geo/disputas";
@@ -202,160 +205,169 @@ export default async function PaisPage({
       }`
     : null;
 
+  /* A imagem da capa: a do período mais recente que tem uma, com crédito. */
+  const capa = [...pais.periodos].reverse().find((p) => p.imagem);
+
+  /* Faixa dos períodos, proporcional ao tempo de cada um — a mesma do dossiê de período. */
+  const agora = String(new Date().getFullYear());
+  const faixa = pais.periodos.map((p) => ({
+    p,
+    anos: Math.max(1, anoFracionarioDe(p.fim ?? agora) - anoFracionarioDe(p.inicio)),
+  }));
+
+  /* Onde cada evento é contado, para a lista levar ao parágrafo dele. */
+  const periodoDoEvento = (data: string) => periodoVigente(pais, anoFracionarioDe(data));
+
+  const numeros = (
+    [
+      [pais.periodos.length, pais.periodos.length === 1 ? "período" : "períodos"],
+      [eventos.length, "acontecimentos"],
+      [figuras.length, figuras.length === 1 ? "figura" : "figuras"],
+      [estante.length, estante.length === 1 ? "livro lido" : "livros lidos"],
+    ] as const
+  ).filter(([n]) => n > 0);
+
   return (
     <main className="min-h-screen bg-zinc-950 text-zinc-100">
-      {/*
-        A capa. No template original é uma foto de fundo com o título centrado
-        por cima; aqui o lugar da foto fica com um degradê, porque o atlas não
-        tem imagem de país licenciada e inventar uma seria pior que não ter.
-        A estrutura é a mesma e recebe foto no dia em que houver.
-      */}
-      <section className="relative overflow-hidden border-b border-zinc-800">
-        <div className="pointer-events-none absolute inset-0 bg-gradient-to-br from-amber-500/10 via-zinc-950 to-zinc-950" />
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-px bg-gradient-to-r from-transparent via-amber-500/40 to-transparent" />
+      <BarraDoTopo voltar={{ href: "/", rotulo: "globo" }} />
 
-        <div className="relative mx-auto max-w-5xl px-6 py-16 md:py-24">
-          <Link
-            href="/"
-            className="font-mono text-xs tracking-wider text-zinc-500 transition-colors hover:text-amber-500"
-          >
-            ← globo
-          </Link>
-
-          <h1 className="mt-6 font-serif text-5xl leading-none tracking-tight text-zinc-50 md:text-7xl">
-            {pais.nome}
-          </h1>
-          {cobertura && (
-            <p className="mt-4 font-mono text-sm tracking-wider text-amber-500/80 md:text-base">
-              {cobertura}
-            </p>
-          )}
-          <p className="mt-6 max-w-2xl text-base leading-relaxed text-zinc-400 md:text-lg">
-            {pais.periodos.length} períodos documentados
-            {figuras.length > 0 && `, ${figuras.length} figuras`}
-            {eventos.length > 0 && `, ${eventos.length} eventos`}
-            {estante.length > 0 &&
-              `, ${estante.length} ${estante.length === 1 ? "livro lido" : "livros lidos"}`}
-            .
-          </p>
-
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a
-              href="#periodos"
-              className="rounded-md bg-amber-500 px-5 py-2.5 font-mono text-xs tracking-wider text-zinc-950 transition-colors hover:bg-amber-400"
-            >
-              PERCORRER OS PERÍODOS
-            </a>
-            {estante.length > 0 && (
-              <a
-                href="#livros"
-                className="rounded-md border border-zinc-700 bg-zinc-900/50 px-5 py-2.5 font-mono text-xs tracking-wider text-zinc-300 backdrop-blur-sm transition-colors hover:border-amber-500/40 hover:text-amber-500"
-              >
-                VER OS LIVROS
-              </a>
-            )}
-          </div>
-        </div>
-      </section>
-
-      <div className="mx-auto max-w-5xl space-y-20 px-6 py-16 md:py-24">
+      <div className="mx-auto max-w-6xl space-y-24 px-6 pb-24">
         {/*
-          As alas, na forma dos cartões de navegação do template.
-
-          `sm:grid-cols-2 lg:grid-cols-3` em vez do `md:grid-cols-3` fixo de
-          antes: o número de cartões passou a depender do país, e três colunas
-          rígidas quebravam assim que um país tivesse cinco alas.
+          A capa, na forma da do período: kicker em mono, nome em serifa grande,
+          os números em serifa e a imagem ao lado. Antes era um degradê no
+          lugar de uma foto que o atlas não tinha; agora tem a do período mais
+          recente, com crédito e licença.
         */}
-        <section className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
+        <div>
+          <header className="mt-12 grid items-end gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+            <div>
+              {cobertura && (
+                <p className="font-mono text-sm tracking-wider text-amber-500">DOSSIÊ · {cobertura}</p>
+              )}
+              <h1 className="mt-4 font-serif text-6xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-8xl">
+                {pais.nome}
+              </h1>
+              <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-4 text-xs text-zinc-500">
+                {numeros.map(([n, r]) => (
+                  <div key={r} className="flex flex-col-reverse">
+                    <dt>{r}</dt>
+                    <dd className="font-serif text-3xl text-zinc-100">{n}</dd>
+                  </div>
+                ))}
+              </dl>
+              <div className="mt-8 flex flex-wrap gap-3">
+                {primeiro && (
+                  <Link
+                    href={`/pais/${pais.iso}/${primeiro.id}`}
+                    className="rounded-full bg-amber-400 px-5 py-2 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
+                  >
+                    Começar a leitura →
+                  </Link>
+                )}
+                <a
+                  href="#periodos"
+                  className="rounded-full border border-zinc-800 px-5 py-2 text-sm text-zinc-300 transition hover:border-zinc-600 hover:text-zinc-100"
+                >
+                  Ver os períodos
+                </a>
+              </div>
+            </div>
+            {capa?.imagem && (
+              <FotoHistorica imagem={capa.imagem} anteriorAFotografia={anteriorAFotografia(capa.fim)} />
+            )}
+          </header>
+
+          {faixa.length > 1 && (
+            <div className="mt-14">
+              <div aria-label={`Períodos de ${pais.nome}`} className="flex h-2 gap-0.5 overflow-hidden rounded-full">
+                {faixa.map(({ p, anos }) => (
+                  <Link
+                    key={p.id}
+                    href={`/pais/${pais.iso}/${p.id}`}
+                    title={`${p.rotulo} · ${rotuloDeData(p.inicio)}${p.fim ? ` a ${rotuloDeData(p.fim)}` : ""}`}
+                    aria-label={p.rotulo}
+                    style={{ flexGrow: anos }}
+                    className="basis-0 bg-zinc-700 transition-colors hover:bg-amber-500"
+                  />
+                ))}
+              </div>
+              <div className="mt-2 flex justify-between font-mono text-[11px] text-zinc-600">
+                <span>{primeiro && rotuloDeData(primeiro.inicio)}</span>
+                <span>{ultimo?.fim ? rotuloDeData(ultimo.fim) : "hoje"}</span>
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/*
+          As alas. Dirigidas por dados (a lista `alas` acima): o país mostra só
+          as que tem, e a próxima ala entra como uma entrada a mais na lista.
+        */}
+        <section className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {alas.map(({ chave, Icone, titulo, texto, href, contador }) => (
             <a
               key={chave}
               href={href}
-              className="group rounded-lg border border-zinc-800 p-6 transition-colors hover:border-amber-500/30"
+              className="group flex gap-4 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
             >
-              <div className="flex flex-col items-center gap-3 text-center">
-                <Icone className="h-10 w-10 text-amber-500" />
-                <h3 className="font-serif text-xl text-zinc-50">{titulo}</h3>
-                <p className="text-sm leading-relaxed text-zinc-400">{texto}</p>
-                <span className="mt-1 font-mono text-xs text-amber-500/70 group-hover:text-amber-500">
-                  {contador}
-                </span>
+              <Icone className="mt-1 size-6 shrink-0 text-amber-500" />
+              <div className="min-w-0">
+                <div className="flex items-baseline justify-between gap-3">
+                  <h3 className="font-serif text-xl text-zinc-50">{titulo}</h3>
+                  <span className="shrink-0 font-mono text-[11px] text-zinc-500 transition-colors group-hover:text-amber-500">
+                    {contador}
+                  </span>
+                </div>
+                <p className="mt-1 text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">{texto}</p>
               </div>
             </a>
           ))}
         </section>
 
         {/*
-          O trilho cronológico, na forma do memorial: régua vertical em degradê
-          amber, ponto por período, a data numa coluna própria à esquerda e o
-          conteúdo à direita. É índice, não texto corrido — empilhar a prosa
-          inteira passava de sete mil pixels de rolagem sem âncora para apontar
-          um período específico.
+          O índice dos períodos: a data numa coluna em mono, o título em serifa
+          e o regime em itálico, como no alto do dossiê de período. É índice,
+          não texto corrido — só o primeiro parágrafo de cada um.
+
+          O intervalo vai num elemento só, contíguo e sem espaço em volta do
+          traço: os testes leem `textContent` procurando "221 a.C.–202 a.C.", e
+          período em curso termina no traço — data no lugar seria inventada.
         */}
-        <section id="periodos" className="scroll-mt-8">
-          <div className="mb-10 border-b border-zinc-800 pb-4">
-            <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-              Períodos
-            </h2>
-            <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-              {pais.periodos.length} REGIMES
-            </p>
-          </div>
-
-          <div className="relative">
-            <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-amber-500/20 via-amber-500/40 to-amber-500/20 md:left-[140px]" />
-
-            <div className="space-y-12 md:space-y-16">
-              {pais.periodos.map((p) => (
-                <article key={p.id} className="group relative">
-                  <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 ring-4 ring-amber-500/20 transition-transform duration-300 group-hover:scale-150 md:left-[137px]" />
-
-                  <div className="grid grid-cols-1 gap-4 pl-6 md:grid-cols-[140px_1fr] md:gap-10 md:pl-0">
-                    {/*
-                      O intervalo inteiro num elemento só, contíguo e sem
-                      espaço em volta do traço. Não é capricho de tipografia:
-                      os testes leem `textContent` procurando "221 a.C.–202
-                      a.C.", e quebrar a data em dois elementos ou pôr espaço
-                      ao lado do traço passaria a suíte a mentir. Período em
-                      curso termina no traço — data no lugar dele seria data
-                      inventada.
-                    */}
-                    <div className="md:pr-10 md:text-right">
-                      <span className="font-mono text-base font-bold leading-tight tracking-tight text-amber-500 md:text-lg">
-                        {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
-                      </span>
-                    </div>
-
-                    <div className="space-y-3">
-                      <h3 className="font-serif text-2xl leading-tight tracking-tight text-zinc-50 transition-colors duration-300 group-hover:text-amber-500/90 md:text-3xl">
-                        <Link href={`/pais/${pais.iso}/${p.id}`}>{p.rotulo}</Link>
-                      </h3>
-                      <p className="font-mono text-xs tracking-wide text-zinc-500">
-                        {p.regime}
-                      </p>
-
-                      <div className="text-zinc-400">
-                        <Prosa texto={resumoDe(p)} alvos={alvos} />
-                      </div>
-
-                      <p className="flex flex-wrap items-center gap-3 pt-1">
-                        <Link
-                          href={`/pais/${pais.iso}/${p.id}`}
-                          className="font-mono text-xs tracking-wide text-amber-500/80 transition-colors hover:text-amber-500"
-                        >
-                          ler o período →
-                        </Link>
-                        {p.entidades.length >= 2 && (
-                          <span className="font-mono text-[10px] text-zinc-600">
-                            {p.entidades.length} Estados neste território
-                          </span>
-                        )}
-                      </p>
-                    </div>
+        <section id="periodos" className="scroll-mt-20">
+          <CabecalhoDeSecao titulo="Períodos" contador={`${pais.periodos.length} REGIMES`} />
+          <div>
+            {pais.periodos.map((p) => (
+              <article
+                key={p.id}
+                className="group grid gap-3 border-b border-zinc-800/70 py-10 first:pt-4 last:border-0 md:grid-cols-[10rem_minmax(0,1fr)] md:gap-10"
+              >
+                <span className="font-mono text-sm leading-tight text-amber-500 md:pt-2 md:text-right">
+                  {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
+                </span>
+                <div className="space-y-3">
+                  <h3 className="font-serif text-3xl leading-tight tracking-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500 md:text-4xl">
+                    <Link href={`/pais/${pais.iso}/${p.id}`}>{p.rotulo}</Link>
+                  </h3>
+                  <p className="font-serif text-lg italic leading-snug text-zinc-400 [text-wrap:balance]">{p.regime}</p>
+                  <div className="max-w-[62ch] text-zinc-400">
+                    <Prosa texto={resumoDe(p)} alvos={alvos} />
                   </div>
-                </article>
-              ))}
-            </div>
+                  <p className="flex flex-wrap items-center gap-3 pt-1">
+                    <Link
+                      href={`/pais/${pais.iso}/${p.id}`}
+                      className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
+                    >
+                      Ler o período →
+                    </Link>
+                    {p.entidades.length >= 2 && (
+                      <span className="font-mono text-[10px] text-zinc-600">
+                        {p.entidades.length} Estados neste território
+                      </span>
+                    )}
+                  </p>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 
@@ -363,31 +375,21 @@ export default async function PaisPage({
           /*
             Vem ANTES dos episódios porque a nação é entidade e o episódio é
             recorte: quem chega ao dossiê do Reino Unido deve encontrar a
-            Escócia como coisa que existe, e só depois a narrativa dela. Foi
-            essa a inversão que motivou a entidade — enquanto as duas eram só
-            episódio, existiam apenas como assunto de um texto.
+            Escócia como coisa que existe, e só depois a narrativa dela.
           */
-          <section id="nacoes" className="scroll-mt-8">
-            <div className="mb-10 border-b border-zinc-800 pb-4">
-              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Nações
-              </h2>
-              <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                RECONHECIDAS EM LEI, SEM CONTORNO PRÓPRIO NO MAPA
-              </p>
-            </div>
-
+          <section id="nacoes" className="scroll-mt-20">
+            <CabecalhoDeSecao titulo="Nações" contador="RECONHECIDAS EM LEI, SEM CONTORNO PRÓPRIO NO MAPA" />
             <ul className="grid gap-4 sm:grid-cols-2">
               {nacoes.map((n) => (
                 <li key={n.id}>
                   <Link
                     href={`/nacao/${n.id}`}
-                    className="group flex h-full flex-col rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                    className="group flex h-full flex-col rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-mono text-[10px] tracking-wider text-zinc-600">
                       {n.outrosNomes.join(" · ")}
                     </span>
-                    <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500/90">
+                    <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500">
                       {n.nome}
                     </span>
                     {n.legislatura && (
@@ -408,39 +410,24 @@ export default async function PaisPage({
         )}
 
         {episodios.length > 0 && (
-          /*
-            Os recortes que não são regime nenhum: curtos demais para virar
-            período, específicos demais para diluir na prosa de um. Entram
-            depois dos períodos porque é o período que dá a moldura — o
-            episódio só faz sentido depois de saber onde ele cai.
-          */
-          <section id="episodios" className="scroll-mt-8">
-            <div className="mb-10 border-b border-zinc-800 pb-4">
-              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Episódios
-              </h2>
-              <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                {episodios.length} RECORTE(S) ILUSTRADO(S)
-              </p>
-            </div>
-
+          /* Os recortes que não são regime nenhum; o período dá a moldura, então vêm depois. */
+          <section id="episodios" className="scroll-mt-20">
+            <CabecalhoDeSecao titulo="Episódios" contador={`${episodios.length} RECORTE(S) ILUSTRADO(S)`} />
             <ul className="grid gap-4 sm:grid-cols-2">
               {episodios.map((e) => (
                 <li key={e.id}>
                   <Link
                     href={`/episodio/${e.id}`}
-                    className="group flex h-full flex-col rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                    className="group flex h-full flex-col rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-mono text-[10px] tracking-wider text-zinc-600">
                       {`${rotuloDeData(e.inicio)}–${e.fim ? rotuloDeData(e.fim) : ""}`}
                     </span>
-                    <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500/90">
+                    <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500">
                       {e.titulo}
                     </span>
                     {e.subtitulo && (
-                      <span className="mt-2 text-sm leading-relaxed text-zinc-400">
-                        {e.subtitulo}
-                      </span>
+                      <span className="mt-2 text-sm leading-relaxed text-zinc-400">{e.subtitulo}</span>
                     )}
                     <span className="mt-4 font-mono text-[10px] tracking-wider text-amber-500/70">
                       {e.blocos.length} MOMENTOS · {imagensDe(e)} IMAGENS →
@@ -453,31 +440,20 @@ export default async function PaisPage({
         )}
 
         {eleicoes.length > 0 && (
-          /*
-            Eleição não é período nem episódio: é o presente em disputa, e o
-            único conteúdo do atlas que muda por decisão judicial de um dia
-            para o outro. Fica em seção própria, com a data da conferência
-            visível já no cartão.
-          */
-          <section id="eleicoes" className="scroll-mt-8">
-            <CabecalhoDeSecao
-              titulo="Eleições"
-              contador={`${eleicoes.length} COBERTA(S)`}
-            />
+          /* O presente em disputa, com a data da conferência visível já no cartão. */
+          <section id="eleicoes" className="scroll-mt-20">
+            <CabecalhoDeSecao titulo="Eleições" contador={`${eleicoes.length} COBERTA(S)`} />
             <ul className="space-y-3">
               {eleicoes.map((e) => (
                 <li key={e.id}>
                   <Link
                     href={`/eleicao/${e.id}`}
-                    className="group block rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                    className="group block rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500/90">
-                        {e.titulo}
-                      </span>
+                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">{e.titulo}</span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                        {e.chapas.length} CHAPAS · CONFERIDO EM{" "}
-                        {rotuloDeData(e.conferidoEm)}
+                        {e.chapas.length} CHAPAS · CONFERIDO EM {rotuloDeData(e.conferidoEm)}
                       </span>
                     </div>
                     <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
@@ -490,126 +466,108 @@ export default async function PaisPage({
           </section>
         )}
 
-        <div id="livros" className="scroll-mt-8">
-          <Estante
-            notas={estante}
-            titulo="Livros"
-            subtitulo={`lidos sobre ${pais.nome}`}
-          />
+        <div id="livros" className="scroll-mt-20">
+          <Estante notas={estante} titulo="Livros" subtitulo={`lidos sobre ${pais.nome}`} />
         </div>
 
         {disputas.length > 0 && (
           /*
-             A nota vive em lib/geo/disputas.ts, uma fonte só: é a mesma que
-             o mapa usa para hachurar. Reescrevê-la aqui abriria espaço para
-             a página e o mapa divergirem sobre o que está em disputa.
+             A nota vive em lib/geo/disputas.ts, uma fonte só: é a mesma que o
+             mapa usa para hachurar. "soberania disputada" em minúscula no
+             título é o que o teste procura em `textContent`.
           */
-          <section className="space-y-4">
-            <div className="border-b border-zinc-800 pb-4">
-              {/*
-                "soberania disputada" em minúscula no meio do título é o que o
-                teste procura em `textContent` — ele garante que o dossiê use a
-                MESMA nota que o mapa hachura, e casa pela frase.
-              */}
-              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Territórios de soberania disputada
-              </h2>
-              <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                {disputas.length} TERRITÓRIOS
-              </p>
+          <section>
+            <CabecalhoDeSecao titulo="Territórios de soberania disputada" contador={`${disputas.length} TERRITÓRIOS`} />
+            <div className="space-y-4">
+              {disputas.map((d) => (
+                <article key={d.id} className="rounded-2xl border border-amber-900/40 bg-amber-950/10 p-5">
+                  <div className="flex flex-wrap items-baseline justify-between gap-3">
+                    <h3 className="font-serif text-xl text-amber-200">{d.nome}</h3>
+                    <span className="shrink-0 font-mono text-xs tracking-wider text-amber-500">
+                      desde {rotuloDeData(d.desde)}
+                    </span>
+                  </div>
+                  {d.recorte === "nenhum" && (
+                    /* Sem polígono na base, o mapa só põe um alfinete — e o dossiê precisa dizer. */
+                    <p className="mt-3 text-xs leading-relaxed text-amber-500/80">
+                      Administrado por {[...d.paises, ...(d.forasteiros ?? [])].join(", ")}. A base
+                      cartográfica não separa este território em polígono próprio, então o mapa o
+                      marca com um alfinete e não com uma área.
+                    </p>
+                  )}
+                  <p className="mt-3 max-w-[70ch] text-sm leading-relaxed text-zinc-400">{d.nota}</p>
+                </article>
+              ))}
             </div>
-            {disputas.map((d) => (
-              <article
-                key={d.id}
-                className="rounded-lg border border-amber-900/40 bg-amber-950/10 p-5"
-              >
-                <div className="flex flex-wrap items-baseline justify-between gap-3">
-                  <h3 className="font-serif text-xl text-amber-200">{d.nome}</h3>
-                  <span className="shrink-0 font-mono text-xs tracking-wider text-amber-500">
-                    desde {rotuloDeData(d.desde)}
-                  </span>
-                </div>
-                {d.recorte === "nenhum" && (
-                  /*
-                     Sem polígono na base, o mapa só põe um alfinete. Dizer
-                     isso aqui é obrigatório: quem lê o dossiê e olha o globo
-                     precisa saber por que a área não está hachurada como a
-                     Crimeia está.
-                  */
-                  <p className="mt-3 text-xs leading-relaxed text-amber-500/80">
-                    Administrado por{" "}
-                    {[...d.paises, ...(d.forasteiros ?? [])].join(", ")}. A base
-                    cartográfica não separa este território em polígono próprio,
-                    então o mapa o marca com um alfinete e não com uma área.
-                  </p>
-                )}
-                <p className="mt-3 text-sm leading-relaxed text-zinc-400">{d.nota}</p>
-              </article>
-            ))}
           </section>
         )}
 
         {eventos.length > 0 && (
-          <section className="space-y-4">
-            <div className="border-b border-zinc-800 pb-4">
-              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Eventos
-              </h2>
-              <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                {eventos.length} REGISTRADOS
-              </p>
-            </div>
-            <ol className="space-y-3">
-              {eventos.map((e) => (
-                <li
-                  key={e.id}
-                  className="rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
-                >
-                  <div className="flex flex-wrap items-baseline justify-between gap-3">
-                    <h3 className="font-serif text-lg text-zinc-50">{e.titulo}</h3>
-                    <span className="shrink-0 font-mono text-xs tracking-wider text-amber-500">
-                      {rotuloDeData(e.data)}
-                    </span>
-                  </div>
-                  {e.paises.length > 1 && (
-                    <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-600">
-                      também: {e.paises.filter((p) => p !== iso).join(", ")}
-                    </p>
-                  )}
-                  <div className="text-zinc-400">
-                    <Prosa texto={e.textoMdx} alvos={alvos} />
-                  </div>
-                </li>
-              ))}
+          /*
+            Os acontecimentos como na margem do período: data em mono, título em
+            serifa, o texto abre no clique. Eram trinta cartões com o texto
+            inteiro aberto, um paredão; agora cada um leva também ao parágrafo
+            do período que o conta.
+          */
+          <section>
+            <CabecalhoDeSecao titulo="Eventos" contador={`${eventos.length} REGISTRADOS`} />
+            <ol className="border-l border-zinc-800">
+              {eventos.map((e) => {
+                const per = periodoDoEvento(e.data);
+                return (
+                  <li key={e.id} className="-ml-px border-l border-transparent py-3 pl-5 transition-colors hover:border-amber-500">
+                    <details className="group/ev">
+                      <summary className="grid cursor-pointer list-none gap-1 sm:grid-cols-[7rem_minmax(0,1fr)] sm:gap-4 [&::-webkit-details-marker]:hidden">
+                        <time className="font-mono text-xs text-amber-500 sm:pt-1.5">{rotuloDeData(e.data)}</time>
+                        <h3 className="font-serif text-xl leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/ev:text-amber-500">
+                          {e.titulo}
+                        </h3>
+                      </summary>
+                      <div className="mt-2 max-w-[65ch] space-y-3 text-zinc-400 sm:ml-[8rem]">
+                        {e.paises.length > 1 && (
+                          <p className="font-mono text-[10px] tracking-wide text-zinc-600">
+                            também: {e.paises.filter((p) => p !== iso).join(", ")}
+                          </p>
+                        )}
+                        <Prosa texto={e.textoMdx} alvos={alvos} />
+                        {per && (
+                          <Link
+                            href={`/pais/${pais.iso}/${per.id}#${e.id}`}
+                            className="inline-block rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
+                          >
+                            Ler em {per.rotulo} →
+                          </Link>
+                        )}
+                      </div>
+                    </details>
+                  </li>
+                );
+              })}
             </ol>
           </section>
         )}
 
         {figuras.length > 0 && (
           /*
-            A grade é componente de cliente porque a busca acontece no
-            navegador: o atlas é estático e não tem onde rodar consulta. O que
-            atravessa a fronteira é só o que a tela mostra — nome, cargo e a
-            CONTAGEM de alegações, nunca as alegações inteiras.
+            A grade é de cliente porque a busca acontece no navegador. Atravessa
+            a fronteira só o que a tela mostra — nunca as alegações inteiras.
           */
           <GradeDeFiguras figuras={figuras.map(paraGrade)} />
         )}
 
         {indicadores.length > 0 && (
-          <section className="space-y-4">
-            <div className="border-b border-zinc-800 pb-4">
-              <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Indicadores
-              </h2>
+          <section>
+            <CabecalhoDeSecao titulo="Indicadores" />
+            <div className="space-y-4">
+              {indicadores.map((i) => (
+                <IndicadorChart
+                  key={i.id}
+                  indicador={i}
+                  fonte={acervo.fontes.find((f) => f.id === i.fonte)}
+                  periodos={pais.periodos}
+                />
+              ))}
             </div>
-            {indicadores.map((i) => (
-              <IndicadorChart
-                key={i.id}
-                indicador={i}
-                fonte={acervo.fontes.find((f) => f.id === i.fonte)}
-                periodos={pais.periodos}
-              />
-            ))}
           </section>
         )}
       </div>

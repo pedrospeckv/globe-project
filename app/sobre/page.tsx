@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import Link from "next/link";
+import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 
 /**
  * A porta de entrada do projeto aberto. O mapa é a página inicial e diz o que
@@ -43,12 +43,9 @@ const LIMITACOES = [
 
 export default function SobrePage() {
   return (
-    <main className="min-h-screen bg-slate-950 py-10 text-slate-100">
-      <div className="mx-auto max-w-2xl space-y-8 px-4">
-        <Link href="/" className="font-mono text-xs text-sky-400 hover:underline">
-          ← globo
-        </Link>
-
+    <main className="min-h-screen bg-slate-950 text-slate-100">
+      <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/", rotulo: "globo" }} />
+      <div className="mx-auto py-10 max-w-2xl space-y-8 px-4">
         <header>
           <h1 className="font-serif text-4xl tracking-tight">Sobre este atlas</h1>
           <p className="mt-1 font-mono text-xs tracking-widest text-slate-500">

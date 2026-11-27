@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import gsap from "gsap";
 import { geoPath } from "d3-geo";
@@ -295,7 +296,8 @@ export function Atlas({
    */
   const [telaCheia, setTelaCheia] = useState(false);
 
-  const [tema, escolherTema] = useTema();
+  /* A escolha mora no ícone da barra do topo; aqui o mapa só lê o tema. */
+  const [tema] = useTema();
   const claro = tema === "claro";
   const webgl = useSyncExternalStore(semAssinatura, temWebGL, () => false);
 
@@ -680,6 +682,32 @@ export function Atlas({
    * apaga os arcos sem apagar a escolha, que volta se a data voltar.
    */
   const focoVisivel = eventoFoco && eventosVisiveis.some((e) => e.id === eventoFoco) ? eventoFoco : null;
+  const eventoEmFoco = focoVisivel ? eventosVisiveis.find((e) => e.id === focoVisivel) : undefined;
+
+  /* O período do dossiê onde o evento em foco é contado, para o cartão levar até ele. */
+  const dossieDoFoco = useMemo(() => {
+    if (!eventoEmFoco) return null;
+    const t = anoFracionarioDe(eventoEmFoco.data);
+    for (const iso of eventoEmFoco.paises) {
+      const pais = paises.find((p) => p.iso === iso);
+      const per = pais && periodoVigente(pais, t);
+      if (per) return `/pais/${iso}/${per.id}#${eventoEmFoco.id}`;
+    }
+    return null;
+  }, [eventoEmFoco, paises]);
+
+  /* Os nove mais perto do instante da barra; o resto da janela abre a pedido. */
+  const [todosOsEventos, setTodosOsEventos] = useState(false);
+  const maisProximos = useMemo(
+    () =>
+      new Set(
+        [...eventosVisiveis]
+          .sort((a, b) => Math.abs(anoFracionarioDe(a.data) - tempo) - Math.abs(anoFracionarioDe(b.data) - tempo))
+          .slice(0, 9)
+          .map((e) => e.id)
+      ),
+    [eventosVisiveis, tempo]
+  );
   const conexoesDoFoco = useMemo(() => {
     if (!focoVisivel) return null;
     const porId = new Map(eventos.map((e) => [e.id, e]));
@@ -1196,25 +1224,6 @@ export function Atlas({
           </div>
         )}
 
-        <div
-          role="group"
-          aria-label="Tema"
-          className="flex overflow-hidden rounded border border-slate-600"
-        >
-          {(["escuro", "claro"] as const).map((t) => (
-            <button
-              key={t}
-              onClick={() => escolherTema(t)}
-              aria-pressed={tema === t}
-              className={`px-2 py-1 transition-colors ${
-                tema === t ? "bg-slate-700 text-slate-100" : "text-slate-400 hover:bg-slate-800"
-              }`}
-            >
-              {t === "escuro" ? "Noite" : "Dia"}
-            </button>
-          ))}
-        </div>
-
         <button
           onClick={alternarTelaCheia}
           aria-pressed={telaCheia}
@@ -1229,26 +1238,144 @@ export function Atlas({
         embaixo da lista de eventos, que numa década movimentada passa de
         cinquenta linhas, o painel aparecia fora da tela de quem clicou.
       */}
-      {!telaCheia && conexoesDoFoco && focoVisivel && (
-        <section ref={painelConexoes} className="w-full max-w-2xl scroll-mt-4 rounded border border-zinc-800 bg-zinc-950/60 p-5">
-          <div className="mb-4 flex items-baseline justify-between gap-4">
-            <h2 className="font-serif text-lg leading-snug text-zinc-100 [text-wrap:balance]">
-              {eventos.find((e) => e.id === focoVisivel)?.titulo}
-            </h2>
+      {!telaCheia && conexoesDoFoco && eventoEmFoco && (
+        <section
+          ref={painelConexoes}
+          aria-label="Acontecimento em foco"
+          className="w-full max-w-3xl scroll-mt-20 rounded-2xl border border-slate-800 bg-slate-900/50 p-5 sm:p-6"
+        >
+          <div className="flex items-start justify-between gap-4">
+            <div>
+              <time className="font-mono text-xs text-amber-500">{rotuloDeData(eventoEmFoco.data)}</time>
+              <h2 className="mt-1 font-serif text-2xl leading-tight text-slate-100 [text-wrap:balance]">
+                {eventoEmFoco.titulo}
+              </h2>
+            </div>
             <button
               type="button"
               onClick={() => setEventoFoco(null)}
-              className="shrink-0 font-mono text-[10px] tracking-widest text-zinc-500 hover:text-amber-500"
+              aria-label="Fechar"
+              className="grid size-8 shrink-0 place-items-center rounded-full border border-slate-800 text-lg leading-none text-slate-500 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-95"
             >
-              FECHAR ×
+              ×
             </button>
           </div>
-          {conexoesDoFoco.antes.length + conexoesDoFoco.depois.length > 0 ? (
-            <ConexoesDoEvento antes={conexoesDoFoco.antes} depois={conexoesDoFoco.depois} fontes={fontesPorId} />
-          ) : (
-            <p className="font-mono text-[10px] tracking-widest text-zinc-600">SEM CONEXÕES REGISTRADAS PARA ESTE EVENTO</p>
+          <div className="mt-3 max-w-[65ch] text-sm text-slate-400 [text-wrap:pretty]">
+            <Prosa texto={eventoEmFoco.textoMdx} />
+          </div>
+          {conexoesDoFoco.antes.length + conexoesDoFoco.depois.length > 0 && (
+            <div className="mt-6">
+              <ConexoesDoEvento antes={conexoesDoFoco.antes} depois={conexoesDoFoco.depois} fontes={fontesPorId} />
+            </div>
+          )}
+          {dossieDoFoco && (
+            <Link
+              href={dossieDoFoco}
+              className="mt-5 inline-block rounded-full bg-amber-400 px-4 py-1.5 text-sm font-semibold text-slate-950 transition hover:brightness-110 active:scale-[0.98]"
+            >
+              Ler no dossiê →
+            </Link>
           )}
         </section>
+      )}
+
+      {/*
+        Contexto da viagem selecionada. O traço no mapa não comporta ressalva:
+        a rota do Colombo desenha um desembarque cuja ilha é disputada, e a
+        linha sozinha afirmaria uma certeza que as fontes não têm.
+      */}
+      {!telaCheia && viagemSelecionada && (
+        <article className="w-full max-w-3xl rounded-2xl border border-amber-900/40 bg-amber-950/10 p-5">
+          <h2 className="text-sm font-semibold text-amber-200">
+            {viagemSelecionada.titulo}
+          </h2>
+          <Prosa texto={viagemSelecionada.textoMdx} />
+
+          {fontesDaViagem.length > 0 && (
+            <footer className="mt-3 border-t border-amber-900/30 pt-2">
+              <p className="mb-1 text-[10px] uppercase tracking-wide text-slate-600">
+                {fontesDaViagem.length === 1 ? "Fonte" : "Fontes"}
+              </p>
+              <ul className="space-y-1">
+                {fontesDaViagem.map((f) => (
+                  <li key={f.id} className="text-xs text-slate-400">
+                    {f.titulo}
+                    {f.autor && <span className="text-slate-600"> · {f.autor}</span>}
+                    {f.data && (
+                      <span className="text-slate-600"> · {rotuloDeData(f.data)}</span>
+                    )}
+                  </li>
+                ))}
+              </ul>
+            </footer>
+          )}
+        </article>
+      )}
+
+      {/*
+        Os acontecimentos perto da data, em colunas que se leem de cima para
+        baixo. Era uma nuvem de texto rosa centrada, com cinquenta linhas numa
+        década movimentada; agora aparecem os nove mais próximos do instante da
+        barra e o resto abre a pedido. Os outros continuam no DOM (só ocultos),
+        para leitor de tela e busca da página acharem todos.
+      */}
+      {!telaCheia && eventosVisiveis.length > 0 && (
+        <section aria-label="Acontecimentos perto desta data" className="w-full max-w-5xl">
+          <div className="mb-2 flex items-baseline justify-between gap-4 border-b border-slate-800 pb-2">
+            <h2 className="font-mono text-[11px] tracking-widest text-slate-500">ACONTECIMENTOS PERTO DESTA DATA</h2>
+            <span className="font-mono text-[11px] text-slate-600">{eventosVisiveis.length}</span>
+          </div>
+          <ul className="gap-x-8 sm:columns-2 lg:columns-3">
+            {eventosVisiveis.map((ev) => {
+              const emFoco = ev.id === focoVisivel;
+              return (
+                <li
+                  key={ev.id}
+                  className={`break-inside-avoid ${!todosOsEventos && !maisProximos.has(ev.id) ? "hidden" : ""}`}
+                >
+                  <button
+                    type="button"
+                    onClick={() => focarEvento(ev.id)}
+                    aria-pressed={emFoco}
+                    className={`group grid w-full grid-cols-[5.75rem_1fr] gap-3 rounded-lg px-2 py-2 text-left text-sm leading-snug transition-colors hover:bg-slate-900 focus-visible:outline-2 focus-visible:outline-amber-500 ${
+                      emFoco ? "bg-amber-500/10" : ""
+                    }`}
+                  >
+                    <span
+                      className={`pt-px font-mono text-[11px] transition-colors group-hover:text-amber-500 ${
+                        emFoco ? "text-amber-500" : "text-slate-500"
+                      }`}
+                    >
+                      {rotuloDeData(ev.data)}
+                    </span>
+                    <span
+                      className={`transition-colors [text-wrap:pretty] group-hover:text-slate-100 ${
+                        emFoco ? "text-slate-100" : "text-slate-300"
+                      }`}
+                    >
+                      {ev.titulo}
+                    </span>
+                  </button>
+                </li>
+              );
+            })}
+          </ul>
+          {eventosVisiveis.length > maisProximos.size && (
+            <button
+              type="button"
+              onClick={() => setTodosOsEventos((v) => !v)}
+              className="mt-2 rounded-full border border-slate-800 px-3 py-1 text-xs text-slate-400 transition hover:border-slate-600 hover:text-slate-100"
+            >
+              {todosOsEventos ? "Mostrar só os mais próximos" : `Mostrar os ${eventosVisiveis.length}`}
+            </button>
+          )}
+        </section>
+      )}
+
+      {!telaCheia && !paisSelecionado && !clicado && (
+        <p className="text-xs text-slate-500 [text-wrap:balance]">
+          Clique num país para abrir o período desta data · duplo clique vai direto ao dossiê
+        </p>
       )}
 
       {/*
@@ -1348,137 +1475,61 @@ export function Atlas({
       </p>
 
       {/*
-        Como LER os nomes da camada de fundo, dito onde eles são lidos.
-        
-        Sai de uma auditoria de 2026-08-19 sobre as 54 fatias: de 64 Estados
-        modernos de datação incontroversa, 36 aparecem antes de existir — a Armênia
-        em 323 a.C., Gana em 800, a Sérvia em 900. A maioria NÃO é erro: a base
-        reaproveita o nome moderno para o predecessor histórico, o que é prática
-        legítima em cartografia histórica e engana quem não foi avisado. Havia um
-        reino armênio em 323 a.C., e o Império do Gana existiu — em território que
-        não é o do Gana atual.
-        
-        Foi essa distribuição que descartou a saída que eu havia proposto, de uma
-        tabela de existência que escondesse a entidade antes da fundação: ela
-        corrigiria cinco casos e apagaria a Armênia antiga junto.
-        
-        A segunda metade da nota é sobre as 232 entidades que "piscam" — aparecem,
-        somem e voltam. O Egito sai do mapa por dois mil anos e volta em 1715, e o
-        Egito ptolomaico existia; a base só não o nomeia. Lacuna de nome não é
-        ausência de Estado, e sem dizer isso o cinza vira uma afirmação falsa.
+        As notas de leitura do mapa, dobradas. Abertas, eram três parágrafos
+        cinzas competindo com a lista de eventos; o aviso de defasagem acima
+        continua sempre à vista, porque muda com a data.
       */}
       {!telaCheia && (
-        <p className="max-w-2xl text-center text-[10px] leading-relaxed text-slate-600">
-          Os nomes do fundo vêm da base e{" "}
-          <span className="text-slate-500">
-            reaproveitam o nome moderno para predecessores históricos
-          </span>
-          : &ldquo;Armênia&rdquo; em 323 a.C. é o reino antigo, e &ldquo;Gana&rdquo;
-          em 800 é o império medieval, que ficava longe do Gana de hoje. Na direção
-          oposta, a base deixa de nomear territórios que tinham Estado — o Egito sai
-          do mapa entre 700 a.C. e 1715 —, então{" "}
-          <span className="text-slate-500">
-            território sem nome não quer dizer território sem Estado
-          </span>
-          .
-        </p>
-      )}
-
-      {/*
-        Contexto da viagem selecionada. O traço no mapa não comporta ressalva:
-        a rota do Colombo desenha um desembarque cuja ilha é disputada, e a
-        linha sozinha afirmaria uma certeza que as fontes não têm.
-      */}
-      {!telaCheia && viagemSelecionada && (
-        <article className="max-w-2xl rounded-lg border border-amber-900/40 bg-amber-950/10 p-4">
-          <h2 className="text-sm font-semibold text-amber-200">
-            {viagemSelecionada.titulo}
-          </h2>
-          <Prosa texto={viagemSelecionada.textoMdx} />
-
-          {fontesDaViagem.length > 0 && (
-            <footer className="mt-3 border-t border-amber-900/30 pt-2">
-              <p className="mb-1 text-[10px] uppercase tracking-wide text-slate-600">
-                {fontesDaViagem.length === 1 ? "Fonte" : "Fontes"}
+        <details className="group/ler w-full max-w-2xl">
+          <summary className="mx-auto w-fit cursor-pointer list-none rounded-full border border-slate-800 px-3 py-1 text-xs text-slate-400 transition hover:border-slate-600 hover:text-slate-100 [&::-webkit-details-marker]:hidden">
+            Como ler este mapa
+          </summary>
+          <div className="mt-4 space-y-3 text-xs leading-relaxed text-slate-500 [text-wrap:pretty]">
+            {/*
+              Os nomes do fundo. Sai de uma auditoria de 2026-08-19 sobre as 54
+              fatias: de 64 Estados modernos de datação incontroversa, 36 aparecem
+              antes de existir — a maioria não é erro, é a base reaproveitando o
+              nome moderno para o predecessor. Uma tabela de existência corrigiria
+              cinco casos e apagaria a Armênia antiga junto. E as 232 entidades que
+              "piscam" pedem a segunda metade: lacuna de nome não é ausência de Estado.
+            */}
+            <p>
+              Os nomes do fundo vêm da base e{" "}
+              <span className="text-slate-400">reaproveitam o nome moderno para predecessores históricos</span>
+              : &ldquo;Armênia&rdquo; em 323 a.C. é o reino antigo, e &ldquo;Gana&rdquo; em 800 é o império
+              medieval, que ficava longe do Gana de hoje. Na direção oposta, a base deixa de nomear
+              territórios que tinham Estado — o Egito sai do mapa entre 700 a.C. e 1715 —, então{" "}
+              <span className="text-slate-400">território sem nome não quer dizer território sem Estado</span>.
+            </p>
+            {/*
+              A limitação mais importante do mapa 2D: o país aceso usa a silhueta de
+              hoje, e a camada de fundo é a que muda com a data. Esconder isso faria
+              o atlas afirmar fronteiras que nunca existiram.
+            */}
+            <p>
+              O contorno dos países <span className="text-slate-400">acesos</span> é o
+              de hoje, em todos os períodos — a geometria histórica dos dossiês ainda
+              não existe, e é a camada de fundo que muda com a data. Por isso ele
+              <span className="text-slate-400"> apaga conforme a data recua</span>: em
+              2018 coincide com o mapa e sai firme; em 1945 já perdeu impérios e
+              colônias, e vira sussurro; antes de 1900 é só um localizador. Territórios
+              ultramarinos ficam de fora do país aceso e aparecem só como terra, para
+              o mapa não sugerir domínio séculos antes de ele existir.
+            </p>
+            {/* O cinza tem dois significados, e é preciso dizer os dois. */}
+            {modo === "mapa" && (
+              <p>
+                Território em <span className="text-slate-400">cinza</span> é terra sem cor
+                de identidade, por um de três motivos: a fonte não atribui dono; não há
+                soberano, como na Antártida, cujas reivindicações o Tratado de 1959
+                suspende; ou a entidade é pequena demais para a cor dizer algo nesta
+                escala — em 1650 a base divide a Austrália em 375 territórios de povos, e
+                colorir cada um afirmaria 375 Estados com fronteira. Aproximar devolve a
+                cor a quem ganhou espaço, e o nome aparece ao passar o mouse sempre.
               </p>
-              <ul className="space-y-1">
-                {fontesDaViagem.map((f) => (
-                  <li key={f.id} className="text-xs text-slate-400">
-                    {f.titulo}
-                    {f.autor && <span className="text-slate-600"> · {f.autor}</span>}
-                    {f.data && (
-                      <span className="text-slate-600"> · {rotuloDeData(f.data)}</span>
-                    )}
-                  </li>
-                ))}
-              </ul>
-            </footer>
-          )}
-        </article>
-      )}
-
-      {!telaCheia && eventosVisiveis.length > 0 && (
-        <ul className="flex max-w-3xl flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-rose-300/90">
-          {eventosVisiveis.map((ev) => (
-            <li key={ev.id}>
-              <button
-                type="button"
-                onClick={() => focarEvento(ev.id)}
-                aria-pressed={ev.id === focoVisivel}
-                className={`text-left transition-colors hover:text-amber-400 ${ev.id === focoVisivel ? "text-amber-400" : ""}`}
-              >
-                <span className="font-mono text-rose-400/70">{rotuloDeData(ev.data)}</span>{" "}
-                {ev.titulo}
-              </button>
-            </li>
-          ))}
-        </ul>
-      )}
-
-      {!telaCheia && !paisSelecionado && !clicado && (
-        <p className="font-mono text-xs text-slate-500">
-          Clique num país para abrir o período desta data · duplo clique vai direto ao dossiê
-        </p>
-      )}
-
-      {/*
-        A limitação mais importante do mapa, dita onde ela é vista. Esconder
-        isso faria o atlas afirmar fronteiras que nunca existiram.
-
-        O texto mudou quando a camada de fundo virou histórica: dizer que TODO
-        contorno é o de hoje passou a ser falso, e um aviso falso é pior que
-        nenhum. Agora ele separa as duas camadas, porque elas têm status
-        diferente — o fundo é datado e aproximado, o país aceso é a silhueta
-        de hoje.
-      */}
-      {!telaCheia && (
-      <p className="max-w-2xl text-center text-[10px] leading-relaxed text-slate-600">
-        O contorno dos países <span className="text-slate-500">acesos</span> é o
-        de hoje, em todos os períodos — a geometria histórica dos dossiês ainda
-        não existe, e é a camada de fundo que muda com a data. Por isso ele
-        <span className="text-slate-500"> apaga conforme a data recua</span>: em
-        2018 coincide com o mapa e sai firme; em 1945 já perdeu impérios e
-        colônias, e vira sussurro; antes de 1900 é só um localizador. Territórios
-        ultramarinos ficam de fora do país aceso e aparecem só como terra, para
-        o mapa não sugerir domínio séculos antes de ele existir.
-      </p>
-      )}
-
-      {/*
-        O cinza tem DOIS significados, e é preciso dizer os dois — senão o mapa
-        pareceria afirmar "sem dono" onde a fonte nomeia alguém. Nada fica
-        escondido: o hover nomeia em todos os casos.
-      */}
-      {modo === "mapa" && !telaCheia && (
-        <p className="max-w-2xl text-center text-[10px] leading-relaxed text-slate-600">
-          Território em <span className="text-slate-500">cinza</span> é terra sem cor
-          de identidade, por um de três motivos: a fonte não atribui dono; não há
-          soberano, como na Antártida, cujas reivindicações o Tratado de 1959
-          suspende; ou a entidade é pequena demais para a cor dizer algo nesta
-          escala — em 1650 a base divide a Austrália em 375 territórios de povos, e
-          colorir cada um afirmaria 375 Estados com fronteira. Aproximar devolve a
-          cor a quem ganhou espaço, e o nome aparece ao passar o mouse sempre.
-        </p>
+            )}
+          </div>
+        </details>
       )}
     </div>
   );
