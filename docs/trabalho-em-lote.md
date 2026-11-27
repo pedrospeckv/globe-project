@@ -318,7 +318,8 @@ Acontecimento **datado**, **num lugar**, que mudou ao menos uma de quatro coisas
 ### Quantos
 
 De **8 a 15 por país**, e **ao menos um em cada período** do dossiê. Quando o
-país tem mais de 15 períodos, vale o número de períodos. O pacote mostra quais
+país tem mais de 15 períodos, vale o número de períodos. Doze países de história longa e período antigo magro (`TETO_ESTENDIDO` em
+`lib/conteudo/integridade.ts`) têm teto 20. O pacote mostra quais
 períodos estão sem evento.
 
 Cuidado com o século XX. Modelos de linguagem o sobrepesam, e o `pnpm validar`

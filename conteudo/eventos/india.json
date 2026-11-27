@@ -228,5 +228,21 @@
     "fontes": [
       "guha-india-after-gandhi"
     ]
+  },
+  {
+    "id": "ind-499-aryabhatiya",
+    "data": "499",
+    "titulo": "Ariabata conclui o Aryabhatiya",
+    "ponto": [
+      85.14,
+      25.61
+    ],
+    "paises": [
+      "IND"
+    ],
+    "textoMdx": "Em 499, Ariabata conclui o Aryabhatiya em Kusumapura, a Pataliputra dos Gupta, quando tem 23 anos. O tratado registra a notação decimal posicional, uma tabela de senos e a explicação da rotação aparente do céu pela rotação da Terra. É um texto datado da matemática e da astronomia do período em que os Gupta, desde 320, governam o norte a partir do médio Ganges. O lugar de nascimento dele divide os estudiosos, entre o sul e Magadha; a ligação com Kusumapura vem dos comentadores posteriores.",
+    "fontes": [
+      "thapar-early-india"
+    ]
   }
 ]

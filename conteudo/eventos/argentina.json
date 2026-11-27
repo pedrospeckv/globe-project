@@ -248,5 +248,22 @@
       "conadep-nunca-mais",
       "romero-argentina-contemporanea"
     ]
+  },
+  {
+    "id": "arg-1666-deportacao-calchaqui",
+    "data": "1666",
+    "titulo": "Deportação no fim da guerra calchaquí",
+    "ponto": [
+      -65.83,
+      -26.07
+    ],
+    "paises": [
+      "ARG",
+      "ESP"
+    ],
+    "textoMdx": "Em 1666 a guerra calchaquí, no vale de Salta, termina com a deportação de povos inteiros. O noroeste, posto em encomiendas e voltado a abastecer Potosí de mulas e alimento, perde populações que a coluna colonial não submeteu em mais de um século. A deportação esvazia povoados do vale e muda quem vive nele.",
+    "fontes": [
+      "rock-argentina"
+    ]
   }
 ]

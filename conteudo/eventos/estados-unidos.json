@@ -226,5 +226,38 @@
     "fontes": [
       "comissao-6-janeiro-2022"
     ]
+  },
+  {
+    "id": "usa-1868-decima-quarta-emenda",
+    "data": "1868-07-09",
+    "titulo": "Ratificação da Décima Quarta Emenda",
+    "ponto": [
+      -77.03,
+      38.89
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 9 de julho de 1868 a Décima Quarta Emenda é ratificada. O texto faz cidadão toda pessoa nascida ou naturalizada nos Estados Unidos e proíbe um estado de negar a igual proteção das leis ou o devido processo. A cidadania, que cada estado definia por conta própria, passa a valer para o país inteiro, e o Congresso recebe o poder de fazê-la cumprir.",
+    "fontes": [
+      "foner-reconstruction",
+      "nara-decima-quarta-emenda"
+    ]
+  },
+  {
+    "id": "usa-1861-forte-monroe",
+    "data": "1861-05-24",
+    "titulo": "Butler retém fugitivos no forte Monroe",
+    "ponto": [
+      -76.31,
+      37
+    ],
+    "paises": [
+      "USA"
+    ],
+    "textoMdx": "Em 24 de maio de 1861 três escravizados do coronel Mallory apresentam-se às sentinelas de Benjamin Butler no forte Monroe, na Virgínia. Butler não os devolve: fica com o trabalho deles e só os restitui se o dono jurar lealdade à União. Em 27 de maio avisa Winfield Scott que famílias inteiras estão chegando e que privar os insurgentes desse trabalho é necessidade militar. Scott não condena a decisão, o secretário da Guerra Cameron concorda, e no forte quem foge deixa de ser devolvido ao dono.",
+    "fontes": [
+      "butler-monroe-1861"
+    ]
   }
 ]

@@ -68,7 +68,7 @@
     "data": "1896",
     "titulo": "Primeira Chimurenga: os levantes ndebele e shona",
     "ponto": [
-      30.0,
+      30,
       -18.5
     ],
     "paises": [
@@ -175,6 +175,23 @@
     "textoMdx": "Depois de 37 anos no poder, Mugabe é deposto pelo exército dias após demitir o vice-presidente Emmerson Mnangagwa, aparentemente para abrir caminho à sucessão da própria mulher. Mnangagwa assume prometendo ruptura — mas havia sido ministro da Segurança do Estado no período do Gukurahundi, e a eleição do ano seguinte terminaria com o exército atirando em manifestantes em Harare.",
     "fontes": [
       "martin-meredith-mugabe"
+    ]
+  },
+  {
+    "id": "zwe-1888-concessao-rudd",
+    "data": "1888-10-30",
+    "titulo": "Lobengula assina a Concessão Rudd",
+    "ponto": [
+      28.58,
+      -20.15
+    ],
+    "paises": [
+      "ZWE",
+      "GBR"
+    ],
+    "textoMdx": "Em 30 de outubro de 1888, Lobengula assina no kraal de Bulawayo a Concessão Rudd. O texto em inglês cede os direitos minerais do reino ndebele aos agentes de Cecil Rhodes em troca de mil rifles, munição e um pagamento mensal. O rei entendia autorizar escavação. Em Londres, o documento é usado para obter a carta régia da Companhia Britânica da África do Sul, no ano seguinte.",
+    "fontes": [
+      "ian-phimister-historia-economica-zimbabue"
     ]
   }
 ]

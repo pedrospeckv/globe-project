@@ -144,5 +144,23 @@
     "fontes": [
       "singleton-historia-finlandia"
     ]
+  },
+  {
+    "id": "fin-1721-tratado-de-nystad",
+    "data": "1721",
+    "titulo": "Tratado de Nystad",
+    "ponto": [
+      21.41,
+      60.8
+    ],
+    "paises": [
+      "FIN",
+      "SWE",
+      "RUS"
+    ],
+    "textoMdx": "Em 1721, em Nystad (Uusikaupunki), Suécia e Rússia assinam o tratado que encerra a Grande Guerra do Norte. Cessa a ocupação russa da Finlândia aberta em 1714, a Grande Ira. O território segue com a coroa sueca, exceto a faixa da Carélia cedida à Rússia, onde fica Vyborg, em finlandês Viipuri.",
+    "fontes": [
+      "singleton-historia-finlandia"
+    ]
   }
 ]

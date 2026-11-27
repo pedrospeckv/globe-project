@@ -248,5 +248,69 @@
     "fontes": [
       "fairbank-china"
     ]
+  },
+  {
+    "id": "chn-184-turbantes-amarelos",
+    "data": "184",
+    "titulo": "Revolta dos Turbantes Amarelos",
+    "ponto": [
+      115.04,
+      37.22
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Em 184 Zhang Jue levanta em Julu a revolta dos Turbantes Amarelos contra a corte Han. A rebelião espalha-se pela planície do norte. Para contê-la, a corte entrega exércitos a generais das províncias, e esses comandos não voltam ao centro. Em 220 o último Han abdica com as províncias já nas mãos de quem devia defendê-las.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-494-xiaowen-luoyang",
+    "data": "494",
+    "titulo": "Xiaowen transfere a capital para Luoyang",
+    "ponto": [
+      112.45,
+      34.62
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Em 494 o imperador Xiaowen transfere a capital dos Wei do Norte de Pingcheng para Luoyang. Na corte, manda abandonar a língua, a roupa e os sobrenomes tuoba. A ordem faz de uma dinastia da estepe um Estado de administração e cânone chineses, e a elite mista do norte é a que reunifica o país em 589.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-936-dezesseis-prefeituras",
+    "data": "936",
+    "titulo": "Cessão das Dezesseis Prefeituras aos quitais",
+    "ponto": [
+      116.39,
+      39.9
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Em 936 Shi Jingtang, do Jin Posterior, cede aos quitais as dezesseis prefeituras que guardavam os passos ao norte de onde hoje é Pequim, preço do apoio militar que o colocou no trono. Youzhou passa ao vizinho da estepe. Sem esses passos, a planície do norte fica aberta, e a corte paga tributo para se manter.",
+    "fontes": [
+      "fairbank-china"
+    ]
+  },
+  {
+    "id": "chn-1421-capital-pequim",
+    "data": "1421",
+    "titulo": "A corte Ming se instala em Pequim",
+    "ponto": [
+      116.39,
+      39.92
+    ],
+    "paises": [
+      "CHN"
+    ],
+    "textoMdx": "Em 1421 Yongle, terceiro imperador Ming, transfere a corte de Nanquim para Pequim e governa da Cidade Proibida, erguida junto à fronteira da estepe. A capital fica a poucos dias de marcha dos mongóis e depende do Grande Canal para receber o arroz do Yangtzé. O governo deixa o sul produtor e senta-se na porta do norte.",
+    "fontes": [
+      "fairbank-china"
+    ]
   }
 ]

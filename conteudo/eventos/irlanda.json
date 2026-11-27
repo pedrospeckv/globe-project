@@ -191,5 +191,23 @@
     "fontes": [
       "rf-foster-irlanda-moderna"
     ]
+  },
+  {
+    "id": "irl-1171-henrique-ii-waterford",
+    "data": "1171-10-17",
+    "titulo": "Henrique II desembarca em Waterford",
+    "ponto": [
+      -7.11,
+      52.26
+    ],
+    "paises": [
+      "IRL",
+      "GBR"
+    ],
+    "textoMdx": "Em 17 de outubro de 1171, Henrique II desembarca em Waterford com um exército, para impedir que Ricardo de Clare, o Strongbow, faça da conquista normanda um reino fora do seu controle. Strongbow entrega as praças que ocupa e recebe parte de volta como feudo. Nos meses seguintes, reis gaélicos submetem-se ao rei inglês em Waterford e em Dublin. A viagem cria o Senhorio da Irlanda, domínio do rei da Inglaterra, e encerra a possibilidade de um Estado normando independente na ilha.",
+    "fontes": [
+      "sean-duffy-irlanda-medieval",
+      "expugnatio-hibernica"
+    ]
   }
 ]

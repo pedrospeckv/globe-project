@@ -240,5 +240,23 @@
       "serhii-plokhy-guerra-russo-ucraniana",
       "tpi-mandado-putin-2023"
     ]
+  },
+  {
+    "id": "ukr-1340-fim-da-dinastia",
+    "data": "1340",
+    "titulo": "Morre o último príncipe de Galícia-Volínia",
+    "ponto": [
+      24.32,
+      50.85
+    ],
+    "paises": [
+      "UKR",
+      "POL",
+      "LTU"
+    ],
+    "textoMdx": "Em 1340, Iuri II Boleslau, último príncipe da dinastia de Galícia-Volínia, morre em Volodymyr. Sem herdeiro da casa, a Polônia de Casimiro III e o Grão-Ducado da Lituânia disputam a sucessão. A Galícia acaba na Coroa polonesa e a Volínia, depois de anos de guerra, com a Lituânia, e o oeste ucraniano deixa de ter um príncipe próprio.",
+    "fontes": [
+      "serhii-plokhy-ucrania"
+    ]
   }
 ]

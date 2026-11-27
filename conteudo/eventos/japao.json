@@ -204,5 +204,103 @@
     "fontes": [
       "tratado-sao-francisco-1951"
     ]
+  },
+  {
+    "id": "jpn-894-fim-embaixada-tang",
+    "data": "894",
+    "titulo": "A corte cancela a embaixada à China Tang",
+    "ponto": [
+      135.77,
+      35.01
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 894, Sugawara no Michizane, nomeado embaixador à corte Tang, recomenda ao imperador Uda que a missão não parta. O parecer aponta o risco da travessia e o poder dos governadores militares, que já haviam esvaziado a autoridade da dinastia chinesa. A corte aceita. A última embaixada a cumprir o trajeto tinha sido a de 838, e nenhuma outra é enviada. Heian-kyō, capital desde 794, fica sem o canal oficial por onde códigos, calendário e ritos vinham de Chang'an.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1192-yoritomo-xogum",
+    "data": "1192",
+    "titulo": "Yoritomo recebe o título de xogum",
+    "ponto": [
+      139.55,
+      35.32
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 1192 a corte imperial confere a Minamoto no Yoritomo, sediado em Kamakura, o título de sei-i taishōgun. Desde o fim da guerra contra os Taira, em 1185, ele julga disputas de terra e comanda os guerreiros a partir de Kamakura, longe de Quioto. O título não cria esse governo: dá-lhe o nome que a corte reconhece. O imperador permanece em Quioto. O país passa a ter dois centros de governo ao mesmo tempo, e assim segue até 1868.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-672-jinshin",
+    "data": "672",
+    "titulo": "Guerra de Jinshin",
+    "ponto": [
+      135.87,
+      35.02
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 672 o príncipe Ōama pega em armas contra o sobrinho Ōtomo, entronizado em Ōtsu após a morte do soberano. A guerra de Jinshin termina com a derrota e a morte de Ōtomo. Ōama assume como imperador Tenmu. A corte vencedora concentra o comando, manda redigir as crônicas dinásticas e prepara o código escrito e a capital fixa que a geração seguinte inaugura.",
+    "fontes": [
+      "nihon-shoki",
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-743-lei-konden",
+    "data": "743",
+    "titulo": "Lei das terras desbravadas",
+    "ponto": [
+      135.83,
+      34.68
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 743 a corte de Heijō-kyō decreta que a terra recém-desbravada passa a ser propriedade permanente de quem a abrir. Templos e famílias aristocráticas usam a lei para formar domínios isentos de imposto, os shōen. O cadastro que repartia o arrozal em nome do soberano continua em vigor no papel e deixa de corresponder a quem controla a terra.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1543-tanegashima",
+    "data": "1543",
+    "titulo": "Arcabuzes portugueses em Tanegashima",
+    "ponto": [
+      130.99,
+      30.73
+    ],
+    "paises": [
+      "JPN",
+      "PRT"
+    ],
+    "textoMdx": "Em 1543 um navio português aporta em Tanegashima, ao sul de Kyushu, com arcabuzes a bordo. O senhor da ilha compra as armas e os ferreiros locais copiam o mecanismo. Na guerra entre domínios aberta desde Ōnin, a arma de fogo entra na produção local. A reunificação do fim do século é travada com fileiras de arcabuz.",
+    "fontes": [
+      "totman-historia-japao"
+    ]
+  },
+  {
+    "id": "jpn-1600-sekigahara",
+    "data": "1600-10-21",
+    "titulo": "Batalha de Sekigahara",
+    "ponto": [
+      136.46,
+      35.37
+    ],
+    "paises": [
+      "JPN"
+    ],
+    "textoMdx": "Em 21 de outubro de 1600, em Sekigahara, Tokugawa Ieyasu derrota a coalizão dos senhores que defendiam o filho de Hideyoshi. A batalha encerra a disputa pela regência aberta em 1598, quando Hideyoshi morreu e deixou um menino. Em 1603 Ieyasu recebe o título de xogum e instala o governo em Edo.",
+    "fontes": [
+      "jansen-japao-moderno"
+    ]
   }
 ]

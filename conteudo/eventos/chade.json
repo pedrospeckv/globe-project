@@ -247,5 +247,21 @@
     "fontes": [
       "mario-azevedo-chade"
     ]
+  },
+  {
+    "id": "tcd-1522-sultanato-baguirmi",
+    "data": "1522",
+    "titulo": "O sultanato de Baguirmi estabelece-se em Massenya",
+    "ponto": [
+      16.17,
+      11.4
+    ],
+    "paises": [
+      "TCD"
+    ],
+    "textoMdx": "Por volta de 1522 o sultanato de Baguirmi se estabelece ao sul do lago Chade, com capital em Massenya. A partir dessa sede o Estado tributa as populações vizinhas e participa do comércio transaariano de escravizados. O sul do lago ganha um poder com capital fixa, distinto do Bornu, para onde a dinastia Sayfawa tinha transferido o centro do antigo Canem.",
+    "fontes": [
+      "mario-azevedo-chade"
+    ]
   }
 ]

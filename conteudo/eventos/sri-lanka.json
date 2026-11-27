@@ -228,5 +228,41 @@
     "fontes": [
       "npr-sri-lanka-2022"
     ]
+  },
+  {
+    "id": "lka-250ac-missao-de-mahind",
+    "data": "-250",
+    "titulo": "Missão de Ashoka leva o budismo ao Sri Lanka",
+    "ponto": [
+      80.51,
+      8.35
+    ],
+    "paises": [
+      "LKA",
+      "IND"
+    ],
+    "textoMdx": "Os éditos de Ashoka, do século III a.C., nomeiam Tambapanni, a ilha, entre os lugares a que o rei afirma ter enviado emissários do dhamma. A crônica Mahavamsa, escrita séculos depois, chama o emissário de Mahinda, diz que era filho de Ashoka e põe o encontro com o rei Devanampiya Tissa em Mihintale, por volta de 250 a.C. A corte de Anuradhapura adota o budismo. O mosteiro de Mihintale fica sob o patrocínio do rei.",
+    "fontes": [
+      "editos-asoka",
+      "km-de-silva-sri-lanka"
+    ]
+  },
+  {
+    "id": "lka-1658-holandeses-em-jaffna",
+    "data": "1658",
+    "titulo": "Holandeses tomam Jaffna aos portugueses",
+    "ponto": [
+      80.01,
+      9.66
+    ],
+    "paises": [
+      "LKA",
+      "NLD",
+      "PRT"
+    ],
+    "textoMdx": "Em 1658 a Companhia Holandesa das Índias Orientais toma Jaffna, o último posto português da ilha, e fica com o litoral que Portugal ocupava desde 1505. Colombo tinha caído em 1656. O reino de Candy, nas montanhas, segue independente. A ilha passa a ter costa holandesa e rei cingalês no interior, até a convenção britânica de 1815.",
+    "fontes": [
+      "km-de-silva-sri-lanka"
+    ]
   }
 ]

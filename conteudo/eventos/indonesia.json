@@ -247,5 +247,22 @@
     "fontes": [
       "noaa-tsunami-2004"
     ]
+  },
+  {
+    "id": "idn-1025-ataque-chola",
+    "data": "1025",
+    "titulo": "Frota chola ataca os portos de Srivijaya",
+    "ponto": [
+      104.75,
+      -2.99
+    ],
+    "paises": [
+      "IDN",
+      "IND"
+    ],
+    "textoMdx": "Em 1025 a frota de Rajendra Chola, vinda do sul da Índia, ataca os portos de Srivijaya em Sumatra. A talassocracia que controlava o estreito de Malaca é atingida no centro do seu comércio. Portos rivais passam a disputar a rota entre a Índia e a China, e o centro político do arquipélago desloca-se para Java ao longo dos séculos seguintes.",
+    "fontes": [
+      "mc-ricklefs-indonesia"
+    ]
   }
 ]

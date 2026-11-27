@@ -245,5 +245,21 @@
     "fontes": [
       "william-mallinson-chipre"
     ]
+  },
+  {
+    "id": "cyp-965-reconquista-de-chipre",
+    "data": "965",
+    "titulo": "Nicéforo II Focas retoma o Chipre",
+    "ponto": [
+      33.36,
+      35.15
+    ],
+    "paises": [
+      "CYP"
+    ],
+    "textoMdx": "Em 965, tropas do imperador Nicéforo II Focas retomam o Chipre. Desde 688, Constantinopla e o califado dividiam os tributos da ilha. Com a reconquista, essa partilha acaba e a ilha volta à administração só de Bizâncio, que a conserva até o desembarque de Ricardo Coração de Leão em 1191.",
+    "fontes": [
+      "costas-kyrris-chipre"
+    ]
   }
 ]

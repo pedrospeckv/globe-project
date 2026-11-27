@@ -513,11 +513,24 @@ export function coberturaDeImagens(acervo: Acervo): CoberturaDeImagens {
 /** A faixa decidida em 2026-11-25: ~10 por país, e ao menos um por período. */
 export const EVENTOS_POR_PAIS = { minimo: 8, maximo: 15 } as const;
 
+/**
+ * Teto de 20, e não 15, para quem tem período antigo magro e já bate no teto.
+ *
+ * Medido em 2026-11-27: dos 235 períodos que terminam até 1900, 74 tinham um
+ * evento só, e o século XX levava 61% de todos. Para 12 países o teto de 15 era
+ * o que impedia a correção — a China tinha 13 períodos antigos com um evento
+ * cada. Lista fechada e nominal, e não regra por número de períodos: só 5
+ * países têm seis períodos antigos ou mais, e a regra deixaria os outros de fora.
+ */
+export const TETO_ESTENDIDO: Readonly<Record<string, number>> = Object.fromEntries(
+  ["ARG", "CHN", "IDN", "IND", "IRN", "JPN", "LKA", "MEX", "PER", "SDN", "TCD", "USA"].map((iso) => [iso, 20])
+);
+
 export interface EventosDoPais {
   iso: string;
   nome: string;
   eventos: number;
-  /** Teto do país: 15, ou o número de períodos quando ele passa disso (China, 16). */
+  /** Teto do país: 15; o número de períodos quando passa disso; ou o de `TETO_ESTENDIDO`. */
   teto: number;
   /** Ids dos períodos que ainda não têm nenhum evento. */
   periodosSemEvento: string[];
@@ -549,7 +562,7 @@ export function coberturaDeEventos(
       iso: pais.iso,
       nome: pais.nome,
       eventos: proprios.length,
-      teto: Math.max(EVENTOS_POR_PAIS.maximo, pais.periodos.length),
+      teto: Math.max(EVENTOS_POR_PAIS.maximo, TETO_ESTENDIDO[pais.iso] ?? 0, pais.periodos.length),
       periodosSemEvento: pais.periodos
         .filter((p) => eventosDoPeriodo(doPais, pais.iso, p).length === 0)
         .map((p) => p.id),

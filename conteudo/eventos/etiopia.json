@@ -174,5 +174,22 @@
     "fontes": [
       "acordo-pretoria-2022"
     ]
+  },
+  {
+    "id": "eth-1543-wayna-daga",
+    "data": "1543",
+    "titulo": "Batalha de Wayna Daga",
+    "ponto": [
+      37.58,
+      11.9
+    ],
+    "paises": [
+      "ETH",
+      "PRT"
+    ],
+    "textoMdx": "Em 1543, nas colinas de Wayna Daga, a leste do lago Tana, o exército de Galawdewos derrota Ahmad ibn Ibrahim al-Ghazi, o Gragn, que morre no combate. A guerra do sultanato de Adal contra o reino cristão, aberta em 1529, perde o chefe que a comandava. No campo etíope estão portugueses da expedição de Cristóvão da Gama, morto no ano anterior.",
+    "fontes": [
+      "harold-marcus-etiopia"
+    ]
   }
 ]

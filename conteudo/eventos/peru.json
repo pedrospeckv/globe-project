@@ -248,5 +248,22 @@
     "fontes": [
       "cvr-informe-final"
     ]
+  },
+  {
+    "id": "per-1541-morte-de-pizarro",
+    "data": "1541-06-26",
+    "titulo": "Assassinato de Francisco Pizarro",
+    "ponto": [
+      -77.03,
+      -12.05
+    ],
+    "paises": [
+      "PER",
+      "ESP"
+    ],
+    "textoMdx": "Em 26 de junho de 1541, em Lima, partidários de Diego de Almagro entram na casa de Francisco Pizarro e o matam. Almagro fora executado em 1538 na disputa pela repartição do Peru; o filho dele é derrotado e morto em 1542. Entre a execução de Atahualpa e as Leis Novas, governa o Peru quem venceu a última briga entre os conquistadores.",
+    "fontes": [
+      "hemming-conquista-incas"
+    ]
   }
 ]

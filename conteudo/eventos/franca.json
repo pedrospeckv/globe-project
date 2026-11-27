@@ -182,5 +182,38 @@
     "fontes": [
       "duby-historia-franca"
     ]
+  },
+  {
+    "id": "fra-885-cerco-de-paris",
+    "data": "885-11",
+    "titulo": "Cerco viking de Paris",
+    "ponto": [
+      2.347,
+      48.853
+    ],
+    "paises": [
+      "FRA"
+    ],
+    "textoMdx": "Em novembro de 885, uma frota viking sobe o Sena e cerca Paris. A defesa da cidade fica com o conde Eudes, não com o rei Carlos, o Gordo. Em 886 o rei paga os vikings e os deixa seguir para a Borgonha. Em 888 os grandes elegem Eudes rei, o primeiro da Frância Ocidental fora da linhagem carolíngia.",
+    "fontes": [
+      "duby-historia-franca"
+    ]
+  },
+  {
+    "id": "fra-1420-tratado-de-troyes",
+    "data": "1420-05-21",
+    "titulo": "Tratado de Troyes",
+    "ponto": [
+      4.08,
+      48.3
+    ],
+    "paises": [
+      "FRA",
+      "GBR"
+    ],
+    "textoMdx": "Em 21 de maio de 1420, em Troyes, Carlos VI acerta com Henrique V da Inglaterra que, depois da morte de Carlos VI, a coroa da França passa a Henrique e aos herdeiros dele. Enquanto Carlos VI vive, Henrique governa o reino. Carlos VI, Henrique e Filipe, duque da Borgonha, comprometem-se a não negociar paz com o delfim Carlos.",
+    "fontes": [
+      "tratado-troyes-1420"
+    ]
   }
 ]

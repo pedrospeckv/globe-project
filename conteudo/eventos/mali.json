@@ -143,5 +143,21 @@
     "fontes": [
       "acordo-argel-2015-mali"
     ]
+  },
+  {
+    "id": "mli-1493-askia",
+    "data": "1493",
+    "titulo": "Askia Muhammad toma o trono songai em Gao",
+    "ponto": [
+      -0.04,
+      16.27
+    ],
+    "paises": [
+      "MLI"
+    ],
+    "textoMdx": "Em 1493, Muhammad Ture derrota Sunni Baru, filho e sucessor de Sunni Ali, e assume o trono songai em Gao com o título de Askia. A troca da dinastia muda o governo do império: o novo rei sustenta os juízes muçulmanos nas cidades do Níger e centraliza o comando na corte de Gao, no lugar da autoridade pessoal dos reis sunni.",
+    "fontes": [
+      "imperato-dicionario-mali"
+    ]
   }
 ]
