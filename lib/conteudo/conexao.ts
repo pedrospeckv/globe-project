@@ -1,5 +1,6 @@
 import { z } from "zod";
-import { Id, partesDe } from "./primitivos";
+import { Id, comparaData, partesDe } from "./primitivos";
+import { dentroDoPeriodo } from "./pais";
 // Só o TIPO vem de `integridade`, então o ciclo some na compilação — o mesmo
 // arranjo de `ligacoes.ts`.
 import type { Acervo } from "./integridade";
@@ -110,4 +111,46 @@ export function verificarConexoes(acervo: Acervo): string[] {
   }
 
   return erros;
+}
+
+/** Uma ponta da conexão, já resolvida para a tela: o que é, quando e onde mora. */
+export interface Ponta {
+  conexao: Conexao;
+  /** "evento" quando o outro lado é acontecimento; "episodio" em parte-de. */
+  alvo: "evento" | "episodio";
+  data: string;
+  titulo: string;
+  href: string;
+}
+
+/**
+ * As conexões de um evento, partidas em antes (chegam nele) e depois (saem
+ * dele), cada uma com o link para o outro lado. O evento não tem página
+ * própria: mora na lista do período do país dono, e o link leva à âncora lá.
+ */
+export function conexoesDoEvento(acervo: Acervo, id: string): { antes: Ponta[]; depois: Ponta[] } {
+  const eventos = new Map(acervo.eventos.map((e) => [e.id, e]));
+  const episodios = new Map(acervo.episodios.map((e) => [e.id, e]));
+
+  const hrefDoEvento = (eid: string): string => {
+    const e = eventos.get(eid)!;
+    const pais = acervo.paises.find((p) => p.iso === e.paises[0]);
+    const per = pais?.periodos.find((p) => dentroDoPeriodo(p, e.data));
+    return per ? `/pais/${e.paises[0]}/${per.id}#${eid}` : `/pais/${e.paises[0]}`;
+  };
+  const ponta = (c: Conexao, outro: string): Ponta | null => {
+    if (c.tipo === "parte-de") {
+      const ep = episodios.get(outro);
+      return ep ? { conexao: c, alvo: "episodio", data: ep.inicio, titulo: ep.titulo, href: `/episodio/${ep.id}` } : null;
+    }
+    const e = eventos.get(outro);
+    return e ? { conexao: c, alvo: "evento", data: e.data, titulo: e.titulo, href: hrefDoEvento(outro) } : null;
+  };
+  const resolvidas = (lista: (Ponta | null)[]) =>
+    lista.filter((p): p is Ponta => p !== null).sort((a, b) => comparaData(a.data, b.data));
+
+  return {
+    antes: resolvidas(acervo.conexoes.filter((c) => c.para === id).map((c) => ponta(c, c.de))),
+    depois: resolvidas(acervo.conexoes.filter((c) => c.de === id).map((c) => ponta(c, c.para))),
+  };
 }

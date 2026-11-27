@@ -7,6 +7,8 @@ import { Prosa } from "@/components/conteudo/Prosa";
 import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { eventosDoPeriodo } from "@/lib/conteudo/evento";
+import { conexoesDoEvento } from "@/lib/conteudo/conexao";
+import { ConexoesDoEvento } from "@/components/conteudo/ConexoesDoEvento";
 import { obrasDoPeriodo, ROTULO_GENERO } from "@/lib/conteudo/obra";
 import { episodiosDoPeriodo, imagensDe } from "@/lib/conteudo/episodio";
 import { nacoesDoPeriodo } from "@/lib/conteudo/nacao";
@@ -54,6 +56,7 @@ export default async function PeriodoPage({
 
   const fontes = acervo.fontes.filter((f) => periodo.fontes.includes(f.id));
   const eventos = eventosDoPeriodo(acervo.eventos, iso, periodo);
+  const fontesPorId = new Map(acervo.fontes.map((f) => [f.id, f]));
   const obras = obrasDoPeriodo(acervo.obras ?? [], iso, periodo);
   const figuras = figurasDoPeriodo(acervo.figuras, iso, periodo);
   const notas = notasDoAlvo(acervo.notas, periodo.id);
@@ -140,7 +143,7 @@ export default async function PeriodoPage({
 
               <ol className="space-y-14 md:space-y-20">
                 {eventos.map((e) => (
-                  <li key={e.id} className="group relative">
+                  <li key={e.id} id={e.id} className="group relative scroll-mt-12">
                     <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 ring-4 ring-amber-500/20 transition-transform duration-300 group-hover:scale-150 md:left-[117px]" />
 
                     <div className="grid grid-cols-1 gap-4 pl-6 md:grid-cols-[120px_1fr] md:gap-10 md:pl-0">
@@ -171,6 +174,8 @@ export default async function PeriodoPage({
                             anteriorAFotografia={anteriorAFotografia(e.data)}
                           />
                         )}
+
+                        <ConexoesDoEvento {...conexoesDoEvento(acervo, e.id)} fontes={fontesPorId} />
                       </div>
                     </div>
                   </li>

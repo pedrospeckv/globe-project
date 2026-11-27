@@ -88,9 +88,12 @@ describe("página de período", () => {
     const { container } = await pagina("DEU", "de-divisao");
     expect(container.textContent).toContain("Queda do Muro de Berlim");
 
-    // O mesmo evento não pode reaparecer no período seguinte.
+    // O mesmo evento não pode reaparecer como acontecimento no período
+    // seguinte — como conexão ("veio de") pode, e é por isso que o teste lê
+    // só os títulos da régua.
     const { container: depois } = await pagina("DEU", "de-reunificada");
-    expect(depois.textContent).not.toContain("Queda do Muro de Berlim");
+    const titulos = [...depois.querySelectorAll("li[id] h3")].map((h) => h.textContent);
+    expect(titulos).not.toContain("Queda do Muro de Berlim");
   });
 
   it("evento na virada pertence ao período que começa, não ao que termina", async () => {

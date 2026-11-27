@@ -38,6 +38,7 @@ export default async function Home() {
           ilhas={acervo.ilhas}
           nacoes={acervo.nacoes}
           fontes={acervo.fontes}
+          conexoes={acervo.conexoes}
         />
       </div>
     </main>

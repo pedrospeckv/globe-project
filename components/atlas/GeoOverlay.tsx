@@ -139,7 +139,24 @@ interface Props {
    * por isso que este marcador não ganha polígono com o zoom como o da ilha.
    */
   nacoes?: readonly NacaoMarcada[];
+  /** Evento cujas conexões estão desenhadas; o marcador dele fica aceso. */
+  eventoFoco?: string | null;
+  onFocarEvento?: (id: string) => void;
+  /**
+   * Arcos do evento em foco, já resolvidos no `Atlas`. Arco de grande círculo
+   * pelo `geoPath`, que corta o lado oculto do globo como corta os países.
+   */
+  arcos?: readonly ArcoDeConexao[];
 }
+
+export interface ArcoDeConexao {
+  de: Evento;
+  para: Evento;
+  tipo: "levou-a" | "deslocou-para" | "inspirou";
+}
+
+/** Traço por tipo: a causa é linha cheia; o que viaja e o que se copia, não. */
+const TRACO_DO_ARCO = { "levou-a": undefined, "deslocou-para": "1 4", inspirou: "6 4" } as const;
 
 /**
  * Camada interativa. Poucos elementos, então SVG compensa: clique e hover
@@ -167,6 +184,9 @@ export function GeoOverlay({
   disputasMarcadas = [],
   ilhas = [],
   nacoes = [],
+  eventoFoco = null,
+  onFocarEvento,
+  arcos = [],
 }: Props) {
   const projecao = useMemo(
     () => criarProjecao({ largura, altura, alpha, rotacao, zoom, deslocamento }),
@@ -523,6 +543,35 @@ export function GeoOverlay({
         aplica, então o lado oculto precisa ser perguntado antes: sem isso o
         marcador de um evento na China aparece sobre a América do Sul.
       */}
+      <g data-camada="conexoes">
+        {arcos.map((a) => {
+          const d = path({ type: "LineString", coordinates: [a.de.ponto, a.para.ponto] });
+          const outro = a.de.id === eventoFoco ? a.para : a.de;
+          const p = pontoVisivel(outro.ponto, { alpha, rotacao }) ? projecao(outro.ponto) : null;
+          return (
+            <g key={`${a.de.id}|${a.para.id}|${a.tipo}`}>
+              {/* Halo escuro embaixo: sem ele o âmbar some sobre país colorido. */}
+              {d && <path d={d} fill="none" stroke="#0b1220" strokeOpacity={0.7} strokeWidth={4} strokeLinecap="round" />}
+              {d && (
+                <path
+                  d={d}
+                  fill="none"
+                  stroke="#fbbf24"
+                  strokeWidth={2}
+                  strokeLinecap="round"
+                  strokeDasharray={TRACO_DO_ARCO[a.tipo]}
+                />
+              )}
+              {p && Number.isFinite(p[0]) && (
+                <circle cx={p[0].toFixed(3)} cy={p[1].toFixed(3)} r={3.5} fill="#0b1220" stroke="#f59e0b" strokeWidth={1.2}>
+                  <title>{`${outro.titulo} · ${rotuloDeData(outro.data)}`}</title>
+                </circle>
+              )}
+            </g>
+          );
+        })}
+      </g>
+
       <g data-camada="eventos">
         {eventos.map((ev) => {
           if (!pontoVisivel(ev.ponto, { alpha, rotacao })) return null;
@@ -540,8 +589,13 @@ export function GeoOverlay({
           const x = p[0].toFixed(3);
           const y = p[1].toFixed(3);
           return (
-            <g key={ev.id} transform={`translate(${x},${y})`}>
-              <circle r={7} fill="#f43f5e" fillOpacity={0.18} />
+            <g
+              key={ev.id}
+              transform={`translate(${x},${y})`}
+              className={onFocarEvento ? "pointer-events-auto cursor-pointer" : undefined}
+              onClick={onFocarEvento && (() => onFocarEvento(ev.id))}
+            >
+              <circle r={7} fill="#f43f5e" fillOpacity={ev.id === eventoFoco ? 0.45 : 0.18} />
               <circle r={3} fill="#f43f5e" stroke="#fecdd3" strokeWidth={0.8}>
                 <title>{`${ev.titulo} · ${rotuloDeData(ev.data)}`}</title>
               </circle>

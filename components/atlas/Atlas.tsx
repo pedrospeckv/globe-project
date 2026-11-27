@@ -50,6 +50,9 @@ import { Prosa } from "@/components/conteudo/Prosa";
 import type { Fonte } from "@/lib/conteudo/fonte";
 import type { Viagem } from "@/lib/conteudo/viagem";
 import { eventosEm, type Evento } from "@/lib/conteudo/evento";
+import { conexoesDoEvento, type Conexao } from "@/lib/conteudo/conexao";
+import type { Acervo } from "@/lib/conteudo/integridade";
+import { ConexoesDoEvento } from "@/components/conteudo/ConexoesDoEvento";
 import {
   ROTULO_VINCULO,
   conhecidaEm,
@@ -205,6 +208,7 @@ interface Props {
   ilhas?: Ilha[];
   nacoes?: Nacao[];
   fontes?: Fonte[];
+  conexoes?: Conexao[];
 }
 
 /**
@@ -219,6 +223,7 @@ export function Atlas({
   ilhas = [],
   nacoes = [],
   fontes = [],
+  conexoes = [],
 }: Props) {
   const [alpha, setAlpha] = useState(0);
   const [modo, setModo] = useState<Modo>("globo");
@@ -315,6 +320,9 @@ export function Atlas({
   }, [LARGURA, ALTURA, alpha, rotacaoEfetiva, zoomEfetivo]);
 
   const [selecionado, setSelecionado] = useState<Alpha3 | null>(null);
+  /** Evento cujas conexões estão no mapa. Clicar de novo apaga. */
+  const [eventoFoco, setEventoFoco] = useState<string | null>(null);
+  const focarEvento = useCallback((id: string) => setEventoFoco((f) => (f === id ? null : id)), []);
   const [viagemFoco, setViagemFoco] = useState<string | null>(null);
 
   const router = useRouter();
@@ -605,6 +613,32 @@ export function Atlas({
     const janela = amplitude > 50 ? 5 : Math.max(amplitude / 8, 0.05);
     return eventosEm(eventos, tempo, janela);
   }, [eventos, tempo, dominio]);
+
+  /*
+   * O foco só vale enquanto o evento está na janela: andar a barra para longe
+   * apaga os arcos sem apagar a escolha, que volta se a data voltar.
+   */
+  const focoVisivel = eventoFoco && eventosVisiveis.some((e) => e.id === eventoFoco) ? eventoFoco : null;
+  const conexoesDoFoco = useMemo(() => {
+    if (!focoVisivel) return null;
+    const porId = new Map(eventos.map((e) => [e.id, e]));
+    const arcos = conexoes
+      .filter((c) => c.tipo !== "parte-de" && (c.de === focoVisivel || c.para === focoVisivel))
+      .flatMap((c) => {
+        const de = porId.get(c.de);
+        const para = porId.get(c.para);
+        return de && para ? [{ de, para, tipo: c.tipo as Exclude<Conexao["tipo"], "parte-de"> }] : [];
+      });
+    // O mapa não tem episódios: a lista sai só com as conexões entre eventos.
+    const acervo = { eventos, episodios: [], paises, conexoes } as unknown as Acervo;
+    return { arcos, ...conexoesDoEvento(acervo, focoVisivel) };
+  }, [focoVisivel, eventos, paises, conexoes]);
+  const fontesPorId = useMemo(() => new Map(fontes.map((f) => [f.id, f])), [fontes]);
+  /** Quem clicou na lista, lá embaixo, precisa ver o painel abrir aqui em cima. */
+  const painelConexoes = useRef<HTMLElement>(null);
+  useEffect(() => {
+    if (focoVisivel) painelConexoes.current?.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  }, [focoVisivel]);
 
   /**
    * Marcas da barra. Os eventos entram porque a janela é estreita: com 3.600
@@ -940,6 +974,9 @@ export function Atlas({
           disputasMarcadas={disputasMarcadas}
           ilhas={ilhasMarcadas}
           nacoes={nacoesMarcadas}
+          eventoFoco={focoVisivel}
+          onFocarEvento={focarEvento}
+          arcos={conexoesDoFoco?.arcos}
         />
 
         {/*
@@ -1058,6 +1095,33 @@ export function Atlas({
           {telaCheia ? "Sair da tela cheia" : "Tela cheia"}
         </button>
       </div>
+
+      {/*
+        Conexões do evento em foco logo abaixo dos controles, colado no mapa:
+        embaixo da lista de eventos, que numa década movimentada passa de
+        cinquenta linhas, o painel aparecia fora da tela de quem clicou.
+      */}
+      {!telaCheia && conexoesDoFoco && focoVisivel && (
+        <section ref={painelConexoes} className="w-full max-w-2xl scroll-mt-4 rounded border border-zinc-800 bg-zinc-950/60 p-5">
+          <div className="mb-4 flex items-baseline justify-between gap-4">
+            <h2 className="font-serif text-lg leading-snug text-zinc-100 [text-wrap:balance]">
+              {eventos.find((e) => e.id === focoVisivel)?.titulo}
+            </h2>
+            <button
+              type="button"
+              onClick={() => setEventoFoco(null)}
+              className="shrink-0 font-mono text-[10px] tracking-widest text-zinc-500 hover:text-amber-500"
+            >
+              FECHAR ×
+            </button>
+          </div>
+          {conexoesDoFoco.antes.length + conexoesDoFoco.depois.length > 0 ? (
+            <ConexoesDoEvento antes={conexoesDoFoco.antes} depois={conexoesDoFoco.depois} fontes={fontesPorId} />
+          ) : (
+            <p className="font-mono text-[10px] tracking-widest text-zinc-600">SEM CONEXÕES REGISTRADAS PARA ESTE EVENTO</p>
+          )}
+        </section>
+      )}
 
       {/*
         De que ano é a fronteira que está na tela.
@@ -1229,8 +1293,15 @@ export function Atlas({
         <ul className="flex max-w-3xl flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-rose-300/90">
           {eventosVisiveis.map((ev) => (
             <li key={ev.id}>
-              <span className="font-mono text-rose-400/70">{rotuloDeData(ev.data)}</span>{" "}
-              {ev.titulo}
+              <button
+                type="button"
+                onClick={() => focarEvento(ev.id)}
+                aria-pressed={ev.id === focoVisivel}
+                className={`text-left transition-colors hover:text-amber-400 ${ev.id === focoVisivel ? "text-amber-400" : ""}`}
+              >
+                <span className="font-mono text-rose-400/70">{rotuloDeData(ev.data)}</span>{" "}
+                {ev.titulo}
+              </button>
             </li>
           ))}
         </ul>

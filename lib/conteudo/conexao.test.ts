@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { Conexao, verificarConexoes } from "./conexao";
+import { Conexao, conexoesDoEvento, verificarConexoes } from "./conexao";
 import type { Acervo } from "./integridade";
 import type { Evento } from "./evento";
 
@@ -98,5 +98,21 @@ describe("verificarConexoes", () => {
       acervo([c("solferino", "villafranca"), c("solferino", "villafranca")])
     );
     expect(erros[0]).toContain("duas vezes");
+  });
+});
+
+describe("conexoesDoEvento", () => {
+  it("parte em antes e depois, com link para a âncora do período ou para o episódio", () => {
+    const a = {
+      ...acervo([c("solferino", "villafranca"), c("taborda", "brasil-holandes", "parte-de")]),
+      paises: [{ iso: "ITA", periodos: [{ id: "ita-unificacao", inicio: "1848", fim: "1871" }] }],
+    } as unknown as Acervo;
+
+    const vf = conexoesDoEvento(a, "villafranca");
+    expect(vf.depois).toEqual([]);
+    expect(vf.antes.map((p) => [p.titulo, p.href])).toEqual([["solferino", "/pais/ITA/ita-unificacao#solferino"]]);
+
+    const tb = conexoesDoEvento(a, "taborda");
+    expect(tb.depois.map((p) => [p.alvo, p.href])).toEqual([["episodio", "/episodio/brasil-holandes"]]);
   });
 });
