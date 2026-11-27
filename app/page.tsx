@@ -1,4 +1,5 @@
 import path from "node:path";
+import Link from "next/link";
 import { Atlas } from "@/components/atlas/Atlas";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { carregarMundo } from "@/lib/geo/mundo";
@@ -8,26 +9,27 @@ export default async function Home() {
   const mundo = await carregarMundo();
 
   return (
-    <main className="min-h-screen bg-slate-950 py-10 text-slate-100">
+    <main className="atlas-tema min-h-[100dvh] bg-slate-950 py-8 text-slate-100 transition-colors">
       {/*
         Largo o bastante para o mapa crescer: é o tamanho do mapa que decide
         quantos nomes de país cabem escritos nele. A prosa não estica junto —
         cada bloco de texto do Atlas carrega o seu próprio `max-w`.
       */}
       <div className="mx-auto flex max-w-[1700px] flex-col items-center gap-6 px-4">
-        <header className="text-center">
-          <h1 className="font-serif text-4xl tracking-tight">Atlas</h1>
-          {/*
-            Sem contagem de acervo no subtítulo.
-            
-            "9 PAÍSES" media o que falta, não o que existe: a meta é o globo
-            inteiro, ou ao menos os países que importam, e um contador que anda de
-            9 para 10 anuncia a lacuna em vez do conteúdo. O mapa já mostra o
-            mundo todo; o que o atlas cobre com dossiê se vê ao clicar.
-          */}
-          <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/70">
-            HISTÓRIA E GEOGRAFIA, POR PAÍS E POR PERÍODO
-          </p>
+        <header className="flex w-full items-end justify-between gap-4">
+          <div>
+            <h1 className="font-serif text-5xl leading-none tracking-tight">Atlas</h1>
+            {/*
+              Sem contagem de acervo no subtítulo: "9 PAÍSES" media o que falta,
+              não o que existe. O que o atlas cobre com dossiê se vê ao clicar.
+            */}
+            <p className="mt-2 font-mono text-xs tracking-widest text-amber-500/80">
+              HISTÓRIA E GEOGRAFIA, POR PAÍS E POR PERÍODO
+            </p>
+          </div>
+          <Link href="/sobre" className="text-sm text-slate-400 hover:text-slate-100">
+            Sobre o projeto
+          </Link>
         </header>
 
         <Atlas

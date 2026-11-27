@@ -13,6 +13,7 @@ interface Props {
   rotacao: [number, number];
   zoom?: number;
   deslocamento?: [number, number];
+  claro?: boolean;
 }
 
 /**
@@ -62,6 +63,7 @@ export function RotulosCanvas({
   rotacao,
   zoom = 1,
   deslocamento = [0, 0],
+  claro = false,
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -109,13 +111,13 @@ export function RotulosCanvas({
      * para acertar em vez de um.
      */
     ctx.lineWidth = 3;
-    ctx.strokeStyle = "rgba(2,6,23,0.9)";
-    ctx.fillStyle = "#f1f5f9";
+    ctx.strokeStyle = claro ? "rgba(255,255,255,0.92)" : "rgba(2,6,23,0.9)";
+    ctx.fillStyle = claro ? "#0f172a" : "#f1f5f9";
     for (const r of rotulos) {
       ctx.strokeText(r.nome, r.x, r.y);
       ctx.fillText(r.nome, r.x, r.y);
     }
-  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento]);
+  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro]);
 
   return (
     <canvas ref={ref} className="pointer-events-none absolute inset-0" />

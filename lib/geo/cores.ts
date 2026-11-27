@@ -155,6 +155,17 @@ export const PALETA: readonly string[] = Array.from({ length: BALDES }, (_, i) =
 export const NEUTRO = oklchParaHex(L_BASE, 0, 0);
 
 /**
+ * As mesmas 24 matizes para o tema claro, só mais claras e um pouco menos
+ * saturadas: a mesma entidade fica com a "mesma" cor nos dois temas, e o
+ * traço branco separa vizinhos onde no escuro o traço é quase preto.
+ */
+export const PALETA_CLARA: readonly string[] = Array.from({ length: BALDES }, (_, i) =>
+  oklchParaHex(0.83 + 0.025 * (i % 3), 0.05 + 0.014 * (i % 2), (i * 137.508) % 360)
+);
+export const NEUTRO_CLARO = oklchParaHex(0.9, 0, 0);
+export const TRACO_CLARO = "rgba(255,255,255,0.95)";
+
+/**
  * FNV-1a de 32 bits.
  *
  * Precisa ser estável entre execuções e entre máquinas, porque é ele que dá a
@@ -258,11 +269,11 @@ export function semCorPropria(areaPx2: number): boolean {
 }
 
 /** A cor de um balde. Fora da faixa, o neutro — nunca `undefined`. */
-export function corDoBalde(b: number | undefined): string {
+export function corDoBalde(b: number | undefined, claro = false): string {
   if (b === undefined || !Number.isInteger(b) || b < 0 || b >= BALDES) {
-    return NEUTRO;
+    return claro ? NEUTRO_CLARO : NEUTRO;
   }
-  return PALETA[b];
+  return (claro ? PALETA_CLARA : PALETA)[b];
 }
 
 /**
@@ -275,9 +286,10 @@ export function corDoBalde(b: number | undefined): string {
  */
 export function corDaFeicao(
   f: FatiaFeature,
-  baldes: ReadonlyMap<string, number>
+  baldes: ReadonlyMap<string, number>,
+  claro = false
 ): string {
   const n = f.properties?.n;
-  if (!n || f.properties?.ss) return NEUTRO;
-  return corDoBalde(baldes.get(n));
+  if (!n || f.properties?.ss) return claro ? NEUTRO_CLARO : NEUTRO;
+  return corDoBalde(baldes.get(n), claro);
 }

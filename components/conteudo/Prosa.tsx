@@ -21,3 +21,31 @@ export function Prosa({ texto, alvos }: { texto?: string; alvos?: Alvos }) {
     </div>
   );
 }
+
+/**
+ * Um parágrafo da prosa do período, em corpo de livro: serifa grande, coluna
+ * de ~65 caracteres e a frase de abertura em versalete em vez de negrito.
+ * O negrito em sans é o que fazia o dossiê parecer nota de caderno.
+ */
+export function ParagrafoDeLeitura({
+  texto,
+  alvos,
+  capitular = false,
+}: {
+  texto: string;
+  alvos?: Alvos;
+  capitular?: boolean;
+}) {
+  const pronto = alvos ? resolverLigacoes(texto, alvos) : texto;
+  return (
+    <div
+      className={`max-w-[40rem] font-serif text-[1.3rem] leading-[1.62] text-zinc-200 [text-wrap:pretty] [&_a]:underline [&_a]:decoration-amber-500/50 [&_a]:underline-offset-4 [&_a:hover]:text-amber-500 [&_em]:italic [&_p]:mb-5 [&_strong]:font-semibold [&_strong]:tracking-wide [&_strong]:text-zinc-100 [&_strong]:[font-variant:small-caps] ${
+        capitular
+          ? "[&>p:first-child]:first-letter:float-left [&>p:first-child]:first-letter:pr-2.5 [&>p:first-child]:first-letter:pt-2 [&>p:first-child]:first-letter:text-[4.6rem] [&>p:first-child]:first-letter:leading-[0.8] [&>p:first-child]:first-letter:text-amber-500"
+          : ""
+      }`}
+    >
+      <ReactMarkdown>{pronto}</ReactMarkdown>
+    </div>
+  );
+}

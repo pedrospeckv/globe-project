@@ -73,3 +73,43 @@ export function eventosDoPeriodo(
     dentroDoPeriodo(periodo, e.data)
   );
 }
+
+/**
+ * Anos citados num parágrafo: três ou quatro algarismos, negativos quando vêm
+ * seguidos de "a.C.". Número de três algarismos que não é ano ("300 mil") é
+ * ruído aceito: o pior que faz é puxar um evento para o parágrafo vizinho.
+ */
+function anosCitados(paragrafo: string): number[] {
+  return [...paragrafo.matchAll(/\b(\d{3,4})\b(\s*a\.\s?C\.)?/g)].map((m) =>
+    m[2] ? -Number(m[1]) : Number(m[1])
+  );
+}
+
+/**
+ * Em que parágrafo do texto cada evento aparece, na margem do dossiê.
+ *
+ * Cada parágrafo "começa" no menor ano que cita, e o evento vai para o ÚLTIMO
+ * parágrafo que começou até a data dele — o texto do período é cronológico, então
+ * é ali que a narrativa está quando o evento acontece. Parágrafo sem ano não
+ * recebe evento; evento anterior a todos vai para o primeiro.
+ */
+export function eventosPorParagrafo<E extends { data: string }>(
+  paragrafos: readonly string[],
+  eventos: readonly E[]
+): E[][] {
+  const inicio = paragrafos.map((p) => {
+    const anos = anosCitados(p);
+    return anos.length ? Math.min(...anos) : null;
+  });
+  const saida: E[][] = paragrafos.map(() => []);
+  if (!paragrafos.length) return saida;
+  for (const e of eventos) {
+    const ano = anoFracionarioDe(e.data);
+    let alvo = 0;
+    inicio.forEach((a, i) => {
+      if (a !== null && a <= ano) alvo = i;
+    });
+    saida[alvo].push(e);
+  }
+  return saida;
+}

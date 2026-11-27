@@ -1,0 +1,492 @@
+"use client";
+
+import { useEffect, useRef } from "react";
+import * as THREE from "three";
+import { OrbitControls } from "three/examples/jsm/controls/OrbitControls.js";
+import {
+  geoBounds,
+  geoContains,
+  geoDistance,
+  geoEquirectangular,
+  geoGraticule10,
+  geoInterpolate,
+  geoPath,
+} from "d3-geo";
+import type { Feature } from "geojson";
+import { pintarFeicoes } from "./GlobeCanvas";
+import type { ArcoDeConexao } from "./GeoOverlay";
+import { precisaoBaixa, type Fatia } from "@/lib/geo/fatias";
+import type { PaisFeature } from "@/lib/geo/mundo";
+import type { Evento } from "@/lib/conteudo/evento";
+
+interface Props {
+  largura: number;
+  altura: number;
+  fatia?: Fatia;
+  claro: boolean;
+  /** Giro no formato do d3 (`[λ, φ]` centra em `-λ, -φ`), para o globo 2D e este concordarem. */
+  rotacao: [number, number];
+  onGirar: (r: [number, number]) => void;
+  /** Geometria de hoje: é ela que diz de que país é o ponto clicado. */
+  mundo: PaisFeature[];
+  selecionado: PaisFeature | null;
+  onClicar: (pais: PaisFeature | null) => void;
+  onAbrir: (pais: PaisFeature) => void;
+  /** Índice, em `fatia.feicoes`, da entidade histórica sob o ponteiro. */
+  onSob: (indice: number | null) => void;
+  eventos: readonly Evento[];
+  eventoFoco: string | null;
+  onFocarEvento: (id: string) => void;
+  arcos?: readonly ArcoDeConexao[];
+}
+
+/**
+ * O globo em WebGL: a fatia histórica pintada numa textura equirretangular e
+ * enrolada numa esfera iluminada, com atmosfera, eventos e arcos em 3D.
+ *
+ * A textura é pintada pela MESMA função do globo 2D (`pintarFeicoes`), então
+ * cor por nome, neutro e tracejado do conjectural não têm segunda cópia. O
+ * modo mapa continua 2D: lá estão os nomes e o zoom de 24×, que uma textura não
+ * entrega com nitidez.
+ */
+export function Globo3D(props: Props) {
+  const raiz = useRef<HTMLDivElement>(null);
+  /* Os ouvintes do WebGL vivem fora do ciclo do React e leem a prop mais nova daqui. */
+  const atual = useRef(props);
+  useEffect(() => {
+    atual.current = props;
+  });
+  const cena = useRef<ReturnType<typeof montarCena> | null>(null);
+
+  useEffect(() => {
+    const el = raiz.current;
+    if (!el) return;
+    const c = montarCena(el, atual);
+    cena.current = c;
+    return () => {
+      c.desmontar();
+      cena.current = null;
+    };
+  }, []);
+
+  const { largura, altura, fatia, claro, eventos, eventoFoco, arcos, selecionado } = props;
+  useEffect(() => cena.current?.tamanho(largura, altura), [largura, altura]);
+  useEffect(() => cena.current?.pintar(fatia, claro), [fatia, claro]);
+  useEffect(() => cena.current?.marcar(eventos, eventoFoco, arcos ?? [], claro), [eventos, eventoFoco, arcos, claro]);
+  useEffect(() => cena.current?.destacar(selecionado), [selecionado, claro]);
+  useEffect(() => {
+    const e = eventos.find((x) => x.id === eventoFoco);
+    if (e) cena.current?.voarPara(e.ponto[0], e.ponto[1]);
+  }, [eventoFoco, eventos]);
+
+  return <div ref={raiz} className="absolute inset-0" />;
+}
+
+/** Longitude e latitude na esfera de raio `r`, no mapeamento UV da `SphereGeometry`. */
+function vetor(lon: number, lat: number, r = 1): THREE.Vector3 {
+  const l = (lon * Math.PI) / 180;
+  const f = (lat * Math.PI) / 180;
+  return new THREE.Vector3(r * Math.cos(f) * Math.cos(l), r * Math.sin(f), -r * Math.cos(f) * Math.sin(l));
+}
+
+type Caixa = { w: number; s: number; e: number; n: number };
+function caixa(f: Feature): Caixa {
+  const [[w, s], [e, n]] = geoBounds(f);
+  return { w, s, e, n };
+}
+/** Caixa que cruza o antimeridiano vem com oeste > leste. */
+function naCaixa(b: Caixa, lon: number, lat: number): boolean {
+  if (lat < b.s || lat > b.n) return false;
+  return b.w <= b.e ? lon >= b.w && lon <= b.e : lon >= b.w || lon <= b.e;
+}
+
+/** Tamanho da textura: 4096 px dão ~10 km por pixel no equador. */
+const TW = 4096;
+const TH = 2048;
+const OW = 2048;
+const OH = 1024;
+/** Distância da câmera em que o globo ocupa ~84% da altura. */
+const DISTANCIA = 3.9;
+const AMBAR = { escuro: "#fbbf24", claro: "#b45309" };
+
+function montarCena(el: HTMLDivElement, atual: { current: Props }) {
+  const p0 = atual.current;
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.setSize(p0.largura, p0.altura);
+  el.appendChild(renderer.domElement);
+
+  const cena = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(35, p0.largura / p0.altura, 0.1, 200);
+  cena.add(camera);
+  /* Distância em que o raio na tela é largura/4, o mesmo do globo 2D: a troca não dá salto. */
+  const tg = Math.tan(THREE.MathUtils.degToRad(35 / 2));
+  const inicial = Math.min(DISTANCIA * 1.6, Math.hypot(p0.altura / 2 / ((p0.largura / 4) * tg), 1));
+  camera.position.copy(vetor(-p0.rotacao[0], -p0.rotacao[1], inicial));
+
+  const controles = new OrbitControls(camera, renderer.domElement);
+  Object.assign(controles, {
+    enableDamping: true,
+    dampingFactor: 0.08,
+    rotateSpeed: 0.45,
+    zoomSpeed: 0.7,
+    enablePan: false,
+    minDistance: 1.3,
+    maxDistance: 6,
+  });
+  let voo: { de: THREE.Vector3; para: THREE.Vector3; t: number } | null = null;
+  controles.addEventListener("start", () => (voo = null));
+  controles.addEventListener("end", () => {
+    const v = camera.position;
+    const lat = (Math.asin(v.y / v.length()) * 180) / Math.PI;
+    const lon = (Math.atan2(-v.z, v.x) * 180) / Math.PI;
+    atual.current.onGirar([-lon, -lat]);
+  });
+
+  /* Luz presa à câmera: o lado que se olha é sempre o iluminado, vindo de cima e da esquerda. */
+  const ambiente = new THREE.AmbientLight(0xffffff, 0.6);
+  cena.add(ambiente);
+  const sol = new THREE.DirectionalLight(0xffffff, 2.1);
+  sol.position.set(-1.6, 1.3, 1.2);
+  camera.add(sol);
+
+  /* Textura do mundo. */
+  const tela = document.createElement("canvas");
+  tela.width = TW;
+  tela.height = TH;
+  const ctx = tela.getContext("2d")!;
+  const proj = geoEquirectangular().scale(TW / (2 * Math.PI)).translate([TW / 2, TH / 2]).precision(0.2);
+  const caminho = geoPath(proj, ctx);
+  const textura = new THREE.CanvasTexture(tela);
+  textura.colorSpace = THREE.SRGBColorSpace;
+  textura.anisotropy = renderer.capabilities.getMaxAnisotropy();
+
+  /*
+   * Mapa de brilho feito da geometria de hoje: mar brilha, terra não. É o reflexo
+   * do sol no oceano que dá volume à esfera, sem textura de satélite, que mostraria
+   * a paisagem de hoje em qualquer data.
+   */
+  const telaBrilho = document.createElement("canvas");
+  telaBrilho.width = 2048;
+  telaBrilho.height = 1024;
+  const cb = telaBrilho.getContext("2d")!;
+  cb.fillStyle = "#fff";
+  cb.fillRect(0, 0, 2048, 1024);
+  cb.beginPath();
+  const caminhoBrilho = geoPath(geoEquirectangular().scale(2048 / (2 * Math.PI)).translate([1024, 512]), cb);
+  for (const f of p0.mundo) caminhoBrilho(f);
+  cb.fillStyle = "#000";
+  cb.fill();
+  const brilho = new THREE.CanvasTexture(telaBrilho);
+
+  const material = new THREE.MeshPhongMaterial({ map: textura, specularMap: brilho, shininess: 18 });
+  const globo = new THREE.Mesh(new THREE.SphereGeometry(1, 160, 80), material);
+  cena.add(globo);
+
+  /* Destaque do país sob o ponteiro e do selecionado, numa casca transparente. */
+  const telaSobre = document.createElement("canvas");
+  telaSobre.width = OW;
+  telaSobre.height = OH;
+  const cs = telaSobre.getContext("2d")!;
+  const caminhoSobre = geoPath(geoEquirectangular().scale(OW / (2 * Math.PI)).translate([OW / 2, OH / 2]), cs);
+  const texSobre = new THREE.CanvasTexture(telaSobre);
+  texSobre.colorSpace = THREE.SRGBColorSpace;
+  const sobre = new THREE.Mesh(
+    new THREE.SphereGeometry(1.0015, 128, 64),
+    new THREE.MeshBasicMaterial({ map: texSobre, transparent: true, depthWrite: false })
+  );
+  cena.add(sobre);
+
+  const atmosfera = new THREE.Mesh(
+    new THREE.SphereGeometry(1.12, 96, 48),
+    new THREE.ShaderMaterial({
+      uniforms: { cor: { value: new THREE.Color(0x5aa8ff) }, forca: { value: 0.85 } },
+      vertexShader:
+        "varying vec3 vN; void main(){ vN = normalize(normalMatrix * normal); gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+      fragmentShader:
+        "uniform vec3 cor; uniform float forca; varying vec3 vN; void main(){ float i = pow(0.62 - dot(vN, vec3(0.0,0.0,1.0)), 4.0); gl_FragColor = vec4(cor, clamp(i * forca, 0.0, 1.0)); }",
+      side: THREE.BackSide,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    })
+  );
+  cena.add(atmosfera);
+
+  const estrelas = (() => {
+    const g = new THREE.BufferGeometry();
+    const pos: number[] = [];
+    for (let i = 0; i < 2200; i++) {
+      const v = new THREE.Vector3().randomDirection().multiplyScalar(60 + Math.random() * 40);
+      pos.push(v.x, v.y, v.z);
+    }
+    g.setAttribute("position", new THREE.Float32BufferAttribute(pos, 3));
+    return new THREE.Points(
+      g,
+      new THREE.PointsMaterial({ color: 0xc8d4ff, size: 1.1, sizeAttenuation: false, transparent: true, opacity: 0.6 })
+    );
+  })();
+  cena.add(estrelas);
+
+  const grupoEventos = new THREE.Group();
+  const grupoArcos = new THREE.Group();
+  cena.add(grupoEventos, grupoArcos);
+
+  const modernos = p0.mundo.map((f) => ({ f, b: caixa(f) }));
+  let historicos: { b: Caixa; i: number }[] = [];
+  let fatiaAtual: Fatia | undefined;
+  let claro = p0.claro;
+  let sob: PaisFeature | null = null;
+  let selecionado: PaisFeature | null = null;
+
+  function pintar(fatia: Fatia | undefined, tema: boolean) {
+    fatiaAtual = fatia;
+    claro = tema;
+    historicos = fatia ? fatia.feicoes.map((f, i) => ({ b: caixa(f), i })) : [];
+    ctx.fillStyle = claro ? "#c6d5e3" : "#0b1930";
+    ctx.fillRect(0, 0, TW, TH);
+    ctx.beginPath();
+    caminho(geoGraticule10());
+    ctx.strokeStyle = claro ? "rgba(20,40,70,.08)" : "rgba(255,255,255,.05)";
+    ctx.lineWidth = 1.5;
+    ctx.stroke();
+    if (fatia) {
+      const vazio = new Set<string>();
+      pintarFeicoes(ctx, caminho, fatia.feicoes.filter((f) => !precisaoBaixa(f)), fatia.cores, vazio, false, claro, 3);
+      pintarFeicoes(ctx, caminho, fatia.feicoes.filter(precisaoBaixa), fatia.cores, vazio, true, claro, 3);
+    } else {
+      ctx.beginPath();
+      for (const f of atual.current.mundo) caminho(f);
+      ctx.fillStyle = claro ? "#e3e7ec" : "#16203a";
+      ctx.fill();
+    }
+    textura.needsUpdate = true;
+
+    estrelas.visible = !claro;
+    ambiente.intensity = claro ? 1.25 : 0.55;
+    sol.intensity = claro ? 1.5 : 2.2;
+    material.specular.set(claro ? 0x5a6a80 : 0x3a4658);
+    const at = atmosfera.material as THREE.ShaderMaterial;
+    at.uniforms.cor.value.set(claro ? 0x8fbaf0 : 0x5aa8ff);
+    at.uniforms.forca.value = claro ? 0.75 : 0.85;
+    at.blending = claro ? THREE.NormalBlending : THREE.AdditiveBlending;
+    at.needsUpdate = true;
+    pintarSobre();
+  }
+
+  function pintarSobre() {
+    cs.clearRect(0, 0, OW, OH);
+    if (sob && sob !== selecionado) {
+      cs.beginPath();
+      caminhoSobre(sob);
+      cs.fillStyle = claro ? "rgba(19,32,58,.10)" : "rgba(255,255,255,.14)";
+      cs.fill();
+      cs.strokeStyle = claro ? "rgba(19,32,58,.55)" : "rgba(255,255,255,.7)";
+      cs.lineWidth = 1.4;
+      cs.stroke();
+    }
+    if (selecionado) {
+      cs.beginPath();
+      caminhoSobre(selecionado);
+      cs.fillStyle = claro ? "rgba(180,83,10,.16)" : "rgba(251,191,36,.2)";
+      cs.fill();
+      cs.strokeStyle = claro ? AMBAR.claro : AMBAR.escuro;
+      cs.lineWidth = 2.4;
+      cs.stroke();
+    }
+    texSobre.needsUpdate = true;
+  }
+
+  function limpar(g: THREE.Group) {
+    for (const o of g.children) {
+      const m = o as THREE.Mesh;
+      m.geometry?.dispose();
+      (m.material as THREE.Material)?.dispose();
+    }
+    g.clear();
+  }
+
+  function materialDoArco(tipo: ArcoDeConexao["tipo"], cor: string) {
+    return new THREE.ShaderMaterial({
+      uniforms: {
+        t: { value: 0 },
+        cor: { value: new THREE.Color(cor) },
+        traco: { value: tipo === "inspirou" ? 1 : tipo === "deslocou-para" ? 2 : 0 },
+      },
+      vertexShader: "varying vec2 vU; void main(){ vU = uv; gl_Position = projectionMatrix * modelViewMatrix * vec4(position,1.0); }",
+      /* Cheio para "levou a", tracejado para "inspirou", pontilhado para "deslocou para"; o pulso anda da causa para o efeito. */
+      fragmentShader: `uniform float t; uniform vec3 cor; uniform float traco; varying vec2 vU;
+        void main(){
+          if (traco > 0.5) { float f = fract(vU.x * (traco > 1.5 ? 90.0 : 34.0)); if (f > (traco > 1.5 ? 0.35 : 0.6)) discard; }
+          float pulso = smoothstep(0.82, 1.0, fract(vU.x - t * 0.45));
+          gl_FragColor = vec4(cor, 0.55 + 0.45 * pulso);
+        }`,
+      transparent: true,
+      depthWrite: false,
+    });
+  }
+
+  function marcar(eventos: readonly Evento[], foco: string | null, arcos: readonly ArcoDeConexao[], tema: boolean) {
+    limpar(grupoEventos);
+    limpar(grupoArcos);
+    const cor = tema ? AMBAR.claro : AMBAR.escuro;
+    for (const e of eventos) {
+      const focado = e.id === foco;
+      const ponto = new THREE.Mesh(new THREE.SphereGeometry(focado ? 0.009 : 0.0065, 16, 12), new THREE.MeshBasicMaterial({ color: cor }));
+      ponto.position.copy(vetor(e.ponto[0], e.ponto[1], 1.003));
+      /* Alvo de clique maior que o ponto; invisível mas atingível pelo raio. */
+      const alvo = new THREE.Mesh(
+        new THREE.SphereGeometry(0.022, 12, 8),
+        new THREE.MeshBasicMaterial({ color: cor, transparent: true, opacity: focado ? 0.35 : 0, depthWrite: false })
+      );
+      alvo.position.copy(ponto.position);
+      alvo.userData.evento = e;
+      grupoEventos.add(ponto, alvo);
+    }
+    for (const a of arcos) {
+      const interp = geoInterpolate(a.de.ponto, a.para.ponto);
+      const dist = geoDistance(a.de.ponto, a.para.ponto);
+      const pts: THREE.Vector3[] = [];
+      for (let i = 0; i <= 64; i++) {
+        const s = i / 64;
+        const [lo, la] = interp(s);
+        pts.push(vetor(lo, la, 1.004 + Math.sin(Math.PI * s) * (0.04 + dist * 0.18)));
+      }
+      grupoArcos.add(new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), 128, 0.0035, 8), materialDoArco(a.tipo, cor)));
+      const outro = a.de.id === foco ? a.para : a.de;
+      const anel = new THREE.Mesh(
+        new THREE.RingGeometry(0.012, 0.017, 32),
+        new THREE.MeshBasicMaterial({ color: cor, side: THREE.DoubleSide, transparent: true, opacity: 0.9 })
+      );
+      anel.position.copy(vetor(outro.ponto[0], outro.ponto[1], 1.004));
+      anel.lookAt(0, 0, 0);
+      grupoArcos.add(anel);
+    }
+  }
+
+  function voarPara(lon: number, lat: number) {
+    voo = { de: camera.position.clone(), para: vetor(lon, lat, Math.max(2.4, Math.min(camera.position.length(), DISTANCIA))), t: 0 };
+  }
+
+  /* Ponteiro. */
+  const raio = new THREE.Raycaster();
+  const ndc = new THREE.Vector2();
+  function mirar(x: number, y: number) {
+    const r = renderer.domElement.getBoundingClientRect();
+    ndc.set(((x - r.left) / r.width) * 2 - 1, -((y - r.top) / r.height) * 2 + 1);
+    raio.setFromCamera(ndc, camera);
+    const alvos = grupoEventos.children.filter((o) => o.userData.evento);
+    const h = raio.intersectObjects([globo, ...alvos], false)[0];
+    if (!h) return null;
+    if (h.object.userData.evento) return { evento: h.object.userData.evento as Evento, moderno: null, hist: null };
+    const lon = h.uv!.x * 360 - 180;
+    const lat = h.uv!.y * 180 - 90;
+    const moderno = modernos.find((m) => naCaixa(m.b, lon, lat) && geoContains(m.f, [lon, lat]))?.f ?? null;
+    const fs = fatiaAtual?.feicoes;
+    const hist = fs ? historicos.find(({ b, i }) => naCaixa(b, lon, lat) && geoContains(fs[i], [lon, lat]))?.i ?? null : null;
+    return { evento: null, moderno, hist };
+  }
+
+  const tela3d = renderer.domElement;
+  let pendente = 0;
+  const aoMover = (ev: PointerEvent) => {
+    if (pendente) return;
+    pendente = requestAnimationFrame(() => {
+      pendente = 0;
+      if (ev.buttons) return;
+      const m = mirar(ev.clientX, ev.clientY);
+      const novo = m?.moderno ?? null;
+      if (novo !== sob) {
+        sob = novo;
+        pintarSobre();
+      }
+      atual.current.onSob(m?.hist ?? null);
+      tela3d.style.cursor = m?.evento || m?.moderno ? "pointer" : "grab";
+    });
+  };
+  const aoSair = () => {
+    sob = null;
+    pintarSobre();
+    atual.current.onSob(null);
+  };
+  let toque: { x: number; y: number; t: number } | null = null;
+  const aoPressionar = (ev: PointerEvent) => (toque = { x: ev.clientX, y: ev.clientY, t: performance.now() });
+  /* Clique é pressionar e soltar sem arrastar: girar o globo não pode abrir país. */
+  const aoSoltar = (ev: PointerEvent) => {
+    if (!toque || Math.hypot(ev.clientX - toque.x, ev.clientY - toque.y) > 5 || performance.now() - toque.t > 500) return;
+    const m = mirar(ev.clientX, ev.clientY);
+    if (m?.evento) atual.current.onFocarEvento(m.evento.id);
+    else atual.current.onClicar(m?.moderno ?? null);
+  };
+  const aoDuplo = (ev: MouseEvent) => {
+    const m = mirar(ev.clientX, ev.clientY);
+    if (m?.moderno) atual.current.onAbrir(m.moderno);
+  };
+  tela3d.addEventListener("pointermove", aoMover);
+  tela3d.addEventListener("pointerleave", aoSair);
+  tela3d.addEventListener("pointerdown", aoPressionar);
+  tela3d.addEventListener("pointerup", aoSoltar);
+  tela3d.addEventListener("dblclick", aoDuplo);
+
+  const relogio = new THREE.Clock();
+  let quadro = 0;
+  const desenhar = () => {
+    const dt = relogio.getDelta();
+    if (voo) {
+      voo.t = Math.min(1, voo.t + dt / 1.1);
+      const s = 1 - Math.pow(1 - voo.t, 3);
+      const r = THREE.MathUtils.lerp(voo.de.length(), voo.para.length(), s);
+      camera.position.copy(voo.de.clone().normalize().lerp(voo.para.clone().normalize(), s).normalize().multiplyScalar(r));
+      if (voo.t >= 1) voo = null;
+    }
+    controles.update();
+    const t = relogio.elapsedTime;
+    for (const o of grupoArcos.children) {
+      const u = ((o as THREE.Mesh).material as THREE.ShaderMaterial).uniforms;
+      if (u?.t) u.t.value = t;
+    }
+    renderer.render(cena, camera);
+    quadro = requestAnimationFrame(desenhar);
+  };
+
+  pintar(p0.fatia, p0.claro);
+  desenhar();
+
+  return {
+    pintar,
+    marcar,
+    voarPara,
+    destacar(f: PaisFeature | null) {
+      selecionado = f;
+      pintarSobre();
+    },
+    tamanho(l: number, a: number) {
+      renderer.setSize(l, a);
+      camera.aspect = l / a;
+      camera.updateProjectionMatrix();
+    },
+    desmontar() {
+      cancelAnimationFrame(quadro);
+      cancelAnimationFrame(pendente);
+      tela3d.removeEventListener("pointermove", aoMover);
+      tela3d.removeEventListener("pointerleave", aoSair);
+      tela3d.removeEventListener("pointerdown", aoPressionar);
+      tela3d.removeEventListener("pointerup", aoSoltar);
+      tela3d.removeEventListener("dblclick", aoDuplo);
+      controles.dispose();
+      limpar(grupoEventos);
+      limpar(grupoArcos);
+      cena.traverse((o) => {
+        const m = o as THREE.Mesh;
+        m.geometry?.dispose();
+        const mat = m.material as THREE.Material | undefined;
+        mat?.dispose();
+      });
+      textura.dispose();
+      brilho.dispose();
+      texSobre.dispose();
+      renderer.dispose();
+      tela3d.remove();
+    },
+  };
+}

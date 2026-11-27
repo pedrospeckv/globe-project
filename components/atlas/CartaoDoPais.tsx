@@ -1,0 +1,85 @@
+"use client";
+
+import Link from "next/link";
+import { resumoDe, type Pais, type Periodo } from "@/lib/conteudo/pais";
+import { rotuloDeData } from "@/lib/conteudo/tempo";
+
+interface Props {
+  /** País do acervo, ou `null` quando o ponto clicado ainda não tem dossiê. */
+  pais: Pais | null;
+  /** Nome do território sem dossiê, como a geometria o traz. */
+  nomeSemDossie?: string | null;
+  periodo: Periodo | null;
+  onFechar: () => void;
+}
+
+/** Tira a marcação do Markdown para o resumo caber num cartão. */
+function semMarcacao(t: string): string {
+  return t.replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/[*_#>`]/g, "").trim();
+}
+
+/**
+ * O que o clique num país abre: o período em vigor na data da barra, com a
+ * imagem, um resumo e a porta para o dossiê. Antes o clique só selecionava e
+ * escrevia uma linha embaixo do mapa, e quem esperava entrar no país não entrava.
+ */
+export function CartaoDoPais({ pais, nomeSemDossie, periodo, onFechar }: Props) {
+  const nome = pais?.nome ?? nomeSemDossie ?? "";
+  return (
+    <section
+      aria-label="País selecionado"
+      className="absolute right-3 top-3 z-10 w-80 max-w-[calc(100%-1.5rem)] overflow-hidden rounded-2xl border border-slate-700/60 bg-slate-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
+    >
+      {periodo?.imagem && (
+        // eslint-disable-next-line @next/next/no-img-element -- imagem do Commons, já hospedada lá
+        <img src={periodo.imagem.url} alt={periodo.imagem.alt} className="aspect-video w-full object-cover" />
+      )}
+      <div className="space-y-2 p-4">
+        <h2 className="font-serif text-3xl leading-none tracking-tight text-slate-100 [text-wrap:balance]">{nome}</h2>
+        {!pais ? (
+          <p className="text-sm leading-relaxed text-slate-400 [text-wrap:pretty]">
+            Este território ainda não tem dossiê no atlas. É um dos casos abertos a contribuição.
+          </p>
+        ) : periodo ? (
+          <>
+            <p className="text-[15px] font-medium leading-snug text-slate-200 [text-wrap:balance]">{periodo.rotulo}</p>
+            <p className="text-xs text-slate-400 [text-wrap:balance]">
+              {periodo.regime} · {rotuloDeData(periodo.inicio)} a {periodo.fim ? rotuloDeData(periodo.fim) : "hoje"}
+            </p>
+            {resumoDe(periodo) && (
+              <p className="line-clamp-4 text-sm leading-relaxed text-slate-400 [text-wrap:pretty]">
+                {semMarcacao(resumoDe(periodo)!)}
+              </p>
+            )}
+          </>
+        ) : (
+          <p className="text-sm leading-relaxed text-slate-400">{pais.nome} não existia nesta data.</p>
+        )}
+        <div className="flex items-center gap-2 pt-2">
+          {pais ? (
+            <Link
+              href={periodo ? `/pais/${pais.iso}/${periodo.id}` : `/pais/${pais.iso}`}
+              className="rounded-xl bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:brightness-110 active:scale-[0.98]"
+            >
+              Abrir dossiê →
+            </Link>
+          ) : (
+            <a
+              href="https://github.com/pedrospeckv/globe-project/blob/master/CONTRIBUTING.md"
+              className="rounded-xl border border-slate-700 px-4 py-2 text-sm text-slate-300 hover:bg-slate-800"
+            >
+              Como contribuir
+            </a>
+          )}
+          <button
+            type="button"
+            onClick={onFechar}
+            className="rounded-xl border border-slate-700 px-4 py-2 text-sm text-slate-400 hover:bg-slate-800"
+          >
+            Fechar
+          </button>
+        </div>
+      </div>
+    </section>
+  );
+}

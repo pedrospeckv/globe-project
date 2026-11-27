@@ -5,7 +5,8 @@ import { geoPath, geoGraticule10 } from "d3-geo";
 import { criarProjecao } from "@/lib/geo/projecao";
 import type { PaisFeature } from "@/lib/geo/mundo";
 import { precisaoBaixa, type Fatia, type FatiaFeature } from "@/lib/geo/fatias";
-import { NEUTRO, TRACO, corDoBalde, semCorPropria } from "@/lib/geo/cores";
+import { TRACO, TRACO_CLARO, corDoBalde, semCorPropria } from "@/lib/geo/cores";
+import type { GeoPermissibleObjects } from "d3-geo";
 import { areaNaTela, resumirFatia } from "@/lib/geo/rotulos";
 
 interface Props {
@@ -22,6 +23,8 @@ interface Props {
   /** Ampliação e deslocamento da vista. Ver `OpcoesProjecao`. */
   zoom?: number;
   deslocamento?: [number, number];
+  /** Tema claro da página: oceano claro, cores claras e traço branco. */
+  claro?: boolean;
 }
 
 /**
@@ -65,6 +68,37 @@ function agruparPorCor(
 }
 
 /**
+ * Pinta as feições agrupadas por cor, numa passada por balde. Exportada porque o
+ * globo 3D pinta a MESMA fatia numa textura equirretangular: duas cópias desta
+ * regra (cor por nome, neutro, tracejado do conjectural) logo divergiriam.
+ */
+export function pintarFeicoes(
+  ctx: CanvasRenderingContext2D,
+  path: (o: GeoPermissibleObjects) => unknown,
+  feicoes: readonly FatiaFeature[],
+  cores: ReadonlyMap<string, number>,
+  semCor: ReadonlySet<string>,
+  tracejado: boolean,
+  claro = false,
+  escalaTraco = 1
+) {
+  const grupos = agruparPorCor(feicoes, cores, semCor);
+  // Ordem crescente de balde: o desenho não pode depender da ordem em
+  // que os polígonos aparecem no arquivo.
+  for (const balde of [...grupos.keys()].sort((a, b) => a - b)) {
+    ctx.beginPath();
+    for (const f of grupos.get(balde)!) path(f);
+    ctx.fillStyle = corDoBalde(balde === ANONIMO ? undefined : balde, claro);
+    ctx.fill();
+    if (tracejado) ctx.setLineDash([2 * escalaTraco, 2 * escalaTraco]);
+    ctx.strokeStyle = claro ? TRACO_CLARO : TRACO;
+    ctx.lineWidth = 0.5 * escalaTraco;
+    ctx.stroke();
+    if (tracejado) ctx.setLineDash([]);
+  }
+}
+
+/**
  * Camada decorativa: o mundo que o atlas não cobre com dossiê, mais a malha
  * de meridianos e o contorno da esfera. Redesenhada a cada frame.
  *
@@ -81,6 +115,7 @@ export function GlobeCanvas({
   rotacao,
   zoom = 1,
   deslocamento = [0, 0],
+  claro = false,
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -111,16 +146,16 @@ export function GlobeCanvas({
     // Contorno do planeta
     ctx.beginPath();
     path({ type: "Sphere" });
-    ctx.fillStyle = "#0b1220";
+    ctx.fillStyle = claro ? "#c6d5e3" : "#0b1220";
     ctx.fill();
-    ctx.strokeStyle = "#1e293b";
+    ctx.strokeStyle = claro ? "#a9bccd" : "#1e293b";
     ctx.lineWidth = 1;
     ctx.stroke();
 
     // Malha de meridianos e paralelos
     ctx.beginPath();
     path(geoGraticule10());
-    ctx.strokeStyle = "#1e293b";
+    ctx.strokeStyle = claro ? "#9fb3c6" : "#1e293b";
     ctx.lineWidth = 0.5;
     ctx.globalAlpha = 0.6;
     ctx.stroke();
@@ -172,39 +207,19 @@ export function GlobeCanvas({
         }
       }
 
-      const desenhar = (
-        feicoes: readonly FatiaFeature[],
-        tracejado: boolean
-      ) => {
-        const grupos = agruparPorCor(feicoes, fatia.cores, semCor);
-        // Ordem crescente de balde: o desenho não pode depender da ordem em
-        // que os polígonos aparecem no arquivo.
-        for (const balde of [...grupos.keys()].sort((a, b) => a - b)) {
-          ctx.beginPath();
-          for (const f of grupos.get(balde)!) path(f);
-          ctx.fillStyle = balde === ANONIMO ? NEUTRO : corDoBalde(balde);
-          ctx.fill();
-          if (tracejado) ctx.setLineDash([2, 2]);
-          ctx.strokeStyle = TRACO;
-          ctx.lineWidth = 0.5;
-          ctx.stroke();
-          if (tracejado) ctx.setLineDash([]);
-        }
-      };
-
-      desenhar(firmes, false);
-      desenhar(conjecturais, true);
+      pintarFeicoes(ctx, path, firmes, fatia.cores, semCor, false, claro);
+      pintarFeicoes(ctx, path, conjecturais, fatia.cores, semCor, true, claro);
     } else {
       // Sem fatia carregada ainda: os países de hoje seguram o lugar.
       ctx.beginPath();
       for (const f of fundo) path(f);
-      ctx.fillStyle = "#16203a";
+      ctx.fillStyle = claro ? "#e3e7ec" : "#16203a";
       ctx.fill();
-      ctx.strokeStyle = "#243049";
+      ctx.strokeStyle = claro ? "#ffffff" : "#243049";
       ctx.lineWidth = 0.5;
       ctx.stroke();
     }
-  }, [fundo, fatia, largura, altura, alpha, rotacao, zoom, deslocamento]);
+  }, [fundo, fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro]);
 
   return <canvas ref={ref} className="absolute inset-0" />;
 }

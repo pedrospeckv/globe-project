@@ -1,7 +1,7 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useRef, useState } from "react";
-import Link from "next/link";
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from "react";
+import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import gsap from "gsap";
 import { geoPath } from "d3-geo";
@@ -13,6 +13,15 @@ import {
 } from "./GeoOverlay";
 import { RotulosCanvas } from "./RotulosCanvas";
 import { TimeScrubber } from "./TimeScrubber";
+import { CartaoDoPais } from "./CartaoDoPais";
+import { useTema } from "./useTema";
+
+/* Three.js só no cliente e só na página do mapa: fica fora do bundle do resto. */
+const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr: false });
+
+const semAssinatura = () => () => {};
+/** Sem WebGL (navegador antigo, jsdom dos testes) o globo continua o 2D de sempre. */
+const temWebGL = () => typeof window !== "undefined" && "WebGLRenderingContext" in window;
 import { prepararMundo, separarPaises, type PaisFeature } from "@/lib/geo/mundo";
 import {
   DISPUTAS,
@@ -278,16 +287,20 @@ export function Atlas({
    */
   const [telaCheia, setTelaCheia] = useState(false);
 
+  const [tema, escolherTema] = useTema();
+  const claro = tema === "claro";
+  const webgl = useSyncExternalStore(semAssinatura, temWebGL, () => false);
+
   const { largura: LARGURA, altura: ALTURA } = useMemo(
     () =>
-      modo === "mapa"
+      modo === "mapa" || webgl
         ? tamanhoDoMapa(
             espaco.largura,
             espaco.alturaJanela,
             telaCheia ? RESERVA_EM_TELA_CHEIA : RESERVA_VERTICAL
           )
         : { largura: LARGURA_GLOBO, altura: ALTURA_GLOBO },
-    [modo, espaco, telaCheia]
+    [modo, espaco, telaCheia, webgl]
   );
 
   /*
@@ -320,6 +333,8 @@ export function Atlas({
   }, [LARGURA, ALTURA, alpha, rotacaoEfetiva, zoomEfetivo]);
 
   const [selecionado, setSelecionado] = useState<Alpha3 | null>(null);
+  /** O país de hoje clicado no globo 3D: destaca o contorno e nomeia o território sem dossiê. */
+  const [clicado, setClicado] = useState<PaisFeature | null>(null);
   /** Evento cujas conexões estão no mapa. Clicar de novo apaga. */
   const [eventoFoco, setEventoFoco] = useState<string | null>(null);
   const focarEvento = useCallback((id: string) => setEventoFoco((f) => (f === id ? null : id)), []);
@@ -343,6 +358,29 @@ export function Atlas({
     },
     [router]
   );
+
+  const isoDoNumero = useMemo(
+    () => new Map(paises.map((p) => [p.isoNumerico, p.iso] as const)),
+    [paises]
+  );
+  const clicarNoGlobo = useCallback(
+    (f: PaisFeature | null) => {
+      setClicado(f);
+      setSelecionado(f ? ((isoDoNumero.get(String(f.id)) as Alpha3 | undefined) ?? null) : null);
+    },
+    [isoDoNumero]
+  );
+  const abrirNoGlobo = useCallback(
+    (f: PaisFeature) => {
+      const iso = isoDoNumero.get(String(f.id)) as Alpha3 | undefined;
+      if (iso) abrirDossie(iso);
+    },
+    [isoDoNumero, abrirDossie]
+  );
+  const fecharCartao = useCallback(() => {
+    setSelecionado(null);
+    setClicado(null);
+  }, []);
 
   const dominioAcervo = useMemo(() => intervaloDoAcervo(paises), [paises]);
 
@@ -876,6 +914,13 @@ export function Atlas({
     [seletor, fatia]
   );
 
+  /*
+   * O globo parado é 3D; a animação de desenrolar e o mapa continuam no 2D, que
+   * tem os nomes e o zoom de 24×. A troca acontece quando o achatado chega a
+   * zero, e o giro passa de um para o outro por `rotacao`.
+   */
+  const em3D = webgl && modo === "globo" && alpha === 0;
+
   return (
     <div
       ref={raiz}
@@ -896,18 +941,42 @@ export function Atlas({
             : "cursor-default"
         }`}
         style={{ width: LARGURA, height: ALTURA }}
-        onPointerDown={aoPressionar}
-        onPointerMove={(e) => {
-          aoMover(e);
-          aoPassar(e);
-        }}
-        onPointerUp={aoSoltar}
+        onPointerDown={em3D ? undefined : aoPressionar}
+        onPointerMove={
+          em3D
+            ? undefined
+            : (e) => {
+                aoMover(e);
+                aoPassar(e);
+              }
+        }
+        onPointerUp={em3D ? undefined : aoSoltar}
         onPointerLeave={() => {
           aoSoltar();
           setSob(null);
         }}
       >
+        {em3D ? (
+          <Globo3D
+            largura={LARGURA}
+            altura={ALTURA}
+            fatia={fatia}
+            claro={claro}
+            rotacao={rotacao}
+            onGirar={setRotacao}
+            mundo={mundo}
+            selecionado={clicado}
+            onClicar={clicarNoGlobo}
+            onAbrir={abrirNoGlobo}
+            onSob={setSob}
+            eventos={eventosVisiveis}
+            eventoFoco={focoVisivel}
+            onFocarEvento={focarEvento}
+            arcos={conexoesDoFoco?.arcos}
+          />
+        ) : (
         <GlobeCanvas
+          claro={claro}
           fundo={fundo}
           fatia={fatia}
           largura={LARGURA}
@@ -917,6 +986,7 @@ export function Atlas({
           zoom={zoomEfetivo}
           deslocamento={deslocamentoEfetivo}
         />
+        )}
         {/*
           Etiqueta do que está sob o ponteiro, fixa num canto e não seguindo o
           cursor. Seguir exigiria guardar a posição em estado a cada pixel, e
@@ -939,7 +1009,7 @@ export function Atlas({
               <span
                 aria-hidden
                 className="inline-block h-2.5 w-2.5 shrink-0 rounded-sm border border-slate-700"
-                style={{ background: corDaFeicao(feicaoSob, fatia?.cores ?? new Map()) }}
+                style={{ background: corDaFeicao(feicaoSob, fatia?.cores ?? new Map(), claro) }}
               />
               {rotuloDaFatia(feicaoSob) ?? "sem atribuição na fonte"}
             </p>
@@ -955,6 +1025,7 @@ export function Atlas({
           </div>
         )}
 
+        {!em3D && (
         <GeoOverlay
           curados={curados}
           rotas={rotas}
@@ -978,13 +1049,16 @@ export function Atlas({
           onFocarEvento={focarEvento}
           arcos={conexoesDoFoco?.arcos}
         />
+        )}
 
         {/*
           Os nomes vêm DEPOIS do overlay, e é o que os torna legíveis nos países
           que têm dossiê: eles são pintados com ciano a 55% de opacidade, e um
           rótulo desenhado por baixo saía lavado.
         */}
+        {!em3D && (
         <RotulosCanvas
+          claro={claro}
           fatia={fatia}
           largura={LARGURA}
           altura={ALTURA}
@@ -993,6 +1067,16 @@ export function Atlas({
           zoom={zoomEfetivo}
           deslocamento={deslocamentoEfetivo}
         />
+        )}
+
+        {!telaCheia && (paisSelecionado || clicado) && (
+          <CartaoDoPais
+            pais={paisSelecionado}
+            nomeSemDossie={clicado?.properties?.name ?? null}
+            periodo={periodoDoSelecionado}
+            onFechar={fecharCartao}
+          />
+        )}
       </div>
 
       <TimeScrubber
@@ -1086,6 +1170,25 @@ export function Atlas({
             )}
           </div>
         )}
+
+        <div
+          role="group"
+          aria-label="Tema"
+          className="flex overflow-hidden rounded border border-slate-600"
+        >
+          {(["escuro", "claro"] as const).map((t) => (
+            <button
+              key={t}
+              onClick={() => escolherTema(t)}
+              aria-pressed={tema === t}
+              className={`px-2 py-1 transition-colors ${
+                tema === t ? "bg-slate-700 text-slate-100" : "text-slate-400 hover:bg-slate-800"
+              }`}
+            >
+              {t === "escuro" ? "Noite" : "Dia"}
+            </button>
+          ))}
+        </div>
 
         <button
           onClick={alternarTelaCheia}
@@ -1307,24 +1410,10 @@ export function Atlas({
         </ul>
       )}
 
-      {!telaCheia && (
-      <div className="flex min-h-6 items-center gap-3 font-mono text-xs text-slate-400">
-        <span>
-          {paisSelecionado
-            ? periodoDoSelecionado
-              ? `${paisSelecionado.nome} · ${periodoDoSelecionado.rotulo} · ${periodoDoSelecionado.regime}`
-              : `${paisSelecionado.nome} não existia nesta data`
-            : "Clique num país aceso · duplo clique abre o dossiê"}
-        </span>
-        {paisSelecionado && (
-          <Link
-            href={`/pais/${paisSelecionado.iso}`}
-            className="shrink-0 text-sky-400 hover:underline"
-          >
-            abrir dossiê →
-          </Link>
-        )}
-      </div>
+      {!telaCheia && !paisSelecionado && !clicado && (
+        <p className="font-mono text-xs text-slate-500">
+          Clique num país para abrir o período desta data · duplo clique vai direto ao dossiê
+        </p>
       )}
 
       {/*

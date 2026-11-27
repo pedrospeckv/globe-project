@@ -1,5 +1,5 @@
 import { describe, it, expect } from "vitest";
-import { Evento, eventosEm, eventosDoPais } from "./evento";
+import { Evento, eventosEm, eventosDoPais, eventosPorParagrafo } from "./evento";
 
 const bastilha = Evento.parse({
   id: "queda-bastilha",
@@ -115,5 +115,29 @@ describe("eventosDoPais", () => {
   it("ordena por data", () => {
     const r = eventosDoPais([muro, bastilha], "FRA");
     expect(r).toHaveLength(1);
+  });
+});
+
+describe("eventosPorParagrafo", () => {
+  const ev = (data: string) => ({ data });
+  const texto = [
+    "Pedro I proclama o império em 1721.",
+    "Catarina II, entre 1773 e 1775, reprime Pugatchov.",
+    "Sem ano nenhum aqui.",
+    "Em 1812 a invasão napoleônica termina em Moscou.",
+  ];
+
+  it("põe o evento no último parágrafo que começou até a data dele", () => {
+    const r = eventosPorParagrafo(texto, [ev("1721"), ev("1795"), ev("1813-10"), ev("1774")]);
+    expect(r.map((x) => x.map((e) => e.data))).toEqual([["1721"], ["1795", "1774"], [], ["1813-10"]]);
+  });
+
+  it("evento anterior a tudo vai para o primeiro parágrafo", () => {
+    expect(eventosPorParagrafo(texto, [ev("1700")])[0]).toHaveLength(1);
+  });
+
+  it("lê a.C. como ano negativo", () => {
+    const r = eventosPorParagrafo(["Por volta de 1600 a.C. surge Shang.", "Em 1046 a.C. cai."], [ev("-1300"), ev("-1046")]);
+    expect(r.map((x) => x.length)).toEqual([1, 1]);
   });
 });

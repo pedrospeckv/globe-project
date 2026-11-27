@@ -10,6 +10,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-serif: var(--font-garamond), Georgia, serif;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +24,48 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+/*
+ * Tema claro da página do mapa.
+ *
+ * Em vez de dobrar cada classe com `dark:`, a página continua escrita no tema
+ * escuro e o claro REMAPEIA as escalas de cor dentro de `.atlas-tema`: o fundo
+ * (950) vira o mais claro, o texto forte (100, 200) vira o mais escuro, e o
+ * texto apagado (500, 600) escurece um pouco para não sumir no fundo claro. O
+ * âmbar e o rosa descem dois tons, que no claro é o que dá contraste.
+ * Os valores são os do Tailwind v4; trocar um pelo outro com `var()` criaria
+ * referência circular dentro do mesmo escopo.
+ */
+:root[data-tema="claro"] .atlas-tema {
+  color-scheme: light;
+  --color-slate-950: oklch(98.4% 0.003 247.858);
+  --color-slate-900: oklch(96.8% 0.007 247.896);
+  --color-slate-800: oklch(92.9% 0.013 255.508);
+  --color-slate-700: oklch(86.9% 0.022 252.894);
+  --color-slate-600: oklch(55.4% 0.046 257.417);
+  --color-slate-500: oklch(44.6% 0.043 257.281);
+  --color-slate-400: oklch(37.2% 0.044 257.287);
+  --color-slate-300: oklch(27.9% 0.041 260.031);
+  --color-slate-200: oklch(20.8% 0.042 265.755);
+  --color-slate-100: oklch(12.9% 0.042 264.695);
+  --color-zinc-950: oklch(98.5% 0 0);
+  --color-zinc-900: oklch(96.7% 0.001 286.375);
+  --color-zinc-800: oklch(92% 0.004 286.32);
+  --color-zinc-700: oklch(87.1% 0.006 286.286);
+  --color-zinc-600: oklch(55.2% 0.016 285.938);
+  --color-zinc-500: oklch(44.2% 0.017 285.786);
+  --color-zinc-400: oklch(37% 0.013 285.805);
+  --color-zinc-300: oklch(27.4% 0.006 286.033);
+  --color-zinc-200: oklch(21% 0.006 285.885);
+  --color-zinc-100: oklch(14.1% 0.005 285.823);
+  --color-zinc-50: oklch(14.1% 0.005 285.823);
+  --color-slate-50: oklch(12.9% 0.042 264.695);
+  --color-amber-300: oklch(47.3% 0.137 46.201);
+  --color-amber-400: oklch(55.5% 0.163 48.998);
+  --color-amber-500: oklch(55.5% 0.163 48.998);
+  --color-amber-600: oklch(47.3% 0.137 46.201);
+  --color-rose-300: oklch(51.4% 0.222 16.935);
+  --color-rose-400: oklch(58.6% 0.253 17.585);
+  --color-sky-400: oklch(50% 0.134 242.749);
 }

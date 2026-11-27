@@ -127,7 +127,9 @@ describe("Atlas", () => {
       (p) => p.querySelector("title")?.textContent === "BRA"
     )!;
     fireEvent.click(bra);
-    expect(container.textContent).toContain("Brasil ·");
+    const cartao = () => within(container.querySelector("section[aria-label='País selecionado']") as HTMLElement);
+    expect(cartao().getByRole("heading", { name: "Brasil" })).toBeTruthy();
+    expect(cartao().getByText("Brasil Colônia")).toBeTruthy();
 
     irPara("843");
     expect(getByText(/Brasil não existia nesta data/)).toBeTruthy();
@@ -301,7 +303,8 @@ describe("Atlas", () => {
       "svg > g[data-camada=disputados] > path"
     )!;
     fireEvent.click(crimeia);
-    expect(container.textContent).toContain("Rússia ·");
+    const cartao = within(container.querySelector("section[aria-label='País selecionado']") as HTMLElement);
+    expect(cartao.getByRole("heading", { name: "Rússia" })).toBeTruthy();
   });
 
   it.skipIf(!VIAGENS_NO_MAPA)("a viagem selecionada mostra o contexto e as fontes", () => {
