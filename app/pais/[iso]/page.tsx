@@ -18,6 +18,7 @@ import { eventosDoPais } from "@/lib/conteudo/evento";
 import { episodiosDoPais, imagensDe } from "@/lib/conteudo/episodio";
 import { nacoesDoPais, ROTULO_COMPETENCIA } from "@/lib/conteudo/nacao";
 import { eleicoesDoPais } from "@/lib/conteudo/eleicao";
+import { obrasDoPeriodo, ROTULO_GENERO } from "@/lib/conteudo/obra";
 import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import {
   GradeDeFiguras,
@@ -218,10 +219,21 @@ export default async function PaisPage({
   /* Onde cada evento é contado, para a lista levar ao parágrafo dele. */
   const periodoDoEvento = (data: string) => periodoVigente(pais, anoFracionarioDe(data));
 
+  /*
+   * A literatura do país inteiro, período por período: o que se escrevia em
+   * cada regime, na ordem em que o país foi se formando. Período sem obra
+   * some da linha em vez de virar degrau vazio.
+   */
+  const literatura = pais.periodos
+    .map((p) => ({ p, obras: obrasDoPeriodo(acervo.obras ?? [], iso, p) }))
+    .filter((l) => l.obras.length > 0);
+  const totalDeObras = literatura.reduce((n, l) => n + l.obras.length, 0);
+
   const numeros = (
     [
       [pais.periodos.length, pais.periodos.length === 1 ? "período" : "períodos"],
       [eventos.length, "acontecimentos"],
+      [totalDeObras, totalDeObras === 1 ? "obra" : "obras"],
       [figuras.length, figuras.length === 1 ? "figura" : "figuras"],
       [estante.length, estante.length === 1 ? "livro lido" : "livros lidos"],
     ] as const
@@ -370,6 +382,50 @@ export default async function PaisPage({
             ))}
           </div>
         </section>
+
+        {literatura.length > 0 && (
+          /*
+            Logo depois dos períodos porque é a mesma linha vista por outro
+            lado: o trilho tem um ponto por período, e cada grupo leva à seção
+            "Literatura" do dossiê, onde está o texto de cada obra.
+          */
+          <section id="literatura" className="scroll-mt-20">
+            <CabecalhoDeSecao
+              titulo="Literatura"
+              contador={`${totalDeObras} ${totalDeObras === 1 ? "OBRA" : "OBRAS"} · ${literatura.length} ${literatura.length === 1 ? "PERÍODO" : "PERÍODOS"}`}
+            />
+            <ol className="border-l border-zinc-800">
+              {literatura.map(({ p, obras }) => (
+                <li key={p.id} className="relative pb-12 pl-6 last:pb-0 md:pl-8">
+                  <span aria-hidden className="absolute -left-[4.5px] top-2.5 size-2 rounded-full bg-amber-500" />
+                  <Link
+                    href={`/pais/${pais.iso}/${p.id}#literatura`}
+                    className="group inline-flex flex-wrap items-baseline gap-x-3 gap-y-1"
+                  >
+                    <span className="font-mono text-xs text-amber-500">
+                      {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
+                    </span>
+                    <span className="font-serif text-2xl leading-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500">
+                      {p.rotulo} →
+                    </span>
+                  </Link>
+                  <ul className="mt-4 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+                    {obras.map((o) => (
+                      <li key={o.id}>
+                        <cite className="block font-serif text-lg not-italic leading-snug text-zinc-100 [text-wrap:balance]">
+                          {o.titulo}
+                        </cite>
+                        <p className="mt-1 font-mono text-[11px] leading-relaxed text-zinc-500">
+                          {o.autor} · {rotuloDeData(o.data)} · {ROTULO_GENERO[o.genero]}
+                        </p>
+                      </li>
+                    ))}
+                  </ul>
+                </li>
+              ))}
+            </ol>
+          </section>
+        )}
 
         {nacoes.length > 0 && (
           /*

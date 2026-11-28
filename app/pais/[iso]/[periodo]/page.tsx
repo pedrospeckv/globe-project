@@ -233,7 +233,7 @@ export default async function PeriodoPage({
             ele: a obra mora no ano da publicação. Cartão sem link, como o de
             episódio, porque a obra não tem página própria — ainda.
           */
-          <section className="mb-16 md:mb-20">
+          <section id="literatura" className="mb-16 scroll-mt-20 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
                 Literatura
