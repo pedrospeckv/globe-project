@@ -20,7 +20,7 @@ import { nacoesDoPeriodo } from "@/lib/conteudo/nacao";
 import { figurasDoPeriodo } from "@/lib/conteudo/figura";
 import { vizinhosDe } from "@/lib/conteudo/pais";
 import { notasDoAlvo } from "@/lib/conteudo/nota";
-import { anoFracionarioDe, rotuloDeData } from "@/lib/conteudo/tempo";
+import { anoFracionarioDe, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -258,7 +258,7 @@ export default async function PeriodoPage({
                       )}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-amber-500/70">
-                      {rotuloDeData(o.data)} · {ROTULO_GENERO[o.genero].toUpperCase()}
+                      {rotuloDeAnoHistorico(parseInt(o.data, 10))} · {ROTULO_GENERO[o.genero].toUpperCase()}
                     </span>
                   </div>
                   <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">

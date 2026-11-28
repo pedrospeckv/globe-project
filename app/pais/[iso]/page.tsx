@@ -25,7 +25,7 @@ import {
   type FiguraNaGrade,
 } from "@/components/conteudo/GradeDeFiguras";
 import { cargoMaisRecente, type Figura } from "@/lib/conteudo/figura";
-import { anoFracionarioDe, periodoVigente, rotuloDeData } from "@/lib/conteudo/tempo";
+import { anoFracionarioDe, periodoVigente, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
@@ -416,7 +416,7 @@ export default async function PaisPage({
                           {o.titulo}
                         </cite>
                         <p className="mt-1 font-mono text-[11px] leading-relaxed text-zinc-500">
-                          {o.autor} · {rotuloDeData(o.data)} · {ROTULO_GENERO[o.genero]}
+                          {o.autor} · {rotuloDeAnoHistorico(parseInt(o.data, 10))} · {ROTULO_GENERO[o.genero]}
                         </p>
                       </li>
                     ))}
