@@ -979,10 +979,10 @@ export function Atlas({
       /*
         Em tela cheia a raiz passa a ser o documento inteiro, e sem fundo próprio
         ela herdaria o preto do navegador em volta de uma página que é
-        `bg-slate-950`. O respiro impede a barra de tempo de encostar na borda.
+        `bg-zinc-950`. O respiro impede a barra de tempo de encostar na borda.
       */
       className={`flex w-full flex-col items-center gap-4 ${
-        telaCheia ? "justify-center bg-slate-950 p-6" : ""
+        telaCheia ? "justify-center bg-zinc-950 p-6" : ""
       }`}
     >
       <div
@@ -1050,17 +1050,17 @@ export function Atlas({
           nossa — quando a fonte não diz, a linha não aparece.
         */}
         {feicaoSob && (
-          <div className="pointer-events-none absolute left-3 top-3 max-w-[15rem] rounded border border-slate-700 bg-slate-950/85 px-2 py-1.5">
+          <div className="pointer-events-none absolute left-3 top-3 max-w-[15rem] rounded border border-zinc-700 bg-zinc-950/85 px-2 py-1.5">
             {/*
               A amostra da cor liga a etiqueta ao mapa. Com 24 cores para
               centenas de entidades, ela é o que permite achar a olho as outras
               partes da mesma entidade — exclave, colônia, ilha — em vez de
               passar o ponteiro por cada mancha para descobrir de quem é.
             */}
-            <p className="flex items-center gap-1.5 font-mono text-xs text-slate-200">
+            <p className="flex items-center gap-1.5 font-mono text-xs text-zinc-200">
               <span
                 aria-hidden
-                className="inline-block h-2.5 w-2.5 shrink-0 rounded-sm border border-slate-700"
+                className="inline-block h-2.5 w-2.5 shrink-0 rounded-sm border border-zinc-700"
                 style={{ background: corDaFeicao(feicaoSob, fatia?.cores ?? new Map(), claro) }}
               />
               {rotuloDaFatia(feicaoSob) ?? "sem atribuição na fonte"}
@@ -1070,7 +1070,7 @@ export function Atlas({
                 sob domínio de {feicaoSob.properties.s}
               </p>
             )}
-            <p className="mt-0.5 text-[10px] text-slate-500">
+            <p className="mt-0.5 text-[10px] text-zinc-500">
               {rotuloDeAnoHistorico(fatiaAtual.ano)}
               {precisaoBaixa(feicaoSob) && " · fronteira conjectural"}
             </p>
@@ -1150,7 +1150,7 @@ export function Atlas({
             className={`rounded border px-2 py-1 transition-colors ${
               viagemFoco === v.id
                 ? "border-amber-500 text-amber-400"
-                : "border-slate-600 text-slate-400 hover:bg-slate-800"
+                : "border-zinc-600 text-zinc-400 hover:bg-zinc-800"
             }`}
           >
             {v.titulo}
@@ -1165,7 +1165,7 @@ export function Atlas({
         <div
           role="group"
           aria-label="Modo de visualização"
-          className="flex overflow-hidden rounded border border-slate-600"
+          className="flex overflow-hidden rounded border border-zinc-600"
         >
           {(["globo", "mapa"] as const).map((m) => (
             <button
@@ -1174,8 +1174,8 @@ export function Atlas({
               aria-pressed={modo === m}
               className={`px-2 py-1 transition-colors ${
                 modo === m
-                  ? "bg-slate-700 text-slate-100"
-                  : "text-slate-400 hover:bg-slate-800"
+                  ? "bg-zinc-700 text-zinc-100"
+                  : "text-zinc-400 hover:bg-zinc-800"
               }`}
             >
               {m === "globo" ? "Globo" : "Mapa"}
@@ -1193,31 +1193,31 @@ export function Atlas({
           <div
             role="group"
             aria-label="Ampliação"
-            className="flex items-center overflow-hidden rounded border border-slate-600"
+            className="flex items-center overflow-hidden rounded border border-zinc-600"
           >
             <button
               onClick={() => aplicarZoom(1 / 1.5)}
               disabled={zoom <= ZOOM_MIN}
               aria-label="Afastar"
-              className="px-2 py-1 text-slate-400 transition-colors hover:bg-slate-800 disabled:opacity-40 disabled:hover:bg-transparent"
+              className="px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800 disabled:opacity-40 disabled:hover:bg-transparent"
             >
               −
             </button>
-            <span className="min-w-10 border-x border-slate-700 px-1 py-1 text-center font-mono text-[11px] text-slate-400">
+            <span className="min-w-10 border-x border-zinc-700 px-1 py-1 text-center font-mono text-[11px] text-zinc-400">
               {zoom.toFixed(1)}×
             </span>
             <button
               onClick={() => aplicarZoom(1.5)}
               disabled={zoom >= ZOOM_MAX}
               aria-label="Aproximar"
-              className="px-2 py-1 text-slate-400 transition-colors hover:bg-slate-800 disabled:opacity-40 disabled:hover:bg-transparent"
+              className="px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800 disabled:opacity-40 disabled:hover:bg-transparent"
             >
               +
             </button>
             {zoom > ZOOM_MIN && (
               <button
                 onClick={reenquadrar}
-                className="border-l border-slate-700 px-2 py-1 text-slate-400 transition-colors hover:bg-slate-800"
+                className="border-l border-zinc-700 px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800"
               >
                 Mundo inteiro
               </button>
@@ -1228,7 +1228,7 @@ export function Atlas({
         <button
           onClick={alternarTelaCheia}
           aria-pressed={telaCheia}
-          className="rounded border border-slate-600 px-2 py-1 text-slate-400 transition-colors hover:bg-slate-800"
+          className="rounded border border-zinc-600 px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800"
         >
           {telaCheia ? "Sair da tela cheia" : "Tela cheia"}
         </button>
@@ -1243,12 +1243,12 @@ export function Atlas({
         <section
           ref={painelConexoes}
           aria-label="Acontecimento em foco"
-          className="w-full max-w-3xl scroll-mt-20 rounded-2xl border border-slate-800 bg-slate-900/50 p-5 sm:p-6"
+          className="w-full max-w-3xl scroll-mt-20 rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 sm:p-6"
         >
           <div className="flex items-start justify-between gap-4">
             <div>
               <time className="font-mono text-xs text-amber-500">{rotuloDeData(eventoEmFoco.data)}</time>
-              <h2 className="mt-1 font-serif text-2xl leading-tight text-slate-100 [text-wrap:balance]">
+              <h2 className="mt-1 font-serif text-2xl leading-tight text-zinc-100 [text-wrap:balance]">
                 {eventoEmFoco.titulo}
               </h2>
             </div>
@@ -1256,12 +1256,12 @@ export function Atlas({
               type="button"
               onClick={() => setEventoFoco(null)}
               aria-label="Fechar"
-              className="grid size-8 shrink-0 place-items-center rounded-full border border-slate-800 text-lg leading-none text-slate-500 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-95"
+              className="grid size-8 shrink-0 place-items-center rounded-full border border-zinc-800 text-lg leading-none text-zinc-500 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-95"
             >
               ×
             </button>
           </div>
-          <div className="mt-3 max-w-[65ch] text-sm text-slate-400 [text-wrap:pretty]">
+          <div className="mt-3 max-w-[65ch] text-sm text-zinc-400 [text-wrap:pretty]">
             <Prosa texto={eventoEmFoco.textoMdx} />
           </div>
           {conexoesDoFoco.antes.length + conexoesDoFoco.depois.length > 0 && (
@@ -1272,7 +1272,7 @@ export function Atlas({
           {dossieDoFoco && (
             <Link
               href={dossieDoFoco}
-              className="mt-5 inline-block rounded-full bg-amber-400 px-4 py-1.5 text-sm font-semibold text-slate-950 transition hover:brightness-110 active:scale-[0.98]"
+              className="mt-5 inline-block rounded-full bg-amber-400 px-4 py-1.5 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
             >
               Ler no dossiê →
             </Link>
@@ -1294,16 +1294,16 @@ export function Atlas({
 
           {fontesDaViagem.length > 0 && (
             <footer className="mt-3 border-t border-amber-900/30 pt-2">
-              <p className="mb-1 text-[10px] uppercase tracking-wide text-slate-600">
+              <p className="mb-1 text-[10px] uppercase tracking-wide text-zinc-600">
                 {fontesDaViagem.length === 1 ? "Fonte" : "Fontes"}
               </p>
               <ul className="space-y-1">
                 {fontesDaViagem.map((f) => (
-                  <li key={f.id} className="text-xs text-slate-400">
+                  <li key={f.id} className="text-xs text-zinc-400">
                     {f.titulo}
-                    {f.autor && <span className="text-slate-600"> · {f.autor}</span>}
+                    {f.autor && <span className="text-zinc-600"> · {f.autor}</span>}
                     {f.data && (
-                      <span className="text-slate-600"> · {rotuloDeData(f.data)}</span>
+                      <span className="text-zinc-600"> · {rotuloDeData(f.data)}</span>
                     )}
                   </li>
                 ))}
@@ -1322,9 +1322,9 @@ export function Atlas({
       */}
       {!telaCheia && eventosVisiveis.length > 0 && (
         <section aria-label="Acontecimentos perto desta data" className="w-full max-w-5xl">
-          <div className="mb-2 flex items-baseline justify-between gap-4 border-b border-slate-800 pb-2">
-            <h2 className="font-mono text-[11px] tracking-widest text-slate-500">ACONTECIMENTOS PERTO DESTA DATA</h2>
-            <span className="font-mono text-[11px] text-slate-600">{eventosVisiveis.length}</span>
+          <div className="mb-2 flex items-baseline justify-between gap-4 border-b border-zinc-800 pb-2">
+            <h2 className="font-mono text-[11px] tracking-widest text-zinc-500">ACONTECIMENTOS PERTO DESTA DATA</h2>
+            <span className="font-mono text-[11px] text-zinc-600">{eventosVisiveis.length}</span>
           </div>
           <ul className="gap-x-8 sm:columns-2 lg:columns-3">
             {eventosVisiveis.map((ev) => {
@@ -1338,20 +1338,20 @@ export function Atlas({
                     type="button"
                     onClick={() => focarEvento(ev.id)}
                     aria-pressed={emFoco}
-                    className={`group grid w-full grid-cols-[5.75rem_1fr] gap-3 rounded-lg px-2 py-2 text-left text-sm leading-snug transition-colors hover:bg-slate-900 focus-visible:outline-2 focus-visible:outline-amber-500 ${
+                    className={`group grid w-full grid-cols-[5.75rem_1fr] gap-3 rounded-lg px-2 py-2 text-left text-sm leading-snug transition-colors hover:bg-zinc-900 focus-visible:outline-2 focus-visible:outline-amber-500 ${
                       emFoco ? "bg-amber-500/10" : ""
                     }`}
                   >
                     <span
                       className={`pt-px font-mono text-[11px] transition-colors group-hover:text-amber-500 ${
-                        emFoco ? "text-amber-500" : "text-slate-500"
+                        emFoco ? "text-amber-500" : "text-zinc-500"
                       }`}
                     >
                       {rotuloDeData(ev.data)}
                     </span>
                     <span
-                      className={`transition-colors [text-wrap:pretty] group-hover:text-slate-100 ${
-                        emFoco ? "text-slate-100" : "text-slate-300"
+                      className={`transition-colors [text-wrap:pretty] group-hover:text-zinc-100 ${
+                        emFoco ? "text-zinc-100" : "text-zinc-300"
                       }`}
                     >
                       {ev.titulo}
@@ -1365,7 +1365,7 @@ export function Atlas({
             <button
               type="button"
               onClick={() => setTodosOsEventos((v) => !v)}
-              className="mt-2 rounded-full border border-slate-800 px-3 py-1 text-xs text-slate-400 transition hover:border-slate-600 hover:text-slate-100"
+              className="mt-2 rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-400 transition hover:border-zinc-600 hover:text-zinc-100"
             >
               {todosOsEventos ? "Mostrar só os mais próximos" : `Mostrar os ${eventosVisiveis.length}`}
             </button>
@@ -1374,7 +1374,7 @@ export function Atlas({
       )}
 
       {!telaCheia && !paisSelecionado && !clicado && (
-        <p className="text-xs text-slate-500 [text-wrap:balance]">
+        <p className="text-xs text-zinc-500 [text-wrap:balance]">
           Clique num país para abrir o período desta data · duplo clique vai direto ao dossiê
         </p>
       )}
@@ -1397,7 +1397,7 @@ export function Atlas({
             ? "text-amber-400/90"
             : faixa === "distante"
               ? "text-amber-600/80"
-              : "text-slate-600"
+              : "text-zinc-600"
         }`}
       >
         {/*
@@ -1468,7 +1468,7 @@ export function Atlas({
           ele seria atribuição falsa, o oposto do que a obrigação de crédito
           existe para garantir.
         */}
-        <span className="text-slate-600">
+        <span className="text-zinc-600">
           {fatiaAtual.local && "Geometria própria do atlas. "}
           Base cartográfica de {credito.autor} (
           {credito.url ? (
@@ -1476,7 +1476,7 @@ export function Atlas({
               href={credito.url}
               target="_blank"
               rel="noreferrer"
-              className="underline decoration-slate-700 hover:text-slate-400"
+              className="underline decoration-zinc-700 hover:text-zinc-400"
             >
               {credito.fonte}
             </a>
@@ -1495,10 +1495,10 @@ export function Atlas({
       */}
       {!telaCheia && (
         <details className="group/ler w-full max-w-2xl">
-          <summary className="mx-auto w-fit cursor-pointer list-none rounded-full border border-slate-800 px-3 py-1 text-xs text-slate-400 transition hover:border-slate-600 hover:text-slate-100 [&::-webkit-details-marker]:hidden">
+          <summary className="mx-auto w-fit cursor-pointer list-none rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-400 transition hover:border-zinc-600 hover:text-zinc-100 [&::-webkit-details-marker]:hidden">
             Como ler este mapa
           </summary>
-          <div className="mt-4 space-y-3 text-xs leading-relaxed text-slate-500 [text-wrap:pretty]">
+          <div className="mt-4 space-y-3 text-xs leading-relaxed text-zinc-500 [text-wrap:pretty]">
             {/*
               Os nomes do fundo. Sai de uma auditoria de 2026-08-19 sobre as 54
               fatias: de 64 Estados modernos de datação incontroversa, 36 aparecem
@@ -1509,11 +1509,11 @@ export function Atlas({
             */}
             <p>
               Os nomes do fundo vêm da base e{" "}
-              <span className="text-slate-400">reaproveitam o nome moderno para predecessores históricos</span>
+              <span className="text-zinc-400">reaproveitam o nome moderno para predecessores históricos</span>
               : &ldquo;Armênia&rdquo; em 323 a.C. é o reino antigo, e &ldquo;Gana&rdquo; em 800 é o império
               medieval, que ficava longe do Gana de hoje. Na direção oposta, a base deixa de nomear
               territórios que tinham Estado — o Egito sai do mapa entre 700 a.C. e 1715 —, então{" "}
-              <span className="text-slate-400">território sem nome não quer dizer território sem Estado</span>.
+              <span className="text-zinc-400">território sem nome não quer dizer território sem Estado</span>.
             </p>
             {/*
               A limitação mais importante do mapa 2D: o país aceso usa a silhueta de
@@ -1521,10 +1521,10 @@ export function Atlas({
               o atlas afirmar fronteiras que nunca existiram.
             */}
             <p>
-              O contorno dos países <span className="text-slate-400">acesos</span> é o
+              O contorno dos países <span className="text-zinc-400">acesos</span> é o
               de hoje, em todos os períodos — a geometria histórica dos dossiês ainda
               não existe, e é a camada de fundo que muda com a data. Por isso ele
-              <span className="text-slate-400"> apaga conforme a data recua</span>: em
+              <span className="text-zinc-400"> apaga conforme a data recua</span>: em
               2018 coincide com o mapa e sai firme; em 1945 já perdeu impérios e
               colônias, e vira sussurro; antes de 1900 é só um localizador. Territórios
               ultramarinos ficam de fora do país aceso e aparecem só como terra, para
@@ -1533,7 +1533,7 @@ export function Atlas({
             {/* O cinza tem dois significados, e é preciso dizer os dois. */}
             {modo === "mapa" && (
               <p>
-                Território em <span className="text-slate-400">cinza</span> é terra sem cor
+                Território em <span className="text-zinc-400">cinza</span> é terra sem cor
                 de identidade, por um de três motivos: a fonte não atribui dono; não há
                 soberano, como na Antártida, cujas reivindicações o Tratado de 1959
                 suspende; ou a entidade é pequena demais para a cor dizer algo nesta

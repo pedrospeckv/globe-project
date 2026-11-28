@@ -21,7 +21,7 @@ const ROTULOS: Record<StatusAlegacao, { texto: string; classe: string }> = {
   },
   "investigacao-arquivada": {
     texto: "Investigação arquivada",
-    classe: "border-slate-500/50 bg-slate-600/20 text-slate-300",
+    classe: "border-zinc-500/50 bg-zinc-600/20 text-zinc-300",
   },
   anulado: {
     texto: "Anulado",
@@ -33,7 +33,7 @@ const ROTULOS: Record<StatusAlegacao, { texto: string; classe: string }> = {
   },
   "alegacao-sem-processo": {
     texto: "Alegação sem processo",
-    classe: "border-slate-600 bg-slate-700/40 text-slate-300",
+    classe: "border-zinc-600 bg-zinc-700/40 text-zinc-300",
   },
   desmentido: {
     texto: "Desmentido",
@@ -45,7 +45,7 @@ export function StatusBadge({ status }: { status: StatusAlegacao }) {
   const { texto, classe } = ROTULOS[status];
   return (
     <span
-      className={`shrink-0 rounded border px-2 py-0.5 text-[10px] font-bold uppercase tracking-wide ${classe}`}
+      className={`shrink-0 rounded-full border px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider ${classe}`}
     >
       {texto}
     </span>

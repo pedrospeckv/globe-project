@@ -113,28 +113,28 @@ export function TimeScrubber({
               placeholder="1206, 221 a.C., 1500-04-22"
               aria-label="Ir para a data"
               aria-invalid={erro}
-              className={`w-36 rounded border sm:w-44 bg-slate-900/60 px-2 py-1 font-mono text-slate-200 placeholder:text-slate-600 focus:outline-none ${
+              className={`w-36 rounded border sm:w-44 bg-zinc-900/60 px-2 py-1 font-mono text-zinc-200 placeholder:text-zinc-600 focus:outline-none ${
                 erro
                   ? "border-rose-500/70 text-rose-300"
-                  : "border-slate-600 focus:border-amber-500/70"
+                  : "border-zinc-600 focus:border-amber-500/70"
               }`}
             />
             <button
               type="submit"
-              className="rounded border border-slate-600 px-2 py-1 text-slate-300 transition-colors hover:bg-slate-800"
+              className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
             >
               Ir
             </button>
           </form>
           <button
             onClick={tocar}
-            className="rounded border border-slate-600 px-2 py-1 text-slate-300 transition-colors hover:bg-slate-800"
+            className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
           >
             Reproduzir
           </button>
           <button
             onClick={parar}
-            className="rounded border border-slate-600 px-2 py-1 text-slate-300 transition-colors hover:bg-slate-800"
+            className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
           >
             Pausar
           </button>
@@ -147,7 +147,7 @@ export function TimeScrubber({
         arrasto antes de ser enfeite.
       */}
       <div className="relative py-4">
-        <div className="h-2 rounded bg-slate-700">
+        <div className="h-2 rounded bg-zinc-700">
           <div
             className="h-2 rounded bg-amber-500"
             style={{ width: `${Math.min(100, Math.max(0, pct))}%` }}
@@ -167,7 +167,7 @@ export function TimeScrubber({
             data-tipo={m.tipo ?? "periodo"}
             className={
               m.tipo === "evento"
-                ? "pointer-events-none absolute top-7 h-1.5 w-px bg-slate-400/25"
+                ? "pointer-events-none absolute top-7 h-1.5 w-px bg-zinc-400/25"
                 : "pointer-events-none absolute top-2 h-5 w-px"
             }
             style={{ left: `${((m.pos - ini) / amplitude) * 100}%` }}
@@ -195,7 +195,7 @@ export function TimeScrubber({
       </div>
 
       {/* As pontas usam o mesmo formatador do rótulo, senão 221 a.C. vaza como "-220". */}
-      <div className="flex justify-between font-mono text-[10px] text-slate-500">
+      <div className="flex justify-between font-mono text-[10px] text-zinc-500">
         <span>{rotuloDeAno(ini, 900)}</span>
         <span>{rotuloDeAno(fim, 900)}</span>
       </div>

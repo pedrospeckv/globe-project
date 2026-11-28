@@ -9,7 +9,7 @@ export default async function Home() {
   const mundo = await carregarMundo();
 
   return (
-    <main className="min-h-[100dvh] bg-slate-950 text-slate-100 transition-colors">
+    <main className="min-h-[100dvh] bg-zinc-950 text-zinc-100 transition-colors">
       <BarraDoTopo
         largura="max-w-[1700px]"
         links={[

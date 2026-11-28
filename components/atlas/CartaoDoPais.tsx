@@ -31,7 +31,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
   return (
     <section
       aria-label="País selecionado"
-      className="fixed inset-x-3 bottom-3 z-30 max-h-[70dvh] overflow-auto rounded-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-3 sm:top-3 sm:max-h-none sm:w-80 sm:max-w-[calc(100%-1.5rem)] sm:overflow-hidden border border-slate-700/60 bg-slate-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
+      className="fixed inset-x-3 bottom-3 z-30 max-h-[70dvh] overflow-auto rounded-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-3 sm:top-3 sm:max-h-none sm:w-80 sm:max-w-[calc(100%-1.5rem)] sm:overflow-hidden border border-zinc-700/60 bg-zinc-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
     >
       {periodo?.imagem && (
         // eslint-disable-next-line @next/next/no-img-element -- imagem do Commons, já hospedada lá
@@ -39,42 +39,42 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
       )}
       <div className="space-y-2 p-4">
         {entidade && (
-          <p className="text-xs text-slate-400 [text-wrap:balance]">
-            Neste ponto em {ano}: <span className="text-slate-200">{entidade}</span>
+          <p className="text-xs text-zinc-400 [text-wrap:balance]">
+            Neste ponto em {ano}: <span className="text-zinc-200">{entidade}</span>
           </p>
         )}
-        <h2 className="font-serif text-3xl leading-none tracking-tight text-slate-100 [text-wrap:balance]">{nome}</h2>
+        <h2 className="font-serif text-3xl leading-none tracking-tight text-zinc-100 [text-wrap:balance]">{nome}</h2>
         {!pais ? (
-          <p className="text-sm leading-relaxed text-slate-400 [text-wrap:pretty]">
+          <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
             Este território ainda não tem dossiê no atlas. É um dos casos abertos a contribuição.
           </p>
         ) : periodo ? (
           <>
-            <p className="text-[15px] font-medium leading-snug text-slate-200 [text-wrap:balance]">{periodo.rotulo}</p>
-            <p className="text-xs text-slate-400 [text-wrap:balance]">
+            <p className="text-[15px] font-medium leading-snug text-zinc-200 [text-wrap:balance]">{periodo.rotulo}</p>
+            <p className="text-xs text-zinc-400 [text-wrap:balance]">
               {periodo.regime} · {rotuloDeData(periodo.inicio)} a {periodo.fim ? rotuloDeData(periodo.fim) : "hoje"}
             </p>
             {resumoDe(periodo) && (
-              <p className="line-clamp-4 text-sm leading-relaxed text-slate-400 [text-wrap:pretty]">
+              <p className="line-clamp-4 text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
                 {semMarcacao(resumoDe(periodo)!)}
               </p>
             )}
           </>
         ) : (
-          <p className="text-sm leading-relaxed text-slate-400">{pais.nome} não existia nesta data.</p>
+          <p className="text-sm leading-relaxed text-zinc-400">{pais.nome} não existia nesta data.</p>
         )}
         <div className="flex items-center gap-2 pt-2">
           {pais ? (
             <Link
               href={periodo ? `/pais/${pais.iso}/${periodo.id}` : `/pais/${pais.iso}`}
-              className="rounded-xl bg-amber-400 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:brightness-110 active:scale-[0.98]"
+              className="rounded-xl bg-amber-400 px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
             >
               Abrir dossiê →
             </Link>
           ) : (
             <a
               href="https://github.com/pedrospeckv/globe-project/blob/master/CONTRIBUTING.md"
-              className="rounded-xl border border-slate-700 px-4 py-2 text-sm text-slate-300 hover:bg-slate-800"
+              className="rounded-xl border border-zinc-700 px-4 py-2 text-sm text-zinc-300 hover:bg-zinc-800"
             >
               Como contribuir
             </a>
@@ -82,7 +82,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
           <button
             type="button"
             onClick={onFechar}
-            className="rounded-xl border border-slate-700 px-4 py-2 text-sm text-slate-400 hover:bg-slate-800"
+            className="rounded-xl border border-zinc-700 px-4 py-2 text-sm text-zinc-400 hover:bg-zinc-800"
           >
             Fechar
           </button>
