@@ -1,5 +1,6 @@
 import path from "node:path";
 import Link from "next/link";
+import { ListaDeFontes } from "@/components/design/ListaDeFontes";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
@@ -93,7 +94,7 @@ export default async function PeriodoPage({
 
   const nota = (e: Evento) => (
     <li key={e.id} id={e.id} className="scroll-mt-24">
-      <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/60 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
+      <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
         <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
           <time className="font-mono text-[11px] text-amber-500">{rotuloDeData(e.data)}</time>
           <h3 className="font-serif text-lg leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/nota:text-amber-500 lg:text-base">
@@ -245,7 +246,7 @@ export default async function PeriodoPage({
               {obras.map((o) => (
                 <li
                   key={o.id}
-                  className="rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5"
+                  className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5"
                 >
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <span className="font-serif text-xl text-zinc-50 [text-wrap:balance]">
@@ -293,10 +294,10 @@ export default async function PeriodoPage({
                 <li key={n.id}>
                   <Link
                     href={`/nacao/${n.id}`}
-                    className="group block rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                    className="group block rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500/90">
+                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">
                         {n.nome}
                       </span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
@@ -331,10 +332,10 @@ export default async function PeriodoPage({
                 <li key={e.id}>
                   <Link
                     href={`/episodio/${e.id}`}
-                    className="group block rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                    className="group block rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500/90">
+                      <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">
                         {e.titulo}
                       </span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
@@ -369,7 +370,7 @@ export default async function PeriodoPage({
               {periodo.entidades.map((e) => (
                 <div
                   key={e.nome}
-                  className="rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                  className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                 >
                   <h3 className="font-serif text-lg text-zinc-50">{e.nome}</h3>
                   <p className="mt-0.5 font-mono text-[11px] tracking-wide text-zinc-500">
@@ -401,9 +402,9 @@ export default async function PeriodoPage({
                 <li key={f.id}>
                   <Link
                     href={`/figura/${f.id}`}
-                    className="group block rounded-lg border border-zinc-800 bg-zinc-900/60 p-4 transition-colors hover:border-amber-500/30"
+                    className="group block rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
-                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500/90">
+                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
                       {f.nome}
                     </span>
                   </Link>
@@ -435,9 +436,9 @@ export default async function PeriodoPage({
                 <li key={n.id}>
                   <Link
                     href={`/nota/${n.id}`}
-                    className="group flex flex-wrap items-baseline justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/60 p-4 transition-colors hover:border-amber-500/30"
+                    className="group flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
-                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500/90">
+                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
                       {n.titulo}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
@@ -463,42 +464,7 @@ export default async function PeriodoPage({
             lugar do "In Memoriam" é o das fontes, que é o que sustenta tudo
             acima.
           */
-          <section className="mt-24 md:mt-32">
-            <div className="mb-10 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-400 md:text-4xl">
-              {fontes.length === 1 ? "Fonte" : "Fontes"}
-            </h2>
-            <ul className="mt-8 space-y-5">
-              {fontes.map((f) => (
-                <li key={f.id} className="border-l-2 border-zinc-800 pl-5">
-                  <p className="text-sm leading-relaxed">
-                    {f.url ? (
-                      <a
-                        href={f.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-amber-500/80 hover:text-amber-500 hover:underline"
-                      >
-                        {f.titulo}
-                      </a>
-                    ) : (
-                      <span className="text-zinc-300">{f.titulo}</span>
-                    )}
-                  </p>
-                  <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-600">
-                    {[f.autor, f.publicacao, f.data && rotuloDeData(f.data)]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                  {f.citacao && (
-                    <p className="mt-2 text-xs leading-relaxed text-zinc-500">
-                      {f.citacao}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
+          <ListaDeFontes fontes={fontes} />
         )}
 
         {/*
@@ -509,7 +475,7 @@ export default async function PeriodoPage({
           {anterior ? (
             <Link
               href={`/pais/${pais.iso}/${anterior.id}`}
-              className="group rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 text-left transition-colors hover:border-amber-500/50"
+              className="group rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 text-left transition-colors hover:border-amber-500/50"
             >
               <span className="block font-mono text-[10px] tracking-widest text-zinc-600">
                 ← ANTERIOR
@@ -523,7 +489,7 @@ export default async function PeriodoPage({
           {proximo && (
             <Link
               href={`/pais/${pais.iso}/${proximo.id}`}
-              className="group rounded-2xl border border-zinc-800 bg-zinc-900/60 p-5 text-right transition-colors hover:border-amber-500/50 sm:col-start-2"
+              className="group rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 text-right transition-colors hover:border-amber-500/50 sm:col-start-2"
             >
               <span className="block font-mono text-[10px] tracking-widest text-zinc-600">
                 SEGUINTE →

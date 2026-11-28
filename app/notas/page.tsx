@@ -20,14 +20,12 @@ export default async function NotasPage() {
   }
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100">
+    <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/", rotulo: "globo" }} />
-      <div className="mx-auto py-10 max-w-2xl space-y-6 px-4">
+      <div className="mx-auto max-w-2xl space-y-10 px-6 py-12 md:py-20">
         <header>
-          <h1 className="font-serif text-4xl tracking-tight">Anotações</h1>
-          <p className="mt-1 font-mono text-xs tracking-widest text-slate-500">
-            {acervo.notas.length} NOTAS
-          </p>
+          <p className="font-mono text-sm tracking-wider text-amber-500">CADERNO DE LEITURA · {acervo.notas.length} NOTAS</p>
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">Anotações</h1>
         </header>
 
         {/*
@@ -38,10 +36,10 @@ export default async function NotasPage() {
           de todas seria falso agora, e dizer que todas foram revisadas seria
           pior. Os números vêm de `coberturaDeNotas`.
         */}
-        <aside className="rounded-lg border border-dashed border-slate-700 bg-slate-900/40 p-4">
-          <p className="text-xs leading-relaxed text-slate-400">
+        <aside className="rounded-2xl border border-dashed border-zinc-700 bg-zinc-900/40 p-5">
+          <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
             Cadernos de leitura importados do Obsidian.{" "}
-            <strong className="font-semibold text-slate-200">
+            <strong className="font-semibold text-zinc-200">
               {cobertura.comFonte} de {cobertura.comTexto} já passaram por revisão
               e têm fonte declarada
             </strong>
@@ -57,19 +55,19 @@ export default async function NotasPage() {
         </aside>
 
         {[...porPasta.entries()].map(([pasta, notas]) => (
-          <section key={pasta} className="space-y-2">
-            <h2 className="text-xs uppercase tracking-wide text-slate-500">{pasta}</h2>
-            <ul className="space-y-1.5">
+          <section key={pasta} className="space-y-1">
+            <h2 className="border-b border-zinc-800 pb-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500">{pasta}</h2>
+            <ul>
               {notas.map((n) => (
-                <li key={n.id} className="flex flex-wrap items-baseline gap-2">
+                <li key={n.id} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 border-b border-zinc-800/60 py-3">
                   <Link
                     href={`/nota/${n.id}`}
-                    className="text-sm text-sky-400 hover:underline"
+                    className="font-serif text-xl leading-snug text-zinc-100 transition-colors [text-wrap:balance] hover:text-amber-500"
                   >
                     {n.titulo}
                   </Link>
                   {n.alvos.length > 0 && (
-                    <span className="text-[10px] text-slate-600">
+                    <span className="font-mono text-[10px] text-zinc-500">
                       {n.alvos
                         .map((a) => alvos[a]?.rotulo)
                         .filter(Boolean)

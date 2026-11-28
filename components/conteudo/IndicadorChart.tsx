@@ -52,10 +52,10 @@ export function IndicadorChart({
     .join("");
 
   return (
-    <figure className="rounded-lg border border-slate-800 bg-slate-900/60 p-4">
+    <figure className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4">
       <figcaption className="mb-2">
-        <p className="text-sm font-semibold text-slate-100">{indicador.nome}</p>
-        <p className="text-[11px] text-slate-500">{indicador.unidade}</p>
+        <p className="text-sm font-semibold text-zinc-100">{indicador.nome}</p>
+        <p className="text-[11px] text-zinc-500">{indicador.unidade}</p>
       </figcaption>
 
       <svg viewBox={`0 0 ${L} ${A}`} className="w-full">
@@ -117,7 +117,7 @@ export function IndicadorChart({
       )}
 
       {/* A atribuição não é opcional — a curva não é do autor. */}
-      <p className="mt-2 text-[10px] text-slate-500">
+      <p className="mt-2 text-[10px] text-zinc-500">
         Fonte:{" "}
         {fonte
           ? `${fonte.titulo}${fonte.publicacao ? ` — ${fonte.publicacao}` : ""}`

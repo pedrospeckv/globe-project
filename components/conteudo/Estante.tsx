@@ -55,7 +55,7 @@ export function Estante({
           return (
             <li
               key={n.id}
-              className="group flex flex-col overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900/60 transition-all duration-500 hover:border-amber-500/30 hover:shadow-2xl hover:shadow-amber-500/10"
+              className="group flex flex-col overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900/40 transition-colors hover:border-amber-500/40"
             >
               {/*
                 Caixa de capa com proporção fixa. A primeira versão usava
@@ -66,7 +66,7 @@ export function Estante({
                 capa. Reservar a caixa quebra o ciclo e ainda tira o salto de
                 layout quando as capas chegam fora de ordem.
               */}
-              <div className="flex items-center justify-center bg-zinc-950/60 px-6 pt-6 pb-4">
+              <div className="flex items-center justify-center bg-zinc-950/40 px-6 pt-6 pb-4">
                 <div className="relative aspect-[2/3] w-32 overflow-hidden rounded shadow-xl shadow-black/70 ring-1 ring-zinc-700/60 transition-transform duration-700 group-hover:scale-105">
                   {l.capa ? (
                     <img
@@ -87,7 +87,7 @@ export function Estante({
 
               <div className="flex flex-1 flex-col gap-3 p-5">
                 <div className="space-y-1">
-                  <h3 className="font-serif text-xl leading-tight tracking-tight text-zinc-50 transition-colors duration-300 group-hover:text-amber-500/90">
+                  <h3 className="font-serif text-xl leading-tight tracking-tight text-zinc-50 transition-colors duration-300 group-hover:text-amber-500">
                     {l.titulo}
                   </h3>
                   <p className="font-mono text-xs tracking-wide text-zinc-500">
@@ -113,9 +113,9 @@ export function Estante({
 
                 <Link
                   href={`/nota/${n.id}`}
-                  className="mt-auto rounded-md border border-zinc-700 px-3 py-2 text-center font-mono text-xs tracking-wide text-zinc-300 transition-colors duration-300 hover:border-amber-500/40 hover:text-amber-500"
+                  className="mt-auto rounded-full border border-zinc-800 px-4 py-2 text-center text-sm text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-[0.98]"
                 >
-                  ler a nota →
+                  Ler a nota →
                 </Link>
               </div>
             </li>

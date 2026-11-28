@@ -1,10 +1,11 @@
 import path from "node:path";
 import Link from "next/link";
+import { ListaDeFontes } from "@/components/design/ListaDeFontes";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
-import { Prosa } from "@/components/conteudo/Prosa";
+import { ParagrafoDeLeitura } from "@/components/conteudo/Prosa";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -32,15 +33,15 @@ export default async function NotaPage({
   const revisada = fontes.length > 0;
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100">
+    <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/notas", rotulo: "anotações" }} />
-      <div className="mx-auto py-10 max-w-2xl space-y-6 px-4">
+      <div className="mx-auto max-w-2xl space-y-10 px-6 py-12 md:py-20">
         <header>
-          <p className="font-mono text-xs tracking-widest text-slate-500">
+          <p className="font-mono text-sm tracking-wider text-amber-500">
             {nota.pasta.toUpperCase()}
           </p>
-          <h1 className="mt-1 font-serif text-4xl tracking-tight">{nota.titulo}</h1>
-          <p className="mt-1 font-mono text-[11px] text-slate-600">
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">{nota.titulo}</h1>
+          <p className="mt-4 font-mono text-[11px] text-zinc-500">
             última edição em {rotuloDeData(nota.atualizadaEm)}
           </p>
         </header>
@@ -58,10 +59,10 @@ export default async function NotaPage({
 
           `coberturaDeNotas` conta as que faltam a cada `pnpm validar`.
         */}
-        <aside className="rounded-lg border border-dashed border-slate-700 bg-slate-900/40 p-4">
+        <aside className="rounded-2xl border border-dashed border-zinc-700 bg-zinc-900/40 p-5">
           {revisada ? (
-            <p className="text-xs leading-relaxed text-slate-400">
-              <strong className="font-semibold text-slate-200">
+            <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
+              <strong className="font-semibold text-zinc-200">
                 Isto nasceu como anotação de leitura e passou por revisão.
               </strong>{" "}
               O texto foi conferido e as afirmações têm fonte declarada no fim da
@@ -70,8 +71,8 @@ export default async function NotaPage({
               num dossiê.
             </p>
           ) : (
-            <p className="text-xs leading-relaxed text-slate-400">
-              <strong className="font-semibold text-slate-200">
+            <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
+              <strong className="font-semibold text-zinc-200">
                 Isto é anotação pessoal de estudo, ainda sem revisão.
               </strong>{" "}
               Foi escrita para uso próprio, sem fonte, e pode conter erro ou
@@ -85,14 +86,14 @@ export default async function NotaPage({
 
         {ligados.length > 0 && (
           <nav className="flex flex-wrap items-center gap-2 text-xs">
-            <span className="text-[10px] uppercase tracking-wide text-slate-600">
+            <span className="mr-1 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
               no atlas
             </span>
             {ligados.map((a) => (
               <Link
                 key={a.id}
                 href={a.href}
-                className="rounded border border-slate-700 px-2 py-1 text-sky-400 hover:bg-slate-800"
+                className="rounded-full border border-zinc-800 px-3 py-1 text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
               >
                 {a.rotulo}
               </Link>
@@ -100,46 +101,11 @@ export default async function NotaPage({
           </nav>
         )}
 
-        <article className="border-t border-slate-800 pt-4">
-          <Prosa texto={nota.corpo} alvos={alvos} />
+        <article className="border-t border-zinc-800 pt-8">
+          <ParagrafoDeLeitura texto={nota.corpo} alvos={alvos} />
         </article>
 
-        {/* Mesma apresentação do período: o lastro aparece na página, não só no arquivo. */}
-        {fontes.length > 0 && (
-          <section className="border-t border-slate-800 pt-4">
-            <h2 className="mb-2 text-[10px] uppercase tracking-wide text-slate-600">
-              {fontes.length === 1 ? "Fonte" : "Fontes"}
-            </h2>
-            <ul className="space-y-1.5">
-              {fontes.map((f) => (
-                <li key={f.id} className="text-xs leading-relaxed text-slate-400">
-                  {f.url ? (
-                    <a
-                      href={f.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-sky-400 hover:underline"
-                    >
-                      {f.titulo}
-                    </a>
-                  ) : (
-                    <span className="text-slate-300">{f.titulo}</span>
-                  )}
-                  {f.autor && <span className="text-slate-600"> · {f.autor}</span>}
-                  {f.publicacao && (
-                    <span className="text-slate-600"> · {f.publicacao}</span>
-                  )}
-                  {f.data && (
-                    <span className="text-slate-600"> · {rotuloDeData(f.data)}</span>
-                  )}
-                  {f.citacao && (
-                    <p className="mt-0.5 text-[11px] text-slate-500">{f.citacao}</p>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
-        )}
+        <ListaDeFontes fontes={fontes} />
       </div>
     </main>
   );

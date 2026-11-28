@@ -75,7 +75,7 @@ export function GradeDeFiguras({ figuras }: { figuras: FiguraNaGrade[] }) {
          */
         <p
           role="status"
-          className="rounded-lg border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500"
+          className="rounded-2xl border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500"
         >
           Nenhuma figura com <span className="text-zinc-300">{consulta}</span> no
           nome ou no cargo. O país tem {figuras.length}{" "}
@@ -87,10 +87,10 @@ export function GradeDeFiguras({ figuras }: { figuras: FiguraNaGrade[] }) {
             <li key={f.id}>
               <Link
                 href={`/figura/${f.id}`}
-                className="group flex h-full items-baseline justify-between gap-3 rounded-lg border border-zinc-800 bg-zinc-900/60 p-4 transition-colors hover:border-amber-500/30"
+                className="group flex h-full items-baseline justify-between gap-3 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
               >
                 <span className="min-w-0">
-                  <span className="block font-serif text-lg text-zinc-50 group-hover:text-amber-500/90">
+                  <span className="block font-serif text-lg text-zinc-50 group-hover:text-amber-500">
                     {f.nome}
                   </span>
                   {f.cargo && (

@@ -1,10 +1,11 @@
 import path from "node:path";
 import Link from "next/link";
+import { ListaDeFontes } from "@/components/design/ListaDeFontes";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
-import { Prosa } from "@/components/conteudo/Prosa";
+import { ParagrafoDeLeitura, Prosa } from "@/components/conteudo/Prosa";
 import { ROTULO_COMPETENCIA } from "@/lib/conteudo/nacao";
 import { imagensDe } from "@/lib/conteudo/episodio";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
@@ -61,21 +62,21 @@ export default async function NacaoPage({
       />
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-14 md:mb-20">
-          <p className="font-mono text-[10px] tracking-[0.2em] text-zinc-600">
-            NAÇÃO
+          <p className="font-mono text-sm tracking-wider text-amber-500">
+            NAÇÃO{anfitriao && ` · ${anfitriao.nome.toUpperCase()}`}
           </p>
-          <h1 className="mt-3 font-serif text-4xl leading-none tracking-tight text-zinc-50 md:text-6xl">
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {nacao.nome}
           </h1>
           {nacao.outrosNomes.length > 0 && (
-            <p className="mt-4 font-mono text-sm tracking-wider text-amber-500/80 md:text-base">
+            <p className="mt-5 font-serif text-2xl italic leading-snug text-zinc-400 [text-wrap:balance]">
               {nacao.outrosNomes.join(" · ")}
             </p>
           )}
         </header>
 
-        <article className="mb-16 max-w-3xl text-lg text-zinc-300 md:mb-24">
-          <Prosa texto={nacao.abertura} alvos={alvos} />
+        <article className="mb-16 md:mb-24">
+          <ParagrafoDeLeitura texto={nacao.abertura} alvos={alvos} capitular />
         </article>
 
         {/*
@@ -91,15 +92,14 @@ export default async function NacaoPage({
               {rotuloDeData(nacao.reconhecimento.data)}
             </p>
           </div>
-          <div className="max-w-3xl border-l-2 border-zinc-800 pl-6 text-lg text-zinc-300">
+          <div className="max-w-3xl border-l-2 border-amber-500/60 pl-6 text-lg text-zinc-300">
             <Prosa texto={nacao.reconhecimento.textoMdx} alvos={alvos} />
           </div>
         </section>
 
         {nacao.legislatura && (
           <section className="mb-16 md:mb-24">
-            <div className="mb-8 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-            <h2 className="font-serif text-2xl tracking-tight text-zinc-400 md:text-3xl">
+            <h2 className="border-t border-zinc-800 pt-8 font-serif text-2xl tracking-tight text-zinc-200 md:text-3xl">
               {nacao.legislatura.nome}
             </h2>
             <p className="mt-2 font-mono text-xs tracking-widest text-amber-500/80">
@@ -121,10 +121,10 @@ export default async function NacaoPage({
                 A história
               </h2>
             </div>
-            <ul className="space-y-6">
+            <ul className="space-y-3">
               {episodios.map((e) => (
                 <li key={e.id}>
-                  <Link href={`/episodio/${e.id}`} className="group block">
+                  <Link href={`/episodio/${e.id}`} className="group block rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40">
                     <p className="font-serif text-2xl tracking-tight text-zinc-200 transition-colors group-hover:text-amber-500">
                       {e.titulo}
                     </p>
@@ -148,8 +148,7 @@ export default async function NacaoPage({
 
         {periodos.length > 0 && anfitriao && (
           <section className="mb-16 md:mb-24">
-            <div className="mb-8 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-            <h2 className="font-serif text-2xl tracking-tight text-zinc-400 md:text-3xl">
+            <h2 className="border-t border-zinc-800 pt-8 font-serif text-2xl tracking-tight text-zinc-200 md:text-3xl">
               Nos períodos de {anfitriao.nome}
             </h2>
             <ul className="mt-6 space-y-3">
@@ -159,7 +158,7 @@ export default async function NacaoPage({
                     href={`/pais/${anfitriao.iso}/${p.id}`}
                     className="group flex flex-wrap items-baseline gap-x-4"
                   >
-                    <span className="font-mono text-xs tracking-widest text-zinc-600">
+                    <span className="w-32 shrink-0 font-mono text-xs text-amber-500">
                       {`${rotuloDeData(p.inicio)}–${
                         p.fim ? rotuloDeData(p.fim) : ""
                       }`}
@@ -174,42 +173,7 @@ export default async function NacaoPage({
           </section>
         )}
 
-        <section className="mt-20 md:mt-24">
-          <div className="mb-10 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-          <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-400 md:text-4xl">
-            {fontes.length === 1 ? "Fonte" : "Fontes"}
-          </h2>
-          <ul className="mt-8 space-y-5">
-            {fontes.map((f) => (
-              <li key={f.id} className="border-l-2 border-zinc-800 pl-5">
-                <p className="text-sm leading-relaxed">
-                  {f.url ? (
-                    <a
-                      href={f.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-amber-500/80 hover:text-amber-500 hover:underline"
-                    >
-                      {f.titulo}
-                    </a>
-                  ) : (
-                    <span className="text-zinc-300">{f.titulo}</span>
-                  )}
-                </p>
-                <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-600">
-                  {[f.autor, f.publicacao, f.data && rotuloDeData(f.data)]
-                    .filter(Boolean)
-                    .join(" · ")}
-                </p>
-                {f.citacao && (
-                  <p className="mt-2 text-xs leading-relaxed text-zinc-500">
-                    {f.citacao}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
-        </section>
+        <ListaDeFontes fontes={fontes} />
 
         {/*
           A ressalva cartográfica. Ela pertence a esta página e não à do país

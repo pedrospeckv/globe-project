@@ -29,7 +29,7 @@ export function FotoHistorica({
 }) {
   return (
     <figure className="group/foto space-y-2">
-      <div className="relative overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900 transition-all duration-500 group-hover/foto:border-amber-500/30 group-hover/foto:shadow-2xl group-hover/foto:shadow-amber-500/10">
+      <div className="relative overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900 transition-colors duration-500 group-hover/foto:border-amber-500/40">
         <div className="relative aspect-[16/10]">
           <img
             src={imagem.url}

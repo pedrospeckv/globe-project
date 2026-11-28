@@ -16,7 +16,7 @@ export function Prosa({ texto, alvos }: { texto?: string; alvos?: Alvos }) {
   if (!texto) return null;
   const pronto = alvos ? resolverLigacoes(texto, alvos) : texto;
   return (
-    <div className="mt-3 space-y-3 text-sm leading-relaxed text-slate-300 [&_a]:text-sky-400 [&_a:hover]:underline [&_em]:italic [&_strong]:font-semibold [&_strong]:text-slate-100">
+    <div className="mt-3 space-y-3 text-sm leading-relaxed text-zinc-300 [text-wrap:pretty] [&_a]:text-zinc-100 [&_a]:underline [&_a]:decoration-amber-500/50 [&_a]:underline-offset-4 [&_a:hover]:text-amber-500 [&_em]:italic [&_strong]:font-semibold [&_strong]:text-zinc-100">
       <ReactMarkdown>{pronto}</ReactMarkdown>
     </div>
   );

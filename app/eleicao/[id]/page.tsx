@@ -1,10 +1,11 @@
 import path from "node:path";
 import Link from "next/link";
+import { ListaDeFontes } from "@/components/design/ListaDeFontes";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
-import { Prosa } from "@/components/conteudo/Prosa";
+import { ParagrafoDeLeitura, Prosa } from "@/components/conteudo/Prosa";
 import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import { ROTULO_DA_SITUACAO } from "@/lib/conteudo/eleicao";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
@@ -58,15 +59,12 @@ export default async function EleicaoPage({
       <BarraDoTopo largura="max-w-4xl" voltar={pais ? { href: `/pais/${pais.iso}`, rotulo: pais.nome } : undefined} />
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-12 md:mb-16">
-          <p className="font-mono text-[10px] tracking-[0.2em] text-zinc-600">
-            ELEIÇÃO
+          <p className="font-mono text-sm tracking-wider text-amber-500">
+            ELEIÇÃO · {eleicao.cargo.toUpperCase()}
           </p>
-          <h1 className="mt-3 font-serif text-4xl leading-none tracking-tight text-zinc-50 md:text-6xl">
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {eleicao.titulo}
           </h1>
-          <p className="mt-4 font-mono text-sm tracking-wider text-amber-500/80">
-            {eleicao.cargo.toUpperCase()}
-          </p>
 
           <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 border-y border-zinc-800 py-5 sm:grid-cols-4">
             {[
@@ -84,14 +82,14 @@ export default async function EleicaoPage({
                   <dt className="font-mono text-[10px] tracking-widest text-zinc-600">
                     {rotulo}
                   </dt>
-                  <dd className="mt-1 font-mono text-sm text-amber-500">{valor}</dd>
+                  <dd className="mt-1 font-serif text-2xl text-zinc-100">{valor}</dd>
                 </div>
               ))}
           </dl>
         </header>
 
-        <article className="mb-14 max-w-3xl md:mb-20">
-          <Prosa texto={eleicao.abertura} alvos={alvos} />
+        <article className="mb-14 md:mb-20">
+          <ParagrafoDeLeitura texto={eleicao.abertura} alvos={alvos} />
         </article>
 
         <section className="mb-16 md:mb-20">
@@ -132,7 +130,7 @@ export default async function EleicaoPage({
             {eleicao.chapas.map((c) => (
               <li
                 key={c.id}
-                className="flex gap-5 rounded-lg border border-zinc-800 bg-zinc-900/60 p-5 transition-colors hover:border-amber-500/30"
+                className="flex gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
               >
                 {c.foto && (
                   /*
@@ -148,7 +146,7 @@ export default async function EleicaoPage({
                       src={c.foto.url}
                       alt={c.foto.alt}
                       loading="lazy"
-                      className="aspect-[161/225] w-full rounded border border-zinc-800 bg-zinc-950 object-cover object-top"
+                      className="aspect-[161/225] w-full rounded-2xl border border-zinc-800 bg-zinc-950 object-cover object-top"
                     />
                     <figcaption className="font-mono text-[9px] leading-tight tracking-wide text-zinc-600">
                       {c.foto.origem ? (
@@ -229,48 +227,13 @@ export default async function EleicaoPage({
 
         {eleicao.fecho && (
           <section className="mb-16 md:mb-20">
-            <div className="mb-8 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-            <div className="max-w-3xl border-l-2 border-zinc-800 pl-6 text-zinc-400">
+            <div className="max-w-3xl border-l-2 border-amber-500/60 pl-6 text-zinc-400">
               <Prosa texto={eleicao.fecho} alvos={alvos} />
             </div>
           </section>
         )}
 
-        <section className="mt-20 md:mt-24">
-          <div className="mb-10 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-          <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-400 md:text-4xl">
-            {fontes.length === 1 ? "Fonte" : "Fontes"}
-          </h2>
-          <ul className="mt-8 space-y-5">
-            {fontes.map((f) => (
-              <li key={f.id} className="border-l-2 border-zinc-800 pl-5">
-                <p className="text-sm leading-relaxed">
-                  {f.url ? (
-                    <a
-                      href={f.url}
-                      target="_blank"
-                      rel="noreferrer"
-                      className="text-amber-500/80 hover:text-amber-500 hover:underline"
-                    >
-                      {f.titulo}
-                    </a>
-                  ) : (
-                    <span className="text-zinc-300">{f.titulo}</span>
-                  )}
-                </p>
-                <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-600">
-                  {[f.autor, f.publicacao, f.data && rotuloDeData(f.data)]
-                    .filter(Boolean)
-                    .join(" · ")}
-                </p>
-                {f.citacao && (
-                  <p className="mt-2 text-xs leading-relaxed text-zinc-500">
-                    {f.citacao}
-                  </p>
-                )}
-              </li>
-            ))}
-          </ul>
+        <ListaDeFontes fontes={fontes} />
 
           {/*
             A data da conferência fecha a página, e é informação de primeira
@@ -280,7 +243,6 @@ export default async function EleicaoPage({
           <p className="mt-10 font-mono text-[10px] tracking-widest text-zinc-600">
             LISTA CONFERIDA EM {rotuloDeData(eleicao.conferidoEm)}
           </p>
-        </section>
       </div>
     </main>
   );

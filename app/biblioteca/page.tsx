@@ -33,15 +33,15 @@ export default async function BibliotecaPage() {
   const semDossie = estante.filter((n) => n.alvos.length === 0);
 
   return (
-    <main className="min-h-screen bg-slate-950 text-slate-100">
+    <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <BarraDoTopo largura="max-w-3xl" voltar={{ href: "/", rotulo: "globo" }} />
-      <div className="mx-auto py-10 max-w-3xl space-y-8 px-4">
+      <div className="mx-auto max-w-3xl space-y-14 px-6 py-12 md:py-20">
         <header>
-          <h1 className="font-serif text-4xl tracking-tight">Biblioteca</h1>
-          <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/70">
+          <p className="font-mono text-sm tracking-wider text-amber-500">
             {estante.length} LIVROS
             {paginas > 0 && ` · ${paginas.toLocaleString("pt-BR")} PÁGINAS`}
           </p>
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">Biblioteca</h1>
         </header>
 
         <Estante notas={estante} titulo="Lido" />
@@ -53,7 +53,7 @@ export default async function BibliotecaPage() {
           título quer a lista; quem chega olhando quer a estante.
         */}
         <section className="space-y-2">
-          <h2 className="text-xs uppercase tracking-wide text-slate-500">
+          <h2 className="border-b border-zinc-800 pb-2 font-mono text-[11px] uppercase tracking-widest text-zinc-500">
             Por leitura
           </h2>
           <ul className="space-y-2">
@@ -62,27 +62,27 @@ export default async function BibliotecaPage() {
               return (
                 <li
                   key={n.id}
-                  className="rounded-lg border border-slate-800 bg-slate-900/60 p-3"
+                  className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5"
                 >
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <h3 className="font-serif text-sm text-slate-100">
-                      <Link href={`/nota/${n.id}`} className="hover:text-amber-500">
+                    <h3 className="font-serif text-xl leading-snug text-zinc-50 [text-wrap:balance]">
+                      <Link href={`/nota/${n.id}`} className="transition-colors hover:text-amber-500">
                         {l.titulo}
                       </Link>
                     </h3>
                     {l.terminadoEm && (
-                      <span className="shrink-0 font-mono text-[10px] tracking-widest text-amber-500/60">
+                      <span className="shrink-0 font-mono text-[10px] tracking-widest text-amber-500">
                         LIDO {l.terminadoEm}
                       </span>
                     )}
                   </div>
-                  <p className="mt-0.5 font-mono text-[11px] text-slate-500">
+                  <p className="mt-0.5 font-mono text-[11px] text-zinc-500">
                     {l.autor}
                     {l.editora && ` · ${l.editora}`}
                     {l.paginas && ` · ${l.paginas}p`}
                   </p>
                   {n.alvos.length > 0 && (
-                    <p className="mt-1.5 flex flex-wrap gap-1.5">
+                    <p className="mt-3 flex flex-wrap gap-2">
                       {n.alvos.map((a) => {
                         const alvo = alvos[a];
                         if (!alvo) return null;
@@ -90,7 +90,7 @@ export default async function BibliotecaPage() {
                           <Link
                             key={a}
                             href={alvo.href}
-                            className="rounded border border-slate-700 px-1.5 py-0.5 font-mono text-[10px] text-sky-400 hover:border-sky-400/50"
+                            className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
                           >
                             {alvo.rotulo}
                           </Link>
@@ -112,9 +112,9 @@ export default async function BibliotecaPage() {
             não abre de nenhum dossiê merece saber que é cobertura faltando, e
             não vínculo perdido.
           */
-          <aside className="rounded-lg border border-dashed border-slate-700 bg-slate-900/40 p-4">
-            <p className="text-xs leading-relaxed text-slate-400">
-              <strong className="font-semibold text-slate-200">
+          <aside className="rounded-2xl border border-dashed border-zinc-700 bg-zinc-900/40 p-5">
+            <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
+              <strong className="font-semibold text-zinc-200">
                 {semDossie.length} destes livros não abrem de nenhum dossiê.
               </strong>{" "}
               São sobre Grécia, Roma, Egito e Itália, e o atlas cobre nove países

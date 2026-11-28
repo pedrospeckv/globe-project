@@ -96,11 +96,11 @@ export function BlocoNarrado({
 
   return (
     <li className="group relative">
-      <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 ring-4 ring-amber-500/20 transition-transform duration-300 group-hover:scale-150 md:left-[117px]" />
+      <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 md:left-[117px]" />
 
       <div className="grid grid-cols-1 gap-4 pl-6 md:grid-cols-[120px_1fr] md:gap-10 md:pl-0">
         <div className="md:pr-10 md:text-right">
-          <div className="font-mono text-base font-bold tracking-tight text-amber-500 md:text-lg">
+          <div className="font-mono text-sm text-amber-500 md:pt-2">
             {rotulo}
           </div>
         </div>
@@ -123,7 +123,7 @@ export function BlocoNarrado({
                  * Sem ele o navegador promove a camada só depois que o
                  * movimento começa, e o primeiro deslize sai serrilhado.
                  */
-                className="relative aspect-[16/10] overflow-hidden rounded-lg border border-zinc-800 bg-zinc-900 shadow-2xl shadow-black/40 transition-colors duration-500 will-change-transform group-hover:border-amber-500/30"
+                className="relative aspect-[16/10] overflow-hidden rounded-2xl border border-zinc-800 bg-zinc-900 transition-colors duration-500 will-change-transform group-hover:border-amber-500/40"
               >
                 <img
                   ref={foto}

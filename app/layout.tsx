@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { EB_Garamond, Geist, Geist_Mono } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -38,19 +37,23 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${geistSans.variable} ${geistMono.variable} ${garamond.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      {/* `atlas-tema` no body: o remapeamento do tema claro vale em toda página. */}
-      <body className="atlas-tema min-h-full flex flex-col">
-        {children}
+      <head>
         {/*
-          O tema antes da primeira pintura (`beforeInteractive` vai para o
-          <head>). Sem isto quem escolheu Dia via a página escura por um
-          instante, até o React hidratar. Mesma regra de `useTema`: a escolha
-          guardada, senão a do sistema.
+          O tema antes da primeira pintura, num script de verdade no <head>.
+          O `next/script` com `beforeInteractive` e código inline vai para uma
+          fila no fim do <body>: a página pintava no tema Noite e trocava
+          depois, e os textos com `transition-colors` faziam a troca à vista.
+          Mesma regra de `useTema`: a escolha guardada, senão a do sistema.
         */}
-        <Script id="tema" strategy="beforeInteractive">
-          {"try{var t=localStorage.getItem('atlas-tema');if(t!=='claro'&&t!=='escuro')t=matchMedia('(prefers-color-scheme: light)').matches?'claro':'escuro';document.documentElement.dataset.tema=t}catch(e){}"}
-        </Script>
-      </body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "try{var t=localStorage.getItem('atlas-tema');if(t!=='claro'&&t!=='escuro')t=matchMedia('(prefers-color-scheme: light)').matches?'claro':'escuro';document.documentElement.dataset.tema=t}catch(e){}",
+          }}
+        />
+      </head>
+      {/* `atlas-tema` no body: o remapeamento do tema claro vale em toda página. */}
+      <body className="atlas-tema min-h-full flex flex-col">{children}</body>
     </html>
   );
 }

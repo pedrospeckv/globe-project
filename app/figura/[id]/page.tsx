@@ -1,5 +1,6 @@
 import path from "node:path";
 import Link from "next/link";
+import { ListaDeFontes } from "@/components/design/ListaDeFontes";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { notFound } from "next/navigation";
 import { carregarAcervo } from "@/lib/conteudo/carregar";
@@ -56,19 +57,14 @@ export default async function FiguraPage({
       />
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-14 md:mb-20">
-          <p className="font-mono text-[10px] tracking-[0.2em] text-zinc-600">
-            FIGURA
+          <p className="font-mono text-sm tracking-wider text-amber-500">
+            FIGURA{pais && ` · ${pais.nome.toUpperCase()}`}
           </p>
-          <h1 className="mt-3 font-serif text-4xl leading-none tracking-tight text-zinc-50 md:text-6xl">
+          <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {figura.nome}
           </h1>
-          {pais && (
-            <p className="mt-4 font-mono text-sm tracking-wider text-amber-500/80">
-              {pais.nome.toUpperCase()}
-            </p>
-          )}
           {figura.textoMdx && (
-            <div className="mt-3 max-w-2xl">
+            <div className="mt-6 max-w-2xl text-zinc-400">
               <Prosa texto={figura.textoMdx} alvos={alvos} />
             </div>
           )}
@@ -88,14 +84,14 @@ export default async function FiguraPage({
               }`}
             />
             <div className="relative">
-              <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-amber-500/20 via-amber-500/40 to-amber-500/20 md:left-[140px]" />
+              <div className="absolute left-0 top-0 bottom-0 w-px bg-zinc-800 md:left-[200px]" />
               <ol className="space-y-6">
                 {figura.cargos.map((c, i) => (
                   <li key={`${c.titulo}-${c.inicio}-${i}`} className="group relative">
-                    <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 ring-4 ring-amber-500/20 transition-transform duration-300 group-hover:scale-150 md:left-[137px]" />
-                    <div className="grid grid-cols-1 gap-1 pl-6 md:grid-cols-[140px_1fr] md:gap-10 md:pl-0">
+                    <div className="absolute left-[-3px] top-1.5 h-2 w-2 rounded-full bg-amber-500 md:left-[197px]" />
+                    <div className="grid grid-cols-1 gap-1 pl-6 md:grid-cols-[200px_1fr] md:gap-10 md:pl-0">
                       <div className="md:pr-10 md:text-right">
-                        <span className="font-mono text-sm font-bold tracking-tight text-amber-500">
+                        <span className="font-mono text-sm text-amber-500">
                           {`${rotuloDeData(c.inicio)}–${c.fim ? rotuloDeData(c.fim) : ""}`}
                         </span>
                       </div>
@@ -126,7 +122,7 @@ export default async function FiguraPage({
               className="mb-10"
             />
             <div className="relative">
-              <div className="absolute left-0 top-0 bottom-0 w-px bg-gradient-to-b from-amber-500/20 via-amber-500/40 to-amber-500/20 md:left-[120px]" />
+              <div className="absolute left-0 top-0 bottom-0 w-px bg-zinc-800 md:left-[120px]" />
               <ol className="space-y-20 md:space-y-28">
                 {figura.trajetoria.map((b) => (
                   <BlocoNarrado
@@ -157,7 +153,7 @@ export default async function FiguraPage({
              * esquecimento; esta frase diz que a ausência é a regra do
              * projeto operando.
              */
-            <p className="rounded-lg border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500">
+            <p className="rounded-2xl border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500">
               Nenhuma alegação registrada. Alegações só entram acompanhadas de fonte
               verificada e de um status processual explícito — sem isso, o conteúdo
               não passa na validação e o site não publica. A ausência aqui não diz
@@ -187,9 +183,9 @@ export default async function FiguraPage({
                 <li key={n.id}>
                   <Link
                     href={`/nota/${n.id}`}
-                    className="group flex flex-wrap items-baseline justify-between gap-2 rounded-lg border border-zinc-800 bg-zinc-900/60 p-4 transition-colors hover:border-amber-500/30"
+                    className="group flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
-                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500/90">
+                    <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
                       {n.titulo}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
@@ -215,42 +211,7 @@ export default async function FiguraPage({
             específica com status processual, e afastá-la do enunciado que ela
             lastreia enfraqueceria exatamente o que o cartão existe para fazer.
           */
-          <section className="mt-24 md:mt-32">
-            <div className="mb-10 h-px bg-gradient-to-r from-zinc-800 to-transparent" />
-            <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-400 md:text-4xl">
-              {fontes.length === 1 ? "Fonte da trajetória" : "Fontes da trajetória"}
-            </h2>
-            <ul className="mt-8 space-y-5">
-              {fontes.map((f) => (
-                <li key={f.id} className="border-l-2 border-zinc-800 pl-5">
-                  <p className="text-sm leading-relaxed">
-                    {f.url ? (
-                      <a
-                        href={f.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="text-amber-500/80 hover:text-amber-500 hover:underline"
-                      >
-                        {f.titulo}
-                      </a>
-                    ) : (
-                      <span className="text-zinc-300">{f.titulo}</span>
-                    )}
-                  </p>
-                  <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-600">
-                    {[f.autor, f.publicacao, f.data && rotuloDeData(f.data)]
-                      .filter(Boolean)
-                      .join(" · ")}
-                  </p>
-                  {f.citacao && (
-                    <p className="mt-2 text-xs leading-relaxed text-zinc-500">
-                      {f.citacao}
-                    </p>
-                  )}
-                </li>
-              ))}
-            </ul>
-          </section>
+          <ListaDeFontes fontes={fontes} titulo="Fontes da trajetória" />
         )}
       </div>
     </main>
