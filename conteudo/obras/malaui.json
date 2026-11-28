@@ -62,5 +62,21 @@
       "poetry-foundation-mapanje"
     ],
     "eventos": []
+  },
+  {
+    "id": "mwi-1934-homem-da-africa",
+    "titulo": "Homem da África",
+    "tituloOriginal": "Nthondo",
+    "autor": "Samuel Yosia Ntara",
+    "data": "1934",
+    "paises": [
+      "MWI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Narrativa de Samuel Yosia Ntara. O original em nianja, Nthondo, saiu em inglês em Londres em 1934, pela Religious Tract Society, como Man of Africa. A nota do livro diz que o texto ganhou em 1933 o prêmio do International Institute of African Languages and Cultures, na Niassalândia colonial.",
+    "fontes": [
+      "ol-ntara-homem-da-africa-1934"
+    ],
+    "eventos": []
   }
 ]

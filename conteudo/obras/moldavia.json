@@ -110,5 +110,57 @@
       "alexe-prus-pos-modernos-moldavos"
     ],
     "eventos": []
+  },
+  {
+    "id": "mda-1921-cantos-da-bessarabia",
+    "titulo": "Cantos da Bessarábia",
+    "tituloOriginal": "Cântece din Basarabia",
+    "autor": "Ion Buzdugan",
+    "data": "1921",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas publicados em 1921 em Chișinău, na tipografia da sociedade Luceafărul. Ion Buzdugan, nascido em Brânzenii Vechi, na Bessarábia, reúne cantos da província depois do voto do Sfatul Țării pela união com a Romênia. O livro sai em romeno, na capital da terra que passara a integrar o reino.",
+    "fontes": [
+      "cimpoi-literatura-basarabia"
+    ],
+    "eventos": [
+      "mda-1918-uniao-romenia"
+    ]
+  },
+  {
+    "id": "mda-1932-vesperas-da-revolucao",
+    "titulo": "Nas vésperas da revolução",
+    "tituloOriginal": "În preajma revoluției",
+    "autor": "Constantin Stere",
+    "data": "1932",
+    "paises": [
+      "MDA",
+      "ROU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance autobiográfico saído em oito volumes, de 1932 a 1936, pela editora Adevărul. Constantin Stere, nascido em Horodiște, na Bessarábia, narra a juventude de um revolucionário no tempo do Império Russo. O livro aparece quando essa terra já era província da Romênia e a prosa romena acolhia o relato de quem viera de lá.",
+    "fontes": [
+      "cimpoi-literatura-basarabia",
+      "calinescu-istoria-literaturii-romane"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mda-1937-poesias",
+    "titulo": "Poesias",
+    "tituloOriginal": "Poezii",
+    "autor": "Nicolai Costenco",
+    "data": "1937",
+    "paises": [
+      "MDA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de Nicolai Costenco, publicado em 1937. Nascido em Chișinău em 1913, foi redator da revista Viața Basarabiei e cursou direito em Iași. A plaqueta de versos, em romeno, sai quando a Bessarábia era província romena e as revistas de Chișinău se imprimiam na língua do reino.",
+    "fontes": [
+      "cimpoi-literatura-basarabia"
+    ],
+    "eventos": []
   }
 ]

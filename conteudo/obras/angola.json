@@ -46,5 +46,50 @@
       "britannica-pepetela"
     ],
     "eventos": []
+  },
+  {
+    "id": "ago-2004-vendedor-de-passados",
+    "titulo": "O vendedor de passados",
+    "autor": "José Eduardo Agualusa",
+    "data": "2004",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de José Eduardo Agualusa publicado em 2004 pela Dom Quixote. Félix Ventura vende, em Luanda, passados inventados a quem precisa de uma origem. O livro sai dois anos depois do fim da guerra civil, na cidade que recomeçava depois dos combates.",
+    "fontes": [
+      "boulanger-ficcao-historia-angola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ago-2005-predadores",
+    "titulo": "Predadores",
+    "autor": "Pepetela",
+    "data": "2005",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Pepetela publicado em 2005 pela Dom Quixote, três anos depois do fim da guerra. O autor, que em Mayombe narrara a guerrilha, publica este livro quando o MPLA governa o país já sem a guerra aberta.",
+    "fontes": [
+      "boulanger-ficcao-historia-angola"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ago-2012-os-transparentes",
+    "titulo": "Os transparentes",
+    "autor": "Ondjaki",
+    "data": "2012",
+    "paises": [
+      "AGO"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ondjaki publicado em 2012 pela Editorial Caminho. Toma como matéria a destruição de Luanda nos anos da reconstrução, uma década depois do fim da guerra, quando a cidade do pós-guerra voltava a ser construída.",
+    "fontes": [
+      "boulanger-ficcao-historia-angola"
+    ],
+    "eventos": []
   }
 ]

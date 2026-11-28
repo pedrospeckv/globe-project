@@ -93,5 +93,55 @@
       "britannica-literatura-indonesia"
     ],
     "eventos": []
+  },
+  {
+    "id": "idn-900-ramayana-javanes",
+    "titulo": "O Ramayana javanês",
+    "tituloOriginal": "Kakawin Ramayana",
+    "autor": "anônimo",
+    "data": "900",
+    "paises": [
+      "IDN"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Versão poética javanesa do Ramayana, composta no século IX ou no X, no reino de Mataram, em Java Central. Reconta a história de Rama em metros de corte vindos do sânscrito, já com forma e tom javaneses, no tempo em que o hinduísmo organizava as cortes do centro da ilha.",
+    "fontes": [
+      "britannica-literatura-indonesia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "idn-1365-desawarnana",
+    "titulo": "Descrição dos distritos",
+    "tituloOriginal": "Deśawarṇana",
+    "autor": "Prapanca",
+    "data": "1365",
+    "paises": [
+      "IDN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de corte em javanês antigo, fechado por Prapanca em 1365, sob Hayam Wuruk. Descreve a capital de Majapahit, os ritos da família real e as terras, de Sumatra às ilhas do leste, sobre as quais o rei afirmava autoridade. O título que o autor deu ao poema é Descrição dos distritos.",
+    "fontes": [
+      "pigeaud-java-seculo-xiv"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "idn-1948-ave-maria",
+    "titulo": "De Ave Maria a outro caminho para Roma",
+    "tituloOriginal": "Dari Ave Maria ke Jalan Lain ke Roma",
+    "autor": "Idrus",
+    "data": "1948",
+    "paises": [
+      "IDN"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de Idrus publicada pela Balai Pustaka, em Jacarta, em 1948. Reúne contos do tempo da ocupação japonesa e dos meses seguintes à proclamação da independência, entre eles o relato Surabaia. O volume saiu ainda durante a guerra contra a volta dos holandeses.",
+    "fontes": [
+      "jassin-kesusastraan-indonesia-modern"
+    ],
+    "eventos": [
+      "idn-1942-queda-das-indias"
+    ]
   }
 ]

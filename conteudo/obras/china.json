@@ -126,5 +126,135 @@
       "britannica-mo-yan-sorgo"
     ],
     "eventos": []
+  },
+  {
+    "id": "chn-0500-classico-da-poesia",
+    "titulo": "Clássico da poesia",
+    "tituloOriginal": "Shijing",
+    "autor": "Confúcio (atribuído)",
+    "data": "-0500",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Antologia de 305 poemas, entre cantos populares, canções de corte e hinos rituais. A tradição atribui a compilação a Confúcio, que viveu de 551 a 479 a.C. Muitos hinos são anteriores, do Zhou Ocidental, e a versão conservada traz os prefácios de Mao Chang, no século II a.C.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0479-anais-das-primaveras",
+    "titulo": "Anais das primaveras e outonos",
+    "tituloOriginal": "Chunqiu",
+    "autor": "Confúcio (atribuído)",
+    "data": "-0479",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica do estado de Lu, um dos Cinco Clássicos. O relato começa em 722 a.C. e termina pouco antes da morte de Confúcio, em 479 a.C. A tradição diz que ele reviu o texto: omissões de títulos e de fatos passam um juízo sobre os governantes do período.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0300-zhuangzi",
+    "titulo": "Zhuangzi",
+    "tituloOriginal": "Zhuangzi",
+    "autor": "Zhuang Zhou",
+    "data": "-0300",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Livro taoista associado a Zhuang Zhou, que viveu de cerca de 369 a 286 a.C., entre os reinos que se guerreavam. Costuma-se atribuir a ele os sete primeiros capítulos; o restante, a discípulos posteriores. O sonho em que ele é uma borboleta está nesse núcleo.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0300-li-sao",
+    "titulo": "Ao encontrar a tristeza",
+    "tituloOriginal": "Lisao",
+    "autor": "Qu Yuan",
+    "data": "-0300",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema longo atribuído a Qu Yuan, do reino de Chu, morto em 278 a.C. O ano da composição não está fixado. O poeta, afastado da corte, descreve uma viagem por regiões distantes enquanto Qin pressionava os estados vizinhos.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0239-anais-de-lu",
+    "titulo": "Os anais do senhor Lü",
+    "tituloOriginal": "Lüshi chunqiu",
+    "autor": "Lü Buwei (atribuído)",
+    "data": "-0239",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Coletânea reunida por volta de 239 a.C. sob Lü Buwei, ministro do estado de Qin. Junta textos de várias escolas, de governo e ritos a relatos de prodígios, no fim dos Reinos Combatentes, quando Qin já era a potência que se preparava para unificar os estados.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0085-registros-do-historiador",
+    "titulo": "Registros do historiador",
+    "tituloOriginal": "Shiji",
+    "autor": "Sima Qian",
+    "data": "-0085",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História escrita por Sima Qian por volta de 85 a.C., em 130 capítulos, dos reis antigos ao reinado de Wudi. Organiza anais, tabelas, tratados e biografias, e inclui mercadores e povos vizinhos, não só a corte dos Han.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0106-licoes-para-mulheres",
+    "titulo": "Lições para mulheres",
+    "tituloOriginal": "Nüjie",
+    "autor": "Ban Zhao",
+    "data": "0106",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Tratado de Ban Zhao, de 106, sobre a conduta que os Han esperavam das mulheres: humildade, trabalho de casa e obediência ao marido e aos sogros. A autora também concluiu o Han shu, a história da dinastia, depois da morte do irmão Ban Gu, em 92.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "chn-0755-balada-dos-carros",
+    "titulo": "A balada dos carros do exército",
+    "tituloOriginal": "Bingche xing",
+    "autor": "Du Fu",
+    "data": "0755",
+    "paises": [
+      "CHN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Balada sobre o recrutamento forçado. A data de cada poema de guerra de Du Fu não está fixada; o conjunto cabe entre 755 e 759. Em 755 a rebelião de An Lushan cortou o império Tang, e o verso mostra os camponeses levados para o exército.",
+    "fontes": [
+      "chang-owen-historia-literatura-chinesa"
+    ],
+    "eventos": [
+      "chn-755-rebeliao-an-lushan"
+    ]
   }
 ]

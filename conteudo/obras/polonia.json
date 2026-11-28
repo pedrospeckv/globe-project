@@ -93,5 +93,55 @@
       "britannica-literatura-polonesa"
     ],
     "eventos": []
+  },
+  {
+    "id": "pol-1942-wiersze-wybrane",
+    "titulo": "Poemas escolhidos",
+    "tituloOriginal": "Wiersze wybrane",
+    "autor": "Krzysztof Kamil Baczyński",
+    "data": "1942",
+    "paises": [
+      "POL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Tomo impresso na clandestinidade em Varsóvia, em maio de 1942, sob o pseudônimo Jan Bugaj. Baczyński publicava na imprensa da ocupação alemã. Foi morto em 4 de agosto de 1944, no levante de Varsóvia, quando combatia na Cidade Velha. Os poemas são da geração que chegou à idade adulta já na guerra.",
+    "fontes": [
+      "kunert-konspiracao-varsovia"
+    ],
+    "eventos": [
+      "pol-1944-levante-varsovia"
+    ]
+  },
+  {
+    "id": "pol-1993-koniec-i-poczatek",
+    "titulo": "O fim e o começo",
+    "tituloOriginal": "Koniec i początek",
+    "autor": "Wisława Szymborska",
+    "data": "1993",
+    "paises": [
+      "POL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Volume de poemas publicado em 1993, quatro anos depois das eleições de 1989. Na lista de livros que Szymborska deu ao Nobel, vem depois de Ludzie na moście (1986). Ela vivia em Cracóvia desde 1931. O Nobel de literatura foi concedido em 1996.",
+    "fontes": [
+      "nobel-szymborska-1996"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pol-2014-ksiegi-jakubowe",
+    "titulo": "Os livros de Jacó",
+    "tituloOriginal": "Księgi Jakubowe",
+    "autor": "Olga Tokarczuk",
+    "data": "2014",
+    "paises": [
+      "POL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 2014 sobre Jacob Frank, líder de uma seita judaica do século XVIII na Comunidade Polaco-Lituana, que incentivava os seguidores a se converterem ao islã e ao catolicismo. A narrativa passa por vários personagens. No ano seguinte o livro recebeu o prêmio Nike.",
+    "fontes": [
+      "britannica-tokarczuk"
+    ],
+    "eventos": []
   }
 ]

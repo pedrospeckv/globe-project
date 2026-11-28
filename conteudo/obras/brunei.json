@@ -62,5 +62,21 @@
       "hidop-kesusasteraan-brunei-2009"
     ],
     "eventos": []
+  },
+  {
+    "id": "brn-1845-syair-rakis",
+    "titulo": "Syair Rakis",
+    "tituloOriginal": "Syair Rakis",
+    "autor": "Pengiran Indera Mahkota",
+    "data": "1845",
+    "paises": [
+      "BRN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Syair em malaio composto por volta de 1845 por Pengiran Indera Mahkota, de nome pessoal Mohammad Salleh ibnu Pengiran Sharmayuda, nobre de Brunei. A crítica costuma apontá-lo como texto central da literatura do sultanato no século XIX, quando Brunei cedia território a Sarawak e à Grã-Bretanha.",
+    "fontes": [
+      "noorashid-syair-rakis"
+    ],
+    "eventos": []
   }
 ]

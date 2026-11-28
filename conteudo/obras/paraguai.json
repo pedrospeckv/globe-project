@@ -94,5 +94,22 @@
       "britannica-roa-bastos"
     ],
     "eventos": []
+  },
+  {
+    "id": "pry-1612-anais-do-prata",
+    "titulo": "Anais do descobrimento, povoação e conquista do Rio da Prata",
+    "tituloOriginal": "Anales del descubrimiento, población y conquista del Río de la Plata",
+    "autor": "Ruy Díaz de Guzmán",
+    "data": "1612-06-25",
+    "paises": [
+      "PRY",
+      "ARG"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica de Ruy Díaz de Guzmán, nascido em Assunção por volta de 1559, concluída em 25 de junho de 1612. Conta o descobrimento, a povoação e a conquista do Rio da Prata. Ficou em cópias manuscritas até a primeira edição impressa, de Pedro de Ángelis, em Buenos Aires, em 1835.",
+    "fontes": [
+      "rodriguez-alcala-literatura-paraguaia"
+    ],
+    "eventos": []
   }
 ]

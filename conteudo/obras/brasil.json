@@ -233,5 +233,35 @@
     "fontes": [
       "schollhammer-ficcao-contemporanea"
     ]
+  },
+  {
+    "id": "bra-1808-correio-braziliense",
+    "titulo": "Correio Braziliense",
+    "autor": "Hipólito José da Costa",
+    "data": "1808",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "Mensário impresso em Londres por Hipólito José da Costa a partir de junho de 1808, com o subtítulo Armazém Literário. Comenta a política do Reino Unido e a corte de D. João no Rio, fora da imprensa oficial da corte. A crítica costuma apontá-lo como marco da imprensa política brasileira. Circulou até dezembro de 1822.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bra-1819-a-assuncao",
+    "titulo": "A Assunção",
+    "autor": "Frei Francisco de São Carlos",
+    "data": "1819",
+    "paises": [
+      "BRA"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema épico de frei Francisco de São Carlos, franciscano nascido no Rio de Janeiro, impresso em 1819 na Impressão Régia. O assunto é a subida da Virgem ao céu. Sai no tempo do Reino Unido, quando a tipografia que veio com a corte de D. João já imprimia livros no Rio.",
+    "fontes": [
+      "bosi-historia-concisa"
+    ],
+    "eventos": []
   }
 ]

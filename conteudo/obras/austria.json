@@ -62,5 +62,55 @@
       "britannica-bernhard"
     ],
     "eventos": []
+  },
+  {
+    "id": "aut-1680-mercks-wienn",
+    "titulo": "Atenção, Viena",
+    "tituloOriginal": "Mercks Wienn",
+    "autor": "Abraham a Sancta Clara",
+    "data": "1680",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Sermão de penitência da peste, impresso em Viena por Vivian em 1680, o ano em que a ordem elegeu o autor prior. Johann Ulrich Megerle, sob o nome Abraham a Sancta Clara, pregava na corte desde 1677. O verbete histórico da cidade põe o livro, com o sermão dos turcos de 1683, entre os textos em que ele descreve a vida e os costumes de Viena.",
+    "fontes": [
+      "wien-wiki-abraham"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "aut-1683-de-pe-cristaos",
+    "titulo": "De pé, cristãos",
+    "tituloOriginal": "Auff, auff ihr Christen",
+    "autor": "Abraham a Sancta Clara",
+    "data": "1683",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Sermão de penitência sobre os turcos, impresso em Viena por Gehlen em 1683, ano do segundo cerco otomano à cidade. O pregador da corte, no cargo desde 1677, passou esse cerco em Graz, onde ajudava a abrir um convento agostiniano. O verbete histórico de Viena registra esse sermão ao lado de Mercks Wienn, o da peste, impresso em 1680.",
+    "fontes": [
+      "wien-wiki-abraham"
+    ],
+    "eventos": [
+      "aut-1683-segundo-cerco-de-viena"
+    ]
+  },
+  {
+    "id": "aut-1784-aventuras-eneias",
+    "titulo": "As aventuras do piedoso herói Eneias",
+    "tituloOriginal": "Die Abentheuer des frommen Helden Aeneas",
+    "autor": "Aloys Blumauer",
+    "data": "1784",
+    "paises": [
+      "AUT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Travestia da história de Eneias, com o primeiro volume publicado em Viena em 1784. Aloys Blumauer, nascido em Steyr, era escritor da ilustração josefina: desde 1780 trabalhava na biblioteca da corte e, com Joseph Franz von Ratschky, editava o Wiener Musenalmanach.",
+    "fontes": [
+      "aeiou-blumauer"
+    ],
+    "eventos": []
   }
 ]

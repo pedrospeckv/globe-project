@@ -62,5 +62,121 @@
       "britannica-adichie"
     ],
     "eventos": []
+  },
+  {
+    "id": "nga-1804-mensagem-ao-sudao",
+    "titulo": "Mensagem às gentes do Sudão",
+    "tituloOriginal": "Wathiqat ahl al-Sudan",
+    "autor": "Usman dan Fodio",
+    "data": "1804",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "carta",
+    "textoMdx": "Mensagem circulada em 1804, quando Usman dan Fodio deixou Degel e foi proclamado comandante dos crentes em Gudu. Traz instruções sobre o que a comunidade devia cumprir na guerra contra os reis hauçás, a que se seguiu o Califado de Socoto.",
+    "fontes": [
+      "falola-heaton-nigeria"
+    ],
+    "eventos": [
+      "nga-1804-jihad-gudu"
+    ]
+  },
+  {
+    "id": "nga-1938-cacador-valente",
+    "titulo": "O caçador valente na floresta das quatrocentas divindades",
+    "tituloOriginal": "Ògbójú Ọdẹ nínú Igbó Irúnmọlẹ̀",
+    "autor": "D. O. Fagunwa",
+    "data": "1938",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em Lagos em 1938, em iorubá, pela Church Missionary Society. O caçador Akara-Ogun narra viagens por uma floresta de divindades, num território ainda sob administração britânica, antes de haver romance nigeriano em inglês.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-1952-bebedor-de-vinho-de-palmeira",
+    "titulo": "O bebedor de vinho de palmeira",
+    "tituloOriginal": "The Palm-Wine Drinkard",
+    "autor": "Amos Tutuola",
+    "data": "1952",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em 1952. Um homem segue o preparador de vinho de palmeira até a terra dos mortos, e o inglês do relato acompanha a fala iorubá da colônia. O livro saiu oito anos antes da independência da Nigéria.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-1958-o-mundo-se-despedaca",
+    "titulo": "O mundo se despedaça",
+    "tituloOriginal": "Things Fall Apart",
+    "autor": "Chinua Achebe",
+    "data": "1958",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em Londres, pela Heinemann, em 1958. Acompanha Okonkwo, homem de prestígio numa aldeia igbo, quando missionários e o governo colonial desfazem a ordem em que ele mandava. Saiu dois anos antes da independência.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-1962-portao-do-ceu",
+    "titulo": "O portão do céu",
+    "tituloOriginal": "Heavensgate",
+    "autor": "Christopher Okigbo",
+    "data": "1962",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea publicada em Ibadan em 1962, pela Mbari, nos primeiros anos da federação. O livro abre com o poeta diante da deusa do rio Idoto, no sudeste. Okigbo morreu em combate em Nsukka em 1967, na guerra de Biafra.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nga-1963-danca-das-florestas",
+    "titulo": "A dança das florestas",
+    "tituloOriginal": "A Dance of the Forests",
+    "autor": "Wole Soyinka",
+    "data": "1963",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Escrita para as festas da independência de 1960 e publicada em 1963. A peça junta mortos e vivos e tira da nação nova a lenda de um presente melhor que o passado. Soyinka a escreveu ao voltar de Leeds para a Nigéria.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": [
+      "nga-1960-independencia"
+    ]
+  },
+  {
+    "id": "nga-1966-um-homem-do-povo",
+    "titulo": "Um homem do povo",
+    "tituloOriginal": "A Man of the People",
+    "autor": "Chinua Achebe",
+    "data": "1966",
+    "paises": [
+      "NGA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em 1966. Um professor jovem enfrenta um ex-mestre que virou ministro corrupto da primeira república. O livro fecha com um golpe militar, no ano em que os quartéis derrubaram o governo civil da federação.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
   }
 ]

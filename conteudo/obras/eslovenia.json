@@ -99,5 +99,22 @@
       "culture-si-panorama-esloveno"
     ],
     "eventos": []
+  },
+  {
+    "id": "svn-1944-v-ognju-groze",
+    "titulo": "Esvoaço no fogo do horror",
+    "tituloOriginal": "V ognju groze plapolam",
+    "autor": "France Balantič",
+    "data": "1944-05",
+    "paises": [
+      "SVN"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de France Balantič reunidos por Tine Debeljak e publicados em Liubliana em maio de 1944, ainda sob a ocupação. Balantič tinha morrido em novembro de 1943, quando partisanos destruíram o posto domobrano de Grahovo. O livro reúne os versos que ele escreveu durante a guerra.",
+    "fontes": [
+      "pibernik-balantic-nsbl",
+      "culture-si-panorama-esloveno"
+    ],
+    "eventos": []
   }
 ]

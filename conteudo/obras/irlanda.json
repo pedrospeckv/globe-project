@@ -146,5 +146,56 @@
       "britannica-heaney"
     ],
     "eventos": []
+  },
+  {
+    "id": "irl-988-saltair-na-rann",
+    "titulo": "O saltério das quadras",
+    "tituloOriginal": "Saltair na Rann",
+    "autor": "anônimo",
+    "data": "988",
+    "paises": [
+      "IRL"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Cento e cinquenta poemas em irlandês médio recontam a história sagrada, da criação ao fim dos tempos, no número dos salmos. O núcleo é do século X. Gearóid Mac Eoin data esses cantos por volta de 988, na Irlanda dos reinos gaélicos, antes dos normandos.",
+    "fontes": [
+      "britannica-literatura-celta",
+      "mac-eoin-saltair-1961"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "irl-1103-cogad-gaedel",
+    "titulo": "A guerra dos irlandeses contra os estrangeiros",
+    "tituloOriginal": "Cogad Gáedel re Gallaib",
+    "autor": "anônimo",
+    "data": "1103",
+    "paises": [
+      "IRL"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Narrativa em irlandês médio da guerra de Brian Boru contra os nórdicos, até Clontarf, em 1014, batalha em que ele morre. Máire Ní Mhaonaigh situa a composição entre 1103 e 1111, sob Muirchertach Ua Briain, bisneto de Brian, quando o texto apoia a alta realeza dos Uí Briain.",
+    "fontes": [
+      "ni-mhaonaigh-cogad-1995"
+    ],
+    "eventos": [
+      "batalha-clontarf"
+    ]
+  },
+  {
+    "id": "irl-1532-vida-colum-cille",
+    "titulo": "A vida de Colum Cille",
+    "tituloOriginal": "Betha Colaim Chille",
+    "autor": "Maghnus Ó Domhnaill",
+    "data": "1532",
+    "paises": [
+      "IRL"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Vida de Colum Cille em irlandês, compilada em 1532 por Maghnus Ó Domhnaill, de Tír Chonaill. A edição da Universidade de Illinois, de 1918, registra esse ano no título. O texto pertence ao norte gaélico, ainda no senhorio inglês.",
+    "fontes": [
+      "illinois-betha-colaim-1918"
+    ],
+    "eventos": []
   }
 ]

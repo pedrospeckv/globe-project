@@ -64,5 +64,69 @@
       "journals-vu-sruoga-trauma"
     ],
     "eventos": []
+  },
+  {
+    "id": "ltu-1523-canto-do-bisao",
+    "titulo": "Canto da estatura, da ferocidade e da caça do bisão",
+    "tituloOriginal": "Carmen de statura, feritate ac venatione bisontis",
+    "autor": "Mikalojus Husovianas",
+    "data": "1523",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema latino de Mikalojus Husovianas, poeta do Grão-Ducado da Lituânia, escrito em Roma a pedido do papa Leão X e publicado em 1523. Trata da aparência, da ferocidade e da caça do bisão. O autor morou em Roma de 1518 a 1522, sob a proteção de um secretário do grão-duque.",
+    "fontes": [
+      "vle-husovianas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1547-palavras-simples-do-catecismo",
+    "titulo": "As palavras simples do catecismo",
+    "tituloOriginal": "Catechismvsa prasty szadei",
+    "autor": "Martynas Mažvydas",
+    "data": "1547",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Primeiro livro impresso em lituano, o catecismo Catechismvsa prasty szadei saiu em 1547 na oficina de Hans Weinreich, em Königsberg, no ducado da Prússia. Mažvydas, perseguido no Grão-Ducado por pregar a Reforma, preparou-o enquanto estudava teologia ali. O duque Albrecht de Brandemburgo pagou a impressão.",
+    "fontes": [
+      "vle-mazvydas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1993-tula",
+    "titulo": "Tūla",
+    "tituloOriginal": "Tūla",
+    "autor": "Jurgis Kunčinas",
+    "data": "1993",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jurgis Kunčinas publicado em 1993 e premiado no ano seguinte pela União dos Escritores da Lituânia. A enciclopédia lituana vê na prosa dele o cotidiano de Vilnius no fim da era soviética e nos anos do despertar da independência, e a boêmia da cidade.",
+    "fontes": [
+      "vle-kuncinas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ltu-1993-a-bruxa-e-a-chuva",
+    "titulo": "A bruxa e a chuva",
+    "tituloOriginal": "Ragana ir lietus",
+    "autor": "Jurga Ivanauskaitė",
+    "data": "1993",
+    "paises": [
+      "LTU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1993 em que se cruzam Madalena e Jesus, uma mulher medieval e um santo, e uma mulher e um padre na Lituânia do tempo da autora. A enciclopédia lituana lê esses amores proibidos como o choque entre o tabu, a fé e o corpo, no começo da independência.",
+    "fontes": [
+      "vle-ivanauskaite"
+    ],
+    "eventos": []
   }
 ]

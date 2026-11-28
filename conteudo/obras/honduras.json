@@ -65,5 +65,39 @@
     "eventos": [
       "hnd-1982-constituicao"
     ]
+  },
+  {
+    "id": "hnd-1841-micol",
+    "titulo": "Micol",
+    "tituloOriginal": "Micol",
+    "autor": "José Trinidad Reyes",
+    "data": "1841",
+    "paises": [
+      "HND"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Pastorela de José Trinidad Reyes, padre de Tegucigalpa, levada à cena na cidade em 1841. Ele a escreveu em 1838 e a dedicou a Juana e Rafaela Robelo. Representada nas igrejas, entra no conjunto de autos de Natal com que a crítica hondurenha marca o começo do teatro no país.",
+    "fontes": [
+      "martinez-literatura-hondurenha",
+      "gonzalez-dicionario-literatos-hondurenhos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hnd-1895-mariposas",
+    "titulo": "Borboletas",
+    "tituloOriginal": "Mariposas",
+    "autor": "Froylán Turcios",
+    "data": "1895",
+    "paises": [
+      "HND"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de Froylán Turcios, nascido em Juticalpa, em Olancho, publicado em 1895. No ano anterior ele fundou em Tegucigalpa a revista El Pensamiento. A estreia sai no fim de um século em que as pastorelas de Reyes e o ensaio liberal de Ramón Rosa já circulavam.",
+    "fontes": [
+      "martinez-literatura-hondurenha",
+      "gonzalez-dicionario-literatos-hondurenhos"
+    ],
+    "eventos": []
   }
 ]

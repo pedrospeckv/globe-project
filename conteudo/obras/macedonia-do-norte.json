@@ -78,5 +78,38 @@
       "eupl-rezerven-zivot"
     ],
     "eventos": []
+  },
+  {
+    "id": "mkd-2019-karl-liebknecht",
+    "titulo": "Quando parti de Karl Liebknecht",
+    "tituloOriginal": "Koga zaminav od Karl Libkneht",
+    "autor": "Lidija Dimkovska",
+    "data": "2019",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de 27 contos de Lidija Dimkovska, publicada em macedônio em 2019. O quadro é um encontro de emigrantes em Leipzig, em janeiro de 2018, gente ligada a uma rua Karl Liebknecht. As histórias passam por Skopje, Tessalônica, Viena, Bagdá e Karaganda, em busca de um lugar onde a pessoa ainda se sinta em casa.",
+    "fontes": [
+      "fraktura-karl-liebknecht",
+      "ili-ili-situacao-limite"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mkd-2021-situacao-limite",
+    "titulo": "Situação-limite",
+    "tituloOriginal": "Granichna sostojba",
+    "autor": "Lidija Dimkovska",
+    "data": "2021",
+    "paises": [
+      "MKD"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Lidija Dimkovska publicados em Skopje em 2021, pela Ili-Ili, e premiados nesse ano com o prêmio Irmãos Miladinov, das Noites de Poesia de Struga. Tratam de memória, migração e do recuo da solidariedade no começo da década, no país que desde 2019 se chama Macedônia do Norte.",
+    "fontes": [
+      "ili-ili-situacao-limite"
+    ],
+    "eventos": []
   }
 ]

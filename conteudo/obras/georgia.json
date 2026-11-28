@@ -199,5 +199,21 @@
       "britannica-literatura-georgiana"
     ],
     "eventos": []
+  },
+  {
+    "id": "geo-1919-flores-artisticas",
+    "titulo": "Flores artísticas",
+    "tituloOriginal": "Artistikuli kvavilebi",
+    "autor": "Galaktion Tabidze",
+    "data": "1919",
+    "paises": [
+      "GEO"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Galaktion Tabidze publicada em Tbilisi em 1919, no segundo ano da República Democrática. O livro anterior, Leksebi, saíra em 1914, ainda sob o império russo. Este sai com o poeta já na capital independente, em chave simbolista, antes da invasão soviética de 1921.",
+    "fontes": [
+      "rayfield-literatura-georgia"
+    ],
+    "eventos": []
   }
 ]

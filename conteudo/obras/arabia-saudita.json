@@ -46,5 +46,22 @@
       "hassan-romance-arabe"
     ],
     "eventos": []
+  },
+  {
+    "id": "sau-1930-os-gemeos",
+    "titulo": "Os gêmeos",
+    "tituloOriginal": "التوأمان",
+    "autor": "Abd al-Quddus al-Ansari",
+    "data": "1930",
+    "paises": [
+      "SAU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Abd al-Quddus al-Ansari, nascido em Medina, publicado em Damasco em 1930, dois anos antes da proclamação do reino. A crítica costuma apontá-lo como o primeiro romance do Hejaz. Naquele decênio a prosa longa ainda era rara, e os romances discutiam a reforma dos costumes.",
+    "fontes": [
+      "maisel-shoup-enciclopedia-golfo",
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
   }
 ]

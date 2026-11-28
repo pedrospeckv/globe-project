@@ -110,5 +110,23 @@
       "britannica-rosario-ferre"
     ],
     "eventos": []
+  },
+  {
+    "id": "pri-2018-o-terciario",
+    "titulo": "O terciário",
+    "tituloOriginal": "lo terciario / the tertiary",
+    "autor": "Raquel Salas Rivera",
+    "data": "2018",
+    "paises": [
+      "PRI"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Raquel Salas Rivera, nascido em Mayagüez, publicados em 2018 pela Timeless, Infinite Light, em espanhol e inglês. O livro responde à lei PROMESA, de 2016, que entregou o orçamento e a dívida de Porto Rico a uma junta nomeada pelo presidente dos Estados Unidos. As partes citam a tradução de O capital usada pela esquerda da ilha.",
+    "fontes": [
+      "salas-rivera-lo-terciario-2018"
+    ],
+    "eventos": [
+      "pri-2016-promesa"
+    ]
   }
 ]

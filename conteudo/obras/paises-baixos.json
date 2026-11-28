@@ -46,5 +46,73 @@
       "britannica-mulisch"
     ],
     "eventos": []
+  },
+  {
+    "id": "nld-1613-geeraerdt-van-velsen",
+    "titulo": "Geeraert van Velzen",
+    "tituloOriginal": "Geeraerdt van Velsen",
+    "autor": "Pieter Corneliszoon Hooft",
+    "data": "1613",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Tragédia escrita e publicada em 1613, durante a Trégua dos Doze Anos. Hooft, no castelo de Muiden desde 1609, leva ao palco a prisão e a morte do conde Floris V em 1296 e o trata como tirano, não como protetor do povo. A peça discute autoridade e discórdia no intervalo da guerra com a Espanha.",
+    "fontes": [
+      "meijer-literatura-paises-baixos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nld-1637-gijsbrecht-van-aemstel",
+    "titulo": "Gijsbrecht de Aemstel",
+    "tituloOriginal": "Gijsbrecht van Aemstel",
+    "autor": "Joost van den Vondel",
+    "data": "1637",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça para a abertura do novo teatro de Amsterdã, em 1637. Oito anos depois da morte do conde Floris V, os partidários dele sitiam a cidade e a queimam. Vondel segue o livro II da Eneida, de modo que a queda de Amsterdã repete a de Troia, e o desfecho anuncia o renascimento da cidade.",
+    "fontes": [
+      "meijer-literatura-paises-baixos"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nld-1642-nederlandsche-historien",
+    "titulo": "Histórias neerlandesas",
+    "tituloOriginal": "Nederlandsche Historiën",
+    "autor": "Pieter Corneliszoon Hooft",
+    "data": "1642",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Os primeiros vinte livros saíram em 1642; os sete últimos, depois da morte de Hooft, em 1647. O conjunto narra a revolta contra a Espanha de 1555, ano da abdicação de Carlos V, até 1587, com decretos, cartas e depoimentos. Hooft trata a luta contra a tirania como legítima e ainda assim examina os motivos dos dois lados.",
+    "fontes": [
+      "meijer-literatura-paises-baixos"
+    ],
+    "eventos": [
+      "nld-1572-brielle",
+      "nld-1581-ato-de-abjuracao"
+    ]
+  },
+  {
+    "id": "nld-1810-ondergang-eerste-wareld",
+    "titulo": "A destruição do primeiro mundo",
+    "tituloOriginal": "De ondergang der eerste wareld",
+    "autor": "Willem Bilderdijk",
+    "data": "1810",
+    "paises": [
+      "NLD"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Épico inacabado sobre o paraíso, uma guerra entre humanos e os titãs desse mundo, e o dilúvio que o destrói. Bilderdijk, de volta em 1806 do exílio de 1795 por recusar o juramento à República Batava, começou o poema em 1809 e parou no quinto canto em 1810, ano em que a França anexou o Reino da Holanda.",
+    "fontes": [
+      "meijer-literatura-paises-baixos",
+      "britannica-bilderdijk"
+    ],
+    "eventos": []
   }
 ]

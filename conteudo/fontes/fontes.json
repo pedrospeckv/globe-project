@@ -12251,5 +12251,935 @@
     "data": "1861-05-27",
     "url": "https://www.freedmen.umd.edu/Butler.html",
     "citacao": "Sustenta a chegada, três dias antes da carta, de três escravizados do coronel Mallory às sentinelas do forte Monroe; a decisão de Butler de ficar com o trabalho deles e só devolvê-los se o dono jurasse lealdade; a chegada de famílias inteiras em 27 de maio; e o argumento de que privar os insurgentes desse trabalho era necessidade militar. A mesma página registra que Scott nada encontrou a condenar e que Cameron concordou, remetendo aos Official Records, série 1, vol. 2, pp. 648-652. Não usa a expressão contrabando de guerra e não trata da Proclamação de 1863."
+  },
+  {
+    "id": "chang-owen-historia-literatura-chinesa",
+    "tipo": "livro",
+    "titulo": "The Cambridge History of Chinese Literature",
+    "autor": "Kang-i Sun Chang e Stephen Owen (org.)",
+    "publicacao": "Cambridge University Press",
+    "data": "2010",
+    "citacao": "História da literatura chinesa das inscrições antigas ao presente, em dois volumes; o primeiro vai até 1375 e trata do Clássico da poesia, dos Anais, dos Reinos Combatentes, dos Han e da poesia Tang."
+  },
+  {
+    "id": "prieto-breve-historia-literatura-argentina",
+    "tipo": "livro",
+    "titulo": "Breve historia de la literatura argentina",
+    "autor": "Martín Prieto",
+    "publicacao": "Taurus",
+    "data": "2006",
+    "citacao": "História da literatura argentina da colônia ao início do século XXI, com o romance de Cortázar e Sábato e a prosa publicada sob a ditadura e na democracia."
+  },
+  {
+    "id": "das-historia-literatura-indiana-500-1399",
+    "tipo": "livro",
+    "titulo": "A History of Indian Literature, 500–1399: From Courtly to the Popular",
+    "autor": "Sisir Kumar Das",
+    "publicacao": "Sahitya Akademi",
+    "data": "2005",
+    "citacao": "História da literatura indiana de 500 a 1399, da corte sânscrita ao popular, incluindo a poesia persa do sultanato de Delhi e Amir Khusrau."
+  },
+  {
+    "id": "britannica-toni-morrison",
+    "tipo": "livro",
+    "titulo": "Toni Morrison",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Toni-Morrison",
+    "citacao": "Verbete sobre Toni Morrison, com Jazz (1992), romance de violência e paixão em Harlem nos anos 1920."
+  },
+  {
+    "id": "britannica-david-foster-wallace",
+    "tipo": "livro",
+    "titulo": "David Foster Wallace",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/David-Foster-Wallace",
+    "citacao": "Verbete sobre David Foster Wallace, com Infinite Jest (1996), romance num futuro em que os anos do calendário são vendidos a empresas."
+  },
+  {
+    "id": "britannica-philip-roth",
+    "tipo": "livro",
+    "titulo": "Philip Roth",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Philip-Roth",
+    "citacao": "Verbete sobre Philip Roth, com American Pastoral (1997), romance sobre um casal de classe média cuja filha se torna terrorista."
+  },
+  {
+    "id": "pigeaud-java-seculo-xiv",
+    "tipo": "livro",
+    "titulo": "Java in the 14th Century: A Study in Cultural History. The Nāgara-Kĕrtāgama by Rakawi Prapañca of Majapahit, 1365 A.D.",
+    "autor": "Theodoor G. Th. Pigeaud",
+    "publicacao": "Martinus Nijhoff, Haia",
+    "data": "1960",
+    "citacao": "Edição e estudo do poema de Prapanca, de 1365, sobre a corte de Majapahit no reinado de Hayam Wuruk."
+  },
+  {
+    "id": "jassin-kesusastraan-indonesia-modern",
+    "tipo": "livro",
+    "titulo": "Kesusastraan Indonesia Modern dalam Kritik dan Esai",
+    "autor": "H. B. Jassin",
+    "publicacao": "Gunung Agung, Jacarta",
+    "data": "1967",
+    "citacao": "Reúne os ensaios de Jassin sobre Idrus, entre eles os textos de 1949 e 1952 acerca da coletânea publicada pela Balai Pustaka."
+  },
+  {
+    "id": "hrvatska-enciklopedija-hval",
+    "tipo": "livro",
+    "titulo": "Hvalov zbornik",
+    "autor": "Leksikografski zavod Miroslav Krleža",
+    "publicacao": "Hrvatska enciklopedija",
+    "data": "2013",
+    "url": "https://www.enciklopedija.hr/clanak/hvalov-zbornik",
+    "citacao": "Verbete do códice copiado em 1404 por Hval, em bosančica, para o duque Hrvoje, com o Novo Testamento e o saltério."
+  },
+  {
+    "id": "hrvatska-enciklopedija-mulabdic",
+    "tipo": "livro",
+    "titulo": "Mulabdić, Edhem",
+    "autor": "Leksikografski zavod Miroslav Krleža",
+    "publicacao": "Hrvatska enciklopedija",
+    "data": "2013",
+    "url": "https://www.enciklopedija.hr/clanak/mulabdic-edhem",
+    "citacao": "Verbete do escritor de Maglaj, com o romance Zeleno busenje (1898), publicado sob a administração austro-húngara."
+  },
+  {
+    "id": "hrvatska-enciklopedija-kocic",
+    "tipo": "livro",
+    "titulo": "Kočić, Petar",
+    "autor": "Leksikografski zavod Miroslav Krleža",
+    "publicacao": "Hrvatska enciklopedija",
+    "data": "2013",
+    "url": "https://www.enciklopedija.hr/clanak/kocic-petar",
+    "citacao": "Verbete do escritor de Stričići, com Jazavac pred sudom (1904) e as sátiras sobre o camponês bósnio sob a ocupação austríaca."
+  },
+  {
+    "id": "hrvatska-enciklopedija-jergovic",
+    "tipo": "livro",
+    "titulo": "Jergović, Miljenko",
+    "autor": "Leksikografski zavod Miroslav Krleža",
+    "publicacao": "Hrvatska enciklopedija",
+    "data": "2013",
+    "url": "https://www.enciklopedija.hr/clanak/jergovic-miljenko",
+    "citacao": "Verbete do escritor de Sarajevo, com a coletânea Sarajevski Marlboro (1994), centrada na Sarajevo da guerra."
+  },
+  {
+    "id": "eupl-livro-do-una",
+    "tipo": "reportagem",
+    "titulo": "Faruk Šehić",
+    "publicacao": "European Union Prize for Literature",
+    "url": "https://www.euprizeliterature.eu/authors/faruk-sehic",
+    "citacao": "Ficha do premiado: Knjiga o Uni (2011) segue um veterano da guerra de 1992–1995 entre a infância no Una e a cidade destruída."
+  },
+  {
+    "id": "booker-rei-das-sombras",
+    "tipo": "livro",
+    "titulo": "The Shadow King",
+    "autor": "Maaza Mengiste",
+    "publicacao": "The Booker Prizes",
+    "url": "https://thebookerprizes.com/the-booker-library/books/the-shadow-king",
+    "citacao": "Ficha do romance finalista do Booker de 2020, sobre as mulheres na resistência etíope à invasão italiana de 1935."
+  },
+  {
+    "id": "britannica-literatura-leta",
+    "tipo": "livro",
+    "titulo": "Latvian literature",
+    "autor": "J. A. Andrups",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/art/Latvian-literature",
+    "citacao": "História da literatura letã. Data Straumēni (1933), Dvēseļu putenis (1932–34), Mūžības skartie (1937–39) e a tragédia Vara (1944), e trata Ziedonis e Bels entre os autores da Letônia soviética."
+  },
+  {
+    "id": "muller-nestorchronik",
+    "tipo": "livro",
+    "titulo": "Die Nestorchronik",
+    "autor": "Ludolf Müller",
+    "publicacao": "Wilhelm Fink Verlag",
+    "data": "2001",
+    "citacao": "Edição da crônica da Rus de Kiev na redação do hegúmeno Silvestre, de 1116, com o cólofon do mosteiro de Vydubychi."
+  },
+  {
+    "id": "zalizniak-slovo-igor",
+    "tipo": "livro",
+    "titulo": "Slovo o polku Igoreve: vzgliad lingvista",
+    "autor": "Andrei Zalizniak",
+    "publicacao": "Iazyki slavianskoi kultury",
+    "data": "2004",
+    "citacao": "Estudo linguístico do Canto da campanha de Igor. Conclui que o poema é composição medieval, do fim do século XII, e não falsificação do século XVIII."
+  },
+  {
+    "id": "perfecky-cronica-galicia",
+    "tipo": "livro",
+    "titulo": "The Hypatian Codex, Part Two: The Galician-Volynian Chronicle",
+    "autor": "George A. Perfecky",
+    "publicacao": "Wilhelm Fink Verlag",
+    "data": "1973",
+    "citacao": "Tradução anotada da crônica de Galícia-Volínia conservada no Códice Hipaciano, com introdução sobre o texto que cobre 1201–1292."
+  },
+  {
+    "id": "princeton-pensamento-politico-islamico",
+    "tipo": "livro",
+    "titulo": "The Princeton Encyclopedia of Islamic Political Thought",
+    "autor": "Gerhard Böwering, Patricia Crone e Mahan Mirza",
+    "publicacao": "Princeton University Press",
+    "data": "2013",
+    "citacao": "Enciclopédia do pensamento político islâmico. O verbete de Abd al-Wahid al-Marrakushi situa o historiador nascido em Marraquexe no período almóada."
+  },
+  {
+    "id": "britannica-ben-jelloun",
+    "tipo": "livro",
+    "titulo": "Tahar Ben Jelloun",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Tahar-Ben-Jelloun",
+    "citacao": "Verbete biográfico do escritor marroquino de língua francesa. O romance L'Enfant de sable é de 1985."
+  },
+  {
+    "id": "djukanovic-dicionario-montenegro",
+    "tipo": "livro",
+    "titulo": "Historical Dictionary of Montenegro",
+    "autor": "Bojka Djukanovic",
+    "publicacao": "Rowman & Littlefield",
+    "data": "2023",
+    "citacao": "Dicionário histórico de Montenegro. O verbete de Marko Miljanov cobre a carreira do chefe Kuči e a obra sobre a sociedade montenegrina."
+  },
+  {
+    "id": "klagi-khalili-2021",
+    "tipo": "artigo-academico",
+    "titulo": "Khalilollah par Khalilollah: On Memoirs of Khalilollah Khalili as an Autobiographical Text",
+    "autor": "Mateusz M. P. Kłagisz",
+    "publicacao": "Folia Orientalia",
+    "data": "2021",
+    "url": "https://journals.pan.pl/Content/124788?format_id=1",
+    "citacao": "Folia Orientalia 58 (2021): a coletânea Ashka-vo khunha saiu em 1985, na literatura afegã de resistência pela retirada das tropas soviéticas."
+  },
+  {
+    "id": "ahmadi-literatura-persa-afeganistao",
+    "tipo": "livro",
+    "titulo": "Modern Persian Literature in Afghanistan: Anomalous Visions of History and Form",
+    "autor": "Wali Ahmadi",
+    "publicacao": "Routledge",
+    "data": "2008",
+    "citacao": "História da literatura persa moderna no Afeganistão. Kłagisz remete às páginas 119-120 para Khalilollah Khalili."
+  },
+  {
+    "id": "britannica-raabe",
+    "tipo": "livro",
+    "titulo": "Wilhelm Raabe",
+    "autor": "Encyclopædia Britannica",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Wilhelm-Raabe",
+    "citacao": "Biografia de Raabe: Abu Telfan, em três volumes, 1868, escrito nos anos de Stuttgart, na trilogia com Der Hungerpastor e Der Schüdderump."
+  },
+  {
+    "id": "britannica-junger",
+    "tipo": "livro",
+    "titulo": "Ernst Jünger",
+    "autor": "Encyclopædia Britannica",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Ernst-Junger",
+    "citacao": "Biografia de Jünger: Auf den Marmorklippen (1939), alegoria da devastação de uma terra pacífica, publicada na Alemanha e aprovada pela censura."
+  },
+  {
+    "id": "ol-seghers-siebte-kreuz",
+    "tipo": "livro",
+    "titulo": "Das siebte Kreuz",
+    "autor": "Anna Seghers",
+    "publicacao": "Open Library",
+    "data": "1942",
+    "url": "https://openlibrary.org/books/OL6450827M/Das_siebte_Kreuz",
+    "citacao": "Edição de 1942, Editorial El Libro Libre, Cidade do México, subtítulo Roman aus Hitlerdeutschland; registro da Library of Congress, LCCN 43006098, assunto campo de concentração e fuga."
+  },
+  {
+    "id": "lbi-el-libro-libre",
+    "tipo": "artigo-academico",
+    "titulo": "El Libro Libre",
+    "autor": "Leo Baeck Institute",
+    "publicacao": "Leo Baeck Institute",
+    "url": "https://www.lbi.org/german-exile-publishers/el-libro-libre/",
+    "citacao": "Nota do Leo Baeck Institute sobre a editora do exílio na Cidade do México (1942-1946): chama Das siebte Kreuz, de Anna Seghers, de texto clássico da literatura antifascista."
+  },
+  {
+    "id": "taberner-ficcao-alema-1990",
+    "tipo": "livro",
+    "titulo": "German Literature of the 1990s and Beyond: Normalization and the Berlin Republic",
+    "autor": "Stuart Taberner",
+    "publicacao": "Camden House",
+    "data": "2005",
+    "citacao": "História da ficção alemã depois de 1990, com leituras de W. G. Sebald, Bernhard Schlink e Ingo Schulze, no debate sobre normalização, memória e o passado nazista."
+  },
+  {
+    "id": "diogenes-schlink",
+    "tipo": "livro",
+    "titulo": "Bernhard Schlink",
+    "autor": "Diogenes Verlag",
+    "publicacao": "Diogenes Verlag",
+    "url": "https://www.diogenes.ch/foreign-rights/authors.html?detail=87829b7f-a84d-4dd7-a17a-6dfbaf2cc6f2",
+    "citacao": "Página da editora: Der Vorleser (The Reader) é o romance de 1995, traduzido para mais de cinquenta línguas."
+  },
+  {
+    "id": "litencyc-schulze-simple-storys",
+    "tipo": "artigo-academico",
+    "titulo": "Simple Storys: Ein Roman aus der ostdeutschen Provinz",
+    "autor": "Jill E. Twark",
+    "publicacao": "The Literary Encyclopedia",
+    "data": "2010",
+    "url": "https://www.litencyc.com/php/sworks.php?rec=true&UID=25876",
+    "citacao": "Verbete de Jill E. Twark: primeira publicação em 1998, 29 histórias sobre Altenburg, na Turíngia; a crítica de jornal o tratou como romance da unificação."
+  },
+  {
+    "id": "vertigo-sebald-austerlitz",
+    "tipo": "reportagem",
+    "titulo": "Collecting W.G. Sebald's Austerlitz",
+    "publicacao": "Vertigo",
+    "data": "2007",
+    "url": "https://sebald.wordpress.com/2007/06/11/collecting-wg-sebalds-austerlitz/",
+    "citacao": "Descrição da primeira edição alemã de Austerlitz: Munique, Hanser, 2001."
+  },
+  {
+    "id": "britannica-literatura-croata",
+    "tipo": "livro",
+    "titulo": "Croatian literature",
+    "autor": "Gordana P. Crnković",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/art/Croatian-literature",
+    "citacao": "Artigo de Gordana P. Crnković: Jama (1943), de Ivan Goran Kovačić; Divota prašine (1954), de Vjekoslav Kaleb; Crna maslina (1955), de Vesna Parun; Kiklop (1965), de Ranko Marinković."
+  },
+  {
+    "id": "weristwalter-jama",
+    "tipo": "artigo-academico",
+    "titulo": "Goran's \"The Pit\" – Poem of Resistance",
+    "autor": "Lujo Parežanin e Sanja Horvatinčić",
+    "publicacao": "Wer ist Walter?",
+    "url": "https://weristwalter.eu/project/gorans-the-pit-poem-of-resistance/",
+    "citacao": "O poema foi escrito no início de 1943, lido em 10 de fevereiro em Livno aos feridos da 1ª Divisão Proletária, e teve edição ilustrada de guerra em 1944. O autor deixara Zagreb ocupada pelos Ustaše em 1942."
+  },
+  {
+    "id": "mcmillin-literatura-bielorrussa",
+    "tipo": "livro",
+    "titulo": "A History of Byelorussian Literature from its Origins to the Present Day",
+    "autor": "Arnold B. McMillin",
+    "publicacao": "Wilhelm Schmitz Verlag, Giessen",
+    "data": "1977",
+    "citacao": "História da literatura bielorrussa, das origens ao presente, publicada em Giessen em 1977."
+  },
+  {
+    "id": "erostrate-dudka-bielorrussa",
+    "tipo": "artigo-academico",
+    "titulo": "Dudka belaruskaya",
+    "publicacao": "Erostrate",
+    "url": "https://www.erostrate.org/en/oeuvres/bielorussie-1.html",
+    "citacao": "Ficha da coletânea: outono de 1891, Cracóvia, tipografia Władysław Anczyc, pseudônimo Maciej Buračok; trata o livro como texto de fundação do renascimento e cita a Biblioteca Nacional da Bielorrússia."
+  },
+  {
+    "id": "skaryna-biblioteca-bielorrussa",
+    "tipo": "livro",
+    "titulo": "Francis Skaryna Belarusian Library and Museum: the book collection",
+    "autor": "Francis Skaryna Belarusian Library",
+    "publicacao": "Francis Skaryna Belarusian Library, London",
+    "url": "https://skaryna.org/collections/library/",
+    "citacao": "Acervo de primeiras edições: Zhaleika (São Petersburgo, 1908), de Yanka Kupala, e Symon-muzyka (primeira edição, Minsk, 1918; terceira, Minsk, 1925), de Yakub Kolas."
+  },
+  {
+    "id": "archives-belarus-bahdanovich",
+    "tipo": "documento-oficial",
+    "titulo": "Maksim Bahdanovich: personality and work",
+    "autor": "Archives of Belarus",
+    "publicacao": "Department of Archives and Records Management of the Republic of Belarus",
+    "url": "https://archives.gov.by/en/welcome-to-the-archives-of-belarus-website/subject-guides-to-archival-records/famous-people/to-the-120th-anniversary-of-the-birthday/maksim-bahdanovich-personality-and-work",
+    "citacao": "Guia dos Arquivos da Bielorrússia: o único livro de Bahdanovich saído em vida foi impresso no início de 1914 na tipografia de Martsin Kukhta, em Vilnius, com 1913 na folha de rosto."
+  },
+  {
+    "id": "litcentrum-proglas",
+    "tipo": "livro",
+    "titulo": "Proglas",
+    "autor": "Slovak Literary Information Centre",
+    "publicacao": "Literárne informačné centrum",
+    "url": "https://web.archive.org/web/20150423145853/http://www.litcentrum.sk/36106",
+    "citacao": "Apresentação do Centro Literário Eslovaco do Proglas, atribuído a Constantino, o Filósofo, com nota que liga o sétimo milênio do poema a 863, chegada dele e de Metódio à Morávia."
+  },
+  {
+    "id": "litcentrum-figuli",
+    "tipo": "livro",
+    "titulo": "Margita Figuli",
+    "autor": "Slovak Literary Information Centre",
+    "publicacao": "Slovak Literary Information Centre (litcentrum.sk)",
+    "url": "https://www.litcentrum.sk/en/author/margita-figuli",
+    "citacao": "Página do Centro Literário Eslovaco sobre Margita Figuli: a novela Tri gaštanové kone (1940) e o naturismo eslovaco, no conflito entre as normas da natureza e as da civilização."
+  },
+  {
+    "id": "premio-ue-benova",
+    "tipo": "documento-oficial",
+    "titulo": "Jana Beňová",
+    "autor": "European Union Prize for Literature",
+    "publicacao": "European Union Prize for Literature",
+    "url": "https://www.euprizeliterature.eu/authors/jana-benova",
+    "citacao": "Ficha do prêmio literário da União Europeia: Plán odprevádzania, subtítulo Café Hyena, saiu na primavera de 2008 pela L.C.A., e o resumo acompanha Elza em Petržalka."
+  },
+  {
+    "id": "vle-husovianas",
+    "tipo": "livro",
+    "titulo": "Mikalojus Husovianas",
+    "autor": "Virtual Lithuanian Encyclopedia",
+    "publicacao": "Virtual Lithuanian Encyclopedia (VLE)",
+    "url": "https://www.vle.lt/straipsnis/mikalojus-husovianas/",
+    "citacao": "Verbete sobre o poeta latino do Grão-Ducado: o Carmen de statura, feritate ac venatione bisontis, escrito em Roma a pedido de Leão X e datado de 1523."
+  },
+  {
+    "id": "vle-mazvydas",
+    "tipo": "livro",
+    "titulo": "Martynas Mažvydas",
+    "autor": "Virtual Lithuanian Encyclopedia",
+    "publicacao": "Virtual Lithuanian Encyclopedia (VLE)",
+    "url": "https://www.vle.lt/straipsnis/martynas-mazvydas/",
+    "citacao": "Verbete sobre o preparador do primeiro livro lituano, o Catechismvsa prasty szadei, impresso em 1547 em Königsberg por Hans Weinreich, à custa do duque Albrecht."
+  },
+  {
+    "id": "vle-kuncinas",
+    "tipo": "livro",
+    "titulo": "Jurgis Kunčinas",
+    "autor": "Virtual Lithuanian Encyclopedia",
+    "publicacao": "Virtual Lithuanian Encyclopedia (VLE)",
+    "url": "https://www.vle.lt/straipsnis/jurgis-kuncinas/",
+    "citacao": "Verbete sobre Jurgis Kunčinas: o romance Tūla (1993), o prêmio da União dos Escritores em 1994 e a prosa do cotidiano de Vilnius no fim soviético e no despertar."
+  },
+  {
+    "id": "vle-ivanauskaite",
+    "tipo": "livro",
+    "titulo": "Jurga Ivanauskaitė",
+    "autor": "Virtual Lithuanian Encyclopedia",
+    "publicacao": "Virtual Lithuanian Encyclopedia (VLE)",
+    "url": "https://www.vle.lt/straipsnis/jurga-ivanauskaite/",
+    "citacao": "Verbete sobre Jurga Ivanauskaitė: Ragana ir lietus (1993) e os amores proibidos de Madalena e Jesus, de uma mulher medieval e um santo, e de uma mulher e um padre."
+  },
+  {
+    "id": "periferica-sinais-herrera",
+    "tipo": "reportagem",
+    "titulo": "Señales que precederán al fin del mundo",
+    "autor": "Editorial Periférica",
+    "publicacao": "Editorial Periférica",
+    "data": "2010",
+    "url": "https://www.editorialperiferica.com/libro/senales-que-precederan-al-fin-del-mundo/",
+    "citacao": "Ficha da editora: o romance de Yuri Herrera, Makina em busca do irmão, nove etapas dos mitos e o mapa do México e da fronteira."
+  },
+  {
+    "id": "sanchez-prado-historia-literatura-mexicana",
+    "tipo": "livro",
+    "titulo": "A History of Mexican Literature",
+    "autor": "Ignacio M. Sánchez Prado, Anna M. Nogar e José Ramón Ruisánchez Serra (orgs.)",
+    "publicacao": "Cambridge University Press",
+    "data": "2016",
+    "citacao": "História da literatura mexicana editada por Ignacio M. Sánchez Prado, Anna M. Nogar e José Ramón Ruisánchez Serra."
+  },
+  {
+    "id": "nd-temporada-furacoes",
+    "tipo": "reportagem",
+    "titulo": "Hurricane Season",
+    "autor": "New Directions",
+    "publicacao": "New Directions",
+    "data": "2020",
+    "url": "https://www.ndbooks.com/book/hurricane-season/",
+    "citacao": "Página da edição norte-americana de Temporada de huracanes: a bruxa morta no povoado de La Matosa e a narrativa que passa por vários moradores."
+  },
+  {
+    "id": "boulanger-ficcao-historia-angola",
+    "tipo": "livro",
+    "titulo": "Fiction as History: Resistance and Complicities in Angolan Postcolonial Literature",
+    "autor": "Dorothée Boulanger",
+    "publicacao": "Modern Humanities Research Association",
+    "data": "2022",
+    "citacao": "Estudo de mais de vinte romances angolanos dos anos 1960 aos anos 2010, entre eles os de Pepetela, José Eduardo Agualusa e Ondjaki, sobre o modo como a ficção contou a colônia, a guerra e o pós-independência."
+  },
+  {
+    "id": "maisel-shoup-enciclopedia-golfo",
+    "tipo": "livro",
+    "titulo": "Saudi Arabia and the Gulf Arab States Today: An Encyclopedia of Life in the Arab States",
+    "autor": "Sebastian Maisel e John A. Shoup (org.)",
+    "publicacao": "Greenwood Press",
+    "data": "2009",
+    "citacao": "Enciclopédia da vida na Arábia Saudita e nos Estados do Golfo. O verbete citado para Abd al-Quddus al-Ansari registra o romance Os gêmeos, publicado em Damasco em 1930."
+  },
+  {
+    "id": "radev-enciclopedia-renascimento-bulgaro",
+    "tipo": "livro",
+    "titulo": "Енциклопедия на българската възрожденска литература",
+    "autor": "Ivan Nikolov Radev (org.)",
+    "publicacao": "Abagar",
+    "data": "1996",
+    "citacao": "Enciclopédia da literatura do Renascimento búlgaro, com alcance de 1762 a 1900, publicada em Veliko Tarnovo. Cobre Paisii, Sofroniy e a poesia da emigração revolucionária."
+  },
+  {
+    "id": "thomas-chesworth-cmr-22",
+    "tipo": "livro",
+    "titulo": "Christian-Muslim Relations: A Bibliographical History, volume 22. Central Europe (1800-1914)",
+    "autor": "David Thomas e John A. Chesworth (org.)",
+    "publicacao": "Brill",
+    "data": "2025",
+    "citacao": "Volume de história bibliográfica das relações entre cristãos e muçulmanos na Europa Central, de 1800 a 1914. O registro de Hristo Botev trata do livro de poemas publicado em 1875."
+  },
+  {
+    "id": "lehar-literatura-tcheca",
+    "tipo": "livro",
+    "titulo": "Česká literatura od počátků k dnešku",
+    "autor": "Jan Lehár et al.",
+    "publicacao": "Lidové noviny",
+    "data": "1998",
+    "citacao": "História da literatura tcheca das origens ao presente, publicada em Praga. O volume reúne partes que tinham saído entre 1996 e 1997."
+  },
+  {
+    "id": "maloney-mbue-sonhadores",
+    "tipo": "reportagem",
+    "titulo": "Imbolo Mbue Tracks the 2008 Crisis Through Immigrant Eyes",
+    "autor": "Jennifer Maloney",
+    "publicacao": "The Wall Street Journal",
+    "data": "2016-08-18",
+    "citacao": "Perfil da estreia de Imbolo Mbue, nascida em Limbé: o romance segue um casal camaronês em Nova York na crise financeira de 2008."
+  },
+  {
+    "id": "leyris-impatientes-monde",
+    "tipo": "reportagem",
+    "titulo": "Djaïli Amadou Amal récompensée du prix Goncourt des lycéens pour Les Impatientes",
+    "autor": "Raphaëlle Leyris",
+    "publicacao": "Le Monde",
+    "data": "2020-12-02",
+    "url": "https://www.lemonde.fr/livres/article/2020/12/02/dja-li-amadou-amal-recompensee-du-prix-goncourt-des-lyceens-pour-les-impatientes_6061974_3260.html",
+    "citacao": "Registro do Goncourt dos liceístas de 2020 para Les Impatientes, romance da escritora camaronesa Djaïli Amadou Amal."
+  },
+  {
+    "id": "pibernik-balantic-nsbl",
+    "tipo": "livro",
+    "titulo": "Novi Slovenski biografski leksikon, 2. zv.: B–Bla",
+    "autor": "France Pibernik",
+    "publicacao": "ZRC SAZU",
+    "data": "2017",
+    "url": "https://www.slovenska-biografija.si/oseba/sbi1016830/",
+    "citacao": "Verbete sobre France Balantič: a coletânea V ognju groze plapolam, organizada por Tine Debeljak, saiu em Liubliana em maio de 1944."
+  },
+  {
+    "id": "mojares-romance-filipino",
+    "tipo": "livro",
+    "titulo": "Origins and Rise of the Filipino Novel: A Generic Study of the Novel until 1940",
+    "autor": "Resil B. Mojares",
+    "publicacao": "University of the Philippines Press, Quezon City",
+    "data": "1998",
+    "citacao": "Reedição do estudo de 1983 sobre o romance filipino até 1940, da prosa do século XIX aos primeiros romances em inglês."
+  },
+  {
+    "id": "lumbera-literatura-filipina",
+    "tipo": "livro",
+    "titulo": "Philippine Literature: A History and Anthology",
+    "autor": "Bienvenido Lumbera e Cynthia Nograles Lumbera (orgs.)",
+    "publicacao": "Anvil Publishing, Pasig City",
+    "data": "1997",
+    "citacao": "História e antologia da literatura filipina, em inglês e em tagalo, com a crítica da literatura em inglês do período colonial americano."
+  },
+  {
+    "id": "hidalgo-narrativas-filipinas",
+    "tipo": "livro",
+    "titulo": "Over a Cup of Ginger Tea: Conversations on the Literary Narratives of Filipino Women",
+    "autor": "Cristina Pantoja Hidalgo",
+    "publicacao": "University of the Philippines Press, Diliman, Quezon City",
+    "data": "2006",
+    "citacao": "Conversas sobre a prosa de escritoras filipinas, incluindo o romance policial Smaller and Smaller Circles, de F. H. Batacan."
+  },
+  {
+    "id": "menton-novela-guatemalteca",
+    "tipo": "livro",
+    "titulo": "Historia crítica de la novela guatemalteca",
+    "autor": "Seymour Menton",
+    "publicacao": "Editorial Universitaria, Guatemala",
+    "data": "1960",
+    "citacao": "História crítica do romance guatemalteco, do século XIX ao século XX, com os romances históricos de José Milla."
+  },
+  {
+    "id": "gomez-vozes-gambia",
+    "tipo": "livro",
+    "titulo": "Gendered Voices from the Gambia: A Gendered Perspective in Selected Gambian Books",
+    "autor": "Pierre Gomez e Isatou Ndow",
+    "publicacao": "Global Hands Publishing, Leicester",
+    "data": "2015",
+    "citacao": "Estudo do gênero na ficção gambiana contemporânea, a partir de livros do país, sobretudo de autoras."
+  },
+  {
+    "id": "britannica-literatura-celta",
+    "tipo": "livro",
+    "titulo": "Celtic literature",
+    "autor": "Derick S. Thomson",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/art/Celtic-literature",
+    "citacao": "Identifica o saltério do século X, história bíblica em 150 poemas, entre a poesia irlandesa anterior à invasão normanda."
+  },
+  {
+    "id": "mac-eoin-saltair-1961",
+    "tipo": "artigo-academico",
+    "titulo": "The Date and Authorship of Saltair na Rann",
+    "autor": "Gearóid S. Mac Eoin",
+    "publicacao": "Zeitschrift für celtische Philologie, vol. 28",
+    "data": "1961",
+    "citacao": "Data o núcleo de Saltair na Rann por volta de 988."
+  },
+  {
+    "id": "ni-mhaonaigh-cogad-1995",
+    "tipo": "artigo-academico",
+    "titulo": "The date of Cogad Gáedel re Gallaib",
+    "autor": "Máire Ní Mhaonaigh",
+    "publicacao": "Peritia, vol. 9",
+    "data": "1995",
+    "citacao": "Situa a crônica entre 1103 e 1111, pelas alusões a Muirchertach Ua Briain, morto em 1119."
+  },
+  {
+    "id": "illinois-betha-colaim-1918",
+    "tipo": "livro",
+    "titulo": "Betha Colaim Chille: Life of Colum Cille",
+    "autor": "Maghnus Ó Domhnaill",
+    "publicacao": "University of Illinois, Urbana",
+    "data": "1918",
+    "url": "https://archive.org/details/bethacolaimchill0000unse_x2q3",
+    "citacao": "Edição de 1918 cujo título registra que Maghnus Ó Domhnaill compilou a vida em 1532."
+  },
+  {
+    "id": "ol-cidade-tropical-1918",
+    "tipo": "livro",
+    "titulo": "Tropical Town and Other Poems",
+    "autor": "Salomón de la Selva",
+    "publicacao": "John Lane Company, Nova York e Londres",
+    "data": "1918",
+    "url": "https://archive.org/details/tropicaltownand01selvgoog",
+    "citacao": "Primeira edição, 1918. Poemas sobre León, a casa queimada pelos filibusteiros em 1860 e a entrada dos Estados Unidos na guerra europeia."
+  },
+  {
+    "id": "ol-sangue-no-tropico-1930",
+    "tipo": "livro",
+    "titulo": "Sangre en el trópico",
+    "autor": "Hernán Robleto",
+    "publicacao": "Editorial Cenit, Madri",
+    "data": "1930",
+    "url": "https://openlibrary.org/books/OL6760311M",
+    "citacao": "Primeira edição, Madri, 1930. O subtítulo chama o romance de novela da intervenção ianque na Nicarágua."
+  },
+  {
+    "id": "ol-poemas-nicaraguenses-1934",
+    "tipo": "livro",
+    "titulo": "Poemas nicaragüenses, 1930-1933",
+    "autor": "Pablo Antonio Cuadra",
+    "publicacao": "Nascimento, Santiago",
+    "data": "1934",
+    "url": "https://openlibrary.org/books/OL6355773M",
+    "citacao": "Edição de Santiago, 1934. O título data os poemas de 1930 a 1933."
+  },
+  {
+    "id": "ol-ntara-homem-da-africa-1934",
+    "tipo": "livro",
+    "titulo": "Man of Africa",
+    "autor": "Samuel Yosia Ntara",
+    "publicacao": "Religious Tract Society, Londres",
+    "data": "1934",
+    "url": "https://openlibrary.org/books/OL6319334M",
+    "citacao": "Tradução inglesa de 1934 do nianja Nthondo. A nota registra o prêmio do International Institute of African Languages and Cultures em 1933."
+  },
+  {
+    "id": "ross-anais-oma-1874",
+    "tipo": "artigo-academico",
+    "titulo": "Annals of Oman, from early times to the year 1728",
+    "autor": "E. C. Ross",
+    "publicacao": "Journal of the Asiatic Society of Bengal, vol. 43",
+    "data": "1874",
+    "url": "https://biostor.org/reference/281132",
+    "citacao": "Tradução do Kashf al-ghumma de Sirhan ibn Sa'id, de Izki. O relato chega a 1728, e Ross conclui que a composição não é muito posterior, pelo fim abrupto."
+  },
+  {
+    "id": "meijer-literatura-paises-baixos",
+    "tipo": "livro",
+    "titulo": "Literature of the Low Countries: A Short History of Dutch Literature in the Netherlands and Belgium",
+    "autor": "Reinder P. Meijer",
+    "publicacao": "Nijhoff",
+    "data": "1978",
+    "url": "https://www.dbnl.org/tekst/meij019lite01_01/",
+    "citacao": "História da literatura neerlandesa. Trata de Geeraerdt van Velsen (1613), do Gijsbrecht van Aemstel na abertura do teatro de Amsterdã em 1637, das Nederlandsche Historiën (vinte livros em 1642) e do épico inacabado de Bilderdijk, começado em 1809."
+  },
+  {
+    "id": "britannica-bilderdijk",
+    "tipo": "livro",
+    "titulo": "Willem Bilderdijk",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Willem-Bilderdijk",
+    "citacao": "Verbete sobre o poeta, com o exílio de 1795 por recusar o juramento à república e o épico inacabado De ondergang der eerste wareld (1810)."
+  },
+  {
+    "id": "kunert-konspiracao-varsovia",
+    "tipo": "livro",
+    "titulo": "Słownik biograficzny konspiracji warszawskiej 1939–1944",
+    "autor": "Andrzej Krzysztof Kunert",
+    "publicacao": "Instytut Wydawniczy PAX",
+    "data": "1987",
+    "citacao": "Dicionário da conspiração de Varsóvia. O verbete de Baczyński registra os tomos clandestinos da ocupação, entre eles Wiersze wybrane, de maio de 1942, sob o pseudônimo Jan Bugaj."
+  },
+  {
+    "id": "nobel-szymborska-1996",
+    "tipo": "livro",
+    "titulo": "The Nobel Prizes 1996",
+    "autor": "Tore Frängsmyr (ed.)",
+    "publicacao": "Nobel Foundation",
+    "data": "1997",
+    "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/biographical/",
+    "citacao": "A nota biográfica de Szymborska no volume do Nobel lista Koniec i początek (1993) entre os livros de poemas dela, depois de Ludzie na moście (1986)."
+  },
+  {
+    "id": "britannica-tokarczuk",
+    "tipo": "livro",
+    "titulo": "Olga Tokarczuk",
+    "autor": "Alicja Zelazko",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Olga-Tokarczuk",
+    "citacao": "Verbete sobre a romancista, com Księgi Jakubowe (2014), romance sobre Jacob Frank premiado com o Nike em 2015."
+  },
+  {
+    "id": "green-odnb-wellesley-cole",
+    "tipo": "livro",
+    "titulo": "Cole, Robert Benjamin Ageh Wellesley",
+    "autor": "Jeffrey Green",
+    "publicacao": "Oxford Dictionary of National Biography",
+    "data": "2011",
+    "citacao": "Verbete biográfico do cirurgião e escritor nascido em Freetown em 1907, autor da autobiografia Kossoh Town Boy."
+  },
+  {
+    "id": "meisami-starkey-literatura-arabe",
+    "tipo": "livro",
+    "titulo": "Encyclopedia of Arabic Literature",
+    "autor": "Julie Scott Meisami e Paul Starkey (orgs.)",
+    "publicacao": "Routledge",
+    "data": "1998",
+    "citacao": "Obra de referência da literatura árabe. O panorama da ficção síria aponta Naham (1937), de Shakib al-Jabiri, entre os marcos do romance moderno no país."
+  },
+  {
+    "id": "ricard-nascimento-romance-africano",
+    "tipo": "livro",
+    "titulo": "Naissance du roman africain: Félix Couchoro (1900-1968)",
+    "autor": "Alain Ricard",
+    "publicacao": "Présence africaine, Paris",
+    "data": "1987",
+    "citacao": "Estudo do romancista togolês Félix Couchoro, da estreia parisiense de 1929 aos livros publicados até a sua morte, em 1968."
+  },
+  {
+    "id": "wien-wiki-abraham",
+    "tipo": "livro",
+    "titulo": "Abraham a Sancta Clara",
+    "publicacao": "Wien Geschichte Wiki, Stadt Wien",
+    "url": "https://www.geschichtewiki.wien.gv.at/Abraham_a_Sancta_Clara",
+    "citacao": "Verbete do pregador da corte de Viena, com Mercks Wienn (Vivian, 1680) e a sermão sobre os turcos Auff, auff ihr Christen (Gehlen, 1683)."
+  },
+  {
+    "id": "aeiou-blumauer",
+    "tipo": "livro",
+    "titulo": "Blumauer, Aloys",
+    "publicacao": "AEIOU Österreich-Lexikon, Austria-Forum",
+    "url": "https://austria-forum.org/af/AEIOU/Blumauer%2C_Aloys",
+    "citacao": "Verbete do escritor de Steyr, figura da ilustração josefina, com Die Abentheuer des frommen Helden Aeneas (1786)."
+  },
+  {
+    "id": "wits-motswasele-ii-2022",
+    "tipo": "livro",
+    "titulo": "Motswasele II",
+    "autor": "Leetile Disang Raditladi",
+    "publicacao": "Wits University Press",
+    "data": "2022",
+    "url": "https://witspress.co.za/page/detail/Motswasele-II/?K=9781776140800",
+    "citacao": "Reedição universitária do drama em setswana saído em 1945 na Bantu Treasury da Witwatersrand University Press. A editora apresenta a peça como o primeiro drama histórico de um autor de Botsuana e resume a disputa pelo trono entre Motswasele e Moruakgomo."
+  },
+  {
+    "id": "raditladi-dintshontsho-1957",
+    "tipo": "livro",
+    "titulo": "Dintshontsho tsa lorato",
+    "autor": "Leetile Disang Raditladi",
+    "publicacao": "Bona Press, Joanesburgo",
+    "data": "1957",
+    "citacao": "Tragédia em versos de Raditladi, primeira edição em Joanesburgo pela Bona Press em 1957. O enredo acompanha Sakoma, impedido de casar com Mmamotia por ser estrangeiro entre os bangwato."
+  },
+  {
+    "id": "noorashid-syair-rakis",
+    "tipo": "livro",
+    "titulo": "Syair Rakis",
+    "autor": "Najib Noorashid",
+    "publicacao": "The Literary Encyclopedia",
+    "data": "2026",
+    "url": "https://www.litencyc.com/php/sworks.php?rec=true&UID=42733",
+    "citacao": "Verbete de Najib Noorashid, publicado em 2 de julho de 2026, sobre o Syair Rakis, composto por volta de 1845 por Pengiran Indera Mahkota, nome pessoal Mohammad Salleh ibnu Pengiran Sharmayuda, nobre de Brunei."
+  },
+  {
+    "id": "jamtsho-lhoi-chos-byung",
+    "tipo": "livro",
+    "titulo": "lHo'i chos 'byung: a critical edition",
+    "autor": "Sonam Jamtsho",
+    "publicacao": "Centre for Bhutan Studies & GNH",
+    "data": "2025",
+    "url": "https://bhutanstudies.org.bt/wp-content/uploads/2025/12/lHoi-chos-byung-final-manuscript-sj_Final-with-cover.pdf",
+    "citacao": "Edição crítica da história religiosa do Sul, de Tenzin Chogyal, décimo Je Khenpo. O colofão data o início da composição em 1731, em Punakha, diante dos restos do Zhabdrung, e a conclusão em 1759, em Thimphu."
+  },
+  {
+    "id": "dicionario-biografico-canada",
+    "tipo": "livro",
+    "titulo": "Dictionary of Canadian Biography",
+    "autor": "Universidade de Toronto e Universidade Laval",
+    "publicacao": "University of Toronto Press",
+    "citacao": "Dicionário biográfico do Canadá. Os verbetes de Marc Lescarbot, Paul Le Jeune e Marie de l'Incarnation documentam a Histoire de la Nouvelle-France (Paris, Jean Millot, 1609), as Relations impressas de 1632 a 1673 e a Relation escrita em Quebec em 1654."
+  },
+  {
+    "id": "biron-dumont-literatura-quebecoise",
+    "tipo": "livro",
+    "titulo": "Histoire de la littérature québécoise",
+    "autor": "Michel Biron, François Dumont e Élisabeth Nardout-Lafarge",
+    "publicacao": "Boréal",
+    "data": "2007",
+    "citacao": "História da literatura quebequense de Michel Biron, François Dumont e Élisabeth Nardout-Lafarge, com a colaboração de Martine-Emmanuelle Lapointe. Montreal, Boréal, 2007, 689 páginas."
+  },
+  {
+    "id": "kim-epifanio-de-chipre",
+    "tipo": "livro",
+    "titulo": "Epiphanius of Cyprus: Imagining an Orthodox World",
+    "autor": "Young Richard Kim",
+    "publicacao": "University of Michigan Press",
+    "data": "2015",
+    "citacao": "Monografia sobre Epifânio, bispo de Salamina, em Chipre, no fim do século IV, e sobre a imagem de um mundo ortodoxo que a escrita dele projeta."
+  },
+  {
+    "id": "deroche-leontios-neapolis",
+    "tipo": "livro",
+    "titulo": "Études sur Léontios de Néapolis",
+    "autor": "Vincent Déroche",
+    "publicacao": "Acta Universitatis Upsaliensis",
+    "data": "1995",
+    "citacao": "Estudo sobre Leôncio, bispo de Neápolis (Limassol) no século VII, e sobre as vidas de João, o Esmoler, e de Simeão, o Louco, que ele escreveu."
+  },
+  {
+    "id": "kern-debout-paye",
+    "tipo": "livro",
+    "titulo": "Die mediale Umwelt der Migration",
+    "autor": "Matthias Kern",
+    "publicacao": "transcript Verlag",
+    "data": "2022",
+    "citacao": "Capítulo de Matthias Kern sobre Debout-payé (2014), de Gauz: migrantes que trabalham como vigias e os estereótipos da sociedade de consumo."
+  },
+  {
+    "id": "martinez-literatura-hondurenha",
+    "tipo": "livro",
+    "titulo": "Literatura hondureña y su proceso generacional",
+    "autor": "José Francisco Martínez",
+    "publicacao": "Editorial Universitaria, Tegucigalpa",
+    "data": "1987",
+    "citacao": "História da literatura hondurenha por gerações, 1ª edição da Editorial Universitaria da UNAH, na coleção Letras hondureñas."
+  },
+  {
+    "id": "gonzalez-dicionario-literatos-hondurenhos",
+    "tipo": "livro",
+    "titulo": "Diccionario de literatos hondureños",
+    "autor": "José González",
+    "publicacao": "Editorial Guaymuras, Tegucigalpa",
+    "data": "1997",
+    "citacao": "Dicionário biobibliográfico dos escritores de Honduras, 2ª edição da Guaymuras, na coleção Lámpara."
+  },
+  {
+    "id": "interlink-chuva-de-junho",
+    "tipo": "reportagem",
+    "titulo": "June Rain",
+    "autor": "Jabbour Douaihy",
+    "publicacao": "Interlink Books",
+    "data": "2019-10-15",
+    "url": "https://www.interlinkbooks.com/product/june-rain/",
+    "citacao": "Ficha da tradução inglesa: o romance, na lista curta do prêmio árabe de 2008, reconstrói o tiroteio de 16 de junho de 1957 numa igreja de aldeia do norte do Líbano."
+  },
+  {
+    "id": "openlibrary-drusos-belgrado",
+    "tipo": "dataset",
+    "titulo": "Los drusos de Belgrado",
+    "autor": "Rabee Jaber",
+    "publicacao": "Open Library",
+    "data": "2013",
+    "url": "https://openlibrary.org/works/OL26393882W",
+    "citacao": "Registro da edição espanhola de 2013 do romance de Rabee Jaber Os drusos de Belgrado."
+  },
+  {
+    "id": "oneworld-correio-noturno",
+    "tipo": "reportagem",
+    "titulo": "Voices of the Lost",
+    "autor": "Hoda Barakat",
+    "publicacao": "Oneworld Publications",
+    "data": "2021-02-04",
+    "url": "https://oneworld-publications.com/work/voices-of-the-lost/",
+    "citacao": "Ficha da tradução inglesa, vencedora do International Prize for Arabic Fiction de 2019: cartas que não chegam, de gente deslocada pela guerra."
+  },
+  {
+    "id": "fraktura-karl-liebknecht",
+    "tipo": "reportagem",
+    "titulo": "Kad smo napustili Karla Liebknechta",
+    "autor": "Lidija Dimkovska",
+    "publicacao": "Fraktura, Zagreb",
+    "data": "2021",
+    "url": "https://fraktura.hr/kad-smo-napustili-karla-liebknechta.html",
+    "citacao": "Ficha da tradução croata: 27 contos de emigrantes, com quadro num encontro em Leipzig em janeiro de 2018; o original é Кога заминав од „Карл Либкнехт“."
+  },
+  {
+    "id": "ili-ili-situacao-limite",
+    "tipo": "reportagem",
+    "titulo": "Гранична состојба",
+    "autor": "Lidija Dimkovska",
+    "publicacao": "Ili-Ili, Skopje",
+    "data": "2021",
+    "url": "https://iliili.com.mk/knigi/granichna-sostojba/",
+    "citacao": "Ficha da editora em Skopje: os poemas saíram em 2021 e receberam o prêmio Irmãos Miladinov nas Noites de Poesia de Struga; a bio registra também os contos de 2019."
+  },
+  {
+    "id": "delivre-historia-reis-imerina",
+    "tipo": "livro",
+    "titulo": "L'histoire des rois d'Imerina: interprétation d'une tradition orale",
+    "autor": "Alain Délivré",
+    "publicacao": "Klincksieck",
+    "data": "1974",
+    "url": "https://openlibrary.org/isbn/2252017678",
+    "citacao": "Leitura da tradição oral dos reis de Imerina, a recolha publicada por François Callet no século XIX."
+  },
+  {
+    "id": "ker-contos-fadas-papua-1910",
+    "tipo": "livro",
+    "titulo": "Papuan Fairy Tales",
+    "autor": "Annie Ker",
+    "publicacao": "Macmillan and Co.",
+    "data": "1910",
+    "url": "https://openlibrary.org/books/OL7216418M",
+    "citacao": "Contos recolhidos por Annie Ker numa aldeia da costa nordeste de Papua e publicados em Londres, pela Macmillan, em 1910."
+  },
+  {
+    "id": "shamsie-hybrid-tapestries",
+    "tipo": "livro",
+    "titulo": "Hybrid Tapestries: The Development of Pakistani Literature in English",
+    "autor": "Muneeza Shamsie",
+    "publicacao": "Oxford University Press",
+    "data": "2017",
+    "url": "https://openlibrary.org/books/OL26932794M",
+    "citacao": "História da literatura paquistanesa em inglês, no país e na diáspora, com Mohsin Hamid, Daniyal Mueenuddin e Jamil Ahmad entre os autores tratados."
+  },
+  {
+    "id": "salas-rivera-lo-terciario-2018",
+    "tipo": "livro",
+    "titulo": "lo terciario / the tertiary",
+    "autor": "Raquel Salas Rivera",
+    "publicacao": "Timeless, Infinite Light",
+    "data": "2018",
+    "url": "https://openlibrary.org/books/OL27789108M",
+    "citacao": "Primeira edição, de 2018, bilingue. A ficha descreve o livro como resposta à lei PROMESA e liga as partes à tradução de O capital por Pedro Scaron."
+  },
+  {
+    "id": "saraiva-lopes-historia-literatura-portuguesa",
+    "tipo": "livro",
+    "titulo": "História da Literatura Portuguesa",
+    "autor": "António José Saraiva e Óscar Lopes",
+    "publicacao": "Porto Editora",
+    "data": "1976",
+    "citacao": "Manual da literatura portuguesa, da Idade Média ao século XX. A 9.ª edição saiu no Porto, pela Porto Editora, em 1976."
+  },
+  {
+    "id": "pacheco-nacion-literatura",
+    "tipo": "livro",
+    "titulo": "Nación y literatura: itinerarios de la palabra escrita en la cultura venezolana",
+    "autor": "Carlos Pacheco, Luis Barrera Linares e Beatriz González Stephan (coords.)",
+    "publicacao": "Fundación Bigott e Editorial Equinoccio, Caracas",
+    "data": "2006",
+    "citacao": "História da literatura venezuelana, da escrita colonial ao começo do século XXI, organizada por períodos e gêneros."
   }
 ]

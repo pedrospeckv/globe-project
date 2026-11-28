@@ -99,5 +99,21 @@
     "eventos": [
       "mdg-1835-edito-anticristao"
     ]
+  },
+  {
+    "id": "mdg-1873-tantara-ny-andriana",
+    "titulo": "História dos reis de Madagascar",
+    "tituloOriginal": "Tantara ny Andriana eto Madagasikara",
+    "autor": "tradição oral, registrada por François Callet",
+    "data": "1873",
+    "paises": [
+      "MDG"
+    ],
+    "genero": "oral",
+    "textoMdx": "Recolha das tradições orais da corte de Imerina, publicada em malgaxe a partir de 1873 pelo padre François Callet. Os relatos, repetidos de cor, contam a origem da dinastia merina e os reinados até o século XIX, num reino que ainda não tinha sido anexado pela França.",
+    "fontes": [
+      "delivre-historia-reis-imerina"
+    ],
+    "eventos": []
   }
 ]

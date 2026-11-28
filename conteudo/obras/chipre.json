@@ -119,5 +119,37 @@
     "eventos": [
       "cyp-1974-invasao-turca"
     ]
+  },
+  {
+    "id": "cyp-377-panarion",
+    "titulo": "Panarion",
+    "tituloOriginal": "Panarion",
+    "autor": "Epifânio de Salamina",
+    "data": "377",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Compêndio das heresias escrito por Epifânio quando era bispo de Constância, em Chipre, e concluído por volta de 377. Percorre seitas filosóficas, grupos judaicos e comunidades cristãs do século IV, na ilha que era província do Império Romano do Oriente.",
+    "fontes": [
+      "kim-epifanio-de-chipre"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cyp-641-vida-joao-esmoler",
+    "titulo": "Vida de João, o Esmoler",
+    "tituloOriginal": "Βίος Ἰωάννου τοῦ Ἐλεήμονος",
+    "autor": "Leôncio de Neápolis",
+    "data": "641",
+    "paises": [
+      "CYP"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Vida de João, o Esmoler, patriarca de Alexandria nascido em Chipre, composta por Leôncio, bispo de Neápolis, a atual Limassol, a pedido de Arcádio, arcebispo de Constância. O texto alude à morte do imperador Heráclio e costuma ser datado de 641, ainda sob o domínio bizantino da ilha.",
+    "fontes": [
+      "deroche-leontios-neapolis"
+    ],
+    "eventos": []
   }
 ]

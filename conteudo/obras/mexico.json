@@ -157,5 +157,38 @@
       "krauze-mexico-biografia-poder"
     ],
     "eventos": []
+  },
+  {
+    "id": "mex-2009-sinais-fim-do-mundo",
+    "titulo": "Sinais que precederão o fim do mundo",
+    "tituloOriginal": "Señales que precederán al fin del mundo",
+    "autor": "Yuri Herrera",
+    "data": "2009",
+    "paises": [
+      "MEX"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Yuri Herrera publicado pela Periférica em 2009. Makina atravessa a fronteira dos Estados Unidos em busca do irmão, em nove etapas tomadas dos mitos do inframundo. A editora situa o trajeto no México e na linha da fronteira, entre o chão real e o mito.",
+    "fontes": [
+      "periferica-sinais-herrera",
+      "sanchez-prado-historia-literatura-mexicana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mex-2017-temporada-de-furacoes",
+    "titulo": "Temporada de furacões",
+    "tituloOriginal": "Temporada de huracanes",
+    "autor": "Fernanda Melchor",
+    "data": "2017",
+    "paises": [
+      "MEX"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Fernanda Melchor publicado pela Random House em 2017. Uma bruxa é encontrada morta no povoado mexicano de La Matosa, e a narrativa passa de um morador a outro até reunir o que cada um viu antes do crime.",
+    "fontes": [
+      "nd-temporada-furacoes"
+    ],
+    "eventos": []
   }
 ]

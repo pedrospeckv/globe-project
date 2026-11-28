@@ -119,5 +119,50 @@
       "britannica-literatura-portuguesa"
     ],
     "eventos": []
+  },
+  {
+    "id": "prt-1914-confissao-de-lucio",
+    "titulo": "A confissão de Lúcio",
+    "autor": "Mário de Sá-Carneiro",
+    "data": "1914",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Mário de Sá-Carneiro publicada em Lisboa em 1914, na Tipografia do Comércio, quatro anos depois da proclamação da República. Lúcio conta, entre Paris e Lisboa, a morte do poeta Ricardo de Loureiro, por quem cumprira dez anos de prisão. No ano seguinte, Sá-Carneiro e Fernando Pessoa lançaram a revista Orpheu.",
+    "fontes": [
+      "saraiva-lopes-historia-literatura-portuguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1917-humus",
+    "titulo": "Húmus",
+    "autor": "Raul Brandão",
+    "data": "1917",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "romance",
+    "textoMdx": "Livro de Raul Brandão publicado em 1917, quando os governos da Primeira República duravam poucos meses. Reformado como capitão desde 1912, escrevia entre a Casa do Alto, em Nespereira, perto de Guimarães, e Lisboa. A prosa trata da decomposição e da morte, numa aldeia.",
+    "fontes": [
+      "saraiva-lopes-historia-literatura-portuguesa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "prt-1920-clepsidra",
+    "titulo": "Clepsidra",
+    "autor": "Camilo Pessanha",
+    "data": "1920",
+    "paises": [
+      "PRT"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Camilo Pessanha reunidos em livro em 1920, em Lisboa, pela Lusitânia, com o título Clepsydra. Ana de Castro Osório organizou a edição a partir de autógrafos e recortes de imprensa, enquanto o poeta servia como magistrado em Macau. Pessanha morreu em Macau em março de 1926.",
+    "fontes": [
+      "saraiva-lopes-historia-literatura-portuguesa"
+    ],
+    "eventos": []
   }
 ]

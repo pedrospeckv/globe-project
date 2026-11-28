@@ -62,5 +62,91 @@
       "britannica-ukrainian-literature"
     ],
     "eventos": []
+  },
+  {
+    "id": "ukr-1116-conto-dos-anos-passados",
+    "titulo": "Conto dos anos passados",
+    "tituloOriginal": "Povest vremennykh let",
+    "autor": "anônimo",
+    "data": "1116",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Compilação anônima da Rus de Kiev. O cólofon de 1116, no mosteiro de Vydubychi, traz o nome do hegúmeno Silvestre. O relato cobre a origem da Rus, os primeiros príncipes e o batismo de 988. A atribuição ao monge Nestor não se sustenta no texto.",
+    "fontes": [
+      "muller-nestorchronik"
+    ],
+    "eventos": [
+      "ukr-988-batismo"
+    ]
+  },
+  {
+    "id": "ukr-1185-canto-da-campanha-de-igor",
+    "titulo": "O canto da campanha de Igor",
+    "tituloOriginal": "Slovo o polku Igoreve",
+    "autor": "anônimo",
+    "data": "1185",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "epopeia",
+    "textoMdx": "Poema anônimo sobre a incursão fracassada do príncipe Igor Sviatoslavich contra os cumanos do Don, em 1185. O narrador pede que os príncipes da Rus deixem de guerrear entre si. A crítica linguística situa a composição no fim do século XII.",
+    "fontes": [
+      "zalizniak-slovo-igor"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ukr-1292-cronica-da-galicia-volinia",
+    "titulo": "Crônica da Galícia-Volínia",
+    "tituloOriginal": "Halytsko-Volynskyi litopys",
+    "autor": "anônimo",
+    "data": "1292",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica do principado de Galícia-Volínia, conservada no Códice Hipaciano. O relato vai de 1201 a 1292, da época de Romano à dinastia que governou sob os mongóis. O original, concluído no fim do século XIII, não chegou até nós.",
+    "fontes": [
+      "perfecky-cronica-galicia"
+    ],
+    "eventos": [
+      "ukr-1199-galicia-volinia"
+    ]
+  },
+  {
+    "id": "ukr-1918-clarinetes-do-sol",
+    "titulo": "Clarinetes do sol",
+    "tituloOriginal": "Soniashni klarnety",
+    "autor": "Pavlo Tychyna",
+    "data": "1918",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeira coletânea de Pavlo Tychyna, saída em 1918, quando a República Popular Ucraniana disputava Kiev. Os poemas, de imagem solta e ritmo curto, abriram o simbolismo ucraniano no meio da guerra de independência.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": [
+      "ukr-1918-independencia"
+    ]
+  },
+  {
+    "id": "ukr-1920-em-vez-de-sonetos",
+    "titulo": "Em vez de sonetos e oitavas",
+    "tituloOriginal": "Zamist sonetiv i oktav",
+    "autor": "Pavlo Tychyna",
+    "data": "1920",
+    "paises": [
+      "UKR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Segunda coletânea, de 1920, ainda na linha aberta por Clarinetes do sol. Saiu enquanto Kiev passava de mão em mão entre a república, os bolcheviques e os exércitos brancos, já no fim da guerra de independência.",
+    "fontes": [
+      "britannica-ukrainian-literature"
+    ],
+    "eventos": []
   }
 ]

@@ -81,5 +81,37 @@
       "britannica-literatura-lao"
     ],
     "eventos": []
+  },
+  {
+    "id": "lao-1971-frio-no-coracao",
+    "titulo": "Frio no coração",
+    "tituloOriginal": "Nao chai",
+    "autor": "vários autores",
+    "data": "1971",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de vários autores, de 1971. Peter Koret a cita na prosa de Vientiane durante a guerra civil: romance, humor e comentário social sobre a corrupção do governo real, para um público pequeno da capital, com o Pathet Lao na outra zona do país.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lao-1972-fragrante-sem-florir",
+    "titulo": "Fragrante sem florir",
+    "tituloOriginal": "Bau ban kau haum",
+    "autor": "vários autores",
+    "data": "1972",
+    "paises": [
+      "LAO"
+    ],
+    "genero": "conto",
+    "textoMdx": "Outra coletânea de vários autores, publicada em 1972 pelo meio literário de Vientiane que mantinha a própria revista. Sai no ano anterior ao cessar-fogo de fevereiro de 1973, com a guerra ainda aberta e a capital real separada das zonas do Pathet Lao.",
+    "fontes": [
+      "britannica-literatura-lao"
+    ],
+    "eventos": []
   }
 ]

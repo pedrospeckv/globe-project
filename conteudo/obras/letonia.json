@@ -45,5 +45,101 @@
       "kulturaskanons-latvju-dainas"
     ],
     "eventos": []
+  },
+  {
+    "id": "lva-1932-nevasca-de-almas",
+    "titulo": "Nevasca de almas",
+    "tituloOriginal": "Dvēseļu putenis",
+    "autor": "Aleksandrs Grīns",
+    "data": "1932",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance saído em volumes entre 1932 e 1934, sobre os fuzileiros letões da Primeira Guerra Mundial. Aleksandrs Grīns o publicou na república independente, quando essa tropa já era memória da guerra anterior ao Estado de 1918.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1933-straumeni",
+    "titulo": "Straumēni",
+    "tituloOriginal": "Straumēni",
+    "autor": "Edvarts Virza",
+    "data": "1933",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema em prosa de 1933. Edvarts Virza descreve a rotina de uma fazenda patriarcal letã, na república independente, em contraste com a cidade que a poesia do mesmo período começava a tomar como tema.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1937-marcados-pela-eternidade",
+    "titulo": "Marcados pela eternidade",
+    "tituloOriginal": "Mūžības skartie",
+    "autor": "Aleksandrs Čaks",
+    "data": "1937",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Ciclo de baladas publicado entre 1937 e 1939, sobre os fuzileiros letões da Primeira Guerra. Aleksandrs Čaks escreve em verso livre e com imagem de subúrbio, longe da fazenda que ainda ocupava boa parte da poesia letã.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1944-vara",
+    "titulo": "O poder",
+    "tituloOriginal": "Vara",
+    "autor": "Mārtiņš Zīverts",
+    "data": "1944",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Tragédia histórica datada de 1944, ano em que a ocupação alemã da Letônia cedia ao retorno do Exército Vermelho. Na história da literatura letã, Andrups cita Vara como peça de Mārtiņš Zīverts, dramaturgo que ele destaca nesse período.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1971-epifanias",
+    "titulo": "Epifanias",
+    "tituloOriginal": "Epifānijas",
+    "autor": "Imants Ziedonis",
+    "data": "1971",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro volume das Epifānijas, miniaturas em prosa, publicado em Riga em 1971 pela Liesma. Ziedonis as escreveu numa casa que ergueu no campo, em Murjāņi, num tempo em que construir propriedade privada era gesto raro na Letônia soviética.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lva-1972-buris",
+    "titulo": "A jaula",
+    "tituloOriginal": "Būris",
+    "autor": "Alberts Bels",
+    "data": "1972",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1972 publicado na Letônia soviética. O título, Būris, nomeia uma jaula. A tradução inglesa, The Cage, saiu em 1990 pela editora Peter Owen, já no fim da república soviética.",
+    "fontes": [
+      "britannica-literatura-leta"
+    ],
+    "eventos": []
   }
 ]

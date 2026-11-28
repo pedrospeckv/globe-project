@@ -44,5 +44,53 @@
       "britannica-literatura-urdu"
     ],
     "eventos": []
+  },
+  {
+    "id": "pak-2007-fundamentalista-relutante",
+    "titulo": "O fundamentalista relutante",
+    "tituloOriginal": "The Reluctant Fundamentalist",
+    "autor": "Mohsin Hamid",
+    "data": "2007",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance do paquistanês Mohsin Hamid publicado em 2007 pela Hamish Hamilton, em Londres. Num café de Lahore, Changez conta a um americano os anos em Nova York e a volta ao Paquistão depois dos ataques de 2001. O livro saiu quando Pervez Musharraf ainda era presidente.",
+    "fontes": [
+      "shamsie-hybrid-tapestries"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pak-2009-outros-quartos",
+    "titulo": "Em outros quartos, outras maravilhas",
+    "tituloOriginal": "In Other Rooms, Other Wonders",
+    "autor": "Daniyal Mueenuddin",
+    "data": "2009",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Oito contos de Daniyal Mueenuddin publicados em 2009. Passam-se no Punjab rural, entre um eletricista, empregadas e os donos da terra. O autor cresceu no Paquistão e nos Estados Unidos, e o volume saiu no ano seguinte a Pervez Musharraf deixar a presidência.",
+    "fontes": [
+      "shamsie-hybrid-tapestries"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "pak-2011-falcao-errante",
+    "titulo": "O falcão errante",
+    "tituloOriginal": "The Wandering Falcon",
+    "autor": "Jamil Ahmad",
+    "data": "2011",
+    "paises": [
+      "PAK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Jamil Ahmad publicados em 2011. Nascido no Punjab em 1931, trabalhou como funcionário em Swat, no Khyber e no Baluquistão e serviu na embaixada paquistanesa em Cabul durante a invasão soviética. As histórias seguem Tor Baz pelas zonas tribais da fronteira com o Afeganistão.",
+    "fontes": [
+      "shamsie-hybrid-tapestries"
+    ],
+    "eventos": []
   }
 ]

@@ -184,5 +184,21 @@
     "eventos": [
       "gtm-1996-acordo-de-paz"
     ]
+  },
+  {
+    "id": "gtm-1866-filha-do-adiantado",
+    "titulo": "A filha do adiantado",
+    "tituloOriginal": "La hija del adelantado",
+    "autor": "José Milla y Vidaurre",
+    "data": "1866",
+    "paises": [
+      "GTM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de José Milla y Vidaurre impresso em 1866 na Cidade da Guatemala, na Imprenta de la Paz, com o pseudônimo Salomé Jil. Acompanha Leonor, filha do adelantado. O prefácio diz querer mostrar personagens e fatos históricos aos leitores de então. Sai na república conservadora, já sem a federação da América Central.",
+    "fontes": [
+      "menton-novela-guatemalteca"
+    ],
+    "eventos": []
   }
 ]

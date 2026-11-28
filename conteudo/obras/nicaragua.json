@@ -79,5 +79,55 @@
       "britannica-nicaragua-escritores"
     ],
     "eventos": []
+  },
+  {
+    "id": "nic-1918-cidade-tropical",
+    "titulo": "Cidade tropical e outros poemas",
+    "tituloOriginal": "Tropical Town and Other Poems",
+    "autor": "Salomón de la Selva",
+    "data": "1918",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas em inglês de Salomón de la Selva, publicados em 1918 pela John Lane, em Nova York e em Londres. Falam de León e de uma casa da cidade que os filibusteiros queimaram em 1860, e trazem um poema sobre a entrada dos Estados Unidos na guerra europeia. Os fuzileiros estavam no país desde 1912.",
+    "fontes": [
+      "ol-cidade-tropical-1918"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "nic-1930-sangue-no-tropico",
+    "titulo": "Sangue no trópico",
+    "tituloOriginal": "Sangre en el trópico",
+    "autor": "Hernán Robleto",
+    "data": "1930",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Hernán Robleto. A primeira edição, em Madri, pela Editorial Cenit, em 1930, traz no subtítulo a novela da intervenção ianque na Nicarágua. O livro sai com os fuzileiros dos Estados Unidos ainda no país, ocupação começada em 1912.",
+    "fontes": [
+      "ol-sangue-no-tropico-1930"
+    ],
+    "eventos": [
+      "nic-1912-ocupacao"
+    ]
+  },
+  {
+    "id": "nic-1934-poemas-nicaraguenses",
+    "titulo": "Poemas nicaraguenses",
+    "tituloOriginal": "Poemas nicaragüenses",
+    "autor": "Pablo Antonio Cuadra",
+    "data": "1934",
+    "paises": [
+      "NIC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Pablo Antonio Cuadra. A edição de Santiago, pela Nascimento, em 1934, data os textos de 1930 a 1933 no título. O volume sai no ano em que Sandino é morto em Manágua, no ano seguinte ao fim da ocupação dos fuzileiros.",
+    "fontes": [
+      "ol-poemas-nicaraguenses-1934"
+    ],
+    "eventos": []
   }
 ]

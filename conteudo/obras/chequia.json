@@ -110,5 +110,39 @@
       "britannica-milan-kundera-the-joke"
     ],
     "eventos": []
+  },
+  {
+    "id": "cze-1940-cesta-k-mrazu",
+    "titulo": "Caminho para a geada",
+    "tituloOriginal": "Cesta k mrazu",
+    "autor": "Jiří Orten",
+    "data": "1940",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Jiří Orten publicada em 1940 sob o nome Karel Jílek, porque, judeu, ele não podia assinar os livros no Protetorado da Boêmia e Morávia. Os versos falam do isolamento de um jovem em Praga ocupada. Orten morreu no ano seguinte, aos 22 anos.",
+    "fontes": [
+      "lehar-literatura-tcheca"
+    ],
+    "eventos": [
+      "cze-1939-protetorado"
+    ]
+  },
+  {
+    "id": "cze-1994-sestra",
+    "titulo": "A irmã",
+    "tituloOriginal": "Sestra",
+    "autor": "Jáchym Topol",
+    "data": "1994",
+    "paises": [
+      "CZE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jáchym Topol publicado em Brno pela editora Atlantis em 1994, um ano depois da separação entre tchecos e eslovacos. O livro percorre a Praga dos anos seguintes a 1989, na língua falada da rua. A edição alemã, Die Schwester, saiu em Berlim em 1998.",
+    "fontes": [
+      "lehar-literatura-tcheca"
+    ],
+    "eventos": []
   }
 ]

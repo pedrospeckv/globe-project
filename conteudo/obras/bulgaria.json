@@ -64,5 +64,54 @@
       "pw-natural-novel"
     ],
     "eventos": []
+  },
+  {
+    "id": "bgr-1762-historia-eslavo-bulgara",
+    "titulo": "História eslavo-búlgara",
+    "tituloOriginal": "История славянобългарска",
+    "autor": "Paisii Hilendarski",
+    "data": "1762",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "História composta em 1762 no mosteiro de Hilandar, no Monte Atos, por um monge búlgaro. A primeira cópia conhecida foi feita em Kotel, em 1765, por Stoyko Vladislavov, que depois assinou como Sofroniy. Enumera reis e santos búlgaros para leitores sob o sultão, e costuma ser apontada como o marco que abre o Renascimento nacional.",
+    "fontes": [
+      "radev-enciclopedia-renascimento-bulgaro"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bgr-1806-nedelnik",
+    "titulo": "O livro dos domingos",
+    "tituloOriginal": "Кириакодромион, сиреч Неделник",
+    "autor": "Sofroniy Vrachanski",
+    "data": "1806",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Coletânea de sermões de domingo impressa em 1806 em Râmnic, na Valáquia, hoje Râmnicu Vâlcea, na Romênia, na tipografia do bispado. Sofroniy, bispo de Vratsa, passou textos gregos e eslavos para o búlgaro falado. É apontado como o primeiro livro impresso em búlgaro moderno, para leitores que ainda viviam sob o sultão.",
+    "fontes": [
+      "radev-enciclopedia-renascimento-bulgaro"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bgr-1875-cancoes-e-poemas",
+    "titulo": "Canções e poemas de Botev e Stambolov",
+    "tituloOriginal": "Песни и стихотворения от Ботьова и Стамболова",
+    "autor": "Hristo Botev e Stefan Stambolov",
+    "data": "1875",
+    "paises": [
+      "BGR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas de Hristo Botev e Stefan Stambolov, publicado em 1875. Reúne versos do tempo em que Botev editava jornais dos emigrados búlgaros na Romênia e chamava à revolta contra o sultão. No ano seguinte ele atravessou o Danúbio com um destacamento e morreu no Levante de Abril.",
+    "fontes": [
+      "radev-enciclopedia-renascimento-bulgaro",
+      "thomas-chesworth-cmr-22"
+    ],
+    "eventos": []
   }
 ]

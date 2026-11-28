@@ -78,5 +78,23 @@
       "choden-contos-em-cor"
     ],
     "eventos": []
+  },
+  {
+    "id": "btn-1759-historia-religiosa-do-sul",
+    "titulo": "A história religiosa do Sul",
+    "tituloOriginal": "lHo'i chos 'byung",
+    "autor": "Tenzin Chogyal",
+    "data": "1759",
+    "paises": [
+      "BTN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica do décimo Je Khenpo, Tenzin Chogyal, começada em 1731 no dzong de Punakha, diante dos restos do Zhabdrung Ngawang Namgyal, e concluída em 1759 em Thimphu. Narra a instalação da tradição drukpa no Sul e o governo dual, com a vida do Zhabdrung, a dos desi e a dos Je Khenpo.",
+    "fontes": [
+      "jamtsho-lhoi-chos-byung"
+    ],
+    "eventos": [
+      "btn-1651-morte-zhabdrung"
+    ]
   }
 ]

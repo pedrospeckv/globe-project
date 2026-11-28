@@ -94,5 +94,53 @@
       "archipelago-gate-of-the-sun"
     ],
     "eventos": []
+  },
+  {
+    "id": "lbn-2006-chuva-de-junho",
+    "titulo": "Chuva de junho",
+    "tituloOriginal": "Matar Haziran",
+    "autor": "Jabbour Douaihy",
+    "data": "2006",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Jabbour Douaihy publicado em Beirute em 2006, pela Dar al-Nahar, no ano seguinte à saída das tropas sírias. Reconstrói o tiroteio de 16 de junho de 1957 numa igreja de aldeia do norte do Líbano, que reparte o povoado entre dois clãs. O filho de um morto volta dos Estados Unidos vinte anos depois e ouve versões que não coincidem.",
+    "fontes": [
+      "interlink-chuva-de-junho"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-2010-drusos-de-belgrado",
+    "titulo": "Os drusos de Belgrado",
+    "tituloOriginal": "Duruz Bilghrad",
+    "autor": "Rabee Jaber",
+    "data": "2010",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Rabee Jaber publicado em Beirute em dezembro de 2010. Hanna Yaqub, que vendia ovos no porto, é embarcado no lugar de outro homem com drusos que o Império Otomano manda para a fortaleza de Belgrado depois dos combates de 1860 no Monte Líbano. Em Beirute, a mulher espera o regresso.",
+    "fontes": [
+      "openlibrary-drusos-belgrado"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "lbn-2018-correio-noturno",
+    "titulo": "Correio noturno",
+    "tituloOriginal": "Barid al-layl",
+    "autor": "Hoda Barakat",
+    "data": "2018",
+    "paises": [
+      "LBN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Hoda Barakat publicado em Beirute em 2018, pela Dar al-Adab. Cartas de pessoas sem nome, presas, ameaçadas de morte ou à espera de expulsão, não chegam a quem eram destinadas e passam de mão em mão. A autora, libanesa em Paris desde 1989, escreve o desencontro de quem deixou um país árabe em guerra.",
+    "fontes": [
+      "oneworld-correio-noturno"
+    ],
+    "eventos": []
   }
 ]

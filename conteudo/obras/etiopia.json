@@ -45,5 +45,24 @@
       "britannica-oda-oak"
     ],
     "eventos": []
+  },
+  {
+    "id": "eth-2019-rei-das-sombras",
+    "titulo": "O rei das sombras",
+    "tituloOriginal": "The Shadow King",
+    "autor": "Maaza Mengiste",
+    "data": "2019",
+    "paises": [
+      "ETH",
+      "USA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Maaza Mengiste, nascida em Adis Abeba, sobre a invasão italiana da Etiópia em 1935. Hirut e outras mulheres, até então encarregadas dos feridos, pegam em armas quando Haile Selassie parte para o exílio, e um camponês é vestido de imperador para sustentar a resistência.",
+    "fontes": [
+      "booker-rei-das-sombras"
+    ],
+    "eventos": [
+      "eth-1936-ocupacao-italiana"
+    ]
   }
 ]

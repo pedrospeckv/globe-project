@@ -78,5 +78,37 @@
       "ol-al-midfa"
     ],
     "eventos": []
+  },
+  {
+    "id": "yem-1927-moca-de-garut",
+    "titulo": "A moça de Garut",
+    "tituloOriginal": "Fatat Qarut",
+    "autor": "Ahmad bin Abdullah al-Saqqaf",
+    "data": "1927",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ahmad bin Abdullah al-Saqqaf, nascido em al-Shihr, no Hadramaute, publicado em 1927 na Indonésia, onde ele vivia. Trata dos imigrantes hadramis em Java e da integração deles à sociedade local. A crítica costuma apontá-lo como o primeiro romance de um autor iemenita.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "yem-1939-said",
+    "titulo": "Said",
+    "tituloOriginal": "Saeed",
+    "autor": "Muhammad Ali Luqman",
+    "data": "1939",
+    "paises": [
+      "YEM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Muhammad Ali Luqman, advogado nascido em Áden, publicado em 1939 na colônia britânica. No ano seguinte, ele fundou na cidade o jornal Fatat al-Jazira. Parte da crítica aponta este livro, impresso no próprio porto sob domínio britânico, como marco do romance iemenita.",
+    "fontes": [
+      "hassan-romance-arabe"
+    ],
+    "eventos": []
   }
 ]

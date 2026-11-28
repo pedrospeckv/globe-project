@@ -62,5 +62,101 @@
       "britannica-borges"
     ],
     "eventos": []
+  },
+  {
+    "id": "arg-1961-sobre-herois-e-tumbas",
+    "titulo": "Sobre heróis e tumbas",
+    "tituloOriginal": "Sobre héroes y tumbas",
+    "autor": "Ernesto Sábato",
+    "data": "1961",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1961. Cruza uma história de família em Buenos Aires com a política argentina do século XIX, seis anos depois da queda de Perón. O peronismo seguia fora do governo.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1963-o-jogo-da-amarelinha",
+    "titulo": "O jogo da amarelinha",
+    "tituloOriginal": "Rayuela",
+    "autor": "Julio Cortázar",
+    "data": "1963",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Oliveira, um argentino, vive em Paris, e o livro também o devolve a Buenos Aires. Saiu em 1963 e pode ser lido numa outra ordem, indicada pelo autor. A crítica costuma apontá-lo como marco do boom de romances latino-americanos dos anos 1960.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1973-o-livro-de-manuel",
+    "titulo": "O livro de Manuel",
+    "tituloOriginal": "Libro de Manuel",
+    "autor": "Julio Cortázar",
+    "data": "1973",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Cortázar publicado em 1973. Ele morava em Paris desde 1951 e seguia ligado à política argentina. O livro saiu no ano em que Perón voltou ao país, entre a queda de 1955 e o golpe de 1976.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1980-respiracao-artificial",
+    "titulo": "Respiração artificial",
+    "tituloOriginal": "Respiración artificial",
+    "autor": "Ricardo Piglia",
+    "data": "1980",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ricardo Piglia publicado em Buenos Aires em 1980, quatro anos depois do golpe militar de 1976. Trata, em parte, de dissidentes culturais, no país governado então pelas Forças Armadas.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1992-a-cidade-ausente",
+    "titulo": "A cidade ausente",
+    "tituloOriginal": "La ciudad ausente",
+    "autor": "Ricardo Piglia",
+    "data": "1992",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1992 situado numa Buenos Aires de um futuro próximo, em que o avanço das máquinas convive com a repressão política. Piglia o publicou na democracia restaurada em 1983, com a ditadura ainda próxima na memória da cidade.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1995-santa-evita",
+    "titulo": "Santa Evita",
+    "tituloOriginal": "Santa Evita",
+    "autor": "Tomás Eloy Martínez",
+    "data": "1995",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tomás Eloy Martínez publicado em 1995 e centrado em Eva Perón, figura do peronismo dos anos 1940. Saiu quando esse passado seguia ativo na política argentina, décadas depois dos atos de 1945 e da lei do voto feminino de 1947.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
   }
 ]

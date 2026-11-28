@@ -62,5 +62,56 @@
       "britannica-atwood-handmaids-tale"
     ],
     "eventos": []
+  },
+  {
+    "id": "can-1609-historia-nova-franca",
+    "titulo": "História da Nova França",
+    "tituloOriginal": "Histoire de la Nouvelle-France",
+    "autor": "Marc Lescarbot",
+    "data": "1609",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica publicada em Paris em 1609, na casa de Jean Millot. Marc Lescarbot, advogado que viveu em Port-Royal, na Acádia, em 1606 e 1607, descreve a habitação francesa, os mi'kmaq e o comércio, e junta à história as Musas da Nova França, com a peça feita no porto em novembro de 1606.",
+    "fontes": [
+      "dicionario-biografico-canada",
+      "biron-dumont-literatura-quebecoise"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "can-1632-relacoes-jesuitas",
+    "titulo": "Relações dos jesuítas",
+    "tituloOriginal": "Relations des Jésuites",
+    "autor": "Paul Le Jeune",
+    "data": "1632",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Relatos anuais mandados de Quebec a Paris e impressos entre 1632 e 1673. Paul Le Jeune, superior dos jesuítas, escreveu o primeiro ao chegar e vários dos seguintes. Contam o inverno passado com os innu, as aldeias wendat e o cotidiano da colônia no São Lourenço, em busca de apoio para as missões.",
+    "fontes": [
+      "dicionario-biografico-canada",
+      "biron-dumont-literatura-quebecoise"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "can-1654-relacao-de-1654",
+    "titulo": "Relação de 1654",
+    "tituloOriginal": "Relation de 1654",
+    "autor": "Marie de l'Incarnation",
+    "data": "1654",
+    "paises": [
+      "CAN"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memória espiritual escrita no convento das ursulinas de Quebec em 1654, a pedido do filho e por ordem do jesuíta Jérôme Lalemant. Marie de l'Incarnation, na colônia desde 1639, explica a saída da França e o abandono do filho, e reconta o caminho místico que a levou ao mosteiro.",
+    "fontes": [
+      "dicionario-biografico-canada",
+      "biron-dumont-literatura-quebecoise"
+    ],
+    "eventos": []
   }
 ]

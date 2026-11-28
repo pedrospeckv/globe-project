@@ -46,5 +46,37 @@
       "britannica-ahmadou-kourouma"
     ],
     "eventos": []
+  },
+  {
+    "id": "civ-2014-de-pe-pago",
+    "titulo": "De pé, pago",
+    "tituloOriginal": "Debout-payé",
+    "autor": "Gauz",
+    "data": "2014",
+    "paises": [
+      "CIV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance do ivoiriano Gauz, saído em Paris em 2014. Ossiri, estudante da Costa do Marfim, chega à França sem documentos e passa a trabalhar de vigia; o livro segue esse ofício dos anos 1960 ao período posterior ao 11 de setembro, a partir das lojas de Paris.",
+    "fontes": [
+      "kern-debout-paye"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "civ-2018-camarada-papai",
+    "titulo": "Camarada papai",
+    "tituloOriginal": "Camarade Papa",
+    "autor": "Gauz",
+    "data": "2018",
+    "paises": [
+      "CIV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Gauz publicado em 2018. Em 1880, Dabilly deixa a França por uma Costa do Marfim ainda quase sem tropas francesas, onde casas de comércio negociam com os povos da costa. Um século depois, um menino de origem africana em Amsterdã é enviado à terra da avó e encontra os papéis desse parente.",
+    "fontes": [
+      "kern-debout-paye"
+    ],
+    "eventos": []
   }
 ]

@@ -76,5 +76,85 @@
       "luis-francia-filipinas"
     ],
     "eventos": []
+  },
+  {
+    "id": "phl-1921-filho-da-dor",
+    "titulo": "Filho da dor",
+    "tituloOriginal": "A Child of Sorrow",
+    "autor": "Zoilo Galang",
+    "data": "1921",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Zoilo Galang impresso em Manila em 1921. Lucio acaba o secundário numa escola provincial e, nas férias no interior, encontra Rosa Garcia, criada nas escolas públicas do governo. O prefácio, de dezembro desse ano, fala em juntar o local e o que veio de fora. A crítica costuma apontá-lo como o primeiro romance filipino em inglês.",
+    "fontes": [
+      "mojares-romance-filipino"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1925-estrelas-mortas",
+    "titulo": "Estrelas mortas",
+    "tituloOriginal": "Dead Stars",
+    "autor": "Paz Márquez Benítez",
+    "data": "1925",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "conto",
+    "textoMdx": "Conto de Paz Márquez Benítez publicado em 1925 no Philippine Herald, em Manila. Um homem comprometido reencontra a mulher que amara anos antes e vê que o sentimento apagou. Sai em inglês, no jornal da colônia americana, e a crítica costuma apontá-lo como marco do conto filipino moderno nessa língua.",
+    "fontes": [
+      "lumbera-literatura-filipina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1940-leon-trouxe-a-esposa",
+    "titulo": "Como meu irmão Leon trouxe a esposa para casa",
+    "tituloOriginal": "How My Brother Leon Brought Home a Wife and Other Stories",
+    "autor": "Manuel Arguilla",
+    "data": "1940",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "conto",
+    "textoMdx": "Contos de Manuel Arguilla publicados em Manila em 1940, pela Philippine Book Guild. O volume foi premiado no concurso literário da Comunidade Filipina. No conto que dá título ao livro, Leon leva a esposa, vinda da cidade, à casa da família num povoado ilocano. Sai cinco anos depois da autonomia de 1935, antes da ocupação japonesa.",
+    "fontes": [
+      "lumbera-literatura-filipina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-1988-gapo",
+    "titulo": "Gapô",
+    "tituloOriginal": "Gapô",
+    "autor": "Lualhati Bautista",
+    "data": "1988",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Lualhati Bautista publicado em 1988. Um homem nascido da presença militar americana tenta entender a própria vida em Olongapo, cidade da base naval dos Estados Unidos. O livro sai dois anos depois da queda de Marcos, com a base ainda no país, e olha essa presença pelo cotidiano de quem morava ao lado dela.",
+    "fontes": [
+      "luis-francia-filipinas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "phl-2002-circulos-menores",
+    "titulo": "Círculos cada vez menores",
+    "tituloOriginal": "Smaller and Smaller Circles",
+    "autor": "F. H. Batacan",
+    "data": "2002",
+    "paises": [
+      "PHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance policial de F. H. Batacan publicado em 2002 pela University of the Philippines Press, em Quezon City. Dois padres jesuítas investigam mortes de meninos em Payatas, na Grande Manila, e esbarram na polícia e nas autoridades. Sai na república restaurada depois de 1986, num depósito de lixo da capital.",
+    "fontes": [
+      "hidalgo-narrativas-filipinas"
+    ],
+    "eventos": []
   }
 ]

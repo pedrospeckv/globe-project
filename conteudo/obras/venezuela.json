@@ -94,5 +94,53 @@
       "cambridge-literatura-latino-americana"
     ],
     "eventos": []
+  },
+  {
+    "id": "ven-2015-patria-o-morte",
+    "titulo": "Pátria ou morte",
+    "tituloOriginal": "Patria o muerte",
+    "autor": "Alberto Barrera Tyszka",
+    "data": "2015",
+    "paises": [
+      "VEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Alberto Barrera Tyszka sobre a batalha contra o câncer de Hugo Chávez, de 2011 até a morte dele em 2013. Publicado em 2015 pela Tusquets, recebeu o Prêmio Tusquets de Novela. Põe a doença do presidente no centro dos anos finais do governo dele.",
+    "fontes": [
+      "pacheco-nacion-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ven-2016-the-night",
+    "titulo": "A noite",
+    "tituloOriginal": "The Night",
+    "autor": "Rodrigo Blanco Calderón",
+    "data": "2016",
+    "paises": [
+      "VEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Rodrigo Blanco Calderón, publicado em 2016 pela Alfaguara, de Barcelona. Em Caracas, em 2010, o governo decreta cortes de luz que deixam o país horas no escuro. Um escritor e um psiquiatra conversam sobre os crimes desse ano.",
+    "fontes": [
+      "pacheco-nacion-literatura"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "ven-2019-filha-da-espanhola",
+    "titulo": "A filha da espanhola",
+    "tituloOriginal": "La hija de la española",
+    "autor": "Karina Sainz Borgo",
+    "data": "2019",
+    "paises": [
+      "VEN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Karina Sainz Borgo, publicado em 2019 pela Lumen. Adelaida Falcón perde a mãe em Caracas e procura um modo de emigrar, entre a violência política da cidade e a memória da infância em Ocumare, no litoral de Aragua.",
+    "fontes": [
+      "pacheco-nacion-literatura"
+    ],
+    "eventos": []
   }
 ]

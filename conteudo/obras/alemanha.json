@@ -110,5 +110,105 @@
       "britannica-wolf"
     ],
     "eventos": []
+  },
+  {
+    "id": "deu-1868-abu-telfan",
+    "titulo": "Abu Telfan, ou o regresso das Montanhas da Lua",
+    "tituloOriginal": "Abu Telfan, oder Die Heimkehr vom Mondgebirge",
+    "autor": "Wilhelm Raabe",
+    "data": "1868",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em três volumes publicado em 1868, escrito em Stuttgart, onde Raabe viveu até 1870. A Britannica o reúne a Der Hungerpastor e a Der Schüdderump numa trilogia sobre o indivíduo num mundo que ele pouco controla. O livro sai no tempo da Confederação da Alemanha do Norte, a federação dos estados ao norte do Meno sob a Prússia.",
+    "fontes": [
+      "britannica-raabe"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1939-penhascos-de-marmore",
+    "titulo": "Sobre os penhascos de mármore",
+    "tituloOriginal": "Auf den Marmorklippen",
+    "autor": "Ernst Jünger",
+    "data": "1939",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado na Alemanha em 1939, já no governo de Hitler. Em alegoria, conta a devastação de uma terra pacífica por invasores. A Britannica registra que o volume passou pela censura, e que Jünger recusou filiar-se ao movimento nazista depois de 1933.",
+    "fontes": [
+      "britannica-junger"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1942-setima-cruz",
+    "titulo": "A sétima cruz",
+    "tituloOriginal": "Das siebte Kreuz",
+    "autor": "Anna Seghers",
+    "data": "1942",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em 1942 na Cidade do México, pela editora El Libro Libre, do exílio de língua alemã, com o subtítulo Roman aus Hitlerdeutschland. O catálogo da Open Library o classifica como ficção de campo de concentração e de fuga. O Leo Baeck Institute o aponta entre os textos clássicos da literatura antifascista impressos no México.",
+    "fontes": [
+      "ol-seghers-siebte-kreuz",
+      "lbi-el-libro-libre"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1995-o-leitor",
+    "titulo": "O leitor",
+    "tituloOriginal": "Der Vorleser",
+    "autor": "Bernhard Schlink",
+    "data": "1995",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Bernhard Schlink publicado em 1995 pela Diogenes, em Zurique. Na história da ficção alemã depois de 1990, Stuart Taberner inclui Schlink entre os autores a que dedica leitura, no debate sobre o passado nazista e os alemães comuns. A editora registra tradução para mais de cinquenta línguas.",
+    "fontes": [
+      "taberner-ficcao-alema-1990",
+      "diogenes-schlink"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-1998-historias-simples",
+    "titulo": "Histórias simples",
+    "tituloOriginal": "Simple Storys",
+    "autor": "Ingo Schulze",
+    "data": "1998",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Livro de Ingo Schulze publicado em 1998: 29 histórias encadeadas sobre moradores de Altenburg, na Turíngia, já na Alemanha reunificada. A Literary Encyclopedia registra que a crítica de jornal o tratou como romance da unificação, resposta ficcional à revolução de 1989 no leste.",
+    "fontes": [
+      "litencyc-schulze-simple-storys",
+      "taberner-ficcao-alema-1990"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "deu-2001-austerlitz",
+    "titulo": "Austerlitz",
+    "tituloOriginal": "Austerlitz",
+    "autor": "W. G. Sebald",
+    "data": "2001",
+    "paises": [
+      "DEU"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Munique pela Hanser em 2001. Na história da ficção alemã da República de Berlim, Stuart Taberner inclui W. G. Sebald entre os autores a que dedica leitura, no debate sobre memória e o passado nazista.",
+    "fontes": [
+      "taberner-ficcao-alema-1990",
+      "vertigo-sebald-austerlitz"
+    ],
+    "eventos": []
   }
 ]

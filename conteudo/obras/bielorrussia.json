@@ -62,5 +62,56 @@
       "britannica-alexievich"
     ],
     "eventos": []
+  },
+  {
+    "id": "blr-1891-dudka-bielorrussa",
+    "titulo": "A flauta bielorrussa",
+    "tituloOriginal": "Дудка беларуская",
+    "autor": "Francišak Bahuševič",
+    "data": "1891",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas em bielorrusso saída no outono de 1891 em Cracóvia, então na Áustria, na tipografia de Władysław Anczyc, sob o pseudônimo Maciej Buračok. Os versos falam do camponês e pedem que o povo não abandone a própria língua. Costuma ser apontada como texto de fundação do renascimento nacional, com o território no Império Russo.",
+    "fontes": [
+      "mcmillin-literatura-bielorrussa",
+      "erostrate-dudka-bielorrussa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blr-1908-zhaleika",
+    "titulo": "A pequena flauta",
+    "tituloOriginal": "Жалейка",
+    "autor": "Yanka Kupala",
+    "data": "1908",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Yanka Kupala, impresso em São Petersburgo em 1908. A biblioteca Skaryna, em Londres, guarda essa edição. A Britannica inclui Kupala entre os poetas do início do século XX ligados ao jornal Nasha Niva, saído em Vilnius entre 1906 e 1916, sob o Império Russo.",
+    "fontes": [
+      "britannica-belarus-literatura",
+      "skaryna-biblioteca-bielorrussa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "blr-1914-vianok",
+    "titulo": "A grinalda",
+    "tituloOriginal": "Вянок",
+    "autor": "Maksim Bahdanovich",
+    "data": "1914",
+    "paises": [
+      "BLR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Único livro de poemas de Maksim Bahdanovich publicado em vida. Os Arquivos da Bielorrússia datam a saída no início de 1914, na tipografia de Martsin Kukhta, em Vilnius, com 1913 na folha de rosto. Reúne quase cem poemas curtos e dois longos. A Britannica o lista entre os poetas do início do século XX.",
+    "fontes": [
+      "britannica-belarus-literatura",
+      "archives-belarus-bahdanovich"
+    ],
+    "eventos": []
   }
 ]

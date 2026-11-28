@@ -78,5 +78,21 @@
       "brash-which-way-1996"
     ],
     "eventos": []
+  },
+  {
+    "id": "png-1910-contos-de-fadas-da-papua",
+    "titulo": "Contos de fadas da Papua",
+    "tituloOriginal": "Papuan Fairy Tales",
+    "autor": "tradição oral, registrada por Annie Ker",
+    "data": "1910",
+    "paises": [
+      "PNG"
+    ],
+    "genero": "oral",
+    "textoMdx": "Annie Ker publicou em Londres, em 1910, pela Macmillan, contos ouvidos numa aldeia da costa nordeste de Papua, onde viveu nove anos numa casa de missão. Os narradores chamavam essas histórias de virarautua. Ela anota que não havia registro escrito delas. Papua era então o nome do território que a Austrália administrava desde 1906.",
+    "fontes": [
+      "ker-contos-fadas-papua-1910"
+    ],
+    "eventos": []
   }
 ]

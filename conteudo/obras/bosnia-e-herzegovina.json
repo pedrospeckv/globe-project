@@ -45,5 +45,90 @@
       "rakic-dickey-death-dervish-1996"
     ],
     "eventos": []
+  },
+  {
+    "id": "bih-1404-codice-de-hval",
+    "titulo": "Códice de Hval",
+    "tituloOriginal": "Hvalov zbornik",
+    "autor": "Hval",
+    "data": "1404",
+    "paises": [
+      "BIH"
+    ],
+    "genero": "sagrado",
+    "textoMdx": "Manuscrito copiado em 1404 pelo krstjanin Hval, em bosančica, para o duque Hrvoje Vukčić Hrvatinić. Reúne Novo Testamento, saltério, cânticos e alguns textos apócrifos, passados de um modelo em glagolítico. É um livro da Igreja da Bósnia no fim do reino medieval.",
+    "fontes": [
+      "hrvatska-enciklopedija-hval"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bih-1898-torrao-verde",
+    "titulo": "O torrão verde",
+    "tituloOriginal": "Zeleno busenje",
+    "autor": "Edhem Mulabdić",
+    "data": "1898",
+    "paises": [
+      "BIH",
+      "HRV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Edhem Mulabdić, de 1898, sob a administração austro-húngara. Retrata a vida patriarcal da comunidade muçulmana. O autor, nascido em Maglaj, ensinava em Sarajevo e editava revistas como Bošnjak e Behar, no esforço de organizar a vida cultural muçulmana da província.",
+    "fontes": [
+      "hrvatska-enciklopedija-mulabdic"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bih-1904-texugo-perante-o-tribunal",
+    "titulo": "O texugo perante o tribunal",
+    "tituloOriginal": "Jazavac pred sudom",
+    "autor": "Petar Kočić",
+    "data": "1904",
+    "paises": [
+      "BIH",
+      "SRB"
+    ],
+    "genero": "conto",
+    "textoMdx": "Sátira de 1904 de Petar Kočić, nascido em Stričići, perto de Banja Luka. O texugo levado a juízo é o mote para o camponês bósnio diante da ocupação austríaca. Integra as histórias em que Kočić trata do sofrimento do sertanejo sob a administração de Viena.",
+    "fontes": [
+      "hrvatska-enciklopedija-kocic"
+    ],
+    "eventos": [
+      "bih-1878-ocupacao-austro-hungara"
+    ]
+  },
+  {
+    "id": "bih-1994-marlboro-de-sarajevo",
+    "titulo": "Marlboro de Sarajevo",
+    "tituloOriginal": "Sarajevski Marlboro",
+    "autor": "Miljenko Jergović",
+    "data": "1994",
+    "paises": [
+      "BIH",
+      "HRV"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Miljenko Jergović, publicada em 1994. O autor, nascido em Sarajevo, vivia na Croácia desde 1992. As histórias curtas têm no centro a Sarajevo da guerra e a Bósnia desses anos, ao lado da biografia de quem deixou a cidade.",
+    "fontes": [
+      "hrvatska-enciklopedija-jergovic"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bih-2011-livro-do-una",
+    "titulo": "O livro do Una",
+    "tituloOriginal": "Knjiga o Uni",
+    "autor": "Faruk Šehić",
+    "data": "2011",
+    "paises": [
+      "BIH"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Faruk Šehić, de 2011. Um veterano da guerra de 1992 a 1995 tenta recompor a vida numa cidade destruída, entre a infância no rio Una, a linha de frente e o cotidiano depois dos combates. Šehić, de Bihać, lutou no Exército da Bósnia e Herzegovina.",
+    "fontes": [
+      "eupl-livro-do-una"
+    ],
+    "eventos": []
   }
 ]

@@ -46,5 +46,53 @@
       "britannica-le-passe-simple"
     ],
     "eventos": []
+  },
+  {
+    "id": "mar-1224-al-mujib",
+    "titulo": "O livro agradável da história do Magreb",
+    "tituloOriginal": "Kitab al-mujib fi talkhis akhbar ahl al-Maghrib",
+    "autor": "Abd al-Wahid al-Marrakushi",
+    "data": "1224",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Concluído em 1224 por Abd al-Wahid al-Marrakushi, nascido em Marraquexe. Resume, com casos e anedotas, o Magreb dos almorávidas e dos almóadas e um trecho do al-Andalus, para quem ele dizia não suportar os tratados longos.",
+    "fontes": [
+      "princeton-pensamento-politico-islamico"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mar-1894-al-istiqsa",
+    "titulo": "Livro da investigação sobre as dinastias do Magreb extremo",
+    "tituloOriginal": "Kitab al-Istiqsa li-akhbar duwal al-Maghrib al-Aqsa",
+    "autor": "Ahmad ibn Khalid al-Nasiri",
+    "data": "1894",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica do Marrocos, da conquista muçulmana ao reinado de Abdelaziz, impressa no Cairo em 1894. Ahmad al-Nasiri, de Salé, escreveu ainda sob o sultanato alauita, antes do protetorado, e foi o primeiro historiador marroquino a citar fontes europeias.",
+    "fontes": [
+      "abun-nasr-maghrib"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mar-1985-crianca-de-areia",
+    "titulo": "A criança de areia",
+    "tituloOriginal": "L'Enfant de sable",
+    "autor": "Tahar Ben Jelloun",
+    "data": "1985",
+    "paises": [
+      "MAR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1985, em francês. Narra uma menina criada como menino numa família marroquina. Com ele Tahar Ben Jelloun, nascido em Fez, passou a ser lido fora do país, no reinado de Hassan II.",
+    "fontes": [
+      "britannica-ben-jelloun"
+    ],
+    "eventos": []
   }
 ]

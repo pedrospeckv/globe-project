@@ -45,5 +45,70 @@
       "bnf-dubravka-ugresic"
     ],
     "eventos": []
+  },
+  {
+    "id": "hrv-1943-jama",
+    "titulo": "A cova",
+    "tituloOriginal": "Jama",
+    "autor": "Ivan Goran Kovačić",
+    "data": "1943",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Ivan Goran Kovačić escrito no início de 1943 e lido em 10 de fevereiro, em Livno, na Bósnia, aos feridos da 1ª Divisão Proletária. O autor tinha deixado Zagreb ocupada pelos Ustaše em 1942. Na primeira pessoa, o texto fala de vítimas mortas e jogadas numa cova sob a ocupação. Uma edição ilustrada de guerra saiu em 1944.",
+    "fontes": [
+      "britannica-literatura-croata",
+      "weristwalter-jama"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hrv-1954-maravilha-do-po",
+    "titulo": "A maravilha do pó",
+    "tituloOriginal": "Divota prašine",
+    "autor": "Vjekoslav Kaleb",
+    "data": "1954",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Vjekoslav Kaleb publicado em 1954. A história da literatura croata na Britannica o põe, com Kiklop, na prosa que depois do rompimento da Iugoslávia com a União Soviética em 1948 voltou a escrever sobre a guerra e a sociedade croata do tempo.",
+    "fontes": [
+      "britannica-literatura-croata"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hrv-1955-oliveira-negra",
+    "titulo": "A oliveira negra",
+    "tituloOriginal": "Crna maslina",
+    "autor": "Vesna Parun",
+    "data": "1955",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Vesna Parun publicada em 1955. No panorama da literatura croata depois de 1948, a Britannica aponta Crna maslina como o livro pelo qual essa poeta foi sobretudo reconhecida.",
+    "fontes": [
+      "britannica-literatura-croata"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "hrv-1965-ciclope",
+    "titulo": "O ciclope",
+    "tituloOriginal": "Kiklop",
+    "autor": "Ranko Marinković",
+    "data": "1965",
+    "paises": [
+      "HRV"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Ranko Marinković publicado em 1965. A Britannica o situa na prosa croata que, no clima menos fechado depois do rompimento com a União Soviética em 1948, voltou a tratar da guerra e da sociedade do país.",
+    "fontes": [
+      "britannica-literatura-croata"
+    ],
+    "eventos": []
   }
 ]

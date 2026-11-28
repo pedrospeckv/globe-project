@@ -190,5 +190,57 @@
       "nobel-elytis"
     ],
     "eventos": []
+  },
+  {
+    "id": "grc-1824-hino-a-liberdade",
+    "titulo": "Hino à liberdade",
+    "tituloOriginal": "Ὕμνος εἰς τὴν Ἐλευθερίαν",
+    "autor": "Dionysios Solomos",
+    "data": "1824",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Dionysios Solomos concluído em maio de 1823 em Zakynthos e impresso em Missolonghi em 1824, durante a guerra contra o Império Otomano. Em 158 estrofes, percorre o levante de 1821. Os dois primeiros quartetos são, desde 1864, o hino nacional da Grécia.",
+    "fontes": [
+      "beaton-literatura-grega-moderna"
+    ],
+    "eventos": [
+      "grc-1821-inicio-independencia"
+    ]
+  },
+  {
+    "id": "grc-1824-lira",
+    "titulo": "A lira",
+    "tituloOriginal": "Λύρα",
+    "autor": "Andreas Kalvos",
+    "data": "1824",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Dez odes de Andreas Kalvos publicadas em Genebra em 1824. Nascido em Zakynthos, ele as compôs no exílio, depois de ser expulso de Florença em 1821, entre filo-helenos da cidade. O livro sai antes de ele desembarcar em Náuplia, em 1826, com a guerra ainda sem desfecho.",
+    "fontes": [
+      "beaton-literatura-grega-moderna"
+    ],
+    "eventos": [
+      "grc-1821-inicio-independencia"
+    ]
+  },
+  {
+    "id": "grc-1834-leandro",
+    "titulo": "Leandro",
+    "tituloOriginal": "Ὁ Λέανδρος",
+    "autor": "Panagiotis Soutsos",
+    "data": "1834",
+    "paises": [
+      "GRC"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance epistolar de Panagiotis Soutsos publicado em 1834, no reinado de Otto. Nascido em Constantinopla, ele chegou à Grécia em 1825. O livro segue o modelo das cartas de Werther e de Jacopo Ortis. A crítica costuma apontá-lo como o primeiro romance do Estado grego independente.",
+    "fontes": [
+      "beaton-literatura-grega-moderna"
+    ],
+    "eventos": []
   }
 ]

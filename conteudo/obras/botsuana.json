@@ -46,5 +46,37 @@
       "uow-postcolonialism-unity-dow"
     ],
     "eventos": []
+  },
+  {
+    "id": "bwa-1945-motswasele-ii",
+    "titulo": "Motswasele II",
+    "tituloOriginal": "Motswasele II",
+    "autor": "Leetile Disang Raditladi",
+    "data": "1945",
+    "paises": [
+      "BWA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Drama histórico em setswana de Leetile Disang Raditladi, de Serowe, publicado em 1945 pela Witwatersrand University Press, na série Bantu Treasury. Motswasele e Moruakgomo disputam o trono kwena, e a peça examina o que faz um bom chefe. Sai no protetorado, quando os britânicos governavam por meio dos chefes tswana.",
+    "fontes": [
+      "wits-motswasele-ii-2022"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "bwa-1957-as-mortes-do-amor",
+    "titulo": "As mortes do amor",
+    "tituloOriginal": "Dintshontsho tsa lorato",
+    "autor": "Leetile Disang Raditladi",
+    "data": "1957",
+    "paises": [
+      "BWA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Tragédia em versos de Leetile Disang Raditladi, publicada em Joanesburgo pela Bona Press em 1957. Sakoma não pode casar com Mmamotia porque é estrangeiro entre os bangwato, cujo costume veda esse casamento. O conflito se passa no protetorado, sob a chefia tswana.",
+    "fontes": [
+      "raditladi-dintshontsho-1957"
+    ],
+    "eventos": []
   }
 ]

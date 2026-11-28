@@ -68,5 +68,24 @@
     "eventos": [
       "afg-2001-queda-taliba-cabul"
     ]
+  },
+  {
+    "id": "afg-1985-lagrimas-e-sangue",
+    "titulo": "Lágrimas e gotas de sangue",
+    "tituloOriginal": "Ashka-vo khunha",
+    "autor": "Khalilollah Khalili",
+    "data": "1985",
+    "paises": [
+      "AFG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Coletânea de poemas de Khalilollah Khalili publicada em 1985, quando ele escrevia no exílio pela retirada das tropas soviéticas. Mateusz Kłagisz a situa na literatura afegã de resistência. O poeta, nascido em Cabul, morreu em Islamabad em 1987.",
+    "fontes": [
+      "klagi-khalili-2021",
+      "ahmadi-literatura-persa-afeganistao"
+    ],
+    "eventos": [
+      "afg-1979-invasao-sovietica"
+    ]
   }
 ]

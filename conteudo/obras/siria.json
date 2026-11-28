@@ -112,5 +112,21 @@
       "yale-wannous-sentence-to-hope"
     ],
     "eventos": []
+  },
+  {
+    "id": "syr-1937-al-naham",
+    "titulo": "A cobiça",
+    "tituloOriginal": "al-Naham",
+    "autor": "Shakib al-Jabiri",
+    "data": "1937",
+    "paises": [
+      "SYR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Shakib al-Jabiri publicado em 1937, sob o mandato francês. Histórias da literatura síria o registram como marco da ficção moderna do país, na geração que, a partir dos anos 1930, passou a escrever romance e conto. O título árabe designa a cobiça.",
+    "fontes": [
+      "meisami-starkey-literatura-arabe"
+    ],
+    "eventos": []
   }
 ]

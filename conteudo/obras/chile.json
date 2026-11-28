@@ -140,5 +140,39 @@
       "britannica-roberto-bolano"
     ],
     "eventos": []
+  },
+  {
+    "id": "chl-1812-aurora-de-chile",
+    "titulo": "Aurora do Chile",
+    "tituloOriginal": "Aurora de Chile",
+    "autor": "Camilo Henríquez",
+    "data": "1812-02-13",
+    "paises": [
+      "CHL"
+    ],
+    "genero": "ensaio",
+    "textoMdx": "O primeiro jornal impresso no Chile saiu em Santiago em 13 de fevereiro de 1812, dirigido por Camilo Henríquez. O texto de abertura trata a imprensa como instrumento de ilustração depois de três séculos de silêncio. Em 1812 e 1813, Henríquez usa o jornal para defender a independência do país.",
+    "fontes": [
+      "collier-sater-chile"
+    ],
+    "eventos": [
+      "chl-1810-primeira-junta"
+    ]
+  },
+  {
+    "id": "chl-1860-don-guillermo",
+    "titulo": "Dom Guilherme",
+    "tituloOriginal": "Don Guillermo",
+    "autor": "José Victorino Lastarria",
+    "data": "1860",
+    "paises": [
+      "CHL"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de José Victorino Lastarria impresso em Santiago em 1860, na Imprenta del Correo, com o subtítulo Historia contemporánea. Liberal da Sociedade Literária de 1842, Lastarria publica o livro no fim da república conservadora, depois da prisão de 1850 e do exílio no Peru em seguida à revolta de 1851.",
+    "fontes": [
+      "collier-sater-chile"
+    ],
+    "eventos": []
   }
 ]

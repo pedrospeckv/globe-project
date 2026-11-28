@@ -46,5 +46,54 @@
       "vle-mnacko"
     ],
     "eventos": []
+  },
+  {
+    "id": "svk-863-proglas",
+    "titulo": "Prólogo aos Evangelhos",
+    "tituloOriginal": "Proglas",
+    "autor": "Constantino, o Filósofo (Cirilo)",
+    "data": "863",
+    "paises": [
+      "SVK",
+      "CZE"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Prólogo em verso à tradução eslava dos quatro Evangelhos. O Centro Literário Eslovaco atribui-o a Constantino, o Filósofo (Cirilo). A nota do centro liga o sétimo milênio citado no poema ao ano de 863, quando ele e Metódio chegaram à Morávia.",
+    "fontes": [
+      "litcentrum-proglas"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svk-1940-tres-cavalos-castanhos",
+    "titulo": "Três cavalos castanhos",
+    "tituloOriginal": "Tri gaštanové kone",
+    "autor": "Margita Figuli",
+    "data": "1940",
+    "paises": [
+      "SVK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Margita Figuli publicada em 1940, durante o Estado Eslovaco. O Centro Literário Eslovaco aponta Três cavalos castanhos como texto do naturismo eslovaco, no conflito entre as normas tiradas da natureza e as impostas pela civilização.",
+    "fontes": [
+      "litcentrum-figuli"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "svk-2008-plano-de-despedida",
+    "titulo": "Plano de despedida",
+    "tituloOriginal": "Plán odprevádzania",
+    "autor": "Jana Beňová",
+    "data": "2008",
+    "paises": [
+      "SVK"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado na primavera de 2008 pela editora L.C.A., em Bratislava, com o subtítulo Café Hyena. Elza vive num prédio de Petržalka com Ian, sem emprego numa agência de publicidade. O prêmio da União Europeia descreve dois casais que partilham uma bolsa estranha para viver como quiserem.",
+    "fontes": [
+      "premio-ue-benova"
+    ],
+    "eventos": []
   }
 ]

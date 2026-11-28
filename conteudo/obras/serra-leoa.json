@@ -82,5 +82,37 @@
       "currey-literatura-serra-leoa-2025"
     ],
     "eventos": []
+  },
+  {
+    "id": "sle-1960-o-africano",
+    "titulo": "O africano",
+    "tituloOriginal": "The African",
+    "autor": "William Conton",
+    "data": "1960",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance publicado em Londres pela Heinemann em 1960, último ano completo antes da independência da Serra Leoa. Acompanha um estudante africano na Inglaterra e a decisão de enfrentar o apartheid na África do Sul. Conton, educador nascido em Bathurst, era de família crioula da Serra Leoa.",
+    "fontes": [
+      "gikandi-enciclopedia-literatura-africana"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "sle-1960-kossoh-town-boy",
+    "titulo": "O menino de Kossoh Town",
+    "tituloOriginal": "Kossoh Town Boy",
+    "autor": "Robert Wellesley Cole",
+    "data": "1960",
+    "paises": [
+      "SLE"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Autobiografia publicada em Cambridge pela Cambridge University Press em 1960. Wellesley Cole nasceu em Freetown em 1907, quando a cidade era colônia britânica, e o título nomeia Kossoh Town. O livro sai no último ano completo antes da independência de 1961.",
+    "fontes": [
+      "green-odnb-wellesley-cole"
+    ],
+    "eventos": []
   }
 ]

@@ -46,5 +46,37 @@
       "britannica-agatha-moudio"
     ],
     "eventos": []
+  },
+  {
+    "id": "cmr-2016-eis-os-sonhadores",
+    "titulo": "Eis os sonhadores",
+    "tituloOriginal": "Behold the Dreamers",
+    "autor": "Imbolo Mbue",
+    "data": "2016-08-23",
+    "paises": [
+      "CMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Imbolo Mbue, nascida em Limbé, no litoral anglófono do Camarões, publicado em Nova York pela Random House em agosto de 2016. Acompanha um casal camaronês na cidade durante a crise financeira de 2008. A greve que abriu a crise anglófona começou em outubro daquele ano.",
+    "fontes": [
+      "maloney-mbue-sonhadores"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cmr-2020-as-impacientes",
+    "titulo": "As impacientes",
+    "tituloOriginal": "Les Impatientes",
+    "autor": "Djaïli Amadou Amal",
+    "data": "2020",
+    "paises": [
+      "CMR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Djaïli Amadou Amal publicado em Paris em 2020 pelas edições Emmanuelle Collas. A autora, fulani de Maroua, no extremo norte do Camarões, escreve sobre o casamento e a poligamia na sociedade fulani. O livro recebeu nesse ano o Goncourt dos liceístas.",
+    "fontes": [
+      "leyris-impatientes-monde"
+    ],
+    "eventos": []
   }
 ]

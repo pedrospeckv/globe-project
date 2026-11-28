@@ -48,5 +48,40 @@
       "britannica-njegos"
     ],
     "eventos": []
+  },
+  {
+    "id": "mne-1901-exemplos-de-humanidade",
+    "titulo": "Exemplos de humanidade e bravura",
+    "tituloOriginal": "Primjeri čojstva i junaštva",
+    "autor": "Marko Miljanov",
+    "data": "1901",
+    "paises": [
+      "MNE"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Saiu em Belgrado em 1901, depois da morte de Marko Miljanov, chefe do clã Kuči, que aprendera a escrever já tarde. Reúne casos de honra e bravura dos montanheses nas guerras do principado contra os otomanos.",
+    "fontes": [
+      "djukanovic-dicionario-montenegro"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "mne-1957-montanha-dos-gritos",
+    "titulo": "A montanha dos gritos",
+    "tituloOriginal": "Lelejska gora",
+    "autor": "Mihailo Lalić",
+    "data": "1957",
+    "paises": [
+      "MNE",
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de 1957, reescrito em 1962, sobre a guerra na montanha entre partisans e chetniks depois do levante de 1941 contra a ocupação italiana. Mihailo Lalić nasceu em Trepča, no nordeste do Montenegro, e fez desse conflito o centro da prosa.",
+    "fontes": [
+      "elizabeth-roberts-montenegro"
+    ],
+    "eventos": [
+      "mne-1941-levante"
+    ]
   }
 ]
