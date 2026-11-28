@@ -100,6 +100,13 @@ export const FatiaLocal = z
      * e apagá-la tornaria a correção irreproduzível.
      */
     substitui: z.string().regex(/^(bc)?[1-9]\d*$/).optional(),
+    /**
+     * Até quando alguém conferiu que nenhuma fronteira reconhecida mudou depois
+     * desta fatia, no formato `AAAA-MM`. Só faz sentido na mais recente: sem ela
+     * o mapa de hoje diz "8 anos antes" sobre fronteiras que não mudaram. A
+     * conferência em si mora na `nota`, que tem de dizer o que foi olhado.
+     */
+    conferidaAte: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/, "use AAAA-MM").optional(),
     atribuicao: Atribuicao,
   })
   /*
@@ -219,6 +226,7 @@ export interface EntradaDeIndice {
   ano: number;
   local?: boolean;
   hash?: string;
+  conferidaAte?: string;
 }
 
 /**
@@ -256,6 +264,13 @@ export function conferirFatiasLocais(
     if (!fs.existsSync(path.join(destino, "locais", `${entrada.nome}.json`))) {
       problemas.push(`fatia local ${entrada.nome}: falta o TopoJSON construído`);
       continue;
+    }
+    if (noIndice.conferidaAte !== entrada.conferidaAte) {
+      problemas.push(
+        `fatia local ${entrada.nome}: conferidaAte no manifesto ` +
+          `(${entrada.conferidaAte ?? "nenhuma"}) difere do índice ` +
+          `(${noIndice.conferidaAte ?? "nenhuma"}) — reconstrua com \`--locais\``
+      );
     }
     const atual = hashDoArquivo(origem);
     if (noIndice.hash !== atual) {

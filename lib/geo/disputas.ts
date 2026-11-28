@@ -102,6 +102,21 @@ export const DISPUTAS: readonly Disputa[] = [
     nota:
       "O principado de Jammu e Caxemira aderiu à Índia em outubro de 1947, sob invasão, e a guerra que se seguiu terminou numa linha de cessar-fogo em 1949 que nenhuma das partes reconhece como fronteira. O território é administrado hoje por três Estados: Índia no vale e em Jammu, Paquistão no Azad Caxemira e no Gilgit-Baltistão, China no Aksai Chin e no vale de Shaksgam. Houve novas guerras em 1965 e 1999 e confrontos recorrentes na Linha de Controle. Em 2019 a Índia revogou o estatuto especial do território e o dividiu em duas unidades administradas diretamente por Délhi; Paquistão e China contestaram a medida. A base cartográfica deste atlas não separa a região em polígono próprio — ela vem fundida ao corpo da Índia e ao da China —, e por isso o mapa marca a Caxemira com um alfinete e não com uma área. Desenhar a Linha de Controle à mão seria decidir, num traço, exatamente o que está em disputa.",
   },
+  {
+    /*
+     * Alfinete e não recorte pelo mesmo motivo da Caxemira: a base desenha a
+     * Ucrânia inteira num polígono só, e a linha de frente muda — desenhá-la
+     * seria fixar no mapa uma posição militar de um dia qualquer.
+     */
+    id: "ucrania-2022",
+    recorte: "nenhum",
+    nome: "Donetsk, Luhansk, Zaporíjia e Kherson",
+    centro: [37.5, 47.6],
+    paises: ["UKR", "RUS"],
+    desde: "2022-09-30",
+    nota:
+      "Depois da invasão de fevereiro de 2022, a Rússia declarou em 30 de setembro de 2022 a anexação de quatro províncias ucranianas — Donetsk, Luhansk, Zaporíjia e Kherson —, após referendos realizados sob ocupação militar, sem controlar nenhuma delas por inteiro. A Resolução ES-11/4 da Assembleia Geral da ONU, de 12 de outubro de 2022, condenou as anexações e as declarou sem validade, com 143 votos a favor, 5 contra e 35 abstenções. A base cartográfica deste atlas desenha a Ucrânia num polígono só, nas fronteiras reconhecidas, e por isso o mapa marca a região com um alfinete e não com uma área: desenhar a linha de frente seria fixar como fronteira uma posição militar que muda.",
+  },
 ];
 
 /** Países do atlas envolvidos numa disputa, seja qual for o tipo dela. */

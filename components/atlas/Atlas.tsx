@@ -40,6 +40,7 @@ import {
   fatiaPara,
   proximaFatia,
   precisaoBaixa,
+  rotuloDaConferencia,
   rotuloDaFatia,
   type Fatia,
 } from "@/lib/geo/fatias";
@@ -1404,7 +1405,14 @@ export function Atlas({
           desta data" no mesmo tom em que diria "900 anos", e com vão mediano de
           70 anos entre fatias isso apresentava o dado como melhor do que é.
         */}
-        {faixa === "exata" ? (
+        {faixa === "exata" && fatiaAtual.conferidaAte && tempo >= fatiaAtual.ano + 1 ? (
+          <>
+            Fronteiras de{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
+            , sem mudança reconhecida até{" "}
+            <span className="font-mono">{rotuloDaConferencia(fatiaAtual.conferidaAte)}</span>.
+          </>
+        ) : faixa === "exata" ? (
           <>
             Fronteiras de{" "}
             <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
@@ -1414,6 +1422,12 @@ export function Atlas({
           <>
             Fronteiras de{" "}
             <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
+            {fatiaAtual.conferidaAte && (
+              <>
+                , conferidas até{" "}
+                <span className="font-mono">{rotuloDaConferencia(fatiaAtual.conferidaAte)}</span>
+              </>
+            )}
             , {defasagem} {defasagem === 1 ? "ano" : "anos"} antes desta data.
           </>
         ) : faixa === "distante" ? (

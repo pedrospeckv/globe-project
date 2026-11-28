@@ -37,6 +37,31 @@
         "url": "https://www.naturalearthdata.com/",
         "licenca": "domínio público"
       }
+    },
+    {
+      "nome": "2019",
+      "ano": 2019,
+      "arquivo": "2019.geojson",
+      "nota": "A fatia de 2018 com um nome trocado e nenhuma coordenada nova: 'Macedonia' vira 'North Macedonia', o nome adotado pelo Acordo de Prespa, em vigor desde 12 de fevereiro de 2019. A fronteira do país não mudou; só o nome. Reprodução: copiar 2018.geojson, trocar a propriedade n da feição 'Macedonia' e ordenar por nome.",
+      "atribuicao": {
+        "fonte": "Natural Earth 4.1.0, Admin 0 countries 1:110m, via world-atlas, com nome atualizado pelo atlas",
+        "autor": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/",
+        "licenca": "domínio público"
+      }
+    },
+    {
+      "nome": "2022",
+      "ano": 2022,
+      "arquivo": "2022.geojson",
+      "conferidaAte": "2026-11",
+      "nota": "A fatia de 2019 com mais um nome trocado e nenhuma coordenada nova: 'Turkey' vira 'Türkiye', grafia que a ONU passou a usar em junho de 2022 a pedido do governo turco. CONFERÊNCIA até novembro de 2026: desde o Sudão do Sul, em julho de 2011, nenhum Estado novo entrou na ONU e nenhuma fronteira entre Estados mudou com reconhecimento internacional, então esta geometria continua sendo a de hoje. O que mudou foi de fato, não de direito, e o atlas trata como disputa e não como fronteira: a anexação de Donetsk, Luhansk, Zaporíjia e Kherson declarada pela Rússia em setembro de 2022 (ver lib/geo/disputas.ts); Nagorno-Karabakh, que voltou ao controle do Azerbaijão em setembro de 2023 e que esta base nunca desenhou separado; e o reconhecimento da Somalilândia por Israel em dezembro de 2025, o primeiro por um membro da ONU, que não muda o mapa porque a base já desenha a Somalilândia como polígono próprio. Reprodução: copiar 2019.geojson, trocar a propriedade n da feição 'Turkey' e ordenar por nome.",
+      "atribuicao": {
+        "fonte": "Natural Earth 4.1.0, Admin 0 countries 1:110m, via world-atlas, com nomes atualizados pelo atlas",
+        "autor": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/",
+        "licenca": "domínio público"
+      }
     }
   ]
 }

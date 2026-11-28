@@ -43,8 +43,37 @@ export interface FatiaIndice {
   local?: boolean;
   /** Impressão digital do `.geojson` de origem. Só nas locais. */
   hash?: string;
+  /**
+   * Até quando (`AAAA-MM`) se conferiu que nenhuma fronteira reconhecida mudou
+   * depois desta fatia. Ver a `nota` dela em `conteudo/fatias/manifesto.json`.
+   */
+  conferidaAte?: string;
   /** Procedência própria. Ausente quer dizer a do upstream. */
   atribuicao?: Atribuicao;
+}
+
+/** `2026-11` vira 2026,83: o começo do mês, que é o que a conferência garante. */
+function anoDaConferencia(c: string): number {
+  const [ano, mes] = c.split("-").map(Number);
+  return ano + (mes - 1) / 12;
+}
+
+const MESES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+
+/** `2026-11` vira "nov. 2026", para a legenda do mapa. */
+export function rotuloDaConferencia(c: string): string {
+  const [ano, mes] = c.split("-").map(Number);
+  return `${MESES[mes - 1]} ${ano}`;
+}
+
+/**
+ * Até onde a fatia vale: o ano dela, ou o fim da conferência se houver uma.
+ *
+ * Sem isto a fatia de 2022 aparecia "4 anos antes" em 2026 sobre fronteiras
+ * que não mudaram — defasagem medida, mas falsa como aviso.
+ */
+export function validaAte(f: FatiaIndice): number {
+  return f.conferidaAte ? Math.max(f.ano, anoDaConferencia(f.conferidaAte)) : f.ano;
 }
 
 export interface PropsFatia {
@@ -155,7 +184,7 @@ export function fatiaPara(anoFrac: number): FatiaIndice {
  * detalhe, 900 anos entre duas fatias antigas é outra conversa.
  */
 export function defasagemDaFatia(anoFrac: number): number {
-  return Math.max(0, Math.round(anoFrac - fatiaPara(anoFrac).ano));
+  return Math.max(0, Math.round(anoFrac - validaAte(fatiaPara(anoFrac))));
 }
 
 /**

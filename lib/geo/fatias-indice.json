@@ -530,6 +530,41 @@
         "url": "https://www.naturalearthdata.com/",
         "licenca": "domínio público"
       }
+    },
+    {
+      "nome": "2019",
+      "ano": 2019,
+      "feicoes": 177,
+      "bytes": 170069,
+      "precisoes": {
+        "3": 177
+      },
+      "local": true,
+      "hash": "e88a1b5f7b6e",
+      "atribuicao": {
+        "fonte": "Natural Earth 4.1.0, Admin 0 countries 1:110m, via world-atlas, com nome atualizado pelo atlas",
+        "autor": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/",
+        "licenca": "domínio público"
+      }
+    },
+    {
+      "nome": "2022",
+      "ano": 2022,
+      "feicoes": 177,
+      "bytes": 170071,
+      "precisoes": {
+        "3": 177
+      },
+      "local": true,
+      "hash": "2937b55f78e4",
+      "atribuicao": {
+        "fonte": "Natural Earth 4.1.0, Admin 0 countries 1:110m, via world-atlas, com nomes atualizados pelo atlas",
+        "autor": "Natural Earth",
+        "url": "https://www.naturalearthdata.com/",
+        "licenca": "domínio público"
+      },
+      "conferidaAte": "2026-11"
     }
   ]
 }

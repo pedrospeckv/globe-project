@@ -181,6 +181,8 @@ interface Entrada {
   local?: boolean;
   /** Impressão digital do `.geojson` de origem, só nas locais. */
   hash?: string;
+  /** Até quando se conferiu que nada mudou depois desta fatia (`AAAA-MM`). */
+  conferidaAte?: string;
   /** Procedência própria; ausente quer dizer a do upstream. */
   atribuicao?: Atribuicao;
 }
@@ -298,6 +300,7 @@ async function converterLocal(entrada: FatiaLocal): Promise<Entrada> {
     precisoes: contarPrecisoes(colecao),
     local: true,
     hash: hashDoArquivo(path.join(PASTA_LOCAIS, entrada.arquivo)),
+    conferidaAte: entrada.conferidaAte,
     atribuicao: entrada.atribuicao,
   };
 }
@@ -401,6 +404,7 @@ async function main() {
       /* Só nas locais, e é por isso que o runtime consegue creditar a fonte
          certa em vez de atribuir tudo ao upstream. */
       ...(e.local ? { local: true, hash: e.hash, atribuicao: e.atribuicao } : {}),
+      ...(e.conferidaAte ? { conferidaAte: e.conferidaAte } : {}),
     })),
   };
   await fs.writeFile(INDICE, `${JSON.stringify(indice, null, 2)}\n`, "utf8");

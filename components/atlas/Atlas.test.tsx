@@ -364,9 +364,13 @@ describe("Atlas", () => {
    */
   it("declara de que ano é a fronteira do fundo", () => {
     const { container, irPara } = montar();
-    /* 2018 é a fatia de geometria própria, a mais recente do índice. */
-    expect(container.textContent).toMatch(/Fronteiras de 2018/);
-    expect(container.textContent).toMatch(/9 anos antes desta data/);
+    /*
+     * 2022 é a fatia mais recente, conferida até nov. 2026: hoje o aviso diz até
+     * quando ela foi conferida, e não "N anos antes" sobre fronteiras que não
+     * mudaram. Quando a conferência envelhecer, a defasagem volta a contar dela.
+     */
+    expect(container.textContent).toMatch(/Fronteiras de 2022/);
+    expect(container.textContent).toMatch(/até nov\. 2026/);
 
     irPara("2015");
     expect(container.textContent).toMatch(/Fronteiras de 2010, 5 anos antes/);
