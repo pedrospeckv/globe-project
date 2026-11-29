@@ -46,5 +46,23 @@
       "calvert-qodiriy-bygone-days"
     ],
     "eventos": []
+  },
+  {
+    "id": "uzb-1529-baburnama",
+    "titulo": "O livro de Babur",
+    "tituloOriginal": "Baburnama",
+    "autor": "Babur (Zahir al-Din Muhammad)",
+    "data": "1529",
+    "paises": [
+      "UZB"
+    ],
+    "genero": "memorias",
+    "textoMdx": "Memórias em turco chagatai escritas por Babur, nascido no vale de Fergana, entre cerca de 1493 e 1529. Contam a perda de Samarcanda para Muhammad Shaybani em 1501, os anos em Cabul e a campanha de Panipat, em 1526, de que saiu o Império Mogol. A prosa descreve cidades, batalhas e a vida do autor.",
+    "fontes": [
+      "britannica-babur"
+    ],
+    "eventos": [
+      "uzb-1501-shaybani"
+    ]
   }
 ]

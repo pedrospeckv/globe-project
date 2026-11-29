@@ -13181,5 +13181,170 @@
     "publicacao": "Fundación Bigott e Editorial Equinoccio, Caracas",
     "data": "2006",
     "citacao": "História da literatura venezuelana, da escrita colonial ao começo do século XXI, organizada por períodos e gêneros."
+  },
+  {
+    "id": "bnf-ngando-1948",
+    "tipo": "livro",
+    "titulo": "Ngando (le crocodile)",
+    "autor": "Paul Lomami-Tshibamba",
+    "publicacao": "G. A. Deny, Bruxelas",
+    "data": "1948",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb370860740",
+    "citacao": "Registro da Bibliothèque nationale de France da edição de Bruxelas, G. A. Deny, 1948, com o subtítulo le crocodile."
+  },
+  {
+    "id": "bnf-ngando-1982",
+    "tipo": "livro",
+    "titulo": "Ngando, seguido de Faire médicament e Légende de Londema",
+    "autor": "Paul Lomami-Tshibamba",
+    "publicacao": "Présence africaine, Paris, e Éditions Lokolé, Kinshasa",
+    "data": "1982",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb347125486",
+    "citacao": "Reedição de 1982 que reúne Ngando a outros textos do mesmo autor, impressa em Paris e em Kinshasa."
+  },
+  {
+    "id": "metailie-tram-83",
+    "tipo": "livro",
+    "titulo": "Tram 83",
+    "autor": "Fiston Mwanza Mujila",
+    "publicacao": "Éditions Métailié, Paris",
+    "data": "2014-08-21",
+    "url": "https://editions-metailie.com/livre/tram-83/",
+    "citacao": "Página da editora para o primeiro romance de Fiston Mwanza Mujila, de 21 de agosto de 2014, passado num bar de uma cidade-país de mineração."
+  },
+  {
+    "id": "bnf-congo-inc-2014",
+    "tipo": "livro",
+    "titulo": "Congo Inc. Le testament de Bismarck",
+    "autor": "In Koli Jean Bofane",
+    "publicacao": "Actes Sud, Arles",
+    "data": "2014",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb43815298s",
+    "citacao": "Registro da Bibliothèque nationale de France da edição Actes Sud, coleção Domaine français, impressa em 2014."
+  },
+  {
+    "id": "actes-sud-congo-inc",
+    "tipo": "livro",
+    "titulo": "Congo Inc. Le testament de Bismarck",
+    "autor": "In Koli Jean Bofane",
+    "publicacao": "Actes Sud, Arles",
+    "data": "2014",
+    "url": "https://www.actes-sud.fr/congo-inc",
+    "citacao": "Resumo da editora: Isookanga deixa a floresta e vai fazer negócio em Kinshasa, num retrato do Congo contemporâneo às voltas com a globalização."
+  },
+  {
+    "id": "britannica-vuk-karadzic",
+    "tipo": "livro",
+    "titulo": "Vuk Stefanović Karadžić",
+    "autor": "Encyclopædia Britannica",
+    "publicacao": "Encyclopædia Britannica",
+    "data": "2026",
+    "url": "https://www.britannica.com/biography/Vuk-Stefanovic-Karadzic",
+    "citacao": "Verbete biográfico: Srpske narodne pjesme saiu em quatro volumes entre 1823 e 1833, com poemas recolhidos na Sérvia, na Bósnia, na Croácia e em regiões vizinhas."
+  },
+  {
+    "id": "tdv-yunus-emre",
+    "tipo": "livro",
+    "titulo": "Yûnus Emre",
+    "autor": "Mustafa Tatcı",
+    "publicacao": "TDV İslâm Ansiklopedisi",
+    "data": "2013",
+    "url": "https://islamansiklopedisi.org.tr/yunus-emre",
+    "citacao": "Data a Risâletü'n-nushiyye em 707/1307, mesnevi de cerca de 600 dísticos, entre as primeiras obras originais de conselho místico escritas em turco na Anatólia."
+  },
+  {
+    "id": "tdv-asik-pasa",
+    "tipo": "livro",
+    "titulo": "Âşık Paşa",
+    "autor": "Günay Kut",
+    "publicacao": "TDV İslâm Ansiklopedisi",
+    "data": "1991",
+    "url": "https://islamansiklopedisi.org.tr/asik-pasa",
+    "citacao": "Data o Garibnâme em 730/1330, mesnevi de 12.000 dísticos em dez capítulos, escrito em turco para instruir o povo; o autor morreu em Kırşehir em 3 de novembro de 1332."
+  },
+  {
+    "id": "tdv-mevlid",
+    "tipo": "livro",
+    "titulo": "Mevlid",
+    "autor": "Hasan Aksoy",
+    "publicacao": "TDV İslâm Ansiklopedisi",
+    "data": "2004",
+    "url": "https://islamansiklopedisi.org.tr/mevlid",
+    "citacao": "Registra que Süleyman Çelebi escreveu a Vesîletü'n-necât em 812/1409 e que a tese de ser o primeiro mevlid turco é a mais difundida, embora não seja pacífica."
+  },
+  {
+    "id": "tdv-baki",
+    "tipo": "livro",
+    "titulo": "Bâkî",
+    "autor": "Mehmed Çavuşoğlu",
+    "publicacao": "TDV İslâm Ansiklopedisi",
+    "data": "1991",
+    "url": "https://islamansiklopedisi.org.tr/baki--sair",
+    "citacao": "Descreve a elegia de Bâkî a Solimão, de 1566, a subida de Selim II ao trono em 30 de setembro desse ano e o nascimento do poeta em Istambul em 933/1526-27."
+  },
+  {
+    "id": "britannica-babur",
+    "tipo": "livro",
+    "titulo": "Babur",
+    "autor": "T. G. Percival Spear",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Babur",
+    "citacao": "Verbete sobre Babur: as memórias em chagatai foram compostas entre cerca de 1493 e 1529 e narram Fergana, a perda de Samarcanda, Cabul e a campanha de Panipat."
+  },
+  {
+    "id": "ester-ekke-moor",
+    "tipo": "livro",
+    "titulo": "Ekke Moor, de August Gailit (registro bibliográfico)",
+    "autor": "E-kataloog ESTER",
+    "publicacao": "E-kataloog ESTER",
+    "url": "https://www.ester.ee/record=b1568005~S1*est",
+    "citacao": "Registro da Eesti Kirjastus, Tallinn, 1941, impresso na Tallinna Linna Trükikoda: romance de August Gailit. A edição de 1942 no mesmo catálogo está marcada como segunda impressão."
+  },
+  {
+    "id": "ester-mureliku-suuga",
+    "tipo": "livro",
+    "titulo": "Mureliku suuga, de Marie Under (registro bibliográfico)",
+    "autor": "E-kataloog ESTER",
+    "publicacao": "E-kataloog ESTER",
+    "url": "https://www.ester.ee/record=b1273052~S1*est",
+    "citacao": "Registro da Eesti Kirjastus, Tallinn, 1942, impresso na Tallinna Kirjastus- ja Trükindusühisus: poemas de Marie Under. Outro exemplar de 1942 no catálogo ESTER está marcado como segunda impressão."
+  },
+  {
+    "id": "britannica-vaino-linna",
+    "tipo": "livro",
+    "titulo": "Väinö Linna",
+    "autor": "The Information Architects of Encyclopaedia Britannica",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Vaino-Linna",
+    "citacao": "Verbete que cita a história da literatura finlandesa: Tuntematon sotilas (1954), relato da Guerra de Continuação, causou alvoroço; a trilogia Täällä Pohjantähden alla saiu de 1959 a 1962."
+  },
+  {
+    "id": "britannica-tove-jansson",
+    "tipo": "livro",
+    "titulo": "Tove Jansson",
+    "autor": "Encyclopædia Britannica",
+    "publicacao": "Encyclopædia Britannica",
+    "url": "https://www.britannica.com/biography/Tove-Jansson",
+    "citacao": "Verbete da artista finlandesa de língua sueca. Sommarboken (1972) acompanha uma menina e a avó artista num verão numa ilha do golfo da Finlândia."
+  },
+  {
+    "id": "jenkins-recuperacao-passado-africano",
+    "tipo": "livro",
+    "titulo": "The Recovery of the West African Past",
+    "autor": "Paul Jenkins (org.)",
+    "publicacao": "Basler Afrika Bibliographien",
+    "data": "1998",
+    "url": "https://archive.org/details/recoveryofwestaf0000unse",
+    "citacao": "Atas do seminário de Basileia, em outubro de 1995, pelo centenário da History of the Gold Coast and Asante, de C. C. Reindorf, e pelo pastor Samuel Johnson. Reindorf entra como pastor africano e historiador do século XIX."
+  },
+  {
+    "id": "archive-reindorf-1895",
+    "tipo": "livro",
+    "titulo": "History of the Gold Coast and Asante (edição de 1895)",
+    "autor": "Carl Christian Reindorf",
+    "publicacao": "Basel, the author",
+    "data": "1895",
+    "url": "https://archive.org/details/historyofgoldcoa00rein",
+    "citacao": "Digitalização da edição de Basileia, 1895, publicada pelo autor. O título cobre tradições e fatos de cerca de 1500 a 1860. J. G. Christaller assina a nota de quem levou o livro ao prelo."
   }
 ]

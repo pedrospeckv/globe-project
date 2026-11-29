@@ -146,5 +146,38 @@
       "britannica-artes-estonia"
     ],
     "eventos": []
+  },
+  {
+    "id": "est-1941-ekke-moor",
+    "titulo": "Ekke Moor",
+    "autor": "August Gailit",
+    "data": "1941",
+    "paises": [
+      "EST"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de August Gailit publicado em Tallinn em 1941, pela Eesti Kirjastus, e impresso na tipografia da cidade. A história da literatura estoniana o apresenta como prosador do grupo Siuru. O livro sai no ano em que a ocupação soviética de 1940 cede lugar à ocupação alemã.",
+    "fontes": [
+      "britannica-literatura-estoniana",
+      "ester-ekke-moor"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "est-1942-mureliku-suuga",
+    "titulo": "Com a boca triste",
+    "tituloOriginal": "Mureliku suuga",
+    "autor": "Marie Under",
+    "data": "1942",
+    "paises": [
+      "EST"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poemas de Marie Under publicados em Tallinn em 1942, pela Eesti Kirjastus. O título significa com a boca triste. O volume sai na ocupação alemã, depois da ocupação soviética de 1940. A história da literatura estoniana inclui Under entre os poetas da lírica.",
+    "fontes": [
+      "britannica-literatura-estoniana",
+      "ester-mureliku-suuga"
+    ],
+    "eventos": []
   }
 ]

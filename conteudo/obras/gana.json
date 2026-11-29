@@ -96,5 +96,22 @@
       "britannica-kofi-awoonor"
     ],
     "eventos": []
+  },
+  {
+    "id": "gha-1895-historia-costa-ouro",
+    "titulo": "História da Costa do Ouro e de Axante",
+    "tituloOriginal": "History of the Gold Coast and Asante",
+    "autor": "Carl Christian Reindorf",
+    "data": "1895",
+    "paises": [
+      "GHA"
+    ],
+    "genero": "cronica",
+    "textoMdx": "Crônica de Carl Christian Reindorf, pastor da Costa do Ouro, publicada em Basileia, na Suíça, em 1895, pelo próprio autor. O título declara tradições e fatos de cerca de 1500 a 1860, na Costa do Ouro e em Axante. Johann Gottlieb Christaller assinou a nota de quem levou o livro ao prelo.",
+    "fontes": [
+      "jenkins-recuperacao-passado-africano",
+      "archive-reindorf-1895"
+    ],
+    "eventos": []
   }
 ]

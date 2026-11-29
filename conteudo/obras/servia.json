@@ -78,5 +78,38 @@
       "britannica-literatura-serbia"
     ],
     "eventos": []
+  },
+  {
+    "id": "srb-1823-poemas-populares",
+    "titulo": "Poemas populares sérvios",
+    "tituloOriginal": "Srpske narodne pjesme",
+    "autor": "tradição oral, registrada por Vuk Stefanović Karadžić",
+    "data": "1823",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "oral",
+    "textoMdx": "Poemas populares sérvios recolhidos por Vuk Stefanović Karadžić e publicados em quatro volumes entre 1823 e 1833. Vuk anotou épicos e cantos que corriam de boca em boca na Sérvia, na Bósnia e no Montenegro, no tempo em que o principado sérvio conquistava autonomia diante do Império Otomano.",
+    "fontes": [
+      "britannica-vuk-karadzic",
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "srb-1910-sangue-impuro",
+    "titulo": "Sangue impuro",
+    "tituloOriginal": "Nečista krv",
+    "autor": "Borisav Stanković",
+    "data": "1910",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Borisav Stanković publicado em 1910. Sofka, filha de uma família rica e decadente de Vranje, no sul da Sérvia, é casada por dinheiro com um menino de uma família de comerciantes. O livro mostra o choque entre os costumes otomanos que restavam na cidade e a vida moderna.",
+    "fontes": [
+      "britannica-literatura-serbia"
+    ],
+    "eventos": []
   }
 ]

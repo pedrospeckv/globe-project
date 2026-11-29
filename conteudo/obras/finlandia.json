@@ -60,5 +60,53 @@
       "nobel-sillanpaa"
     ],
     "eventos": []
+  },
+  {
+    "id": "fin-1954-soldado-desconhecido",
+    "titulo": "O soldado desconhecido",
+    "tituloOriginal": "Tuntematon sotilas",
+    "autor": "Väinö Linna",
+    "data": "1954",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Väinö Linna publicado em Porvoo, na Finlândia, em 1954, pela WSOY. A Britannica o descreve como relato da Guerra de Continuação e registra que a saída do livro causou alvoroço. Aparece na república que, desde o tratado de 1948, consultava a União Soviética em matéria de segurança.",
+    "fontes": [
+      "britannica-vaino-linna"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fin-1959-estrela-polar",
+    "titulo": "Aqui sob a estrela polar",
+    "tituloOriginal": "Täällä Pohjantähden alla",
+    "autor": "Väinö Linna",
+    "data": "1959",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro volume da trilogia de Väinö Linna, publicado em 1959 pela WSOY. Os livros seguintes saíram até 1962. A Britannica o nomeia, com o romance de 1954, entre as obras com que apresenta Linna no pós-guerra. O volume sai na presidência de Kekkonen, iniciada em 1956.",
+    "fontes": [
+      "britannica-vaino-linna"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "fin-1972-livro-de-verao",
+    "titulo": "O livro de verão",
+    "tituloOriginal": "Sommarboken",
+    "autor": "Tove Jansson",
+    "data": "1972",
+    "paises": [
+      "FIN"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Tove Jansson, em sueco, publicado em 1972. Uma menina e a avó, artista, passam o verão numa ilha do golfo da Finlândia. Jansson escrevia na língua da minoria sueca da Finlândia. O livro sai na presidência de Kekkonen, no meio da república do pós-guerra.",
+    "fontes": [
+      "britannica-tove-jansson"
+    ],
+    "eventos": []
   }
 ]

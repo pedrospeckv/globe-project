@@ -61,5 +61,55 @@
       "encyclopedia-com-mudimbe"
     ],
     "eventos": []
+  },
+  {
+    "id": "cod-1948-ngando",
+    "titulo": "Ngando, o crocodilo",
+    "tituloOriginal": "Ngando",
+    "autor": "Paul Lomami-Tshibamba",
+    "data": "1948",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Novela de Paul Lomami-Tshibamba publicada em Bruxelas, pela G. A. Deny, em 1948, com o subtítulo o crocodilo. Em 1982 a Présence africaine, em Paris, e as edições Lokolé, em Kinshasa, a reimprimiram. Saiu no Congo Belga, quando o livro de um autor do território ainda era impresso na metrópole.",
+    "fontes": [
+      "bnf-ngando-1948",
+      "bnf-ngando-1982"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cod-2014-tram-83",
+    "titulo": "Tram 83",
+    "tituloOriginal": "Tram 83",
+    "autor": "Fiston Mwanza Mujila",
+    "data": "2014-08-21",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Primeiro romance de Fiston Mwanza Mujila, escritor da República Democrática do Congo, publicado em Paris pela Métailié em 21 de agosto de 2014. Num bar chamado Tram 83, numa cidade-país de mineração, cruzam-se estudantes, garimpeiros e um general dissidente, enquanto Lucien tenta escrever no meio do tumulto.",
+    "fontes": [
+      "metailie-tram-83"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "cod-2014-congo-inc",
+    "titulo": "Congo Inc., o testamento de Bismarck",
+    "tituloOriginal": "Congo Inc. Le testament de Bismarck",
+    "autor": "In Koli Jean Bofane",
+    "data": "2014",
+    "paises": [
+      "COD"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de In Koli Jean Bofane publicado pela Actes Sud em 2014, com o subtítulo o testamento de Bismarck. O jovem Isookanga deixa a floresta e a aldeia e vai fazer negócio em Kinshasa. O livro percorre a capital e o Congo contemporâneo às voltas com a globalização.",
+    "fontes": [
+      "bnf-congo-inc-2014",
+      "actes-sud-congo-inc"
+    ],
+    "eventos": []
   }
 ]

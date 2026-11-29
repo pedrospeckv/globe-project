@@ -92,5 +92,69 @@
       "britannica-turkish-literature"
     ],
     "eventos": []
+  },
+  {
+    "id": "tur-1307-risaletun-nushiyye",
+    "titulo": "Tratado de conselho",
+    "tituloOriginal": "Risâletü'n-nushiyye",
+    "autor": "Yunus Emre",
+    "data": "1307",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Mesnevi de conselhos escrito em 1307 por Yunus Emre, poeta sufi da Anatólia. Cerca de seiscentos dísticos em turco dirigem-se a quem segue o caminho místico, numa Anatólia já repartida em beilhados depois do fim do sultanato de Rum. A TDV aponta o texto como uma das primeiras obras originais de conselho místico em turco na região.",
+    "fontes": [
+      "tdv-yunus-emre"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1330-garibname",
+    "titulo": "O livro do estrangeiro",
+    "tituloOriginal": "Garibnâme",
+    "autor": "Âşık Paşa",
+    "data": "1330",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Mesnevi religioso e didático escrito em turco em 1330 por Âşık Paşa, em Kırşehir. Cerca de doze mil dísticos, em dez capítulos, foram compostos para instruir o povo. Âşık Paşa morreu em Kırşehir em 3 de novembro de 1332, xeque de uma família de Babais, quando a Anatólia se repartia em beilhados.",
+    "fontes": [
+      "tdv-asik-pasa"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1409-vesiletun-necat",
+    "titulo": "O meio da salvação",
+    "tituloOriginal": "Vesîletü'n-necât",
+    "autor": "Süleyman Çelebi",
+    "data": "1409",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Mesnevi sobre o nascimento do Profeta, escrito em 1409 por Süleyman Çelebi com o título Vesîletü'n-necât. O poema passou a ser recitado nas cerimônias otomanas de mevlid, e muitos mevlid posteriores em turco seguem o modelo dele. A TDV registra que tomá-lo como o primeiro mevlid turco é a tese mais difundida, mas não é pacífica.",
+    "fontes": [
+      "tdv-mevlid"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "tur-1566-mersiye-suleimao",
+    "titulo": "Elegia ao sultão Solimão",
+    "tituloOriginal": "Mersiye",
+    "autor": "Bâkî",
+    "data": "1566",
+    "paises": [
+      "TUR"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Elegia de Bâkî ao sultão Solimão, escrita em 1566, ano em que Selim II subiu ao trono, em 30 de setembro, depois da morte do sultão. Bâkî, nascido em Istambul em 1526 ou 1527, compunha para a corte de Solimão e organizou o divã a pedido dele. O fecho da elegia dirige-se ao novo sultão.",
+    "fontes": [
+      "tdv-baki"
+    ],
+    "eventos": []
   }
 ]
