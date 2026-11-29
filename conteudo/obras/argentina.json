@@ -158,5 +158,37 @@
       "prieto-breve-historia-literatura-argentina"
     ],
     "eventos": []
+  },
+  {
+    "id": "arg-1832-elvira-o-la-novia-del-plata",
+    "titulo": "Elvira ou a noiva do Prata",
+    "tituloOriginal": "Elvira o La novia del Plata",
+    "autor": "Esteban Echeverría",
+    "data": "1832",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Poema de Esteban Echeverría publicado sem assinatura em 1832, em plena guerra civil entre Buenos Aires e as províncias. A crítica costuma apontá-lo como início do romantismo na poesia argentina, e o título chama Buenos Aires de noiva do Prata num tempo de disputa pela nação.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "arg-1834-los-consuelos",
+    "titulo": "Os consolos",
+    "tituloOriginal": "Los consuelos",
+    "autor": "Esteban Echeverría",
+    "data": "1834",
+    "paises": [
+      "ARG"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Primeiro livro de poemas de Esteban Echeverría, impresso em Buenos Aires em 1834 e composto sobretudo entre 1830 e 1832. O autor explicou o título: os versos aliviaram sua dor em dias amargos. O livro saiu sem que o país tivesse resolvido a disputa entre a capital e as províncias.",
+    "fontes": [
+      "prieto-breve-historia-literatura-argentina"
+    ],
+    "eventos": []
   }
 ]

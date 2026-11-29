@@ -126,5 +126,24 @@
       "das-historia-literatura-indiana-500-1399"
     ],
     "eventos": []
+  },
+  {
+    "id": "ind-1948-siyah-hashiye",
+    "titulo": "Margens negras",
+    "tituloOriginal": "Siyah Hashiye",
+    "autor": "Saadat Hasan Manto",
+    "data": "1948",
+    "paises": [
+      "IND",
+      "PAK"
+    ],
+    "genero": "conto",
+    "textoMdx": "Siyah Hashiye (Margens negras), coletânea de esboços em urdu sobre os saques, incêndios e mortes da Partição, publicada em 1948 depois que Manto se mudou para o Paquistão. Os textos vão de duas linhas a cinco páginas e nascem da tensão comunal em Bombaim, cidade em que o autor escrevia antes da mudança.",
+    "fontes": [
+      "manto-bitter-fruit-2008"
+    ],
+    "eventos": [
+      "ind-1947-independencia-e-particao"
+    ]
   }
 ]

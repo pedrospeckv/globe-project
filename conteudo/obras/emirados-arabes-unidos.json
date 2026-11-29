@@ -32,5 +32,37 @@
       "pw-peixe-areia-2009"
     ],
     "eventos": []
+  },
+  {
+    "id": "are-1971-shahinda",
+    "titulo": "Shahinda",
+    "tituloOriginal": "شاهندة",
+    "autor": "Rashid Abdullah Al Nuaimi",
+    "data": "1971",
+    "paises": [
+      "ARE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Publicado em 1971, no ano da fundação da federação dos Emirados, é apontado como o primeiro romance emiradense, em língua árabe. Uma leitura acadêmica o classifica como novela de tom social e didático, com poucos traços realistas, e o autor pertencia à família governante de Ajman.",
+    "fontes": [
+      "arablit-emirati-literature-2023"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "are-1974-al-khashaba",
+    "titulo": "Al Khashaba",
+    "tituloOriginal": "الخشبة",
+    "autor": "Abdullah Saqr",
+    "data": "1974",
+    "paises": [
+      "ARE"
+    ],
+    "genero": "conto",
+    "textoMdx": "Coletânea de contos de Abdullah Saqr publicada em Dubai em 1974, três anos depois da fundação da federação. A Arablit a aponta como a primeira coletânea de contos dos Emirados, surgida quando a renda do petróleo transformava as cidades da costa e a vida de quem vinha do mar e do deserto.",
+    "fontes": [
+      "arablit-emirati-literature-2023"
+    ],
+    "eventos": []
   }
 ]

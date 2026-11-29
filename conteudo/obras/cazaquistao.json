@@ -47,5 +47,21 @@
       "britannica-literatura-cazaque"
     ],
     "eventos": []
+  },
+  {
+    "id": "kaz-1991-sary-qazaq",
+    "titulo": "O cazaque amarelo",
+    "tituloOriginal": "Сары қазақ",
+    "autor": "Mukhtar Magauin",
+    "data": "1991",
+    "paises": [
+      "KAZ"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance histórico de Mukhtar Magauin, publicado em agosto de 1991, poucos meses antes da independência. Recorre a documentos da época para mostrar a violência do regime soviético contra os cazaques.",
+    "fontes": [
+      "adebiportal-magauin"
+    ],
+    "eventos": []
   }
 ]

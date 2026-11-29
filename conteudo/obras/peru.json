@@ -94,5 +94,21 @@
       "britannica-vargas-llosa"
     ],
     "eventos": []
+  },
+  {
+    "id": "per-2006-abril-rojo",
+    "titulo": "Abril vermelho",
+    "tituloOriginal": "Abril rojo",
+    "autor": "Santiago Roncagliolo",
+    "data": "2006",
+    "paises": [
+      "PER"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Santiago Roncagliolo que recebeu o prêmio Alfaguara de 2006. Na Semana Santa de 2000, em Ayacucho, o promotor Félix Chacaltana investiga uma série de assassinatos e a suspeita recai sobre o Sendero Luminoso, que todos davam por extinto, poucos anos depois da guerra interna.",
+    "fontes": [
+      "elperuano-roncagliolo"
+    ],
+    "eventos": []
   }
 ]

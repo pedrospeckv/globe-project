@@ -46,5 +46,23 @@
       "imperato-dicionario-mali"
     ],
     "eventos": []
+  },
+  {
+    "id": "mli-1994-mariage-on-copie",
+    "titulo": "Imagens do casamento",
+    "tituloOriginal": "Mariage, on copie",
+    "autor": "Aïcha Fofana",
+    "data": "1994",
+    "paises": [
+      "MLI"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Aïcha Fofana publicado em Bamako pela Jamana em 1994, três anos depois da queda de Moussa Traoré. Acompanha quatro mulheres malianas diante do casamento, com problemas ligados à origem étnica e à condição social. A autora nasceu em Bamako, em 1957.",
+    "fontes": [
+      "aflit-fofana"
+    ],
+    "eventos": [
+      "mli-1991-queda-traore"
+    ]
   }
 ]

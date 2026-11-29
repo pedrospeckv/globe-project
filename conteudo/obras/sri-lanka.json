@@ -49,5 +49,21 @@
       "booker-sete-luas-maali-almeida"
     ],
     "eventos": []
+  },
+  {
+    "id": "lka-1956-maname",
+    "titulo": "Maname",
+    "tituloOriginal": "Maname",
+    "autor": "Ediriweera Sarachchandra",
+    "data": "1956",
+    "paises": [
+      "LKA"
+    ],
+    "genero": "teatro",
+    "textoMdx": "Peça de Ediriweera Sarachchandra estreada em 3 de novembro de 1956 no Lionel Wendt, em Colombo. Reúne formas do nadagam e do kolam, teatro popular cingalês, com palco e encenação de estilo europeu, e foi montada no ano em que o Parlamento aprovou o sinhala como única língua oficial do Ceilão.",
+    "fontes": [
+      "obeyesekere-teatro-em-tempo-de-terror"
+    ],
+    "eventos": []
   }
 ]

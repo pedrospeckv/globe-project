@@ -141,5 +141,21 @@
       "britannica-literatura-leta"
     ],
     "eventos": []
+  },
+  {
+    "id": "lva-2015-leite-materno",
+    "titulo": "Leite materno",
+    "tituloOriginal": "Mātes piens",
+    "autor": "Nora Ikstena",
+    "data": "2015",
+    "paises": [
+      "LVA"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Nora Ikstena publicado em Riga pela Dienas Grāmata em 2015, na série de livros sobre o século XX que a Letônia preparava para o centenário do Estado. Mãe e filha alternam a narração de 1944 a 1989, e o leite que a mãe se recusa a dar à filha marca a vida sob a ocupação soviética.",
+    "fontes": [
+      "lsm-ikstena-mates-piens"
+    ],
+    "eventos": []
   }
 ]

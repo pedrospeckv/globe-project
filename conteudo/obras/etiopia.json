@@ -64,5 +64,20 @@
     "eventos": [
       "eth-1936-ocupacao-italiana"
     ]
+  },
+  {
+    "id": "eth-1983-oromay",
+    "titulo": "Oromay",
+    "autor": "Baalu Girma",
+    "data": "1983",
+    "paises": [
+      "ETH"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance em amárico publicado em Adis Abeba em 1983, sobre a campanha Estrela Vermelha do Derg contra a guerrilha eritreia, escrito por Baalu Girma, jornalista que trabalhava no Ministério da Informação. O livro foi retirado de circulação logo depois de sair, cópias circularam fotocopiadas e o autor desapareceu em 1984.",
+    "fontes": [
+      "spectator-oromay-2025"
+    ],
+    "eventos": []
   }
 ]

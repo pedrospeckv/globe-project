@@ -66,5 +66,35 @@
       "britannica-literatura-khmer"
     ],
     "eventos": []
+  },
+  {
+    "id": "khm-1941-sophat",
+    "titulo": "Sophat",
+    "autor": "Rim Kin",
+    "data": "1941",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Rim Kin, escrito em 1938 e publicado no Vietnã em 1941, chegando às livrarias cambojanas só em janeiro de 1942. Escrito ainda sob o protetorado francês, costuma ser apontado como o primeiro romance khmer da história.",
+    "fontes": [
+      "britannica-literatura-khmer"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "khm-1961-um-novo-sol-nasce-sobre-a-velha-terra",
+    "titulo": "Um novo sol nasce sobre a velha terra",
+    "autor": "Suon Sorin",
+    "data": "1961",
+    "paises": [
+      "KHM"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Suon Sorin publicado em 1961, oito anos depois da independência, durante o período do Sangkum, movimento que Sihanouk fundou em 1955. Venceu o primeiro Concurso Literário Indradevi, sob a chefia de Estado de Norodom Sihanouk. Uma resenha diz que a obra volta ao fim da era colonial e ao pós-colonial.",
+    "fontes": [
+      "asian-review-novo-sol-1961"
+    ],
+    "eventos": []
   }
 ]

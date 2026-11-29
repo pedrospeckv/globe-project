@@ -111,5 +111,21 @@
       "britannica-literatura-serbia"
     ],
     "eventos": []
+  },
+  {
+    "id": "srb-1996-mamac",
+    "titulo": "Isca",
+    "tituloOriginal": "Mamac",
+    "autor": "David Albahari",
+    "data": "1996",
+    "paises": [
+      "SRB"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de David Albahari publicado em 1996, ano em que recebeu o prêmio NIN. Um narrador exilado no Canadá, depois do colapso da Iugoslávia e da morte da mãe, ouve as fitas gravadas com ela anos antes. A crítica o lê como romance desconstrutivo do fim da Iugoslávia.",
+    "fontes": [
+      "gvozden-romance-serbio-2020"
+    ],
+    "eventos": []
   }
 ]

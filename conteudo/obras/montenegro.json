@@ -83,5 +83,21 @@
     "eventos": [
       "mne-1941-levante"
     ]
+  },
+  {
+    "id": "mne-2002-privatna-galerija",
+    "titulo": "Galeria privada",
+    "tituloOriginal": "Privatna galerija",
+    "autor": "Balša Brković",
+    "data": "2002",
+    "paises": [
+      "MNE"
+    ],
+    "genero": "romance",
+    "textoMdx": "Romance de Balša Brković, autor montenegrino nascido em Titogrado, publicado em 2002, quando Montenegro ainda dividia a federação com a Sérvia. A crítica costuma lê-lo como sinal de uma geração que começou a questionar os modelos tradicionais da ficção no país.",
+    "fontes": [
+      "firth-montenegro-prosa-2017"
+    ],
+    "eventos": []
   }
 ]
