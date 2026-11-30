@@ -17,6 +17,10 @@ import { rampa } from "./desenhoDosRotulos";
 import { TimeScrubber } from "./TimeScrubber";
 import { CartaoDoPais } from "./CartaoDoPais";
 import { useTema } from "./useTema";
+import { useTextos } from "@/lib/i18n/textos";
+import { useNomes } from "@/lib/i18n/nomes";
+import { bcp47 } from "@/lib/i18n/idioma";
+import { TEXTOS_ATLAS } from "./textos/Atlas.textos";
 
 /* Three.js só no cliente e só na página do mapa: fica fora do bundle do resto. */
 const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr: false });
@@ -263,6 +267,9 @@ export function Atlas({
   fontes = [],
   conexoes = [],
 }: Props) {
+  const t = useTextos(TEXTOS_ATLAS);
+  /* Nome de entidade no idioma do leitor; a chave (inglês da base) segue sendo a da cor. */
+  const exibir = useNomes(t.idioma);
   const [alpha, setAlpha] = useState(0);
   const [modo, setModo] = useState<Modo>("globo");
   const [rotacao, setRotacao] = useState<[number, number]>(ROTACAO_GLOBO);
@@ -759,7 +766,7 @@ export function Atlas({
     const base = v
       ? v.paradas.map((p) => ({
           pos: anoFracionarioDe(p.data),
-          rotulo: `${p.local} · ${rotuloDeData(p.data)}`,
+          rotulo: `${p.local} · ${rotuloDeData(p.data, t.idioma)}`,
           tipo: "periodo" as const,
         }))
       : paises.flatMap((p) =>
@@ -772,7 +779,7 @@ export function Atlas({
 
     const deEventos = eventos.map((ev) => ({
       pos: anoFracionarioDe(ev.data),
-      rotulo: `${ev.titulo} · ${rotuloDeData(ev.data)}`,
+      rotulo: `${ev.titulo} · ${rotuloDeData(ev.data, t.idioma)}`,
       tipo: "evento" as const,
     }));
 
@@ -780,7 +787,7 @@ export function Atlas({
     return [...base, ...deEventos].filter(
       (m) => m.pos >= dominio[0] && m.pos <= dominio[1]
     );
-  }, [viagens, viagemFoco, paises, eventos, dominio]);
+  }, [viagens, viagemFoco, paises, eventos, dominio, t.idioma]);
 
   const viagemSelecionada = useMemo(
     () => viagens.find((v) => v.id === viagemFoco) ?? null,
@@ -1129,6 +1136,7 @@ export function Atlas({
             onFocarEvento={focarEvento}
             arcos={conexoesDoFoco?.arcos}
             estilo={estilo}
+            exibir={exibir}
           />
         ) : (
         <GlobeCanvas
@@ -1174,16 +1182,16 @@ export function Atlas({
                   })()),
                 }}
               />
-              {rotuloDaFatia(feicaoSob) ?? "sem atribuição na fonte"}
+              {(() => { const n = rotuloDaFatia(feicaoSob); return n ? exibir(n) : t("semAtribuicao"); })()}
             </p>
             {feicaoSob.properties?.s && (
               <p className="mt-0.5 text-[10px] text-amber-300/80">
-                sob domínio de {feicaoSob.properties.s}
+                {t("sobDominioDe", { entidade: exibir(feicaoSob.properties.s) })}
               </p>
             )}
             <p className="mt-0.5 text-[10px] text-zinc-500">
-              {rotuloDeAnoHistorico(fatiaAtual.ano)}
-              {precisaoBaixa(feicaoSob) && " · fronteira conjectural"}
+              {rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}
+              {precisaoBaixa(feicaoSob) && t("fronteiraConjectural")}
             </p>
           </div>
         )}
@@ -1231,16 +1239,17 @@ export function Atlas({
           zoom={zoomEfetivo}
           deslocamento={deslocamentoEfetivo}
           revelacao={revelacaoDosNomes}
+          exibir={exibir}
         />
         )}
 
         {!telaCheia && (paisSelecionado || clicado) && (
           <CartaoDoPais
             pais={paisSelecionado}
-            nomeSemDossie={clicado?.properties?.name ?? null}
+            nomeSemDossie={clicado?.properties?.name ? exibir(clicado.properties.name) : null}
             periodo={periodoDoSelecionado}
-            entidade={entidadeClicada}
-            ano={rotuloDeAnoHistorico(Math.floor(tempo))}
+            entidade={entidadeClicada ? exibir(entidadeClicada) : entidadeClicada}
+            ano={rotuloDeAnoHistorico(Math.floor(tempo), t.idioma)}
             onFechar={fecharCartao}
           />
         )}
@@ -1277,7 +1286,7 @@ export function Atlas({
         */}
         <div
           role="group"
-          aria-label="Modo de visualização"
+          aria-label={t("modoDeVisualizacao")}
           className="flex overflow-hidden rounded border border-zinc-600"
         >
           {(["globo", "mapa"] as const).map((m) => (
@@ -1291,7 +1300,7 @@ export function Atlas({
                   : "text-zinc-400 hover:bg-zinc-800"
               }`}
             >
-              {m === "globo" ? "Globo" : "Mapa"}
+              {m === "globo" ? t("globo") : t("mapa")}
             </button>
           ))}
         </div>
@@ -1305,13 +1314,13 @@ export function Atlas({
         {modo === "mapa" && (
           <div
             role="group"
-            aria-label="Ampliação"
+            aria-label={t("ampliacao")}
             className="flex items-center overflow-hidden rounded border border-zinc-600"
           >
             <button
               onClick={() => aplicarZoom(1 / 1.5)}
               disabled={zoom <= ZOOM_MIN}
-              aria-label="Afastar"
+              aria-label={t("afastar")}
               className="px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800 disabled:opacity-40 disabled:hover:bg-transparent"
             >
               −
@@ -1322,7 +1331,7 @@ export function Atlas({
             <button
               onClick={() => aplicarZoom(1.5)}
               disabled={zoom >= ZOOM_MAX}
-              aria-label="Aproximar"
+              aria-label={t("aproximar")}
               className="px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800 disabled:opacity-40 disabled:hover:bg-transparent"
             >
               +
@@ -1332,7 +1341,7 @@ export function Atlas({
                 onClick={reenquadrar}
                 className="border-l border-zinc-700 px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800"
               >
-                Mundo inteiro
+                {t("mundoInteiro")}
               </button>
             )}
           </div>
@@ -1343,7 +1352,7 @@ export function Atlas({
           aria-pressed={telaCheia}
           className="rounded border border-zinc-600 px-2 py-1 text-zinc-400 transition-colors hover:bg-zinc-800"
         >
-          {telaCheia ? "Sair da tela cheia" : "Tela cheia"}
+          {telaCheia ? t("sairDaTelaCheia") : t("telaCheia")}
         </button>
       </div>
 
@@ -1355,12 +1364,12 @@ export function Atlas({
       {!telaCheia && conexoesDoFoco && eventoEmFoco && (
         <section
           ref={painelConexoes}
-          aria-label="Acontecimento em foco"
+          aria-label={t("acontecimentoEmFoco")}
           className="w-full max-w-3xl scroll-mt-20 rounded-2xl border border-zinc-800 bg-zinc-900/50 p-5 sm:p-6"
         >
           <div className="flex items-start justify-between gap-4">
             <div>
-              <time className="font-mono text-xs text-amber-500">{rotuloDeData(eventoEmFoco.data)}</time>
+              <time className="font-mono text-xs text-amber-500">{rotuloDeData(eventoEmFoco.data, t.idioma)}</time>
               <h2 className="mt-1 font-serif text-2xl leading-tight text-zinc-100 [text-wrap:balance]">
                 {eventoEmFoco.titulo}
               </h2>
@@ -1368,7 +1377,7 @@ export function Atlas({
             <button
               type="button"
               onClick={() => setEventoFoco(null)}
-              aria-label="Fechar"
+              aria-label={t("fechar")}
               className="grid size-8 shrink-0 place-items-center rounded-full border border-zinc-800 text-lg leading-none text-zinc-500 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-95"
             >
               ×
@@ -1387,7 +1396,7 @@ export function Atlas({
               href={dossieDoFoco}
               className="mt-5 inline-block rounded-full bg-amber-400 px-4 py-1.5 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
             >
-              Ler no dossiê →
+              {t("lerNoDossie")}
             </Link>
           )}
         </section>
@@ -1408,7 +1417,7 @@ export function Atlas({
           {fontesDaViagem.length > 0 && (
             <footer className="mt-3 border-t border-amber-900/30 pt-2">
               <p className="mb-1 text-[10px] uppercase tracking-wide text-zinc-600">
-                {fontesDaViagem.length === 1 ? "Fonte" : "Fontes"}
+                {fontesDaViagem.length === 1 ? t("fonte") : t("fontes")}
               </p>
               <ul className="space-y-1">
                 {fontesDaViagem.map((f) => (
@@ -1416,7 +1425,7 @@ export function Atlas({
                     {f.titulo}
                     {f.autor && <span className="text-zinc-600"> · {f.autor}</span>}
                     {f.data && (
-                      <span className="text-zinc-600"> · {rotuloDeData(f.data)}</span>
+                      <span className="text-zinc-600"> · {rotuloDeData(f.data, t.idioma)}</span>
                     )}
                   </li>
                 ))}
@@ -1434,9 +1443,9 @@ export function Atlas({
         para leitor de tela e busca da página acharem todos.
       */}
       {!telaCheia && eventosVisiveis.length > 0 && (
-        <section aria-label="Acontecimentos perto desta data" className="w-full max-w-5xl">
+        <section aria-label={t("acontecimentosPerto")} className="w-full max-w-5xl">
           <div className="mb-2 flex items-baseline justify-between gap-4 border-b border-zinc-800 pb-2">
-            <h2 className="font-mono text-[11px] tracking-widest text-zinc-500">ACONTECIMENTOS PERTO DESTA DATA</h2>
+            <h2 className="font-mono text-[11px] tracking-widest text-zinc-500">{t("acontecimentosPertoCaixa")}</h2>
             <span className="font-mono text-[11px] text-zinc-600">{eventosVisiveis.length}</span>
           </div>
           <ul className="gap-x-8 sm:columns-2 lg:columns-3">
@@ -1460,7 +1469,7 @@ export function Atlas({
                         emFoco ? "text-amber-500" : "text-zinc-500"
                       }`}
                     >
-                      {rotuloDeData(ev.data)}
+                      {rotuloDeData(ev.data, t.idioma)}
                     </span>
                     <span
                       className={`transition-colors [text-wrap:pretty] group-hover:text-zinc-100 ${
@@ -1480,7 +1489,7 @@ export function Atlas({
               onClick={() => setTodosOsEventos((v) => !v)}
               className="mt-2 rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-400 transition hover:border-zinc-600 hover:text-zinc-100"
             >
-              {todosOsEventos ? "Mostrar só os mais próximos" : `Mostrar os ${eventosVisiveis.length}`}
+              {todosOsEventos ? t("mostrarSoOsMaisProximos") : t("mostrarTodos", { total: eventosVisiveis.length })}
             </button>
           )}
         </section>
@@ -1488,7 +1497,7 @@ export function Atlas({
 
       {!telaCheia && !paisSelecionado && !clicado && (
         <p className="text-xs text-zinc-500 [text-wrap:balance]">
-          Clique num país para abrir o período desta data · duplo clique vai direto ao dossiê
+          {t("dicaDeClique")}
         </p>
       )}
 
@@ -1520,59 +1529,59 @@ export function Atlas({
         */}
         {faixa === "exata" && fatiaAtual.conferidaAte && tempo >= fatiaAtual.ano + 1 ? (
           <>
-            Fronteiras de{" "}
-            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
-            , sem mudança reconhecida até{" "}
+            {t("fronteirasDe")}{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}</span>
+            {t("semMudancaAte")}{" "}
             <span className="font-mono">{rotuloDaConferencia(fatiaAtual.conferidaAte)}</span>.
           </>
         ) : faixa === "exata" ? (
           <>
-            Fronteiras de{" "}
-            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
-            , a base desta data.
+            {t("fronteirasDe")}{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}</span>
+            {t("aBaseDestaData")}.
           </>
         ) : faixa === "proxima" ? (
           <>
-            Fronteiras de{" "}
-            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
+            {t("fronteirasDe")}{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}</span>
             {fatiaAtual.conferidaAte && (
               <>
-                , conferidas até{" "}
+                {t("conferidasAte")}{" "}
                 <span className="font-mono">{rotuloDaConferencia(fatiaAtual.conferidaAte)}</span>
               </>
             )}
-            , {defasagem} {defasagem === 1 ? "ano" : "anos"} antes desta data.
+            {t(defasagem === 1 ? "antesDestaDataUm" : "antesDestaData", { n: defasagem })}.
           </>
         ) : faixa === "distante" ? (
           <>
-            Atenção: fronteiras de{" "}
-            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>
-            , <strong>{defasagem} anos</strong> antes desta data
+            {t("atencaoFronteirasDe")}{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}</span>
+            , <strong>{t("anosDefasagem", { n: defasagem })}</strong>{t("antesDestaDataSimples")}
             {seguinte && (
               <>
                 {" "}
-                — a base seguinte é{" "}
-                <span className="font-mono">{rotuloDeAnoHistorico(seguinte.ano)}</span>,
-                então todo esse intervalo aparece igual
+                {t("aBaseSeguinteE")}{" "}
+                <span className="font-mono">{rotuloDeAnoHistorico(seguinte.ano, t.idioma)}</span>
+                {t("entaoTodoEsseIntervalo")}
               </>
             )}
             .
           </>
         ) : (
           <>
-            Nesta faixa o mapa não é retrato do ano escolhido: a base é de{" "}
-            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano)}</span>,{" "}
-            <strong>{defasagem.toLocaleString("pt-BR")} anos</strong> antes
+            {t("nestaFaixa")}{" "}
+            <span className="font-mono">{rotuloDeAnoHistorico(fatiaAtual.ano, t.idioma)}</span>,{" "}
+            <strong>{t("anosDefasagem", { n: defasagem.toLocaleString(bcp47(t.idioma)) })}</strong>{t("antes")}
             {seguinte && (
               <>
                 {" "}
-                e a seguinte só vem em{" "}
-                <span className="font-mono">{rotuloDeAnoHistorico(seguinte.ano)}</span>
+                {t("eASeguinteSoVemEm")}{" "}
+                <span className="font-mono">{rotuloDeAnoHistorico(seguinte.ano, t.idioma)}</span>
               </>
             )}
             {/* Travessão e não ponto: `rotuloDeAnoHistorico` já termina em
                 "a.C." nas datas antigas, e o ponto virava "1000 a.C..". */}
-            {" — leia como ordem de grandeza, não como fronteira."}
+            {t("leiaComoOrdemDeGrandeza")}
           </>
         )}{" "}
         {/*
@@ -1582,8 +1591,8 @@ export function Atlas({
           existe para garantir.
         */}
         <span className="text-zinc-600">
-          {fatiaAtual.local && "Geometria própria do atlas. "}
-          Base cartográfica de {credito.autor} (
+          {fatiaAtual.local && t("geometriaPropria")}
+          {t("baseCartografica")} {credito.autor} (
           {credito.url ? (
             <a
               href={credito.url}
@@ -1596,8 +1605,7 @@ export function Atlas({
           ) : (
             credito.fonte
           )}
-          ), {credito.licenca}. Traço tracejado marca fronteira que a fonte
-          declara como conjectural.
+          ){t("creditoLicenca", { licenca: credito.licenca })}
         </span>
       </p>
 
@@ -1609,7 +1617,7 @@ export function Atlas({
       {!telaCheia && (
         <details className="group/ler w-full max-w-2xl">
           <summary className="mx-auto w-fit cursor-pointer list-none rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-400 transition hover:border-zinc-600 hover:text-zinc-100 [&::-webkit-details-marker]:hidden">
-            Como ler este mapa
+            {t("comoLerEsteMapa")}
           </summary>
           <div className="mt-4 space-y-3 text-xs leading-relaxed text-zinc-500 [text-wrap:pretty]">
             {/*
@@ -1621,12 +1629,10 @@ export function Atlas({
               "piscam" pedem a segunda metade: lacuna de nome não é ausência de Estado.
             */}
             <p>
-              Os nomes do fundo vêm da base e{" "}
-              <span className="text-zinc-400">reaproveitam o nome moderno para predecessores históricos</span>
-              : &ldquo;Armênia&rdquo; em 323 a.C. é o reino antigo, e &ldquo;Gana&rdquo; em 800 é o império
-              medieval, que ficava longe do Gana de hoje. Na direção oposta, a base deixa de nomear
-              territórios que tinham Estado — o Egito sai do mapa entre 700 a.C. e 1715 —, então{" "}
-              <span className="text-zinc-400">território sem nome não quer dizer território sem Estado</span>.
+              {t("nomesDoFundo")}{" "}
+              <span className="text-zinc-400">{t("reaproveitamONome")}</span>
+              {t("exemploArmenia")}{" "}
+              <span className="text-zinc-400">{t("semNomeNaoELazeroEstado")}</span>.
             </p>
             {/*
               A limitação mais importante do mapa 2D: o país aceso usa a silhueta de
@@ -1634,25 +1640,15 @@ export function Atlas({
               o atlas afirmar fronteiras que nunca existiram.
             */}
             <p>
-              O contorno dos países <span className="text-zinc-400">acesos</span> é o
-              de hoje, em todos os períodos — a geometria histórica dos dossiês ainda
-              não existe, e é a camada de fundo que muda com a data. Por isso ele
-              <span className="text-zinc-400"> apaga conforme a data recua</span>: em
-              2018 coincide com o mapa e sai firme; em 1945 já perdeu impérios e
-              colônias, e vira sussurro; antes de 1900 é só um localizador. Territórios
-              ultramarinos ficam de fora do país aceso e aparecem só como terra, para
-              o mapa não sugerir domínio séculos antes de ele existir.
+              {t("contornoDosPaises")} <span className="text-zinc-400">{t("acesosDestaque")}</span>
+              {t("ePeloJeitoDeHoje")}
+              <span className="text-zinc-400">{t("apagaConformeADataRecua")}</span>
+              {t("explicacaoApagar")}
             </p>
             {/* O cinza tem dois significados, e é preciso dizer os dois. */}
             {modo === "mapa" && (
               <p>
-                Território em <span className="text-zinc-400">cinza</span> é terra sem cor
-                de identidade, por um de três motivos: a fonte não atribui dono; não há
-                soberano, como na Antártida, cujas reivindicações o Tratado de 1959
-                suspende; ou a entidade é pequena demais para a cor dizer algo nesta
-                escala — em 1650 a base divide a Austrália em 375 territórios de povos, e
-                colorir cada um afirmaria 375 Estados com fronteira. Aproximar devolve a
-                cor a quem ganhou espaço, e o nome aparece ao passar o mouse sempre.
+                {t("territorioEm")} <span className="text-zinc-400">{t("cinza")}</span>{t("ehTerraSem")}
               </p>
             )}
           </div>
