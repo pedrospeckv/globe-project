@@ -23,9 +23,13 @@ import { BALDES, NEUTRO, NEUTRO_CLARO, PALETA, PALETA_CLARA, TRACO, TRACO_CLARO,
  * 4. **Sem tone mapping**: o branco do brilho especular estoura em vez de rolar.
  * 5. No mapa, o contorno CIANO de todo país com dossiê, por cima de tudo.
  */
-export type NomeDoEstilo = "atual" | "obsidiana" | "pergaminho" | "relevo";
+export type NomeDoEstilo = "atual" | "atlas" | "obsidiana" | "pergaminho" | "relevo";
 
-export const ESTILOS: readonly NomeDoEstilo[] = ["atual", "obsidiana", "pergaminho", "relevo"];
+/**
+ * `atlas` é a combinação escolhida para teste: Relevo no tema Noite, Pergaminho
+ * no tema Dia. O atlas já tem os dois temas, e cada direção só é forte num deles.
+ */
+export const ESTILOS: readonly NomeDoEstilo[] = ["atual", "atlas", "obsidiana", "pergaminho", "relevo"];
 
 export interface Tema {
   /** Oceano. */
@@ -60,6 +64,17 @@ export interface Tema {
   estrelas: number;
   /** Relevo em bump map, de `/geo/relevo.png`. Zero desliga. */
   relevo: number;
+  /** Sombreado de encosta pintado na terra (`soft-light`), de 0 a 1. */
+  sombreado?: number;
+  /** Plataforma continental: a cor do mar raso, a partir da batimetria real. */
+  profundidade?: { raso: string; alfa: number };
+  /**
+   * Fronteira conjectural em linha contínua e mais fraca, no lugar do tracejado.
+   * Num estilo de linha clara sobre fundo escuro, o tracejado vira um colar de
+   * contas luminosas e passa a ser o elemento mais visível do mapa — o oposto do
+   * que "incerto" deveria parecer.
+   */
+  conjecturalContinuo?: boolean;
   toneMapping: boolean;
   exposicao: number;
 }
@@ -134,6 +149,7 @@ const OBSIDIANA: Record<"escuro" | "claro", Tema> = {
     granulado: 0.035,
     contornoDossie: "rgba(236,226,206,.55)",
     contornoAtivo: "#fbbf24",
+    conjecturalContinuo: true,
     luz: { ambiente: 0.3, sol: 2.8, posicao: [-2.4, 1.1, 0.5] },
     brilhoEspecular: 70,
     especular: 0x3c4a60,
@@ -190,6 +206,8 @@ const PERGAMINHO: Record<"escuro" | "claro", Tema> = {
     granulado: 0.07,
     contornoDossie: "rgba(74,56,36,.55)",
     contornoAtivo: "#9a3412",
+    sombreado: 0.9,
+    profundidade: { raso: "#e6dcc3", alfa: 0.55 },
     luz: { ambiente: 1.35, sol: 0.9, posicao: [-2.2, 1.3, 0.8] },
     brilhoEspecular: 4,
     especular: 0x111111,
@@ -240,11 +258,13 @@ const RELEVO: Record<"escuro" | "claro", Tema> = {
     neutro: oklchParaHex(0.44, 0, 0),
     traco: "rgba(255,255,255,.55)",
     larguraTraco: 0.4,
-    costa: { cor: "rgba(70,150,210,.04)", passos: 6, espaco: 2, suave: true },
     graticula: "rgba(255,255,255,.03)",
     granulado: 0.02,
     contornoDossie: "rgba(255,255,255,.5)",
     contornoAtivo: "#fbbf24",
+    sombreado: 0.7,
+    profundidade: { raso: "#1f5f8f", alfa: 0.75 },
+    conjecturalContinuo: true,
     luz: { ambiente: 0.28, sol: 3.0, posicao: [-2.3, 1.2, 0.6] },
     brilhoEspecular: 60,
     especular: 0x4a5a78,
@@ -260,8 +280,9 @@ const RELEVO: Record<"escuro" | "claro", Tema> = {
     neutro: oklchParaHex(0.84, 0, 0),
     traco: "rgba(255,255,255,.9)",
     larguraTraco: 0.45,
-    costa: { cor: "rgba(255,255,255,.08)", passos: 6, espaco: 2, suave: true },
     graticula: "rgba(20,40,70,.05)",
+    sombreado: 0.6,
+    profundidade: { raso: "#d9e8f2", alfa: 0.8 },
     granulado: 0.015,
     contornoDossie: "rgba(30,50,80,.45)",
     contornoAtivo: "#b45309",
@@ -278,6 +299,7 @@ const RELEVO: Record<"escuro" | "claro", Tema> = {
 
 const TABELA: Record<NomeDoEstilo, Record<"escuro" | "claro", Tema>> = {
   atual: ATUAL,
+  atlas: { escuro: RELEVO.escuro, claro: PERGAMINHO.claro },
   obsidiana: OBSIDIANA,
   pergaminho: PERGAMINHO,
   relevo: RELEVO,

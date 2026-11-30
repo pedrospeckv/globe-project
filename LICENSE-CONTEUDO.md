@@ -46,6 +46,30 @@ Nada aqui relicencia obra de outros. Três casos importam:
 
 - **Natural Earth** (`public/geo/fatias/locais/2018.json`) — domínio público. Fica
   domínio público.
+- **Relevo** (`public/geo/relevo.png`, `sombreado.png`, `profundidade.png`) —
+  derivado dos Terrain Tiles do programa Open Data da AWS (formato terrarium,
+  zoom 4) por `scripts/preparar-relevo.ts`, que reprojeta para equirretangular e
+  calcula o sombreamento. Nesse zoom as fontes são as bases globais **ETOPO1**
+  (NOAA, domínio público) e **GMTED2010** (USGS, domínio público). A atribuição que
+  o projeto Tilezen exige para o conjunto, reproduzida inteira:
+
+  > ArcticDEM terrain data DEM(s) were created from DigitalGlobe, Inc., imagery and
+  > funded under National Science Foundation awards 1043681, 1559691, and 1542736;
+  > Australia terrain data © Commonwealth of Australia (Geoscience Australia) 2017;
+  > Austria terrain data © offene Daten Österreichs – Digitales Geländemodell (DGM)
+  > Österreich; Canada terrain data contains information licensed under the Open
+  > Government Licence – Canada; Europe terrain data produced using Copernicus data
+  > and information funded by the European Union - EU-DEM layers; Global ETOPO1
+  > terrain data U.S. National Oceanic and Atmospheric Administration; Mexico
+  > terrain data source: INEGI, Continental relief, 2016; New Zealand terrain data
+  > Copyright 2011 Crown copyright (c) Land Information New Zealand and the New
+  > Zealand Government (All rights reserved); Norway terrain data © Kartverket;
+  > United Kingdom terrain data © Environment Agency copyright and/or database right
+  > 2015. All rights reserved; United States 3DEP (formerly NED) and global GMTED2010
+  > and SRTM terrain data courtesy of the U.S. Geological Survey.
+
+  O relevo é o de hoje, como a costa: altimetria quase não muda na escala do
+  atlas. Por isso ele é só cinza — cor de vegetação mudaria, e mentiria.
 - **Citações de fontes** (`conteudo/fontes/`) — trechos de livro, decisão judicial,
   reportagem e documento oficial entram sob citação, com autor, publicação e data.
   O direito de cada um é de quem o detém.

@@ -68,7 +68,3 @@ desktop.ini
 
 # pacotes de lote — derivados do acervo, refeitos por `pnpm lote`
 /lotes/
-
-# Relevo do protótipo de estilos: gerar do Natural Earth (domínio público),
-# ver lib/geo/estilos.ts. Não versionar imagem de procedência não declarada.
-/public/geo/relevo.png

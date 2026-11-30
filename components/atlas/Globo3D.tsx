@@ -13,7 +13,8 @@ import {
   geoPath,
 } from "d3-geo";
 import type { Feature } from "geojson";
-import { pintarCosta, pintarFeicoes, pintarGranulado } from "./GlobeCanvas";
+import { pintarCosta, pintarFeicoes, pintarGranulado, pintarPlataforma, pintarSombreado } from "./GlobeCanvas";
+import { carregarRasters, type Rasters } from "@/lib/geo/rasters";
 import { temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
 import type { ArcoDeConexao } from "./GeoOverlay";
 import { precisaoBaixa, type Fatia } from "@/lib/geo/fatias";
@@ -250,30 +251,31 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   cena.add(limbo);
 
   /*
-   * Relevo, em bump map, de `/geo/relevo.png` (altimetria em tons de cinza,
-   * equirretangular). Opcional: sem o arquivo, o globo continua liso. A fonte
-   * de produção sugerida é o Shaded Relief do Natural Earth, domínio público.
+   * Relevo, de `/geo/relevo.png` em bump map, mais o sombreado e a plataforma
+   * continental pintados na textura. Sem os arquivos o globo continua liso.
    */
-  let relevo: THREE.Texture | null = null;
-  let relevoPedido = false;
+  let rasters: Rasters | null = null;
+  let rastersPedidos = false;
   let forcaRelevo = 0;
+  let relevo: THREE.Texture | null = null;
   function aplicarRelevo() {
     material.bumpMap = forcaRelevo > 0 ? relevo : null;
     material.bumpScale = forcaRelevo * 100;
     material.needsUpdate = true;
   }
-  function pedirRelevo() {
-    if (relevoPedido) return;
-    relevoPedido = true;
-    new THREE.TextureLoader().load(
-      "/geo/relevo.png",
-      (t) => {
-        relevo = t;
-        aplicarRelevo();
-      },
-      undefined,
-      () => {}
-    );
+  function pedirRasters() {
+    if (rastersPedidos) return;
+    rastersPedidos = true;
+    carregarRasters()
+      .then((r) => {
+        rasters = r;
+        relevo = new THREE.Texture(r.relevo);
+        relevo.needsUpdate = true;
+        pintar(fatiaAtual, claro, estiloAtual);
+      })
+      .catch(() => {
+        rastersPedidos = false;
+      });
   }
 
   const estrelas = (() => {
@@ -299,6 +301,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   let historicos: { b: Caixa; i: number }[] = [];
   let fatiaAtual: Fatia | undefined;
   let claro = p0.claro;
+  let estiloAtual: NomeDoEstilo = p0.estilo ?? "atual";
   /*
    * O destaque é da ENTIDADE HISTÓRICA sob o ponteiro, e não do país de hoje:
    * em 1337 o contorno tem de ser o do Sacro Império, não o da Itália atual.
@@ -323,11 +326,14 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     }
     fatiaAtual = fatia;
     claro = tema;
+    estiloAtual = estilo;
     historicos = fatia ? fatia.feicoes.map((f, i) => ({ b: caixa(f), i })) : [];
     const t = temaDoEstilo(estilo, claro);
     const novo = estilo !== "atual";
     ctx.fillStyle = t.oceano;
     ctx.fillRect(0, 0, TW, TH);
+    const mundoTodo = { x: 0, y: 0, w: TW, h: TH };
+    if (novo && rasters) pintarPlataforma(ctx, rasters, t, mundoTodo);
     ctx.beginPath();
     caminho(geoGraticule10());
     ctx.strokeStyle = t.graticula;
@@ -345,6 +351,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       ctx.fillStyle = claro ? "#e3e7ec" : "#16203a";
       ctx.fill();
     }
+    if (novo && rasters) pintarSombreado(ctx, rasters, t, mundoTodo);
     if (novo) pintarGranulado(ctx, TW, TH, t.granulado);
     textura.needsUpdate = true;
 
@@ -370,7 +377,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     renderer.toneMapping = t.toneMapping ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping;
     renderer.toneMappingExposure = t.exposicao;
     forcaRelevo = t.relevo;
-    if (forcaRelevo > 0) pedirRelevo();
+    if (novo && (forcaRelevo > 0 || t.sombreado || t.profundidade)) pedirRasters();
     aplicarRelevo();
     pintarSobre();
   }
