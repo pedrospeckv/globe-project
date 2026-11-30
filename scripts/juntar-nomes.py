@@ -10,11 +10,14 @@ Proteções, porque a tradução foi feita em lote e sem olhar o mapa:
   "eSwatini"): uma "tradução" que só põe maiúscula é descartada;
 - espaço sobrando nas pontas sai.
 
-Uso: python3 scripts/juntar-nomes.py <pasta-dos-lotes>
+Uso: python3 scripts/juntar-nomes.py [pasta]   (padrão: scripts/dados, que guarda
+     traducao-nomes.json, a tabela inteira dos 3.045 nomes)
 """
-import json, sys, glob, os
+import json, sys, glob, os, unicodedata
 
-pasta = sys.argv[1]
+nfc = lambda t: unicodedata.normalize("NFC", t)
+
+pasta = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(__file__), "dados")
 saida = {"pt": {}, "en": {}, "es": {}}
 total = 0
 for arq in sorted(glob.glob(os.path.join(pasta, "traducao-*.json"))):
@@ -24,7 +27,9 @@ for arq in sorted(glob.glob(os.path.join(pasta, "traducao-*.json"))):
             v = (t.get(idioma) or "").strip()
             if not v or v == chave:
                 continue
-            if chave[:1].islower() and v.lower() == chave.lower():
+            if nfc(v) == nfc(chave):
+                continue
+            if chave[:1].islower() and (nfc(v).lower() == nfc(chave).lower() or nfc(v)[1:] == nfc(chave)[1:]):
                 continue
             saida[idioma][chave] = v
 destino = os.path.join(os.path.dirname(__file__), "..", "lib", "i18n", "nomes")
