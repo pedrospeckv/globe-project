@@ -10,6 +10,8 @@ import type { Alpha3 } from "@/lib/geo/iso";
 import type { DisputaSemRecorte, TerritorioDisputado } from "@/lib/geo/disputas";
 import type { Evento } from "@/lib/conteudo/evento";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_GEO_OVERLAY } from "./textos/GeoOverlay.textos";
 
 /**
  * Ilha pequena com a soberania já resolvida para a data em tela.
@@ -191,6 +193,7 @@ export function GeoOverlay({
   onFocarEvento,
   arcos = [],
 }: Props) {
+  const t = useTextos(TEXTOS_GEO_OVERLAY);
   const projecao = useMemo(
     () => criarProjecao({ largura, altura, alpha, rotacao, zoom, deslocamento }),
     [largura, altura, alpha, rotacao, zoom, deslocamento]
@@ -304,7 +307,7 @@ export function GeoOverlay({
               onDoubleClick={() => onAbrir?.(alpha3)}
             >
               <title>
-                {partido ? `${alpha3} — território dividido` : alpha3}
+                {partido ? t("territorioDividido", { sigla: alpha3 }) : alpha3}
               </title>
             </path>
           );
@@ -330,7 +333,7 @@ export function GeoOverlay({
               onClick={() => onSelecionar(alpha3)}
               onDoubleClick={() => onAbrir?.(alpha3)}
             >
-              <title>{`${disputa.nome} — soberania disputada`}</title>
+              <title>{t("soberaniaDisputada", { nome: disputa.nome })}</title>
             </path>
           );
         })}
@@ -360,7 +363,7 @@ export function GeoOverlay({
                 strokeWidth={1.4}
                 strokeDasharray="3 2"
               >
-                <title>{`${d.nome} — soberania disputada, sem geometria na base`}</title>
+                <title>{t("soberaniaDisputadaSemGeometria", { nome: d.nome })}</title>
               </path>
             </g>
           );
@@ -412,15 +415,15 @@ export function GeoOverlay({
            */
           const quem = i.poder
             ? i.vinculo
-              ? `${i.poder} (${i.vinculo})`
+              ? t("poderComVinculo", { poder: i.poder, vinculo: i.vinculo })
               : i.poder
-            : "sem soberania exercida";
+            : t("semSoberania");
 
           const rotulo = i.disputada
-            ? `${i.nome} — soberania disputada${
-                i.poder ? `, administrada por ${i.poder}` : ""
-              }`
-            : `${i.nome} — ${quem}`;
+            ? i.poder
+              ? t("ilhaDisputadaAdministrada", { nome: i.nome, poder: i.poder })
+              : t("soberaniaDisputada", { nome: i.nome })
+            : t("ilhaRotulo", { nome: i.nome, quem });
 
           if (comForma && desenho) {
             /*
@@ -496,8 +499,8 @@ export function GeoOverlay({
            * página reconhecer.
            */
           const rotulo = n.outroNome
-            ? `${n.nome} (${n.outroNome}) — nação sem contorno próprio na base`
-            : `${n.nome} — nação sem contorno próprio na base`;
+            ? t("nacaoComOutroNome", { nome: n.nome, outro: n.outroNome })
+            : t("nacao", { nome: n.nome });
 
           return (
             <g
@@ -567,7 +570,7 @@ export function GeoOverlay({
               )}
               {p && Number.isFinite(p[0]) && (
                 <circle cx={p[0].toFixed(3)} cy={p[1].toFixed(3)} r={3.5} fill="#0b1220" stroke="#f59e0b" strokeWidth={1.2}>
-                  <title>{`${outro.titulo} · ${rotuloDeData(outro.data)}`}</title>
+                  <title>{`${outro.titulo} · ${rotuloDeData(outro.data, t.idioma)}`}</title>
                 </circle>
               )}
             </g>
@@ -600,7 +603,7 @@ export function GeoOverlay({
             >
               <circle r={7} fill="#f43f5e" fillOpacity={ev.id === eventoFoco ? 0.45 : 0.18} />
               <circle r={3} fill="#f43f5e" stroke="#fecdd3" strokeWidth={0.8}>
-                <title>{`${ev.titulo} · ${rotuloDeData(ev.data)}`}</title>
+                <title>{`${ev.titulo} · ${rotuloDeData(ev.data, t.idioma)}`}</title>
               </circle>
             </g>
           );

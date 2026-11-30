@@ -3,6 +3,8 @@
 import Link from "next/link";
 import { resumoDe, type Pais, type Periodo } from "@/lib/conteudo/pais";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_CARTAO_DO_PAIS } from "./textos/CartaoDoPais.textos";
 
 interface Props {
   /** País do acervo, ou `null` quando o ponto clicado ainda não tem dossiê. */
@@ -27,10 +29,11 @@ function semMarcacao(t: string): string {
  * escrevia uma linha embaixo do mapa, e quem esperava entrar no país não entrava.
  */
 export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFechar }: Props) {
+  const t = useTextos(TEXTOS_CARTAO_DO_PAIS);
   const nome = pais?.nome ?? nomeSemDossie ?? "";
   return (
     <section
-      aria-label="País selecionado"
+      aria-label={t("paisSelecionado")}
       className="fixed inset-x-3 bottom-3 z-30 max-h-[70dvh] overflow-auto rounded-2xl sm:absolute sm:inset-x-auto sm:bottom-auto sm:right-3 sm:top-3 sm:max-h-none sm:w-80 sm:max-w-[calc(100%-1.5rem)] sm:overflow-hidden border border-zinc-700/60 bg-zinc-950/80 shadow-2xl shadow-black/30 backdrop-blur-xl"
     >
       {periodo?.imagem && (
@@ -40,19 +43,22 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
       <div className="space-y-2 p-4">
         {entidade && (
           <p className="text-xs text-zinc-400 [text-wrap:balance]">
-            Neste ponto em {ano}: <span className="text-zinc-200">{entidade}</span>
+            {t("pontoEm", { ano: ano ?? "" })}<span className="text-zinc-200">{entidade}</span>
           </p>
         )}
         <h2 className="font-serif text-3xl leading-none tracking-tight text-zinc-100 [text-wrap:balance]">{nome}</h2>
         {!pais ? (
           <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
-            Este território ainda não tem dossiê no atlas. É um dos casos abertos a contribuição.
+            {t("semDossie")}
           </p>
         ) : periodo ? (
           <>
             <p className="text-[15px] font-medium leading-snug text-zinc-200 [text-wrap:balance]">{periodo.rotulo}</p>
             <p className="text-xs text-zinc-400 [text-wrap:balance]">
-              {periodo.regime} · {rotuloDeData(periodo.inicio)} a {periodo.fim ? rotuloDeData(periodo.fim) : "hoje"}
+              {periodo.regime} · {t("intervalo", {
+                inicio: rotuloDeData(periodo.inicio, t.idioma),
+                fim: periodo.fim ? rotuloDeData(periodo.fim, t.idioma) : t("hoje"),
+              })}
             </p>
             {resumoDe(periodo) && (
               <p className="line-clamp-4 text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
@@ -61,7 +67,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
             )}
           </>
         ) : (
-          <p className="text-sm leading-relaxed text-zinc-400">{pais.nome} não existia nesta data.</p>
+          <p className="text-sm leading-relaxed text-zinc-400">{t("naoExistia", { nome: pais.nome })}</p>
         )}
         <div className="flex flex-wrap items-center gap-2 pt-2">
           {pais ? (
@@ -69,14 +75,14 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
               href={periodo ? `/pais/${pais.iso}/${periodo.id}` : `/pais/${pais.iso}`}
               className="rounded-xl bg-amber-400 px-4 py-2 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
             >
-              Abrir dossiê →
+              {t("abrirDossie")}
             </Link>
           ) : (
             <a
               href="https://github.com/pedrospeckv/globe-project/blob/master/CONTRIBUTING.md"
               className="rounded-xl border border-zinc-700 px-4 py-2 text-sm text-zinc-300 hover:bg-zinc-800"
             >
-              Como contribuir
+              {t("comoContribuir")}
             </a>
           )}
           {pais && periodo && (
@@ -85,7 +91,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
               href={`/pais/${pais.iso}/${periodo.id}#tutor`}
               className="rounded-xl border border-amber-500/50 px-4 py-2 text-sm text-amber-300 transition-colors hover:border-amber-400 hover:bg-amber-500/10"
             >
-              Perguntar
+              {t("perguntar")}
             </Link>
           )}
           <button
@@ -93,7 +99,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
             onClick={onFechar}
             className="rounded-xl border border-zinc-700 px-4 py-2 text-sm text-zinc-400 hover:bg-zinc-800"
           >
-            Fechar
+            {t("fechar")}
           </button>
         </div>
       </div>
