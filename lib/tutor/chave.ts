@@ -10,6 +10,10 @@
  * rodando neste domínio poderia lê-la.
  */
 
+import { traduzir } from "../i18n/textos";
+import type { Idioma } from "../i18n/idioma";
+import { TEXTOS_CHAVE } from "./textos";
+
 export type Provedor = "anthropic" | "openai";
 
 export interface ConfigDoTutor {
@@ -104,18 +108,19 @@ export function apagarConfig(): void {
  * A raiz da API precisa ser HTTPS — a chave viaja no cabeçalho. A única exceção é
  * a própria máquina (Ollama, LM Studio), onde não há rede no meio.
  */
-export function problemaNaBaseUrl(base: string): string | null {
+export function problemaNaBaseUrl(base: string, idioma: Idioma = "pt"): string | null {
+  const t = (chave: keyof typeof TEXTOS_CHAVE.pt) => traduzir(TEXTOS_CHAVE, idioma, chave);
   let u: URL;
   try {
     u = new URL(base.trim());
   } catch {
-    return "Endereço inválido.";
+    return t("enderecoInvalido");
   }
   const local = ["localhost", "127.0.0.1", "[::1]"].includes(u.hostname);
   if (u.protocol !== "https:" && !(u.protocol === "http:" && local)) {
-    return "Use https:// (http:// só para localhost).";
+    return t("httpsSoLocalhost");
   }
-  if (u.search || u.hash) return "Sem ? ou # no endereço.";
+  if (u.search || u.hash) return t("semQueryNemHash");
   return null;
 }
 
@@ -124,20 +129,21 @@ export function normalizarBaseUrl(base: string): string {
 }
 
 /** O que falta para a configuração funcionar, em uma frase; `null` se está pronta. */
-export function problemaNaConfig(c: ConfigDoTutor): string | null {
+export function problemaNaConfig(c: ConfigDoTutor, idioma: Idioma = "pt"): string | null {
+  const t = (chave: keyof typeof TEXTOS_CHAVE.pt) => traduzir(TEXTOS_CHAVE, idioma, chave);
   const chave = c.chave.trim();
   if (c.provedor === "anthropic") {
-    if (!chave) return "Cole a sua chave da Anthropic.";
-    if (!chave.startsWith("sk-ant-")) return "Chaves da Anthropic começam com sk-ant-.";
-    if (!MODELOS_ANTHROPIC.some((m) => m.id === c.modelo)) return "Escolha um modelo.";
+    if (!chave) return t("coleChaveAnthropic");
+    if (!chave.startsWith("sk-ant-")) return t("chaveAnthropicPrefixo");
+    if (!MODELOS_ANTHROPIC.some((m) => m.id === c.modelo)) return t("escolhaModelo");
     return null;
   }
-  const base = problemaNaBaseUrl(c.baseUrl);
+  const base = problemaNaBaseUrl(c.baseUrl, idioma);
   if (base) return base;
-  if (!c.modelo.trim()) return "Diga o nome do modelo, como o provedor o escreve.";
+  if (!c.modelo.trim()) return t("nomeDoModelo");
   /* Servidor local costuma não pedir chave; os remotos pedem. */
   const local = /^http:\/\/(localhost|127\.0\.0\.1|\[::1\])/.test(c.baseUrl.trim());
-  if (!chave && !local) return "Cole a sua chave.";
+  if (!chave && !local) return t("coleChave");
   return null;
 }
 

@@ -10,6 +10,15 @@ import {
   type Provedor,
 } from "@/lib/tutor/chave";
 import { verificarChave } from "@/lib/tutor/provedores";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_TUTOR, type ChaveTutor } from "./textos";
+
+/** A nota de custo de cada modelo, por idioma (o número é o do preço, a vírgula muda). */
+const NOTA_DO_MODELO: Record<string, ChaveTutor> = {
+  "claude-opus-5-5": "notaOpus",
+  "claude-sonnet-5-5": "notaSonnet",
+  "claude-haiku-5-5": "notaHaiku",
+};
 
 interface Props {
   inicial: ConfigDoTutor;
@@ -28,6 +37,7 @@ interface Props {
  * cobrado, em vez de gastar uma pergunta de teste.
  */
 export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar }: Props) {
+  const t = useTextos(TEXTOS_TUTOR);
   const [c, setC] = useState<ConfigDoTutor>(inicial);
   const [estado, setEstado] = useState<{ tipo: "ocioso" | "verificando" | "erro"; msg?: string }>({
     tipo: "ocioso",
@@ -42,13 +52,13 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
       modelo: provedor === "anthropic" ? MODELOS_ANTHROPIC[0].id : "",
       chave: provedor === inicial.provedor ? inicial.chave : "",
     });
-  const problema = problemaNaConfig(c);
+  const problema = problemaNaConfig(c, t.idioma);
 
   async function salvar(e: React.FormEvent) {
     e.preventDefault();
     if (problema) return;
     setEstado({ tipo: "verificando" });
-    const erro = await verificarChave(c);
+    const erro = await verificarChave(c, t.idioma);
     if (erro) setEstado({ tipo: "erro", msg: erro });
     else onSalvar(c);
   }
@@ -57,21 +67,21 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
     "w-full rounded-md border border-zinc-700 bg-zinc-950 px-3 py-2 text-base text-zinc-100 placeholder:text-zinc-600 focus:border-amber-500 focus:outline-none";
 
   return (
-    <form onSubmit={salvar} className="space-y-4" aria-label="Chave do tutor">
+    <form onSubmit={salvar} className="space-y-4" aria-label={t("formularioChave")}>
       <div>
-        <h3 className="font-serif text-xl text-zinc-100">Sua chave, seu modelo</h3>
+        <h3 className="font-serif text-xl text-zinc-100">{t("suaChave")}</h3>
         <p className="mt-1 text-sm text-zinc-400">
-          O tutor usa a sua conta num provedor de IA. A chave vai direto do seu navegador para{" "}
-          <span className="font-mono text-zinc-300">{hostDe(c)}</span>; o Atlas não tem servidor e nunca a
-          recebe.
+          {t("explicacaoChave")}{" "}
+          <span className="font-mono text-zinc-300">{hostDe(c)}</span>
+          {t("explicacaoChaveFim")}
         </p>
       </div>
 
-      <div role="radiogroup" aria-label="Formato da API" className="grid grid-cols-2 gap-1 rounded-lg border border-zinc-700 p-1">
+      <div role="radiogroup" aria-label={t("formatoApi")} className="grid grid-cols-2 gap-1 rounded-lg border border-zinc-700 p-1">
         {(
           [
             ["anthropic", "Anthropic"],
-            ["openai", "Compatível com OpenAI"],
+            ["openai", t("compativelOpenAI")],
           ] as const
         ).map(([v, rotulo]) => (
           <button
@@ -92,7 +102,7 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
       {c.provedor === "openai" && (
         <div className="space-y-2">
           <label htmlFor="tutor-base" className="block text-sm text-zinc-300">
-            Endereço da API
+            {t("enderecoApi")}
           </label>
           <input
             id="tutor-base"
@@ -125,7 +135,8 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
 
       <div className="space-y-2">
         <label htmlFor="tutor-chave" className="block text-sm text-zinc-300">
-          Chave {c.provedor === "openai" && <span className="text-zinc-500">(opcional em servidor local)</span>}
+          {t("rotuloChave")}{" "}
+          {c.provedor === "openai" && <span className="text-zinc-500">{t("chaveOpcionalLocal")}</span>}
         </label>
         <input
           id="tutor-chave"
@@ -141,7 +152,7 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
 
       <div className="space-y-2">
         <label htmlFor="tutor-modelo" className="block text-sm text-zinc-300">
-          Modelo
+          {t("rotuloModelo")}
         </label>
         {c.provedor === "anthropic" ? (
           <>
@@ -153,12 +164,12 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
           >
             {MODELOS_ANTHROPIC.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.nome} · {m.nota}
+                {m.nome} · {NOTA_DO_MODELO[m.id] ? t(NOTA_DO_MODELO[m.id]) : m.nota}
               </option>
             ))}
           </select>
           <p className="text-xs text-zinc-500">
-            Custo aproximado por pergunta, cobrado na sua conta. O Opus é o mais capaz; o Haiku, o mais rápido.
+            {t("custoPorPergunta")}
           </p>
           </>
         ) : (
@@ -167,7 +178,7 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
             className={`${campo} font-mono text-sm`}
             value={c.modelo}
             onChange={(e) => mudar({ modelo: e.target.value })}
-            placeholder="o nome exato no provedor"
+            placeholder={t("modeloNoProvedor")}
             autoComplete="off"
             spellCheck={false}
           />
@@ -182,10 +193,8 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
           onChange={(e) => mudar({ lembrar: e.target.checked })}
         />
         <span>
-          Lembrar neste navegador
-          <span className="block text-xs text-zinc-500">
-            Sem marcar, a chave some quando a aba fecha. Marque só num computador que é seu.
-          </span>
+          {t("lembrarNesteNavegador")}
+          <span className="block text-xs text-zinc-500">{t("lembrarAviso")}</span>
         </span>
       </label>
 
@@ -193,7 +202,7 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
         {estado.tipo === "erro" ? (
           <span className="text-rose-400">{estado.msg}</span>
         ) : estado.tipo === "verificando" ? (
-          <span className="text-zinc-400">Conferindo a chave com {hostDe(c)}…</span>
+          <span className="text-zinc-400">{t("conferindoChave", { host: hostDe(c) })}</span>
         ) : problema && c.chave ? (
           <span className="text-zinc-500">{problema}</span>
         ) : null}
@@ -205,16 +214,16 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
           disabled={!!problema || estado.tipo === "verificando"}
           className="rounded-md bg-amber-500 px-4 py-2 text-sm font-medium text-zinc-950 transition-opacity disabled:opacity-40"
         >
-          {estado.tipo === "verificando" ? "Conferindo…" : "Conferir e usar"}
+          {estado.tipo === "verificando" ? t("conferindo") : t("conferirEUsar")}
         </button>
         {onCancelar && (
           <button type="button" onClick={onCancelar} className="px-3 py-2 text-sm text-zinc-400 hover:text-zinc-200">
-            Voltar
+            {t("voltar")}
           </button>
         )}
         {temSalva && (
           <button type="button" onClick={onApagar} className="ml-auto px-3 py-2 text-sm text-rose-400 hover:text-rose-300">
-            Apagar chave
+            {t("apagarChave")}
           </button>
         )}
       </div>

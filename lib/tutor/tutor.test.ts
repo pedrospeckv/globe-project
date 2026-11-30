@@ -2,7 +2,7 @@ import { describe, expect, it, vi, afterEach } from "vitest";
 import { criarLeitorSSE, interpretarDado } from "./sse";
 import { fontesCitadas, marcarCitacoes } from "./citacoes";
 import { CONFIG_INICIAL, mascarar, normalizarBaseUrl, problemaNaBaseUrl, problemaNaConfig } from "./chave";
-import { INSTRUCOES, blocoDoPeriodo, limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "./contexto";
+import { INSTRUCOES, blocoDoPeriodo, limparLigacoes, rotuloDeFonte, sugestoesPara, type ContextoDoPeriodo } from "./contexto";
 import { responder, type EventoDoTutor } from "./provedores";
 
 const ctx: ContextoDoPeriodo = {
@@ -156,5 +156,19 @@ describe("responder no formato OpenAI", () => {
     const config = { ...CONFIG_INICIAL, provedor: "openai" as const, chave: "sk-1", modelo: "m" };
     const it = responder(config, ctx, [{ papel: "user", texto: "?" }], new AbortController().signal);
     await expect(it.next()).rejects.toThrow("O provedor recusou a chave.");
+  });
+});
+
+describe("idioma do leitor", () => {
+  it("vai no bloco do período, não nas instruções cacheadas", () => {
+    expect(blocoDoPeriodo(ctx, "en")).toContain("<idioma_do_leitor>inglês (English)</idioma_do_leitor>");
+    expect(blocoDoPeriodo(ctx)).toContain("<idioma_do_leitor>português do Brasil</idioma_do_leitor>");
+    expect(INSTRUCOES).not.toMatch(/English|español/);
+  });
+
+  it("as sugestões saem no idioma", () => {
+    expect(sugestoesPara(ctx, "es")[0]).toMatch(/^¿Qué explica/);
+    expect(sugestoesPara(ctx, "en")[0]).toMatch(/^What explains/);
+    expect(sugestoesPara(ctx)).toHaveLength(3);
   });
 });

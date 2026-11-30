@@ -8,6 +8,11 @@
 import { INSTRUCOES, blocoDoPeriodo, type ContextoDoPeriodo } from "./contexto";
 import { normalizarBaseUrl, type ConfigDoTutor } from "./chave";
 import { criarLeitorSSE, interpretarDado } from "./sse";
+import { traduzir } from "../i18n/textos";
+import type { Idioma } from "../i18n/idioma";
+import { TEXTOS_CHAVE } from "./textos";
+
+type ChaveDoTexto = keyof typeof TEXTOS_CHAVE.pt;
 
 export interface MensagemDoTutor {
   papel: "user" | "assistant";
@@ -32,10 +37,11 @@ export async function* responder(
   c: ConfigDoTutor,
   contexto: ContextoDoPeriodo,
   mensagens: readonly MensagemDoTutor[],
-  signal: AbortSignal
+  signal: AbortSignal,
+  idioma: Idioma = "pt"
 ): AsyncGenerator<EventoDoTutor> {
-  if (c.provedor === "anthropic") yield* viaAnthropic(c, contexto, mensagens, signal);
-  else yield* viaOpenAI(c, contexto, mensagens, signal);
+  if (c.provedor === "anthropic") yield* viaAnthropic(c, contexto, mensagens, signal, idioma);
+  else yield* viaOpenAI(c, contexto, mensagens, signal, idioma);
 }
 
 async function clienteAnthropic(chave: string) {
@@ -52,7 +58,8 @@ async function* viaAnthropic(
   c: ConfigDoTutor,
   contexto: ContextoDoPeriodo,
   mensagens: readonly MensagemDoTutor[],
-  signal: AbortSignal
+  signal: AbortSignal,
+  idioma: Idioma = "pt"
 ): AsyncGenerator<EventoDoTutor> {
   const { client } = await clienteAnthropic(c.chave);
   const params = {
@@ -62,7 +69,7 @@ async function* viaAnthropic(
     output_config: { effort: "medium" as const },
     system: [
       { type: "text" as const, text: INSTRUCOES, cache_control: { type: "ephemeral" as const } },
-      { type: "text" as const, text: blocoDoPeriodo(contexto), cache_control: { type: "ephemeral" as const } },
+      { type: "text" as const, text: blocoDoPeriodo(contexto, idioma), cache_control: { type: "ephemeral" as const } },
     ],
     messages: mensagens.map((m) => ({
       role: m.papel,
@@ -96,7 +103,8 @@ async function* viaOpenAI(
   c: ConfigDoTutor,
   contexto: ContextoDoPeriodo,
   mensagens: readonly MensagemDoTutor[],
-  signal: AbortSignal
+  signal: AbortSignal,
+  idioma: Idioma
 ): AsyncGenerator<EventoDoTutor> {
   const r = await fetch(`${normalizarBaseUrl(c.baseUrl)}/chat/completions`, {
     method: "POST",
@@ -108,13 +116,13 @@ async function* viaOpenAI(
       model: c.modelo.trim(),
       stream: true,
       messages: [
-        { role: "system", content: `${INSTRUCOES}\n\n${blocoDoPeriodo(contexto)}` },
+        { role: "system", content: `${INSTRUCOES}\n\n${blocoDoPeriodo(contexto, idioma)}` },
         ...mensagens.map((m) => ({ role: m.papel, content: m.texto })),
       ],
     }),
     signal,
   });
-  if (!r.ok || !r.body) throw new Error(await mensagemDeErroHttp(r));
+  if (!r.ok || !r.body) throw new Error(await mensagemDeErroHttp(r, idioma));
   const leitor = r.body.pipeThrough(new TextDecoderStream()).getReader();
   const linhas = criarLeitorSSE();
   let recusou = false;
@@ -133,7 +141,8 @@ async function* viaOpenAI(
   yield { tipo: "fim" };
 }
 
-async function mensagemDeErroHttp(r: Response): Promise<string> {
+async function mensagemDeErroHttp(r: Response, idioma: Idioma = "pt"): Promise<string> {
+  const t = (chave: ChaveDoTexto, vars?: Record<string, string | number>) => traduzir(TEXTOS_CHAVE, idioma, chave, vars);
   let detalhe = "";
   try {
     const j = await r.json();
@@ -141,17 +150,17 @@ async function mensagemDeErroHttp(r: Response): Promise<string> {
   } catch {
     /* corpo não é JSON */
   }
-  if (r.status === 401 || r.status === 403) return "O provedor recusou a chave.";
-  if (r.status === 404) return detalhe || "Endereço ou modelo não encontrado.";
-  if (r.status === 429) return "Limite de uso do provedor atingido. Tente em instantes.";
-  return detalhe || `O provedor respondeu ${r.status}.`;
+  if (r.status === 401 || r.status === 403) return t("provedorRecusouChave");
+  if (r.status === 404) return detalhe || t("enderecoOuModeloNao");
+  if (r.status === 429) return t("limiteDoProvedor");
+  return detalhe || t("provedorRespondeu", { status: r.status });
 }
 
 /**
  * Confere a chave sem gastar: lista os modelos, que não é cobrado em nenhum dos
  * dois formatos. Devolve `null` se deu certo, ou a frase do problema.
  */
-export async function verificarChave(c: ConfigDoTutor): Promise<string | null> {
+export async function verificarChave(c: ConfigDoTutor, idioma: Idioma = "pt"): Promise<string | null> {
   try {
     if (c.provedor === "anthropic") {
       const { client } = await clienteAnthropic(c.chave);
@@ -161,30 +170,33 @@ export async function verificarChave(c: ConfigDoTutor): Promise<string | null> {
     const r = await fetch(`${normalizarBaseUrl(c.baseUrl)}/models`, {
       headers: c.chave.trim() ? { Authorization: `Bearer ${c.chave.trim()}` } : {},
     });
-    return r.ok ? null : await mensagemDeErroHttp(r);
+    return r.ok ? null : await mensagemDeErroHttp(r, idioma);
   } catch (e) {
-    return descreverErroAsync(e);
+    return descreverErroAsync(e, idioma);
   }
 }
 
 /** O erro em português, pela classe tipada do SDK quando é da Anthropic. */
-export async function descreverErroAsync(e: unknown): Promise<string> {
-  if (e instanceof DOMException && e.name === "AbortError") return "Interrompido.";
+export async function descreverErroAsync(e: unknown, idioma: Idioma = "pt"): Promise<string> {
+  const t = (chave: ChaveDoTexto, vars?: Record<string, string | number>) => traduzir(TEXTOS_CHAVE, idioma, chave, vars);
+  if (e instanceof DOMException && e.name === "AbortError") return t("interrompido");
   try {
     const { default: Anthropic } = await import("@anthropic-ai/sdk");
-    if (e instanceof Anthropic.AuthenticationError) return "A Anthropic recusou a chave.";
-    if (e instanceof Anthropic.PermissionDeniedError) return "Esta chave não tem acesso a este modelo.";
-    if (e instanceof Anthropic.NotFoundError) return "Modelo não encontrado para esta chave.";
-    if (e instanceof Anthropic.RateLimitError) return "Limite de uso atingido. Tente em instantes.";
-    if (e instanceof Anthropic.APIConnectionError) return "Não foi possível conectar à Anthropic.";
-    if (e instanceof Anthropic.APIError) return `A Anthropic respondeu ${e.status ?? "com erro"}.`;
+    if (e instanceof Anthropic.AuthenticationError) return t("anthropicRecusouChave");
+    if (e instanceof Anthropic.PermissionDeniedError) return t("chaveSemAcesso");
+    if (e instanceof Anthropic.NotFoundError) return t("modeloNaoEncontradoChave");
+    if (e instanceof Anthropic.RateLimitError) return t("limiteAtingido");
+    if (e instanceof Anthropic.APIConnectionError) return t("anthropicSemConexao");
+    if (e instanceof Anthropic.APIError)
+      return e.status != null ? t("anthropicRespondeu", { status: e.status }) : t("anthropicRespondeuErro");
   } catch {
     /* SDK indisponível: cai na descrição genérica */
   }
-  return descreverErro(e);
+  return descreverErro(e, idioma);
 }
 
-function descreverErro(e: unknown): string {
-  if (e instanceof TypeError) return "Não foi possível conectar. O provedor aceita chamadas do navegador (CORS)?";
-  return e instanceof Error && e.message ? e.message : "Algo deu errado.";
+function descreverErro(e: unknown, idioma: Idioma): string {
+  const t = (chave: ChaveDoTexto) => traduzir(TEXTOS_CHAVE, idioma, chave);
+  if (e instanceof TypeError) return t("semConexaoCors");
+  return e instanceof Error && e.message ? e.message : t("algoDeuErrado");
 }

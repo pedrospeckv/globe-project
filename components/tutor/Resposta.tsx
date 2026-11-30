@@ -4,6 +4,8 @@ import { useState } from "react";
 import ReactMarkdown from "react-markdown";
 import { marcarCitacoes, fontesCitadas } from "@/lib/tutor/citacoes";
 import type { FonteDoTutor } from "@/lib/tutor/contexto";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_TUTOR } from "./textos";
 
 export interface TurnoDoTutor {
   id: string;
@@ -34,6 +36,7 @@ export function Resposta({
   fontes: readonly FonteDoTutor[];
   onRefazer?: () => void;
 }) {
+  const t = useTextos(TEXTOS_TUTOR);
   const [abrirRaciocinio, setAbrirRaciocinio] = useState(false);
   const [copiado, setCopiado] = useState(false);
   const pensando = turno.estado === "transmitindo" && !turno.texto;
@@ -62,10 +65,11 @@ export function Resposta({
             className="font-mono text-[11px] tracking-wide text-zinc-500 hover:text-zinc-300 disabled:hover:text-zinc-500"
           >
             {pensando ? (
-              <span className="tutor-brilho">Pensando…</span>
+              <span className="tutor-brilho">{t("pensando")}</span>
             ) : (
               <>
-                {abrirRaciocinio ? "▾" : "▸"} Pensou{turno.pensou ? ` por ${turno.pensou} s` : ""}
+                {abrirRaciocinio ? "▾" : "▸"}{" "}
+                {turno.pensou ? t("pensouPor", { segundos: turno.pensou }) : t("pensou")}
               </>
             )}
           </button>
@@ -102,7 +106,7 @@ export function Resposta({
                 if (href === "#sem-fonte")
                   return (
                     <sup
-                      title="Número que não corresponde a nenhuma fonte do dossiê"
+                      title={t("numeroSemFonte")}
                       className="px-0.5 font-mono text-[11px] text-rose-400 line-through"
                     >
                       {children}
@@ -124,15 +128,15 @@ export function Resposta({
 
       {turno.estado === "recusa" && (
         <p className="mt-2 text-sm text-zinc-400">
-          O modelo não quis responder a esta pergunta. Tente reformular, ou trocar de modelo na chave.
+          {t("recusaModelo")}
         </p>
       )}
       {turno.estado === "erro" && (
         <p role="alert" className="mt-2 text-sm text-rose-400">
-          Não respondeu: {turno.erro}
+          {t("naoRespondeu", { erro: turno.erro ?? "" })}
         </p>
       )}
-      {turno.estado === "interrompido" && <p className="mt-2 text-sm text-zinc-500">Interrompido.</p>}
+      {turno.estado === "interrompido" && <p className="mt-2 text-sm text-zinc-500">{t("interrompido")}</p>}
 
       {citadas.length > 0 && turno.estado !== "transmitindo" && (
         <ol className="mt-3 space-y-1 border-t border-zinc-800 pt-2">
@@ -155,12 +159,12 @@ export function Resposta({
         <div className="mt-2 flex gap-3 font-mono text-[11px] text-zinc-600 opacity-100 transition-opacity sm:opacity-0 sm:group-hover/resp:opacity-100 sm:focus-within:opacity-100">
           {turno.texto && (
             <button type="button" onClick={copiar} className="hover:text-zinc-300">
-              {copiado ? "copiado" : "copiar"}
+              {copiado ? t("copiado") : t("copiar")}
             </button>
           )}
           {onRefazer && (
             <button type="button" onClick={onRefazer} className="hover:text-zinc-300">
-              refazer
+              {t("refazer")}
             </button>
           )}
           {turno.modelo && <span className="ml-auto">{turno.modelo}</span>}

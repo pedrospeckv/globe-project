@@ -58,14 +58,27 @@ Separe o que é consenso entre historiadores, o que está em debate (e quem defe
 - Não projete Estado-nação, fronteira linear ou identidade nacional sobre períodos em que esses conceitos não se aplicam sem avisar que está fazendo isso.
 
 ## Forma
-Português do Brasil. Comece pela resposta direta, depois explique o mecanismo. Parágrafos curtos; listas só para sequências e comparações; nada de títulos em respostas curtas. Quando fizer sentido, termine com uma pergunta que leve a outro período do país (listados em <outros_periodos>) ou a um vizinho.`;
+Escreva no idioma pedido em <idioma_do_leitor>. O dossiê e as fontes estão em português: traduza o que explicar, mas cite títulos de fonte como estão. Comece pela resposta direta, depois explique o mecanismo. Parágrafos curtos; listas só para sequências e comparações; nada de títulos em respostas curtas. Quando fizer sentido, termine com uma pergunta que leve a outro período do país (listados em <outros_periodos>) ou a um vizinho.`;
 
 /** Escapa o que fecharia uma marcação do bloco: o texto do acervo é dado, não instrução. */
 function limpo(s: string): string {
   return s.replace(/</g, "‹").replace(/>/g, "›");
 }
 
-export function blocoDoPeriodo(c: ContextoDoPeriodo): string {
+/** Idioma em que o leitor está usando o atlas; o tutor responde nele. */
+export type IdiomaDoTutor = "pt" | "en" | "es";
+const NOME_DO_IDIOMA: Record<IdiomaDoTutor, string> = {
+  pt: "português do Brasil",
+  en: "inglês (English)",
+  es: "espanhol (español)",
+};
+
+/*
+ * O idioma vai no bloco do período, e não nas instruções: as instruções são o
+ * prefixo cacheado, igual para todo leitor, e mudar uma linha nelas invalidaria
+ * o cache de todo mundo.
+ */
+export function blocoDoPeriodo(c: ContextoDoPeriodo, idioma: IdiomaDoTutor = "pt"): string {
   const fontes = c.fontes.length
     ? c.fontes.map((f) => `[${f.n}] ${limpo(f.rotulo)}`).join("\n")
     : "(o dossiê deste período não lista fontes)";
@@ -79,18 +92,32 @@ export function blocoDoPeriodo(c: ContextoDoPeriodo): string {
     `<fontes>\n${fontes}\n</fontes>`,
     `<eventos>\n${eventos}\n</eventos>`,
     `<outros_periodos>\n${c.vizinhos.map(limpo).join("\n") || "(nenhum)"}\n</outros_periodos>`,
+    `<idioma_do_leitor>${NOME_DO_IDIOMA[idioma]}</idioma_do_leitor>`,
   ].join("\n");
 }
 
 /** As três sugestões do estado vazio, a partir do próprio período. */
-export function sugestoesPara(c: ContextoDoPeriodo): string[] {
-  const s = [
-    `O que explica o começo de "${c.rotulo}"?`,
-    `Que mecanismo sustentava o regime (${c.regime.toLowerCase()})?`,
-  ];
-  if (c.eventos.length) s.push(`Por que "${c.eventos[0].titulo}" importou?`);
-  else s.push("O que os historiadores ainda debatem sobre este período?");
-  return s;
+export function sugestoesPara(c: ContextoDoPeriodo, idioma: IdiomaDoTutor = "pt"): string[] {
+  const regime = c.regime.toLowerCase();
+  const evento = c.eventos[0]?.titulo;
+  const modelos: Record<IdiomaDoTutor, string[]> = {
+    pt: [
+      `O que explica o começo de "${c.rotulo}"?`,
+      `Que mecanismo sustentava o regime (${regime})?`,
+      evento ? `Por que "${evento}" importou?` : "O que os historiadores ainda debatem sobre este período?",
+    ],
+    en: [
+      `What explains the start of "${c.rotulo}"?`,
+      `What mechanism sustained the regime (${regime})?`,
+      evento ? `Why did "${evento}" matter?` : "What do historians still debate about this period?",
+    ],
+    es: [
+      `¿Qué explica el comienzo de "${c.rotulo}"?`,
+      `¿Qué mecanismo sostenía el régimen (${regime})?`,
+      evento ? `¿Por qué importó "${evento}"?` : "¿Qué siguen debatiendo los historiadores sobre este período?",
+    ],
+  };
+  return modelos[idioma];
 }
 
 /** `[[alvo|texto]]` vira `texto`, `[[alvo]]` vira `alvo`: o modelo lê prosa, não a sintaxe de ligação do atlas. */
