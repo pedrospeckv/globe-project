@@ -83,6 +83,7 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
     const base = [...historico, pedido];
     setTurnos([...base, resposta]);
     setRascunho("");
+    if (caixa.current) caixa.current.style.height = "";
     colado.current = true;
     setAviso("O tutor está respondendo.");
 
@@ -162,12 +163,14 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
         <button
           type="button"
           onClick={abrir}
+          aria-label="Perguntar sobre este período"
           className="fixed bottom-[max(1.25rem,env(safe-area-inset-bottom))] right-[max(1.25rem,env(safe-area-inset-right))] z-40 flex items-center gap-2 rounded-full border border-amber-500/40 bg-zinc-900/95 py-2.5 pl-3 pr-4 text-sm text-zinc-100 shadow-lg shadow-black/30 backdrop-blur transition-colors hover:border-amber-500"
         >
           <span aria-hidden className="grid h-6 w-6 place-items-center rounded-full bg-amber-500 font-serif text-sm text-zinc-950">
             ?
           </span>
-          Perguntar sobre este período
+          <span className="sm:hidden">Perguntar</span>
+          <span className="hidden sm:inline">Perguntar sobre este período</span>
         </button>
       )}
 
@@ -192,7 +195,10 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
                 title={`Chave ${mascarar(config.chave)} em ${hostDe(config)}`}
                 className="mt-1 rounded-full border border-zinc-700 px-2.5 py-1 font-mono text-[11px] text-zinc-400 hover:border-zinc-500 hover:text-zinc-200"
               >
-                {config.provedor === "anthropic" ? "Anthropic" : hostDe(config)} · chave
+                <span className="hidden sm:inline">
+                  {config.provedor === "anthropic" ? "Anthropic" : hostDe(config)} ·{" "}
+                </span>
+                chave
               </button>
             )}
             <button
@@ -295,7 +301,7 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
                         if (!transmitindo) void perguntar(rascunho, turnos);
                       }
                     }}
-                    placeholder="Pergunte sobre causas, pessoas, números…"
+                    placeholder="Sua pergunta…"
                     className="max-h-40 min-h-[2.25rem] flex-1 resize-none bg-transparent px-1.5 py-1.5 text-base text-zinc-100 placeholder:text-zinc-600 focus:outline-none"
                   />
                   {transmitindo ? (
@@ -319,7 +325,9 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
                   )}
                 </div>
                 <div className="mt-2 flex items-center justify-between font-mono text-[10px] text-zinc-600">
-                  <span>Enter envia · Shift+Enter quebra a linha · Esc interrompe</span>
+                  {/* Atalho de teclado não diz nada a quem usa tela de toque. */}
+                  <span className="hidden sm:inline">Enter envia · Shift+Enter quebra a linha · Esc interrompe</span>
+                  <span className="sm:hidden" />
                   {turnos.length > 0 && !transmitindo && (
                     <button type="button" onClick={() => setTurnos([])} className="hover:text-zinc-300">
                       nova conversa
