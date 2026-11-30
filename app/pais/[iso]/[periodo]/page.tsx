@@ -26,6 +26,7 @@ import { carregarTraducoes, variantes, type Variantes } from "@/lib/conteudo/tra
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
+import { CapaDaObra } from "@/components/conteudo/CapaDaObra";
 import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -310,7 +311,9 @@ export default async function PeriodoPage({
                   className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5"
                 >
                   {em3(variantes(traducoes, `o:${o.id}`, o), (ob, lg) => (
-                    <>
+                    <div className="flex gap-4">
+                      {ob.imagem && <CapaDaObra imagem={ob.imagem} />}
+                      <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-baseline justify-between gap-2">
                         <span className="font-serif text-xl text-zinc-50 [text-wrap:balance]">
                           {ob.titulo}
@@ -330,7 +333,8 @@ export default async function PeriodoPage({
                       <div className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-400 [text-wrap:balance]">
                         <Prosa texto={ob.textoMdx} alvos={alvos} />
                       </div>
-                    </>
+                      </div>
+                    </div>
                   ))}
                 </li>
               ))}
