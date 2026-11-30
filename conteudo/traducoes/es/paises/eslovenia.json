@@ -8,6 +8,15 @@
    "legenda": "Hallazgos del siglo VIII de Molzbichl, en la región histórica de Carantania, conservados en el Museo Carantana."
   }
  },
+ "p:svn-independencia": {
+  "rotulo": "República de Eslovenia independiente",
+  "regime": "república parlamentaria",
+  "textoMdx": "La declaración de independencia eslovena, en junio de 1991, provoca una reacción militar del Ejército Popular Yugoslavo, pero la llamada Guerra de los Diez Días termina rápidamente con la retirada federal: la homogeneidad étnica eslovena, sin una minoría serbia significativa que defender, y la distancia geográfica de Belgrado hacen que el territorio tenga poco interés estratégico para Milošević, que ya concentraba su atención en Croacia.\n\n**Eslovenia surge de la desintegración yugoslava como la república más rápidamente integrada en Occidente**, convirtiéndose en el primero de los Estados sucesores en adherirse a la Unión Europea y a la OTAN, ambas en 2004, y a la zona del euro en 2007: una trayectoria sin paralelo entre las demás repúblicas yugoslavas, beneficiada por la ausencia de una guerra prolongada en su territorio.\n\n**La disputa sobre los «borrados» —unos 25 mil residentes, en su mayoría de otras repúblicas yugoslavas, eliminados administrativamente del registro de residentes eslovenos en 1992 sin notificación— sigue siendo una herida abierta de la transición**, reconocida en parte por el Tribunal Constitucional esloveno y por el Tribunal Europeo de Derechos Humanos como una violación, con una reparación todavía incompleta décadas después.",
+  "imagem": {
+   "alt": "Policías y civiles eslovenos conducen a soldados yugoslavos rendidos por una carretera, junto a un letrero de frontera.",
+   "legenda": "Soldados del Ejército Popular Yugoslavo rendidos durante la Guerra de los Diez Días, en 1991."
+  }
+ },
  "p:svn-iugoslavia-socialista": {
   "rotulo": "República socialista dentro de la Yugoslavia de Tito",
   "regime": "república socialista federativa, de partido único",

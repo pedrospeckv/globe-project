@@ -1,0 +1,38 @@
+{
+ "p:bfa-alto-volta-colonial": {
+  "rotulo": "Alto Volta colonial",
+  "regime": "colonia francesa, reorganizada administrativamente varias veces por conveniencia colonial",
+  "textoMdx": "La colonia del Alto Volta se crea formalmente en 1919, pero fue disuelta y repartida entre colonias vecinas en 1932 por conveniencia administrativa francesa, solo para ser reconstituida en 1947 ante la persistente protesta local contra esa fragmentación.\n\n**La migración de trabajo estacional hacia las plantaciones de la vecina Costa de Marfil se convierte en un rasgo estructural de la economía del Alto Volta a lo largo de todo el período colonial**, un flujo migratorio continuo que persistió, y generó tensiones políticas relevantes, mucho más allá de la independencia.\n\n**La independencia, obtenida en agosto de 1960, hereda uno de los territorios más pobres y menos desarrollados de toda la antigua África Occidental Francesa**, con una infraestructura mínima y una economía muy dependiente de las remesas de los trabajadores migrantes.",
+  "imagem": {
+   "alt": "Vista aérea en blanco y negro que muestra Uagadugú, con construcciones dispersas, caminos y campos alrededor.",
+   "legenda": "Uagadugú vista desde el aire entre diciembre de 1930 y enero de 1931, durante el período colonial del Alto Volta."
+  }
+ },
+ "p:bfa-compaore-instabilidade-atual": {
+  "rotulo": "Compaoré y la inestabilidad contemporánea",
+  "regime": "dictadura prolongada, luego Estado en grave crisis de seguridad bajo sucesivos golpes militares",
+  "textoMdx": "Blaise Compaoré gobierna durante 27 años tras deponer y reemplazar a Sankara, cultivando el papel de mediador regional en conflictos vecinos a pesar del origen violento de su propio poder. Fue derribado por un levantamiento popular masivo en octubre de 2014, tras un intento de eliminar los límites constitucionales de mandato.\n\nLa insurgencia yihadista, que se extiende desde la vecina crisis maliense a partir de mediados de la década de 2010, devasta progresivamente el norte y el este del país y provoca una de las crisis de desplazamiento interno de crecimiento más rápido del mundo.\n\nDos golpes militares sucesivos, en enero y septiembre de 2022, llevan al poder al joven capitán Ibrahim Traoré. Su junta rompe relaciones militares con Francia, se acerca a Rusia y al Grupo Wagner, y se adhiere, junto con Malí y Níger, a la nueva Alianza de los Estados del Sahel, que en 2024 rompe formalmente con el bloque regional de la CEDEAO.",
+  "imagem": {
+   "alt": "Multitud de manifestantes ocupa una calle de Uagadugú con banderas de Burkina Faso y carteles.",
+   "legenda": "Manifestantes toman las calles de Uagadugú en octubre de 2014, durante el levantamiento que derribó a Blaise Compaoré."
+  }
+ },
+ "p:bfa-independencia-instabilidade-sankara": {
+  "rotulo": "Independencia, inestabilidad y la era Sankara",
+  "regime": "república crónicamente inestable, bajo una revolución radical de corta duración",
+  "textoMdx": "La joven república voltaica alterna entre golpes militares sucesivos a lo largo de sus primeras dos décadas de independencia, sin que ningún gobierno lograra consolidar la estabilidad.\n\n**El capitán Thomas Sankara toma el poder en 1983 y en 1984 renombra el país como Burkina Faso, “tierra de los hombres íntegros”, un nombre que combina términos de las lenguas mossi y dyula y refleja la ambición de unidad nacional por encima de las divisiones étnicas**. Su gobierno lanzó campañas radicales de vacunación masiva, reforma agraria, plantación de árboles contra la desertificación y promoción de los derechos de las mujeres, al tiempo que imponía una austeridad rigurosa a la propia élite política.\n\nSankara es asesinado en un golpe liderado por su antiguo compañero de armas Blaise Compaoré en octubre de 1987. Las circunstancias exactas del asesinato siguieron siendo cuestionadas y políticamente sensibles durante décadas, hasta que una investigación judicial finalmente condenó a Compaoré en rebeldía en 2022.",
+  "imagem": {
+   "alt": "Thomas Sankara aparece de frente, con boina y uniforme militar, en una fotografía en blanco y negro.",
+   "legenda": "Retrato de Thomas Sankara incluido en un informe de inteligencia estadounidense de agosto de 1986."
+  }
+ },
+ "p:bfa-reinos-mossi": {
+  "rotulo": "Reinos mossi",
+  "regime": "confederación de reinos emparentados, notables por la prolongada resistencia a los imperios vecinos",
+  "textoMdx": "El Reino de Uagadugú, tradicionalmente fundado hacia 1495 bajo el Naba Oubri, encabeza una confederación de reinos mossi emparentados que preservaron, a lo largo de siglos, una notable capacidad de resistencia tanto al avance del Imperio de Malí como, más tarde, al del Songhái.\n\nLos reinos mossi resisten también, de forma poco común en la región, la presión de conversión islámica generalizada que transformó buena parte del Sahel occidental, conservando su estructura religiosa y política tradicional durante mucho más tiempo que la mayoría de sus vecinos.\n\nLa institución del Mogho Naaba, soberano supremo de Uagadugú, sobrevivió como autoridad ceremonial y cultural relevante incluso después de la conquista francesa completa del territorio, concluida hacia 1896: una continuidad simbólica poco frecuente entre las monarquías tradicionales africanas bajo dominio colonial.",
+  "imagem": {
+   "alt": "Ilustración que muestra al rey mossi Boukary Koutou montado a caballo, rodeado de su escolta de jinetes.",
+   "legenda": "Boukary Koutou, rey mossi de Uagadugú, aparece con su caballería en una ilustración publicada en 1892."
+  }
+ }
+}

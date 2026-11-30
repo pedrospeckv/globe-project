@@ -1,0 +1,65 @@
+{
+ "p:eth-derg-guerra-civil": {
+  "rotulo": "El Derg y la guerra civil",
+  "regime": "junta militar marxista-leninista, en guerra permanente contra insurgencias regionales",
+  "textoMdx": "El Derg, la junta militar que depone a Haile Selassie en 1974 — emperador que murió en circunstancias nunca aclaradas bajo custodia militar al año siguiente —, instaura un régimen marxista-leninista bajo un liderazgo cada vez más personal de Mengistu Haile Mariam.\n\nEl «Terror Rojo», entre 1977 y 1978, extermina a decenas de miles de opositores reales o sospechosos en una campaña de represión sistemática que alcanzó a estudiantes, intelectuales y a cualquier sospecha de disidencia.\n\n**El hambre de 1983-1985, agravada por las políticas de colectivización forzosa y por la continuación de la guerra civil, mata a hasta un millón de personas y se convierte, por medio de una cobertura mediática internacional masiva y del concierto benéfico Live Aid de 1985, en uno de los acontecimientos humanitarios más visibles del mundo en esa década** — el régimen enfrentó simultáneamente insurgencias armadas en Eritrea y en Tigré, hasta ser derribado por las fuerzas de la coalición EPRDF en 1991.",
+  "imagem": {
+   "alt": "Mengistu Haile Mariam y Nicolae Ceaușescu caminan lado a lado entre autoridades.",
+   "legenda": "Mengistu en visita oficial a Rumanía, en diciembre de 1978."
+  }
+ },
+ "p:eth-dinastia-salomonica-pre-moderna": {
+  "rotulo": "Dinastía salomónica premoderna",
+  "regime": "monarquía cristiana que reclama descendencia bíblica directa, progresivamente fragmentada por el poder regional",
+  "textoMdx": "La dinastía salomónica restaurada expande y consolida el territorio etíope a lo largo de los siglos siguientes, manteniendo a la Iglesia Ortodoxa Etíope como pilar central de la legitimidad y de la identidad del reino cristiano aislado, rodeado de vecinos mayoritariamente musulmanes.\n\nLa guerra contra el Sultanato de Adal, entre 1529 y 1543, casi extingue el reino cristiano etíope: el líder musulmán Ahmad ibn Ibrahim al-Ghazi, conocido como Gragn, «el zurdo», conquista la mayor parte del territorio antes de que una fuerza expedicionaria portuguesa ayude a revertir el curso de la guerra, preservando por poco la independencia etíope.\n\n**La llamada Era de los Príncipes, entre 1769 y 1855, reduce al emperador a una figura decorativa sin poder real, mientras los señores feudales regionales rivales disputan el control efectivo del territorio fragmentado** — un período de debilidad central que solo terminó con el ascenso de Tewodros II, decidido a reunificar el país por la fuerza.",
+  "imagem": {
+   "alt": "Página iluminada que muestra figuras religiosas de frente, en colores vivos, rodeadas de patrones ornamentales.",
+   "legenda": "Evangelio iluminado en amárico de fines del siglo XIV o principios del XV."
+  }
+ },
+ "p:eth-dinastia-zague": {
+  "rotulo": "Dinastía Zagüe",
+  "regime": "dinastía sucesora posaxumita, célebre por su programa de construcción religiosa monumental",
+  "textoMdx": "La dinastía Zagüe, cuyo origen exacto sigue poco documentado, consolida el control sobre los antiguos territorios axumitas a partir de 1137, gobernando desde una región montañosa más al sur que la antigua capital.\n\nEl rey Lalibela, a principios del siglo XIII, ordena excavar once iglesias monolíticas talladas directamente en la roca viva — un complejo religioso monumental concebido como una «nueva Jerusalén» etíope, que se mantuvo como centro de peregrinación cristiana ortodoxa durante ocho siglos.\n\nLa dinastía Zagüe fue derrocada en 1270 por Yekuno Amlak, que reclama descendencia directa del antiguo rey bíblico Salomón y de la reina de Saba — restaurando lo que la tradición etíope llamó la línea «salomónica» legítima, mito fundacional que legitimó la monarquía etíope durante los setecientos años siguientes.",
+  "imagem": {
+   "alt": "Cruz procesional metálica calada, con brazos anchos y patrones geométricos entrelazados.",
+   "legenda": "Cruz procesional etíope del siglo XII, período de la dinastía Zagüe."
+  }
+ },
+ "p:eth-eprdf-federalismo-etnico-atual": {
+  "rotulo": "EPRDF, federalismo étnico y la Etiopía contemporánea",
+  "regime": "república federal organizada en Estados regionales de base etnolingüística",
+  "textoMdx": "La coalición EPRDF, liderada por el Frente de Liberación del Pueblo Tigray, toma el poder en 1991 bajo Meles Zenawi y promulga una nueva constitución que reorganiza Etiopía en Estados regionales basados en la identidad etnolingüística — un modelo federalista poco común que reconoció formalmente la independencia de Eritrea, confirmada por referéndum en 1993.\n\n**La guerra etíope-eritrea, entre 1998 y 2000, desencadenada por una disputa fronteriza aparentemente menor, mata entre setenta y cien mil personas en combates de trincheras que recordaron a la Primera Guerra Mundial** — conflicto que dejó una relación hostil y una frontera cerrada entre los dos países durante casi dos décadas.\n\n**Abiy Ahmed, primer ministro desde 2018, negocia ese mismo año una paz histórica con Eritrea y gana el Premio Nobel de la Paz de 2019** — reconocimiento que resultó prematuro ante la guerra de Tigré, desencadenada en noviembre de 2020 entre el gobierno federal y la dirigencia regional tigrayina, conflicto que mató a cientos de miles de personas por combates, hambre y atrocidades documentadas por múltiples bandos, antes de que el Acuerdo de Pretoria pusiera fin a los combates principales en noviembre de 2022 — uno de los conflictos más letales del siglo XXI, y uno de los menos cubiertos internacionalmente, dado el apagón de comunicaciones impuesto a la región durante buena parte del conflicto.",
+  "imagem": {
+   "alt": "Meles Zenawi habla sentado a una mesa, con micrófonos y una bandera etíope al fondo.",
+   "legenda": "El primer ministro Meles Zenawi en 2002."
+  }
+ },
+ "p:eth-haile-selassie-ocupacao-italiana": {
+  "rotulo": "Haile Selassie y la ocupación italiana",
+  "regime": "monarquía modernizadora, interrumpida por la única ocupación extranjera de la historia etíope",
+  "textoMdx": "Haile Selassie I, coronado en 1930, lleva adelante una modernización institucional — la primera constitución escrita del país, reformas administrativas y educativas — antes de que la Italia fascista de Mussolini invadiera en 1935, buscando una venganza tardía por la humillación de Adwa cuatro décadas antes.\n\nLa invasión italiana emplea gas mostaza de manera extensiva contra tropas y civiles etíopes, en flagrante violación de las convenciones internacionales — el discurso de Haile Selassie ante la Sociedad de las Naciones, en 1936, que advertía «hoy soy yo, mañana serán ustedes», se convirtió en uno de los llamamientos más recordados y, al mismo tiempo, más ignorados de la historia diplomática del siglo XX.\n\n**La ocupación italiana, único período de dominio extranjero efectivo en toda la historia etíope registrada, dura apenas cinco años — fuerzas británicas y etíopes liberaron el país en 1941, restaurando a Haile Selassie en el trono**, que lo ocupó de manera continua hasta ser depuesto en medio de un hambre ocultada y un creciente descontento popular, en 1974.",
+  "imagem": {
+   "alt": "Haile Selassie aparece coronado y sentado en el trono, rodeado de dignatarios con vestiduras ceremoniales.",
+   "legenda": "Coronación de Haile Selassie en Adís Abeba, en noviembre de 1930."
+  }
+ },
+ "p:eth-reino-axum": {
+  "rotulo": "Reino de Axum",
+  "regime": "monarquía comercial, entre las cuatro grandes potencias del mundo antiguo tardío",
+  "textoMdx": "El Reino de Axum surge hacia el año 100 como potencia comercial marítima que conectó África, Arabia y el Mediterráneo — el profeta persa Mani, en el siglo III, lo clasificó entre las cuatro grandes potencias de su tiempo, junto con Roma, Persia y China.\n\n**El rey Ezana convirtió el reino al cristianismo hacia 330, convirtiendo a Axum en uno de los primeros Estados del mundo en adoptar oficialmente la fe cristiana — décadas antes de que el propio Imperio romano lo hiciera**, y estableciendo una tradición religiosa ortodoxa etíope que sigue siendo central para la identidad nacional hasta hoy.\n\n**La expansión islámica a partir del siglo VII corta progresivamente las rutas comerciales que sostenían la prosperidad axumita, aislando al reino del comercio marítimo internacional** — un declive gradual que disolvió la autoridad centralizada axumita a lo largo de los siglos siguientes, sin borrar nunca por completo la memoria de su esplendor pasado, preservada en los obeliscos monumentales que todavía marcan el paisaje de la ciudad de Axum.",
+  "imagem": {
+   "alt": "Moneda de oro antigua que muestra el perfil de un gobernante coronado e inscripciones alrededor.",
+   "legenda": "Moneda del rey Ezana de Axum, acuñada aproximadamente entre 300 y 340."
+  }
+ },
+ "p:eth-reunificacao-adwa": {
+  "rotulo": "Reunificación y la batalla de Adwa",
+  "regime": "monarquía reunificada, que preserva la independencia mediante una victoria militar decisiva sobre una potencia colonial europea",
+  "textoMdx": "Tewodros II inicia la reunificación forzada del territorio etíope fragmentado a partir de 1855, proceso continuado por sus sucesores Yohannes IV y, sobre todo, Menelik II, que amplió las fronteras y modernizó el ejército etíope con armamento importado.\n\n**La batalla de Adwa, en marzo de 1896, en la que las fuerzas de Menelik II infligen una derrota decisiva y completa al ejército invasor italiano, convierte a Etiopía en el único Estado africano, además de Liberia, que preserva la soberanía plena durante todo el Reparto de África por las potencias europeas** — victoria que se convirtió en símbolo internacional de resistencia anticolonial, celebrada por movimientos de liberación y de orgullo negro en todo el mundo durante generaciones.\n\n**La muerte de Menelik II, en 1913, sin un sucesor claramente consolidado, sumerge al país en años de inestabilidad sucesoria** — resuelta solo con el ascenso de Ras Tafari Makonnen, que se convirtió en el emperador Haile Selassie I en 1930.",
+  "imagem": {
+   "alt": "Ilustración que muestra a Menelik II montado al frente de un ejército etíope armado con lanzas y escudos.",
+   "legenda": "Menelik II al frente de su ejército antes de la batalla de Adwa, el 1 de marzo de 1896."
+  }
+ }
+}

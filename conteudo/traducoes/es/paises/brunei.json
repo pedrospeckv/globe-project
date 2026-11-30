@@ -1,0 +1,29 @@
+{
+ "p:brn-imperio-bruneano": {
+  "rotulo": "Imperio de Brunéi",
+  "regime": "sultanato islámico, potencia marítima regional en su apogeo",
+  "textoMdx": "El sultanato de Brunéi se convierte al islam hacia el siglo XV y alcanza su apogeo territorial bajo el sultán Bolkiah, a comienzos del siglo XVI, controlando gran parte de la costa de Borneo y partes del archipiélago filipino: la propia Manila prehispánica, entonces llamada Kota Seludong, funcionaba como centro comercial vasallo bruneano antes de la conquista española.\n\n**El declive bruneano, desde finales del siglo XVI, combina una piratería creciente, disputas sucesorias internas y una presión comercial europea en aumento, que reducen progresivamente tanto el territorio como la influencia regional del sultanato a lo largo de dos siglos y medio.**\n\n**James Brooke, aventurero británico, recibe el territorio de Sarawak como recompensa por ayudar a sofocar una rebelión local en 1841, y se convierte en el primero de los «rajás blancos» que gobernaron Sarawak como dinastía propia durante un siglo** —cesión que marca el inicio de pérdidas territoriales sucesivas que redujeron Brunéi a una fracción ínfima de su antiguo dominio, incluida la pérdida adicional del norte de Borneo a manos de una compañía comercial británica en 1881.",
+  "imagem": {
+   "alt": "Grabado de oficiales británicos y dignatarios bruneanos reunidos alrededor de una mesa durante una ceremonia de firma.",
+   "legenda": "Firma del Tratado de Labuan el 18 de diciembre de 1846, que transfirió la isla de Brunéi al Reino Unido."
+  }
+ },
+ "p:brn-independencia-hassanal-bolkiah": {
+  "rotulo": "Brunéi independiente bajo el sultán Hassanal Bolkiah",
+  "regime": "monarquía absoluta islámica, financiada por vastas reservas de petróleo y gas natural",
+  "textoMdx": "La independencia plena, obtenida en enero de 1984, mantiene una monarquía absoluta bajo el sultán Hassanal Bolkiah, que ya gobernaba desde 1967 y se convirtió, a lo largo de las décadas siguientes, en uno de los monarcas más ricos del mundo y en uno de los jefes de Estado con más tiempo ininterrumpido en el poder.\n\nLa riqueza petrolera per cápita permite al Estado bruneano financiar un extenso sistema de bienestar social sin cobro de impuesto sobre la renta —educación y salud gratuitas, subsidios generalizados—, manteniendo una estabilidad social que contrasta con la ausencia casi completa de libertades políticas.\n\n**La implementación de un código penal basado en la sharia islámica, anunciada en 2014 y ampliada en 2019 para incluir penas como la lapidación por adulterio y por homosexualidad, provoca un boicot internacional amplio, que incluye a celebridades y empresas occidentales** —presión que llevó al propio sultán a declarar una moratoria de facto sobre la pena de muerte, aunque la legislación siga formalmente en vigor.",
+  "imagem": {
+   "alt": "Fotografía oficial de Hassanal Bolkiah y Saleha junto al rey Carlos XVI Gustavo, la reina Silvia y el príncipe Al-Muhtadee Billah.",
+   "legenda": "La familia real de Brunéi recibe al rey y la reina de Suecia en visita de Estado, en 2004."
+  }
+ },
+ "p:brn-protetorado-britanico": {
+  "rotulo": "Protectorado británico",
+  "regime": "protectorado británico, con sultanato preservado bajo supervisión residencial",
+  "textoMdx": "El protectorado británico, aceptado en 1888 ante la amenaza de disolución total de lo que quedaba del territorio, preserva la existencia del sultanato como entidad distinta, aunque bajo una supervisión residencial británica creciente a partir de 1906.\n\n**El descubrimiento de petróleo en el yacimiento de Foi, en 1929, transformó radicalmente las finanzas del pequeño sultanato a lo largo de las décadas siguientes**, aunque los beneficios económicos plenos solo se materializaron tras la Segunda Guerra Mundial y la ocupación japonesa que interrumpió brevemente la producción.\n\n**La Revuelta de Brunéi, en 1962, encabezada por el Partido Popular de Brunéi contra la propuesta de adhesión a la recién formada Federación de Malasia y contra la monarquía absoluta, es aplastada con apoyo militar británico**, episodio que consolidó la decisión de Brunéi de permanecer fuera de la federación malaya y mantener una trayectoria política propia hacia la independencia plena.",
+  "imagem": {
+   "alt": "Sello postal bicolor de Brunéi, de 10 centavos, con una escena ribereña de casas sobre pilotes y una canoa.",
+   "legenda": "Sello de Brunéi emitido en 1907, durante el protectorado británico."
+  }
+ }
+}

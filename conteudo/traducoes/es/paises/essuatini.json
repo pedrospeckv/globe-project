@@ -1,0 +1,29 @@
+{
+ "p:swz-monarquia-absoluta-atual": {
+  "rotulo": "Monarquía absoluta contemporánea",
+  "regime": "una de las últimas monarquías absolutas del mundo, con partidos políticos formalmente prohibidos",
+  "textoMdx": "Sobhuza II abroga la constitución del periodo de la independencia en 1973, estableciendo formalmente el gobierno por decreto real y la autoridad monárquica absoluta; murió en 1982, tras un largo reinado.\n\nEl rey Mswati III, coronado en 1986 tras un periodo de regencia, mantiene la monarquía absoluta hasta la actualidad: los partidos políticos siguen formalmente prohibidos, situación que convierte a Esuatini en una de las últimas monarquías absolutas del mundo.\n\n**Mswati III renombra el país de Suazilandia a Esuatini en 2018, con el propósito de afirmar una identidad nacional africana distinta y evitar la confusión con Suiza: un movimiento unilateral que atrajo críticas por la falta de una consulta pública amplia** —el movimiento prodemocrático cobró fuerza a partir de 2021, exigiendo una reforma constitucional y enfrentando la represión violenta de las fuerzas de seguridad, que causó la muerte de decenas de manifestantes. El reino permanece en tensión entre la monarquía absoluta y el movimiento interno por el cambio democrático.",
+  "imagem": {
+   "alt": "Mswati III sentado sobre una plataforma, rodeado de participantes con trajes tradicionales en la Danza de las Cañas.",
+   "legenda": "Mswati III durante la Danza de las Cañas de 2006, ceremonia asociada a la monarquía suazi."
+  }
+ },
+ "p:swz-protetorado-britanico": {
+  "rotulo": "Protectorado británico",
+  "regime": "protectorado británico, bajo el reinado excepcionalmente largo de un único monarca",
+  "textoMdx": "El territorio permanece bajo administración colonial británica durante más de seis décadas, mientras el rey Sobhuza II, coronado aún en 1921, reinó de manera continua durante todo ese periodo y mucho más: su reinado se extendió por más de 82 años en total, uno de los más largos documentados en la historia política mundial.\n\nLa independencia plena se obtuvo en septiembre de 1968, con Sobhuza II al frente del nuevo Estado independiente, como lo había estado del propio protectorado colonial durante décadas.",
+  "imagem": {
+   "alt": "Retrato en blanco y negro de Sobhuza II con traje tradicional, collares y una banda sobre el hombro.",
+   "legenda": "Sobhuza II en 1945, cuando gobernaba al pueblo suazi dentro del protectorado británico."
+  }
+ },
+ "p:swz-reino-suazi-dlamini": {
+  "rotulo": "Reino suazi bajo la dinastía Dlamini",
+  "regime": "reino consolidado bajo una dinastía que sigue en el trono hasta la actualidad",
+  "textoMdx": "La dinastía Dlamini consolida el reino suazi a lo largo del siglo XVIII y comienzos del XIX, sobre todo bajo el rey Sobhuza I; su nieto, Mswati II, cuyo propio nombre dio nombre a la nación suazi, amplió y consolidó el territorio entre 1840 y 1868.\n\nEl reino enfrenta, a lo largo de la segunda mitad del siglo XIX, la presión de dos frentes —la expansión de la República bóer del Transvaal y el avance colonial británico—, en un periodo de reclamaciones territoriales superpuestas y disputadas entre ambas potencias.\n\nEl territorio se convirtió en protectorado británico formal en 1903, tras un periodo de autoridad disputada entre los intereses bóeres y británicos rivales.",
+  "imagem": {
+   "alt": "Mapa coloreado de 1897 con Suazilandia destacada entre la República Sudafricana, Natal y el África portuguesa.",
+   "legenda": "El mapa de 1897 registra el reino suazi rodeado de potencias coloniales y repúblicas bóeres."
+  }
+ }
+}

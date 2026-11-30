@@ -1,0 +1,47 @@
+{
+ "p:phl-colonizacao-espanhola": {
+  "rotulo": "Colonización española",
+  "regime": "colonia española administrada desde México, bajo fuerte dominio de las órdenes religiosas católicas",
+  "textoMdx": "Miguel López de Legazpi establece la primera colonia española permanente en 1565 y funda Manila en 1571 como capital de un territorio que se convirtió en el único país asiático de mayoría católica — conversión religiosa masiva conducida por las órdenes franciscana, dominica y agustina, que ejercieron un inmenso poder social y económico a lo largo de todo el período colonial.\n\n**El Galeón de Manila, ruta comercial que conectó Filipinas con España a través de México durante más de dos siglos, entre 1565 y 1815, hizo de Manila un entrepuesto crucial del comercio global entre Asia y las Américas** — plata mexicana cambiada por seda y porcelana china, en una de las primeras redes comerciales verdaderamente globales de la historia.\n\n**La ejecución del médico y escritor José Rizal, en 1896, por supuesta sedición, lo convierte en mártir nacional y precipita la Revolución filipina contra el dominio español** — revuelta que, aunque no derrotó militarmente por completo a España, preparó el terreno para la transferencia abrupta de soberanía que siguió con la Guerra hispano-estadounidense.",
+  "imagem": {
+   "alt": "Ilustración manuscrita de una pareja filipina noble con ropas ornamentadas y joyas, de pie sobre un fondo claro.",
+   "legenda": "Pareja noble filipina representada en el Códice Boxer, producido en Manila en 1595."
+  }
+ },
+ "p:phl-democracia-pos-marcos-atual": {
+  "rotulo": "República filipina después de Marcos",
+  "regime": "república presidencialista democrática",
+  "textoMdx": "La democracia restaurada bajo Corazón Aquino sobrevive a múltiples intentos de golpe militar en los años siguientes, consolidándose gradualmente pese a la inestabilidad política recurrente y a la persistencia de poderosas dinastías políticas familiares regionales.\n\nEl conflicto separatista musulmán en el sur filipino, que involucró sucesivamente al Frente Moro de Liberación Nacional y al Frente Moro Islámico de Liberación, se extendió durante décadas antes de que el acuerdo de paz de 2014 estableciera la Región Autónoma de Bangsamoro, creada formalmente en 2019.\n\nRodrigo Duterte, presidente entre 2016 y 2022, lleva a cabo una \"guerra contra las drogas\" que mató, según estimaciones de organizaciones de derechos humanos, entre seis mil y más de veinte mil personas en ejecuciones extrajudiciales — política que llevó a la investigación formal de la Corte Penal Internacional por crímenes de lesa humanidad.\n\n**Ferdinand \"Bongbong\" Marcos Jr., hijo del dictador depuesto en 1986, es elegido presidente en 2022 con un margen aplastante**, en uno de los retornos políticos más notables de la historia democrática filipina, décadas después del exilio forzado de su familia.",
+  "imagem": {
+   "alt": "Corazón Aquino levanta la mano derecha mientras presta juramento ante autoridades y una gran multitud.",
+   "legenda": "Corazón Aquino toma posesión como presidenta el 25 de febrero de 1986, en el desenlace de la Revolución del Poder Popular."
+  }
+ },
+ "p:phl-guerra-americana-colonia": {
+  "rotulo": "Guerra filipino-estadounidense y la colonia estadounidense",
+  "regime": "colonia estadounidense, luego Estado Libre Asociado autónomo a partir de 1935",
+  "textoMdx": "El Tratado de París de 1898, que pone fin a la Guerra hispano-estadounidense, transfiere la soberanía filipina de España a Estados Unidos sin participación filipina alguna en las negociaciones — decisión que los revolucionarios filipinos, que ya habían declarado su propia independencia, rechazan, desencadenando la Guerra filipino-estadounidense de 1899 a 1902, conflicto que mató a decenas de miles de combatientes filipinos y a un número aún mayor de civiles por hambre y enfermedades.\n\n**La administración colonial estadounidense introduce un sistema educativo en lengua inglesa y una infraestructura, al mismo tiempo que reprime duramente cualquier movimiento independentista remanente** — la Ley Tydings-McDuffie, de 1934, establece un cronograma de diez años hacia la independencia plena, creando la Comunidad Filipina autónoma bajo Manuel Quezon en 1935.\n\n**La ocupación japonesa, entre 1942 y 1945, incluye la Marcha de la Muerte de Bataan, en la que miles de prisioneros de guerra estadounidenses y filipinos mueren en una marcha forzada, y culmina en la Batalla de Manila de 1945, que devastó casi por completo la capital** — una de las ciudades aliadas más destruidas de toda la Segunda Guerra Mundial, antes de que la independencia plena fuera finalmente concedida el 4 de julio de 1946.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de soldados estadounidenses dispuestos alrededor de un gran cañón de campaña.",
+   "legenda": "Soldados y una pieza de artillería durante la Guerra filipino-estadounidense, en 1899."
+  }
+ },
+ "p:phl-independencia-marcos-ditadura": {
+  "rotulo": "Independencia y la dictadura de Marcos",
+  "regime": "república democrática, luego dictadura bajo ley marcial a partir de 1972",
+  "textoMdx": "La joven república filipina independiente enfrenta en sus primeros años la insurgencia comunista de los huk y una profunda desigualdad social persistente, heredada de la estructura agraria colonial — condiciones que Ferdinand Marcos, elegido presidente en 1965, prometió resolver antes de convertirse él mismo en símbolo de corrupción y represión.\n\n**Marcos declara la ley marcial en 1972, con el pretexto de contener la amenaza comunista y separatista musulmana, y suspende el Congreso y la constitución durante más de una década** — período en el que la pareja presidencial consolidó una fortuna personal multimillonaria mediante esquemas sistemáticos de corrupción, incluso mientras la economía filipina se estancaba.\n\n**El asesinato del líder opositor Benigno \"Ninoy\" Aquino, en el aeropuerto de Manila en 1983, a su regreso del exilio, conmociona a la opinión pública y cataliza la creciente oposición al régimen** — la Revolución del Poder Popular, en febrero de 1986, moviliza a millones de manifestantes pacíficos que obligan a Marcos a huir al exilio en Hawái, y lleva al poder a la viuda de Aquino, Corazón.",
+  "imagem": {
+   "alt": "Ferdinand Marcos aparece con traje claro frente a micrófonos, con otras autoridades alineadas detrás de él.",
+   "legenda": "El presidente Ferdinand Marcos durante la Conferencia de Manila, en octubre de 1966."
+  }
+ },
+ "p:phl-sultanato-sulu": {
+  "rotulo": "Sultanato de Sulu",
+  "regime": "sultanato islámico, que controla el archipiélago de Sulu y partes del norte de Borneo",
+  "textoMdx": "El sultanato de Sulu, fundado hacia 1405 por Sayyid Abu Bakr, convierte al islam el archipiélago del sur filipino y se convierte en una potencia comercial y naval regional, que controla las rutas entre el sudeste marítimo asiático y China, además de partes del norte de Borneo.\n\n**Sulu resiste la conquista española durante más de tres siglos, a diferencia de la mayor parte del archipiélago filipino del norte, y mantiene una guerra naval y terrestre intermitente contra las fuerzas coloniales españolas sin ser jamás plenamente sometido** — distinción que separó históricamente el sur musulmán filipino del norte cristianizado por Madrid.\n\nEl sultán cede derechos sobre el norte de Borneo a una compañía comercial británica en 1878, mediante un acuerdo cuya naturaleza exacta — arrendamiento perpetuo o cesión de soberanía — sigue siendo jurídicamente disputada hasta hoy entre Malasia y Filipinas.\n\n**El Acuerdo Carpenter, de 1915, transfiere la soberanía política del sultanato a la administración colonial estadounidense, conservando solo una autoridad religiosa nominal para el sultán** — pone de facto fin a la independencia política de Sulu, aunque la línea sucesoria titular persiste informalmente, y de forma disputada, hasta el presente.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de una gran comitiva de autoridades de Sulu y oficiales estadounidenses posando frente a un edificio.",
+   "legenda": "El sultán Jamalul Kiram II entre autoridades de Sulu y oficiales estadounidenses, hacia 1905."
+  }
+ }
+}

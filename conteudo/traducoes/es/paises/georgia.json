@@ -1,0 +1,56 @@
+{
+ "p:geo-georgia-sovietica": {
+  "rotulo": "República Socialista Soviética de Georgia",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "La Georgia soviética se integra inicialmente en la República Socialista Federativa Soviética Transcaucásica, junto con Armenia y Azerbaiyán, hasta su disolución en 1936. Entonces pasa a ser una república de la Unión Soviética por derecho propio. Dos georgianos, Stalin y su jefe de la policía secreta, Lavrenti Beria, ocuparon posiciones de poder supremo en Moscú durante décadas, aunque gobernaron Georgia con la misma represión aplicada al resto de la Unión.\n\n**Las purgas estalinistas de los años 1930 golpean a Georgia con particular intensidad. La muerte de Stalin en 1953 provoca en Tiflis, en 1956, protestas reprimidas con violencia contra la desestalinización promovida por Jrushchov**, episodio que revela un apego local ambivalente a la memoria del dictador georgiano más famoso.\n\n**La masacre de Tiflis, en abril de 1989, cuando tropas soviéticas dispersan con violencia letal una manifestación pacífica a favor de la independencia, mata al menos a veinte personas y radicaliza definitivamente el movimiento nacional georgiano**. Eso precipitó, en pocos años, el colapso final del dominio soviético sobre el territorio.",
+  "imagem": {
+   "alt": "Peatones y automóviles circulan por la avenida Rustaveli frente a un gran hotel en Tiflis.",
+   "legenda": "La avenida Rustaveli, en Tiflis, fotografiada en 1960 durante la Georgia soviética."
+  }
+ },
+ "p:geo-imperio-russo": {
+  "rotulo": "Georgia dentro del Imperio ruso",
+  "regime": "gobernaciones del Imperio ruso",
+  "textoMdx": "La anexión rusa se extiende gradualmente a los demás reinos y principados georgianos a lo largo de las primeras décadas del siglo XIX. Imereti se incorpora en 1810 y los últimos principados occidentales son absorbidos hacia mediados de siglo. Este proceso administrativo integra a Georgia como provincia periférica del imperio, con Tiflis como sede del virreinato ruso del Cáucaso.\n\n**El movimiento nacional georgiano de finales del siglo XIX se articula fuertemente en torno al Partido Socialdemócrata, que atrajo a figuras que se volvieron centrales en la historia soviética posterior**, entre ellas el joven Iósif Dzhugashvili, futuro Stalin, nacido en Gori en 1878.\n\n**El colapso del Imperio ruso, en 1917, abre el camino a una autonomía georgiana creciente dentro de una federación transcaucásica de corta duración**, que se disolvió ya en 1918 ante las divergencias entre georgianos, armenios y azerbaiyanos sobre el rumbo político de la región. Cada uno proclamó por separado su independencia en los meses siguientes.",
+  "imagem": {
+   "alt": "Casas de madera y mampostería se levantan sobre una ladera junto al río en Tiflis.",
+   "legenda": "Vista de las viviendas ribereñas de Tiflis en 1890, cuando Georgia formaba parte del Imperio ruso."
+  }
+ },
+ "p:geo-independencia-atual": {
+  "rotulo": "Georgia independiente",
+  "regime": "república parlamentaria, luego semipresidencialista",
+  "textoMdx": "La independencia georgiana, declarada en abril de 1991, se hunde rápidamente en una guerra civil interna y en conflictos separatistas en Abjasia y Osetia del Sur. Con apoyo militar ruso, esas regiones escapan al control efectivo de Tiflis ya en los primeros años de la década de 1990.\n\nLa Revolución de las Rosas, en noviembre de 2003, derriba pacíficamente al gobierno de Eduard Shevardnadze, ex ministro de Asuntos Exteriores soviético, tras elecciones fraudulentas. Lleva al poder a Mijaíl Saakashvili, con una plataforma de reformas anticorrupción y un acercamiento decidido a Occidente.\n\n**La guerra ruso-georgiana de agosto de 2008, desencadenada por una escalada militar en Osetia del Sur, termina con la derrota georgiana y el reconocimiento formal ruso de la independencia de Abjasia y Osetia del Sur**, territorios que Georgia y la mayoría de la comunidad internacional siguen considerando ocupación ilegal.\n\n**La candidatura a la Unión Europea, formalizada en 2022 como respuesta directa a la invasión rusa de Ucrania, avanza en medio de una tensión política interna creciente**, con protestas masivas en 2023-2024 contra una legislación de “influencia extranjera” que la oposición considera modelada en la ley rusa utilizada para reprimir a las organizaciones civiles independientes.",
+  "imagem": {
+   "alt": "Manifestantes con banderas georgianas y rosas llenan una plaza de Tiflis por la noche.",
+   "legenda": "Manifestantes participan en la Revolución de las Rosas en Tiflis el 23 de noviembre de 2003."
+  }
+ },
+ "p:geo-reino-unificado": {
+  "rotulo": "Reino unificado de Georgia",
+  "regime": "monarquía medieval unificada, luego fragmentada bajo la presión mongola y timúrida",
+  "textoMdx": "Bagrat III unifica, en 1008, los reinos separados de Abjasia y Kartli-Iberia bajo una corona única, y crea el primer Estado georgiano plenamente unificado. Esa base territorial y política sirvió a sus sucesores para construir la edad de oro georgiana de los siglos siguientes.\n\n**El reinado de David IV el Constructor, entre 1089 y 1125, expulsa a los invasores selyúcidas y extiende el territorio georgiano a su mayor extensión histórica**. Reforma el ejército y la administración y sienta las bases institucionales que su bisnieta, la reina Tamar, consolidó en el apogeo cultural del reino entre 1184 y 1213. Fue un período de florecimiento literario, que incluyó el poema épico nacional “El caballero de la piel de tigre”.\n\n**Las invasiones mongolas, a partir de la década de 1220, y luego las devastadoras campañas de Tamerlán a finales del siglo XIV, desmantelan progresivamente la unidad y la prosperidad del reino georgiano**. Esa fragmentación se completa hacia 1490, cuando el territorio se divide de forma definitiva en los reinos rivales de Kartli, Kakheti e Imereti, además de principados menores, sin volver a reunificarse bajo una corona única.",
+  "imagem": {
+   "alt": "Un fresco medieval muestra a la reina Tamar con corona, halo y vestiduras ornamentadas.",
+   "legenda": "El fresco de Vardzia, realizado entre los siglos XII y XIII, representa a la reina Tamar en el apogeo del reino georgiano."
+  }
+ },
+ "p:geo-reinos-fragmentados": {
+  "rotulo": "Reinos fragmentados bajo la presión persa y otomana",
+  "regime": "reinos y principados rivales, bajo una soberanía alternada persa y otomana",
+  "textoMdx": "La Georgia fragmentada se convierte en campo de disputa entre los imperios safávida persa y otomano, que dividen informalmente las esferas de influencia sobre los distintos reinos georgianos. Kartli y Kakheti se orientan hacia la órbita persa, mientras que Imereti y la costa occidental están más sujetas a la presión otomana.\n\n**Las invasiones persas recurrentes, entre ellas la campaña particularmente devastadora del sha Abbás I a comienzos del siglo XVII, que deportó y masacró a decenas de miles de georgianos de Kakheti**, ilustran el costo humano continuo de la posición geográfica de Georgia entre imperios rivales mayores.\n\n**Ante amenazas persistentes, el rey Heraclio II de Kartli-Kakheti busca la protección rusa mediante el Tratado de Georgievsk, en 1783, que establece un protectorado ruso sobre su reino a cambio de garantías de defensa**. Rusia violó unilateralmente ese arreglo al anexar directamente Kartli-Kakheti en 1801, tras la muerte del sucesor de Heraclio, extinguiendo de hecho la última línea de monarcas georgianos independientes.",
+  "imagem": {
+   "alt": "La reina Darejan aparece con vestido rojo y manto azul en un retrato pintado.",
+   "legenda": "Retrato del siglo XVIII de Darejan, esposa del rey Erekle II, durante la fase de reinos georgianos fragmentados."
+  }
+ },
+ "p:geo-republica-democratica": {
+  "rotulo": "Primera República Democrática de Georgia",
+  "regime": "república parlamentaria bajo liderazgo socialdemócrata",
+  "textoMdx": "Georgia proclama su independencia en mayo de 1918, bajo la dirección del Partido Socialdemócrata menchevique. Fue un experimento poco común de socialismo democrático parlamentario en medio de la turbulencia revolucionaria rusa, reconocido de facto por la propia Rusia soviética en un tratado de 1920.\n\n**La joven república reforma la propiedad de la tierra, garantiza amplios derechos laborales y mantiene elecciones multipartidistas competitivas, incluso bajo la presión externa constante de los ejércitos blancos rusos y la creciente amenaza bolchevique en el norte**. Historiadores posteriores citaron esta experiencia como una alternativa socialista genuinamente democrática frente a la trayectoria autoritaria que tomó el bolchevismo en la propia Rusia.\n\n**El Ejército Rojo invade Georgia en febrero de 1921, pese al reconocimiento formal de independencia firmado un año antes, y sovietiza el país por la fuerza en pocas semanas**. El gobierno socialdemócrata parte al exilio en París, y la breve experiencia democrática georgiana fue borrada de la memoria oficial soviética durante las siete décadas siguientes.",
+  "imagem": {
+   "alt": "Integrantes del gobierno georgiano posan en dos filas en una fotografía de grupo.",
+   "legenda": "Miembros del gobierno de la República Democrática de Georgia posan en 1918."
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "p:qat-desenvolvimento-gas-hamad": {
+  "rotulo": "Desarrollo del gas natural y la era de Hamad",
+  "regime": "emirato independiente, transformado por la explotación de las mayores reservas de gas natural del mundo",
+  "textoMdx": "La independencia de Catar, obtenida en 1971 tras optar por no integrarse en la federación de los Emiratos Árabes Unidos, encuentra un país todavía modesto en lo económico: la transformación radical llegó solo en las décadas siguientes, con el pleno desarrollo del Campo Norte de gas natural, una de las mayores reservas del planeta.\n\n**El jeque Hamad bin Khalifa depone a su propio padre en un golpe palaciego incruento en 1995, acelera el desarrollo económico y lanza, al año siguiente, la cadena de televisión Al Jazeera**: un medio que convirtió a Catar en una potencia de «soft power» regional muy por encima de lo que sugería su tamaño territorial, al dar voz a perspectivas con frecuencia censuradas en otros países árabes.\n\nLa riqueza per cápita catarí fue, a lo largo de los años 2000, una de las más altas del mundo, y financió una política exterior asertiva e independiente que incluyó relaciones diplomáticas mantenidas simultáneamente con Irán, con Estados Unidos (que alberga la mayor base militar estadounidense en Oriente Medio) y con movimientos islamistas como la Hermandad Musulmana y Hamás.",
+  "imagem": {
+   "alt": "Hamad bin Khalifa Al Thani y Mozah bint Nasser posan junto a Barack y Michelle Obama en una recepción oficial.",
+   "legenda": "El emir Hamad bin Khalifa Al Thani en 2009, durante la fase de expansión internacional impulsada por la riqueza del gas."
+  }
+ },
+ "p:qat-emirado-al-thani-protetorado-britanico": {
+  "rotulo": "Emirato Al Thani bajo protección británica",
+  "regime": "jeguerato bajo la familia Al Thani, protegido por Gran Bretaña frente a reivindicaciones de soberanía bahreiní y otomana",
+  "textoMdx": "El tratado de 1868 entre el jeque Mohammed bin Thani y Gran Bretaña reconoce formalmente la distinción política de Catar respecto del vecino Baréin, que había reivindicado la soberanía sobre el territorio: hito fundacional de la soberanía catarí bajo la familia Al Thani, que gobierna el país ininterrumpidamente desde entonces.\n\nUna guarnición otomana ocupa brevemente partes del territorio a partir de 1871, y se retira solo en 1915, durante la Primera Guerra Mundial, cuando Catar firma en 1916 un tratado formal de protección británica.\n\nEl petróleo, descubierto en 1939, tiene su exportación aplazada por la Segunda Guerra Mundial y comienza solo en 1949: una riqueza todavía modesta que se volvió inmensa décadas después, con la explotación de las vastas reservas de gas natural del Campo Norte, compartido con Irán.",
+  "imagem": {
+   "alt": "Par de sellos británicos de 1957 con la efigie de Isabel II y la sobreimpresión QATAR en letras negras.",
+   "legenda": "Sellos británicos de 1957 sobreimpresos para uso en Catar durante el período del protectorado."
+  }
+ },
+ "p:qat-era-tamim-bloqueio-mundial": {
+  "rotulo": "Era de Tamim, el bloqueo del Golfo y el Mundial",
+  "regime": "emirato bajo el liderazgo de Tamim bin Hamad, desafiado por un bloqueo regional y proyectado internacionalmente por la Copa del Mundo",
+  "textoMdx": "Hamad bin Khalifa abdica voluntariamente en favor de su hijo Tamim en 2013, una transferencia pacífica en vida, poco frecuente entre las monarquías absolutas de la región: una decisión que preservó la continuidad de las políticas exteriores asertivas e independientes del país.\n\n**Arabia Saudita, los Emiratos, Baréin y Egipto rompen relaciones diplomáticas e imponen un bloqueo terrestre, aéreo y marítimo a Catar en 2017, acusando al país de apoyar el terrorismo y de mantener lazos excesivos con Irán**. Catar resiste el aislamiento profundizando sus relaciones con Turquía e incluso con Irán, hasta que el bloqueo termina con un acuerdo mediado por Kuwait en 2021.\n\n**La Copa del Mundo de 2022, la primera celebrada en un país árabe, proyecta a Catar globalmente en medio de críticas intensas a las condiciones laborales de los migrantes que construyeron la infraestructura del torneo**. Y la cifra más repetida en ese debate mide algo distinto de lo que se supone. Las 6500 muertes recogidas por *The Guardian* son muertes **por cualquier causa y en cualquier empleo**, de trabajadores de cinco países del sur de Asia a lo largo de diez años en todo el país; ni el reportaje ni ninguna otra fuente atribuye ese total a las obras del Mundial, y el comité organizador reportó, para los campamentos de obra de los estadios, un número de otro orden de magnitud. La distancia entre las dos cuentas es lo que está en disputa, y ningún relevamiento independiente la ha cerrado.\n\nEn los años siguientes, Catar asumió también un papel central de mediación diplomática en conflictos regionales, incluidas las negociaciones entre Israel y Hamás durante la guerra en Gaza.",
+  "imagem": {
+   "alt": "Tamim bin Hamad Al Thani conversa con Jagdeep Dhankhar en las gradas del estadio Al Bayt durante la Copa del Mundo.",
+   "legenda": "El emir Tamim recibe al vicepresidente de la India en el estadio Al Bayt durante la Copa del Mundo de 2022."
+  }
+ }
+}

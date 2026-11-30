@@ -1,0 +1,32 @@
+{
+ "p:gnb-feitorias-e-kaabu": {
+  "rotulo": "Portuguese trading posts and the kingdom of Kaabu",
+  "regime": "European trading posts on the coast and a Mandinka state in the interior, simultaneous and distinct",
+  "textoMdx": "No single power controlled this territory for four centuries. There were two, and they fitted together: **a Mandinka state in the interior that took captives, and European trading posts on the coast that shipped them out.**\n\nThe Portuguese reached the Geba River in 1446, among the first sustained European footholds in all of West Africa — and stayed at the edge. Cacheu was fortified in 1588 and Bissau in 1687, and neither commanded what lay thirty kilometers away. The coast was occupied by societies without a centralized state — Balanta, Papel, Manjaco — difficult to conquer precisely because they had no centre that could be taken, and the Bijagós of the archipelago attacked Portuguese shipping in war canoes.\n\nThe administrative detail that sums up the place: **until 1879 Guinea was not a colony, it was an appendage of Cape Verde** — governed from another archipelago, more than six hundred kilometers away.\n\nThe interior had an owner. Kaabu consolidated around 1537 as the Mandinka successor state to the declining Mali Empire, collecting tribute from smaller kingdoms over an area now divided among Guinea-Bissau, Senegal and The Gambia. It lasted more than three centuries and fell not to Europeans but to the Fula jihad coming from Futa Jallon: at the siege of Kansala, in 1867, the last mansa **ordered his own gunpowder store blown up** rather than surrender.\n\nOnly after this, with the interior without organized power and Cape Verde out of the equation, did Portugal begin to try to occupy what it had claimed to possess for four centuries.",
+  "entidades": [
+   {
+    "nome": "Kingdom of Kaabu",
+    "regime": "Mandinka state, successor to the Mali Empire, with tributary overlordship over smaller kingdoms",
+    "textoMdx": "Consolidated around 1537 in the interior, it controlled the trade routes linking the upper Niger to the Atlantic coast and collected tribute from neighboring chiefdoms. It supplied captives to the Atlantic trade that the coastal trading posts shipped out — the relationship between the two powers in this period was commercial before it was conflictive. Destroyed in 1867 by the Fula forces from Futa Jallon, at the siege of Kansala."
+   },
+   {
+    "nome": "Portuguese trading posts in Guinea",
+    "regime": "fortified trading posts, administratively subordinate to Cape Verde until 1879",
+    "textoMdx": "Cacheu, fortified in 1588, and Bissau, in 1687, were slave-shipping depots, not bases for territorial conquest. Portuguese authority did not extend beyond the range of the forts' artillery, and administration was exercised from Cape Verde. Portugal arrived first of any European power in West Africa and was one of the last to occupy the interior of what it claimed."
+   }
+  ],
+  "imagem": {
+   "alt": "Eighteenth-century hand-drawn map of the West African coast from Cape Blanc to Bissau, with the Bijagós archipelago detailed, coats of arms in cartouches and the interior nearly empty of place names.",
+   "legenda": "The coast 'from Cape Blanc to Bissau', surveyed in the 18th century for the Royal Senegal Company. The map measures river by river and island by island what mattered to those shipping cargo, and leaves the interior blank — where Kaabu lay, which the cartographers had no need to know in order to do business."
+  }
+ },
+ "p:gnb-guine-portuguesa": {
+  "rotulo": "Portuguese Guinea",
+  "regime": "colony under prolonged military conquest, later the scene of the most effective liberation war in the Portuguese empire",
+  "textoMdx": "Portugal took nearly seventy years to occupy what it already called its own. The 'pacification' campaigns began at the end of the 19th century and only ended around 1936 — the one led by officer Teixeira Pinto, between 1913 and 1915, was carried out largely by Wolof mercenaries under the command of a local chief, and the Bijagós were only subdued in the 1930s. **From the arrival on the Geba to effective control of the territory, nearly five centuries passed.**\n\nThe colony was separated from Cape Verde in 1879 and organized around the requisition of peanuts and forced labor, with the population divided by law between 'civilized' and 'indigenous'.\n\nThe movement that overthrew it was born with an unusual advantage. Amílcar Cabral was an agronomist trained in Lisbon and, in 1953, conducted the **agricultural census of Portuguese Guinea** — he traveled the territory surveying soils, crops and the structure of landholding. He finished the work knowing the country and its society better than the colonial administration did, and used that knowledge to organize the guerrilla struggle along ethnic lines, by region and by land relations.\n\nThe turning point was the Pidjiguiti massacre, in August 1959, when the repression of a dockworkers' strike at the port of Bissau killed dozens of workers. The PAIGC concluded that peaceful urban struggle had no way out and took up arms in 1963.\n\nThe war in Guinea was the most successful of the three that Portugal was fighting. By 1973 the PAIGC controlled most of the countryside and **ran schools, clinics, courts and people's shops in the liberated zones** — it was not just an insurgency, it was a parallel state in operation. Cabral was assassinated in Conakry in January 1973, by a dissident from the movement itself, eight months before the unilateral declaration of independence in September, which was recognized by dozens of countries before Portugal did.\n\nPortugal recognized it in September 1974, after the Carnation Revolution. The general who had commanded in Guinea, António de Spínola, was the one who led the change in Lisbon.",
+  "imagem": {
+   "alt": "Black-and-white photograph of PAIGC guerrillas carrying on foot, along a trail through dense forest, the disassembled parts of a recoilless gun.",
+   "legenda": "PAIGC guerrillas carry on foot the parts of a Soviet-made 82 mm B10 recoilless gun, between 1966 and 1970. Artillery carried on the shoulder through the bush is why Guinea was the front where Portugal truly lost ground."
+  }
+ }
+}

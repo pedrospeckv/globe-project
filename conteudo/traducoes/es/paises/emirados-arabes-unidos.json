@@ -1,4 +1,13 @@
 {
+ "p:are-costa-da-pirataria-tratados-britanicos": {
+  "rotulo": "Costa de la Piratería y los tratados británicos",
+  "regime": "jeques costeros independientes, bajo un tratado de tregua marítima impuesto por Gran Bretaña",
+  "textoMdx": "Gran Bretaña, con el objetivo de proteger sus rutas comerciales hacia la India contra los frecuentes ataques navales en la región, impone el Tratado Marítimo General de 1820 a los jeques de la costa del golfo Pérsico, territorio que los británicos llamaron despectivamente \"Costa de la Piratería\".\n\nEl Tratado Marítimo Perpetuo de 1853 formaliza una tregua permanente entre los jeques costeros, bajo garantía británica: origen del nombre \"Estados de la Tregua\" con que se designó la región durante las décadas siguientes, hasta la formación de la federación en 1971.",
+  "imagem": {
+   "alt": "Mapa histórico coloreado de la península arábiga que destaca el golfo Pérsico, puertos, desiertos y rutas regionales.",
+   "legenda": "El mapa de John Rapkin, publicado en 1850, registra la costa del golfo en el período de los tratados marítimos con Gran Bretaña."
+  }
+ },
  "p:are-diversificacao-global-atual": {
   "rotulo": "Diversificación económica y proyección global",
   "regime": "federación bajo la presidencia de Abu Dabi, con Dubái como centro comercial y financiero global diversificado",
@@ -6,6 +15,15 @@
   "imagem": {
    "alt": "Una vista aérea muestra el Burj Khalifa elevándose muy por encima de los edificios y las vías urbanas de Dubái.",
    "legenda": "El Burj Khalifa visto desde el aire en septiembre de 2010, año de su inauguración como el edificio más alto del mundo."
+  }
+ },
+ "p:are-estados-da-tregua-britanicos": {
+  "rotulo": "Estados de la Tregua bajo protección británica",
+  "regime": "protectorado británico informal, bajo acuerdos exclusivos de protección con cada jeque individualmente",
+  "textoMdx": "El Acuerdo Exclusivo de 1892 profundiza el control británico sobre las relaciones exteriores de los jeques, que ceden el control de la política exterior y la defensa a cambio de protección frente a amenazas externas: un arreglo que preservó la autonomía interna de cada jeque mientras subordinaba por completo su soberanía exterior a Londres.\n\n**El descubrimiento de petróleo en cantidad comercial en Abu Dabi, en 1958, y su exportación a partir de 1962 transformaron radicalmente las perspectivas económicas del mayor y más rico de los futuros emiratos**, mientras que Dubái, con reservas petroleras mucho más modestas, comenzó a apostar por la diversificación comercial y portuaria temprana.\n\n**El anuncio británico de retirada de las posiciones \"al este de Suez\", en 1968, motivado por restricciones presupuestarias internas, fuerza negociaciones aceleradas entre los siete jeques sobre su futuro político común** —Baréin y Catar optaron por la independencia por separado, pero los siete jeques restantes avanzaron hacia la federación.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro muestra el barrio de Al Ras, en Dubái, con edificios bajos junto a la ensenada.",
+   "legenda": "Al Ras, en el distrito de Deira, aparece hacia mediados de la década de 1960, en los últimos años de los Estados de la Tregua."
   }
  },
  "p:are-fundacao-federacao-zayed": {

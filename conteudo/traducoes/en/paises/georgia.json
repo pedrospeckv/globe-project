@@ -1,0 +1,56 @@
+{
+ "p:geo-georgia-sovietica": {
+  "rotulo": "Soviet Socialist Republic of Georgia",
+  "regime": "one-party Soviet socialist republic",
+  "textoMdx": "Soviet Georgia initially forms part of the Transcaucasian Soviet Federative Socialist Republic, together with Armenia and Azerbaijan, until its dissolution in 1936, when it becomes a union republic of the Soviet Union in its own right — two Georgians, Stalin and his secret police chief Lavrentiy Beria, held supreme power in Moscow for decades, although they governed Georgia itself with the same repression applied to the rest of the Union.\n\n**The Stalinist purges of the 1930s hit Georgia with particular intensity, and Stalin's death in 1953 provokes protests in Tbilisi in 1956 against the de-Stalinization promoted by Khrushchev, which are violently suppressed** — an episode that reveals an ambivalent local attachment to the memory of the most famous Georgian dictator.\n\n**The Tbilisi massacre of April 1989, when Soviet troops disperse with lethal violence a peaceful demonstration for independence, kills at least twenty people and definitively radicalizes the Georgian national movement** — precipitating, within a few years, the final collapse of Soviet rule over the territory.",
+  "imagem": {
+   "alt": "Pedestrians and cars move along Rustaveli Avenue in front of a large hotel in Tbilisi.",
+   "legenda": "Rustaveli Avenue in Tbilisi is photographed in 1960, during Soviet Georgia."
+  }
+ },
+ "p:geo-imperio-russo": {
+  "rotulo": "Georgia within the Russian Empire",
+  "regime": "governorates of the Russian Empire",
+  "textoMdx": "Russian annexation gradually extends to the remaining Georgian kingdoms and principalities over the first decades of the nineteenth century, with Imereti incorporated in 1810 and the last western principalities absorbed by the middle of the century — an administrative process that integrates Georgia as a peripheral province of the empire, with Tiflis as the seat of the Russian viceroyalty of the Caucasus.\n\n**The late nineteenth-century Georgian national movement is strongly articulated around the Social Democratic Party, which attracted figures who would become central to later Soviet history** — among them the young Ioseb Jughashvili, future Stalin, born in Gori in 1878.\n\n**The collapse of the Russian Empire in 1917 opens the way to growing Georgian autonomy within a short-lived Transcaucasian federation**, which dissolved already in 1918 amid disagreements among Georgians, Armenians and Azerbaijanis over the political course of the region — each proclaiming separate independence in the following months.",
+  "imagem": {
+   "alt": "Wooden and masonry houses rise on a slope beside the river in Tiflis.",
+   "legenda": "View of the riverside dwellings of Tiflis in 1890, when Georgia was part of the Russian Empire."
+  }
+ },
+ "p:geo-independencia-atual": {
+  "rotulo": "Independent Georgia",
+  "regime": "parliamentary republic, later semi-presidential",
+  "textoMdx": "Georgian independence, declared in April 1991, quickly plunges into internal civil war and separatist conflicts in Abkhazia and South Ossetia, regions that, with Russian military support, escape Tbilisi's effective control already in the early years of the 1990s.\n\nThe Rose Revolution, in November 2003, peacefully overthrows the government of Eduard Shevardnadze — a former Soviet foreign minister — after fraudulent elections, bringing to power Mikheil Saakashvili with a platform of anti-corruption reforms and decisive rapprochement with the West.\n\n**The Russo-Georgian War of August 2008, triggered by a military escalation in South Ossetia, ends in Georgian defeat and in Russia's formal recognition of the independence of Abkhazia and South Ossetia** — territory that Georgia and most of the international community continue to regard as illegal occupation.\n\n**The application for European Union membership, formalized in 2022 in direct response to Russia's invasion of Ukraine, advances amid growing domestic political tension**, with massive protests in 2023-2024 against \"foreign influence\" legislation that the opposition considers modeled on the Russian law used to repress independent civil society organizations.",
+  "imagem": {
+   "alt": "Protesters with Georgian flags and roses fill a square in Tbilisi at night.",
+   "legenda": "Protesters take part in the Rose Revolution in Tbilisi on 23 November 2003."
+  }
+ },
+ "p:geo-reino-unificado": {
+  "rotulo": "Unified Kingdom of Georgia",
+  "regime": "unified medieval monarchy, later fragmented under Mongol and Timurid pressure",
+  "textoMdx": "Bagrat III unites, in 1008, the separate kingdoms of Abkhazia and Kartli-Iberia under a single crown, creating the first fully unified Georgian state — the territorial and political base on which his successors built the Georgian golden age of the following centuries.\n\n**The reign of David IV the Builder, from 1089 to 1125, expels Seljuk invaders and expands Georgian territory to its greatest historical extent**, reforming the army and administration and establishing the institutional foundations that his great-granddaughter, Queen Tamar, consolidated at the cultural height of the kingdom between 1184 and 1213 — a period of literary flowering that included the national epic poem \"The Knight in the Panther's Skin\".\n\n**The Mongol invasions, beginning in the 1220s, and then Tamerlane's devastating campaigns at the end of the fourteenth century, progressively dismantle the unity and prosperity of the Georgian kingdom** — a fragmentation completed around 1490, when the territory definitively divides into the rival kingdoms of Kartli, Kakheti and Imereti, along with smaller principalities, never to be reunited under a single crown again.",
+  "imagem": {
+   "alt": "Medieval fresco shows Queen Tamar with a crown, halo and ornate vestments.",
+   "legenda": "Vardzia fresco produced between the 12th and 13th centuries depicts Queen Tamar at the height of the Georgian kingdom."
+  }
+ },
+ "p:geo-reinos-fragmentados": {
+  "rotulo": "Fragmented Kingdoms under Persian and Ottoman Pressure",
+  "regime": "rival kingdoms and principalities, under alternating Persian and Ottoman suzerainty",
+  "textoMdx": "Fragmented Georgia becomes a field of contention between the Safavid Persian and Ottoman empires, which informally divide spheres of influence over the different Georgian kingdoms — Kartli and Kakheti oriented toward the Persian orbit, Imereti and the western coast more subject to Ottoman pressure.\n\n**Recurring Persian invasions, including the particularly devastating campaign of Shah Abbas I in the early seventeenth century, which deports and massacres tens of thousands of Georgians from Kakheti**, illustrate the continuing human cost of Georgia's geographical position between larger rival empires.\n\n**Faced with persistent threats, King Erekle II of Kartli-Kakheti seeks Russian protection through the Treaty of Georgievsk, in 1783, which establishes a Russian protectorate over his kingdom in exchange for defense guarantees** — an arrangement that Russia violated unilaterally by annexing Kartli-Kakheti directly in 1801, after the death of Erekle's successor, thereby extinguishing the last line of independent Georgian monarchs.",
+  "imagem": {
+   "alt": "Queen Darejan appears in a red dress and blue cloak in a painted portrait.",
+   "legenda": "Eighteenth-century portrait of Darejan, wife of King Erekle II, from the period of fragmented Georgian kingdoms."
+  }
+ },
+ "p:geo-republica-democratica": {
+  "rotulo": "First Democratic Republic of Georgia",
+  "regime": "parliamentary republic under Social Democratic leadership",
+  "textoMdx": "Georgia proclaims independence in May 1918, under the leadership of the Menshevik Social Democratic Party — an unusual experiment in parliamentary democratic socialism amid Russian revolutionary turmoil, de facto recognized by Soviet Russia itself in a 1920 treaty.\n\n**The young republic reforms land ownership, guarantees broad labor rights and maintains competitive multiparty elections, even under constant external pressure from White Russian armies and the growing Bolshevik threat to the north** — an experience that later historians cited as a genuinely democratic socialist alternative to the authoritarian trajectory that Bolshevism took in Russia itself.\n\n**The Red Army invades Georgia in February 1921, despite the formal recognition of independence signed a year earlier, forcibly sovietizing the country within weeks** — the Social Democratic government goes into exile in Paris, and the brief Georgian democratic experiment is erased from official Soviet memory over the following seven decades.",
+  "imagem": {
+   "alt": "Members of the Georgian government pose in two rows in a group photograph.",
+   "legenda": "Members of the government of the Democratic Republic of Georgia pose in 1918."
+  }
+ }
+}

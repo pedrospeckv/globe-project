@@ -1,0 +1,38 @@
+{
+ "p:cmr-camaroes-alemao": {
+  "rotulo": "Camerún alemán",
+  "regime": "protectorado alemán",
+  "textoMdx": "Alemania establece un protectorado sobre Camerún en 1884, mediante un tratado negociado por el explorador Gustav Nachtigal con jefes locales de la costa. El territorio se convirtió en una de las principales posesiones coloniales alemanas en África.\n\nLa administración alemana impuso un extenso trabajo forzado para el desarrollo de plantaciones e infraestructura, hasta que fuerzas anglo-francesas conquistaron el territorio durante la Primera Guerra Mundial, entre 1914 y 1916, y pusieron fin al breve período de dominio colonial alemán.",
+  "imagem": {
+   "alt": "Sello colonial alemán que muestra el yate imperial Hohenzollern dentro de un marco ornamentado con la inscripción Kamerun.",
+   "legenda": "Sello emitido para el Camerún alemán en 1900, que asocia el protectorado al poder imperial alemán."
+  }
+ },
+ "p:cmr-crise-anglofona-atual": {
+  "rotulo": "Crisis anglófona y el Camerún contemporáneo",
+  "regime": "república presidencialista, fragmentada por una insurgencia separatista en las regiones de habla inglesa",
+  "textoMdx": "Las protestas de abogados y profesores anglófonos contra la marginación lingüística e institucional, iniciadas en 2016, escalan rápidamente hasta convertirse en un conflicto armado abierto: en 2017, milicias separatistas declaran la independencia no reconocida de “Ambazonia” en las regiones de habla inglesa.\n\nLa respuesta militar del gobierno, combinada con la violencia de múltiples milicias separatistas rivales, causó miles de muertes y desplazó a cientos de miles de personas en los años siguientes. Es un conflicto que sigue prácticamente invisible en la cobertura internacional, pese a su escala y duración.\n\nAl mismo tiempo, el extremo norte del país enfrenta el desbordamiento de la insurgencia yihadista de Boko Haram procedente de la vecina Nigeria. Paul Biya, ya con más de noventa años y en el poder ininterrumpido desde 1982, no señala intención alguna de dejar el cargo, lo que deja una cuestión sucesoria cada vez más incierta sobre el país.",
+  "imagem": {
+   "alt": "Mujeres y niños desplazados por la crisis anglófona se reúnen en un espacio cubierto en Duala.",
+   "legenda": "Camerunenses desplazados por la guerra en las regiones anglófonas reciben atención en Duala en abril de 2020."
+  }
+ },
+ "p:cmr-federacao-unificacao-ahidjo-biya": {
+  "rotulo": "Federación, unificación y las eras Ahidjo y Biya",
+  "regime": "Estado federal bilingüe, luego república unitaria bajo un dominio presidencial prolongado",
+  "textoMdx": "Los Camerunes británicos del sur votan, en el plebiscito de 1961, por la unificación con el Camerún francés recién independizado, y forman un Estado federal bilingüe. Los Camerunes británicos del norte optan, en el mismo plebiscito, por integrarse en Nigeria.\n\nLa estructura federal se abolió en 1972 y fue sustituida por un Estado unitario centralizado. Décadas después, la población anglófona minoritaria llegó a considerar esa decisión una ruptura de una promesa fundacional, lo que generó un resentimiento profundo.\n\nAhidjo transfiere pacíficamente el poder a Paul Biya en 1982, un gesto poco común de sucesión voluntaria entre los líderes africanos de su generación. Biya ha permanecido en el poder de forma ininterrumpida desde entonces, lo que lo convierte en uno de los jefes de Estado no monárquicos más longevos del mundo, mientras las tensiones anglófonas latentes se acumulan en silencio bajo la superficie de estabilidad política aparente.",
+  "imagem": {
+   "alt": "Ahmadou Ahidjo y Ronald Reagan conversan sentados en sillones frente a una chimenea en la Casa Blanca.",
+   "legenda": "Ahmadou Ahidjo se reúne con Ronald Reagan en julio de 1982, pocos meses antes de dejar la presidencia de Camerún."
+  }
+ },
+ "p:cmr-particao-anglo-francesa": {
+  "rotulo": "Partición anglo-francesa",
+  "regime": "territorio dividido bajo mandatos británico y francés distintos",
+  "textoMdx": "La Sociedad de Naciones divide formalmente el antiguo Camerún alemán en 1922, entre un mandato francés mayor y un mandato británico menor, este último administrado como dos secciones anexadas a la vecina Nigeria.\n\nUna guerra de contrainsurgencia prolongada y brutal, entre 1955 y 1971, enfrenta a las fuerzas coloniales y luego poscoloniales francesas con el movimiento nacionalista radical Unión de los Pueblos de Camerún. El conflicto causó decenas de miles de muertes y permaneció en gran medida oscurecido en la memoria histórica oficial durante décadas, hasta que un informe encargado por el propio gobierno francés reconoció, apenas en 2024, la responsabilidad francesa por crímenes de guerra cometidos durante el conflicto.\n\nLa independencia del Camerún francés, obtenida en enero de 1960 bajo Ahmadou Ahidjo, llega todavía en medio de esa guerra civil no declarada, que continuó más de una década adicional bajo el nuevo gobierno independiente.",
+  "imagem": {
+   "alt": "Anverso y reverso de una moneda de 25 francos de 1958 que muestran una gacela, espigas y leyendas de Camerún.",
+   "legenda": "Moneda de 25 francos acuñada en 1958 que registra la administración monetaria de Camerún bajo tutela francesa."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "p:gha-costa-do-ouro-britanica": {
+  "rotulo": "Costa de Oro Británica",
+  "regime": "colonia británica, la primera del África subsahariana en alcanzar la independencia",
+  "textoMdx": "La administración colonial británica, formalizada progresivamente a lo largo del siglo XIX, amplía gradualmente su control desde la costa hasta el interior asante conquistado. La Costa de Oro recibió una fuerte inversión en educación bajo el imperio británico.\n\nKwame Nkrumah, de regreso de sus estudios en Estados Unidos y Gran Bretaña, funda el Partido de la Convención del Pueblo en 1949 y lidera una campaña de “Acción Positiva” por la independencia inmediata. Esta estrategia de desobediencia civil organizada le valió la cárcel, pero también legitimidad política.\n\nLa independencia, obtenida en marzo de 1957, convierte a Ghana en el primer territorio del África subsahariana en liberarse del dominio colonial europeo. El nuevo nombre del país, elegido deliberadamente en honor al antiguo Imperio de Ghana medieval, celebra una herencia histórica africana, aunque no existiera una continuidad territorial directa entre ambos Estados.",
+  "imagem": {
+   "alt": "Mapa en colores de la Costa de Oro muestra el litoral, ríos, ciudades, caminos y los límites del territorio colonial británico.",
+   "legenda": "John George Bartholomew publicó este mapa de la Costa de Oro Británica en 1896."
+  }
+ },
+ "p:gha-imperio-asante": {
+  "rotulo": "Imperio asante",
+  "regime": "confederación centralizada de Estados akan, unida por un símbolo real sagrado",
+  "textoMdx": "Osei Tutu funda, hacia 1670, la confederación asante, que unió diversos Estados akan bajo una autoridad centralizada. La tradición relata que un Taburete de Oro sagrado descendió del cielo para consagrar la unión, símbolo que sigue siendo central para la identidad asante hasta hoy.\n\nEl imperio prospera gracias al comercio de oro y a la trata de esclavos con comerciantes europeos de la costa, y se convierte en la potencia militar y comercial del África Occidental precolonial.\n\nUna serie de guerras anglo-asante, libradas entre 1824 y 1900, enfrenta repetidamente a las fuerzas asante con la expansión colonial británica. La Guerra del Taburete de Oro, de 1900, dirigida por la reina madre Yaa Asantewaa tras la negativa británica a devolver el símbolo sagrado capturado, representó la última resistencia armada antes de la anexión colonial formal, en 1902.",
+  "imagem": {
+   "alt": "Una ilustración en colores muestra una ceremonia asante con músicos, bailarines, autoridades y grandes parasoles reales.",
+   "legenda": "Thomas Bowdich registró en 1817 una ceremonia del ñame en el Imperio asante."
+  }
+ },
+ "p:gha-nkrumah-instabilidade-golpes": {
+  "rotulo": "Nkrumah y la inestabilidad de los golpes",
+  "regime": "república de partido único, luego sucesivos gobiernos militares y civiles inestables",
+  "textoMdx": "Nkrumah se convierte en figura central del movimiento panafricanista continental y ayuda a fundar la Organización de la Unidad Africana en 1963. Sin embargo, su gobierno interno se volvió autoritario: declaró a Ghana Estado de partido único en 1964 y reprimió sistemáticamente la oposición política.\n\nLos proyectos industriales, entre ellos la presa de Akosombo, sobrecargan las finanzas públicas ghanesas y contribuyen al descontento que culminó en un golpe militar en 1966, mientras Nkrumah realizaba una visita oficial a China.\n\nEn las dos décadas siguientes, Ghana alternó entre gobiernos militares y civiles breves e inestables. Ese patrón se interrumpió con el ascenso del joven oficial de la fuerza aérea Jerry Rawlings, que tomó el poder mediante dos golpes sucesivos, en 1979 y de forma definitiva en 1981.",
+  "imagem": {
+   "alt": "Kwame Nkrumah y John F. Kennedy conversan sentados en sillones frente a una chimenea en la Casa Blanca.",
+   "legenda": "Kwame Nkrumah se reúne con John F. Kennedy en Washington en marzo de 1961."
+  }
+ },
+ "p:gha-rawlings-democracia-atual": {
+  "rotulo": "Rawlings y la democracia ghanesa",
+  "regime": "gobierno militar, luego democracia multipartidista estable y alternante",
+  "textoMdx": "Rawlings gobierna inicialmente mediante un régimen militar de izquierda durante más de una década, e implementa reformas económicas de ajuste estructural bajo la orientación del Fondo Monetario Internacional a partir de 1983. Estas políticas estabilizaron las finanzas públicas ghanesas a largo plazo.\n\nLa transición al multipartidismo en 1992 lleva al propio Rawlings, ahora como candidato civil, a la presidencia mediante elecciones competitivas. Respetó los límites constitucionales de su mandato y dejó el poder pacíficamente en 2001, un gesto que consolidó la reputación democrática de Ghana.\n\n**Ghana consolidó, en las décadas siguientes, la alternancia democrática pacífica entre partidos rivales, reforzada por el descubrimiento de petróleo en alta mar en 2007**. La reputación de estabilidad política atrajo inversión internacional y posicionó al país como referencia regional de gobernanza democrática.",
+  "imagem": {
+   "alt": "Jerry Rawlings aparece con traje oscuro y corbata frente a una formación militar durante una visita oficial.",
+   "legenda": "Jerry Rawlings es recibido por una guardia de honor durante su visita a Somalia en octubre de 2011."
+  }
+ }
+}

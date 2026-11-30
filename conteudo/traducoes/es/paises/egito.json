@@ -1,0 +1,56 @@
+{
+ "p:egy-conquista-arabe-dinastias-islamicas": {
+  "rotulo": "Conquista árabe y dinastías islámicas",
+  "regime": "califato provincial, luego dinastías progresivamente independientes",
+  "textoMdx": "La conquista árabe, completada en 641 tras siete siglos de dominio romano y bizantino, integra Egipto al mundo islámico emergente: un proceso gradual de arabización e islamización que se extendió durante siglos sobre la población predominantemente cristiana copta original.\n\nLa dinastía fatimí, chiita ismailí, funda El Cairo en 969 como nueva capital y califato rival del califato abasí suní de Bagdad, convirtiendo a Egipto en uno de los principales centros de poder, comercio y erudición de todo el mundo islámico.\n\nSaladino derroca a los fatimíes en 1171, restaura el sunismo y funda la dinastía ayubí, y en 1187 recupera Jerusalén de manos de los cruzados. Pero fueron los mamelucos, antiguos esclavos-soldados que tomaron el poder en 1250, quienes dominaron Egipto durante los tres siglos siguientes: derrotaron a los mongoles en Ain Jalut, en 1260, y expulsaron definitivamente a los últimos reinos cruzados del Levante.",
+  "imagem": {
+   "alt": "Moneda de oro con inscripciones árabes distribuidas en círculos concéntricos en ambas caras.",
+   "legenda": "Dinar de Ahmad ibn Tulun acuñado en Egipto en febrero de 881."
+  }
+ },
+ "p:egy-dinastia-muhammad-ali-protetorado-britanico": {
+  "rotulo": "Dinastía de Muhammad Ali y el protectorado británico",
+  "regime": "dinastía hereditaria semiautónoma, luego protectorado británico de facto y formal",
+  "textoMdx": "Muhammad Ali lleva a cabo una ambiciosa modernización militar e industrial y funda una dinastía que gobernó Egipto, con una autonomía creciente respecto de la autoridad otomana nominal, hasta la revolución de 1952. Su nieto Ismail obtuvo el título de jedive y endeudó catastróficamente al país en la construcción del canal de Suez, inaugurado en 1869.\n\nLa crisis de la deuda egipcia, aprovechada por los acreedores europeos, lleva a la ocupación militar británica en 1882. Esta preservó nominalmente la soberanía otomana y luego jedival, pero con un control efectivo británico sobre las finanzas, el ejército y la política exterior egipcios durante las siete décadas siguientes.\n\nEl protectorado británico formal, declarado en 1914 al inicio de la Primera Guerra Mundial, cede paso a una independencia nominal en 1922 bajo el rey Fuad. Pero Gran Bretaña conserva el control sobre la zona del canal de Suez, la defensa y la política exterior, lo que generó un resentimiento nacionalista creciente que culminó en la revolución de los Oficiales Libres de 1952.",
+  "imagem": {
+   "alt": "Retrato pintado del jedive Ismail de pie, con uniforme oscuro, banda y condecoraciones.",
+   "legenda": "Retrato del jedive Ismail realizado en 1881, durante la dinastía de Muhammad Ali."
+  }
+ },
+ "p:egy-egito-antigo": {
+  "rotulo": "Egipto antiguo",
+  "regime": "monarquía divina unificada, con dinastías sucesivas a lo largo de tres milenios",
+  "textoMdx": "Narmer unifica el Alto y el Bajo Egipto hacia 3100 a. C., creando uno de los primeros Estados territoriales unificados de la historia: una civilización que conservó una continuidad cultural y política notable durante casi tres milenios, a través de decenas de dinastías sucesivas.\n\nEl Reino Antiguo construye las grandes pirámides de Guiza, hacia 2560 a. C., bajo la Cuarta Dinastía: monumentos funerarios que se mantuvieron, durante casi cuatro mil años, como las estructuras más altas jamás levantadas por la humanidad.\n\nEl Reino Nuevo, entre 1550 y 1070 a. C. aproximadamente, lleva a Egipto al apogeo imperial bajo faraones como Hatshepsut, Akenatón —que impone una breve y controvertida reforma monoteísta centrada en el dios Atón— y Ramsés II, cuyo largo reinado incluye la batalla de Qadesh contra los hititas y el tratado de paz más antiguo documentado en la historia.\n\nEl declive gradual del poder centralizado, a partir de 1070 a. C. aproximadamente, expone a Egipto a sucesivas conquistas extranjeras —nubia, asiria, persa aqueménida—, hasta que Alejandro Magno conquista el territorio en 332 a. C., funda Alejandría y abre el camino a la dinastía ptolemaica griega, que gobernó hasta el suicidio de Cleopatra VII y la anexión romana, en 30 a. C.",
+  "imagem": {
+   "alt": "Caja cosmética egipcia con forma de pato, de cuerpo alargado y detalles tallados.",
+   "legenda": "Caja cosmética producida en Egipto entre 1550 y 1196 a. C."
+  }
+ },
+ "p:egy-egito-otomano": {
+  "rotulo": "Egipto otomano",
+  "regime": "provincia del Imperio otomano, con influencia mameluca residual persistente",
+  "textoMdx": "La conquista otomana de 1517 integra Egipto al imperio del sultán, pero preserva de facto el poder mameluco en la administración provincial local: un arreglo híbrido que persistió durante casi tres siglos, con el poder real ejercido con frecuencia por beyes mamelucos rivales más que por el gobernador otomano nominal.\n\nLa invasión francesa de Napoleón Bonaparte, en 1798, aunque militarmente breve —expulsada por fuerzas británicas y otomanas en 1801—, expone a Egipto a una atención científica y política europea sin precedentes, incluido el descubrimiento de la piedra de Rosetta, que décadas después permitió descifrar los jeroglíficos egipcios.\n\nEl vacío de poder dejado por la retirada francesa permite el ascenso de Muhammad Ali Pachá, oficial otomano de origen albanés que masacra a los líderes mamelucos restantes en 1811. Así consolida un control personal sobre Egipto que se volvió, en la práctica, casi enteramente independiente de la autoridad otomana.",
+  "imagem": {
+   "alt": "Página manuscrita del Corán con caligrafía árabe en negro, marcas rojas y marco dorado.",
+   "legenda": "Página de la sura Al-Baqara copiada en el Egipto otomano en 1715."
+  }
+ },
+ "p:egy-primavera-arabe-sisi-atual": {
+  "rotulo": "Primavera Árabe y la era de Sisi",
+  "regime": "república presidencialista, bajo transición democrática interrumpida por golpe militar",
+  "textoMdx": "La caída de Mubarak, en febrero de 2011, abre paso a las primeras elecciones verdaderamente competitivas de la historia moderna de Egipto, ganadas por el candidato de los Hermanos Musulmanes, Mohamed Morsi, en 2012: una presidencia polarizadora y de corta duración.\n\nEl general Abdel Fatah al-Sisi derroca a Morsi en julio de 2013, tras protestas masivas contra su gobierno, y reprime la respuesta de los Hermanos Musulmanes con violencia extrema. La masacre de la plaza Rabaa, en agosto de ese año, mata a más de ochocientos manifestantes en un solo día, una de las mayores matanzas de manifestantes documentadas de la historia reciente.\n\nSisi, elegido presidente en 2014 y reelegido desde entonces bajo enmiendas constitucionales que amplían los mandatos presidenciales, gobierna de forma autoritaria, combinando una represión política extensa con proyectos de infraestructura monumentales: entre ellos, la ampliación del canal de Suez y la construcción de una nueva capital administrativa en el desierto al este de El Cairo.",
+  "imagem": {
+   "alt": "Plaza Tahrir completamente ocupada por manifestantes, carpas y banderas vistas desde lo alto.",
+   "legenda": "Manifestación en la plaza Tahrir el 10 de febrero de 2011, durante la revolución egipcia."
+  }
+ },
+ "p:egy-republica-nasser-sadat-mubarak": {
+  "rotulo": "República de Nasser, Sadat y Mubarak",
+  "regime": "república presidencialista de partido dominante",
+  "textoMdx": "La Revolución de los Oficiales Libres, en julio de 1952, depone al rey Faruk y abole la monarquía al año siguiente. Gamal Abdel Nasser emerge como líder dominante: nacionaliza el canal de Suez en 1956 y sobrevive a la invasión conjunta de Israel, Reino Unido y Francia gracias a la presión diplomática conjunta de Estados Unidos y la Unión Soviética, consolidándose como la principal voz del nacionalismo árabe.\n\nLa derrota catastrófica en la Guerra de los Seis Días, en 1967, cuesta a Egipto la península del Sinaí, perdida frente a Israel, y deteriora el prestigio nasserista. Anuar al-Sadat, sucesor de Nasser tras su muerte en 1970, lanza la Guerra de Octubre de 1973 buscando restaurar el honor militar árabe antes de negociar una paz histórica con Israel en 1979, lo que convirtió a Egipto en el primer país árabe en reconocer al Estado judío.\n\nSadat fue asesinado por militantes islamistas en 1981, precisamente durante un desfile militar que celebraba la propia Guerra de Octubre. Hosni Mubarak, su vicepresidente, gobernó durante casi treinta años consecutivos bajo un estado de emergencia casi ininterrumpido, hasta ser derrocado por las protestas de la Primavera Árabe en 2011.",
+  "imagem": {
+   "alt": "Gamal Abdel Nasser habla ante varios micrófonos, con hombres sentados detrás de él.",
+   "legenda": "Gamal Abdel Nasser durante un discurso en 1960."
+  }
+ }
+}

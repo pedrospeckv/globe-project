@@ -1,0 +1,65 @@
+{
+ "p:khm-imperio-khmer": {
+  "rotulo": "Imperio jemer",
+  "regime": "monarquía hindú-budista centralizada, una de las mayores potencias territoriales del sudeste asiático medieval",
+  "textoMdx": "Jayavarman II se proclama “rey universal” en una ceremonia ritual en 802, tradicionalmente considerada la fundación del Imperio jemer, que se convirtió, en los siglos siguientes, en la civilización dominante del sudeste asiático continental, con una capital eventual en la región de Angkor.\n\nSuryavarman II construye, a comienzos del siglo XII, el templo de Angkor Wat, el mayor monumento religioso del mundo. Originalmente dedicado al dios hindú Visnú, fue convertido posteriormente en santuario budista, lo que refleja la transición religiosa gradual del propio imperio.\n\n**Jayavarman VII, a finales del siglo XII, expande el imperio hasta su apogeo territorial y construye una extensa red de hospitales, caminos y embalses, además del complejo amurallado de Angkor Thom y el templo de Bayon, con sus cientos de rostros monumentales esculpidos en piedra**: uno de los mayores programas de construcción pública de la historia premoderna mundial.\n\n**El declive jemer, desde el siglo XIV, combina la creciente presión militar del reino siamés de Ayutthaya con el posible colapso del sofisticado sistema hidráulico que sostenía la agricultura de la región**. El saqueo final de Angkor por las fuerzas siamesas, en 1431, fuerza el abandono definitivo de la capital y el desplazamiento del centro político jemer hacia el sur, rumbo a la actual Phnom Penh.",
+  "imagem": {
+   "alt": "Pequeña escultura de bronce de un Buda sentado, con las manos apoyadas sobre las piernas.",
+   "legenda": "Buda camboyano de bronce de finales del siglo XII o comienzos del XIII, período del Imperio jemer."
+  }
+ },
+ "p:khm-independencia-sihanouk": {
+  "rotulo": "Independencia bajo Sihanouk y el Sangkum",
+  "regime": "monarquía constitucional, luego sistema de partido único bajo el liderazgo personal de Sihanouk",
+  "textoMdx": "Sihanouk abdica del trono en 1955 para convertirse en líder político directo, y funda el movimiento Sangkum Reastr Niyum, que dominó la política camboyana durante quince años de relativa estabilidad y desarrollo. Sihanouk cultivó una política exterior de neutralidad formal en la Guerra Fría.\n\n**Esa neutralidad se volvió cada vez más ficticia a medida que la Guerra de Vietnam se intensificaba: Vietnam del Norte utilizaba territorio camboyano fronterizo para reabastecer a sus fuerzas en el sur de Vietnam a través del Sendero de Ho Chi Minh**, lo que provocó a partir de 1969 un masivo bombardeo secreto estadounidense sobre territorio camboyano, sin declaración formal de guerra ni aprobación del Congreso de Estados Unidos.\n\n**Un golpe liderado por el general Lon Nol, en marzo de 1970, aprovechando la ausencia de Sihanouk en un viaje al exterior, depone al príncipe y proclama una república proestadounidense**. Esa decisión radicalizó aún más el conflicto, ya que Sihanouk, exiliado en Pekín, se alió por despecho con el movimiento comunista Jemeres Rojos, que combatía desde hacía años.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de Norodom Sihanouk con traje formal, mirando a la cámara.",
+   "legenda": "Norodom Sihanouk en 1956, tres años después de la independencia camboyana."
+  }
+ },
+ "p:khm-monarquia-constitucional-hun-sen": {
+  "rotulo": "Monarquía constitucional bajo el dominio de Hun Sen",
+  "regime": "monarquía constitucional, con poder político efectivo concentrado bajo un dominio de partido único de facto",
+  "textoMdx": "Hun Sen, primer ministro desde 1985 y consolidado en el poder tras el golpe de 1997 contra su correligionario, gobernó Camboya durante casi cuatro décadas ininterrumpidas, combinando un crecimiento económico real con la represión sistemática de la oposición política, la prensa independiente y la sociedad civil.\n\nLas Salas Extraordinarias de los Tribunales de Camboya, tribunal híbrido camboyano-internacional establecido con apoyo de la ONU, condenan finalmente en 2018 a los líderes supervivientes de los Jemeres Rojos por genocidio: más de cuatro décadas después de los crímenes, y tras la muerte del propio Pol Pot, en 1998, sin que nunca respondiera por sus actos ante la justicia.\n\n**Hun Sen transfiere formalmente el poder a su hijo Hun Manet en 2023, manteniendo una influencia sustancial tras bambalinas**: una sucesión dinástica que consolida a Camboya como uno de los regímenes de partido dominante más y menos disputados del sudeste asiático contemporáneo.",
+  "imagem": {
+   "alt": "Hun Sen habla ante un micrófono en una mesa de conferencia, con traje oscuro y corbata azul.",
+   "legenda": "Hun Sen en el Foro Económico Mundial sobre Asia Oriental, en 2010."
+  }
+ },
+ "p:khm-periodo-sombrio-vassalagem": {
+  "rotulo": "Período de vasallaje entre Siam y Vietnam",
+  "regime": "reino debilitado, bajo una soberanía alternada y disputada de vecinos más poderosos",
+  "textoMdx": "Camboya, después de Angkor, entra en un largo período de declive relativo que la historiografía camboyana llama informalmente la “era oscura”: la capital se traslada varias veces, el territorio y la influencia se reducen ante el auge simultáneo de Siam al oeste y de la expansión territorial de Vietnam al este.\n\n**Los reyes camboyanos, a lo largo de los siglos XVII y XVIII, alternan las peticiones de protección entre Bangkok y Huế según la amenaza inmediata más apremiante, en una política de supervivencia mediante un vasallaje doble y contradictorio**. Esta estrategia preservó alguna forma de monarquía camboyana nominal, pero a costa de una pérdida territorial continua frente a ambos vecinos poderosos.\n\n**A comienzos del siglo XIX, Camboya está al borde de desaparecer por completo como entidad política independiente, dividida de facto en esferas de influencia siamesa y vietnamita**. Solo la intervención de Francia, motivada por la rivalidad colonial con esas mismas potencias regionales, revirtió esa situación décadas después.",
+  "imagem": {
+   "alt": "Mano esculpida en piedra que sostiene un pequeño objeto entre los dedos.",
+   "legenda": "Fragmento de escultura camboyana fechado probablemente en el siglo XVII."
+  }
+ },
+ "p:khm-protetorado-frances": {
+  "rotulo": "Protectorado francés",
+  "regime": "protectorado francés, bajo una monarquía camboyana nominal preservada",
+  "textoMdx": "El rey Norodom acepta la protección francesa en 1863, movido tanto por la amenaza de una absorción total por Siam y Vietnam como por la esperanza de que Francia preservara cierta autonomía camboyana. Francia llegó, de hecho, a negociar la devolución de la región de Angkor, todavía bajo control siamés, a Camboya en 1907.\n\n**La administración colonial francesa, integrada en la Unión Indochina junto con Vietnam y luego Laos, es en general menos intrusiva en Camboya que en la vecina colonia vietnamita. Conserva la estructura administrativa tradicional y la monarquía como fachada de legitimidad**, pero extrae recursos agrícolas mediante impuestos pesados sobre la población campesina.\n\n**El movimiento nacionalista camboyano se fortalece en el período posterior a la Segunda Guerra Mundial, y el joven rey Norodom Sihanouk lidera personalmente una campaña diplomática internacional por la independencia, la llamada “Cruzada Real por la Independencia”**, que se obtuvo de manera pacífica en 1953, dos años antes de la derrota francesa definitiva en la vecina Indochina.",
+  "imagem": {
+   "alt": "Retrato de estudio que muestra al rey sentado con uniforme, banda, condecoraciones, espada y sombrero sobre las rodillas.",
+   "legenda": "Retrato del rey Norodom de Camboya realizado en 1866."
+  }
+ },
+ "p:khm-republica-khmer-khmer-vermelho": {
+  "rotulo": "República Jemer y el genocidio de los Jemeres Rojos",
+  "regime": "república militar, luego régimen totalitario maoísta radical bajo el Partido Comunista de Kampuchea",
+  "textoMdx": "La República Jemer de Lon Nol libra una guerra civil desesperada contra los Jemeres Rojos, mientras los bombardeos estadounidenses siguen devastando el campo camboyano y desestabilizando la economía rural: condiciones que la historiografía señala como factor directo de la radicalización y del crecimiento del movimiento comunista.\n\n**Los Jemeres Rojos toman Phnom Penh en abril de 1975 y, bajo el liderazgo de Pol Pot, aplican en pocos días uno de los programas más radicales y violentos de la historia: la evacuación forzosa de todas las ciudades, la abolición del dinero, los mercados, la propiedad privada, la religión e incluso la estructura familiar tradicional**, en nombre de una utopía agraria maoísta extremada conocida como «Kampuchea Democrática».\n\n**El genocidio resultante, entre 1975 y 1979, causa entre un millón y medio y dos millones de muertes, cerca de una cuarta parte de la población total del país, mediante ejecuciones sumarias, trabajos forzados, hambre deliberada y enfermedad**, con persecución sistemática adicional contra las minorías étnicas cham musulmana, vietnamita y china, y contra cualquier persona vinculada a la educación, la religión o el antiguo régimen.\n\n**La invasión vietnamita, en diciembre de 1978, motivada por los ataques transfronterizos de los propios Jemeres Rojos, derroca el régimen de Pol Pot en pocas semanas**, pero los Jemeres Rojos sobrevivieron como fuerza guerrillera en las fronteras durante dos décadas más, y mantuvieron, de forma grotesca, el reconocimiento diplomático internacional como gobierno legítimo de Camboya en las Naciones Unidas durante buena parte de la década de 1980, resultado directo de la Guerra Fría y de la oposición occidental y china a la ocupación vietnamita.",
+  "imagem": {
+   "alt": "Retrato en blanco y negro de Pol Pot, de frente, con camisa oscura abotonada.",
+   "legenda": "Pol Pot durante una visita a Rumania, en mayo de 1978."
+  }
+ },
+ "p:khm-republica-popular-kampuchea-transicao": {
+  "rotulo": "República Popular de Kampuchea y la transición de la ONU",
+  "regime": "gobierno instalado por la ocupación vietnamita, luego transición bajo administración transitoria de la ONU",
+  "textoMdx": "El gobierno instalado por Hanói, bajo Heng Samrin y luego Hun Sen, reconstruye instituciones básicas devastadas por los Jemeres Rojos, pero enfrenta una guerra civil persistente contra una coalición de resistencia que incluye, de forma incómoda, tanto a los Jemeres Rojos remanentes como a fuerzas monárquicas y republicanas apoyadas por Occidente y China.\n\nLa retirada de las tropas vietnamitas, en 1989, y el fin de la Guerra Fría abren el camino a los Acuerdos de Paz de París de 1991, que establecen la Autoridad Transitoria de las Naciones Unidas en Camboya, una de las operaciones de mantenimiento de la paz más grandes y ambiciosas de la historia de la ONU hasta entonces.\n\n**Las elecciones supervisadas por la ONU, en 1993, restauran una monarquía constitucional bajo Sihanouk, aunque Hun Sen, derrotado en las urnas, impone un acuerdo de copremierato que preservó su poder efectivo**: un arreglo inestable que consolidó definitivamente a su favor mediante un golpe contra su correligionario en 1997.",
+  "imagem": {
+   "alt": "Militares de las Naciones Unidas observan una calle de tierra frente a casas y vegetación tropical.",
+   "legenda": "Misión de la Autoridad Transitoria de las Naciones Unidas en Camboya, en mayo de 1992."
+  }
+ }
+}

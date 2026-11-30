@@ -1,0 +1,38 @@
+{
+ "p:btn-crise-etnica-transicao-democratica": {
+  "rotulo": "Crisis étnica y la transición democrática",
+  "regime": "monarquía absoluta, bajo una crisis de expulsión étnica seguida de una transición democrática iniciada voluntariamente por el propio rey",
+  "textoMdx": "Las polémicas políticas de ciudadanía y asimilación cultural, a comienzos de los años 1990, llevan a la expulsión o huida de más de cien mil butaneses de origen étnico nepalí, los lhotshampa, cerca de un sexto de la población total del país en ese momento, hacia campos de refugiados en Nepal. Es un episodio de derechos humanos que sigue resuelto solo en parte: la mayoría de los refugiados fue finalmente reasentada en terceros países, entre ellos Estados Unidos, sin regresar jamás a Bután.\n\nEl cuarto rey, Jigme Singye Wangchuck, inicia de forma voluntaria y proactiva una transición democrática, un movimiento raro y notable en un monarca absoluto todavía popular que reduce deliberadamente su propio poder constitucional, y abdica en favor de su hijo en 2006.",
+  "imagem": {
+   "alt": "Refugiados lhotshampa, entre ellos adultos y niños, caminan entre tiendas de campaña en el campo de Beldangi.",
+   "legenda": "Refugiados lhotshampa fotografiados en el campo de Beldangi, en Nepal, en octubre de 2007."
+  }
+ },
+ "p:btn-fundacao-zhabdrung-dual": {
+  "rotulo": "Fundación bajo el Zhabdrung y el sistema dual",
+  "regime": "teocracia dual, con autoridad civil y religiosa ejercidas por separado",
+  "textoMdx": "El lama tibetano Zhabdrung Ngawang Namgyal unifica Bután como Estado diferenciado a lo largo de las décadas de 1630 a 1650, y establece un sistema poco común de autoridad dual: el Druk Desi como líder civil y el Je Khenpo como autoridad religiosa suprema, ambos preservados institucionalmente hasta hoy en formas adaptadas.\n\nBután enfrenta conflictos periódicos con la India británica en expansión, incluida la Guerra de Duar de 1864-1865, que resulta en la pérdida de territorios meridionales mediante el Tratado de Sinchula.\n\nEl sistema dual de gobierno se debilita gradualmente a lo largo del siglo XIX ante las crecientes disputas de poder entre gobernadores regionales rivales, los penlop, lo que prepara el terreno para una reorganización política definitiva a comienzos del siglo siguiente.",
+  "imagem": {
+   "alt": "Ugyen Wangchuck está sentado en el centro, con vestimenta tradicional y sombrero, rodeado de consejeros en Punakha.",
+   "legenda": "Ugyen Wangchuck posa en Punakha en 1905, todavía como penlop de Trongsa en los últimos años del sistema dual."
+  }
+ },
+ "p:btn-monarquia-constitucional-atual": {
+  "rotulo": "Monarquía constitucional contemporánea",
+  "regime": "monarquía constitucional democrática",
+  "textoMdx": "Bután celebra sus primeras elecciones parlamentarias democráticas en 2008, completando la transición formal a una monarquía constitucional.\n\n**El reino continúa una modernización cuidadosa e incremental, preservando deliberadamente su singularidad cultural y estrictas protecciones ambientales: Bután está constitucionalmente obligado a mantener al menos un 60 % de cobertura forestal y sigue siendo uno de los pocos países del mundo con balance de carbono negativo**, equilibrando una apertura creciente al mundo exterior con el mismo ritmo cauteloso y deliberado de cambio que desde hace tiempo caracteriza su gobernanza moderna.",
+  "imagem": {
+   "alt": "La reina Jetsun Pema aparece sentada junto a autoridades, con un vistoso traje tradicional butanés.",
+   "legenda": "La reina Jetsun Pema participa en una visita oficial a la India en enero de 2013, durante la monarquía constitucional."
+  }
+ },
+ "p:btn-monarquia-wangchuck-isolamento": {
+  "rotulo": "Monarquía Wangchuck y el aislamiento",
+  "regime": "monarquía hereditaria centralizada, bajo una política deliberada de aislamiento internacional",
+  "textoMdx": "Ugyen Wangchuck es elegido primer rey hereditario de Bután en 1907. Unifica por primera vez a los antiguos gobernadores regionales rivales bajo una autoridad real centralizada y funda la dinastía que gobierna el país hasta hoy.\n\nBután adopta una política de aislamiento internacional casi completo durante buena parte del siglo XX: la televisión y el internet permanecieron prohibidos hasta 1999, mientras los sucesivos reyes conducen una modernización extremadamente gradual y cuidadosamente controlada.\n\nDesde la década de 1970, el reino desarrolló su influyente filosofía de desarrollo de la “Felicidad Interna Bruta”, propuesta explícitamente como alternativa al PIB convencional como medida del progreso nacional. El concepto ganó reconocimiento e influencia internacionales en las décadas siguientes.",
+  "imagem": {
+   "alt": "Jigme Wangchuck aparece en un retrato de cuerpo entero, con ropa tradicional y sosteniendo una espada.",
+   "legenda": "Jigme Wangchuck fotografiado en abril de 1926, pocos meses antes de convertirse en el segundo rey de Bután."
+  }
+ }
+}

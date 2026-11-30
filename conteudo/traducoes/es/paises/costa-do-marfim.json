@@ -1,0 +1,38 @@
+{
+ "p:civ-colonizacao-francesa": {
+  "rotulo": "Colonización francesa",
+  "regime": "colonia francesa integrada en el África Occidental Francesa",
+  "textoMdx": "Francia proclama colonia formal a Costa de Marfil en 1893, un territorio sin tradición de Estado precolonial unificado, habitado por decenas de grupos étnicos distintos organizados en reinos y jefaturas regionales menores, como el antiguo Reino de Kong, al norte.\n\nLa economía colonial se desarrolla en torno a plantaciones de cacao y café, cultivadas mayoritariamente mediante trabajo forzado en las primeras décadas. Félix Houphouët-Boigny, él mismo un rico plantador africano, emerge como líder sindical y luego político central, y funda en 1946 la Agrupación Democrática Africana, movimiento panafricano que reunió a dirigentes nacionalistas de toda el África Occidental Francesa.\n\nLa independencia, obtenida en agosto de 1960, encuentra a Costa de Marfil entre las colonias más desarrolladas económicamente de la región, gracias a la exportación agrícola ya consolidada — base sobre la que Houphouët-Boigny construyó décadas de crecimiento posterior.",
+  "imagem": {
+   "alt": "Tribunal colonial y casas residenciales alineados a lo largo de un camino de tierra en Bingerville.",
+   "legenda": "El tribunal y las residencias de Bingerville aparecen en una postal producida entre 1900 y 1910."
+  }
+ },
+ "p:civ-crise-ivoirite-golpes-guerras-civis": {
+  "rotulo": "Crisis de la \"ivoirité\" y las guerras civiles",
+  "regime": "Estado fragmentado por disputa política sobre la identidad nacional, dividido en dos guerras civiles sucesivas",
+  "textoMdx": "La disputa sucesoria tras la muerte de Houphouët-Boigny introduce el concepto divisivo de \"ivoirité\" — criterio de autenticidad nacional que pasó a excluir sistemáticamente de la plena ciudadanía política a poblaciones del norte, de origen inmigrante o musulmán, impidiendo en particular la candidatura presidencial de Alassane Ouattara con el argumento de ascendencia extranjera.\n\nEl primer golpe militar exitoso de la historia marfileña, en 1999, pone fin a décadas de estabilidad política — la Primera Guerra Civil Marfileña, entre 2002 y 2007, divide el país entre un sur controlado por el gobierno y un norte bajo dominio rebelde, pese a sucesivos acuerdos de paz frágiles, incluido el de Linas-Marcoussis en 2003.\n\nLa crisis poselectoral de 2010-2011 es la más devastadora: el presidente Laurent Gbagbo se niega a reconocer su derrota electoral, certificada internacionalmente, frente a Ouattara. Eso desencadena la segunda guerra civil, que terminó solo con la intervención militar francesa y de la ONU y la captura de Gbagbo en abril de 2011. Trasladado a la Corte Penal Internacional, fue finalmente absuelto de todos los cargos en 2019, veredicto raro en la historia de ese tribunal.",
+  "imagem": {
+   "alt": "Laurent Gbagbo habla frente a micrófonos, con traje oscuro y corbata a rayas.",
+   "legenda": "Laurent Gbagbo es fotografiado en octubre de 2007, entre las dos guerras civiles marfileñas."
+  }
+ },
+ "p:civ-houphouet-boigny-milagre-marfinense": {
+  "rotulo": "Era Houphouët-Boigny y el \"milagro marfileño\"",
+  "regime": "república presidencialista de partido dominante, bajo un líder único durante más de tres décadas",
+  "textoMdx": "Félix Houphouët-Boigny gobierna la Costa de Marfil independiente durante 33 años consecutivos, manteniendo una relación excepcionalmente estrecha con la antigua metrópoli francesa — modelo de cooperación poscolonial que se conoció en toda la región como \"Françafrique\".\n\nEl crecimiento económico sostenido por la exportación de cacao, del que el país se convirtió en el mayor productor mundial, financia el llamado \"milagro marfileño\" — estabilidad y prosperidad relativa que atrajeron una inmigración laboral masiva de países vecinos más pobres, sobre todo Burkina Faso, transformación demográfica que alimentó tensiones políticas explosivas décadas después.\n\nHouphouët-Boigny construye, en su ciudad natal de Yamusukro, la Basílica de Nuestra Señora de la Paz, una de las iglesias más grandes del mundo — monumento de costo polémico frente a la pobreza persistente de buena parte de la población — y muere en el ejercicio del cargo en diciembre de 1993, sin un sucesor claramente preparado.",
+  "imagem": {
+   "alt": "Félix Houphouët-Boigny entrega condecoraciones a David Ben-Gurion y Golda Meir durante una ceremonia en Jerusalén.",
+   "legenda": "Houphouët-Boigny visita Israel en julio de 1962, en los primeros años del llamado milagro marfileño."
+  }
+ },
+ "p:civ-ouattara-estabilizacao-atual": {
+  "rotulo": "Era Ouattara y la estabilización",
+  "regime": "república presidencialista, en recuperación económica y política tras la guerra civil",
+  "textoMdx": "Alassane Ouattara conduce la recuperación económica y la estabilización política durante la década siguiente, situando a Costa de Marfil entre las economías de mayor crecimiento de África Occidental.\n\nLa búsqueda de un controvertido tercer mandato presidencial, en 2020, hecha viable por una reinterpretación técnica del tribunal constitucional sobre los límites de mandato, provoca protestas y violencia — aunque a una escala menor que la crisis de una década antes.\n\n**Costa de Marfil sigue siendo el mayor productor mundial de cacao, industria que enfrenta escrutinio internacional por prácticas de trabajo infantil en la cadena productiva** — desafío que el país busca equilibrar con su renovada reputación de estabilidad y de crecimiento económico a la cabeza de la región.",
+  "imagem": {
+   "alt": "Alassane Ouattara habla en una conferencia de prensa, con Barack Obama y otros líderes africanos al fondo.",
+   "legenda": "Alassane Ouattara participa de un encuentro en la Casa Blanca en julio de 2011, tras asumir la presidencia."
+  }
+ }
+}
