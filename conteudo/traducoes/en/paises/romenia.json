@@ -17,6 +17,15 @@
    "legenda": "Alba Iulia assembly on 1 December 1918, when representatives of Transylvania voted for union with Romania."
   }
  },
+ "p:rou-republica-atual": {
+  "rotulo": "Post-communist Romanian republic",
+  "regime": "semi-presidential republic",
+  "textoMdx": "The Romanian Revolution of December 1989 is the only violent transition among the communist regimes of Eastern Europe that year — protests that began in Timișoara spread quickly, and Ceaușescu and his wife Elena are captured while fleeing, summarily tried by a military tribunal and executed by firing squad on Christmas Day, an execution broadcast on television days later.\n\n**The National Salvation Front, formed by second-tier communist cadres in the chaotic days of the revolution, dominates the initial transition**, generating controversy over how far 1989 represented a complete rupture or merely an internal realignment of the former power apparatus — the so-called “miners” were mobilized by that government to violently repress student protests in Bucharest in June 1990.\n\n**Romania joins NATO in 2004 and the European Union in 2007, an integration that required deep judicial reforms still incomplete decades later** — the country remains, like neighboring Bulgaria, under the European anti-corruption monitoring mechanism, reflecting persistent institutional capture by influence networks inherited from the communist era.\n\n**The anti-corruption protests of 2017, the largest since 1989, force the government to back down from a decree that weakened anti-corruption laws**, and the judicial annulment of the 2024 presidential election, after accusations of Russian interference through a digital campaign favoring a far-right candidate, exposes democratic vulnerabilities that European integration has not fully eliminated.",
+  "imagem": {
+   "alt": "A large crowd gathers at night in Victory Square, in Bucharest, raising flags and illuminated placards.",
+   "legenda": "Anti-corruption protest in Victory Square, Bucharest, in January 2017."
+  }
+ },
  "p:rou-uniao-principados": {
   "rotulo": "Union of the Principalities and the road to independence",
   "regime": "personal union of the principalities of Wallachia and Moldavia, then a sovereign principality from 1878",

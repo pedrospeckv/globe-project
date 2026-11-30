@@ -26,6 +26,15 @@
    "legenda": "Mapa de 1732 de la provincia jesuítica del Paraguay y de sus territorios vecinos."
   }
  },
+ "p:py-republica": {
+  "rotulo": "República del Paraguay",
+  "regime": "república presidencialista; Partido Colorado en el gobierno casi todo el período",
+  "textoMdx": "Treinta y cinco años de democracia formal en los que el partido de la dictadura sigue ganando elecciones — situación sin paralelo en la región —, con la estructura agraria intacta y la soja en el lugar del contrabando.\n\n**La Constitución de 1992 cierra la puerta al continuismo.** Prohíbe la reelección presidencial, garantiza el guaraní como idioma oficial junto al español, reconoce derechos indígenas y subordina las Fuerzas Armadas al poder civil. El intento del general Lino Oviedo de volver al poder por golpe, en 1996, y la crisis de 1999, con la muerte de manifestantes en el Marzo Paraguayo, ponen a prueba y confirman ese diseño.\n\n**La soja reorganiza el campo, y la población sale de él.** La expansión de la soja transgénica y de la ganadería convierte a Paraguay en uno de los mayores exportadores mundiales, con ingresos concentrados y uso intensivo de agroquímicos. El campesinado sin tierra es desplazado, y el conflicto por la tierra produce el episodio de Curuguaty, en 2012: diecisiete muertos en una acción de desalojo, utilizado como base para destituir al presidente Fernando Lugo mediante un juicio político de dos días.\n\n**La única alternancia dura cinco años.** Lugo, obispo católico elegido en 2008 por una coalición amplia, pone fin a 61 años de gobierno colorado ininterrumpido. Su destitución en 2012 devuelve el poder al Partido Colorado, que lo mantiene desde entonces.\n\n**La comisión de la verdad entrega su informe en 2008.** Basada en parte en el Archivo del Terror, investiga las violaciones del período 1954-2003 y recomienda reparaciones y la restitución de tierras indígenas y campesinas apropiadas durante la dictadura. El cumplimiento de esas recomendaciones sigue siendo parcial.",
+  "imagem": {
+   "alt": "Fernando Lugo sonríe y saluda a sus simpatizantes reunidos tras la elección presidencial.",
+   "legenda": "Fernando Lugo el 18 de abril de 2008, durante la elección que puso fin a seis décadas de dominio colorado."
+  }
+ },
  "p:py-republica-liberal": {
   "rotulo": "República liberal y la Guerra del Chaco",
   "regime": "república de constitución liberal, con alternancia inestable entre Colorados y Liberales",

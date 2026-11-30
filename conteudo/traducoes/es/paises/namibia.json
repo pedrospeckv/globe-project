@@ -1,0 +1,38 @@
+{
+ "p:nam-africa-do-sudoeste-alema-genocidio": {
+  "rotulo": "África del Sudoeste Alemana y el genocidio",
+  "regime": "colonia alemana, escenario del primer genocidio formalmente reconocido del siglo XX",
+  "textoMdx": "Alemania coloniza el territorio a partir de 1884, denominándolo África del Sudoeste Alemana: una administración que se convirtió, en menos de dos décadas, en escenario de uno de los episodios más sombríos de todo el colonialismo europeo.\n\nLa revuelta herero y nama de 1904, contra la confiscación de tierras y ganado, es respondida por el general alemán Lothar von Trotha con una orden de exterminio explícita: soldados alemanes persiguen a los sobrevivientes hacia el desierto de Omaheke, negándoles el acceso al agua, mientras miles más mueren en campos de concentración, incluida la Isla de los Tiburones.\n\nEstimaciones históricas indican que hasta el 80% de la población herero y buena parte de la población nama fueron exterminadas entre 1904 y 1908: un episodio que los historiadores identifican como el primer genocidio del siglo XX, y que la propia Alemania reconoció formalmente como tal solo en 2021, más de un siglo después de los hechos.",
+  "imagem": {
+   "alt": "Prisioneros herero y nama se sientan en el suelo bajo vigilancia durante la guerra colonial alemana.",
+   "legenda": "Prisioneros herero y nama fotografiados en agosto de 1904, durante la guerra y el genocidio perpetrados por Alemania."
+  }
+ },
+ "p:nam-guerra-independencia": {
+  "rotulo": "Guerra de Independencia",
+  "regime": "territorio bajo ocupación ilegal sudafricana, en una guerra de liberación prolongada",
+  "textoMdx": "La Organización del Pueblo del África del Sudoeste, SWAPO, lanza la lucha armada por la independencia en 1966, un conflicto que se entrelazó con la Guerra Civil Angoleña a lo largo de las dos décadas siguientes.\n\nFuerzas sudafricanas y cubano-angoleñas se enfrentaron directamente en territorio angoleño a lo largo del conflicto: la batalla de Cuito Cuanavale, en 1987-1988, se cita como factor que aceleró la independencia namibia y el proceso de negociación que llevó al fin del apartheid sudafricano.\n\nLa transición supervisada por la ONU conduce a la independencia plena e internacionalmente reconocida en marzo de 1990, bajo el presidente fundador Sam Nujoma. Namibia se convirtió en uno de los últimos territorios africanos en alcanzar la soberanía plena.",
+  "imagem": {
+   "alt": "Militares descargan palés de suministros de un gran avión C-5B en una base logística de Namibia.",
+   "legenda": "Un C-5B lleva tropas finlandesas de la ONU y suministros a Namibia en abril de 1989, durante la transición hacia la independencia."
+  }
+ },
+ "p:nam-independencia-swapo-atual": {
+  "rotulo": "Independencia bajo el dominio continuo de la SWAPO",
+  "regime": "república democrática, bajo dominio electoral ininterrumpido de un único partido desde la independencia",
+  "textoMdx": "La independencia namibia trae estabilidad y paz, con la SWAPO manteniendo un dominio electoral ininterrumpido desde 1990, aunque dentro de una estructura democrática multipartidista.\n\nLa reforma agraria sigue siendo una cuestión políticamente sensible décadas después de la independencia, dada la propiedad desproporcionada de tierras agrícolas comerciales, todavía concentrada entre la minoría de origen alemán.\n\nAlemania reconoció formalmente, en 2021, el genocidio herero y nama de comienzos del siglo XX, y ofreció un paquete de desarrollo de 1,1 mil millones de euros a lo largo de décadas. Ese reconocimiento y esa reparación fueron criticados por las comunidades descendientes herero y nama como tardíos, financieramente insuficientes y sin consulta suficiente a las comunidades afectadas directamente por el genocidio original.",
+  "imagem": {
+   "alt": "Sam Nujoma aparece con traje oscuro y corbata, hablando frente a micrófonos en una ceremonia oficial.",
+   "legenda": "Sam Nujoma, primer presidente de Namibia independiente, fotografiado en noviembre de 2003."
+  }
+ },
+ "p:nam-mandato-sul-africano-apartheid": {
+  "rotulo": "Mandato sudafricano y la extensión del apartheid",
+  "regime": "territorio conquistado por Sudáfrica, luego administrado bajo mandato y ocupación ilegal prolongada",
+  "textoMdx": "Sudáfrica conquista el territorio durante la Primera Guerra Mundial, en 1915, y recibe de la Sociedad de las Naciones un mandato formal sobre él en 1920: un mandato que Sudáfrica jamás cumplió en el espíritu de preparación territorial para el autogobierno previsto por el propio sistema.\n\nA partir de 1948, Sudáfrica extiende al territorio el sistema de apartheid recién formalizado internamente, imponiendo la segregación racial sobre la población namibia.\n\nLas Naciones Unidas revocan formalmente el mandato sudafricano en 1966, ante la negativa persistente de Pretoria a preparar el territorio para la independencia. Sudáfrica, sin embargo, ignoró la revocación y mantuvo la ocupación militar y administrativa directa durante dos décadas y media más.",
+  "imagem": {
+   "alt": "Una ilustración satírica muestra a una criatura marina con sombrero de copa extendiendo tentáculos sobre la África del Sudoeste Alemana.",
+   "legenda": "La ilustración alemana de 1919 protesta por la pérdida de la África del Sudoeste, entonces transferida al mandato sudafricano."
+  }
+ }
+}

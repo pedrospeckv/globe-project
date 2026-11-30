@@ -1,0 +1,38 @@
+{
+ "p:ken-kenyatta-moi-partido-unico": {
+  "rotulo": "Kenyatta, Moi y el dominio de partido único",
+  "regime": "república presidencialista de partido dominante, luego formalmente única desde 1982",
+  "textoMdx": "Jomo Kenyatta gobierna el Kenia independiente hasta su muerte en 1978, consolidando el dominio político de la KANU y la concentración de tierra y riqueza en élites kikuyu cercanas al poder — arreglo que generó resentimiento étnico entre grupos marginados del proceso.\n\nDaniel arap Moi, sucesor de Kenyatta, formaliza el Estado de partido único en 1982 tras un intento de golpe militar fracasado, y gobierna con represión creciente contra cualquier oposición política organizada durante las dos décadas siguientes.\n\n**Escándalos de corrupción masiva, como el esquema Goldenberg de fraude en exportaciones de oro que desvió cientos de millones de dólares de las arcas públicas, erosionaron progresivamente la legitimidad del régimen de Moi a lo largo de los años 1990**, período en que la presión internacional y doméstica creciente forzó la eventual reapertura al multipartidismo.",
+  "imagem": {
+   "alt": "Jomo Kenyatta presta juramento con una mano en alto ante autoridades y documentos sobre una mesa.",
+   "legenda": "Jomo Kenyatta presta juramento el 1 de junio de 1963, poco antes de la independencia formal de Kenia."
+  }
+ },
+ "p:ken-mau-mau-independencia": {
+  "rotulo": "Revuelta Mau Mau e independencia",
+  "regime": "colonia bajo estado de emergencia, en guerra de contrainsurgencia contra un movimiento armado nacionalista",
+  "textoMdx": "La revuelta Mau Mau, movimiento armado predominantemente kikuyu contra el dominio colonial y el despojo de tierras, provoca la declaración del estado de emergencia en 1952 — la respuesta británica incluye la detención masiva de más de ciento cincuenta mil personas en campos donde la tortura sistemática fue documentada extensamente después.\n\n**Jomo Kenyatta es arrestado y condenado por supuesta dirección del movimiento, aunque la historiografía sigue discutiendo las pruebas de su participación directa** — la revuelta fue derrotada militarmente hacia 1956, pero el costo político y moral de la represión aceleró el proceso de descolonización británica.\n\n**El gobierno británico reconoció formalmente, solo en 2013, los abusos cometidos durante la represión Mau Mau, y pagó indemnizaciones a miles de sobrevivientes ancianos** — la independencia plena, obtenida en diciembre de 1963 bajo el liderazgo del propio Kenyatta, ahora primer ministro y luego presidente, puso fin a casi siete décadas de dominio colonial británico directo.",
+  "imagem": {
+   "alt": "Hombres kikuyu armados avanzan en fila por una zona de vegetación durante una operación de rastreo.",
+   "legenda": "Integrantes kikuyu de una contraguerrilla rastrean insurgentes Mau Mau durante el estado de emergencia entre 1952 y 1956."
+  }
+ },
+ "p:ken-multipartidarismo-crise-2008-atual": {
+  "rotulo": "Multipartidismo, la crisis de 2007-2008 y Kenia contemporánea",
+  "regime": "república democrática multipartidista, descentralizada en condados desde 2010",
+  "textoMdx": "La reintroducción del multipartidismo en 1991, bajo presión de donantes internacionales, no impide las sucesivas victorias electorales de Moi a lo largo de la década, ampliamente consideradas fraudulentas por los observadores — solo en 2002 la oposición unificada, bajo Mwai Kibaki, conquistó la presidencia por primera vez desde la independencia.\n\nLa disputada elección presidencial de 2007 desencadena una violencia étnica generalizada que mata a más de mil personas y desplaza a cerca de seiscientas mil en pocas semanas — crisis que solo la mediación internacional encabezada por el exsecretario general de la ONU Kofi Annan logró contener, mediante un acuerdo de reparto de poder entre Kibaki y el líder opositor Raila Odinga.\n\nLa nueva constitución de 2010, aprobada por un referéndum abrumador, descentraliza un poder significativo en 47 condados recién creados — Uhuru Kenyatta, hijo del fundador de la nación, gobernó de 2013 a 2022, incluso bajo imputación formal de la Corte Penal Internacional por la violencia de 2007-2008, acusaciones que fueron retiradas finalmente por falta de cooperación de testigos.",
+  "imagem": {
+   "alt": "William Ruto posa con traje oscuro, corbata amarilla y banda presidencial frente a la bandera de Kenia.",
+   "legenda": "Retrato oficial de William Ruto realizado el 13 de septiembre de 2022, día de su toma de posesión presidencial."
+  }
+ },
+ "p:ken-protetorado-colonia-britanica": {
+  "rotulo": "Protectorado y colonia británica",
+  "regime": "protectorado, luego colonia británica con amplia colonización de poblamiento europeo",
+  "textoMdx": "Gran Bretaña establece el Protectorado de África Oriental Británica en 1895, elevado a colonia formal en 1920 — la construcción del ferrocarril entre Mombasa y el lago Victoria, concluido en 1901, atrae a colonos europeos hacia las fértiles tierras altas centrales, que fueron reservadas casi exclusivamente para la propiedad blanca.\n\nLa política de las “Tierras Altas Blancas” desplaza sistemáticamente a poblaciones africanas, sobre todo del pueblo kikuyu, de sus tierras ancestrales hacia reservas designadas — despojo que generó un resentimiento profundo y que fue la base directa de la revuelta armada que estalló décadas después.\n\n**Movimientos políticos africanos organizados, entre ellos la Asociación Central Kikuyu, articulan demandas crecientes de representación política y restitución de tierras a lo largo de las décadas de 1920 y 1930**, sin obtener concesiones significativas de la administración colonial antes de la radicalización armada de comienzos de los años 1950.",
+  "imagem": {
+   "alt": "La estación ferroviaria de Nairobi aparece frente a las vías, con un guardia sij y edificios bajos al fondo.",
+   "legenda": "Postal de comienzos del siglo XX que muestra la estación de Nairobi del Ferrocarril de Uganda, eje de la ocupación colonial británica."
+  }
+ }
+}

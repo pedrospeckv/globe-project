@@ -8,6 +8,15 @@
    "legenda": "Sello de Constantino Bodin producido entre 1081 y 1084, cuando Duklja alcanzó la condición de reino."
   }
  },
+ "p:mne-independencia": {
+  "rotulo": "República de Montenegro independiente",
+  "regime": "república parlamentaria",
+  "textoMdx": "El referéndum de independencia de mayo de 2006 aprueba la separación por un margen de apenas 55,5% de los votos —poco por encima del umbral exigido por la Unión Europea—, reflejando un país dividido entre una identidad montenegrina distinta y vínculos históricos, familiares y religiosos estrechos con Serbia.\n\n**Milo Đukanović, figura dominante de la política montenegrina desde finales de los años 1990, alterna los cargos de primer ministro y presidente a lo largo de casi tres décadas**, período marcado por acusaciones recurrentes, nunca probadas en tribunal, de vínculos con el contrabando y el crimen organizado: una controversia que acompaña la trayectoria política montenegrina sin impedir jamás su reelección sucesiva, hasta la derrota electoral de su partido en 2020.\n\n**Montenegro ingresa en la OTAN en 2017, decisión que Rusia denuncia como provocación y que motivó, según las autoridades montenegrinas y occidentales, un intento de golpe de Estado frustrado el día de la elección de 2016, atribuido a agentes rusos y serbios** —episodio que ilustra la posición estratégica sensible del pequeño país en la disputa de influencia entre Occidente y Rusia en los Balcanes.\n\n**La candidatura a la Unión Europea avanza de forma más adelantada que la de otros Estados sucesores de Yugoslavia**, con negociaciones abiertas desde 2012, aunque las reformas judiciales y de lucha contra la corrupción siguen incompletas. Montenegro sigue siendo, formalmente, el candidato más cercano a la adhesión plena entre los países de la región.",
+  "imagem": {
+   "alt": "Cartel bilingüe en albanés y serbio que anuncia el referéndum de independencia de Montenegro.",
+   "legenda": "Cartel registrado en Plav durante el referéndum que llevó a la independencia montenegrina en 2006."
+  }
+ },
  "p:mne-iugoslavia": {
   "rotulo": "Montenegro dentro del Reino y luego de la Yugoslavia socialista",
   "regime": "provincia dentro de la monarquía centralizada, luego república socialista federativa a partir de 1945",

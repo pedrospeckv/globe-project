@@ -1,0 +1,56 @@
+{
+ "p:lka-ceilao-britanico": {
+  "rotulo": "British Ceylon",
+  "regime": "British colony uniting the entire island for the first time under a single administration",
+  "textoMdx": "British colonial administration unites the entire island administratively for the first time in its history as Ceylon, actively encouraging Tamil labor immigration from southern India to the plantations. This creates a distinct Tamil population in the highlands, differentiated from the older historical Tamil community of the island’s north and east.\n\nThe nationalist movement grows throughout the first half of the 20th century, culminating in independence obtained relatively peacefully in February 1948, in notable contrast to the violence that had marked the partition of India and Pakistan the year before.",
+  "imagem": {
+   "alt": "Circular silver coin showing the value of ten cents, inscriptions and a raised plant wreath.",
+   "legenda": "Ten-cent coin issued by the government of British Ceylon in 1900."
+  }
+ },
+ "p:lka-colonizacao-europeia-reino-candi": {
+  "rotulo": "European colonization and the Kingdom of Kandy",
+  "regime": "coastal Portuguese and later Dutch colonies, with the inland kingdom of Kandy preserving independence for more than two centuries",
+  "textoMdx": "Portugal establishes coastal trading posts from 1505, progressively expanding control over the island’s coastline. The Dutch East India Company replaced Portuguese coastal control from 1658, as part of a broader regional expansion in Southeast Asia.\n\nThe mountainous inland kingdom of Kandy notably preserves full independence throughout this more than two-century period of coastal colonization, resisting both the Portuguese and the Dutch. Only the British conquest of 1815 finally extinguished the last native Sinhalese monarchy, ending more than two millennia of uninterrupted indigenous monarchical tradition in some form.\n\nThe British conquest of Kandy unites, for the first time in history, the entire island under a single administration: the future British Ceylon.",
+  "imagem": {
+   "alt": "Historical cloth banner shows a golden lion with a sword on a red field, surrounded by a decorated border.",
+   "legenda": "Original banner of the Kingdom of Kandy, produced approximately between 1803 and 1815."
+  }
+ },
+ "p:lka-independencia-guerra-civil": {
+  "rotulo": "Independence and the Civil War",
+  "regime": "democratic republic, plunged into one of the longest and deadliest civil wars in Asia",
+  "textoMdx": "Majoritarian post-independence policies, including the 1956 “Sinhala Only” law, progressively marginalize the Tamil minority. Growing ethnic tension erupts into the Sri Lankan Civil War from 1983, one of the longest and bloodiest conflicts in all of Asia.\n\nThe Liberation Tigers of Tamil Eelam, a separatist movement, pioneer and popularize the suicide attack as a war tactic, including the assassination of Indian Prime Minister Rajiv Gandhi in 1991.\n\nThe final phase of the war, between 2008 and 2009, generates serious international accusations of war crimes and massive civilian deaths on both sides. UN estimates point to tens of thousands of civilian deaths in the final months of the conflict alone, before the Tamil leader Velupillai Prabhakaran is killed in May 2009, definitively ending 26 years of war.",
+  "imagem": {
+   "alt": "Crouching woman cooks in front of pots and containers in a temporary wooden and tarpaulin structure.",
+   "legenda": "Internally displaced woman in a makeshift kitchen during the Civil War, in 2008."
+  }
+ },
+ "p:lka-pos-guerra-crise-economica-atual": {
+  "rotulo": "Post-war, the economic crisis and contemporary Sri Lanka",
+  "regime": "presidential republic, under the prolonged rule of a political dynasty associated both with the end of the war and with economic collapse",
+  "textoMdx": "Post-war reconciliation efforts remained incomplete and contested in the face of unresolved questions of accountability. The devastating Indian Ocean tsunami of 2004, and the Islamist terrorist attacks on Easter 2019 against churches and hotels, killing more than 250 people, marked further national tragedies in the country’s recent memory.\n\nThe Rajapaksa family (brothers Mahinda and Gotabaya occupying the presidency at different times, associated both with the brutal end of the civil war and with decades of subsequent economic mismanagement) dominated Sri Lankan politics for years.\n\nThe catastrophic economic collapse of 2022, the worst economic crisis in the country since independence, sparked massive popular protests that forced President Gotabaya Rajapaksa to flee the country and resign. It was a dramatic and unprecedented popular repudiation of the political dynasty that had dominated Sri Lanka for so long.",
+  "imagem": {
+   "alt": "Large crowd fills a square in front of public buildings, with raised flags, posters and banners.",
+   "legenda": "Protest against the government in front of the Presidential Secretariat, on 13 April 2022."
+  }
+ },
+ "p:lka-reino-anuradhapura": {
+  "rotulo": "Kingdom of Anuradhapura",
+  "regime": "one of the longest-lasting monarchies in world history, transformed by the arrival of Buddhism",
+  "textoMdx": "The Kingdom of Anuradhapura is established, according to the Sinhalese historical tradition, around the 4th century BC, becoming one of the longest and most continuous monarchies in all of world history.\n\nThe arrival of Buddhism around 250 BC, through the mission of Prince Mahinda, son of the Indian emperor Ashoka, permanently transformed the island’s civilization. Anuradhapura developed extraordinary hydraulic engineering systems, with vast artificial reservoirs sustaining agriculture and sophisticated urban centers for more than a thousand years.\n\nRecurring invasions by Tamil kingdoms of southern India, above all the Cholas, progressively weaken the central authority of Anuradhapura. A decisive Chola conquest in 1017 forced the definitive shift of the island’s political center to a new capital.",
+  "imagem": {
+   "alt": "Two faces of a darkened bronze coin appear side by side, with figures and raised marks.",
+   "legenda": "Sinhalese imitation of a Roman coin produced between the 4th and 8th centuries, during the Kingdom of Anuradhapura."
+  }
+ },
+ "p:lka-reinos-sucessores-polonnaruwa-kotte": {
+  "rotulo": "Successor kingdoms: Polonnaruwa and Kotte",
+  "regime": "successive native kingdoms, with the political center progressively shifting toward the south and west",
+  "textoMdx": "King Vijayabahu I reunifies the island under restored native rule in 1070, establishing a new capital at Polonnaruwa. The following centuries saw the political center progressively move further south and west, through Dambadeniya and Gampola, under continued pressure from southern Indian powers and recurring internal succession disputes.\n\nThe Kingdom of Kotte emerges as the dominant coastal power around the time of the first Portuguese navigators’ arrival in 1505, finding the island politically fragmented among multiple rival centers of power.",
+  "imagem": {
+   "alt": "Circular copper coin, darkened and irregular, shows a stylized human figure in relief.",
+   "legenda": "Copper piece minted during the reign of Parakramabahu II, between 1236 and 1271."
+  }
+ }
+}

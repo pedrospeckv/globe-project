@@ -1,0 +1,47 @@
+{
+ "p:rwa-colonizacao-alema-belga": {
+  "rotulo": "German and then Belgian colonization",
+  "regime": "German colony and then Belgian mandate/trusteeship, exercising indirect administration through the existing Tutsi monarchy",
+  "textoMdx": "German East Africa incorporates Rwanda from 1897, governing indirectly through the pre-existing Tutsi monarchical structure — Belgium takes control after the First World War, first as a League of Nations mandate and then as a United Nations trust territory, administratively uniting Rwanda and Burundi as Ruanda-Urundi.\n\nThe Belgian administration intensifies the rigidity of the ethnic categories inherited from the Nyiginya period, introducing mandatory identity cards that formally classified each individual as Tutsi, Hutu or Twa from 1933 onward — a racialized classification system, supported by European colonial pseudoscience about distinct racial origins, which became a direct and documented instrument of the genocidal violence of decades later.\n\nThe Belgian Catholic Church, initially allied with the dominant Tutsi elite, changes position in the 1950s, beginning to support the political aspirations of the Hutu majority — a realignment that paved the way for the revolutionary rupture at the end of the decade.",
+  "imagem": {
+   "alt": "King Yuhi V Musinga sits at the center, surrounded by men of his family, in a black-and-white photograph.",
+   "legenda": "Yuhi V Musinga and relatives photographed around 1910, during German indirect colonial administration through the Rwandan monarchy."
+  }
+ },
+ "p:rwa-habyarimana-guerra-genocidio": {
+  "rotulo": "Habyarimana, the civil war and the genocide",
+  "regime": "one-party regime, plunged into civil war and culminating in the genocide against the Tutsis",
+  "textoMdx": "Habyarimana's one-party regime maintains a system of discriminatory ethnic and regional quotas for almost two decades, while the Rwandan Patriotic Front, formed by descendants of Tutsi refugees exiled since 1959, invades from Uganda in 1990, triggering the Rwandan Civil War.\n\nThe death of Habyarimana, on 6 April 1994, when his plane is shot down over Kigali in circumstances that remain disputed, serves as the immediate trigger for the Genocide against the Tutsis — over roughly one hundred days, between April and July 1994, approximately eight hundred thousand people, mostly Tutsis but also moderate Hutus, were systematically murdered by Interahamwe militias and mobilized ordinary citizens, in one of the fastest and most intense genocides ever documented in human history.\n\n**The international community, including the UN peacekeeping force present in the country under the command of General Roméo Dallaire, catastrophically failed to intervene to stop the killing, despite clear prior warnings — a failure that marked subsequent international humanitarian policy.** The military victory of the Rwandan Patriotic Front, in July 1994, ended the genocide and the civil war simultaneously.",
+  "imagem": {
+   "alt": "French soldier adjusts a wire fence in front of a camp for Rwandan refugees, in a color photograph.",
+   "legenda": "Soldier of the international force assists Rwandan refugees on 14 August 1994, after the genocide against the Tutsis."
+  }
+ },
+ "p:rwa-pos-genocidio-atual": {
+  "rotulo": "Post-genocide reconstruction under Kagame",
+  "regime": "presidential republic under dominant-party rule, combining remarkable economic reconstruction and documented political repression",
+  "textoMdx": "Paul Kagame, military leader of the victorious Rwandan Patriotic Front, consolidates effective political control from 1994, becoming formal president in 2000 — his government conducted a process of national reconciliation through the community gacaca courts, formally abolishing the mention of ethnic categories in official identification and public life.\n\nRwanda achieved remarkable economic growth and institutional development under Kagame, including significant advances in public health, technology and women's political representation — since 2008 the country has had the parliament with the highest proportion of women in the world.\n\nThis material progress coexists, however, with widely documented accusations of severe political repression against opponents and journalists, tight control of public discourse, and recurring Rwandan military involvement in conflicts in the neighboring Democratic Republic of the Congo — Kagame remains in power decades after the genocide, through constitutional amendments that extended his term limits.",
+  "imagem": {
+   "alt": "Paul Kagame and Paul Wolfowitz walk side by side in front of a line of soldiers.",
+   "legenda": "President Paul Kagame arrives at the Pentagon in March 2003, during the consolidation of the post-genocide government."
+  }
+ },
+ "p:rwa-reino-nyiginya": {
+  "rotulo": "Nyiginya Kingdom",
+  "regime": "centralized monarchy under the Nyiginya dynasty, with a hierarchical social system among the Tutsi, Hutu and Twa categories",
+  "textoMdx": "The Nyiginya Kingdom consolidates on the central Rwandan plateau from about 1600, developing over the centuries one of the most centralized and sophisticated precolonial state apparatuses in the Great Lakes region of Africa, sustained by a complex system of pastoral patronage known as ubuhake.\n\nThe reign of mwami Kigeli IV Rwabugiri, between 1867 and 1895, marks the height of the kingdom's expansion and centralization — his administrative reforms hardened the distinctions among the Tutsi, Hutu and Twa social categories, which had historically been more fluid and permeable, planting seeds that later European colonization exploited and rigidified with catastrophic results.\n\nRwabugiri's death, in 1895, leaves the kingdom in the midst of an internal succession dispute, just as German explorers and then colonizers begin to establish a presence in the region.",
+  "imagem": {
+   "alt": "Royal diadem of dark hair with cloth bands and colored beads, displayed in a showcase.",
+   "legenda": "Diadem worn by mwami Kigeli IV Rwabugiri, whose reign marked the height of the Nyiginya Kingdom's expansion in the nineteenth century."
+  }
+ },
+ "p:rwa-revolucao-social-independencia": {
+  "rotulo": "Social Revolution and independence",
+  "regime": "presidential republic, born from a revolution that abolished the Tutsi monarchy",
+  "textoMdx": "The Social Revolution of 1959, also called the Hutu Revolution, violently overthrows the centuries-old Tutsi monarchy and the power structure associated with it — tens of thousands of Tutsis died or fled to neighboring countries during this period, creating a refugee diaspora that became central to Rwandan history thereafter.\n\nRwanda achieves formal independence in 1962 under the presidency of Grégoire Kayibanda and the dominance of the Parmehutu party, formally reversing the colonial ethnic hierarchy by consolidating majority Hutu political power.\n\nRecurring episodes of anti-Tutsi violence, including significant massacres in 1963 and 1973, accompanied this period — General Juvénal Habyarimana deposes Kayibanda in a bloodless coup in 1973, establishing a one-party regime that governed for more than two decades.",
+  "imagem": {
+   "alt": "Rwandan postage stamp from 1962 shows a hand raising a torch before the outline of the country.",
+   "legenda": "Stamp issued in 1962 to celebrate Rwanda's independence and the birth of the republic."
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "p:png-administracao-australiana-guerra": {
+  "rotulo": "Australian administration and the Second World War",
+  "regime": "territory under Australian mandate and then trusteeship",
+  "textoMdx": "The League of Nations formalizes the Australian mandate over the former German New Guinea in 1920, maintaining a separate administration from Papua proper for two more decades, although both answered in practice to the same colonial government in Canberra.\n\n**The Kokoda Track campaign, in 1942, in which Australian forces halt the Japanese advance on Port Moresby through brutal fighting in extreme mountainous terrain, became a central chapter of Australian military memory**. Papuan territory was transformed, against its will, into one of the bloodiest theaters of the Pacific War.\n\nThe postwar period administratively unifies the two territories under United Nations trusteeship, gradually preparing the way to internal self-government and, finally, to full independence, obtained in September 1975 under Prime Minister Michael Somare.",
+  "imagem": {
+   "alt": "Papuan carriers transport a wounded Australian soldier on a stretcher along a steep trail through the jungle.",
+   "legenda": "Papuan carriers evacuate a wounded Australian soldier along the Kokoda Track in August 1942."
+  }
+ },
+ "p:png-colonizacao-alema-britanica": {
+  "rotulo": "German and British colonization",
+  "regime": "territory divided between German and British protectorates",
+  "textoMdx": "The colonial partition of 1884 divides eastern New Guinea between Germany, which takes the northeast as German New Guinea, and Britain, which takes the southeast as British Papua. This arbitrary border was drawn without any regard for the hundreds of distinct linguistic and cultural groups that had inhabited the territory for millennia.\n\n**The Australian administration takes control of British Papua in 1906 and militarily occupies German New Guinea at the very start of the First World War, in 1914**. It thus administratively unifies the two territories, though in a segregated manner, under Australian authority that lasted for the following seven decades.",
+  "imagem": {
+   "alt": "Stamp of German New Guinea from 1901 shows the imperial yacht Hohenzollern sailing within an ornate frame.",
+   "legenda": "The 1901 stamp of German New Guinea associates the colony with the imperial yacht Hohenzollern."
+  }
+ },
+ "p:png-independencia-bougainville-atual": {
+  "rotulo": "Independence, the Bougainville War and contemporary Papua New Guinea",
+  "regime": "parliamentary republic, with a significant secessionist challenge on the island of Bougainville",
+  "textoMdx": "The young independent nation, with more than eight hundred distinct languages spoken by its population, has the greatest linguistic diversity on the planet in relation to its territorial size. It faces a permanent challenge to national cohesion, over a social structure fragmented into small tribal and clan groups.\n\nThe Bougainville Civil War, between 1988 and 1998, triggered by disputes over the distribution of revenue from the Panguna copper mine, one of the largest in the world, kills between fifteen and twenty thousand people. Proportionally, it is one of the deadliest conflicts in the Pacific since the Second World War.\n\nThe 2001 peace agreement grants Bougainville substantial autonomy, including the right to a future referendum on independence. That referendum was held in 2019, when nearly 98% of voters opted for complete separation, a result still pending negotiated implementation with the central government in Port Moresby.\n\nThe Papua New Guinean economy remains heavily dependent on mineral resources and natural gas, while persistent governance challenges, corruption and recurrent tribal violence continue to test the institutional capacity of the state decades after independence.",
+  "imagem": {
+   "alt": "Member of a peace mission talks with residents of Bougainville outdoors, surrounded by adults and children.",
+   "legenda": "A peace mission operates in Bougainville in September 2000, during the process that ended the civil war."
+  }
+ }
+}

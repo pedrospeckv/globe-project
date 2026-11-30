@@ -1,0 +1,38 @@
+{
+ "p:ner-democracia-instavel-golpes-recentes": {
+  "rotulo": "Democracia inestable y los golpes recientes",
+  "regime": "república democrática frágil, interrumpida por un golpe militar en 2023",
+  "textoMdx": "El período democrático posterior a 1993 estuvo marcado por nuevos golpes militares en 1996 y 1999, intercalados con gobiernos elegidos; solo bajo Mahamadou Issoufou, presidente entre 2011 y 2021, Níger alcanzó su primera transferencia pacífica de poder entre presidentes electos, al sucesor Mohamed Bazoum.\n\nEl golpe militar de julio de 2023, liderado por el comandante de la guardia presidencial Abdourahamane Tchiani, depuso a Bazoum y provocó una crisis regional sin precedentes: la CEDEAO llegó a amenazar con una intervención militar para restaurar el gobierno derrocado, amenaza que nunca llegó a concretarse.\n\nLa junta militar nigerina rompe relaciones militares con Francia, expulsando a sus tropas, y se acerca a Rusia, adhiriéndose a la nueva Alianza de Estados del Sahel junto con Malí y Burkina Faso. Los tres países rompieron formalmente con la CEDEAO en 2024, mientras la insurgencia yihadista regional sigue devastando vastas áreas del territorio nigerino.",
+  "imagem": {
+   "alt": "Mohamed Bazoum aparece con traje oscuro y corbata, sentado entre participantes de una ceremonia.",
+   "legenda": "Mohamed Bazoum participa en una ceremonia en mayo de 2016, antes de ser elegido presidente y depuesto por el golpe de 2023."
+  }
+ },
+ "p:ner-independencia-diori-golpes": {
+  "rotulo": "Independencia, Diori y los golpes militares",
+  "regime": "república de partido único, luego dictadura militar prolongada",
+  "textoMdx": "Hamani Diori gobierna con relaciones estrechas mantenidas con Francia, hasta ser depuesto en un golpe militar liderado por Seyni Kountché en 1974, en medio de una crisis de sequía y hambruna severa que expone las profundas fragilidades del gobierno civil.\n\nEl descubrimiento y la explotación de reservas de uranio convierten a Níger en un proveedor global crucial, especialmente para la industria nuclear francesa: una riqueza mineral que, sin embargo, se tradujo muy poco en un desarrollo amplio para la población nigerina.\n\nLa apertura democrática gradual de comienzos de los años 1990, que culminó en la Conferencia Nacional de 1991 y en una nueva constitución multipartidista en 1992-1993, puso fin a casi dos décadas de dominio militar ininterrumpido, aunque la inestabilidad política recurrente siguió siendo una característica persistente de la política nigerina en las décadas siguientes.",
+  "imagem": {
+   "alt": "Hamani Diori camina junto al ministro Faustin Zeza tras desembarcar de una embarcación.",
+   "legenda": "El presidente Hamani Diori fotografiado durante una visita oficial a los Países Bajos en octubre de 1968."
+  }
+ },
+ "p:ner-niger-frances": {
+  "rotulo": "Níger francés",
+  "regime": "colonia francesa, entre las menos desarrolladas de toda el África Occidental Francesa",
+  "textoMdx": "La colonia de Níger, formalizada en 1922 dentro de la África Occidental Francesa, siguió siendo un territorio de inversión colonial mínima: una vasta extensión desértica y semidesértica, de baja densidad de población, que atrajo poco interés económico directo francés más allá del control estratégico.\n\nEl movimiento nacionalista nigerino crece gradualmente en el período posterior a la Segunda Guerra Mundial, aunque de forma menos intensa que en colonias vecinas más desarrolladas: la independencia se obtuvo en agosto de 1960, bajo el liderazgo de Hamani Diori.",
+  "imagem": {
+   "alt": "Calle estrecha de la ciudad antigua de Zinder, flanqueada por construcciones de barro y habitantes.",
+   "legenda": "La ciudad antigua de Zinder fotografiada entre 1906 y 1910, en los primeros años del dominio francés en Níger."
+  }
+ },
+ "p:ner-sultanato-agades": {
+  "rotulo": "Sultanato de Agadez",
+  "regime": "sultanato tuareg, que controla una encrucijada estratégica de rutas transaharianas",
+  "textoMdx": "El Sultanato de Agadez, establecido hacia 1449 por confederaciones tuareg en el macizo del Aïr, controla una encrucijada estratégica de rutas comerciales transaharianas que conectan África Occidental con el Magreb y Egipto.\n\nEl sultanato oscila entre la autonomía propia y la vasallaje periódico frente a potencias regionales mayores (el Imperio songhai en su apogeo y, más tarde, la creciente influencia del Imperio Kanem-Bornu), sin perder jamás por completo su identidad y su estructura política tuareg distintivas.\n\nLa revuelta tuareg de Kaocen, entre 1916 y 1917, contra la conquista colonial francesa, fue aplastada con una represión severa que mató a miles de personas: una resistencia tardía pero significativa, que retrasó sin impedir la consolidación definitiva del control francés sobre el territorio nigerino.",
+  "imagem": {
+   "alt": "Mapa de África que traza en colores las rutas de Heinrich Barth y de otros exploradores por el Sahara y el interior del continente.",
+   "legenda": "El mapa de 1857 registra la ruta de Heinrich Barth por Agadez, importante encrucijada del sultanato tuareg."
+  }
+ }
+}

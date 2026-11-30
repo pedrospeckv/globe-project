@@ -1,0 +1,20 @@
+{
+ "p:ssd-guerras-civis-caminho-independencia": {
+  "rotulo": "Civil wars and the road to independence",
+  "regime": "territory in continuous armed rebellion against the Sudanese central government",
+  "textoMdx": "The population of South Sudan, predominantly Christian and animist in contrast to the Arab-Muslim north, resists the political marginalization inherited from British colonial administration through two successive civil wars against Khartoum. The first, from 1955 to 1972, obtains temporary regional autonomy through the Addis Ababa Agreement.\n\nThe revocation of that autonomy and the imposition of Islamic law across all Sudanese territory, in 1983, reignites the armed conflict under the Sudan People’s Liberation Army, led by John Garang. The Second Sudanese Civil War lasted more than two decades, killing about two million people and displacing another four million.\n\nThe Comprehensive Peace Agreement of 2005 ends the conflict, granting the south substantial autonomy and the right to a self-determination referendum within six years. Garang died in a helicopter crash months after signing the agreement, without living to witness the result of the vote that consummated decades of armed struggle.",
+  "imagem": {
+   "alt": "Black-and-white photograph of six men seated around a table outdoors.",
+   "legenda": "John Garang, first from the right, receives Congressman Gary Ackerman at an SPLA camp in 1989."
+  }
+ },
+ "p:ssd-independencia-guerra-civil-atual": {
+  "rotulo": "Independence and the South Sudanese civil war",
+  "regime": "presidential republic, plunged into internal civil war a few years after independence",
+  "textoMdx": "South Sudan becomes the world’s newest country in July 2011, after a referendum approved by more than 98% of voters. But the hope for peace quickly dissipated in the face of political rivalry overlaid on deep ethnic divisions between the Dinka and Nuer communities.\n\nThe power struggle between President Salva Kiir and Vice President Riek Machar erupts into open civil war in December 2013, with systematic ethnic violence on both sides that killed tens of thousands and displaced millions of people within a few years.\n\n**Successive peace agreements, including the Revitalized Agreement of 2018, have produced only partial and intermittent stability, with a unity government formed only in 2020 and still fragile.** South Sudan remains, more than a decade after independence, among the poorest countries in the world and most dependent on humanitarian aid, despite significant oil reserves that never translated into broad development.",
+  "imagem": {
+   "alt": "South Sudanese soldiers in camouflage uniforms and red berets wait in formation.",
+   "legenda": "Presidential guard during the official independence celebrations in Juba, on 9 July 2011."
+  }
+ }
+}

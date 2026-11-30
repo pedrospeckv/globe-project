@@ -1,0 +1,38 @@
+{
+ "p:nga-califado-socoto-reinos-sul": {
+  "rotulo": "Califato de Sokoto y los reinos del sur",
+  "regime": "califato islámico confederado en el norte, reinos yorubas y el Imperio de Benín en el sur",
+  "textoMdx": "Usman dan Fodio lidera una yihad islámica a partir de 1804 que conquista los Estados hausas del norte nigeriano y funda el Califato de Sokoto: una confederación de emiratos que se convirtió en uno de los mayores Estados precoloniales africanos, con el sultán de Sokoto ejerciendo la autoridad religiosa y política suprema.\n\n**En el suroeste, el otrora poderoso Imperio de Oyó entra en colapso a comienzos del siglo XIX, fragmentándose en prolongadas guerras civiles yorubas entre ciudades-Estado rivales** —mientras el Reino de Benín, con su tradición artística de bronces reales de renombre internacional, conservó su independencia hasta que una expedición punitiva británica lo destruyó por completo en 1897, saqueando miles de obras de arte que siguen siendo, hasta hoy, centro de disputa internacional por su restitución.\n\n**El Califato de Sokoto fue conquistado militarmente por las fuerzas británicas solo en 1903, poniendo fin a casi un siglo de soberanía islámica en el norte nigeriano** —pero su estructura administrativa de emiratos sobrevivió, preservada por el sistema británico de dominio indirecto, hasta nuestros días como institución cultural y religiosa relevante.",
+  "imagem": {
+   "alt": "Cabeza de oba del Reino de Benín, moldeada en latón, con corona y collares ornamentados.",
+   "legenda": "Cabeza de oba producida en el Reino de Benín en el siglo XIX, durante la coexistencia de los grandes Estados nigerianos."
+  }
+ },
+ "p:nga-canem-bornu": {
+  "rotulo": "Imperio Kanem-Bornu",
+  "regime": "uno de los Estados más duraderos de la historia africana, centrado en el lago Chad",
+  "textoMdx": "El Imperio Kanem-Bornu, centrado en la cuenca del lago Chad, se consolida hacia 900 d. C. y se convierte al islam hacia el siglo XI: su supervivencia ininterrumpida durante casi un milenio lo convirtió en uno de los Estados más longevos de toda la historia africana.\n\nEl imperio controla rutas comerciales transaharianas cruciales, que conectan la región de los Grandes Lagos africanos con Egipto y el Magreb, y prospera con el comercio de sal, esclavos y manufacturas.\n\n**La dinastía Sayfawa, en el poder durante más de setecientos años, fue sustituida por la dinastía Kanemi solo a comienzos del siglo XIX, bajo la presión del movimiento yihadista fulani que también transformó el resto del territorio nigeriano** —el imperio sobrevivió, territorialmente reducido, hasta ser finalmente absorbido por el reparto colonial británico, francés y alemán a comienzos del siglo XX.",
+  "imagem": {
+   "alt": "Grabado que muestra a un jinete de Bornu con armadura acolchada y sosteniendo una lanza.",
+   "legenda": "Jinete de Bornu representado por Gustav Nachtigal en una publicación de 1887."
+  }
+ },
+ "p:nga-independencia-guerra-biafra": {
+  "rotulo": "Independencia y la guerra de Biafra",
+  "regime": "federación parlamentaria, sumida en golpes militares y en una guerra civil separatista",
+  "textoMdx": "La joven federación nigeriana enfrenta una inestabilidad creciente desde sus primeros años, que culmina en un golpe militar de enero de 1966, liderado mayoritariamente por oficiales igbos y percibido por el norte como una toma del poder de motivación étnica. Un contragolpe en julio de ese año y los pogromos posteriores contra la población igbo residente en el norte mataron a miles.\n\nLa región sudeste, de mayoría igbo, declara su independencia como República de Biafra en mayo de 1967, lo que desencadena una guerra civil que se extendió por casi tres años: el bloqueo federal de la región provoca una hambruna catastrófica que mató, según estimaciones, entre uno y dos millones de personas, en su mayoría niños, convirtiéndose en una de las primeras crisis humanitarias ampliamente documentadas por la televisión internacional.\n\nLa rendición biafreña, en enero de 1970, cierra el conflicto sin que el gobierno federal buscara una represalia sistemática y amplia contra la población derrotada: una política de reconciliación relativamente moderada para los estándares de las guerras civiles contemporáneas, aunque el resentimiento regional persistió durante décadas.",
+  "imagem": {
+   "alt": "Un helicóptero aterriza en una pista improvisada mientras profesionales de la salud descargan suministros.",
+   "legenda": "Equipo médico recibe suministros en un aeropuerto improvisado de Calabar en 1968, durante la guerra de Biafra."
+  }
+ },
+ "p:nga-protetorados-colonia-britanica": {
+  "rotulo": "Protectorados y la colonia británica",
+  "regime": "protectorados administrados por separado, amalgamados en una única colonia a partir de 1914",
+  "textoMdx": "Gran Bretaña administra inicialmente el norte y el sur nigerianos como protectorados distintos, con estrategias coloniales radicalmente diferentes: dominio indirecto que preservaba la estructura emiral islámica en el norte, y una administración más directa en el sur, donde la presencia misionera y la educación occidental se expandían rápidamente.\n\n**Lord Frederick Lugard amalgama los dos protectorados en 1914, creando administrativamente «Nigeria», nombre acuñado por su futura esposa, la periodista Flora Shaw, a partir del río Níger** —unión que reunió poblaciones de tradiciones políticas, religiosas y lingüísticas distintas bajo una frontera colonial única y artificial.\n\n**El movimiento nacionalista nigeriano crece rápidamente en el período posterior a la Segunda Guerra Mundial, pero las profundas diferencias regionales entre el norte musulmán hausa-fulani, el suroeste yoruba y el sudeste igbo complicaron sensiblemente las negociaciones de independencia** —obtenida finalmente en octubre de 1960, bajo una estructura federal que intentó, sin éxito, acomodar esas divisiones estructurales profundas.",
+  "imagem": {
+   "alt": "Un hombre trepa una palmera alta con ayuda de una cuerda en Calabar.",
+   "legenda": "Trabajador fotografiado subiendo a una palmera en Calabar entre 1900 y 1920, durante la administración colonial británica."
+  }
+ }
+}
