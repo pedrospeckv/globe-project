@@ -33,6 +33,7 @@ import { livros } from "@/lib/conteudo/nota";
 import { resumoDe } from "@/lib/conteudo/pais";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
+import { L } from "@/components/i18n/L";
 import { DISPUTAS, paisesDaDisputa } from "@/lib/geo/disputas";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -125,31 +126,51 @@ export default async function PaisPage({
     {
       chave: "periodos",
       Icone: IconePeriodos,
-      titulo: "Períodos",
-      texto:
-        "A linha do tempo do território, um regime por vez, com o que mudou de fronteira e de governo em cada um.",
+      titulo: <L pt="Períodos" en="Periods" es="Períodos" />,
+      texto: (
+        <L
+          pt="A linha do tempo do território, um regime por vez, com o que mudou de fronteira e de governo em cada um."
+          en="The timeline of the territory, one regime at a time, with what changed in borders and government in each."
+          es="La línea del tiempo del territorio, un régimen a la vez, con lo que cambió en fronteras y gobierno en cada uno."
+        />
+      ),
       href: "#periodos",
-      contador: `${pais.periodos.length} →`,
+      contador: <>{pais.periodos.length} →</>,
     },
     {
       chave: "figuras",
       Icone: IconeFiguras,
-      titulo: "Figuras",
-      texto:
-        "Quem respondeu por decisão registrada, com alegação, fonte e estado processual declarados.",
+      titulo: <L pt="Figuras" en="Figures" es="Figuras" />,
+      texto: (
+        <L
+          pt="Quem respondeu por decisão registrada, com alegação, fonte e estado processual declarados."
+          en="Those who answered by recorded decision, with declared claim, source and procedural status."
+          es="Quienes respondieron por decisión registrada, con alegación, fuente y estado procesal declarados."
+        />
+      ),
       href: figuras.length > 0 ? "#figuras" : "#periodos",
-      contador: figuras.length > 0 ? `${figuras.length} →` : "nenhuma ainda",
+      contador:
+        figuras.length > 0 ? (
+          <>{figuras.length} →</>
+        ) : (
+          <L pt="nenhuma ainda" en="none yet" es="ninguna todavía" />
+        ),
     },
     ...(nacoes.length > 0
       ? [
           {
             chave: "nacoes",
             Icone: IconeNacoes,
-            titulo: "Nações",
-            texto:
-              "Nações reconhecidas em lei pelo próprio Estado, sem código ISO nem contorno próprio no mapa.",
+            titulo: <L pt="Nações" en="Nations" es="Naciones" />,
+            texto: (
+              <L
+                pt="Nações reconhecidas em lei pelo próprio Estado, sem código ISO nem contorno próprio no mapa."
+                en="Nations recognized in law by the state itself, with no ISO code or outline of their own on the map."
+                es="Naciones reconocidas en ley por el propio Estado, sin código ISO ni contorno propio en el mapa."
+              />
+            ),
             href: "#nacoes",
-            contador: `${nacoes.length} →`,
+            contador: <>{nacoes.length} →</>,
           },
         ]
       : []),
@@ -158,11 +179,16 @@ export default async function PaisPage({
           {
             chave: "episodios",
             Icone: IconeEpisodios,
-            titulo: "Episódios",
-            texto:
-              "Recortes que não cabem num período: narrados em blocos datados, com foto de época em cada parada.",
+            titulo: <L pt="Episódios" en="Episodes" es="Episodios" />,
+            texto: (
+              <L
+                pt="Recortes que não cabem num período: narrados em blocos datados, com foto de época em cada parada."
+                en="Excerpts that do not fit within a period: told in dated blocks, with a period photograph at each stop."
+                es="Recortes que no caben en un período: narrados en bloques fechados, con una fotografía de época en cada parada."
+              />
+            ),
             href: "#episodios",
-            contador: `${episodios.length} →`,
+            contador: <>{episodios.length} →</>,
           },
         ]
       : []),
@@ -171,9 +197,14 @@ export default async function PaisPage({
           {
             chave: "eleicoes",
             Icone: IconeEleicoes,
-            titulo: "Eleições",
-            texto:
-              "A disputa em curso, chapa por chapa, com a situação de cada registro e a data em que a lista foi conferida.",
+            titulo: <L pt="Eleições" en="Elections" es="Elecciones" />,
+            texto: (
+              <L
+                pt="A disputa em curso, chapa por chapa, com a situação de cada registro e a data em que a lista foi conferida."
+                en="The ongoing contest, slate by slate, with the status of each record and the date the list was verified."
+                es="La contienda en curso, plancha por plancha, con la situación de cada registro y la fecha en que se verificó la lista."
+              />
+            ),
             /*
              * Com uma eleição só, a seção é um degrau para nada: um item, um
              * clique, a mesma página. O cartão vai direto. Com duas ou mais
@@ -184,30 +215,45 @@ export default async function PaisPage({
                 ? `/eleicao/${eleicoes[0].id}`
                 : "#eleicoes",
             contador:
-              eleicoes.length === 1
-                ? `${eleicoes[0].chapas.length} chapas →`
-                : `${eleicoes.length} →`,
+              eleicoes.length === 1 ? (
+                <>
+                  {eleicoes[0].chapas.length}{" "}
+                  <L pt="chapas →" en="slates →" es="planchas →" />
+                </>
+              ) : (
+                <>{eleicoes.length} →</>
+              ),
           },
         ]
       : []),
     {
       chave: "livros",
       Icone: IconeLivros,
-      titulo: "Livros",
-      texto:
-        "O que foi lido sobre este país, com a nota de leitura de cada título.",
+      titulo: <L pt="Livros" en="Books" es="Libros" />,
+      texto: (
+        <L
+          pt="O que foi lido sobre este país, com a nota de leitura de cada título."
+          en="What has been read about this country, with the reading note of each title."
+          es="Lo que se ha leído sobre este país, con la nota de lectura de cada título."
+        />
+      ),
       href: estante.length > 0 ? "#livros" : "/biblioteca",
-      contador: estante.length > 0 ? `${estante.length} →` : "a biblioteca →",
+      contador:
+        estante.length > 0 ? (
+          <>{estante.length} →</>
+        ) : (
+          <L pt="a biblioteca →" en="the library →" es="la biblioteca →" />
+        ),
     },
   ];
 
   const primeiro = pais.periodos[0];
   const ultimo = pais.periodos[pais.periodos.length - 1];
-  const cobertura = primeiro
-    ? `${rotuloDeData(primeiro.inicio)} — ${
-        ultimo?.fim ? rotuloDeData(ultimo.fim) : "hoje"
-      }`
-    : null;
+  const cobertura = primeiro ? (
+    <>
+      {rotuloDeData(primeiro.inicio)} — {ultimo?.fim ? rotuloDeData(ultimo.fim) : <L pt="hoje" en="today" es="hoy" />}
+    </>
+  ) : null;
 
   /* A imagem da capa: a do período mais recente que tem uma, com crédito. */
   const capa = [...pais.periodos].reverse().find((p) => p.imagem);
@@ -234,11 +280,39 @@ export default async function PaisPage({
 
   const numeros = (
     [
-      [pais.periodos.length, pais.periodos.length === 1 ? "período" : "períodos"],
-      [eventos.length, "acontecimentos"],
-      [totalDeObras, totalDeObras === 1 ? "obra" : "obras"],
-      [figuras.length, figuras.length === 1 ? "figura" : "figuras"],
-      [estante.length, estante.length === 1 ? "livro lido" : "livros lidos"],
+      [
+        pais.periodos.length,
+        pais.periodos.length === 1 ? (
+          <L pt="período" en="period" es="período" />
+        ) : (
+          <L pt="períodos" en="periods" es="períodos" />
+        ),
+      ],
+      [eventos.length, <L pt="acontecimentos" en="events" es="acontecimientos" />],
+      [
+        totalDeObras,
+        totalDeObras === 1 ? (
+          <L pt="obra" en="work" es="obra" />
+        ) : (
+          <L pt="obras" en="works" es="obras" />
+        ),
+      ],
+      [
+        figuras.length,
+        figuras.length === 1 ? (
+          <L pt="figura" en="figure" es="figura" />
+        ) : (
+          <L pt="figuras" en="figures" es="figuras" />
+        ),
+      ],
+      [
+        estante.length,
+        estante.length === 1 ? (
+          <L pt="livro lido" en="book read" es="libro leído" />
+        ) : (
+          <L pt="livros lidos" en="books read" es="libros leídos" />
+        ),
+      ],
     ] as const
   ).filter(([n]) => n > 0);
 
@@ -257,14 +331,16 @@ export default async function PaisPage({
           <header className="mt-12 grid items-end gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
             <div>
               {cobertura && (
-                <p className="font-mono text-sm tracking-wider text-amber-500">DOSSIÊ · {cobertura}</p>
+                <p className="font-mono text-sm tracking-wider text-amber-500">
+                  <L pt="DOSSIÊ" en="DOSSIER" es="EXPEDIENTE" /> · {cobertura}
+                </p>
               )}
               <h1 className="mt-4 font-serif text-6xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-8xl">
                 {pais.nome}
               </h1>
               <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-4 text-xs text-zinc-500">
-                {numeros.map(([n, r]) => (
-                  <div key={r} className="flex flex-col-reverse">
+                {numeros.map(([n, r], i) => (
+                  <div key={i} className="flex flex-col-reverse">
                     <dt>{r}</dt>
                     <dd className="font-serif text-3xl text-zinc-100">{n}</dd>
                   </div>
@@ -276,14 +352,14 @@ export default async function PaisPage({
                     href={`/pais/${pais.iso}/${primeiro.id}`}
                     className="rounded-full bg-amber-400 px-5 py-2 text-sm font-semibold text-zinc-950 transition hover:brightness-110 active:scale-[0.98]"
                   >
-                    Começar a leitura →
+                    <L pt="Começar a leitura →" en="Start reading →" es="Empezar la lectura →" />
                   </Link>
                 )}
                 <a
                   href="#periodos"
                   className="rounded-full border border-zinc-800 px-5 py-2 text-sm text-zinc-300 transition hover:border-zinc-600 hover:text-zinc-100"
                 >
-                  Ver os períodos
+                  <L pt="Ver os períodos" en="See the periods" es="Ver los períodos" />
                 </a>
               </div>
             </div>
@@ -308,7 +384,7 @@ export default async function PaisPage({
               </div>
               <div className="mt-2 flex justify-between font-mono text-[11px] text-zinc-600">
                 <span>{primeiro && rotuloDeData(primeiro.inicio)}</span>
-                <span>{ultimo?.fim ? rotuloDeData(ultimo.fim) : "hoje"}</span>
+                <span>{ultimo?.fim ? rotuloDeData(ultimo.fim) : <L pt="hoje" en="today" es="hoy" />}</span>
               </div>
             </div>
           )}
@@ -349,7 +425,14 @@ export default async function PaisPage({
           período em curso termina no traço — data no lugar seria inventada.
         */}
         <section id="periodos" className="scroll-mt-20">
-          <CabecalhoDeSecao titulo="Períodos" contador={`${pais.periodos.length} REGIMES`} />
+          <CabecalhoDeSecao
+            titulo="Períodos"
+            contador={
+              <>
+                {pais.periodos.length} <L pt="REGIMES" en="REGIMES" es="REGÍMENES" />
+              </>
+            }
+          />
           <div>
             {pais.periodos.map((p) => (
               <article
@@ -376,11 +459,11 @@ export default async function PaisPage({
                       href={`/pais/${pais.iso}/${p.id}`}
                       className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
                     >
-                      Ler o período →
+                      <L pt="Ler o período →" en="Read the period →" es="Leer el período →" />
                     </Link>
                     {p.entidades.length >= 2 && (
                       <span className="font-mono text-[10px] text-zinc-600">
-                        {p.entidades.length} Estados neste território
+                        {p.entidades.length} <L pt="Estados neste território" en="States in this territory" es="Estados en este territorio" />
                       </span>
                     )}
                   </p>
@@ -399,7 +482,22 @@ export default async function PaisPage({
           <section id="literatura" className="scroll-mt-20">
             <CabecalhoDeSecao
               titulo="Literatura"
-              contador={`${totalDeObras} ${totalDeObras === 1 ? "OBRA" : "OBRAS"} · ${literatura.length} ${literatura.length === 1 ? "PERÍODO" : "PERÍODOS"}`}
+              contador={
+                <>
+                  {totalDeObras}{" "}
+                  <L
+                    pt={totalDeObras === 1 ? "OBRA" : "OBRAS"}
+                    en={totalDeObras === 1 ? "WORK" : "WORKS"}
+                    es={totalDeObras === 1 ? "OBRA" : "OBRAS"}
+                  />{" "}
+                  · {literatura.length}{" "}
+                  <L
+                    pt={literatura.length === 1 ? "PERÍODO" : "PERÍODOS"}
+                    en={literatura.length === 1 ? "PERIOD" : "PERIODS"}
+                    es={literatura.length === 1 ? "PERÍODO" : "PERÍODOS"}
+                  />
+                </>
+              }
             />
             <ol className="border-l border-zinc-800">
               {literatura.map(({ p, obras }) => (
@@ -445,7 +543,16 @@ export default async function PaisPage({
             Escócia como coisa que existe, e só depois a narrativa dela.
           */
           <section id="nacoes" className="scroll-mt-20">
-            <CabecalhoDeSecao titulo="Nações" contador="RECONHECIDAS EM LEI, SEM CONTORNO PRÓPRIO NO MAPA" />
+            <CabecalhoDeSecao
+              titulo="Nações"
+              contador={
+                <L
+                  pt="RECONHECIDAS EM LEI, SEM CONTORNO PRÓPRIO NO MAPA"
+                  en="RECOGNIZED IN LAW, WITHOUT AN OWN OUTLINE ON THE MAP"
+                  es="RECONOCIDAS EN LEY, SIN CONTORNO PROPIO EN EL MAPA"
+                />
+              }
+            />
             <ul className="grid gap-4 sm:grid-cols-2">
               {nacoes.map((n) => (
                 <li key={n.id}>
@@ -461,7 +568,7 @@ export default async function PaisPage({
                     </span>
                     {n.legislatura && (
                       <span className="mt-2 text-sm leading-relaxed text-zinc-400">
-                        {n.legislatura.nome}, desde{" "}
+                        {n.legislatura.nome}, <L pt="desde" en="since" es="desde" />{" "}
                         {rotuloDeData(n.legislatura.desde)},{" "}
                         {ROTULO_COMPETENCIA[n.legislatura.competencia]}.
                       </span>
@@ -479,7 +586,19 @@ export default async function PaisPage({
         {episodios.length > 0 && (
           /* Os recortes que não são regime nenhum; o período dá a moldura, então vêm depois. */
           <section id="episodios" className="scroll-mt-20">
-            <CabecalhoDeSecao titulo="Episódios" contador={`${episodios.length} RECORTE(S) ILUSTRADO(S)`} />
+            <CabecalhoDeSecao
+              titulo="Episódios"
+              contador={
+                <>
+                  {episodios.length}{" "}
+                  <L
+                    pt="RECORTE(S) ILUSTRADO(S)"
+                    en="ILLUSTRATED EXCERPT(S)"
+                    es="FRAGMENTO(S) ILUSTRADO(S)"
+                  />
+                </>
+              }
+            />
             <ul className="grid gap-4 sm:grid-cols-2">
               {episodios.map((e) => (
                 <li key={e.id}>
@@ -497,7 +616,8 @@ export default async function PaisPage({
                       <span className="mt-2 text-sm leading-relaxed text-zinc-400">{e.subtitulo}</span>
                     )}
                     <span className="mt-4 font-mono text-[10px] tracking-wider text-amber-500/70">
-                      {e.blocos.length} MOMENTOS · {imagensDe(e)} IMAGENS →
+                      {e.blocos.length} <L pt="MOMENTOS" en="MOMENTS" es="MOMENTOS" /> · {imagensDe(e)}{" "}
+                      <L pt="IMAGENS →" en="IMAGES →" es="IMÁGENES →" />
                     </span>
                   </Link>
                 </li>
@@ -509,7 +629,14 @@ export default async function PaisPage({
         {eleicoes.length > 0 && (
           /* O presente em disputa, com a data da conferência visível já no cartão. */
           <section id="eleicoes" className="scroll-mt-20">
-            <CabecalhoDeSecao titulo="Eleições" contador={`${eleicoes.length} COBERTA(S)`} />
+            <CabecalhoDeSecao
+              titulo="Eleições"
+              contador={
+                <>
+                  {eleicoes.length} <L pt="COBERTA(S)" en="COVERED" es="CUBIERTA(S)" />
+                </>
+              }
+            />
             <ul className="space-y-3">
               {eleicoes.map((e) => (
                 <li key={e.id}>
@@ -520,11 +647,14 @@ export default async function PaisPage({
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">{e.titulo}</span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                        {e.chapas.length} CHAPAS · CONFERIDO EM {rotuloDeData(e.conferidoEm)}
+                        {e.chapas.length} <L pt="CHAPAS" en="SLATES" es="PLANCHAS" /> ·{" "}
+                        <L pt="CONFERIDO EM" en="VERIFIED ON" es="VERIFICADO EL" />{" "}
+                        {rotuloDeData(e.conferidoEm)}
                       </span>
                     </div>
                     <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
-                      {e.cargo} · 1º turno em {rotuloDeData(e.primeiroTurno)}
+                      {e.cargo} · <L pt="1º turno em" en="1st round on" es="1.ª vuelta el" />{" "}
+                      {rotuloDeData(e.primeiroTurno)}
                     </p>
                   </Link>
                 </li>
@@ -544,22 +674,33 @@ export default async function PaisPage({
              título é o que o teste procura em `textContent`.
           */
           <section>
-            <CabecalhoDeSecao titulo="Territórios de soberania disputada" contador={`${disputas.length} TERRITÓRIOS`} />
+            <CabecalhoDeSecao
+              titulo="Territórios de soberania disputada"
+              contador={
+                <>
+                  {disputas.length} <L pt="TERRITÓRIOS" en="TERRITORIES" es="TERRITORIOS" />
+                </>
+              }
+            />
             <div className="space-y-4">
               {disputas.map((d) => (
                 <article key={d.id} className="rounded-2xl border border-amber-900/40 bg-amber-950/10 p-5">
                   <div className="flex flex-wrap items-baseline justify-between gap-3">
                     <h3 className="font-serif text-xl text-amber-200">{d.nome}</h3>
                     <span className="shrink-0 font-mono text-xs tracking-wider text-amber-500">
-                      desde {rotuloDeData(d.desde)}
+                      <L pt="desde" en="since" es="desde" /> {rotuloDeData(d.desde)}
                     </span>
                   </div>
                   {d.recorte === "nenhum" && (
                     /* Sem polígono na base, o mapa só põe um alfinete — e o dossiê precisa dizer. */
                     <p className="mt-3 text-xs leading-relaxed text-amber-500/80">
-                      Administrado por {[...d.paises, ...(d.forasteiros ?? [])].join(", ")}. A base
-                      cartográfica não separa este território em polígono próprio, então o mapa o
-                      marca com um alfinete e não com uma área.
+                      <L pt="Administrado por" en="Administered by" es="Administrado por" />{" "}
+                      {[...d.paises, ...(d.forasteiros ?? [])].join(", ")}.{" "}
+                      <L
+                        pt="A base cartográfica não separa este território em polígono próprio, então o mapa o marca com um alfinete e não com uma área."
+                        en="The cartographic base does not separate this territory into its own polygon, so the map marks it with a pin rather than an area."
+                        es="La base cartográfica no separa este territorio en un polígono propio, así que el mapa lo marca con un alfiler y no con un área."
+                      />
                     </p>
                   )}
                   <p className="mt-3 max-w-[70ch] text-sm leading-relaxed text-zinc-400">{d.nota}</p>
@@ -577,7 +718,14 @@ export default async function PaisPage({
             do período que o conta.
           */
           <section>
-            <CabecalhoDeSecao titulo="Eventos" contador={`${eventos.length} REGISTRADOS`} />
+            <CabecalhoDeSecao
+              titulo="Eventos"
+              contador={
+                <>
+                  {eventos.length} <L pt="REGISTRADOS" en="RECORDED" es="REGISTRADOS" />
+                </>
+              }
+            />
             <ol className="border-l border-zinc-800">
               {eventos.map((e) => {
                 const per = periodoDoEvento(e.data);
@@ -593,7 +741,7 @@ export default async function PaisPage({
                       <div className="mt-2 max-w-[65ch] space-y-3 text-zinc-400 sm:ml-[8rem]">
                         {e.paises.length > 1 && (
                           <p className="font-mono text-[10px] tracking-wide text-zinc-600">
-                            também: {e.paises.filter((p) => p !== iso).join(", ")}
+                            <L pt="também:" en="also:" es="también:" /> {e.paises.filter((p) => p !== iso).join(", ")}
                           </p>
                         )}
                         <Prosa texto={e.textoMdx} alvos={alvos} />
@@ -602,7 +750,7 @@ export default async function PaisPage({
                             href={`/pais/${pais.iso}/${per.id}#${e.id}`}
                             className="inline-block rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
                           >
-                            Ler em {per.rotulo} →
+                            <L pt="Ler em" en="Read in" es="Leer en" /> {per.rotulo} →
                           </Link>
                         )}
                       </div>
