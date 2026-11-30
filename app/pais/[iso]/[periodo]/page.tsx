@@ -21,6 +21,8 @@ import { figurasDoPeriodo } from "@/lib/conteudo/figura";
 import { vizinhosDe } from "@/lib/conteudo/pais";
 import { notasDoAlvo } from "@/lib/conteudo/nota";
 import { anoFracionarioDe, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
+import { Tutor } from "@/components/tutor/Tutor";
+import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -117,9 +119,32 @@ export default async function PeriodoPage({
     </li>
   );
 
+  /*
+   * O que o tutor recebe: só o que esta página já mostra, reduzido no servidor.
+   * A ordem das fontes é a da lista do fim da página, e é ela que numera [n].
+   */
+  const contextoDoTutor: ContextoDoPeriodo = {
+    pais: pais.nome,
+    iso: pais.iso,
+    rotulo: periodo.rotulo,
+    regime: periodo.regime,
+    intervalo,
+    texto: limparLigacoes(periodo.textoMdx ?? ""),
+    fontes: fontes.map((f, i) => ({
+      n: i + 1,
+      rotulo: rotuloDeFonte({ ...f, ano: f.data ? rotuloDeData(f.data) : undefined }),
+      ...(f.url ? { url: f.url } : {}),
+    })),
+    eventos: eventos.map((e) => ({ data: rotuloDeData(e.data), titulo: e.titulo })),
+    vizinhos: pais.periodos
+      .filter((p) => p.id !== periodo.id)
+      .map((p) => `${p.rotulo} (${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""})`),
+  };
+
   return (
     <main className="min-h-screen bg-zinc-950 text-zinc-100">
       <AbrirEventoDoHash />
+      <Tutor contexto={contextoDoTutor} />
       <BarraDoTopo voltar={{ href: `/pais/${pais.iso}`, rotulo: pais.nome }} />
 
       <div className="mx-auto max-w-6xl px-6">
