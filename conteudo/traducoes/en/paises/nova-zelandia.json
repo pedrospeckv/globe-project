@@ -1,0 +1,29 @@
+{
+ "p:nzl-dominio-guerras-mundiais-bem-estar": {
+  "rotulo": "Dominion, the world wars and the welfare state",
+  "regime": "autonomous British dominion, developing a pioneering social welfare state",
+  "textoMdx": "The Gallipoli landing in 1915, alongside Australian forces, consolidates the shared ANZAC identity between the two countries. New Zealand's casualties in both world wars were proportionally very high, given the country's small population, and this reinforced the emotional bond with the memory of these conflicts.\n\n**The Labour government elected in 1935 builds one of the first and most comprehensive welfare systems in the Western world: universal pensions, large-scale public housing and free public health care**. This model influenced the social policies of other Western democracies in the following decades.\n\n**Britain's entry into the European Economic Community, in 1973, abruptly ends New Zealand's privileged access to the British market for agricultural exports, on which the economy depended**. This forced a painful commercial diversification and a reorientation toward Asia-Pacific, which was completed only gradually over the following decades.",
+  "imagem": {
+   "alt": "Soldiers disembark from small boats onto a rocky beach at Gallipoli, with transport ships anchored in the background.",
+   "legenda": "Troops land at Anzac Cove on 25 April 1915, a founding episode of New Zealand's national memory."
+  }
+ },
+ "p:nzl-politica-nuclear-livre-atual": {
+  "rotulo": "Nuclear-free policy and contemporary New Zealand",
+  "regime": "independent parliamentary democracy, with a distinctly anti-nuclear foreign policy",
+  "textoMdx": "The Labour government declares New Zealand a nuclear-free zone between 1984 and 1987, banning the entry of ships powered by or carrying nuclear weapons. The United States suspended its mutual defense obligations under the ANZUS treaty in response, a rare rupture between traditional Western allies, motivated by principle rather than by territorial or commercial dispute.\n\nFrench secret service agents sink the Greenpeace ship Rainbow Warrior in the port of Auckland in 1985, killing a photographer on board. The attack, against a vessel protesting French nuclear tests in the Pacific, provoked a serious international diplomatic scandal.\n\nThe Waitangi Tribunal, created in 1975 to investigate historical breaches of the founding treaty, has processed hundreds of Māori claims over the following decades, resulting in financial compensation and significant territorial returns. This reconciliation process is still ongoing.\n\n**The terrorist attack on the mosques of Christchurch, in March 2019, which killed fifty-one people, prompts an immediate reform of gun control under Prime Minister Jacinda Ardern**, whose leadership during the crisis received broad international recognition.",
+  "imagem": {
+   "alt": "Residents leave flowers before an improvised memorial for the victims of the attacks on the Christchurch mosques.",
+   "legenda": "Residents of Christchurch pay tribute to the victims of the attacks on two mosques in March 2019."
+  }
+ },
+ "p:nzl-tratado-waitangi-guerras-maori": {
+  "rotulo": "Treaty of Waitangi and the Māori Wars",
+  "regime": "British colony established by treaty with Māori leaders",
+  "textoMdx": "The Treaty of Waitangi, signed in February 1840 between the British Crown and several Māori chiefs, establishes British sovereignty over New Zealand through a negotiated agreement, not unilateral conquest. However, the English and Māori versions of the treaty diverge as to exactly what was ceded. This discrepancy generated legal and political disputes that remain alive almost two centuries later.\n\n**The New Zealand Wars, fought between 1845 and 1872 mainly on the North Island, pitted British and colonial forces against Māori groups resisting the systematic confiscation of land.** Despite frequent Māori tactical victories in several campaigns, the final outcome was massive territorial loss for the indigenous communities.\n\n**In 1893, New Zealand becomes the first self-governing country in the world to grant full women's suffrage.** This precedence consolidated a reputation for social progressivism that the country cultivated repeatedly over the following century, before gaining the status of an autonomous Dominion within the British Empire in 1907.",
+  "imagem": {
+   "alt": "Handwritten sheet of the Treaty of Waitangi covered by text in Māori and dozens of signatures and chiefs' marks.",
+   "legenda": "The Waitangi sheet of 1840 preserves the signatures that founded a political relationship between the Crown and the Māori that is still disputed."
+  }
+ }
+}

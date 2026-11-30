@@ -1,0 +1,56 @@
+{
+ "p:lva-ducado-curlandia": {
+  "rotulo": "Ducado de Curlandia y Semigalia",
+  "regime": "ducado vasallo de la Mancomunidad polaco-lituana, bajo la dinastía Kettler",
+  "textoMdx": "El colapso de la Orden de Livonia, en la Guerra de Livonia contra Rusia, lleva a su último gran maestre, Gotthard Kettler, a secularizar el territorio bajo su control y someterlo como ducado vasallo a la Mancomunidad polaco-lituana en 1561 — el más duradero entre los pequeños Estados sucesores de la antigua confederación livonia en el territorio letón.\n\n**Bajo el duque Jacob Kettler, entre 1642 y 1682, el pequeño ducado desarrolla una flota mercante y naval sorprendentemente ambiciosa para su tamaño, llegando a establecer colonias efímeras en la isla caribeña de Tobago y en la desembocadura del río Gambia, en África Occidental** — uno de los Estados más pequeños de la historia en intentar una empresa colonial ultramarina, aunque ambas colonias se perdieron en pocas décadas frente a potencias rivales mayores.\n\n**El ducado es absorbido directamente por el Imperio ruso en la tercera partición de Polonia, en 1795, extinguiendo la última forma de Estado propio en el territorio letón antes del siglo XX** — lo que quedaba de lo que hoy es Letonia ya se encontraba, desde hacía décadas, bajo dominio sueco y luego ruso directo.",
+  "imagem": {
+   "alt": "Moneda de plata con el retrato del duque Ernst Johann von Biron y escudos heráldicos.",
+   "legenda": "Moneda acuñada en Mitau en 1764 para el Ducado de Curlandia y Semigalia."
+  }
+ },
+ "p:lva-imperio-russo": {
+  "rotulo": "Letonia dentro del Imperio ruso",
+  "regime": "gobernaciones bálticas del Imperio ruso, bajo el dominio social de la nobleza germano-báltica",
+  "textoMdx": "La nobleza germano-báltica, remanente del antiguo orden livonio, mantiene un dominio social y económico desproporcionado sobre el campesinado letón incluso bajo soberanía rusa — la servidumbre se abole en las provincias bálticas ya entre 1817 y 1819, décadas antes que en el resto de Rusia, aunque sin una redistribución de tierras que beneficiara efectivamente a los campesinos liberados.\n\n**El Despertar Nacional letón, desde mediados del siglo XIX, se articula en oposición simultánea al dominio germano-báltico y a la rusificación creciente promovida desde Moscú a partir de la década de 1880** — una tensión triple entre identidades alemana, rusa y letona que definió la compleja política regional durante las décadas siguientes.\n\n**La revolución de 1905 tiene un componente letón especialmente intenso, con ataques a propiedades de la nobleza germano-báltica reprimidos con una dureza excepcional por las autoridades rusas** — anticipando, a menor escala, la radicalización política que marcó a toda la región pocos años después.",
+  "imagem": {
+   "alt": "Panorama del muelle de Riga, con embarcaciones, almacenes y torres de la ciudad al fondo.",
+   "legenda": "El muelle de Riga, fotografiado en la década de 1890, durante el dominio del Imperio ruso."
+  }
+ },
+ "p:lva-independencia-atual": {
+  "rotulo": "Letonia independiente",
+  "regime": "república parlamentaria",
+  "textoMdx": "La restauración de la independencia, en agosto de 1991, es seguida por una polémica ley de ciudadanía que excluye inicialmente a gran parte de la población de habla rusa inmigrada durante el período soviético — cerca de un tercio de la población del país —, exigiendo la naturalización mediante examen de lengua e historia, una política que Rusia denunció como discriminatoria y que los organismos europeos siguieron de cerca.\n\n**Letonia ingresa en la Unión Europea y en la OTAN simultáneamente en 2004, y adopta el euro en 2014**, buscando un anclaje occidental como garantía de seguridad a largo plazo frente a la cercanía histórica y geográfica con Rusia.\n\n**La guerra de Rusia en Ucrania, a partir de 2022, intensifica los debates internos sobre la persistente minoría de habla rusa y sobre los monumentos soviéticos que quedan — el obelisco de la Victoria en Riga, símbolo soviético de la Segunda Guerra, fue derribado en 2022** en medio de una tensión creciente sobre lealtades y memoria histórica dentro del propio país.",
+  "imagem": {
+   "alt": "Barricada de hormigón, madera y vehículos bloquea una calle estrecha en el centro de Riga.",
+   "legenda": "La barricada protege el parlamento letón de las fuerzas soviéticas durante la crisis de 1991."
+  }
+ },
+ "p:lva-letonia-sovietica": {
+  "rotulo": "República Socialista Soviética de Letonia",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "La inmigración masiva de habla rusa, promovida deliberadamente por la política soviética de industrialización, transforma la composición demográfica letona — Riga se convirtió en una ciudad de mayoría no letona, y la proporción de letones étnicos en el país cayó de más del 75 % antes de la guerra a poco más del 50 % al final del período soviético.\n\n**El Movimiento Popular Letón por la Independencia, articulado a partir de 1988 durante la apertura promovida por Gorbachov, organiza una movilización de masas creciente**, que culmina en la participación letona en la Vía Báltica de agosto de 1989 — una cadena humana de casi 600 kilómetros que une Tallin, Riga y Vilna en protesta simbólica contra la anexión soviética de 1940.\n\n**Las barricadas de Riga, en enero de 1991, cuando ciudadanos letones construyen barreras para proteger edificios gubernamentales de tropas soviéticas especiales, dan lugar a un enfrentamiento que deja seis muertos** — episodio que, junto con hechos paralelos en Lituania, fortaleció el apoyo internacional a la independencia plena, reconocida tras el fracaso del golpe soviético de agosto de ese año.",
+  "imagem": {
+   "alt": "Un sello soviético presenta figuras, edificios y el número veinticinco en una composición de colores.",
+   "legenda": "Sello de 1965 celebra los 25 años de la Letonia soviética."
+  }
+ },
+ "p:lva-ocupacoes-guerra": {
+  "rotulo": "Ocupaciones soviética y nazi",
+  "regime": "territorio ocupado sucesivamente por la administración soviética y luego alemana",
+  "textoMdx": "La primera ocupación soviética culmina, en junio de 1941, en la deportación masiva de más de quince mil letones — familias enteras, incluidos niños — hacia Siberia, días antes de que la invasión alemana interrumpiera abruptamente la ocupación soviética inicial.\n\n**La ocupación nazi exterminó a casi la totalidad de la población judía letona, con la masacre de Rumbula, en las afueras de Riga, en dos jornadas separadas por una semana — 30 de noviembre y 8 de diciembre de 1941 —, en las que murieron cerca de veinticinco mil personas** — una de las mayores masacres individuales del Holocausto, ejecutada con participación directa de unidades de colaboración local.\n\n**El regreso soviético en 1944-1945 provoca una nueva oleada de deportaciones masivas, incluida la operación de marzo de 1949, que deportó a más de cuarenta mil personas en pocos días, bajo la acusación de colaboración con la resistencia armada partisana** que persistió, a menor escala, hasta comienzos de los años 1950.",
+  "imagem": {
+   "alt": "Un sello soviético recibe una sobrecarga negra de la administración militar alemana en Letonia.",
+   "legenda": "Sello emitido por la ocupación alemana de Letonia en julio de 1941 sobre existencias postales soviéticas capturadas."
+  }
+ },
+ "p:lva-primeira-republica": {
+  "rotulo": "Primera República de Letonia",
+  "regime": "república parlamentaria, luego presidencialista autoritaria desde 1934",
+  "textoMdx": "La independencia letona, proclamada en noviembre de 1918, enfrenta una guerra inmediata en múltiples frentes — contra fuerzas soviéticas, y contra unidades germano-bálticas remanentes lideradas por el aventurero ruso-alemán Pavel Bermondt-Avalov, que llegó a atacar la propia Riga en 1919.\n\n**La reforma agraria de 1920, una de las más radicales de Europa, expropia sin compensación las vastas propiedades de la antigua nobleza germano-báltica, redistribuyendo tierra a decenas de miles de familias campesinas letonas** — medida que consolidó un amplio apoyo popular a la joven república y redujo el poder social de la minoría alemana histórica.\n\n**Un golpe incruento en 1934 lleva a Kārlis Ulmanis a gobernar de forma cada vez más autoritaria, suspendiendo el parlamento** — régimen que se mantuvo hasta el ultimátum soviético de junio de 1940, derivado del protocolo secreto Molotov-Ribbentrop, que anexó Letonia como república soviética meses después.",
+  "imagem": {
+   "alt": "Una columna de soldados marcha por una calle de Limbaži mientras los vecinos observan.",
+   "legenda": "Soldados movilizados por el Gobierno Provisional de Letonia marchan por Limbaži en 1919."
+  }
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "p:png-administracao-australiana-guerra": {
+  "rotulo": "Administración australiana y la Segunda Guerra Mundial",
+  "regime": "territorio bajo mandato y luego tutela australiana",
+  "textoMdx": "La Sociedad de las Naciones formaliza en 1920 el mandato australiano sobre la antigua Nueva Guinea Alemana, manteniendo una administración separada de la propia Papúa durante otras dos décadas, aunque ambas respondían, en la práctica, al mismo gobierno colonial en Canberra.\n\n**La campaña de la Senda de Kokoda, en 1942, en la que fuerzas australianas detienen el avance japonés sobre Port Moresby mediante combates brutales en un terreno montañoso extremo, se convirtió en el capítulo central de la memoria militar australiana** — territorio papú transformado, contra su voluntad, en uno de los escenarios más sangrientos de la guerra del Pacífico.\n\nLa posguerra unifica administrativamente los dos territorios bajo tutela de las Naciones Unidas, preparando gradualmente el camino hacia el autogobierno interno y, finalmente, hacia la independencia plena, obtenida en septiembre de 1975 bajo el primer ministro Michael Somare.",
+  "imagem": {
+   "alt": "Cargadores papúes transportan en camilla a un soldado australiano herido por un sendero empinado en medio de la selva.",
+   "legenda": "Cargadores papúes evacuan a un australiano herido por la senda de Kokoda en agosto de 1942."
+  }
+ },
+ "p:png-colonizacao-alema-britanica": {
+  "rotulo": "Colonización alemana y británica",
+  "regime": "territorio dividido entre protectorados alemán y británico",
+  "textoMdx": "El reparto colonial de 1884 divide Nueva Guinea oriental entre Alemania, que asume el noreste como Nueva Guinea Alemana, y Gran Bretaña, que asume el sureste como Papúa Británica — una frontera arbitraria trazada sin consideración alguna por los cientos de grupos lingüísticos y culturales distintos que ya habitaban el territorio desde hacía milenios.\n\n**La administración australiana asume el control de Papúa Británica en 1906, y ocupa militarmente Nueva Guinea Alemana al inicio de la Primera Guerra Mundial, en 1914** — unificando administrativamente, aunque de forma segregada, los dos territorios bajo autoridad australiana, situación que se mantiene durante las siete décadas siguientes.",
+  "imagem": {
+   "alt": "Sello de Nueva Guinea Alemana de 1901 que muestra el yate imperial Hohenzollern navegando dentro de un marco ornamentado.",
+   "legenda": "Sello de 1901 de Nueva Guinea Alemana que asocia la colonia al yate imperial Hohenzollern."
+  }
+ },
+ "p:png-independencia-bougainville-atual": {
+  "rotulo": "Independencia, la guerra de Bougainville y la Papúa Nueva Guinea contemporánea",
+  "regime": "república parlamentaria, con un desafío secesionista significativo en la isla de Bougainville",
+  "textoMdx": "La joven nación independiente, con más de ochocientas lenguas distintas habladas por su población — la mayor diversidad lingüística del planeta en relación con su tamaño territorial —, enfrenta un desafío permanente de cohesión nacional sobre una estructura social fragmentada en pequeños grupos tribales y clánicos.\n\nLa Guerra Civil de Bougainville, entre 1988 y 1998, desencadenada por disputas sobre la distribución de los ingresos de la mina de cobre de Panguna, una de las mayores del mundo, causa entre quince y veinte mil muertos — proporcionalmente, uno de los conflictos más letales del Pacífico desde la Segunda Guerra Mundial.\n\nEl acuerdo de paz de 2001 concede una autonomía sustancial a Bougainville, incluido el derecho a un futuro referéndum sobre la independencia — realizado en 2019, en el que casi el 98% de los votantes optó por la separación completa, resultado aún pendiente de aplicación negociada con el gobierno central en Port Moresby.\n\nLa economía papú sigue fuertemente dependiente de los recursos minerales y del gas natural, mientras los desafíos persistentes de gobernanza, corrupción y violencia tribal recurrente siguen poniendo a prueba la capacidad institucional del Estado décadas después de la independencia.",
+  "imagem": {
+   "alt": "Un integrante de una misión de paz conversa al aire libre con habitantes de Bougainville, rodeado de adultos y niños.",
+   "legenda": "Una misión de paz opera en Bougainville en septiembre de 2000, durante el proceso que puso fin a la guerra civil."
+  }
+ }
+}

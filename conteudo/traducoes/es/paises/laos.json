@@ -1,0 +1,47 @@
+{
+ "p:lao-guerra-civil-secreta": {
+  "rotulo": "Independencia y la Guerra Civil Secreta",
+  "regime": "monarquía constitucional en guerra civil, con territorio extensamente bombardeado por una potencia extranjera sin declaración formal de guerra",
+  "textoMdx": "La independencia laosiana se sume rápidamente en una guerra civil entre el gobierno real de Vientián, apoyado por Estados Unidos, y el movimiento comunista Pathet Lao, apoyado por Vietnam del Norte — conflicto que se volvió inseparable de la Guerra de Vietnam, dada la importancia estratégica del territorio laosiano para el Sendero Ho Chi Minh norvietnamita.\n\n**La CIA conduce, entre 1964 y 1973, una campaña de bombardeos secretos sobre Laos sin aprobación del Congreso estadounidense ni conocimiento público amplio — más de dos millones de toneladas de bombas lanzadas, lo que convierte a Laos, per cápita, en el país más bombardeado de la historia militar mundial**, con decenas de miles de muertes civiles y un legado de municiones sin detonar que siguió matando y mutilando personas décadas después del fin del conflicto.\n\n**La victoria comunista en Vietnam y Camboya, en 1975, precipita el colapso final de la monarquía laosiana: el Pathet Lao asume el control total del país en diciembre de ese año, aboliendo la monarquía y proclamando la República Democrática Popular de Laos** — el rey Savang Vatthana y su familia fueron enviados a un campo de reeducación, donde murieron en circunstancias nunca oficialmente esclarecidas.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de combatientes laosianos armados reunidos con un instructor en terreno abierto.",
+   "legenda": "Vang Pao y combatientes hmong durante el entrenamiento militar en Laos, en 1960."
+  }
+ },
+ "p:lao-protetorado-frances": {
+  "rotulo": "Protectorado francés",
+  "regime": "protectorado francés, integrado a la Unión Indochina",
+  "textoMdx": "La administración francesa trata a Laos como un territorio de importancia secundaria dentro de la Unión Indochina, priorizando la inversión y el desarrollo administrativo en Vietnam, más poblado y económicamente relevante — un abandono relativo que dejó a Laos, al final del período colonial, como el territorio menos desarrollado de toda la Indochina francesa.\n\n**Una breve declaración de independencia bajo patrocinio japonés, en 1945, al final de la Segunda Guerra Mundial, es revertida por el regreso francés en los meses siguientes**, aunque estableció un precedente y una organización política que los movimientos nacionalistas laosianos utilizaron en las negociaciones de independencia de la década siguiente.\n\n**La independencia plena, obtenida gradualmente entre 1949 y 1953 mediante negociación más que mediante confrontación armada directa, contrasta con la experiencia vietnamita simultánea**, aunque el joven Estado laosiano heredó, casi de inmediato, las tensiones de la Guerra Fría que se intensificaban en la vecindad regional.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de vendedores y compradores sentados junto a mercancías en un mercado callejero.",
+   "legenda": "Mercado en Luang Prabang hacia 1900, al comienzo del protectorado francés."
+  }
+ },
+ "p:lao-reino-lan-xang": {
+  "rotulo": "Reino de Lan Xang",
+  "regime": "monarquía budista unificada",
+  "textoMdx": "Fa Ngum, príncipe laosiano criado en la corte jemer de Angkor, funda en 1353 el reino de Lan Xang — \"Tierra del Millón de Elefantes\" —, unificando por primera vez los principados laosianos dispersos a lo largo del río Mekong bajo una autoridad única, con apoyo militar y religioso jemer.\n\n**El reino alcanza estabilidad y prosperidad comercial a lo largo de los siglos XVI y XVII, situado en una posición estratégica de comercio entre China, Vietnam y Siam**, con la capital establecida sucesivamente en Luang Prabang y luego en Vientián.\n\n**Las disputas sucesorias internas a comienzos del siglo XVIII fragmentan definitivamente el reino en tres entidades rivales — Luang Prabang, Vientián y Champasak —, que nunca volvieron a reunificarse bajo una autoridad laosiana propia**, convirtiéndose en presas fáciles de la creciente influencia siamesa en la región durante las décadas siguientes.",
+  "imagem": {
+   "alt": "Escultura de bronce dorado de Buda sentado, con una mano apoyada sobre la rodilla y la otra en el regazo.",
+   "legenda": "Buda de bronce del siglo XVII, producido durante el período del reino de Lan Xang."
+  }
+ },
+ "p:lao-reinos-fragmentados-vassalagem-siamesa": {
+  "rotulo": "Reinos fragmentados bajo vasallaje siamés",
+  "regime": "tres reinos rivales, progresivamente subordinados como vasallos de Siam",
+  "textoMdx": "Los tres reinos laosianos fragmentados — Luang Prabang, Vientián y Champasak — pagan un tributo creciente a Siam a lo largo del siglo XVIII, perdiendo autonomía efectiva aunque conservan dinastías y cortes locales nominalmente independientes.\n\n**La revuelta del rey Anouvong de Vientián, en 1826-1828, un intento desesperado de reafirmar la independencia laosiana frente a la dominación siamesa, termina en un desastre militar completo: las fuerzas siamesas destruyen Vientián casi por completo y deportan gran parte de su población al territorio siamés** — trauma fundacional que la memoria nacional laosiana recordó durante generaciones como el punto más bajo de la soberanía nacional.\n\n**La presión francesa desde la vecina Indochina vietnamita, que culmina en la crisis franco-siamesa de 1893, obliga a Siam a ceder el territorio laosiano a la esfera de influencia francesa** — episodio de \"diplomacia de las cañoneras\" que salvó, paradójicamente, la existencia territorial de un Laos distinto, aunque bajo una nueva forma de dominio colonial extranjero.",
+  "imagem": {
+   "alt": "Grabado de un templo de madera con techo amplio, rodeado de árboles y pequeñas figuras humanas.",
+   "legenda": "Wat Visoun, en Luang Prabang, dibujado por Louis Delaporte durante la expedición del Mekong y publicado en 1885."
+  }
+ },
+ "p:lao-republica-popular-atual": {
+  "rotulo": "República Democrática Popular de Laos",
+  "regime": "república socialista de partido único",
+  "textoMdx": "El nuevo régimen comunista impone la colectivización agrícola y una amplia nacionalización en los primeros años, provocando el éxodo de una parte significativa de la élite educada y comercial del país — incluida gran parte de la minoría étnica hmong, que había luchado junto a los estadounidenses durante la guerra civil y sufrió represalias y persecución prolongada por parte del nuevo gobierno.\n\n**Las reformas económicas de mercado, inspiradas en el modelo vietnamita del Đổi Mới, se introducen gradualmente a partir de 1986 bajo el nombre de \"Nuevo Mecanismo Económico\"**, lo que permitió un crecimiento económico real en las décadas siguientes, sin una apertura política correspondiente al sistema de partido único.\n\nEn el siglo XXI, Laos depende cada vez más de la inversión china en infraestructura — incluido el ferrocarril de alta velocidad inaugurado en 2021 que conecta el país con China — y de proyectos hidroeléctricos en el río Mekong que generan una creciente tensión ambiental y diplomática con los países aguas abajo, Camboya y Vietnam.",
+  "imagem": {
+   "alt": "Soldados del Pathet Lao, uniformados y armados, posan en grupo al aire libre frente a la vegetación.",
+   "legenda": "Soldados del Pathet Lao en 1975, año de la creación de la República Democrática Popular de Laos."
+  }
+ }
+}

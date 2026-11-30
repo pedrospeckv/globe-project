@@ -1,0 +1,38 @@
+{
+ "p:lbr-colonizacao-afro-americana-independencia": {
+  "rotulo": "African American colonization and independence",
+  "regime": "settlement of freed former slaves, raised to an independent republic",
+  "textoMdx": "The American Colonization Society, an American organization of mixed motives, between genuine abolitionist sentiment and a desire to remove the free Black population from the United States, begins settling freed African American former slaves on the coast of present-day Liberia from 1822.\n\nMonrovia, the capital of the new settlement, is named after US President James Monroe, whose government had supported the colonization project financially and politically.\n\nLiberia declares independence in July 1847, becoming the first republic in Africa — but the new state was, in practice, dominated almost entirely by the small elite of Americo-Liberian settlers over a far more numerous indigenous population, a structural inequality that persisted for more than a century, although the country was never formally colonized by a European power.",
+  "imagem": {
+   "alt": "Map from 1845 shows the Liberian coast, settlements, rivers and a detail of the Monrovia region.",
+   "legenda": "This map from 1845 records Liberia's settlements two years before the declaration of independence."
+  }
+ },
+ "p:lbr-doe-guerras-civis": {
+  "rotulo": "Doe and the civil wars",
+  "regime": "military dictatorship, later a state fragmented by two successive civil wars",
+  "textoMdx": "Charles Taylor's rebellion, begun in 1989 against Doe's brutal and ethnically exclusivist regime, sparks the First Liberian Civil War — Doe was captured and tortured to death by a rival faction in 1990, in a widely circulated video that shocked international audiences.\n\nThe civil war, marked by the extensive use of child soldiers by multiple rival armed factions, extended until 1997, when Charles Taylor won the presidential election in an atmosphere of widespread fear — the campaign slogan “they killed my mother, they killed my father, I will vote for him” summed up the coercive logic of that election.\n\nTaylor governed repressively, while simultaneously supporting the Revolutionary United Front in neighboring Sierra Leone through the trade in conflict diamonds — the Second Liberian Civil War, begun in 1999 against his own government, forced Taylor into exile in 2003 under international pressure; captured years later, he was convicted by the Special Court for Sierra Leone in 2012.",
+  "imagem": {
+   "alt": "Samuel Doe, in a light-colored suit, takes part in a military ceremony beside Caspar Weinberger in front of the Pentagon.",
+   "legenda": "Samuel Doe is received at the Pentagon in August 1982, two years after taking power in a coup."
+  }
+ },
+ "p:lbr-reconstrucao-sirleaf-atual": {
+  "rotulo": "Reconstruction, Sirleaf and contemporary Liberia",
+  "regime": "democratic republic in postwar reconstruction",
+  "textoMdx": "A UN peacekeeping force stabilizes the country after Taylor's departure, paving the way for democratic elections that, in 2005, brought Ellen Johnson Sirleaf to the presidency — making her the first woman elected head of state in all of Africa, a recognition that earned her the 2011 Nobel Peace Prize for her work in defense of women's rights and peace.\n\nThe Ebola epidemic of 2014–2016 hits Liberia, one of the three most affected countries in the region, overwhelming a health system still being rebuilt after years of civil war.\n\nGeorge Weah, a former footballer and the only African ever named FIFA World Player of the Year, is elected president in 2017 — he was defeated at the polls by Joseph Boakai in 2023, in a new peaceful transfer of power that reinforced Liberia's postwar democratic trajectory.",
+  "imagem": {
+   "alt": "Ellen Johnson Sirleaf smiles and waves to the public during an outdoor ceremony in Monrovia.",
+   "legenda": "Ellen Johnson Sirleaf waves to the public during her inauguration in Monrovia on January 16, 2006."
+  }
+ },
+ "p:lbr-republica-americano-liberiana": {
+  "rotulo": "Republic under Americo-Liberian rule",
+  "regime": "presidential republic, under the exclusive and uninterrupted political rule of a single settler-elite party",
+  "textoMdx": "The True Whig Party monopolizes Liberian political power in an almost uninterrupted manner from 1878, systematically excluding the indigenous population — which obtained citizenship and voting rights only from 1904, and more broadly only in 1946.\n\nWilliam Tubman, president from 1944 to 1971, promotes modernization and an “Open Door” policy toward foreign investment, partially broadening indigenous political inclusion without ever breaking the Americo-Liberian structure of domination over the state.\n\nSamuel Doe deposes and publicly executes President William Tolbert and most of his cabinet in a bloody military coup in 1980, becoming the first Liberian of indigenous origin to govern the country — but his regime was, in the following years, as repressive as or more so than its predecessors, openly favoring his own ethnic group, the Krahn.",
+  "imagem": {
+   "alt": "A large group of men and women poses in front of a building during a religious conference in Monrovia.",
+   "legenda": "Participants in a conference led by Bishop William Taylor pose in Monrovia in 1885; the photograph was published in 1890."
+  }
+ }
+}

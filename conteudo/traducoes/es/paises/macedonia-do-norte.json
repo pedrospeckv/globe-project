@@ -1,0 +1,29 @@
+{
+ "p:mkd-independencia-fyrom": {
+  "rotulo": "Independencia bajo disputa de nombre con Grecia",
+  "regime": "república parlamentaria",
+  "textoMdx": "La independencia macedonia, declarada en septiembre de 1991 y obtenida sin guerra, caso único entre las repúblicas yugoslavas que se separaron en aquel período, enfrentó un obstáculo inmediato y prolongado: Grecia se opuso al reconocimiento internacional del nuevo país con el nombre de \"Macedonia\", alegando que el nombre y los símbolos asociados pertenecen en exclusiva a la herencia griega de la región histórica homónima.\n\n**La disputa llevó a la admisión del país en la ONU, en 1993, con la denominación provisional de \"Antigua República Yugoslava de Macedonia\" (FYROM), utilizada oficialmente durante décadas en los organismos internacionales.** Un arreglo insatisfactorio para ambas partes, que Grecia reforzó con un embargo económico entre 1994 y 1995, presión que contribuyó a agravar la ya frágil situación económica del nuevo Estado.\n\n**La insurgencia armada de guerrilla albanesa de 2001, motivada por reivindicaciones de mayor autonomía de la minoría albanesa concentrada en el oeste del país, que representa cerca de un cuarto de la población, se resolvió con el Acuerdo Marco de Ohrid, mediado internacionalmente.** Este acuerdo amplió los derechos lingüísticos y de representación política albanesa sin alterar las fronteras, y evitó que se repitieran los patrones de guerra observados en Bosnia y en la vecina Kosovo.\n\n**La disputa por el nombre bloqueó sistemáticamente el avance macedonio hacia la OTAN y la Unión Europea.** Grecia vetó reiteradamente la adhesión pese a las recomendaciones favorables de la propia Unión Europea. El impasse se prolongó más de dos décadas, hasta la solución negociada.",
+  "imagem": {
+   "alt": "Página final del Acuerdo de Prespa con las firmas de los ministros de Asuntos Exteriores de Macedonia y Grecia.",
+   "legenda": "Las firmas del Acuerdo de Prespa, en junio de 2018, pusieron fin a la larga disputa sobre el nombre Macedonia."
+  }
+ },
+ "p:mkd-macedonia-iugoslava": {
+  "rotulo": "República Socialista de Macedonia dentro de Yugoslavia",
+  "regime": "república socialista federativa, de partido único",
+  "textoMdx": "El territorio de la actual Macedonia del Norte, parte de la región geográfica más amplia de la Macedonia otomana hasta las guerras balcánicas de 1912-1913, es anexionado por Serbia tras el reparto de la región entre Serbia, Grecia y Bulgaria. A lo largo de siglos de dominio bizantino, búlgaro medieval y otomano sucesivos, nunca constituyó una unidad política propia reconocida como Estado independiente.\n\n**La Asamblea Antifascista de Liberación Nacional de Macedonia, reunida en noviembre de 1944 bajo la dirección de los partisanos comunistas de Tito, proclama por primera vez una república macedonia como entidad política reconocida.** Esta decisión codificó formalmente una lengua macedonia distinta del serbio y del búlgaro. Bulgaria, país vecino, la impugnó históricamente, al considerar a los macedonios eslavos como búlgaros étnicos. Esa disputa identitaria persiste hoy sin un consenso académico definitivo.\n\n**La ocupación búlgara del territorio durante la Segunda Guerra Mundial, entre 1941 y 1944, recibida al principio con cierto apoyo popular por evocar la unión con Bulgaria, se transforma en una represión creciente que alimenta la resistencia partisana.** Esa experiencia reforzó, paradójicamente, la identidad macedonia distinta que el régimen búlgaro intentaba borrar.\n\n**Como la república yugoslava económicamente menos desarrollada, Macedonia recibió una inversión federal proporcionalmente mayor a lo largo del período socialista,** sin alcanzar, con todo, el nivel de desarrollo de las repúblicas del norte. Esa desigualdad persistió como factor estructural tras la independencia.",
+  "imagem": {
+   "alt": "Nuevos bloques residenciales del barrio Aerodrom, en Skopie, vistos durante la reconstrucción posterior al terremoto.",
+   "legenda": "Bloques recién construidos en Aerodrom, en 1964, registran la reconstrucción de Skopie en la Macedonia yugoslava."
+  }
+ },
+ "p:mkd-macedonia-norte": {
+  "rotulo": "República de Macedonia del Norte",
+  "regime": "república parlamentaria",
+  "textoMdx": "El Acuerdo de Prespa, firmado en junio de 2018 por los primeros ministros griego y macedonio, resuelve la disputa de más de dos décadas. El país adopta el nombre constitucional de \"República de Macedonia del Norte\" a cambio del fin del veto griego a su integración euroatlántica. El compromiso fue ratificado por un referéndum macedonio de baja participación, pero aprobado, y por votaciones parlamentarias en ambos países.\n\n**El cambio de nombre, formalizado en febrero de 2019, permitió la adhesión macedonia a la OTAN ya en 2020, al eliminar el veto griego que bloqueaba a la organización desde hacía más de una década.** La candidatura a la Unión Europea, en cambio, encontró un nuevo obstáculo, esta vez de Bulgaria, que exige el reconocimiento macedonio de los vínculos históricos y lingüísticos búlgaros como condición para desbloquear las negociaciones de adhesión.\n\n**La disputa búlgara, centrada en cuestiones de identidad histórica y lingüística que se remontan a la ambigüedad de la codificación de la lengua macedonia en 1944, ilustra cómo la región sigue negociando su identidad nacional a través del reconocimiento de sus vecinos más que mediante la consolidación interna.** Este impasse, más de medio decenio después del Acuerdo de Prespa, todavía no ha permitido a Macedonia del Norte abrir plenamente las negociaciones de adhesión a la Unión Europea.",
+  "imagem": {
+   "alt": "Autoridades frente a las banderas de Macedonia del Norte, de Estados Unidos y de la OTAN en una ceremonia oficial.",
+   "legenda": "La entrada de Macedonia del Norte en la OTAN se celebra en marzo de 2020, un año después del cambio de nombre del país."
+  }
+ }
+}

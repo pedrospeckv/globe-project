@@ -1,0 +1,29 @@
+{
+ "p:kwt-fundacao-al-sabah-protetorado-britanico": {
+  "rotulo": "Fundación bajo los Al Sabah y el protectorado británico",
+  "regime": "jeques de la familia Al Sabah, protegidos por Gran Bretaña desde 1899",
+  "textoMdx": "La familia Al Sabah asume el liderazgo del pequeño poblado pesquero y comercial de Kuwait a partir de 1752, estableciendo una dinastía que gobierna ininterrumpidamente el territorio hasta hoy — una de las más antiguas líneas gobernantes continuas de toda la península arábiga.\n\n**El jeque Mubarak, temiendo reivindicaciones crecientes de soberanía otomana sobre su territorio, firma en 1899 un acuerdo de protección con Gran Bretaña, que garantiza la autonomía interna bajo el paraguas de seguridad británico** — un arreglo que preservó la distinción política kuwaití respecto a la vecina provincia otomana de Basora, hoy parte de Irak.\n\nEl petróleo, descubierto en el yacimiento de Burgan en 1938 — uno de los mayores del mundo —, comienza a exportarse a gran escala después de la Segunda Guerra Mundial, colocando a Kuwait entre las sociedades de mayor prosperidad per cápita del planeta.",
+  "imagem": {
+   "alt": "El emir Ahmad Al-Jaber Al-Sabah gira una gran rueda metálica durante una ceremonia rodeado de autoridades y trabajadores.",
+   "legenda": "Ahmad Al-Jaber Al-Sabah abre la válvula de la primera exportación comercial de petróleo de Kuwait, en junio de 1946."
+  }
+ },
+ "p:kwt-independencia-parlamento-invasao-iraquiana": {
+  "rotulo": "Independencia, parlamentarismo pionero e invasión iraquí",
+  "regime": "emirato independiente, con parlamento elegido pionero en la región, invadido y anexado por Irak entre 1990 y 1991",
+  "textoMdx": "La independencia de 1961 es seguida casi de inmediato por una reivindicación territorial iraquí, bajo el líder Abd al-Karim Qasim, para quien Kuwait era parte histórica de la provincia otomana de Basora — amenaza contenida por el envío de tropas británicas y luego árabes, que disuadieron una invasión inminente.\n\n**Kuwait desarrolla, a partir de 1963, una asamblea nacional elegida que sigue activa en el Golfo, aunque sujeta a disoluciones periódicas por parte del emir cada vez que la fricción entre parlamento y gobierno se intensificaba** — una tradición parlamentaria que distinguió a Kuwait de las monarquías absolutas vecinas, aunque nunca llegó a evolucionar hacia una monarquía plenamente constitucional.\n\n**Sadam Husein invade y anexa Kuwait como la \"decimonovena provincia\" iraquí en agosto de 1990, saqueando extensamente el país durante siete meses de ocupación brutal** — la coalición internacional liderada por Estados Unidos, autorizada por la Resolución 678 de la ONU, expulsó a las fuerzas iraquíes en febrero de 1991, pero no antes de que las tropas iraquíes en retirada incendiaran cientos de pozos petroleros kuwaitíes, provocando un desastre ambiental que tardó meses en contenerse.",
+  "imagem": {
+   "alt": "Pozos petroleros en llamas lanzan densas columnas de humo negro sobre el paisaje desértico en los alrededores de la Ciudad de Kuwait.",
+   "legenda": "Pozos incendiados por las fuerzas iraquíes arden en los alrededores de la Ciudad de Kuwait en marzo de 1991."
+  }
+ },
+ "p:kwt-reconstrucao-atual": {
+  "rotulo": "Reconstrucción y el Kuwait contemporáneo",
+  "regime": "emirato constitucional, con parlamentarismo recurrentemente paralizado por la fricción entre la Asamblea Nacional y la familia gobernante",
+  "textoMdx": "La reconstrucción posterior a la guerra restaura rápidamente la infraestructura petrolera kuwaití, financiada con las reservas financieras soberanas acumuladas durante décadas — el país concedió el derecho de voto a las mujeres solo en 2005, tarde en relación con los estándares occidentales, pero de forma pionera entre las monarquías absolutas del Golfo.\n\nEl emir Sabah al-Ahmad, en el poder de 2006 a 2020, cultiva la reputación de mediador diplomático respetado en la región, papel que Kuwait siguió desempeñando incluso en medio de bloqueos y rupturas diplomáticas entre vecinos del Golfo.\n\n**La parálisis política recurrente entre la Asamblea Nacional elegida y el gobierno designado por el emir — con disoluciones parlamentarias y cambios frecuentes de gabinete — persiste como obstáculo central para la diversificación económica kuwaití**, incluso décadas después de la guerra, lo que deja al país todavía muy dependiente de los ingresos petroleros en comparación con vecinos que invirtieron más agresivamente en sectores alternativos.",
+  "imagem": {
+   "alt": "Vista aérea del edificio de la Asamblea Nacional de Kuwait, con su cubierta curva blanca orientada hacia la costa.",
+   "legenda": "La Asamblea Nacional, fotografiada en 2016, sigue en el centro de las disputas políticas del Kuwait de la posguerra."
+  }
+ }
+}

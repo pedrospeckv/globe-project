@@ -1,0 +1,74 @@
+{
+ "p:idn-indias-orientais-holandesas": {
+  "rotulo": "Indias Orientales Neerlandesas",
+  "regime": "colonia neerlandesa directa",
+  "textoMdx": "La administración colonial neerlandesa directa extiende el territorio bajo control efectivo mucho más allá de los antiguos enclaves comerciales de la VOC, y enfrenta resistencia armada — la Guerra de Java, entre 1825 y 1830, liderada por el príncipe Diponegoro, mata a decenas de miles antes de ser aplastada.\n\n**El Sistema de Cultivos, impuesto a partir de 1830, obliga a los campesinos javaneses a dedicar una parte obligatoria de sus tierras y de su trabajo a cultivos de exportación rentables para el tesoro neerlandés, provocando hambrunas periódicas en las décadas siguientes** — una política que generó críticas humanitarias crecientes en los propios Países Bajos, y que llevó a reformas graduales bajo la llamada Política Ética de comienzos del siglo XX.\n\n**Los primeros movimientos nacionalistas organizados surgen a comienzos del siglo XX, entre ellos Sarekat Islam y, desde 1927, el Partido Nacional Indonesio de Sukarno**, que articulan por primera vez una identidad \"indonesia\" unificada por encima de las diversas etnias e islas del archipiélago — un proyecto que la ocupación japonesa, décadas después, acabó acelerando de forma paradójica.",
+  "imagem": {
+   "alt": "Trabajadores cargan mercancías frente a un almacén y vagones sobre rieles en una fábrica de azúcar.",
+   "legenda": "Estación de carga de la fábrica de azúcar Bantool, cerca de Yogyakarta, fotografiada hacia 1900."
+  }
+ },
+ "p:idn-majapahit": {
+  "rotulo": "Imperio de Majapahit",
+  "regime": "imperio hindú-budista javanés, el mayor dominio territorial precolonial del archipiélago",
+  "textoMdx": "Raden Wijaya funda el reino de Majapahit en Java oriental, en 1293, aprovechando el caos dejado por una expedición naval mongola fracasada contra la isla — el nuevo reino se expandió, en las décadas siguientes, hasta el mayor dominio territorial reunido jamás en el archipiélago indonesio antes de la era colonial.\n\nBajo el rey Hayam Wuruk y su primer ministro Gajah Mada, a mediados del siglo XIV, Majapahit reclama la soberanía sobre la mayor parte del archipiélago moderno y más allá — el \"Juramento de Palapa\" de Gajah Mada, que prometía unificar el Nusantara bajo dominio majapahit, fue invocado siglos después por el nacionalismo indonesio como precedente histórico de la nación unificada.\n\n**Las disputas sucesorias internas, combinadas con el ascenso de poderosos puertos comerciales islámicos en la costa norte de Java, desgastan progresivamente el poder majapahit a lo largo del siglo XV** — el reino fue finalmente extinguido por el avance del sultanato islámico de Demak, hacia 1527, cerrando la era de los grandes imperios hindú-budistas del archipiélago.",
+  "imagem": {
+   "alt": "Vasija ritual de bronce de cuerpo redondeado, dos asas y figuras del zodíaco en relieve.",
+   "legenda": "Vasija suddhamala de Majapahit, producida en Java entre los siglos XIII y XIV."
+  }
+ },
+ "p:idn-massacres-nova-ordem-suharto": {
+  "rotulo": "Masacres anticomunistas y el Nuevo Orden de Suharto",
+  "regime": "dictadura militar de partido dominante",
+  "textoMdx": "La represión anticomunista desencadenada tras el Movimiento del 30 de Septiembre mata, entre 1965 y 1966, entre quinientas mil y más de un millón de personas — comunistas reales o simples sospechosos, sindicalistas y miembros de la minoría étnica china —, en una de las mayores masacres del siglo XX, todavía hoy poco reconocida internacionalmente en comparación con otros genocidios de la época.\n\nSuharto consolida el poder formal en 1967 y gobierna durante más de tres décadas bajo el llamado \"Nuevo Orden\", combinando un crecimiento económico real con una corrupción sistémica en favor de su familia y de sus allegados.\n\nLa invasión y anexión del Timor Portugués, en 1975, inician una ocupación de 24 años que mató, según las estimaciones, entre cien y doscientos mil timorenses — alrededor de una cuarta parte de la población del territorio —, por combates, hambruna y enfermedad.\n\n**La crisis financiera asiática de 1997-1998 expone la fragilidad estructural que había detrás del crecimiento indonesio, provocando el colapso económico y protestas masivas que fuerzan la renuncia de Suharto en mayo de 1998**, poniendo fin a más de tres décadas de dominio personal ininterrumpido.",
+  "imagem": {
+   "alt": "Retrato formal de Suharto con uniforme militar, gorra y numerosas condecoraciones.",
+   "legenda": "Retrato oficial del general Suharto en 1968."
+  }
+ },
+ "p:idn-ocupacao-japonesa-revolucao": {
+  "rotulo": "Ocupación japonesa y la Revolución Nacional",
+  "regime": "ocupación militar japonesa, luego república revolucionaria en guerra contra el intento de reocupación neerlandés",
+  "textoMdx": "La ocupación japonesa, aunque brutal en términos de trabajo forzado (romusha) y de represión, entrena y arma milicias de jóvenes indonesios que proporcionaron, al final de la guerra, una base militar organizada para el movimiento de independencia.\n\nSukarno y Mohammad Hatta proclaman la independencia indonesia el 17 de agosto de 1945, dos días después de la rendición japonesa — fecha que se convirtió en la celebración nacional indonesia más importante.\n\n**El intento neerlandés de reocupar el archipiélago desencadena la Revolución Nacional Indonesia, una guerra de guerrillas y una diplomacia internacional simultáneas que se extendieron hasta 1949**, cuando la presión internacional creciente, incluida la de los propios Estados Unidos, obliga a los Países Bajos a reconocer formalmente la independencia indonesia en diciembre de ese año.",
+  "imagem": {
+   "alt": "Sukarno lee un documento frente a hombres reunidos en un balcón, bajo una bandera colgada.",
+   "legenda": "Proclamación de la independencia de Indonesia el 17 de agosto de 1945."
+  }
+ },
+ "p:idn-reformasi-democracia-atual": {
+  "rotulo": "Reformasi y la democracia indonesia",
+  "regime": "república presidencialista democrática",
+  "textoMdx": "La Reformasi inaugura una transición democrática sustancial, que incluye una amplia descentralización administrativa y elecciones presidenciales directas a partir de 2004 — Indonesia se convirtió en la mayor democracia de mayoría musulmana del mundo, con alternancia pacífica del poder a través de sucesivas elecciones competitivas.\n\n**Timor Oriental vota de manera abrumadora por la independencia en el referéndum de 1999, decisión seguida de una campaña de violencia incendiaria por milicias proindonesias, antes de que una fuerza internacional de paz restableciera el orden** — Indonesia reconoció formalmente la pérdida del territorio meses después.\n\n**El presidente Joko Widodo, elegido en 2014 como primer líder sin vínculos con la élite política o militar tradicional, impulsa un desarrollo acelerado de infraestructuras, incluida la construcción de una nueva capital, Nusantara, en Borneo, para sustituir a Yakarta, sobrecargada y hundiéndose** — un proyecto monumental que simboliza las ambiciones de modernización de Indonesia, todavía en curso en la segunda década del siglo XXI.",
+  "imagem": {
+   "alt": "Una gran multitud de estudiantes ocupa las escalinatas y balcones del edificio del parlamento indonesio.",
+   "legenda": "Estudiantes ocupan el complejo MPR-DPR durante la Reformasi, el 19 de mayo de 1998."
+  }
+ },
+ "p:idn-srivijaya": {
+  "rotulo": "Imperio de Srivijaya",
+  "regime": "talasocracia comercial budista, con base en Sumatra",
+  "textoMdx": "El imperio de Srivijaya, con base en la actual Sumatra, se consolida desde el siglo VII como potencia marítima y comercial que controla el estrecho de Malaca — ruta crucial del comercio entre la India y China —, convirtiéndose también en un importante centro de estudios budistas que atrajo a monjes peregrinos de toda Asia.\n\n**El monje chino Yijing, que pasa años estudiando en Srivijaya a finales del siglo VII, describe la capital como un gran centro de erudición budista comparable a las principales universidades monásticas indias de la época** — testimonio raro de la vida intelectual del imperio.\n\n**El declive de Srivijaya, a partir del siglo XI, se acelera por las incursiones navales del imperio chola del sur de la India, en 1025, y por el ascenso de puertos comerciales rivales** — una fragmentación gradual que se completó a lo largo de los siglos siguientes, abriendo paso al ascenso de un nuevo poder centralizador en la vecina Java.",
+  "imagem": {
+   "alt": "Piedra oscura e irregular que presenta varias líneas de inscripción antigua grabadas en su superficie.",
+   "legenda": "Inscripción de Kedukan Bukit, producida en 683 durante el Imperio de Srivijaya."
+  }
+ },
+ "p:idn-sukarno-democracia-guiada": {
+  "rotulo": "Sukarno y la Democracia Dirigida",
+  "regime": "democracia parlamentaria, luego presidencialismo autoritario desde 1959",
+  "textoMdx": "La joven república enfrenta una inestabilidad parlamentaria crónica a lo largo de la década de 1950, lo que lleva a Sukarno a decretar la llamada \"Democracia Dirigida\" en 1959 — un sistema presidencialista autoritario que equilibra, de forma cada vez más precaria, al Ejército y al Partido Comunista de Indonesia, uno de los mayores partidos comunistas del mundo fuera del bloque soviético y chino.\n\n**La política de \"Konfrontasi\" contra la recién formada Malasia, entre 1963 y 1966, y la salida de Indonesia de la ONU en 1965, reflejan una orientación exterior cada vez más radical de Sukarno**, alineada con Pekín y distanciada de Occidente, mientras las tensiones internas entre militares anticomunistas y el PKI se acercan al punto de ruptura.\n\n**El llamado Movimiento del 30 de Septiembre, en 1965, un intento de golpe atribuido al Partido Comunista que resulta en el asesinato de seis generales del Ejército, ofrece el pretexto inmediato para un contragolpe dirigido por el general Suharto** — episodio cuyas circunstancias exactas siguen siendo históricamente discutidas hasta hoy.",
+  "imagem": {
+   "alt": "Sukarno habla desde un púlpito ornamentado ante un público en un gran salón.",
+   "legenda": "Sukarno inaugura la Conferencia de Bandung el 18 de abril de 1955."
+  }
+ },
+ "p:idn-sultanatos-islamicos-vocs": {
+  "rotulo": "Sultanatos islámicos y la Compañía de las Indias Orientales",
+  "regime": "sultanatos islámicos regionales, subordinados progresivamente al monopolio comercial de la VOC neerlandesa",
+  "textoMdx": "La islamización del archipiélago, un proceso gradual impulsado por redes comerciales desde el siglo XIII, se consolida políticamente con el ascenso de sultanatos como Demak, Mataram, Aceh, Banten y los sultanatos de las Molucas, Ternate y Tidore — las legendarias islas de las especias, cuyo control atrajo un interés comercial europeo decisivo.\n\n**La Compañía Neerlandesa de las Indias Orientales, fundada en 1602, establece progresivamente un monopolio comercial violento sobre la producción de especias** — la masacre de las islas Banda, en 1621, ordenada por el gobernador general Jan Pieterszoon Coen, extermina o esclaviza a casi toda la población nativa banda para garantizar el control exclusivo sobre la producción de nuez moscada.\n\n**La quiebra de la Compañía, en 1799, víctima de una corrupción interna extensa y de costosas guerras europeas, transfiere sus posesiones territoriales directamente a la corona neerlandesa** — una transición que marcó el inicio de la administración colonial estatal formal, más sistemática y territorialmente ambiciosa que el modelo comercial anterior.",
+  "imagem": {
+   "alt": "Grabado que muestra un canal de Batavia flanqueado por árboles y casas, con embarcaciones y personas en las orillas.",
+   "legenda": "Vista del canal Tijgersgracht en Batavia, realizada hacia 1682."
+  }
+ }
+}

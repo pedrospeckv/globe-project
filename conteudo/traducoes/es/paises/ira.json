@@ -1,0 +1,56 @@
+{
+ "p:irn-afsharidas-zand-cajar": {
+  "rotulo": "Dinastías afshárida, zand y cayar",
+  "regime": "monarquías sucesivas, con un territorio cada vez más presionado por las potencias rusa y británica",
+  "textoMdx": "Nader Sah, general militar de origen humilde, reunifica Irán y dirige campañas militares espectaculares, incluido el saqueo de Delhi en 1739 y la toma del legendario Trono del Pavo Real mogol — pero su asesinato, en 1747, sume al país en una nueva fragmentación.\n\n**La dinastía zand, bajo Karim Jan, gobierna con relativa moderación desde Shiraz antes de ceder paso a la dinastía cayar, establecida por Agha Mohammad Jan en 1789** — los cayares perdieron un territorio sustancial en el Cáucaso ante Rusia mediante los tratados de Gulistán, en 1813, y Turkmenchay, en 1828, hitos que la memoria nacional iraní recuerda como humillaciones territoriales.\n\n**La Revolución Constitucional de 1905-1911 obliga al sah a aceptar un parlamento y una constitución que limitan el poder real — un experimento democrático temprano para la región, aunque frágil y sujeto a reversiones**, que terminó de forma definitiva cuando el oficial militar Reza Jan depuso al último sah cayar en 1925, fundando una nueva dinastía.",
+  "imagem": {
+   "alt": "Naser al-Din Shah posa de perfil ante la cámara, con sombrero de copa y uniforme ornamentado.",
+   "legenda": "Naser al-Din Shah Cayar fotografiado en París durante uno de sus viajes europeos, entre 1873 y 1889."
+  }
+ },
+ "p:irn-dinastia-pahlavi": {
+  "rotulo": "Dinastía Pahlavi",
+  "regime": "monarquía modernizadora y cada vez más autoritaria",
+  "textoMdx": "Reza Sah Pahlavi conduce una modernización acelerada y la secularización del Estado iraní, inspirada explícitamente en el modelo de Atatürk en Turquía — reforma legal, educación occidentalizada, restricciones al velo islámico —, antes de ser forzado a la abdicación por la ocupación conjunta británico-soviética de 1941, que temía simpatías iraníes por el Eje.\n\n**El golpe de 1953, orquestado por la CIA estadounidense y el servicio secreto británico, derroca al primer ministro Mohammad Mosadegh, elegido democráticamente, tras su nacionalización de la industria petrolera iraní controlada por intereses británicos** — un episodio que se convirtió en referencia central de la narrativa nacionalista y revolucionaria iraní contra la injerencia occidental.\n\n**El sah Mohammad Reza Pahlavi, restaurado en el poder pleno tras el golpe, gobierna de forma autoritaria en las décadas siguientes, respaldado por la policía secreta SAVAK, mientras la riqueza petrolera alimenta una profunda desigualdad social y un creciente resentimiento religioso conservador** — tensiones que estallaron en la Revolución Islámica de 1979, que lo obligó a huir del país de forma definitiva.",
+  "imagem": {
+   "alt": "Mohammad Reza Pahlavi aparece coronado con traje ceremonial frente al trono.",
+   "legenda": "Coronación de Mohammad Reza Pahlavi el 26 de octubre de 1967."
+  }
+ },
+ "p:irn-imperio-aquemenida": {
+  "rotulo": "Imperio aqueménida",
+  "regime": "monarquía multicontinental, el primer gran imperio territorial de la historia",
+  "textoMdx": "Ciro el Grande unifica a los persas y conquista Media, Lidia y Babilonia entre 550 y 539 antes de Cristo, fundando el mayor imperio formado hasta entonces — gobernado con una política inusual de tolerancia religiosa y administrativa hacia sus numerosos pueblos súbditos, ejemplificada por el permiso concedido a los judíos exiliados para regresar a Jerusalén.\n\n**Darío I organiza el imperio en satrapías administrativas conectadas por caminos reales y un eficiente sistema postal, y construye la capital ceremonial de Persépolis** — pero sus intentos de expansión hacia Grecia, continuados por su hijo Jerjes, terminan en derrotas decisivas en Maratón y Salamina, lo que limita de forma permanente el avance persa hacia occidente.\n\n**La conquista de Alejandro Magno, entre 334 y 330 antes de Cristo, extingue el Imperio aqueménida en pocos años**, aunque la cultura y la administración persas influyeron en los reinos helenísticos sucesores que gobernaron el territorio en los siglos siguientes.",
+  "imagem": {
+   "alt": "Moneda de oro aqueménida con un rey arquero arrodillado en relieve.",
+   "legenda": "Dárico de oro acuñado entre los reinados de Darío I y Jerjes II."
+  }
+ },
+ "p:irn-imperio-safavida": {
+  "rotulo": "Imperio safávida",
+  "regime": "monarquía teocrática chiita, fundadora de la identidad religiosa iraní moderna",
+  "textoMdx": "El sah Ismail I funda la dinastía safávida en 1501 e impone el chiismo duodecimano como religión oficial del Estado — una decisión que separó religiosamente a Irán del mundo suní otomano y árabe vecino, definiendo una identidad nacional iraní distinta que persiste hasta hoy.\n\nEl reinado de Abás I, entre 1588 y 1629, lleva al imperio a su apogeo, con la capital Isfahán convertida en una de las ciudades más magníficas del mundo — la expresión persa \"Isfahán es la mitad del mundo\" celebra su arquitectura, sus jardines y su vida comercial cosmopolita.\n\n**El declive safávida, a lo largo del siglo XVIII, culmina en la invasión de guerreros afganos ghilzai que saquean Isfahán en 1722** — un colapso que sumió a Irán en décadas de inestabilidad antes de que Nader Sah reunificara brevemente el territorio bajo una nueva dinastía.",
+  "imagem": {
+   "alt": "Abás I sentado junto a un joven paje en una pintura de colores delicados.",
+   "legenda": "Retrato de Abás I y un paje, producido en Isfahán entre 1632 y 1633."
+  }
+ },
+ "p:irn-partas-sassanidas": {
+  "rotulo": "Imperios parto y sasánida",
+  "regime": "monarquías persas restauradas, rivales duraderas de Roma y después de Bizancio",
+  "textoMdx": "La dinastía arsácida parta restaura el dominio persa nativo desde alrededor del 247 antes de Cristo, expulsando gradualmente el dominio griego seléucida, heredero de Alejandro — los partos se convirtieron en formidables adversarios de Roma, infligiendo una derrota notoria al general romano Craso en Carras, en 53 antes de Cristo.\n\n**La dinastía sasánida, que derroca a los partos en 224 después de Cristo, establece el zoroastrismo como religión oficial del Estado y centraliza la administración de forma mucho más sistemática que sus predecesores** — el imperio sasánida se convirtió en rival del Imperio Bizantino, librando guerras recurrentes a lo largo de cuatro siglos por el control de Mesopotamia y del Levante.\n\n**El agotamiento mutuo de las guerras bizantino-sasánidas de comienzos del siglo VII deja a ambos imperios vulnerables a la explosión de las conquistas árabo-musulmanas — la derrota decisiva de los sasánidas en Qadisiyya, en 636, y la muerte del último rey, Yazdgard III, en 651, extinguen de manera definitiva el dominio persa preislámico**, abriendo paso a la conversión gradual, pero nunca completa, de Persia al islam.",
+  "imagem": {
+   "alt": "Moneda sasánida con un busto coronado de Sapor I y un altar de fuego en el reverso.",
+   "legenda": "Moneda de Sapor I acuñada en Ctesifonte en el siglo III."
+  }
+ },
+ "p:irn-republica-islamica": {
+  "rotulo": "República Islámica de Irán",
+  "regime": "teocracia constitucional, bajo la autoridad suprema de un clérigo chiita",
+  "textoMdx": "El ayatolá Ruhollah Jomeini regresa del exilio para dirigir la nueva república islámica, instaurando un sistema teocrático único en el que un Guía Supremo clérigo ejerce la autoridad final por encima de las instituciones elegidas — la toma de la embajada estadounidense en Teherán, en noviembre de 1979, y la crisis de rehenes de 444 días que siguió, rompieron de forma definitiva las relaciones entre ambos países.\n\n**La guerra Irán-Irak, de 1980 a 1988, desencadenada por la invasión iraquí, mata entre medio millón y un millón de personas de ambos bandos, incluidas las víctimas de las armas químicas iraquíes usadas repetidamente contra soldados y civiles iraníes** — un trauma nacional que consolidó la legitimidad del nuevo régimen mediante una movilización patriótica prolongada.\n\nEl programa nuclear iraní, motivo de sanciones internacionales crecientes a lo largo de los años 2000 y 2010, fue contenido temporalmente por el Acuerdo Nuclear de 2015 — revertido por la retirada unilateral estadounidense en 2018, que restableció las sanciones y una creciente tensión regional.\n\n**Las protestas de 2022-2023, desencadenadas por la muerte bajo custodia de la policía de la moral de Mahsa Amini, una joven kurda detenida por llevar el velo de una forma considerada inadecuada, se convierten en el movimiento de contestación popular más amplio desde la revolución de 1979** — reprimidas con cientos de muertos, pero revelando profundas fisuras entre el régimen teocrático y una parte creciente de la sociedad iraní, especialmente entre mujeres y jóvenes urbanos.",
+  "imagem": {
+   "alt": "Manifestantes iraníes caminan por una avenida de Teherán, muchos vistiendo o levantando el color verde.",
+   "legenda": "Protesta del Movimiento Verde en Teherán, el 16 de junio de 2009."
+  }
+ }
+}

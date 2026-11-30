@@ -1,0 +1,38 @@
+{
+ "p:lbr-colonizacao-afro-americana-independencia": {
+  "rotulo": "Colonización afroamericana e independencia",
+  "regime": "asentamiento de exesclavos liberados, elevado a república independiente",
+  "textoMdx": "La Sociedad Estadounidense de Colonización, organización estadounidense de motivaciones mixtas entre un sentimiento abolicionista genuino y el deseo de expulsar a la población negra libre de Estados Unidos, comienza a asentar a exesclavos afroamericanos liberados en la costa de la actual Liberia a partir de 1822.\n\nMonrovia, capital del nuevo asentamiento, recibe su nombre en homenaje al presidente estadounidense James Monroe, cuyo gobierno había apoyado financiera y políticamente el proyecto colonizador.\n\nLiberia declara su independencia en julio de 1847 y se convierte en la primera república de África. Pero el nuevo Estado fue, en la práctica, dominado casi por completo por la pequeña élite de colonos americoliberianos sobre la población indígena, mucho más numerosa. Esta relación de desigualdad estructural se mantuvo durante más de un siglo, pese a que el país nunca fue formalmente colonizado por ninguna potencia europea.",
+  "imagem": {
+   "alt": "Mapa de 1845 que muestra la costa de Liberia, los asentamientos, los ríos y un detalle de la región de Monrovia.",
+   "legenda": "Este mapa de 1845 registra los asentamientos de Liberia dos años antes de la declaración de independencia."
+  }
+ },
+ "p:lbr-doe-guerras-civis": {
+  "rotulo": "Doe y las guerras civiles",
+  "regime": "dictadura militar, luego Estado fragmentado por dos guerras civiles sucesivas",
+  "textoMdx": "La rebelión de Charles Taylor, iniciada en 1989 contra el brutal y étnicamente excluyente régimen de Doe, desencadena la Primera Guerra Civil Liberiana. Doe fue capturado y torturado hasta la muerte por una facción rival en 1990, en un video ampliamente difundido que conmocionó a la opinión internacional.\n\nLa guerra civil, marcada por el uso extensivo de niños soldado por múltiples facciones armadas rivales, se prolongó hasta 1997, cuando Charles Taylor ganó las elecciones presidenciales en un ambiente de miedo generalizado. El lema de campaña \"ustedes mataron a mi madre, mataron a mi padre, yo voto por él\" resumió la lógica coercitiva de aquella elección.\n\nTaylor gobernó de forma represiva y, al mismo tiempo, apoyó al Frente Revolucionario Unido en la vecina Sierra Leona mediante el comercio de diamantes de conflicto. La Segunda Guerra Civil Liberiana, iniciada en 1999 contra su propio gobierno, obligó a Taylor a exiliarse en 2003 bajo presión internacional. Capturado años después, fue condenado por el Tribunal Especial para Sierra Leona en 2012.",
+  "imagem": {
+   "alt": "Samuel Doe, con un traje claro, participa en una ceremonia militar junto a Caspar Weinberger frente al Pentágono.",
+   "legenda": "Samuel Doe es recibido en el Pentágono en agosto de 1982, dos años después de llegar al poder mediante un golpe."
+  }
+ },
+ "p:lbr-reconstrucao-sirleaf-atual": {
+  "rotulo": "Reconstrucción, Sirleaf y la Liberia contemporánea",
+  "regime": "república democrática en reconstrucción tras la guerra",
+  "textoMdx": "Una fuerza de paz de la ONU estabiliza el país tras la salida de Taylor y abre el camino a elecciones democráticas que, en 2005, llevan a Ellen Johnson Sirleaf a la presidencia. Se convierte así en la primera mujer elegida jefa de Estado en toda África, un reconocimiento que le valió el Premio Nobel de la Paz de 2011 por su labor en defensa de los derechos de las mujeres y de la paz.\n\nLa epidemia de ébola de 2014-2016 golpea a Liberia como uno de los tres países más afectados de la región, y sobrecarga un sistema de salud todavía en reconstrucción tras años de guerra civil.\n\nGeorge Weah, exfutbolista y único africano premiado como mejor jugador del mundo por la FIFA, es elegido presidente en 2017. Fue derrotado en las urnas por Joseph Boakai en 2023, en una nueva transferencia pacífica del poder que reforzó la trayectoria democrática liberiana de posguerra.",
+  "imagem": {
+   "alt": "Ellen Johnson Sirleaf sonríe y saluda al público durante una ceremonia al aire libre en Monrovia.",
+   "legenda": "Ellen Johnson Sirleaf saluda al público durante su toma de posesión en Monrovia, el 16 de enero de 2006."
+  }
+ },
+ "p:lbr-republica-americano-liberiana": {
+  "rotulo": "República bajo dominio americoliberiano",
+  "regime": "república presidencialista, bajo dominio político exclusivo e ininterrumpido de un único partido de la élite colona",
+  "textoMdx": "El Partido Whig Verdadero monopoliza el poder político liberiano de forma prácticamente ininterrumpida desde 1878, excluyendo sistemáticamente a la población indígena, que solo obtuvo derechos de ciudadanía y voto a partir de 1904, y de forma más amplia únicamente en 1946.\n\nWilliam Tubman, presidente entre 1944 y 1971, impulsa la modernización y una política de \"Puerta Abierta\" a la inversión extranjera. Amplía en parte la inclusión política indígena, sin romper nunca la estructura de dominación americoliberiana sobre el Estado.\n\nSamuel Doe depone y ejecuta públicamente al presidente William Tolbert y a la mayor parte de su gabinete en un golpe militar sangriento en 1980, y se convierte en el primer liberiano de origen indígena en gobernar el país. Pero su régimen fue, en los años siguientes, tan o más represivo que sus predecesores, y favoreció abiertamente a su propio grupo étnico, los krahn.",
+  "imagem": {
+   "alt": "Un gran grupo de hombres y mujeres posa frente a un edificio durante una conferencia religiosa en Monrovia.",
+   "legenda": "Los participantes de una conferencia dirigida por el obispo William Taylor posan en Monrovia en 1885; la fotografía fue publicada en 1890."
+  }
+ }
+}

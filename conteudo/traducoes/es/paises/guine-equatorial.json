@@ -1,0 +1,29 @@
+{
+ "p:gnq-guine-espanhola": {
+  "rotulo": "Guinea Española",
+  "regime": "colonia española, el único territorio africano de lengua oficial española",
+  "textoMdx": "Portugal cede a España, por el Tratado de El Pardo de 1778, los derechos sobre las islas del golfo de Guinea y las reivindicaciones territoriales continentales. El control español efectivo se consolidó solo gradualmente durante el siglo siguiente, con la isla de Fernando Poo arrendada brevemente a Gran Bretaña como base naval antiesclavista a comienzos del siglo XIX.\n\nLa colonia de la Guinea Española, consolidada plenamente solo hacia comienzos del siglo XX, permaneció administrativamente descuidada incluso según los modestos estándares del colonialismo español tardío.\n\nLa independencia, obtenida en octubre de 1968 bajo Francisco Macías Nguema, convirtió a Guinea Ecuatorial en el único país africano de lengua oficial española. Esa distinción lingüística única sobrevivió, de forma paradójica, al terror que siguió casi de inmediato a la independencia.",
+  "imagem": {
+   "alt": "Grabado del litoral y de la ciudad de Santa Isabel, con canoas en el agua, palmeras y construcciones al pie de una montaña.",
+   "legenda": "Vista de Santa Isabel, la actual Malabo, publicada en 1864 durante la ocupación española de Fernando Poo."
+  }
+ },
+ "p:gnq-macias-nguema-terror": {
+  "rotulo": "Terror de Macías Nguema",
+  "regime": "uno de los regímenes totalitarios más extremos y letales de la historia africana poscolonial",
+  "textoMdx": "Francisco Macías Nguema transforma rápidamente su gobierno en uno de los regímenes más extremos documentados en la África independiente. Prohíbe formalmente la palabra «intelectual», cierra todas las iglesias y escuelas del país y lleva adelante una campaña de terror sistemático contra cualquier sospechoso de oposición.\n\nEstimaciones históricas indican que cerca de un tercio de la población ecuatoguineana murió, fue ejecutada o huyó al exilio a lo largo de los once años de su gobierno. Esa proporción poblacional situó al régimen entre los más letales del siglo XX en relación con el tamaño del país afectado.\n\nMacías Nguema es depuesto, juzgado y ejecutado por su propio sobrino, Teodoro Obiang Nguema Mbasogo, en un golpe militar en 1979. Así concluye uno de los capítulos más oscuros de toda la historia política africana poscolonial.",
+  "imagem": {
+   "alt": "Retrato oficial en blanco y negro de Francisco Macías Nguema con traje oscuro y corbata.",
+   "legenda": "Francisco Macías Nguema en octubre de 1968, poco después de ser elegido primer presidente de Guinea Ecuatorial."
+  }
+ },
+ "p:gnq-obiang-petroleo-atual": {
+  "rotulo": "Era Obiang y el petróleo",
+  "regime": "república presidencialista bajo un dominio personal prolongado, transformada por la riqueza petrolera marina",
+  "textoMdx": "Teodoro Obiang Nguema gobierna sin interrupción desde 1979, lo que lo convierte en uno de los jefes de Estado con más tiempo consecutivo en el poder de todo el mundo contemporáneo.\n\nLos grandes descubrimientos de petróleo en alta mar, en los años 1990, transformaron a la pequeña Guinea Ecuatorial en una de las economías con mayor renta per cápita de toda África. Pero esa riqueza permaneció extraordinariamente concentrada en la familia Obiang y en su círculo íntimo, lo que dejó a la mayoría de la población en una pobreza persistente pese a los favorables indicadores macroeconómicos.\n\n**El hijo y vicepresidente, Teodorín Obiang, enfrentó procesos judiciales por corrupción en Francia y Estados Unidos, que incluyeron la confiscación judicial de una mansión de lujo en Malibú y una colección de vehículos valorada en decenas de millones de dólares, adquiridos con fondos públicos desviados**. Décadas después del descubrimiento petrolero, Guinea Ecuatorial sigue entre los Estados menos transparentes y más represivos del mundo, según organizaciones internacionales de derechos humanos.",
+  "imagem": {
+   "alt": "Teodoro Obiang y Luiz Inácio Lula da Silva se dan la mano ante las banderas de Guinea Ecuatorial y de Brasil.",
+   "legenda": "Teodoro Obiang recibe a Lula en 2008, durante la larga presidencia financiada por la explotación petrolera."
+  }
+ }
+}

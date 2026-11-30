@@ -1,0 +1,65 @@
+{
+ "p:mmr-birmania-britanica": {
+  "rotulo": "Birmania bajo dominio británico",
+  "regime": "provincia del Imperio británico de la India, luego colonia separada desde 1937",
+  "textoMdx": "Birmania se administra inicialmente como provincia de la India británica. La inmigración masiva de trabajadores indios transformó demográficamente Rangún y alimentó un resentimiento nacionalista birmano creciente, tanto contra la presencia económica india como contra el propio dominio colonial.\n\nLa ocupación japonesa, a partir de 1942, fue recibida al principio con el apoyo de parte del movimiento nacionalista birmano, incluido el Ejército de Independencia de Birmania, dirigido por Aung San. Esa alianza se revirtió en 1945, cuando las fuerzas birmanas cambiaron de bando para apoyar el regreso aliado contra los japoneses.\n\n**Aung San negocia la independencia birmana con el gobierno británico en 1947, pero es asesinado, junto con la mayor parte de su gabinete, meses antes de que la independencia formal se proclame en enero de 1948.** Esa pérdida privó a la joven nación de su líder más unificador justo en el momento de mayor necesidad.",
+  "imagem": {
+   "alt": "Fotografía antigua de la estación ferroviaria central de Rangún, con vías y pasajeros en primer plano.",
+   "legenda": "Estación central de Rangún fotografiada en 1900, durante el dominio británico."
+  }
+ },
+ "p:mmr-dinastia-toungoo-konbaung": {
+  "rotulo": "Dinastías Toungoo y Konbaung",
+  "regime": "monarquías birmanas reunificadas, en conflicto recurrente con Siam y, al final, con Gran Bretaña",
+  "textoMdx": "La dinastía Toungoo reunifica Birmania a partir de 1531. Bajo el rey Bayinnaung, entre 1550 y 1581, alcanza lo que muchos historiadores consideran el mayor imperio territorial jamás formado en el sudeste asiático, que incluyó el dominio temporal de gran parte del propio Siam.\n\n**La dinastía Konbaung, fundada por Alaungpaya en 1752 tras un período de fragmentación renovada, vuelve a reunificar el territorio y llega a saquear la capital siamesa, Ayutthaya, en 1767.** Ese apogeo militar se revirtió ante una amenaza mucho mayor: el avance colonial británico desde la vecina India.\n\n**Tres guerras anglo-birmanas sucesivas, en 1824-1826, 1852 y 1885, reducen progresivamente el territorio birmano independiente.** Culminan en la conquista total del reino remanente y en el exilio del último rey, Thibaw, a la India británica. Así se extingue la monarquía birmana nativa tras más de mil años de tradición estatal ininterrumpida, con intervalos.",
+  "imagem": {
+   "alt": "Página de manuscrito que presenta una ceremonia real, con figuras bajo pabellones ornamentados.",
+   "legenda": "Ilustración birmana de una ceremonia de consagración de la dinastía Konbaung, de 1800."
+  }
+ },
+ "p:mmr-fragmentacao-reinos-rivais": {
+  "rotulo": "Fragmentación entre reinos rivales",
+  "regime": "reinos regionales en competencia, sin poder central unificado",
+  "textoMdx": "El colapso de Pagán divide el territorio birmano entre reinos rivales: Ava, en el norte, heredero más directo de la tradición política de Pagán; Hanthawaddy, en el sur, de mayoría de población mon; y diversos principados shan en las tierras altas del este, cada uno con una autonomía relativa.\n\n**Las guerras recurrentes entre Ava y Hanthawaddy a lo largo de los siglos XIV y XV consumen recursos sin que ninguno de los dos reinos logre someter de forma definitiva al otro.** Ese período de fragmentación solo lo rompió en el siglo XVI el ascenso de una nueva dinastía unificadora, surgida del pequeño principado de Toungoo.",
+  "imagem": {
+   "alt": "Escultura de bronce que muestra al Buda sentado en posición de meditación sobre una base baja.",
+   "legenda": "Buda de bronce de la dinastía Ava, fechado aproximadamente en el siglo XIV."
+  }
+ },
+ "p:mmr-independencia-democracia-golpe": {
+  "rotulo": "Independencia y la breve democracia parlamentaria",
+  "regime": "república parlamentaria democrática, debilitada por insurgencias étnicas simultáneas",
+  "textoMdx": "El gobierno de U Nu enfrenta, casi desde el primer día de la independencia, múltiples insurgencias armadas simultáneas: comunistas, nacionalistas karen y otras minorías étnicas que reclaman autonomía o independencia propia. Esto deja vastas zonas del país fuera del control efectivo del gobierno central de Rangún.\n\nLa fragilidad política y la percepción militar de una desintegración nacional inminente proporcionan una justificación recurrente para la intervención del ejército. Este asumió brevemente el poder en 1958-1960, antes de devolvérselo a U Nu, y lo tomó de forma definitiva en marzo de 1962, mediante un golpe encabezado por el general Ne Win.",
+  "imagem": {
+   "alt": "U Nu camina junto a autoridades israelíes frente a una guardia militar formada.",
+   "legenda": "Visita del primer ministro U Nu a Israel, el 29 de mayo de 1955."
+  }
+ },
+ "p:mmr-junta-militar-isolamento": {
+  "rotulo": "Junta militar y aislamiento bajo el «Camino birmano al socialismo»",
+  "regime": "régimen militar de partido único, bajo una ideología nacionalista-socialista aislacionista",
+  "textoMdx": "Ne Win impone el «Camino birmano al socialismo», una combinación de extensa nacionalización económica y aislamiento internacional casi total que empobreció progresivamente a un país que en su momento fue considerado uno de los más prometedores de Asia recién independizada.\n\nEl levantamiento popular de 1988, provocado por una profunda crisis económica, es reprimido con miles de muertos, pero conduce a la emergencia de Aung San Suu Kyi, hija de Aung San, como líder del movimiento prodemocrático. La junta militar, reorganizada bajo una nueva sigla, permite elecciones en 1990 que la Liga Nacional para la Democracia de Suu Kyi gana de forma aplastante, pero se niega a reconocer el resultado.\n\n**Suu Kyi permaneció bajo arresto domiciliario durante casi quince de los veinte años siguientes, convirtiéndose en símbolo internacional de la resistencia no violenta y recibiendo el Premio Nobel de la Paz en 1991**, mientras la junta renombra el país de Birmania a Myanmar en 1989 —cambio que la oposición democrática rechazó durante décadas por considerarlo ilegítimo— y construye una nueva capital administrativa aislada en Naypyidaw a partir de 2005.",
+  "imagem": {
+   "alt": "Retrato en blanco y negro del general Ne Win con uniforme militar y quepis.",
+   "legenda": "Ne Win con uniforme militar, el 31 de mayo de 1964."
+  }
+ },
+ "p:mmr-reino-pagan": {
+  "rotulo": "Reino de Pagán",
+  "regime": "monarquía budista, primer Estado birmano unificado",
+  "textoMdx": "El reino de Pagán, fundado hacia 849 en la llanura central del río Irauadi, alcanza la unificación plena de Birmania bajo el rey Anawrahta, a partir de 1044. Ese rey adopta el budismo theravada como religión de Estado, una elección que definió la identidad religiosa birmana hasta hoy.\n\n**Los sucesores de Anawrahta construyen, a lo largo de dos siglos, más de diez mil templos y estupas en la llanura de Pagán, financiados por la riqueza agrícola del valle del Irauadi.** Ese complejo monumental sobrevive en parte hoy como uno de los mayores sitios arqueológicos religiosos del mundo, comparable en escala a Angkor.\n\n**La invasión mongola de Kublai Kan, en 1287, aprovecha debilidades internas ya existentes en el reino y precipita el colapso rápido de la autoridad central.** Pagán se fragmentó definitivamente en Estados sucesores rivales en las décadas siguientes, y ninguno recuperó la hegemonía birmana durante más de dos siglos.",
+  "imagem": {
+   "alt": "Relieve de piedra muestra a la reina Maya apoyada por otra figura mientras el Buda nace a su costado.",
+   "legenda": "Representación birmana del nacimiento de Buda, producida en el siglo XII y conservada en el Museo Arqueológico de Bagan."
+  }
+ },
+ "p:mmr-transicao-golpe-2021": {
+  "rotulo": "Apertura democrática, gobierno de Aung San Suu Kyi y el golpe de 2021",
+  "regime": "apertura democrática parcial bajo una constitución que garantiza un papel político permanente a los militares, revertida por un golpe militar en 2021",
+  "textoMdx": "La apertura política iniciada en 2011 libera a Suu Kyi y permite elecciones más competitivas, que culminan en la victoria aplastante de la Liga Nacional para la Democracia en 2015. Suu Kyi, constitucionalmente impedida de ser presidenta por tener hijos extranjeros, gobierna de facto como Consejera de Estado.\n\n**La persecución de la minoría musulmana rohingya en el estado de Rakhine se intensifica dramáticamente en 2016-2017, cuando las operaciones militares provocan el éxodo de más de 700 mil personas hacia Bangladés, en medio de relatos generalizados de asesinatos, violaciones e incendios de aldeas** —episodio que organizaciones internacionales de derechos humanos y la propia Corte Internacional de Justicia calificaron como posible genocidio, y que la defensa pública que Suu Kyi hizo de los militares en La Haya, en 2019, destruyó irreparablemente su reputación internacional como ícono de los derechos humanos.\n\n**El golpe militar de febrero de 2021, desencadenado horas antes de la toma de posesión de un nuevo parlamento elegido con una victoria aún mayor de la Liga Nacional para la Democracia, arresta a Suu Kyi y restablece el dominio militar directo** —lo que desata una resistencia civil generalizada y el surgimiento de numerosas milicias de resistencia armada aliadas a organizaciones étnicas insurgentes ya existentes, sumiendo al país en una guerra civil multifacética que sigue sin resolverse.",
+  "imagem": {
+   "alt": "Manifestantes levantan carteles y banderas en una calle frente a policías y edificios.",
+   "legenda": "Protesta contra el golpe militar de Myanmar realizada en Bangkok el 1 de febrero de 2021."
+  }
+ }
+}

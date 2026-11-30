@@ -1,0 +1,29 @@
+{
+ "p:lso-independencia-instabilidade-atual": {
+  "rotulo": "Independencia e inestabilidad política crónica",
+  "regime": "monarquía constitucional, marcada por una inestabilidad política recurrente e intervenciones externas",
+  "textoMdx": "El Lesoto independiente enfrenta décadas de inestabilidad política significativa, incluidos un golpe militar en 1986 y un ataque militar sudafricano directo contra la capital, Maseru, en 1982, dirigido contra exiliados del Congreso Nacional Africano allí refugiados.\n\nUna intervención militar de la Comunidad de Desarrollo de África Austral, en 1998, restablece el orden tras una violencia severa posterior a las elecciones — la inestabilidad recurrente siguió marcando la política lesotense en las décadas siguientes, incluido un intento de golpe en 2014 y una tensión persistente y ambigua entre la monarquía ceremonial y la autoridad del gobierno electo.\n\nEl Proyecto de Agua de las Tierras Altas del Lesoto, que exporta agua a la económicamente vital región de Gauteng, en Sudáfrica, forma, junto con la manufactura textil y las remesas de mineros basothos empleados en minas sudafricanas, el pilar central de la pequeña economía del reino.",
+  "imagem": {
+   "alt": "Primera página impresa de la Ley de Independencia de Lesoto de 1966, con título, fecha y texto legislativo.",
+   "legenda": "La Ley de Independencia de Lesoto, aprobada en agosto de 1966, preparó la creación del reino soberano en octubre."
+  }
+ },
+ "p:lso-protetorado-basutolandia": {
+  "rotulo": "Protectorado de Basutolandia",
+  "regime": "protectorado británico mantenido bajo administración directa, preservado de la incorporación a la futura Unión Sudafricana",
+  "textoMdx": "Basutolandia permanece bajo administración colonial británica directa durante casi un siglo, deliberadamente no transferida a la vecina Colonia del Cabo ni, posteriormente, a la Unión Sudafricana — preservación de una soberanía distinta que resultó crucial dado el rumbo que tomó Sudáfrica con el apartheid décadas después.\n\nLa independencia plena, obtenida en octubre de 1966 como Reino de Lesoto bajo el rey Moshoeshoe II, crea un enclave territorial enteramente rodeado por un único vecino más grande y mucho más poderoso — configuración geográfica que definió de forma permanente las opciones económicas y políticas del pequeño reino.",
+  "imagem": {
+   "alt": "Grabado del siglo XIX que muestra Maseru con construcciones dispersas, caminos y montañas al fondo.",
+   "legenda": "Maseru aparece en un grabado publicado en 1887, durante la consolidación del protectorado de Basutolandia."
+  }
+ },
+ "p:lso-reino-basoto-moshoeshoe": {
+  "rotulo": "Reino basotho bajo Moshoeshoe I",
+  "regime": "nueva nación forjada a partir de refugiados dispersos, unificada por una diplomacia hábil y una fortaleza inexpugnable",
+  "textoMdx": "Moshoeshoe I unifica, a partir de 1822, a refugiados y sobrevivientes dispersos por el violento período de reorganización de la población conocido como mfecane, forjando una nueva identidad basotho cohesionada mediante una diplomacia excepcionalmente hábil y la base estratégica casi inexpugnable de Thaba Bosiu, \"Montaña de la Noche\" — jamás tomada a pesar de ataques reiterados.\n\nMoshoeshoe preserva la independencia basotho durante décadas mediante una maniobra diplomática constante entre potencias rivales, incluido el creciente Estado Libre de Orange bóer, que presionó repetidamente sobre el territorio por tierras y recursos.\n\nAnte una amenaza territorial bóer cada vez más seria, Moshoeshoe busca y obtiene protección británica formal en 1868 — decisión estratégica que preservó la existencia distinta del reino basotho, similar en lógica a la elección que hicieron décadas después los reyes tswana en el territorio que se convirtió en Botsuana.",
+  "imagem": {
+   "alt": "Moshoeshoe I está sentado en el centro, envuelto en una manta, rodeado de ministros y consejeros basothos.",
+   "legenda": "Moshoeshoe I posa con sus ministros hacia 1860, tras unificar las comunidades basothos bajo su liderazgo."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "p:irq-era-saddam-hussein": {
+  "rotulo": "Era de Sadam Huseín",
+  "regime": "dictadura de partido único bajo dominio personal absoluto",
+  "textoMdx": "Sadam Huseín asume formalmente la presidencia en 1979 e invade Irán al año siguiente, dando inicio a una guerra de ocho años que mató a cientos de miles de personas sin alterar las fronteras entre ambos países — durante el conflicto, las fuerzas iraquíes usaron armas químicas de forma reiterada, incluso contra la propia población kurda iraquí, culminando en la masacre de Halabja, en 1988, que mató a miles de civiles kurdos en un solo ataque con gas.\n\nLa invasión de Kuwait, en agosto de 1990, provoca la formación de una coalición internacional liderada por Estados Unidos que expulsa a las fuerzas iraquíes en febrero de 1991 — la Guerra del Golfo, seguida de más de una década de devastadoras sanciones económicas impuestas por la ONU, que empobrecieron a la población iraquí sin derribar el régimen.\n\nLa invasión liderada por Estados Unidos, en marzo de 2003, bajo la alegación nunca confirmada de armas de destrucción masiva, derriba a Sadam Huseín en cuestión de semanas — capturado meses después, fue juzgado y ejecutado por un tribunal iraquí en 2006, poco antes de que el país se hundiera en una devastadora violencia sectaria.",
+  "imagem": {
+   "alt": "Sadam Huseín aparece sentado, con traje oscuro y corbata, en una fotografía en blanco y negro.",
+   "legenda": "Sadam Huseín fotografiado en 1980, al inicio de su presidencia y de la guerra contra Irán."
+  }
+ },
+ "p:irq-mandato-britanico-reino": {
+  "rotulo": "Mandato británico y el Reino de Irak",
+  "regime": "mandato británico, luego monarquía hachemita bajo influencia británica continua",
+  "textoMdx": "El Irak moderno nace de la fusión administrativa británica de tres antiguas provincias otomanas — Mosul, Bagdad y Basora —, unidas artificialmente bajo un mandato británico aprobado por la Sociedad de Naciones en 1920, sin una continuidad política directa con las civilizaciones mesopotámicas antiguas que el territorio había albergado milenios antes.\n\nGran Bretaña instala a Faisal, príncipe hachemita recién expulsado de Siria por los franceses, como rey en 1921 — un arreglo que preserva una influencia británica sustancial incluso tras la independencia formal, obtenida en 1932, mediante un tratado que mantiene bases militares y derechos de tránsito británicos.\n\n**Un golpe pro-Eje liderado por Rashid Ali al-Gaylani, en 1941, que buscaba romper la influencia británica durante la Segunda Guerra Mundial, es rápidamente aplastado por una intervención militar británica directa** — un episodio que reveló los límites reales de la soberanía iraquí bajo la monarquía hachemita, cuyo final llegó mediante un golpe sangriento en 1958.",
+  "imagem": {
+   "alt": "El rey Faisal II aparece en un retrato formal, con uniforme militar, banda y condecoraciones.",
+   "legenda": "Retrato del rey Faisal II, último monarca hachemita de Irak, realizado antes de la revolución de julio de 1958."
+  }
+ },
+ "p:irq-ocupacao-guerra-civil-atual": {
+  "rotulo": "Ocupación estadounidense, guerra civil y el Irak posterior a Sadam",
+  "regime": "ocupación militar estadounidense, luego república parlamentaria frágil bajo creciente influencia iraní",
+  "textoMdx": "La ocupación estadounidense desmantela por completo el aparato estatal baazista, incluida la disolución del ejército iraquí — una decisión que dejó a cientos de miles de hombres armados y desempleados, alimentando directamente la insurgencia suní que siguió y la violencia sectaria entre chiitas y suníes, que alcanzó su punto máximo entre 2006 y 2008.\n\n**El vacío de poder y el resentimiento suní hacia el nuevo orden político dominado por los chiitas permiten el ascenso del Estado Islámico, que en 2014 captura Mosul y vastas zonas del norte y del oeste de Irak, proclamando un califato territorial** — derrotado solo en 2017 tras una prolongada campaña militar con apoyo aéreo internacional, que dejó ciudades como Mosul casi completamente destruidas.\n\n**Las protestas de octubre de 2019, movilizando principalmente a jóvenes chiitas contra la corrupción endémica y la excesiva influencia iraní sobre la política iraquí, son reprimidas con cientos de muertos** — Irak sigue, décadas después de la invasión estadounidense, siendo una democracia formal frágil, marcada por un sistema de reparto sectario del poder y por una profunda influencia iraní sobre las milicias y los partidos políticos dominantes.",
+  "imagem": {
+   "alt": "Una estatua de Sadam Huseín se inclina sujeta a un vehículo militar ante una multitud en la plaza Firdos.",
+   "legenda": "La estatua de Sadam Huseín es derribada en la plaza Firdos, en Bagdad, el 9 de abril de 2003."
+  }
+ },
+ "p:irq-republica-golpes-sucessivos": {
+  "rotulo": "República y golpes sucesivos",
+  "regime": "república inestable, sujeta a sucesivos golpes militares y de partido",
+  "textoMdx": "La Revolución del 14 de julio de 1958, liderada por el general Abd al-Karim Qasim, ejecuta al rey Faisal II y a toda la familia real, poniendo fin a la monarquía hachemita entre un gran apoyo popular — pero el propio Qasim fue depuesto y asesinado en un nuevo golpe en 1963.\n\n**El Partido Baaz, de ideología panarabista socialista, toma el poder de forma definitiva mediante un golpe en 1968, tras un intento anterior fallido en 1963**, consolidando una estructura de partido único que dominó la política iraquí durante las cuatro décadas siguientes, bajo un liderazgo centralizado en torno a la figura de Sadam Huseín, vicepresidente desde 1968 y poder real tras el trono.",
+  "imagem": {
+   "alt": "Abd al-Karim Qasim aparece con uniforme militar y boina en un retrato en blanco y negro.",
+   "legenda": "Abd al-Karim Qasim retratado en 1959, un año después del golpe que derribó la monarquía iraquí."
+  }
+ }
+}

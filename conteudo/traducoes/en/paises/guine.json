@@ -1,0 +1,38 @@
+{
+ "p:gin-conte-conde-golpes-atual": {
+  "rotulo": "From Conté to Condé: coups and interrupted democracy",
+  "regime": "successive authoritarian military and civilian regimes, interrupted by a brief competitive democracy",
+  "textoMdx": "Lansana Conté seizes power in a military coup days after Sékou Touré's death, ruling for 24 years with cautious political liberalization that never compromised his own absolute personal dominance — he died in office in 2008.\n\nThe military chaos that follows under Moussa Dadis Camara culminates in the Conakry stadium massacre, in September 2009, when government troops publicly kill and rape dozens of opposition protesters gathered peacefully — more than 150 dead in an episode widely condemned internationally.\n\n**Alpha Condé wins, in 2010, the first truly competitive and democratic election in Guinean history — but his own controversial bid for a third term, through a constitutional reform in 2020, provoked renewed repression and instability, culminating in a military coup led by Mamady Doumbouya in September 2021**, which ousts Condé and installs a transitional military junta whose timetable for a return to civilian government remains uncertain.",
+  "imagem": {
+   "alt": "Alpha Condé and John Kerry shake hands in front of the flags of Guinea and the United States.",
+   "legenda": "Alpha Condé meets Secretary of State John Kerry in Washington in October 2014."
+  }
+ },
+ "p:gin-guine-francesa": {
+  "rotulo": "French Guinea",
+  "regime": "French colony within French West Africa",
+  "textoMdx": "The colony of French Guinea is consolidated as part of the vast French West Africa, with an economy progressively oriented toward mineral extraction, above all bauxite, whose reserves proved to be among the largest in the world.\n\nAhmed Sékou Touré, a direct descendant of the legendary anticolonial resistance leader Samory Touré, emerges as a trade union leader and then as the dominant nationalist of the 1950s, leading an independence movement that set itself apart from the rest of French Africa.\n\nIn the historic 1958 referendum on the French Community proposed by General de Gaulle, Guinea is the only French African territory to vote 'no' — Sékou Touré publicly declares that he prefers 'poverty in freedom to wealth in slavery', and France reacts by withdrawing abruptly, taking with it or destroying administrative documentation and infrastructure before leaving.",
+  "imagem": {
+   "alt": "Pavilion of French Guinea at the 1900 exhibition shows decorated buildings in front of visitors.",
+   "legenda": "The pavilion of French Guinea at the 1900 Paris Universal Exhibition reproduced dwellings attributed to the colony."
+  }
+ },
+ "p:gin-imamado-futa-jalom": {
+  "rotulo": "Imamate of Futa Jallon",
+  "regime": "Fula Islamic theocratic confederation, among the first jihadist states of West Africa",
+  "textoMdx": "From 1727, Muslim Fula communities in the highlands of Futa Jallon organize themselves into a theocratic confederation that became one of the first successful jihadist states in West Africa — decades before the better-known jihadist movements of the 19th century in the Sokoto region.\n\nThe political and religious power of the imamate alternates between two rival family lines that take turns at the supreme leadership, the office of almamy — an institutional arrangement that preserved relative internal stability for more than a century.\n\nThe gradual weakening through internal succession disputes, combined with the prolonged resistance of the neighbor Samory Touré against the French colonial advance in the same region, delayed but did not prevent the definitive French conquest of the territory, completed around the 1890s.",
+  "imagem": {
+   "alt": "Handwritten page in French shows dense lines of text and notes on the itinerary through Futa Jallon.",
+   "legenda": "Gaspard-Théodore Mollien recorded his journey to Futa Jallon between 1820 and 1821 in this manuscript."
+  }
+ },
+ "p:gin-sekou-toure-totalitarismo": {
+  "rotulo": "Sékou Touré's totalitarian dictatorship",
+  "regime": "one-party socialist republic, under one of the most repressive regimes in post-colonial Africa",
+  "textoMdx": "Guinean independence, won in October 1958 months before any other French African colony, begins under the optimistic Pan-Africanist promise of Sékou Touré — which, over 26 uninterrupted years in power, turned into one of the most paranoid and repressive regimes in all of independent Africa.\n\nThe regime's network of political prison camps, headed by the notorious Camp Boiro, killed tens of thousands of Guineans, real or supposed opponents, through successive purges, summary executions and systematic torture over more than two decades.\n\nGuinea's mineral wealth, above all bauxite, was mismanaged under inefficient centralized economic planning — Sékou Touré died suddenly in 1984, while receiving medical treatment abroad, without ever answering for decades of systematic repression.",
+  "imagem": {
+   "alt": "Ahmed Sékou Touré and John F. Kennedy walk side by side down a corridor of the White House.",
+   "legenda": "Sékou Touré meets John F. Kennedy at the White House in October 1962, during his one-party government."
+  }
+ }
+}

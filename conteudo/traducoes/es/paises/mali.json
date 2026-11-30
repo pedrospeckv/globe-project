@@ -1,0 +1,56 @@
+{
+ "p:mli-democracia-crise-jihadista-atual": {
+  "rotulo": "Democracia y la crisis yihadista",
+  "regime": "república democrática, colapsada en una crisis de seguridad prolongada desde 2012",
+  "textoMdx": "El Malí democrático de las décadas de 1990 y 2000, bajo los presidentes electos Alpha Oumar Konaré y Amadou Toumani Touré, se convirtió en un referente citado con frecuencia como ejemplo de éxito democrático en África Occidental. Esa reputación se destruyó de forma abrupta con la crisis de 2012.\n\nUna rebelión separatista tuareg en el norte, combinada con el avance de grupos yihadistas vinculados a al-Qaeda que imponen una severa ley islámica y destruyen mausoleos históricos de Tombuctú, provocó el colapso casi total del control estatal sobre la mitad del territorio nacional. Un golpe militar en marzo de 2012 agravó aún más el caos institucional.\n\n**La intervención militar francesa de 2013, seguida de una fuerza de paz de la ONU, reconquistó las principales ciudades del norte, pero no eliminó la insurgencia yihadista persistente.** Nuevos golpes militares en 2020 y 2021 llevaron al poder a una junta que rompió relaciones con Francia y expulsó a sus tropas en 2022, a favor del apoyo militar ruso y del Grupo Wagner. Esa junta formó, junto con las juntas vecinas de Burkina Faso y Níger, una alianza regional que rompió formalmente con el bloque de la CEDEAO en 2024.",
+  "imagem": {
+   "alt": "Soldados franceses armados permanecen junto a vehículos militares en Bamako.",
+   "legenda": "Tropas francesas llegan a Bamako en enero de 2013 durante la Operación Serval."
+  }
+ },
+ "p:mli-fragmentacao-colonizacao-francesa": {
+  "rotulo": "Fragmentación y la colonización francesa",
+  "regime": "reinos e imperios sucesores fragmentados, conquistados gradualmente por la expansión colonial francesa",
+  "textoMdx": "El colapso songhai fragmenta la región en Estados sucesores más pequeños: los reinos bambara de Ségou y Kaarta, e imperios yihadistas posteriores como el Imperio tukulor de El Hach Umar Tall. Ningún poder unificado volvió a dominar toda la extensión del antiguo territorio imperial saheliano.\n\nLa resistencia de Samory Turé, que construye su propio imperio guerrero a finales del siglo XIX, retrasa la conquista francesa durante más de una década mediante una campaña militar hábil y prolongada. Solo su captura, en 1898, puso fin a la última resistencia armada organizada a gran escala contra la colonización francesa en la región.\n\nEl Sudán Francés, nombre colonial del territorio, formaba parte de la vasta África Occidental Francesa. La independencia, obtenida en septiembre de 1960 tras el rápido colapso de una breve federación con Senegal, adoptó deliberadamente el nombre de \"Malí\" en homenaje al antiguo imperio medieval, con la intención de anclar a la nueva nación en una memoria de grandeza histórica reconocida internacionalmente.",
+  "imagem": {
+   "alt": "Página manuscrita en árabe con líneas de caligrafía oscura sobre papel amarillento.",
+   "legenda": "Carta producida en Tombuctú entre 1853 y 1854, que registra la autoridad política e intelectual regional antes de la conquista francesa."
+  }
+ },
+ "p:mli-imperio-gana": {
+  "rotulo": "Imperio de Ghana",
+  "regime": "reino comercial que domina el comercio transahariano de oro y sal",
+  "textoMdx": "El Imperio de Ghana, cuyo nombre inspiró siglos después la elección simbólica del moderno Estado ganés, aunque territorialmente distinto, se consolida hacia el siglo VI después de Cristo en la región situada entre los actuales Malí y Mauritania. Controla rutas comerciales transaharianas de oro y sal extraordinariamente lucrativas.\n\nLa élite gobernante ghanesa adopta gradualmente el islam a través del contacto comercial con mercaderes árabes y bereberes, aunque conserva prácticas religiosas tradicionales entre la población más amplia. Esta síntesis religiosa es característica de varios grandes imperios saharianos que le siguieron.\n\nLa presión militar del movimiento almorávide bereber, en el siglo XI, y la posterior fragmentación política interna debilitan progresivamente el imperio, que finalmente es absorbido por el emergente Imperio de Malí hacia 1240.",
+  "imagem": {
+   "alt": "Moneda de oro con inscripciones árabes concéntricas en ambas caras.",
+   "legenda": "Dinar almorávide de 1138-1139 que representa la circulación del oro por las rutas transaharianas dominadas por el Imperio de Ghana."
+  }
+ },
+ "p:mli-imperio-mali": {
+  "rotulo": "Imperio de Malí",
+  "regime": "uno de los mayores y más ricos imperios del mundo medieval",
+  "textoMdx": "Sundiata Keita funda el Imperio de Malí tras la victoria decisiva en la batalla de Kirina, en 1235, sobre el reino soso, su rival. Es el inicio de una expansión que convirtió a Malí en uno de los mayores y más ricos imperios del mundo medieval, que controlaba prácticamente todo el comercio de oro de África Occidental.\n\nLa peregrinación del emperador Mansa Musa a La Meca, en 1324-1325, se hizo célebre por la cantidad de oro distribuida a lo largo del trayecto. Las estimaciones históricas asocian esos gastos con la caída del valor del oro en los mercados de El Cairo y del Mediterráneo durante años, y describen a Mansa Musa como posiblemente el individuo más rico jamás registrado en la historia.\n\n**Tombuctú florece como centro intelectual islámico de renombre internacional, con la Universidad de Sankoré y bibliotecas que preservaron cientos de miles de manuscritos árabes y africanos.** El declive gradual del imperio, por disputas sucesorias y rebeliones provinciales desde mediados del siglo XIV, abrió el camino al ascenso del rival Imperio songhai.",
+  "imagem": {
+   "alt": "Iluminación medieval que muestra a Mansa Musa coronado, sentado en un trono y sosteniendo una moneda de oro.",
+   "legenda": "El Atlas catalán de 1375 representa a Mansa Musa y la riqueza aurífera del Imperio de Malí."
+  }
+ },
+ "p:mli-imperio-songai": {
+  "rotulo": "Imperio songhai",
+  "regime": "el mayor de los imperios saharianos, que superó al propio Malí en extensión territorial",
+  "textoMdx": "Sunni Alí expande el Imperio songhai desde 1464. Supera al propio Malí en extensión territorial y consolida el mayor Estado formado en África Occidental precolonial. Su sucesor, Askia Muhammad, profundizó la administración islámica y la centralización política a partir de 1493.\n\nTombuctú mantiene y amplía su prestigio como centro de erudición islámica bajo el dominio songhai. Atrae a eruditos de todo el mundo musulmán y produce tratados jurídicos, astronómicos e históricos que ejercieron influencia.\n\n**La invasión del sultanato saadí marroquí, en 1591, que usó armas de fuego contra las fuerzas songhai tradicionales en la batalla de Tondibi, desmanteló abruptamente el imperio.** La fragmentación territorial que siguió nunca se revirtió por completo, y dejó el Sahel occidental dividido entre múltiples Estados sucesores más pequeños durante los siglos siguientes.",
+  "imagem": {
+   "alt": "Mapa en color de 1570 que representa África, con ciudades, ríos y rutas en el interior del continente.",
+   "legenda": "El mapa de Abraham Ortelius, publicado en 1570, registra África Occidental durante el apogeo del Imperio songhai."
+  }
+ },
+ "p:mli-independencia-golpes-democracia": {
+  "rotulo": "Independencia, golpes y la dictadura de Traoré",
+  "regime": "república socialista de partido único, luego dictadura militar prolongada",
+  "textoMdx": "Modibo Keita conduce el Malí independiente bajo una orientación socialista de partido único, con una alineación cercana a la Unión Soviética que resultó económicamente poco productiva. Fue derrocado por un golpe militar encabezado por Moussa Traoré en 1968.\n\nTraoré gobernó de forma cada vez más autoritaria durante 23 años. Su período estuvo marcado por sequías catastróficas en el Sahel, sobre todo en las décadas de 1970 y 1980, que provocaron hambrunas generalizadas y un desplazamiento masivo de la población.\n\nLas protestas prodemocráticas, cada vez más intensas a comienzos de los años 1990, fueron reprimidas al principio con violencia, pero culminaron en el derrocamiento de Traoré por un golpe militar en 1991. Sin embargo, algo poco común entre los golpes africanos, los propios militares transfirieron rápidamente el poder a un gobierno civil de transición, lo que abrió el camino a décadas de relativa estabilidad democrática.",
+  "imagem": {
+   "alt": "Modibo Keïta conversa con John F. Kennedy y otras autoridades en el Despacho Oval.",
+   "legenda": "El presidente Modibo Keïta visita la Casa Blanca en septiembre de 1961, un año después de la independencia de Malí."
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "p:mar-dinastia-alauita-pre-protetorado": {
+  "rotulo": "Dinastía alauita hasta el protectorado",
+  "regime": "monarquía sharifiana hereditaria, el único Estado del Magreb que nunca fue sometido por los otomanos",
+  "textoMdx": "La dinastía alauita, que asume el trono marroquí en 1666 y gobierna de forma ininterrumpida hasta hoy, reclama descendencia directa del profeta Mahoma. Marruecos sigue siendo, a lo largo de toda la era otomana, el único Estado del norte de África que nunca fue conquistado ni integrado en el imperio turco, lo que preservó una soberanía nativa continua.\n\n**La creciente presión colonial europea a lo largo del siglo XIX, francesa desde la vecina Argelia y española por el norte, reduce progresivamente la autonomía efectiva de Marruecos, pese a que se conservó la soberanía formal.** Esto culminó en disputas diplomáticas internacionales sobre el futuro del país, que se resolvieron a comienzos del siglo XX a favor del establecimiento de protectorados extranjeros.",
+  "imagem": {
+   "alt": "El sultán Hassan I posa sentado, con túnica clara y turbante, en una fotografía de estudio.",
+   "legenda": "Retrato del sultán alauita Hassan I realizado en 1873."
+  }
+ },
+ "p:mar-dinastia-idrissida": {
+  "rotulo": "Dinastía idrísí",
+  "regime": "primer Estado islámico independiente marroquí, bajo una dinastía sharifiana",
+  "textoMdx": "Idris ibn Abdalá, descendiente del profeta Mahoma que huyó de la persecución abasí en Oriente Medio, funda en 789 el primer Estado islámico independiente en territorio marroquí. Su hijo, Idris II, fundó la ciudad de Fez, que se convirtió en un centro religioso e intelectual.\n\nLa dinastía idrísí, aunque fragmentada por disputas sucesorias ya en el siglo X, sentó el precedente de la legitimidad sharifiana, la descendencia directa del profeta, que las dinastías marroquíes posteriores invocaron repetidamente para justificar una autoridad política y religiosa combinada.",
+  "imagem": {
+   "alt": "Moneda idrísí con inscripciones árabes circulares en ambas caras.",
+   "legenda": "Moneda acuñada en al-Aliyah, Marruecos, en 840, durante la dinastía idrísí."
+  }
+ },
+ "p:mar-dinastias-marinida-saadiana": {
+  "rotulo": "Dinastías merení y saadí",
+  "regime": "dinastías sucesivas, con un apogeo saadí que incluyó una victoria decisiva contra Portugal",
+  "textoMdx": "La dinastía merení, que consolida su control sobre Marruecos a partir de 1244, gobierna durante dos siglos antes de ceder el paso a la dinastía saadí en 1549. Esta fue la primera dinastía marroquí de origen árabe sharifiano, no bereber, en ocupar el trono.\n\nLa batalla de Alcazarquivir, en 1578, en la que las fuerzas saadíes aniquilan a un ejército invasor portugués y matan al propio rey Sebastián de Portugal, tuvo repercusiones que se extendieron mucho más allá de Marruecos. La crisis sucesoria portuguesa que resultó de ella condujo a la anexión española de Portugal, dos años después.\n\nUna expedición militar saadí cruza el desierto del Sáhara y conquista el poderoso Imperio songhai, en el actual Malí y Níger, en 1591. Fue una extensión territorial impresionante, aunque difícil de mantener a tan gran distancia de la base marroquí.",
+  "imagem": {
+   "alt": "Fragmento irregular de moneda de oro que muestra parte de inscripciones árabes desgastadas.",
+   "legenda": "Fragmento de dinar del Magreb occidental fechado entre 1578 y 1603, durante el sultanato saadí de Ahmad al-Mansur."
+  }
+ },
+ "p:mar-imperios-almoravida-almoada": {
+  "rotulo": "Imperios almorávide y almohade",
+  "regime": "imperios bereberes sucesivos, que se extendieron desde Marruecos hasta la península ibérica y África Occidental",
+  "textoMdx": "El movimiento religioso almorávide, surgido entre tribus bereberes del Sáhara occidental, unifica Marruecos a partir de 1040. Extiende su dominio hacia el sur, hasta alcanzar el rico imperio de Ghana en África Occidental, y hacia el norte, sobre buena parte de la España musulmana. Marrakech, fundada en 1070, se convirtió en la capital imperial.\n\nEl movimiento almohade sucede a los almorávides a partir de 1147 y construye un imperio aún mayor, que se extendió por todo el Magreb y la mayor parte de la península ibérica musulmana. Fue un período de notable florecimiento filosófico, con la obra del polímata Averroes, cuyos comentarios sobre Aristóteles influyeron en la escolástica cristiana medieval europea.\n\nLa derrota almohade en la batalla de Las Navas de Tolosa, en 1212, frente a una coalición de reinos cristianos ibéricos, inicia el declive irreversible del dominio musulmán en España y la fragmentación progresiva del propio imperio almohade en el norte de África.",
+  "imagem": {
+   "alt": "Dinar de oro con inscripciones árabes organizadas en círculos concéntricos.",
+   "legenda": "Dinar almorávide acuñado en Sevilla en 1116, durante el imperio de Alí ibn Yusuf."
+  }
+ },
+ "p:mar-independencia-hassan-ii-mohammed-vi": {
+  "rotulo": "Independencia bajo Hasán II y Mohamed VI",
+  "regime": "monarquía constitucional con amplios poderes ejecutivos",
+  "textoMdx": "Mohamed V se convierte en rey en 1957 y le sucede su hijo Hasán II en 1961. Su reinado, de casi cuatro décadas, incluyó los llamados \"años de plomo\": represión sistemática de opositores políticos, desapariciones forzadas y prisiones secretas, como la tristemente célebre de Tazmamart, cuya existencia el Estado negó durante años.\n\n**Hasán II sobrevive a dos intentos de golpe militar, en 1971 y 1972, y organiza en 1975 la Marcha Verde, que moviliza a trescientos cincuenta mil civiles marroquíes desarmados para ocupar el Sáhara Occidental tras la retirada española.** Ese territorio sigue con su soberanía final disputada internacionalmente, sin el reconocimiento unánime de la administración marroquí.\n\n**Mohamed VI, que sucede a su padre en 1999, impulsa una Comisión de Equidad y Reconciliación para investigar los abusos de los años de plomo y lleva a cabo reformas legales significativas, entre ellas un nuevo código de familia que amplía los derechos de las mujeres en 2004.** Sin embargo, las reformas constitucionales de 2011, presentadas como respuesta a la Primavera Árabe regional, conservaron amplios poderes ejecutivos y religiosos reales, concentrados en la propia monarquía.",
+  "imagem": {
+   "alt": "El rey Hasán II saluda desde un automóvil descapotable durante una caravana rodeada de motociclistas.",
+   "legenda": "Hasán II participa en una caravana en abril de 1961, al inicio de su reinado."
+  }
+ },
+ "p:mar-protetorado-frances-espanhol": {
+  "rotulo": "Protectorados francés y español",
+  "regime": "sultanato bajo doble administración residencial francesa y española",
+  "textoMdx": "El Tratado de Fez, de 1912, establece un protectorado francés sobre la mayor parte del territorio marroquí. Se conserva al sultán como soberano formal bajo la autoridad residencial francesa efectiva, y pequeñas zonas al norte y al sur quedaron bajo administración española separada.\n\nLa guerra del Rif, entre 1921 y 1926, ve al líder bereber Abd el-Krim infligir una humillante derrota a las fuerzas españolas en Annual. Llega a proclamar una república independiente antes de ser aplastado por una ofensiva conjunta franco-española que incluyó el uso documentado de armas químicas por parte de España.\n\n**La deposición y el exilio forzoso del sultán Mohammed V por Francia, en 1953, lejos de debilitar el movimiento nacionalista, lo convirtió en un símbolo unificador de la lucha por la independencia.** Su regreso triunfal en 1955 preparó el camino a la independencia plena, que se obtuvo al año siguiente.",
+  "imagem": {
+   "alt": "Sello del protectorado francés que muestra un paisaje marroquí dentro de un marco ornamental.",
+   "legenda": "Sello emitido por el Protectorado Francés en Marruecos en 1914."
+  }
+ }
+}

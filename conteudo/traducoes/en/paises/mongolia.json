@@ -1,0 +1,47 @@
+{
+ "p:mng-democracia-atual": {
+  "rotulo": "Contemporary multiparty democracy",
+  "regime": "democratic semi-presidential republic, with a mining-oriented market economy",
+  "textoMdx": "Mongolia carries out a peaceful and successful transition to multiparty democracy and a market economy from 1990, becoming one of the few examples of democratic consolidation in post-communist Inner Asia.\n\nVast mineral reserves discovered and exploited from the 2000s onward, including copper, coal and gold, drove a significant economic boom. It was accompanied, however, by cyclical volatility, environmental challenges and inequality.\n\nModern Mongolia carefully navigates its geographic position between two powerful neighbors, Russia and China, through the so-called \"third neighbor\" policy. This is a deliberate pursuit of more distant diplomatic and economic partnerships, including the United States, Japan and European countries, as a way to preserve strategic autonomy without depending excessively on either of its border giants.",
+  "imagem": {
+   "alt": "John Kerry and President Tsakhiagiin Elbegdorj shake hands in front of the flags of the United States and Mongolia.",
+   "legenda": "President Tsakhiagiin Elbegdorj receives Secretary of State John Kerry in Ulaanbaatar, in 2016."
+  }
+ },
+ "p:mng-imperio-mongol": {
+  "rotulo": "Mongol Empire and the Yuan dynasty",
+  "regime": "nomadic empire, the largest contiguous territory ever unified under a single ruler in human history",
+  "textoMdx": "Genghis Khan unifies the nomadic tribes of the Mongolian steppe in 1206, launching a meteoric military expansion that created, within a few decades, the largest contiguous territorial empire ever governed by a single sovereign in all of human history, stretching from Korea to Eastern Europe.\n\nHis grandson Kublai Khan completes the conquest of China in 1279, founding the Yuan dynasty and governing from Beijing. Under Genghis's successors, the Mongol empire facilitated unprecedented commercial and cultural exchange along the Silk Road, a period that European explorers such as Marco Polo documented for astonished Western audiences.\n\nChinese internal revolts and progressive Mongol succession disputes weakened the Yuan dynasty over the 14th century. The Red Turban Rebellion definitively expelled Mongol rule from China in 1368, forcing the imperial court to return to its ancestral steppes.",
+  "imagem": {
+   "alt": "Painted portrait of Kublai Khan seated, wearing a white robe and a fur hat.",
+   "legenda": "Portrait of Kublai Khan produced during the Yuan dynasty, in the 13th century."
+  }
+ },
+ "p:mng-independencia-bogd-khan-revolucao": {
+  "rotulo": "Independence under the Bogd Khan and the People's Revolution",
+  "regime": "independent theocratic Buddhist monarchy, later a revolutionary government under Soviet protection",
+  "textoMdx": "The collapse of the Qing dynasty, in 1911, allows Outer Mongolia to declare independence under the theocratic leadership of the Jebtsundamba Khutuktu, a Tibetan-Mongolian Buddhist leader crowned as Bogd Khan. This sovereignty was never fully recognized by the newly republican China, which militarily occupied the territory between 1919 and 1921.\n\nThe Mongolian People's Party, led by the revolutionary Damdin Sükhbaatar and directly supported by the nascent Soviet Union, expels the Chinese forces in 1921. It restores the Bogd Khan as a constitutional monarch under Soviet political tutelage.\n\nThe death of the Bogd Khan in 1924, without a successor recognized according to the Buddhist reincarnation tradition, allows the abolition of the monarchy and the proclamation of the Mongolian People's Republic. It was the second communist state in world history, after the Soviet Union itself.",
+  "imagem": {
+   "alt": "Black-and-white portrait of Damdin Sükhbaatar wearing a military uniform and cap.",
+   "legenda": "Damdin Sükhbaatar photographed in 1921, the year of the Mongolian People's Revolution."
+  }
+ },
+ "p:mng-periodo-pos-imperial-dinastia-qing": {
+  "rotulo": "Post-imperial fragmentation and Qing rule",
+  "regime": "fragmented rival khanates, eventually subjected as tributary territory under the Chinese Qing dynasty",
+  "textoMdx": "The Mongol court expelled from China maintains, for a time, the so-called Northern Yuan dynasty in its ancestral steppes. But the former unified empire progressively fragmented among rival khanates over the following centuries, weakened by constant internal disputes.\n\nThe emerging Qing dynasty, of Manchu origin, subjugates Inner Mongolia as early as the 1630s, and then Outer Mongolia, a territory roughly corresponding to modern Mongolia, through a negotiated submission under the Kangxi Emperor in 1691. This definitively integrated the Mongol territories into the expanding Chinese empire.\n\nQing rule remained formally in force for more than two centuries. It preserved local aristocratic and Buddhist monastic power structures under Chinese imperial suzerainty, until the collapse of the dynasty itself at the beginning of the 20th century opened the way to renewed Mongol claims to autonomy.",
+  "imagem": {
+   "alt": "Mongol religious painting on cloth, with a prince seated among deities and smaller figures.",
+   "legenda": "Mongol thangka with a prince, produced between the late 18th and early 19th century, during Qing rule."
+  }
+ },
+ "p:mng-republica-popular-socialista": {
+  "rotulo": "Socialist People's Republic",
+  "regime": "one-party communist state, Soviet satellite",
+  "textoMdx": "The Mongolian People's Republic consolidates itself as a loyal Soviet satellite state over seven decades, closely following the political and economic model of the USSR itself. Leader Khorloogiin Choibalsan conducted devastating Stalinist purges during the 1930s against the powerful traditional Buddhist monastic hierarchy. About eighteen thousand lamas were sentenced to death, thousands of others were forcibly secularized and conscripted into the army, and more than seven hundred monasteries were destroyed. Estimates of the total executed in the purges range from twenty to thirty-five thousand people, between three and five percent of the country's population at the time.\n\nMongolia remained internationally isolated and economically dependent on the Soviet Union for decades. It also served as a strategic buffer zone on the border between the Soviet bloc and China, especially during the Sino-Soviet split from the 1960s onward.\n\nPerestroika in the late 1980s inspired a Mongolian pro-democracy movement of its own, culminating in a peaceful revolution in 1990 that ended decades of one-party communist rule without significant bloodshed.",
+  "imagem": {
+   "alt": "Georgy Zhukov and Khorloogiin Choibalsan appear side by side with military officers.",
+   "legenda": "Georgy Zhukov and Khorloogiin Choibalsan during the Battle of Khalkhin Gol, in 1939."
+  }
+ }
+}

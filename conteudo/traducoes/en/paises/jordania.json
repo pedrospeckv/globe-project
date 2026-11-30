@@ -1,0 +1,29 @@
+{
+ "p:jor-abdullah-ii-atual": {
+  "rotulo": "Kingdom under Abdullah II",
+  "regime": "constitutional monarchy",
+  "textoMdx": "Abdullah II succeeds his father Hussein in 1999, keeping Jordan as a reliable Western ally in a chronically unstable region, despite scarce natural resources and dependence on external aid.\n\n**Jordan absorbs successive massive waves of refugees disproportionate to its size — Iraqis after the American invasion of 2003, and above all Syrians after 2011, with the Zaatari camp becoming one of the largest refugee settlements in the world** — demographic and economic pressure that has repeatedly tested the capacity and stability of the small kingdom.\n\n**The war in Gaza, begun in 2023, generates internal tension between the monarchy's moderate foreign policy — which preserves the peace treaty with Israel — and Jordanian public opinion, largely of Palestinian origin in a significant proportion and sympathetic to the Palestinian cause** — a delicate balance that Abdullah II has navigated as one of the most demanding tests of his reign.",
+  "imagem": {
+   "alt": "Aerial view of the Za'atari refugee camp, made up of long rows of tents and shelters in the desert.",
+   "legenda": "The Za'atari camp in 2013 shows the impact of the Syrian war on Jordan during the reign of Abdullah II."
+  }
+ },
+ "p:jor-emirado-transjordania-mandato": {
+  "rotulo": "Emirate of Transjordan under the British Mandate",
+  "regime": "autonomous emirate within the British Mandate for Palestine",
+  "textoMdx": "Britain installs the Hashemite prince Abdullah as emir of Transjordan in 1921, a sparsely populated desert territory administered with relative autonomy from the British Mandate for Palestine proper, of which it was formally part at first.\n\n**The Arab Legion, a military force trained and commanded by British officers, above all the legendary John Bagot Glubb — known as Glubb Pasha —, became the most solid and disciplined institution of the young state**, the basis on which the Hashemite monarchy built legitimacy and the capacity to govern.",
+  "imagem": {
+   "alt": "Group of officials at the Amman airfield, with T. E. Lawrence, Herbert Samuel and Emir Abdullah prominently featured.",
+   "legenda": "Emir Abdullah appears in Amman with Herbert Samuel and T. E. Lawrence in April 1921, at the start of Transjordan."
+  }
+ },
+ "p:jor-reino-hachemita-abdullah-hussein": {
+  "rotulo": "Hashemite Kingdom under Abdullah I and Hussein",
+  "regime": "Hashemite constitutional monarchy",
+  "textoMdx": "Full independence, obtained in 1946, is quickly followed by the 1948 Arab-Israeli war, in which Transjordan occupies and then formally annexes the West Bank, including East Jerusalem — the only Arab state to formalize the annexation of conquered territory, recognized internationally only by the United Kingdom and Pakistan.\n\n**King Abdullah I is assassinated in 1951 by a Palestinian nationalist, in the Al-Aqsa Mosque compound in Jerusalem, resentful of negotiations seen as excessively conciliatory toward Israel** — his grandson Hussein, who took the throne in 1953 while still young, ruled for almost half a century amid constant regional turbulence.\n\nThe Arab defeat in the Six-Day War, in 1967, costs Jordan control of the West Bank, occupied by Israel — a territorial loss that Jordan formally acknowledged only in 1988, renouncing any claim, in favor of an eventual Palestinian state of its own.\n\nThe Black September conflict, in 1970, pits the Jordanian Army against PLO forces, which were operating with growing military autonomy within the territory — fighting that expels the Palestinian leadership to Lebanon, and which Hussein would later consolidate by signing a formal peace treaty with Israel in 1994, the second Arab state to do so.",
+  "imagem": {
+   "alt": "Yitzhak Rabin and King Hussein sign an agreement at tables placed side by side, observed by Bill Clinton.",
+   "legenda": "King Hussein and Yitzhak Rabin formalize in Washington, in 1994, the agreement that paved the way for peace between Jordan and Israel."
+  }
+ }
+}

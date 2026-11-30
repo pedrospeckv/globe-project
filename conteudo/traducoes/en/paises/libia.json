@@ -1,0 +1,38 @@
+{
+ "p:lby-colonizacao-italiana": {
+  "rotulo": "Italian colonization",
+  "regime": "Italian colony, under prolonged armed resistance in Cyrenaica",
+  "textoMdx": "Italy invades the Ottoman provinces of Tripolitania and Cyrenaica in 1911, in the Italo-Turkish War, beginning a conquest that proved far longer and more violent than planned — the resistance led by the Senussi religious order in Cyrenaica, under the command of rural schoolteacher Omar Mukhtar, held out for two decades.\n\nThe Italian pacification campaign in Cyrenaica, between 1923 and 1931, includes the creation of concentration camps that confined much of the local pastoral population — a massacre that historians estimate reduced the region's population by about a third, one of the deadliest and least internationally recognized colonial episodes of the twentieth century.\n\n**Omar Mukhtar is captured and publicly executed by hanging in 1931, before prisoners forced to gather and witness it — but he became, decades later, a Libyan national symbol of anticolonial resistance, depicted even on the national currency.** The Italian defeat in the Second World War ends colonial rule in 1943, leaving the territory under British and French military administration until independence.",
+  "imagem": {
+   "alt": "Omar Mukhtar appears seated at the center, surrounded by armed Libyan fighters, in a black-and-white photograph.",
+   "legenda": "Omar Mukhtar poses with fighters of the resistance to Italian colonization before his execution in 1931."
+  }
+ },
+ "p:lby-era-gaddafi": {
+  "rotulo": "The Gaddafi era",
+  "regime": "personal dictatorship under a system formally described as “direct democracy of the masses”",
+  "textoMdx": "Colonel Muammar Gaddafi deposes King Idris in a bloodless coup in September 1969, establishing over the following decades a singular political system — the “Jamahiriya,” supposedly direct government of the masses through popular committees, but in practice a personal dictatorship centered entirely on his own figure.\n\n**Gaddafi's Libya finances and supports dozens of revolutionary movements and armed organizations around the world, including the bombing of Pan Am Flight 103 over Lockerbie, Scotland, in 1988, which killed 270 people** — involvement that led to severe international sanctions throughout the 1990s.\n\n**Gaddafi formally renounces programs for weapons of mass destruction in 2003, seeking a rapprochement with the West that brought partial relief from sanctions — but the protests of the Arab Spring in 2011 quickly escalated into civil war, with decisive NATO military intervention in the defeat of government forces.** Gaddafi was captured and killed by rebel fighters in October 2011, after 42 uninterrupted years in power.",
+  "imagem": {
+   "alt": "Muammar Gaddafi appears in military uniform and cap in a black-and-white photograph.",
+   "legenda": "Muammar Gaddafi is photographed in 1972, three years after the coup that overthrew the monarchy."
+  }
+ },
+ "p:lby-guerra-civil-fragmentacao-atual": {
+  "rotulo": "Civil war and Libya's fragmentation",
+  "regime": "state fragmented among rival governments backed by different foreign powers",
+  "textoMdx": "Gaddafi's fall leaves a power vacuum that no central authority has fully managed to fill — the country has progressively fragmented among multiple rival governments and armed militias, without any election or political agreement producing unification.\n\n**From 2014 onward, the civil war pits mainly a government based in Tripoli, internationally recognized and backed by Turkey, against forces of General Khalifa Haftar based in Benghazi and the east, backed by Russia, the United Arab Emirates and Egypt** — Haftar's offensive against Tripoli itself, between 2019 and 2020, ends in military failure and a negotiated ceasefire, without resolving the underlying territorial division.\n\n**The collapse of the Derna dam, in September 2023, during Storm Daniel, kills thousands of people in a few hours — a disaster that directly exposes the neglect of basic infrastructure over more than a decade of conflict and institutional fragmentation**, with the country remaining, more than a decade after Gaddafi's fall, without a unified government or a clear prospect of reunification.",
+  "imagem": {
+   "alt": "Armed Libyan fighters occupy a street during a clash amid damaged buildings.",
+   "legenda": "Revolutionary forces confront Gaddafi loyalists in October 2011, in the final days of the first civil war."
+  }
+ },
+ "p:lby-independencia-monarquia-idris": {
+  "rotulo": "Independence under King Idris",
+  "regime": "constitutional monarchy, unifying three historically distinct regions",
+  "textoMdx": "Libya becomes, in 1951, the first country to achieve independence under the direct auspices of the United Nations — uniting Tripolitania, Cyrenaica and Fezzan, three regions with distinct historical trajectories, under King Idris al-Senussi, a Senussi religious leader and veteran of the anticolonial resistance.\n\nThe discovery of oil in commercial quantities, in 1959, radically transforms the prospects of one of the poorest countries in the world — a sudden wealth that, however, became increasingly concentrated in the hands of a small elite, fueling growing nationalist and pan-Arabist resentment against the monarchy, which was seen as excessively close to the West.",
+  "imagem": {
+   "alt": "Magazine cover shows King Idris I wearing a traditional white robe and dark glasses.",
+   "legenda": "King Idris I appears on the cover of the magazine Al Iza'a on August 15, 1965."
+  }
+ }
+}

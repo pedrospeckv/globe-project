@@ -1,0 +1,29 @@
+{
+ "p:mrt-colonizacao-francesa": {
+  "rotulo": "Colonización francesa",
+  "regime": "protectorado, luego colonia francesa sobre un territorio fragmentado en emiratos rivales",
+  "textoMdx": "Francia establece un protectorado en 1903 sobre un territorio hasta entonces dividido entre emiratos bereberes y árabes rivales: Trarza, Brakna, Tagant y Adrar. No existía una autoridad política unificada previa sobre la vasta extensión desértica y semidesértica que llegaría a ser Mauritania.\n\nLa colonia, formalizada en 1920 dentro de África Occidental Francesa, recibió una inversión colonial mínima, ante una población extremadamente escasa y un entorno desértico hostil al desarrollo agrícola convencional.\n\nLa independencia, obtenida en noviembre de 1960 bajo Moktar Ould Daddah, dio lugar a un Estado concebido deliberadamente como puente entre el África árabe-bereber del norte y el África negra subsahariana del sur. Esa dualidad identitaria generó una tensión interna profunda en las décadas siguientes.",
+  "imagem": {
+   "alt": "Fotografía aérea de 1911 que muestra una gran duna y el paisaje árido cerca de Atar, en Mauritania.",
+   "legenda": "Una vista aérea de Atar realizada en 1911 registra el territorio mauritano durante la ocupación colonial francesa."
+  }
+ },
+ "p:mrt-instabilidade-democracia-atual": {
+  "rotulo": "Inestabilidad y la democracia mauritana contemporánea",
+  "regime": "república en transición, sometida a sucesivos golpes y a una estabilización institucional gradual",
+  "textoMdx": "Ould Taya es derrocado por un golpe militar en 2005, lo que abre un breve interludio democrático genuinamente competitivo. Ese interludio fue interrumpido por un nuevo golpe de Mohamed Ould Abdel Aziz en 2008, quien después legitimó su dominio mediante unas elecciones.\n\nAziz presidió un período de relativa estabilidad macroeconómica, aunque la cuestión de la esclavitud remanente y la tensión étnica persistente siguieron atrayendo el escrutinio internacional de derechos humanos. Dejó el cargo en 2019 tras dos mandatos, respetando los límites constitucionales.\n\n**Su sucesor elegido, Mohamed Ould Ghazouani, permitió después un proceso judicial por corrupción contra el propio Aziz, su antiguo mentor político. Es un episodio poco frecuente de rendición de cuentas en la región.** Mauritania afrontó la crisis de seguridad más amplia del Sahel con relativo éxito frente a sus vecinos inmediatos, al evitar ataques yihadistas de gran escala mediante una cooperación antiterrorista proactiva.",
+  "imagem": {
+   "alt": "Soldados mauritanos armados viajan en la caja de una camioneta por las calles de Nuakchot tras el golpe de 2008.",
+   "legenda": "Soldados patrullan Nuakchot en agosto de 2008, un día después del golpe que interrumpió la transición democrática."
+  }
+ },
+ "p:mrt-ould-daddah-golpes-militares": {
+  "rotulo": "Ould Daddah y los golpes militares",
+  "regime": "república de partido único, luego sucesivos regímenes militares bajo una severa tensión étnica",
+  "textoMdx": "Ould Daddah intenta anexionarse parte del Sáhara Occidental tras la retirada española de 1975, en coordinación inicial con Marruecos. La guerra de guerrillas contra el Frente Polisario resultó financiera y militarmente insostenible. Contribuyó directamente a su derrocamiento en un golpe militar en 1978, y Mauritania renunció formalmente a su reivindicación territorial en 1979.\n\nLa tensión entre la población árabe-bereber dominante, conocida como beidanes, y las comunidades negras africanas de Mauritania estalló en una violencia severa entre 1989 y 1991, durante una crisis fronteriza con Senegal. Miles de mauritanos negros fueron asesinados o expulsados del país, una herida nacional que sigue en gran medida sin resolver décadas después.\n\nMaaouya Ould Taya gobernó de forma autoritaria entre 1984 y 2005. Durante ese período, ya bajo sus sucesores, Mauritania se convirtió en 2007 en uno de los últimos países del mundo en criminalizar formalmente la esclavitud. Las organizaciones de derechos humanos documentan que la práctica persiste de forma informal hasta el día de hoy, pese a la prohibición legal.",
+  "imagem": {
+   "alt": "Retrato oficial en blanco y negro de Moktar Ould Daddah con traje oscuro, corbata y gafas.",
+   "legenda": "Moktar Ould Daddah en un retrato oficial de 1960 o 1961, al inicio de su largo gobierno de la Mauritania independiente."
+  }
+ }
+}

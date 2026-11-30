@@ -1,0 +1,59 @@
+{
+ "p:yem-aden-britanica": {
+  "rotulo": "Adén bajo dominio británico",
+  "regime": "colonia y protectorado británico en el sur, administrativamente separado del imamato del norte",
+  "textoMdx": "Gran Bretaña ocupa el puerto de Adén en 1839, valorando su posición estratégica en la ruta marítima hacia la India — el pequeño territorio se desarrolló como una próspera colonia comercial, administrativa y políticamente separada del imamato zaidí del interior norte durante más de un siglo.\n\n**Gran Bretaña extiende su influencia sobre los sultanatos y emiratos tribales del interior sur mediante tratados de protección, formando el Protectorado de Arabia del Sur**, un mosaico de pequeñas entidades locales bajo una supervisión británica indirecta mucho menos centralizada que la administración directa de Adén.\n\n**El Frente Nacional de Liberación, movimiento nacionalista de izquierda, lleva adelante una insurgencia armada creciente contra el dominio británico a partir de 1963, lo que fuerza una retirada británica precipitada en noviembre de 1967** — más rápida y menos ordenada de lo previsto, y que dejó al Frente Nacional de Liberación como la fuerza dominante del Yemen del Sur recién independizado.",
+  "imagem": {
+   "alt": "Fotografía histórica que muestra el paso principal de Adén entre paredes rocosas, con personas y animales en el camino.",
+   "legenda": "El paso principal de Adén en una fotografía publicada en 1893, durante el dominio británico."
+  }
+ },
+ "p:yem-dois-iemenes": {
+  "rotulo": "Los dos Yemen",
+  "regime": "dos Estados rivales — la República Árabe del Yemen, al norte, y la única república marxista del mundo árabe, al sur",
+  "textoMdx": "La revolución republicana de 1962 derroca al Imamato zaidí en el norte, pero sume al país en una guerra civil de ocho años entre republicanos respaldados por el Egipto de Nasser y monárquicos respaldados por Arabia Saudita — un conflicto por delegación que reflejó las tensiones de la Guerra Fría árabe entre el nacionalismo revolucionario y las monarquías conservadoras del Golfo.\n\n**En el sur, la retirada británica de 1967 da paso a la República Democrática Popular del Yemen, único Estado formalmente marxista-leninista de toda la historia del mundo árabe**, alineado con la Unión Soviética — los dos Yemen, pese a una profunda rivalidad ideológica y a enfrentamientos armados esporádicos entre sí, negociaron repetidamente proyectos de unificación durante las décadas siguientes, concretados finalmente en 1990.",
+  "entidades": [
+   {
+    "nome": "República Árabe del Yemen (Yemen del Norte)",
+    "regime": "república presidencialista, surgida de una guerra civil entre republicanos y monárquicos",
+    "textoMdx": "La guerra civil de 1962 a 1970, entre republicanos respaldados por tropas egipcias y monárquicos respaldados por Arabia Saudita, mata a decenas de miles antes de que un acuerdo negociado consolide la república, con la retirada de las fuerzas extranjeras de ambos bandos.\n\nAli Abdullah Saleh asume la presidencia en 1978, tras el asesinato de dos antecesores en rápida sucesión; permanecería en el poder, incluida la unificación de 1990, durante más de tres décadas adicionales, convirtiéndose en una de las figuras políticas más duraderas y hábiles de la región para equilibrar facciones tribales y militares rivales."
+   },
+   {
+    "nome": "República Democrática Popular del Yemen (Yemen del Sur)",
+    "regime": "república socialista de partido único, marxista-leninista",
+    "textoMdx": "El único Estado árabe que adopta oficialmente el marxismo-leninismo como ideología de Estado implementa una reforma agraria radical y políticas sociales progresistas para los estándares regionales, incluidos derechos legales ampliados para las mujeres, al tiempo que mantiene una represión política rígida bajo un partido único.\n\nLas disputas facciosas dentro del propio partido gobernante desembocan pronto en una guerra civil interna en enero de 1986, que mata a miles en pocos días de combates en Adén — episodio que debilitó sustancialmente al Estado sureño y volvió cada vez más atractiva la unificación con el norte, negociada meses después del colapso de la Unión Soviética en 1990, frente al aislamiento internacional creciente."
+   }
+  ],
+  "imagem": {
+   "alt": "Salim Rubaya Ali conversa con estudiantes y adultos reunidos dentro de una escuela sencilla.",
+   "legenda": "El presidente del Yemen del Sur, Salim Rubaya Ali, visita una escuela para nómadas beduinos en la década de 1970."
+  }
+ },
+ "p:yem-imamado-zaidita": {
+  "rotulo": "Imamato zaidí",
+  "regime": "teocracia chiíta zaidí, con sede en las montañas del norte de Yemen",
+  "textoMdx": "Yahya al-Hadi funda, en 897, el Imamato zaidí en las montañas del norte de Yemen — una rama del chiismo distinta tanto del sunismo mayoritario como del chiismo duodecimano dominante en Irán —, que se convirtió en la tradición religiosa y política que definió el norte yemení durante más de un milenio.\n\n**El imamato sobrevivió a sucesivos intentos de dominación externa, incluidas las ocupaciones otomanas intermitentes entre los siglos XVI y comienzos del XX**, conservando una autonomía efectiva en las regiones montañosas incluso cuando potencias extranjeras controlaban nominalmente partes del territorio costero.\n\n**La retirada otomana definitiva, en 1918, al final de la Primera Guerra Mundial, permite al imamato recuperar la plena soberanía sobre el norte yemení** — un gobierno teocrático extremadamente conservador y aislacionista que se mantuvo hasta ser derribado por una revolución republicana en 1962.",
+  "imagem": {
+   "alt": "Retrato dibujado del imán Yahya, con barba, turbante y manto, enmarcado por una leyenda impresa.",
+   "legenda": "Imán Yahya Muhammad Hamid ed-Din en un retrato publicado en 1922."
+  }
+ },
+ "p:yem-reinos-antigos-sul-arabicos": {
+  "rotulo": "Antiguos reinos del sur de Arabia",
+  "regime": "reinos independientes sucesivos, que controlaban las rutas del incienso",
+  "textoMdx": "El reino de Saba, asociado por la tradición bíblica e islámica a la legendaria Reina de Saba, florece desde alrededor del 800 antes de Cristo en el sur de Arabia, controlando las rutas comerciales del incienso y la mirra que abastecían todo el Mediterráneo antiguo — una riqueza que financió obras de ingeniería hidráulica notables, como la gran presa de Marib.\n\nEl reino himyarita unifica gradualmente los Estados sudarábigos rivales a partir del siglo III después de Cristo, y algunos de sus últimos reyes se convierten al judaísmo — el rey Dhu Nuwas, a comienzos del siglo VI, persigue con dureza a la minoría cristiana local, episodio que proporcionó el pretexto para la invasión del reino cristiano de Axum, en Etiopía.\n\nLa conquista axumita de 525 extingue la soberanía sudarábiga nativa, dando inicio a un período de dominio extranjero sucesivo — etíope, luego persa sasánida — que se extendió hasta la llegada del islam, en el siglo VII.",
+  "imagem": {
+   "alt": "Busto de bronce de un gobernante himyarita, con ojos grandes, barba corta y collar ornamentado.",
+   "legenda": "Busto de Dhamar Ali Yahbur II, rey himyarita de finales del siglo III o comienzos del IV."
+  }
+ },
+ "p:yem-unificacao-guerra-civil-atual": {
+  "rotulo": "Unificación y la guerra civil actual",
+  "regime": "república unificada, fragmentada por la guerra civil desde 2014",
+  "textoMdx": "La unificación de mayo de 1990 une los dos Yemen bajo la presidencia de Ali Abdullah Saleh, pero las tensiones regionales persistentes estallan en una nueva guerra civil ya en 1994, cuando el sur intenta la secesión — rápidamente aplastada por las fuerzas del norte, lo que consolida el dominio de Saleh sobre el país unificado.\n\nLas protestas de la Primavera Árabe, en 2011, fuerzan la renuncia de Saleh tras 33 años en el poder, mediante un acuerdo negociado por el Consejo de Cooperación del Golfo que le garantiza inmunidad — pero la transición posterior demostró ser incapaz de estabilizar el país.\n\n**El movimiento hutí, de base zaidí revivalista y con apoyo iraní creciente, toma la capital, Saná, en 2014-2015, obligando al gobierno reconocido internacionalmente al exilio** — la intervención militar de una coalición liderada por Arabia Saudita, iniciada en 2015 para revertir el avance hutí, sumió al país en la crisis humanitaria más grave de la región. Las dos cuentas miden cosas distintas y ambas importan: más de ciento cincuenta mil muertos en combate, y estimaciones de la ONU por encima de doscientas veinte mil cuando se suman las muertes por hambre y por el colapso del sistema de salud — la mayor parte del total, por tanto, no corresponde a personas alcanzadas por un disparo o una bomba.\n\n**Los hutíes, desde 2023, atacan la navegación comercial en el mar Rojo en supuesta solidaridad con la Franja de Gaza, lo que atrae una represalia militar directa de Estados Unidos y Reino Unido** — Yemen sigue, décadas después de la unificación, fragmentado de facto entre múltiples autoridades rivales, sin una perspectiva clara de resolución del conflicto.",
+  "imagem": {
+   "alt": "Hombres observan edificios destruidos y una calle cubierta de escombros tras un bombardeo en Saná.",
+   "legenda": "Destrucción en Saná durante la guerra civil, en mayo de 2015."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "p:cod-congo-belga": {
+  "rotulo": "Belgian Congo",
+  "regime": "colony of the Belgian state, with minimal preparation of the Congolese population for self-government",
+  "textoMdx": "Belgian colonial administration, although it reformed some of the most extreme excesses of Leopold's personal rule, preserved a racially stratified structure of economic exploitation and extremely limited educational investment for the Congolese population.\n\nWhen independence arrives, in 1960, the Congo has an extraordinarily small number of Congolese with complete university training and high-level administrative experience — a gap that Belgium never seriously sought to fill, and which proved catastrophic for the stability of the newly independent state.",
+  "imagem": {
+   "alt": "Patrice Lumumba speaks before microphones during a meeting in Brussels.",
+   "legenda": "Patrice Lumumba at the Brussels Round Table Conference, in January 1960, before Congolese independence."
+  }
+ },
+ "p:cod-crise-congo-mobutu": {
+  "rotulo": "Congo Crisis and the Mobutu era",
+  "regime": "chaotic independence followed by secessions and civil war, then prolonged personal dictatorship",
+  "textoMdx": "Independence in June 1960 immediately plunges the country into crisis: the rich province of Katanga declares secession under Moïse Tshombe, with support from Belgian mining interests, while Prime Minister Patrice Lumumba seeks, without success, Soviet support to restore central authority.\n\nLumumba is captured, tortured and assassinated in January 1961, with documented complicity from Belgian and American intelligence services — Belgium formally acknowledged its responsibility for the episode only in 2002, more than four decades after the events.\n\nJoseph-Désiré Mobutu consolidates absolute personal power through a coup in 1965, renaming the country Zaire in 1971 as part of a campaign of cultural “authenticity” — his regime became a global symbol of kleptocracy, with a personal fortune estimated at billions of dollars accumulated while national infrastructure and the economy collapsed, tolerated by the West during the Cold War as a reliable anticommunist bulwark despite blatant corruption.",
+  "imagem": {
+   "alt": "Mobutu Sese Seko appears in military uniform, wearing his characteristic fur cap.",
+   "legenda": "Mobutu Sese Seko in 1973, during his one-party regime in what was then Zaire."
+  }
+ },
+ "p:cod-estado-livre-congo-leopold": {
+  "rotulo": "Congo Free State under Leopold II",
+  "regime": "personal possession of the Belgian king, not a colony of the Belgian state",
+  "textoMdx": "The Berlin Conference recognizes, in 1885, the Congo Free State as the personal property of King Leopold II of Belgium — not a colony of the Belgian state, but the private domain of the monarch himself, a legal arrangement without parallel among the colonial possessions of the time.\n\nThe exploitation of rubber, through a system of forced labor imposed under violently coercive quotas, causes one of the greatest colonial demographic catastrophes ever documented — historical estimates point to as many as ten million deaths from direct violence, famine and disease over just over two decades of Leopold's personal rule.\n\nThe practice of cutting off the hands of victims, including children, as proof of ammunition expended by soldiers and local militias, becomes an international symbol of the atrocity — investigations by the British diplomat Roger Casement and campaigns by the journalist E. D. Morel expose the scandal worldwide, forcing the Belgian parliament to take direct administration of the territory in 1908, ending the king's personal domain.",
+  "imagem": {
+   "alt": "Man sitting on a veranda observes the remains of his daughter laid out before him.",
+   "legenda": "Nsala de Wala contemplates the hand and foot of his daughter, a victim of the Congo Free State regime, in 1904."
+  }
+ },
+ "p:cod-guerras-congo-atual": {
+  "rotulo": "Congo Wars and the present-day Democratic Republic",
+  "regime": "state fragmented by successive armed conflicts, among the deadliest since the Second World War",
+  "textoMdx": "The First Congo War, between 1996 and 1997, supported by Rwanda and Uganda, overthrows Mobutu and brings Laurent-Désiré Kabila to power, who renames the country the Democratic Republic of the Congo — but peace does not last long.\n\nThe Second Congo War, from 1998 to 2003, directly involves up to nine African countries and dozens of armed groups, becoming the deadliest conflict in the world since the Second World War — estimates point to as many as 5.4 million deaths, mostly from famine and disease caused by the collapse of basic conditions of survival, with the exploitation of minerals such as coltan directly financing multiple sides of the conflict.\n\n**Laurent Kabila is assassinated by a bodyguard in 2001, succeeded by his son Joseph, who negotiated the peace process and held the country's first multiparty elections in 2006 — but chronic armed violence persisted in the mineral-rich east for further decades, involving dozens of militias, including the M23 group.** Félix Tshisekedi succeeds Joseph Kabila in 2019, in the first peaceful transfer of power in Congolese history through an election — although international observers, and the former Kabila ally who was declared the loser, contested the announced results as not corresponding to the actual count of the votes.",
+  "imagem": {
+   "alt": "Displaced families carry their belongings and walk along a dirt road.",
+   "legenda": "Refugees from the M23 rebellion leave their communities in eastern Democratic Republic of the Congo, in 2012."
+  }
+ },
+ "p:cod-reino-congo": {
+  "rotulo": "Kingdom of Kongo",
+  "regime": "centralized monarchy, among the first African states to officially convert to Christianity",
+  "textoMdx": "The Kingdom of Kongo consolidates around 1390 at the mouth of the Congo River, developing a sophisticated administrative structure that impressed the first Portuguese navigators to reach the region, in 1483.\n\nKing Nzinga a Nkuwu converts to Christianity in 1491, adopting the baptismal name João I — his son and successor, Afonso I, corresponding directly with the Portuguese crown in the early sixteenth century, protested repeatedly against the devastation that the slave trade inflicted on the kingdom itself; his letters survive as one of the most direct records of African resistance to the transatlantic trade in its early phase.\n\n**The economic and social pressure of the slave trade itself, added to recurring civil wars over succession, progressively fragments central authority in Kongo over the seventeenth and eighteenth centuries** — the kingdom survived in nominal form and in reduced territory for further generations, but never recovered the political cohesion of its apogee, until it was finally absorbed by the European colonial partition of the late nineteenth century.",
+  "imagem": {
+   "alt": "Copper alloy crucifix with Christ and small human figures modeled on the cross.",
+   "legenda": "Crucifix produced in the Kingdom of Kongo between the sixteenth and seventeenth centuries."
+  }
+ }
+}

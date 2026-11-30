@@ -1,0 +1,59 @@
+{
+ "p:yem-aden-britanica": {
+  "rotulo": "Aden under British rule",
+  "regime": "British colony and protectorate in the south, administratively separate from the northern imamate",
+  "textoMdx": "Britain occupies the port of Aden in 1839, valuing its strategic position on the sea route to India — the small territory develops as a prosperous commercial colony, administratively and politically separate from the Zaydi imamate of the northern interior for more than a century.\n\n**Britain extends its influence over the sultanates and tribal sheikhdoms of the southern interior through protection treaties, forming the Protectorate of South Arabia**, a patchwork of small local entities under indirect British supervision, far less centralized than the direct administration of Aden.\n\n**The National Liberation Front, a left-wing nationalist movement, conducts a growing armed insurgency against British rule from 1963, forcing a hasty British withdrawal in November 1967** — faster and less orderly than planned, leaving the National Liberation Front as the dominant force in the newly independent South Yemen.",
+  "imagem": {
+   "alt": "Historic photograph shows the main pass of Aden between rock walls, with people and animals on the road.",
+   "legenda": "The main pass of Aden in a photograph published in 1893, during British rule."
+  }
+ },
+ "p:yem-dois-iemenes": {
+  "rotulo": "The two Yemens",
+  "regime": "two rival states — the Yemen Arab Republic, in the north, and the only Marxist republic in the Arab world, in the south",
+  "textoMdx": "The republican revolution of 1962 overthrows the Zaydi Imamate in the north, but plunges the country into an eight-year civil war between republicans backed by Nasser's Egypt and royalists backed by Saudi Arabia — a proxy conflict that reflected the tensions of the Arab Cold War between revolutionary nationalism and the conservative Gulf monarchies.\n\n**In the south, the British withdrawal of 1967 gives way to the People's Democratic Republic of Yemen, the only formally Marxist-Leninist state in the entire history of the Arab world**, aligned with the Soviet Union — the two Yemens, despite deep ideological rivalry and sporadic armed clashes between them, repeatedly negotiated unification projects over the following decades, finally realized in 1990.",
+  "entidades": [
+   {
+    "nome": "Yemen Arab Republic (North Yemen)",
+    "regime": "presidential republic, emerging from a civil war between republicans and royalists",
+    "textoMdx": "The civil war from 1962 to 1970, between republicans backed by Egyptian troops and royalists backed by Saudi Arabia, kills tens of thousands before a negotiated agreement consolidates the republic, with the withdrawal of foreign forces from both sides.\n\nAli Abdullah Saleh assumes the presidency in 1978, after the assassination of two predecessors in rapid succession — he would remain in power, through the 1990 unification and for more than three additional decades, becoming one of the most enduring and skillful political figures in the region at balancing rival tribal and military factions."
+   },
+   {
+    "nome": "People's Democratic Republic of Yemen (South Yemen)",
+    "regime": "one-party socialist republic, Marxist-Leninist",
+    "textoMdx": "The only Arab state to officially adopt Marxism-Leninism as state ideology implements a radical agrarian reform and progressive social policies by regional standards, including expanded legal rights for women, while maintaining strict political repression under a single party.\n\nInternal factional disputes within the ruling party itself explode into a brief internal civil war in January 1986, killing thousands in a few days of fighting in Aden — an episode that substantially weakened the southern state, making unification with the north, negotiated months after the collapse of the Soviet Union in 1990, an increasingly attractive alternative in the face of growing international isolation."
+   }
+  ],
+  "imagem": {
+   "alt": "Salim Rubaya Ali talks with students and adults gathered inside a simple school.",
+   "legenda": "The president of South Yemen, Salim Rubaya Ali, visits a school for Bedouin nomads in the 1970s."
+  }
+ },
+ "p:yem-imamado-zaidita": {
+  "rotulo": "Zaydi Imamate",
+  "regime": "Zaydi Shi'a theocracy, based in the mountains of northern Yemen",
+  "textoMdx": "Yahya al-Hadi founds, in 897, the Zaydi Imamate in the mountains of northern Yemen — a branch of Shi'ism distinct both from the majority Sunnism and from the Twelver Shi'ism dominant in Iran, which became the defining religious and political tradition of northern Yemen for more than a millennium.\n\n**The imamate survives successive attempts at external domination, including intermittent Ottoman occupations between the 16th and early 20th centuries**, preserving effective autonomy in the mountainous regions even when foreign powers nominally controlled parts of the coastal territory.\n\n**The definitive Ottoman withdrawal, in 1918, at the end of the First World War, allows the imamate to restore full sovereignty over northern Yemen** — an extremely conservative and isolationist theocratic government that lasted until it was overthrown by a republican revolution in 1962.",
+  "imagem": {
+   "alt": "Drawn portrait of Imam Yahya wearing a beard, turban and cloak, framed by a printed caption.",
+   "legenda": "Imam Yahya Muhammad Hamid ed-Din in a portrait published in 1922."
+  }
+ },
+ "p:yem-reinos-antigos-sul-arabicos": {
+  "rotulo": "Ancient kingdoms of South Arabia",
+  "regime": "successive independent kingdoms, controlling the incense routes",
+  "textoMdx": "The kingdom of Saba, associated by biblical and Islamic tradition with the legendary Queen of Sheba, flourishes from around 800 BC in southern Arabia, controlling the incense and myrrh trade routes that supplied the whole of the ancient Mediterranean — wealth that financed notable hydraulic engineering works, such as the great dam of Marib.\n\nThe Himyarite kingdom gradually unifies the rival South Arabian states from the 3rd century AD, and some of its last kings convert to Judaism — King Dhu Nuwas, in the early 6th century, harshly persecutes the local Christian minority, an episode that provided a pretext for the invasion of the Christian kingdom of Axum, in Ethiopia.\n\nThe Axumite conquest of 525 extinguishes native South Arabian sovereignty, initiating a period of successive foreign rule — Ethiopian, then Sasanian Persian — that extended until the arrival of Islam in the 7th century.",
+  "imagem": {
+   "alt": "Bronze bust of a Himyarite ruler, with large eyes, a short beard and an ornate necklace.",
+   "legenda": "Bust of Dhamar Ali Yahbur II, Himyarite king of the late 3rd or early 4th century."
+  }
+ },
+ "p:yem-unificacao-guerra-civil-atual": {
+  "rotulo": "Unification and the current civil war",
+  "regime": "unified republic, fragmented by civil war since 2014",
+  "textoMdx": "The unification of May 1990 joins the two Yemens under the presidency of Ali Abdullah Saleh, but persistent regional tensions erupt into a new civil war as early as 1994, when the south attempts secession — quickly crushed by northern forces, consolidating Saleh's dominance over the unified country.\n\nThe Arab Spring protests of 2011 force Saleh's resignation after 33 years in power, through an agreement negotiated by the Gulf Cooperation Council that grants him immunity — but the subsequent transition proved unable to stabilize the country.\n\n**The Houthi movement, a revivalist Zaydi base with growing Iranian support, takes the capital Sanaa in 2014–2015, forcing the internationally recognized government into exile** — the coalition military intervention led by Saudi Arabia, launched in 2015 to reverse the Houthi advance, plunged the country into the most severe humanitarian crisis in the region. The two accounts measure different things and both matter: more than 150,000 deaths in combat, and UN estimates above 220,000 when deaths from hunger and the collapse of the health system are added — most of the total, therefore, is not made up of people struck by bullets or bombs.\n\n**From 2023, the Houthis attack commercial shipping in the Red Sea in alleged solidarity with the Gaza Strip, drawing direct US and British military retaliation** — Yemen remains, decades after unification, de facto fragmented among multiple rival authorities, with no clear prospect of resolving the conflict.",
+  "imagem": {
+   "alt": "Men look at destroyed buildings and a street covered in rubble after a bombing in Sanaa.",
+   "legenda": "Destruction in Sanaa during the civil war, May 2015."
+  }
+ }
+}

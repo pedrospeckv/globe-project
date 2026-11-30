@@ -1,0 +1,47 @@
+{
+ "p:mda-anexacao-sovietica-rss-moldava": {
+  "rotulo": "Anexión soviética y la RSS de Moldavia",
+  "regime": "república socialista soviética",
+  "textoMdx": "La Unión Soviética formaliza la República Socialista Soviética de Moldavia en agosto de 1940, uniendo la Besarabia anexada a una franja oriental del río Dniéster que ya era soviética. Rumanía, aliada de la Alemania nazi, reocupó brevemente el territorio entre 1941 y 1944, antes de la reconquista soviética al final de la Segunda Guerra Mundial.\n\nDécadas de sovietización incluyeron deportaciones masivas a Siberia y Kazajistán, colectivización agrícola forzada y una política demográfica de inmigración rusa y ucraniana, concentrada sobre todo en la margen oriental del Dniéster. Estas políticas sembraron divisiones regionales y lingüísticas que se volvieron centrales en el conflicto territorial posterior a la independencia.",
+  "imagem": {
+   "alt": "Vista urbana de Chisináu con edificios residenciales, árboles y peatones en una avenida.",
+   "legenda": "Chisináu en 1980, durante el período de la República Socialista Soviética de Moldavia."
+  }
+ },
+ "p:mda-bessarabia-imperio-russo": {
+  "rotulo": "Besarabia bajo el Imperio Ruso",
+  "regime": "provincia del Imperio Ruso",
+  "textoMdx": "Besarabia fue incorporada al Imperio Ruso como provincia separada en 1812, sometida a un proceso gradual de rusificación administrativa y cultural a lo largo del siglo siguiente, aunque la mayoría rural de la población conservó la lengua y las costumbres rumanas/moldavas.\n\nLos movimientos nacionalistas rumanos locales cobraron fuerza ante el colapso del poder zarista durante la Primera Guerra Mundial: la asamblea regional Sfatul Țării declaró en 1918 la unión de Besarabia con Rumanía, unión que la joven Unión Soviética nunca reconoció como legítima.",
+  "imagem": {
+   "alt": "Fotografía histórica de un aguador junto a una carreta con un gran barril en Chisináu.",
+   "legenda": "Aguador fotografiado en Chisináu durante el período de Besarabia bajo el Imperio Ruso."
+  }
+ },
+ "p:mda-independencia-transnistria-atual": {
+  "rotulo": "Independencia y el conflicto de Transnistria",
+  "regime": "república semipresidencialista independiente, con control efectivo que no se extiende a la margen oriental del Dniéster",
+  "textoMdx": "Moldavia declara su independencia en agosto de 1991, en medio del colapso de la Unión Soviética. La región de Transnistria, franja estrecha en la margen oriental del río Dniéster, de población mayoritariamente rusófona y nostálgica de lo soviético, declara su separación unilateral ya en 1990, temiendo una unificación con Rumanía.\n\nLa guerra de Transnistria, de 1992, breve pero sangrienta, terminó en un alto el fuego que dejó tropas rusas estacionadas en la región. Transnistria sigue siendo, décadas después, un territorio separatista congelado, sin reconocimiento internacional y efectivamente fuera del control del gobierno moldavo.\n\nMoldavia ha navegado décadas de equilibrio geopolítico entre las aspiraciones de integración europea y la influencia rusa persistente. La elección de la proeuropea Maia Sandu a la presidencia en 2020 y la concesión del estatus de país candidato a la Unión Europea en 2022 señalaron una reorientación hacia Occidente, acelerada por el temor regional provocado por la invasión rusa de la vecina Ucrania ese mismo año.",
+  "imagem": {
+   "alt": "Blindados y soldados en una calle urbana rodeada de edificios durante un conflicto armado.",
+   "legenda": "Fuerzas en Bender durante la guerra de Transnistria, en 1992, en el primer año de la Moldavia independiente."
+  }
+ },
+ "p:mda-principado-moldavia": {
+  "rotulo": "Principado de Moldavia",
+  "regime": "principado medieval, bajo soberanía otomana desde el siglo XVI",
+  "textoMdx": "El voivoda Bogdan I funda el Principado de Moldavia en 1359, territorio que originalmente se extendía desde los Cárpatos hasta el mar Negro. El reinado de Esteban el Grande, entre 1457 y 1504, marcó el apogeo de la resistencia militar moldava contra la expansión otomana, húngara y polaca, y sigue siendo una figura de reverencia nacional tanto para rumanos como para moldavos hasta hoy.\n\nEl principado se convirtió en vasallo tributario del Imperio Otomano a lo largo del siglo XVI, conservando su autonomía interna bajo esa soberanía durante cerca de tres siglos, gobernado por dinastías locales y luego por hospodares fanariotas griegos designados directamente por Estambul desde comienzos del siglo XVIII.\n\nLa guerra ruso-turca de 1806-1812 puso fin a esa continuidad territorial: el Tratado de Bucarest de 1812 cedió la mitad oriental del principado, Besarabia —territorio que corresponde aproximadamente a la actual República de Moldavia— al Imperio Ruso, mientras la mitad occidental restante siguió como Principado de Moldavia hasta unirse a Valaquia en 1859, formando la Rumanía moderna.",
+  "imagem": {
+   "alt": "Moneda medieval de plata con escudo moldavo en una cara y cruz estilizada en la otra.",
+   "legenda": "Grosso de plata de Esteban el Grande, acuñado hacia 1460 en el Principado de Moldavia."
+  }
+ },
+ "p:mda-uniao-romania-entreguerras": {
+  "rotulo": "Unión con Rumanía en el período de entreguerras",
+  "regime": "provincia del Reino de Rumanía",
+  "textoMdx": "Besarabia integró el Reino de Rumanía como provincia durante todo el período de entreguerras, mientras la Unión Soviética mantenía una reivindicación territorial no reconocida sobre el territorio, llegando a crear una república soviética autónoma moldava nominal en la margen oriental del río Dniéster, ya en territorio soviético, como reivindicación simbólica.\n\nEl protocolo secreto del Pacto Mólotov-Ribbentrop, de agosto de 1939, asignó Besarabia a la esfera de influencia soviética: la Unión Soviética emitió un ultimátum a Rumanía exigiendo su devolución en junio de 1940, y ocupó militarmente el territorio días después.",
+  "imagem": {
+   "alt": "Diputados del Sfatul Țării posan en varias filas frente a un edificio.",
+   "legenda": "Miembros del Sfatul Țării el 10 de diciembre de 1918, año de la unión de Besarabia con Rumanía."
+  }
+ }
+}

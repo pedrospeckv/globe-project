@@ -1,0 +1,47 @@
+{
+ "p:npl-guerra-civil-maoista-massacre-real": {
+  "rotulo": "Maoist Civil War and the Royal Massacre",
+  "regime": "constitutional monarchy in a prolonged civil war, shaken by the massacre of the royal family itself",
+  "textoMdx": "The Nepalese Civil War, a Maoist insurgency begun in 1996, lasted a decade and killed around seventeen thousand people over the course of the conflict.\n\nThe Royal Massacre of June 2001 sees Crown Prince Dipendra allegedly kill King Birendra, Queen Aishwarya and most of the immediate royal family before turning the gun on himself. The exact circumstances remain genuinely disputed and controversial to this day.\n\nKing Gyanendra, Birendra's brother, succeeds under a cloud of widespread public suspicion, and years later imposes increasingly autocratic direct rule. A massive popular uprising, the Jana Andolan of 2006, combined with a peace agreement that ended the Maoist insurgency that same year, paved the way for the complete abolition of the monarchy in 2008.",
+  "imagem": {
+   "alt": "A large crowd of Maoist supporters raises red flags during a demonstration in Kathmandu.",
+   "legenda": "Maoist supporters take part in a demonstration in Kathmandu in 2006, at the end of the Nepalese civil war."
+  }
+ },
+ "p:npl-monarquia-panchayat-democracia": {
+  "rotulo": "Monarchy, the Panchayat system and multiparty democracy",
+  "regime": "constitutional monarchy, later a “partyless” royal system imposed by palace coup",
+  "textoMdx": "A brief experiment in parliamentary democracy under a restored monarchy is cut short when King Mahendra carries out a palace coup in 1960. He establishes the restrictive “partyless” Panchayat system under direct royal control.\n\nThe pro-democracy Jana Andolan movement of 1990 forces the restoration of a multiparty constitutional monarchy, ending three decades of direct royal rule without competitive party representation.",
+  "imagem": {
+   "alt": "Jawaharlal Nehru talks with King Mahendra and members of the royal family in a palace hall.",
+   "legenda": "Jawaharlal Nehru visits the Nepalese royal palace in 1960, the year King Mahendra dissolved Parliament."
+  }
+ },
+ "p:npl-oligarquia-rana": {
+  "rotulo": "Rana Oligarchy",
+  "regime": "hereditary prime ministership exercising real power, under a monarchy reduced to a ceremonial role",
+  "textoMdx": "Jung Bahadur Rana seizes power de facto through the bloody Kot Massacre in 1846. He establishes a hereditary prime ministership that exercised real governing authority for over a century, while the kings of the Shah dynasty remained largely ceremonial figures.\n\nThe Rana regime pursues a deliberate policy of national isolation and extensive internal repression. Royal power was restored only through the revolution of 1950–1951, carried out with direct Indian support.",
+  "imagem": {
+   "alt": "Painted portrait of Jang Bahadur Rana in ornate military dress, with sword and decorations.",
+   "legenda": "Portrait of Jang Bahadur Rana painted in 1849, at the beginning of the Rana oligarchy."
+  }
+ },
+ "p:npl-republica-federal-atual": {
+  "rotulo": "Contemporary federal republic",
+  "regime": "democratic federal republic",
+  "textoMdx": "Nepal navigates the challenges of its new republican and federal structure amid frequent changes of government, but its multiparty democratic functioning is generally peaceful.\n\nA new constitution, promulgated in 2015, generates significant controversy and protest among the minority Madhesi communities of the southern plains, who feel inadequately represented by the new federal structure. That same year, a devastating earthquake killed thousands of people and extensively destroyed historic heritage, including parts of the architecture of the former Malla dynasty in the Kathmandu Valley.\n\nNepal continues to navigate persistent political instability alongside its dramatic transformation, within a single generation, from a Hindu monarchy to a secular federal republic.",
+  "imagem": {
+   "alt": "Voters form a long line outdoors in front of a polling station.",
+   "legenda": "Voters wait to vote in the first election of Nepal's Constituent Assembly, in 2008."
+  }
+ },
+ "p:npl-unificacao-shah-guerra-britanica": {
+  "rotulo": "Shah Unification and the Anglo-Nepalese War",
+  "regime": "kingdom unified by conquest, preserving independence despite military confrontation with British India",
+  "textoMdx": "Prithvi Narayan Shah, ruler of the small principality of Gorkha, launches a unification campaign from 1768. He conquers the sophisticated Kathmandu Valley, seat of the city-states of the Malla dynasty, and founds the modern Nepalese state.\n\n**The Anglo-Nepalese War, from 1814 to 1816, sees Nepal resist British expansionist pressure and cede territory through the Treaty of Sugauli. Crucially, however, it preserved its core national independence, becoming one of the few South Asian states never formally colonized**. This conflict also gave rise to the tradition of Gurkha soldiers serving in British military forces.",
+  "imagem": {
+   "alt": "Silver coin with Devanagari characters and raised geometric designs.",
+   "legenda": "Silver mohar of Prithvi Narayan Shah, dated 1763, on the eve of the unification of Nepal."
+  }
+ }
+}

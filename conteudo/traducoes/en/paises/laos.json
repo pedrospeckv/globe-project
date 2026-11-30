@@ -1,0 +1,47 @@
+{
+ "p:lao-guerra-civil-secreta": {
+  "rotulo": "Independence and the Secret War",
+  "regime": "constitutional monarchy in civil war, with territory extensively bombed by a foreign power without a formal declaration of war",
+  "textoMdx": "Lao independence rapidly plunges into civil war between the royal government in Vientiane, backed by the United States, and the communist Pathet Lao movement, backed by North Vietnam — a conflict that became inseparable from the Vietnam War, given the strategic importance of Lao territory for the North Vietnamese Ho Chi Minh Trail.\n\n**Between 1964 and 1973 the CIA conducts a secret bombing campaign over Laos without approval from the American Congress or broad public knowledge — more than two million tons of bombs dropped, making Laos, per capita, the most bombed country in military history**, with tens of thousands of civilian deaths and a legacy of unexploded ordnance that continued to kill and maim people decades after the end of the conflict.\n\n**The communist victory in Vietnam and Cambodia, in 1975, precipitates the final collapse of the Lao monarchy: the Pathet Lao takes total control of the country in December of that year, abolishing the monarchy and proclaiming the Lao People's Democratic Republic** — King Savang Vatthana and his family were sent to a reeducation camp, where they died in circumstances never officially clarified.",
+  "imagem": {
+   "alt": "Black-and-white photograph of armed Lao fighters gathered with an instructor on open ground.",
+   "legenda": "Vang Pao and Hmong fighters during military training in Laos, in 1960."
+  }
+ },
+ "p:lao-protetorado-frances": {
+  "rotulo": "French protectorate",
+  "regime": "French protectorate, integrated into the Indochinese Union",
+  "textoMdx": "The French administration treats Laos as a territory of secondary importance within the Indochinese Union, prioritizing investment and administrative development in Vietnam, more populous and economically more relevant — a relative neglect that left Laos, at the end of the colonial period, as the least developed territory in all of French Indochina.\n\n**A brief declaration of independence under Japanese sponsorship, in 1945, at the end of the Second World War, is reversed by the return of the French in the following months**, although it established a precedent and a political organization that Lao nationalist movements used in the independence negotiations of the following decade.\n\n**Full independence, obtained gradually between 1949 and 1953 through negotiation rather than direct armed confrontation, contrasts with the simultaneous Vietnamese experience**, although the young Lao state inherited, almost immediately, the tensions of the Cold War intensifying in the regional neighborhood.",
+  "imagem": {
+   "alt": "Black-and-white photograph of vendors and buyers seated beside goods in a street market.",
+   "legenda": "Market in Luang Prabang around 1900, at the start of the French protectorate."
+  }
+ },
+ "p:lao-reino-lan-xang": {
+  "rotulo": "Kingdom of Lan Xang",
+  "regime": "unified Buddhist monarchy",
+  "textoMdx": "Fa Ngum, a Lao prince raised at the Khmer court of Angkor, founds the kingdom of Lan Xang in 1353 — “Land of a Million Elephants” —, unifying for the first time the scattered Lao principalities along the Mekong River under a single authority, with Khmer military and religious support.\n\n**The kingdom achieves stability and commercial prosperity over the sixteenth and seventeenth centuries, located at a strategic trade position between China, Vietnam and Siam**, with the capital established successively at Luang Prabang and then Vientiane.\n\n**Internal succession disputes in the early eighteenth century permanently fragment the kingdom into three rival entities — Luang Prabang, Vientiane and Champasak —, which never reunified under a Lao authority of their own**, becoming easy prey to growing Siamese influence in the region in the following decades.",
+  "imagem": {
+   "alt": "Golden bronze sculpture of a seated Buddha, with one hand resting on the knee and the other in the lap.",
+   "legenda": "Seventeenth-century bronze Buddha, produced during the period of the Lan Xang kingdom."
+  }
+ },
+ "p:lao-reinos-fragmentados-vassalagem-siamesa": {
+  "rotulo": "Fragmented kingdoms under Siamese vassalage",
+  "regime": "three rival kingdoms, progressively subordinated as vassals of Siam",
+  "textoMdx": "The three fragmented Lao kingdoms — Luang Prabang, Vientiane and Champasak — pay growing tribute to Siam over the eighteenth century, losing effective autonomy even while preserving dynasties and local courts that were nominally independent.\n\n**The revolt of King Anouvong of Vientiane, in 1826–1828, a desperate attempt to reaffirm Lao independence against Siamese domination, ends in complete military disaster: Siamese forces destroy Vientiane almost entirely and deport much of its population to Siamese territory** — a founding trauma that Lao national memory recalled for generations as the lowest point of national sovereignty.\n\n**French pressure from neighboring Vietnamese Indochina, culminating in the Franco-Siamese crisis of 1893, forces Siam to cede the Lao territory to the French sphere of influence** — an episode of “gunboat diplomacy” that paradoxically saved the territorial existence of a distinct Laos, though under a new form of foreign colonial rule.",
+  "imagem": {
+   "alt": "Engraving of a wooden temple with a broad roof, surrounded by trees and small human figures.",
+   "legenda": "Wat Visoun, in Luang Prabang, drawn by Louis Delaporte during the Mekong expedition and published in 1885."
+  }
+ },
+ "p:lao-republica-popular-atual": {
+  "rotulo": "Lao People's Democratic Republic",
+  "regime": "one-party socialist republic",
+  "textoMdx": "The new communist regime imposes agricultural collectivization and extensive nationalization in its first years, provoking the exodus of a significant part of the country's educated and commercial elite — including much of the Hmong ethnic minority, which had fought alongside the Americans during the civil war and faced retaliation and prolonged persecution from the new government.\n\n**Market economic reforms, inspired by the Vietnamese Đổi Mới model, are introduced gradually from 1986 under the name “New Economic Mechanism”**, allowing real economic growth in the following decades without any corresponding political opening to the one-party system.\n\nIn the twenty-first century Laos becomes increasingly dependent on Chinese investment in infrastructure — including the high-speed railway opened in 2021 connecting the country to China — and on hydroelectric projects on the Mekong that generate growing environmental and diplomatic tension with downstream countries, Cambodia and Vietnam.",
+  "imagem": {
+   "alt": "Pathet Lao soldiers, in uniform and armed, pose as a group outdoors in front of vegetation.",
+   "legenda": "Pathet Lao soldiers in 1975, the year the Lao People's Democratic Republic was created."
+  }
+ }
+}
