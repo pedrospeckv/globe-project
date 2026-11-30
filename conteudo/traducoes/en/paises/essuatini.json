@@ -1,0 +1,29 @@
+{
+ "p:swz-monarquia-absoluta-atual": {
+  "rotulo": "Contemporary absolute monarchy",
+  "regime": "one of the last absolute monarchies in the world, with political parties formally banned",
+  "textoMdx": "Sobhuza II abolishes the constitution of the independence period in 1973, formally establishing government by royal decree and absolute monarchical authority — he died in 1982, after a long reign.\n\nKing Mswati III, crowned in 1986 after a period of regency, maintains the absolute monarchy to the present day — political parties remain formally banned, a situation that makes Eswatini one of the last absolute monarchies in the world.\n\n**Mswati III renames the country from Swaziland to Eswatini in 2018, seeking to assert a distinct African national identity and to avoid confusion with Switzerland — a unilateral move that drew criticism for lacking broad public consultation** — the pro-democracy movement gained strength from 2021 on, demanding constitutional reform and facing violent repression by the security forces, which killed dozens of protesters. The kingdom remains caught between the absolute monarchy and the domestic movement for democratic change.",
+  "imagem": {
+   "alt": "Mswati III sits on a platform, surrounded by participants in traditional dress at the Reed Dance.",
+   "legenda": "Mswati III during the 2006 Reed Dance, a ceremony associated with the Swazi monarchy."
+  }
+ },
+ "p:swz-protetorado-britanico": {
+  "rotulo": "British Protectorate",
+  "regime": "British protectorate, under the exceptionally long reign of a single monarch",
+  "textoMdx": "The territory remains under British colonial administration for more than six decades, while King Sobhuza II, crowned as early as 1921, reigned continuously throughout that entire period and well beyond — his reign extended for more than 82 years in all, one of the longest ever documented in world political history.\n\nFull independence was attained in September 1968, with Sobhuza II remaining at the head of the new independent state, as he had been at the head of the colonial protectorate itself for decades.",
+  "imagem": {
+   "alt": "Black-and-white portrait of Sobhuza II in traditional dress, with necklaces and a sash over one shoulder.",
+   "legenda": "Sobhuza II in 1945, when he governed the Swazi people within the British protectorate."
+  }
+ },
+ "p:swz-reino-suazi-dlamini": {
+  "rotulo": "Swazi Kingdom under the Dlamini dynasty",
+  "regime": "kingdom consolidated under a dynasty that remains on the throne to this day",
+  "textoMdx": "The Dlamini dynasty consolidates the Swazi kingdom over the eighteenth and early nineteenth centuries, above all under King Sobhuza I — his grandson Mswati II, whose very name gave the Swazi nation its name, expanded and consolidated the territory between 1840 and 1868.\n\nOver the second half of the nineteenth century, the kingdom faces pressure from two fronts — the expansion of the Boer Republic of the Transvaal and British colonial advance — in a period of overlapping and disputed territorial claims between the two powers.\n\nThe territory becomes a formal British protectorate in 1903, after a period of contested authority between rival Boer and British interests.",
+  "imagem": {
+   "alt": "Colorful map from 1897 with Swaziland highlighted between the South African Republic, Natal and Portuguese Africa.",
+   "legenda": "The 1897 map shows the Swazi kingdom surrounded by colonial powers and Boer republics."
+  }
+ }
+}

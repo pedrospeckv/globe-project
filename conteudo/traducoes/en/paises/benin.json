@@ -1,0 +1,38 @@
+{
+ "p:ben-daome-frances": {
+  "rotulo": "French Dahomey",
+  "regime": "French colony, known for the high proportion of trained civil servants",
+  "textoMdx": "The colony of French Dahomey, integrated into French West Africa, develops a relatively extensive educational system for regional colonial standards — training an unusually high proportion of civil servants who served for decades in colonial administrations throughout French West Africa, earning the territory the nickname “Latin Quarter of Africa.”\n\nThe nationalist movement grows over the postwar period, culminating in independence obtained in August 1960 — the country initially kept the colonial name Dahomey.",
+  "imagem": {
+   "alt": "Sellers and buyers occupy an open-air fish market in Porto-Novo, in front of low buildings.",
+   "legenda": "The fish market of Porto-Novo appears on a postcard produced around 1900, at the beginning of French Dahomey."
+  }
+ },
+ "p:ben-democracia-multipartidaria-atual": {
+  "rotulo": "Contemporary multiparty democracy",
+  "regime": "democratic republic, among the most institutionally stable in West Africa",
+  "textoMdx": "Kérékou loses the 1991 presidential election and peacefully hands over power — one of the first and most notable examples of an African former dictator accepting electoral defeat — returning to the presidency in a fully democratic manner in 1996, and respecting constitutional term limits when he definitively leaves office in 2006.\n\nBenin consolidated itself over the following decades as one of the most celebrated cases of peaceful democratic alternation in the region — a reputation that suffered some damage under Patrice Talon's presidency, starting in 2016, amid controversies over the exclusion of opposition parties from the 2019 legislative elections.\n\nDespite these recent tensions, Benin remains, on the whole, among the most institutionally resilient democracies in West Africa — a striking contrast with the extreme instability that had marked the first two decades of its independent history.",
+  "imagem": {
+   "alt": "Patrice Talon appears in a dark suit, white shirt and tie, looking at the camera.",
+   "legenda": "Patrice Talon is photographed in April 2016, at the start of his presidency of Benin."
+  }
+ },
+ "p:ben-instabilidade-daome-kerekou": {
+  "rotulo": "Dahomey's instability and the Kérékou regime",
+  "regime": "chronically unstable republic, later a single-party socialist republic",
+  "textoMdx": "Independent Dahomey becomes one of the most politically unstable states in Africa, with successive military coups and persistent disputes between rival power blocs over its first two decades — the nickname “sick man of West Africa” reflected this chronic turbulence.\n\nLieutenant Colonel Mathieu Kérékou seizes power in 1972 and, in 1975, proclaims the People's Republic of Benin, renaming the country after the historic Kingdom of Benin, which was actually located in neighboring Nigeria — a symbolic Pan-African choice without direct territorial continuity, echoing a logic similar to that adopted by Ghana and by Mali itself.\n\nMounting financial crisis and growing popular discontent force Kérékou to convene a historic National Conference in February 1990 — a largely peaceful process that stripped away most of his personal power and opened the way to multiparty democracy, becoming an influential model repeatedly cited in similar transitions throughout francophone Africa.",
+  "imagem": {
+   "alt": "Mathieu Kérékou appears in a dark military uniform and cap in a black-and-white photograph.",
+   "legenda": "Mathieu Kérékou is photographed during a visit to Romania in July 1976, a year after proclaiming the People's Republic of Benin."
+  }
+ },
+ "p:ben-reino-daome": {
+  "rotulo": "Kingdom of Dahomey",
+  "regime": "highly militarized monarchy, a regional power in the Atlantic slave trade",
+  "textoMdx": "The Kingdom of Dahomey consolidates around 1600 around its capital, Abomey, developing over the following centuries one of the most centralized and disciplined military apparatuses in pre-colonial West Africa.\n\nThe Dahomean army includes an elite regiment made up entirely of women warriors — the so-called “Dahomey Amazons” — one of the few regular female military units documented in pre-modern world history, feared both by African neighbors and by European colonial forces.\n\n**Dahomey becomes one of the main regional suppliers in the Atlantic slave trade, capturing and selling prisoners of war from neighboring peoples — a central economic role, yet morally disturbing, that sustained the kingdom's wealth and military power for generations**, until the Franco-Dahomean Wars of 1890 and 1892-1894 definitively defeated the forces of King Behanzin, who was exiled after the fall of the kingdom.",
+  "imagem": {
+   "alt": "Black-and-white engraving showing armed Dahomean women warriors gathered in formation.",
+   "legenda": "The first published depiction of the so-called Dahomey Amazons appeared in the work of Archibald Dalziel in 1793."
+  }
+ }
+}

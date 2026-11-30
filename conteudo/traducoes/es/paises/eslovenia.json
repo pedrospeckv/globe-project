@@ -1,0 +1,38 @@
+{
+ "p:svn-carantania": {
+  "rotulo": "Ducado eslavo de Carantania",
+  "regime": "principado eslavo, luego ducado vasallo del Imperio franco",
+  "textoMdx": "Carantania, formada por tribus eslavas asentadas en la región alpina oriental desde el siglo VI, emerge como uno de los primeros principados eslavos documentados de Europa, con una estructura política propia centrada en la actual Carintia austríaca y el norte de la Eslovenia actual.\n\n**La conversión al cristianismo, promovida desde mediados del siglo VIII bajo influencia bávara y franca, acompaña la pérdida gradual de autonomía política del principado.** La ceremonia de entronización de los duques carantanos, realizada en lengua eslava sobre una piedra ritual — la llamada Piedra del Príncipe —, sobrevivió como símbolo mucho después de que Carantania perdiera su independencia efectiva, y fue invocada por los movimientos nacionales eslovenos del siglo XIX como prueba de una antigua estatalidad eslava.\n\n**La incorporación definitiva al Imperio franco, hacia 828, bajo Luis el Piadoso, extingue la autonomía política carantana**, dando inicio a más de mil años en los que los territorios de habla eslovena permanecieron fragmentados entre distintos ducados y provincias del Sacro Imperio Romano Germánico y, después, de la monarquía de los Habsburgo — Carintia, Carniola, Estiria — sin constituir una unidad política propia hasta el siglo XX.",
+  "imagem": {
+   "alt": "Vitrina de museo con pequeños objetos metálicos, fragmentos y piezas arqueológicas dispuestos alrededor de textos explicativos.",
+   "legenda": "Hallazgos del siglo VIII de Molzbichl, en la región histórica de Carantania, conservados en el Museo Carantana."
+  }
+ },
+ "p:svn-iugoslavia-socialista": {
+  "rotulo": "República socialista dentro de la Yugoslavia de Tito",
+  "regime": "república socialista federativa, de partido único",
+  "textoMdx": "Eslovenia se convierte en la más próspera y étnicamente homogénea de las repúblicas yugoslavas, con una economía industrial y comercial orientada históricamente hacia Europa central — ventaja que se tradujo, a lo largo de las décadas socialistas, en un nivel de vida sistemáticamente superior al de las demás repúblicas.\n\n**La cercanía cultural y económica con la vecina Austria e Italia mantiene a Eslovenia relativamente abierta a las influencias occidentales durante el período socialista**, más que el resto de Yugoslavia — apertura que alimentó, en los años 1980, un movimiento de opinión pública favorable a una mayor autonomía y a una eventual separación de la federación.\n\n**La crisis económica y el creciente centralismo serbio de los años 1980, bajo Milošević, alarman a la dirigencia eslovena, que pasa a defender abiertamente una reforma confederal de Yugoslavia** — propuesta rechazada por Belgrado, lo que llevó a Eslovenia a organizar un plebiscito de independencia en diciembre de 1990, aprobado por más del 88% de los votantes, decisión que la colocó en rumbo de colisión con el ejército federal.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de un gran desfile del Primero de Mayo, con banderas yugoslavas y multitudes en las aceras.",
+   "legenda": "Desfile del Primero de Mayo en Liubliana, en 1960, durante el período de la Yugoslavia socialista."
+  }
+ },
+ "p:svn-ocupacao-particao": {
+  "rotulo": "Eslovenia ocupada y dividida entre Alemania, Italia y Hungría",
+  "regime": "territorio anexado y dividido entre tres potencias ocupantes",
+  "textoMdx": "La invasión del Eje, en abril de 1941, da lugar a la partición directa del territorio esloveno entre Alemania, Italia y Hungría — anexión territorial directa, sin siquiera la fachada de un Estado títere local, política de ocupación inusualmente dura incluso según los estándares de la Europa ocupada.\n\n**La ocupación alemana en Estiria y en la Alta Carniola incluye una política deliberada de germanización, con deportaciones masivas de la población eslovena y reclutamiento forzado para el ejército alemán**, mientras que la zona italiana de la Baja Carniola practica una represión más convencional contra el movimiento de resistencia creciente.\n\n**El Frente de Liberación esloveno, dominado por los comunistas pero que incluye otras corrientes antifascistas, organiza una de las resistencias más eficaces de la Europa ocupada en relación con el tamaño de la población**, con un territorio extenso bajo control partisano ya en 1943 — contribución que garantizó a Eslovenia una posición de relativa importancia en la futura Yugoslavia socialista, y la recuperación, en la posguerra, de la región costera de Trieste, disputada con Italia y resuelta de forma definitiva solo en 1975.",
+  "imagem": {
+   "alt": "Un cartel en negro, blanco y rojo muestra a un combatiente armado avanzando sobre una esvástica rota.",
+   "legenda": "Cartel partisano “Muerte al fascismo, libertad al pueblo”, producido en la Eslovenia ocupada en 1941."
+  }
+ },
+ "p:svn-reino-iugoslavia": {
+  "rotulo": "Eslovenia en el Reino de Yugoslavia",
+  "regime": "provincia dentro de una monarquía centralizada de dinastía serbia",
+  "textoMdx": "Tras más de un milenio sin estatalidad propia, los territorios eslovenos — Carniola, partes de Estiria y de Carintia — se unen en 1918, primero al efímero Estado de los Eslovenos, Croatas y Serbios, y luego al Reino liderado por la dinastía serbia, entrando por primera vez en un Estado que reconocía formalmente una identidad eslovena distinta.\n\n**El Tratado de Saint-Germain de 1919 y el plebiscito de Carintia de 1920 fijan la frontera norte de Eslovenia, dejando una parte significativa de la población de habla eslovena del lado austríaco** — territorio que Eslovenia nunca recuperó, y cuya minoría eslovena en Austria persiste, reducida, hasta hoy.\n\n**La relativa distancia geográfica y cultural de Eslovenia respecto de Belgrado genera menos conflicto político directo que el observado en la relación serbocroata del mismo período**, aunque la centralización del reino limita igualmente la autonomía eslovena — situación que cambió con la invasión del Eje en 1941, que dividió el pequeño territorio esloveno entre tres potencias ocupantes diferentes.",
+  "imagem": {
+   "alt": "Vista panorámica en blanco y negro de Liubliana, con tejados, torres y colinas al fondo.",
+   "legenda": "Liubliana vista desde el monte Rožnik entre 1920 y 1923, durante el Reino de Serbios, Croatas y Eslovenos."
+  }
+ }
+}

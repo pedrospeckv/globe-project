@@ -1,0 +1,47 @@
+{
+ "p:svn-carantania": {
+  "rotulo": "Slavic Duchy of Carantania",
+  "regime": "Slavic principality, later a vassal duchy of the Frankish Empire",
+  "textoMdx": "Carantania, formed by Slavic tribes settled in the eastern Alpine region from the 6th century, emerges as one of the first documented Slavic principalities in Europe, with its own political structure centered on present-day Austrian Carinthia and northern Slovenia.\n\n**Conversion to Christianity, promoted from the mid-8th century under Bavarian and Frankish influence, accompanies the gradual loss of the principality's political autonomy.** The enthronement ceremony of the Carantanian dukes, performed in the Slavic language on a ritual stone — the so-called Prince's Stone — survived as a symbol long after Carantania lost effective independence, and was invoked by Slovene national movements of the 19th century as proof of ancient Slavic statehood.\n\n**The definitive incorporation into the Frankish Empire, around 828, under Louis the Pious, extinguishes Carantanian political autonomy**, beginning more than a thousand years in which the Slovene-speaking territories remained fragmented among different duchies and provinces of the Holy Roman Empire and later of the Habsburg monarchy — Carinthia, Carniola, Styria — without forming a political unit of their own until the 20th century.",
+  "imagem": {
+   "alt": "A museum display case holds small metal objects, fragments and archaeological pieces arranged around explanatory texts.",
+   "legenda": "8th-century finds from Molzbichl, in the historical region of Carantania, preserved at the Carantana Museum."
+  }
+ },
+ "p:svn-independencia": {
+  "rotulo": "Independent Republic of Slovenia",
+  "regime": "parliamentary republic",
+  "textoMdx": "The Slovenian declaration of independence, in June 1991, provokes a military reaction from the Yugoslav People’s Army, but the so-called Ten-Day War ends quickly with a federal withdrawal — Slovenia’s ethnic homogeneity, the absence of a significant Serb minority to defend, and the geographic distance from Belgrade make the territory of little strategic interest to Milošević, who was already concentrating attention on Croatia.\n\n**Slovenia emerges from the breakup of Yugoslavia as the republic most quickly integrated into the West**, becoming the first of the successor states to join the European Union and NATO, both in 2004, and the eurozone in 2007 — a trajectory without parallel among the other Yugoslav republics, benefiting from the absence of a prolonged war on its territory.\n\n**The dispute over the “erased” — about 25,000 residents, mostly from other Yugoslav republics, administratively removed from the Slovenian residents’ register in 1992 without notification — remains an open wound of the transition**, partially acknowledged by the Slovenian Constitutional Court and by the European Court of Human Rights as a violation, with reparation still incomplete decades later.",
+  "imagem": {
+   "alt": "Slovenian police officers and civilians lead surrendered Yugoslav soldiers along a road next to a border sign.",
+   "legenda": "Soldiers of the Yugoslav People’s Army surrendered during the Ten-Day War, in 1991."
+  }
+ },
+ "p:svn-iugoslavia-socialista": {
+  "rotulo": "Socialist republic within Tito's Yugoslavia",
+  "regime": "federal socialist republic, one party",
+  "textoMdx": "Slovenia becomes the most prosperous and ethnically homogeneous of the Yugoslav republics, with an industrial and commercial economy historically oriented toward Central Europe — an advantage that translated, over the socialist decades, into a standard of living systematically higher than that of the other republics.\n\n**Slovenia's cultural and economic proximity to neighboring Austria and Italy keeps it relatively open to Western influences during the socialist period**, more than the rest of Yugoslavia — an openness that fueled, in the 1980s, a public opinion movement favoring greater autonomy and eventual secession from the federation.\n\n**The economic crisis and growing Serbian centralism of the 1980s, under Milošević, alarm the Slovene leadership, which begins openly advocating a confederal reform of Yugoslavia** — a proposal rejected by Belgrade, leading Slovenia to organize an independence plebiscite in December 1990, approved by more than 88% of voters, a decision that put it on a collision course with the federal army.",
+  "imagem": {
+   "alt": "Black-and-white photograph of a large May Day parade, with Yugoslav flags and crowds lining the sidewalks.",
+   "legenda": "May Day parade in Ljubljana, in 1960, during the period of socialist Yugoslavia."
+  }
+ },
+ "p:svn-ocupacao-particao": {
+  "rotulo": "Occupied Slovenia, divided among Germany, Italy and Hungary",
+  "regime": "territory annexed and divided among three occupying powers",
+  "textoMdx": "The Axis invasion in April 1941 results in the direct partition of Slovene territory among Germany, Italy and Hungary — outright territorial annexation, without even the facade of a local puppet state, an occupation policy unusually harsh even by the standards of occupied Europe.\n\n**German occupation in Styria and Upper Carniola includes a deliberate policy of Germanization, with mass deportations of the Slovene population and forced recruitment into the German army**, while the Italian zone in Lower Carniola practices more conventional repression against the growing resistance movement.\n\n**The Slovene Liberation Front, dominated by communists but including other antifascist currents, organizes one of the most effective resistances in occupied Europe relative to the size of the population**, with extensive territory under partisan control already in 1943 — a contribution that secured Slovenia a relatively prominent position in the future socialist Yugoslavia, and the postwar recovery of the coastal region of Trieste, disputed with Italy and definitively resolved only in 1975.",
+  "imagem": {
+   "alt": "A black, white and red poster shows an armed fighter advancing over a broken swastika.",
+   "legenda": "Partisan poster “Death to Fascism, Freedom to the People,” produced in occupied Slovenia in 1941."
+  }
+ },
+ "p:svn-reino-iugoslavia": {
+  "rotulo": "Slovenia in the Kingdom of Yugoslavia",
+  "regime": "province within a centralized monarchy led by the Serbian dynasty",
+  "textoMdx": "After more than a millennium without its own statehood, the Slovene territories — Carniola, parts of Styria and Carinthia — unite in 1918, first with the short-lived State of Slovenes, Croats and Serbs, and then with the Kingdom led by the Serbian dynasty, entering for the first time a state that formally recognized a distinct Slovene identity.\n\n**The Treaty of Saint-Germain of 1919 and the 1920 Carinthian plebiscite fix Slovenia's northern border, leaving a significant part of the Slovene-speaking population on the Austrian side** — territory that Slovenia never recovered, and whose Slovene minority in Austria persists, reduced, to this day.\n\n**Slovenia's relative geographic and cultural distance from Belgrade produces less direct political conflict than was observed in Serbo-Croatian relations in the same period**, although the kingdom's centralization equally limits Slovene autonomy — a situation that changed with the Axis invasion of 1941, which divided the small Slovene territory among three different occupying powers.",
+  "imagem": {
+   "alt": "Black-and-white panoramic view of Ljubljana, with rooftops, towers and hills in the background.",
+   "legenda": "Ljubljana seen from Rožnik Hill between 1920 and 1923, during the Kingdom of Serbs, Croats and Slovenes."
+  }
+ }
+}

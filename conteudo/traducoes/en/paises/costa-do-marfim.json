@@ -1,0 +1,38 @@
+{
+ "p:civ-colonizacao-francesa": {
+  "rotulo": "French Colonization",
+  "regime": "French colony within French West Africa",
+  "textoMdx": "France proclaims a formal colony over Ivory Coast in 1893, a territory without a unified pre-colonial state tradition, inhabited by dozens of distinct ethnic groups organized into kingdoms and smaller regional chiefdoms, such as the former Kong kingdom to the north.\n\nThe colonial economy developed around cocoa and coffee plantations, cultivated mostly through forced labour in the first decades. Félix Houphouët-Boigny, himself a wealthy African planter, emerged as a trade union leader and then as a central political figure, founding the African Democratic Rally in 1946, a pan-African movement that brought together nationalist leaders from across French West Africa.\n\nIndependence, achieved in August 1960, found Ivory Coast among the most economically developed colonies in the region, thanks to its already consolidated agricultural exports, the foundation on which Houphouët-Boigny built decades of subsequent growth.",
+  "imagem": {
+   "alt": "A colonial courthouse and residential houses line a dirt road in Bingerville.",
+   "legenda": "The courthouse and residences of Bingerville appear on a postcard produced between 1900 and 1910."
+  }
+ },
+ "p:civ-crise-ivoirite-golpes-guerras-civis": {
+  "rotulo": "The Crisis of “Ivoirité” and the Civil Wars",
+  "regime": "state fragmented by a political dispute over national identity, divided into two successive civil wars",
+  "textoMdx": "The succession dispute after Houphouët-Boigny’s death introduced the divisive concept of “ivoirité”, a criterion of national authenticity that systematically excluded populations from the north, of immigrant or Muslim origin, from full political citizenship, notably barring Alassane Ouattara’s presidential candidacy on grounds of alleged foreign ancestry.\n\nThe first successful military coup in Ivorian history, in 1999, ended decades of political stability. The First Ivorian Civil War, between 2002 and 2007, split the country between a south controlled by the government and a north under rebel control, despite successive fragile peace agreements, including the Linas-Marcoussis agreement of 2003.\n\nThe post-electoral crisis of 2010–2011 became the most devastating: President Laurent Gbagbo refused to recognize his internationally certified electoral defeat to Ouattara, triggering a second civil war that ended only with a French and UN military intervention and Gbagbo’s capture in April 2011. Transferred to the International Criminal Court, he was eventually acquitted of all charges in 2019, a rare verdict in the court’s history.",
+  "imagem": {
+   "alt": "Laurent Gbagbo speaks before microphones, wearing a dark suit and striped tie.",
+   "legenda": "Laurent Gbagbo is photographed in October 2007, between the two Ivorian civil wars."
+  }
+ },
+ "p:civ-houphouet-boigny-milagre-marfinense": {
+  "rotulo": "The Houphouët-Boigny Era and the “Ivorian Miracle”",
+  "regime": "dominant-party presidential republic under a single leader for more than three decades",
+  "textoMdx": "Félix Houphouët-Boigny governs independent Ivory Coast for 33 consecutive years, maintaining an exceptionally close relationship with the former metropole, France, a model of post-colonial cooperation that became known throughout the region as “Françafrique”.\n\nEconomic growth sustained by cocoa exports, of which the country became the world’s largest producer, financed the so-called “Ivorian miracle”: a relative stability and prosperity that attracted massive labour immigration from poorer neighbouring countries, above all Burkina Faso, a demographic shift that fuelled explosive political tensions decades later.\n\nIn his home town of Yamoussoukro, Houphouët-Boigny built the Basilica of Our Lady of Peace, one of the largest churches in the world, a monument whose cost was controversial given the persistent poverty of much of the population. He died in office in December 1993, without a clearly prepared successor.",
+  "imagem": {
+   "alt": "Félix Houphouët-Boigny presents decorations to David Ben-Gurion and Golda Meir during a ceremony in Jerusalem.",
+   "legenda": "Houphouët-Boigny visits Israel in July 1962, in the early years of the so-called Ivorian miracle."
+  }
+ },
+ "p:civ-ouattara-estabilizacao-atual": {
+  "rotulo": "The Ouattara Era and Stabilization",
+  "regime": "presidential republic, recovering economically and politically after the civil war",
+  "textoMdx": "Alassane Ouattara leads economic recovery and political stabilization over the following decade, repositioning Ivory Coast among the fastest-growing economies in West Africa.\n\nThe pursuit of a controversial third presidential term in 2020, made possible by a technical reinterpretation by the constitutional court of term limits, provoked protests and violence, although on a smaller scale than the crisis a decade earlier.\n\n**Ivory Coast remains the world’s largest cocoa producer, an industry facing international scrutiny over child labour practices in its supply chain**, a challenge the country seeks to balance against its renewed reputation for stability and leadership in regional growth.",
+  "imagem": {
+   "alt": "Alassane Ouattara speaks at a press conference, with Barack Obama and other African leaders in the background.",
+   "legenda": "Alassane Ouattara attends a meeting at the White House in July 2011, after taking office as president."
+  }
+ }
+}

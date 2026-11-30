@@ -1,0 +1,38 @@
+{
+ "p:zaf-apartheid": {
+  "rotulo": "Apartheid",
+  "regime": "republic under a formal and comprehensive system of racial segregation",
+  "textoMdx": "The National Party, victorious in the 1948 election, formalizes and systematically intensifies racial segregation in a comprehensive system known as apartheid — laws requiring racial classification, restrictions on movement through internal passes, mass forced removals, and the creation of segregated territorial “homelands” for Black populations.\n\nThe Sharpeville massacre, in 1960, when police kill 69 peaceful protesters against the pass laws, provokes growing international condemnation and leads the African National Congress to adopt armed struggle — Nelson Mandela was arrested in 1962, sentenced to life imprisonment in 1964, and remained imprisoned for 27 years.\n\n**The Soweto student uprising of 1976, suppressed with lethal violence that kills hundreds of young protesters, intensifies growing international isolation through economic sanctions and sports and cultural boycotts** — President F. W. de Klerk begins a negotiated transition in 1990, releasing Mandela and legalizing the ANC, ending four decades of institutionalized apartheid rule.",
+  "imagem": {
+   "alt": "Beach sign in English, Afrikaans and Zulu restricts access to white people.",
+   "legenda": "A sign in Durban, photographed in 1989, makes explicit the racial segregation imposed by apartheid."
+  }
+ },
+ "p:zaf-colonia-cabo-holandesa-britanica": {
+  "rotulo": "Dutch and British Cape Colony",
+  "regime": "Dutch refreshment station, then British colony, with independent Boer republics formed in the interior",
+  "textoMdx": "The Dutch East India Company establishes a refreshment station at the Cape in 1652 under Jan van Riebeeck — a settlement that attracted permanent European colonists, the future Boers, and extensively enslaved local populations and people imported from Southeast Asia.\n\nBritain takes the Cape permanently in 1806, prompting the Great Trek of the Boers into the interior from 1836 — Afrikaner settlers fleeing British rule and the abolition of slavery founded the independent republics of Orange and Transvaal.\n\nThe Anglo-Zulu War of 1879 includes the notable Zulu victory at Isandlwana before the final British defeat destroyed the kingdom of Shaka — while the Anglo-Boer Wars, especially the second, between 1899 and 1902, saw Britain employ concentration camps against Boer civilians, killing tens of thousands, a grim precursor to practices repeated in conflicts of the following century.",
+  "imagem": {
+   "alt": "Panoramic view shows buildings of Cape Town spread out before the silhouette of Table Mountain.",
+   "legenda": "Cape Town and Table Mountain appear in a photograph published in 1896, during British rule."
+  }
+ },
+ "p:zaf-democracia-pos-apartheid-atual": {
+  "rotulo": "Post-apartheid democracy",
+  "regime": "multiracial democratic republic",
+  "textoMdx": "The first multiracial elections in South African history, in April 1994, elect Nelson Mandela president — the Truth and Reconciliation Commission, led by Archbishop Desmond Tutu, investigated crimes of the apartheid era through a process of amnesty conditional on public confession, a model that influenced transitional justice processes around the world in the following decades.\n\nThe deep economic inequality inherited from apartheid persisted, intact, long after the political transformation — the African National Congress maintained continuous electoral dominance for three decades, even amid systemic corruption scandals under President Jacob Zuma, known as “state capture.”\n\nCyril Ramaphosa takes office in 2018 promising to fight that corruption — but the 2024 elections mark the first time since 1994 that the ANC has lost an absolute parliamentary majority, forcing the formation of a government of national unity in coalition with opposition parties.",
+  "imagem": {
+   "alt": "Nelson Mandela shakes hands with Bill and Hillary Clinton in front of the White House during an official reception.",
+   "legenda": "Nelson Mandela is received at the White House in October 1994, months after taking office as president of a democratic South Africa."
+  }
+ },
+ "p:zaf-uniao-sul-africana": {
+  "rotulo": "Union of South Africa",
+  "regime": "self-governing British dominion, under a racially restrictive franchise since its founding",
+  "textoMdx": "The Union of South Africa, formed in 1910 by uniting the four former colonies and republics, is born already under an electoral structure that excludes the vast majority of the Black population from full voting rights — a constitutional inequality present since the founding of the state itself, not introduced only decades later.\n\nThe Natives Land Act of 1913 confines Black legal land ownership to between just 7 and 13% of the national territory — one of the most drastic territorial dispossessions ever imposed by formal legislation in any country, and the structural basis on which apartheid was built decades later.",
+  "imagem": {
+   "alt": "Eleven members of the first South African cabinet pose in two rows, wearing dark suits.",
+   "legenda": "The first cabinet of the Union of South Africa poses in 1910 under the leadership of Louis Botha."
+  }
+ }
+}

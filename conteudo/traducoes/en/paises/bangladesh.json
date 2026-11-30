@@ -1,0 +1,38 @@
+{
+ "p:bgd-guerra-libertacao": {
+  "rotulo": "Bangladesh Liberation War",
+  "regime": "national liberation movement at war with the Pakistani army",
+  "textoMdx": "The denial of Mujib's electoral mandate triggers the Bangladesh Liberation War. The Pakistani army's Operation Searchlight launches a campaign of extreme violence against Bengali civilians, intellectuals and, in particular, the Hindu minority.\n\nEstimates of the dead vary controversially between three hundred thousand and three million people, with mass rape systematically employed as a weapon of war against hundreds of thousands of women — one of the most extensively documented episodes of gender-based violence in armed conflict in the twentieth century.\n\nThe Indian military intervention in December 1971 defeats the Pakistani forces in just two weeks, securing Bangladesh's independence.",
+  "imagem": {
+   "alt": "A. A. K. Niazi signs a document at a table, surrounded by Jagjit Singh Aurora and other military officers.",
+   "legenda": "The signing of the Pakistani surrender in Dhaka, on 16 December 1971, ends the Bangladesh Liberation War."
+  }
+ },
+ "p:bgd-hasina-khaleda-democracia-atual": {
+  "rotulo": "Democracy under Hasina and Khaleda, and the 2024 uprising",
+  "regime": "democratic parliamentary republic, under decades of political rivalry between two family dynasties",
+  "textoMdx": "The democratic transition of 1990-1991 inaugurates a bitter political rivalry between Sheikh Hasina, Mujib's daughter at the head of the Awami League, and Khaleda Zia, Zia's widow at the head of the Bangladesh Nationalist Party. The “Rival Begums” dominated Bangladeshi politics for more than three decades, through alternating, often contested and occasionally violent periods in government.\n\nDespite this persistent political instability, Bangladesh achieved significant economic development over this period, sustained above all by the garment export industry, which became the central pillar of the national economy.\n\n**Hasina's increasingly long and authoritarian government, uninterrupted since 2009, was marked by significant democratic backsliding and the suppression of political opposition, even amid continued economic growth. Massive student protests against public-sector job quotas, in mid-2024, escalated dramatically into a broader anti-government uprising that forced Hasina to flee to India in August of that year, after fifteen consecutive years in power.** Nobel Peace Prize laureate and microcredit pioneer Muhammad Yunus led the subsequent interim government, tasked with leading the country toward new elections and institutional reform.",
+  "imagem": {
+   "alt": "A large crowd of students fills an avenue carrying placards and flags during a demonstration.",
+   "legenda": "Students protest in July 2024 during the movement for reform of the quota system in Bangladesh."
+  }
+ },
+ "p:bgd-independencia-instabilidade-golpes": {
+  "rotulo": "Independence and the instability of coups",
+  "regime": "presidential republic, marked by political assassinations and successive military coups",
+  "textoMdx": "Sheikh Mujibur Rahman, the founding leader of the new nation, is assassinated along with most of his family in a brutal military coup in 1975. Only his daughters, Sheikh Hasina and Sheikh Rehana, survive, as they were abroad at the time of the attack.\n\nYears of military rule followed under Ziaur Rahman, himself assassinated in 1981, and then under Hussain Muhammad Ershad, whose authoritarian government persisted through much of the 1980s.",
+  "imagem": {
+   "alt": "Ziaur Rahman appears in a suit and tie in a black-and-white photograph, looking to the side.",
+   "legenda": "President Ziaur Rahman is photographed in April 1979, during the period of military governments and coups."
+  }
+ },
+ "p:bgd-paquistao-oriental": {
+  "rotulo": "East Pakistan",
+  "regime": "eastern wing of Pakistan, geographically separated and politically marginalized by the western power center",
+  "textoMdx": "The region becomes East Pakistan after the Partition of 1947, separated from West Pakistan by more than 1,600 kilometers of Indian territory — despite being home to the numerical majority of the total Pakistani population, it suffered persistent political, economic and cultural marginalization at the hands of the western-dominated establishment.\n\nThe Language Movement of 1952, resisting the imposition of Urdu as the sole official language to the detriment of Bengali, becomes the founding moment of Bengali nationalism — an episode that UNESCO honored decades later by designating 21 February International Mother Language Day.\n\nSheikh Mujibur Rahman’s Awami League wins a decisive majority in the 1970 Pakistani general election, but the West Pakistani establishment refuses to hand over power — a denial that precipitated the definitive rupture between the two wings of the country.",
+  "imagem": {
+   "alt": "Black-and-white photograph shows female students marching in a line beside the Dhaka Medical College.",
+   "legenda": "Students march in Dhaka on 21 February 1952 during the Bengali Language Movement."
+  }
+ }
+}

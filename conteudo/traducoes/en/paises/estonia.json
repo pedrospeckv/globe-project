@@ -1,0 +1,47 @@
+{
+ "p:est-estonia-sovietica": {
+  "rotulo": "Estonian Soviet Socialist Republic",
+  "regime": "single-party Soviet socialist republic",
+  "textoMdx": "Massive Russian-speaking immigration, deliberately promoted by Soviet industrialization policy, reduces the proportion of ethnic Estonians in the country: from more than 90% before the war to just over 60% by the end of the Soviet period, with Tallinn and the industrial northeast particularly russified.\n\n**The Singing Revolution, between 1987 and 1991, takes its name from the mass demonstrations that combined political protest with traditional choral singing at large festivals.** It was a peaceful expression of national resistance that culminated in Estonia’s participation in the Baltic Way of August 1989, a human chain uniting the three Baltic capitals.\n\n**Estonia declares the restoration of its independence in August 1991, during the collapse of the conservative coup in Moscow**, becoming the first of the Baltic republics to obtain formal recognition from Soviet authorities, weeks later from Russia itself under Yeltsin.",
+  "imagem": {
+   "alt": "Nighttime crowd fills the stands of the Tallinn Song Festival Grounds, lit by points of light and flags.",
+   "legenda": "Nighttime song festival in Tallinn, in 1988, during the Singing Revolution."
+  }
+ },
+ "p:est-imperio-russo": {
+  "rotulo": "Estonia within the Russian Empire",
+  "regime": "Baltic governorates of the Russian Empire, under the social dominance of the Baltic German nobility",
+  "textoMdx": "The Treaty of Nystad, of 1721, formally transfers Estonia from Swedish rule to the Russian Empire at the end of the Great Northern War. The period is still remembered with relative affection in local popular memory, in contrast to later eras. The local Baltic German nobility, however, preserved extensive social and administrative privileges under the new sovereign.\n\n**Serfdom is abolished in the Baltic provinces between 1816 and 1819, decades before the rest of the Russian Empire**, although without land redistribution that would immediately benefit the freed Estonian peasantry, who remained largely without property of their own for decades.\n\n**The Estonian National Awakening, from the mid-nineteenth century on, flourishes through choral and literary societies. The first Estonian Song Festival, in 1869, gathered thousands of participants and became a continuous national tradition to this day**, surviving even Soviet repression as a cultural expression of identity that was tolerated.",
+  "imagem": {
+   "alt": "Colorized historical photograph shows the rooftops and towers of old Reval seen from an elevated point.",
+   "legenda": "General view of Reval, present-day Tallinn, between 1890 and 1900, under the Russian Empire."
+  }
+ },
+ "p:est-independencia-atual": {
+  "rotulo": "Independent Estonia",
+  "regime": "parliamentary republic",
+  "textoMdx": "In the 1990s Estonia adopts liberal economic reforms that are particularly rapid and radical by regional standards: its own currency as early as 1992, accelerated privatization and a flat-tax fiscal policy. It earns a reputation as the “Baltic tiger” for its striking economic growth.\n\n**Estonia’s pioneering role in digital government, including nationwide electronic voting as early as 2005 and a comprehensive digital identity system, has made the small country an international reference in digitalized public administration**, a trajectory deliberately contrasted with the Soviet image of analog and inefficient bureaucracy.\n\n**The “Bronze Soldier” disturbances, in 2007, provoked by the removal of a Soviet monument from central Tallinn, include the first large-scale cyberattacks attributed to Russia against the digital infrastructure of an entire country**, an episode that consolidated Estonia’s reputation as a target and, at the same time, as a reference in cybersecurity. Accession to the European Union and NATO in 2004, and to the euro in 2011, completes the trajectory of Western integration sought as a guarantee of security.",
+  "imagem": {
+   "alt": "Vertical campaign placard with the word ‘Jah’ prominently displayed and symbols favoring European integration.",
+   "legenda": "Poster for a “yes” vote in the Estonian referendum on joining the European Union, in 2003."
+  }
+ },
+ "p:est-ocupacoes-guerra": {
+  "rotulo": "Soviet and Nazi occupations",
+  "regime": "territory successively occupied by Soviet and then German administration",
+  "textoMdx": "The first Soviet occupation culminates, in June 1941, in the mass deportation of thousands of Estonians, entire families including children, to Siberia, days before the German invasion abruptly interrupts the initial Soviet occupation.\n\n**The Nazi occupation almost completely exterminates the small but historic Estonian Jewish community, and Estonia is declared “free of Jews,” judenfrei, by the occupation administration as early as 1942**, one of the first European regions to receive this Nazi classification.\n\n**The Soviet return in 1944 provokes a new wave of mass deportations, including the operation of March 1949 that deported more than twenty thousand people in a few days**, on charges of collaboration with the armed partisan resistance, which persisted, on a reduced scale, until the middle of the following decade.",
+  "imagem": {
+   "alt": "Black-and-white photograph of civilians gathered on a Tallinn street before German soldiers and vehicles.",
+   "legenda": "Reception of German troops in Tallinn during the occupation of 1941."
+  }
+ },
+ "p:est-primeira-republica": {
+  "rotulo": "First Republic of Estonia",
+  "regime": "parliamentary republic, later an authoritarian presidential regime from 1934",
+  "textoMdx": "Estonian independence, proclaimed in February 1918 and effectively won after war against Soviet forces and against the German-Baltic militia Landeswehr, is recognized by Soviet Russia in the Treaty of Tartu of 1920. Moscow later celebrated that treaty, ironically, as a legal precedent when it again recognized Estonian independence in 1991.\n\n**The land reform of 1919 expropriates the vast estates of the former Baltic German nobility without compensation, redistributing land to tens of thousands of Estonian peasant families**, one of the most radical agrarian reforms in interwar Europe, and one that consolidated popular support for the young republic.\n\n**A preventive coup led by Konstantin Päts in 1934, to prevent an electoral victory of a far-right movement, installs an authoritarian regime that lasted until the Soviet ultimatum of June 1940**, a consequence of the secret protocol of the Molotov-Ribbentrop Pact, which annexed Estonia as a Soviet republic months later.",
+  "imagem": {
+   "alt": "Crowd gathered in front of a building with a balcony while men read a public proclamation.",
+   "legenda": "Reading of Estonia’s declaration of independence in Pärnu, on February 23, 1918."
+  }
+ }
+}

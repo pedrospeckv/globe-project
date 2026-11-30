@@ -33,6 +33,21 @@ export const ROTULO_GENERO: Record<z.infer<typeof GeneroObra>, string> = {
   oral: "tradição oral",
 };
 
+/** O mesmo rótulo de gênero nos três idiomas da interface. */
+export const ROTULO_GENERO_POR_IDIOMA: Record<"pt" | "en" | "es", Record<z.infer<typeof GeneroObra>, string>> = {
+  pt: ROTULO_GENERO,
+  en: {
+    romance: "novel", conto: "short story", poesia: "poetry", epopeia: "epic", teatro: "drama",
+    ensaio: "essay", cronica: "chronicle", memorias: "memoir", carta: "letter",
+    sagrado: "sacred text", oral: "oral tradition",
+  },
+  es: {
+    romance: "novela", conto: "cuento", poesia: "poesía", epopeia: "epopeya", teatro: "teatro",
+    ensaio: "ensayo", cronica: "crónica", memorias: "memorias", carta: "carta",
+    sagrado: "texto sagrado", oral: "tradición oral",
+  },
+};
+
 /**
  * Uma obra literária que marcou um período de um país.
  *

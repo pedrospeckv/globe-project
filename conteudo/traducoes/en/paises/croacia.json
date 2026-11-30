@@ -1,0 +1,56 @@
+{
+ "p:hrv-estado-independente": {
+  "rotulo": "Independent State of Croatia under the Ustaše",
+  "regime": "fascist single-party puppet state, under the military protection of the Axis",
+  "textoMdx": "The proclamation of the Independent State of Croatia, days after the Axis invasion in April 1941, handed power to Ante Pavelić and the Ustaše movement, a minority even among Croatian nationalists until then, but favoured by Germany and Italy as an instrument of control over territory that included all of present-day Bosnia and Herzegovina.\n\n**The Ustaše regime conducted a campaign of extermination against the Serb minority, as well as Jews and Roma, through a network of concentration camps, the most notorious being Jasenovac.** Historical estimates of the number of Serb victims vary widely, from tens of thousands to several hundred thousand; this numerical dispute persisted as a source of political tension between Serbs and Croats decades later, including during the Yugoslav wars of the 1990s.\n\n**The communist partisan resistance, led by the Croat Josip Broz Tito, gained growing strength in Croatian territory from 1943**, attracting both Croats and local Serbs horrified by Ustaše violence, and emerging as the dominant force in the liberation of the territory in 1945. That victory allowed Tito to rebuild Yugoslavia as a federation, with Croatia among its constituent republics.",
+  "imagem": {
+   "alt": "Ante Pavelić speaks surrounded by young people in uniform from the Ustaše movement.",
+   "legenda": "Ante Pavelić addresses the Ustaše Youth in Zagreb in September 1941."
+  }
+ },
+ "p:hrv-independencia-consolidacao": {
+  "rotulo": "Independence, the Homeland War and Democratic Consolidation",
+  "regime": "parliamentary republic",
+  "textoMdx": "The Croatian declaration of independence in June 1991 triggered immediate war against the Yugoslav People’s Army, increasingly controlled from Belgrade, and against local Serb forces that proclaimed their own “Republic of Serbian Krajina” on Croatian territory. The conflict, which Croatia calls the Homeland War, was marked by the devastating siege of Vukovar in 1991 and the bombardment of Dubrovnik, a historic city with no significant military value.\n\n**Operation Storm, in August 1995, retook the Krajina in a few days and provoked the exodus of virtually the entire Serb population of the region**, an operation that Croatia celebrates as the decisive victory of the war of independence, and which human rights organizations and the Hague Tribunal investigated for crimes committed against fleeing Serb civilians, although the Croatian general responsible was eventually acquitted on appeal.\n\n**Tuđman’s death in 1999, and his party’s electoral defeat the following year, paved the way for democratic reforms and a firmer European rapprochement.** Cooperation with the Hague Tribunal, including the handover of indicted Croatian generals, became a central condition for progress in accession negotiations.\n\n**Croatia joined the European Union in 2013, its most recent accession to date, and the eurozone in 2023**, completing a trajectory of two decades since the end of the war. But the country continues to deal with the demographic consequences of the Serb exodus of 1995 and with periodic tensions in its relationship with Serbia over the memory of the war.",
+  "imagem": {
+   "alt": "A torn Yugoslav flag remains among destroyed buildings and rubble in Vukovar.",
+   "legenda": "Vukovar appears devastated in November 1991 after the siege during the Croatian war of independence."
+  }
+ },
+ "p:hrv-iugoslavia-socialista": {
+  "rotulo": "Socialist Republic within Tito’s Yugoslavia",
+  "regime": "federal socialist republic, one party",
+  "textoMdx": "Croatia became the second-largest republic of federal Yugoslavia, with a significant Serb minority concentrated in the Krajina region — a direct legacy of the Habsburg military settlement against the Ottomans, centuries earlier — which became decisive in the war of independence of the 1990s.\n\n**The Croatian Spring of 1971, a movement for greater cultural and economic autonomy within the federation, was suppressed by Tito, who purged the Croatian party leadership.** The constitution of 1974, paradoxically, expanded the autonomy of the Yugoslav republics in general, including mechanisms that decades later facilitated Croatia’s own secession.\n\n**Tito’s death in 1980 removed the figure who reconciled Yugoslavia’s national tensions through personal authority, and the economic crisis of the 1980s deepened discontent.** The rise of Franjo Tuđman and the Croatian Democratic Union, with a nationalist platform openly commemorating symbols of the Independent State period, alarmed the local Serb minority, which organized its own armed autonomy in the Krajina even before Croatia’s formal declaration of independence.",
+  "imagem": {
+   "alt": "Cover of the newspaper Večernji list featuring headlines and portraits of Croatian communist leaders.",
+   "legenda": "The edition of 13 December 1971 announces the resignations of the Croatian communist leadership after the suppression of the Croatian Spring."
+  }
+ },
+ "p:hrv-reino-iugoslavia": {
+  "rotulo": "Croatia in the Kingdom of Yugoslavia",
+  "regime": "province within a centralized Serbian monarchy",
+  "textoMdx": "Croatia entered the new Yugoslav kingdom as its most economically developed region, but politically subordinated to a centralized structure that the Croatian political leadership, headed by Stjepan Radić’s Croatian Peasant Party, regarded as Serbian domination disguised as South Slavic unity.\n\n**The assassination of Radić and other Croatian deputies in the Belgrade parliament in 1928 definitively radicalized the Croatian national movement.** The royal dictatorship that followed in 1929 suppressed Croatian autonomy even further, feeding both the moderate wing of the Peasant Party, which sought a negotiated agreement, and the terrorist Ustaše organization, founded in exile by Ante Pavelić with support from fascist Italy and revisionist Hungary.\n\n**The Cvetković–Maček Agreement of August 1939 finally created an autonomous Croatian Banovina within Yugoslavia**, a belated concession that partly satisfied moderate Croatian demands, but came only a few months before the Second World War rendered any internal Yugoslav arrangement irrelevant, the Axis invasion of April 1941 dismantling the state completely.",
+  "imagem": {
+   "alt": "Stjepan Radić sits at the center of a group of men gathered outdoors.",
+   "legenda": "Stjepan Radić visits Cernik in May 1926, two years before he was shot in the Yugoslav parliament."
+  }
+ },
+ "p:hrv-reino-medieval": {
+  "rotulo": "Medieval Kingdom of Croatia",
+  "regime": "independent medieval monarchy",
+  "textoMdx": "The coronation of Tomislav as king around 925, recognized by a papal letter, marks the unification of the former Croatian principalities of Pannonia and Dalmatia into a single kingdom, one of the first Slavic kingdoms recognized by Western Christendom, situated on the border between the Byzantine and Frankish spheres of influence.\n\n**The medieval Croatian kingdom maintained its independence for nearly two centuries**, a period in which it consolidated its own institutions, coinage and diplomatic relations with the papacy and Venice, contesting control of the Dalmatian coastal cities with the Republic of Venice, a commercial rival that became a permanent presence on the Croatian coast for the following centuries.\n\n**The death of King Zvonimir in 1089, without a clear heir, plunged the kingdom into a succession crisis that neighbouring Hungary exploited.** The Hungarian king Ladislaus I invaded and occupied part of Croatian territory, and his successor Coloman formalized, in 1102, a personal union between the Hungarian and Croatian crowns through the agreement known as the Pacta Conventa, which later Croatian historiography interpreted as a union between equals, and Hungarian historiography as submission.",
+  "imagem": {
+   "alt": "A light stone plaque bears lines of medieval inscription in Glagolitic script.",
+   "legenda": "The Baška tablet, produced around 1100, records in Glagolitic the name of the Croatian king Zvonimir."
+  }
+ },
+ "p:hrv-uniao-hungria-habsburgo": {
+  "rotulo": "Union with Hungary and then the Habsburgs",
+  "regime": "kingdom in personal union with Hungary, later a crown territory of the Habsburgs within Austria-Hungary",
+  "textoMdx": "The union with Hungary, although it nominally preserved distinct Croatian institutions — the assembly called the Sabor and the title of ban as governor — progressively subordinated Croatia to decisions made in Budapest, a relationship that grew strained over the following centuries without ever breaking completely until 1918.\n\n**The Ottoman advance in the sixteenth century sharply reduced the territory effectively controlled by Croatia**, forcing the Croatian nobility to seek protection from the Austrian Habsburgs, who assumed the Hungarian-Croatian crown in 1527. The military frontier organized by the Habsburgs against the Ottomans, settled by Serb refugees with special military privileges, created a persistent Serbian enclave in Croatian territory that generated ethnic tension centuries later.\n\n**The Croatian-Hungarian Compromise of 1868, following the model of the Austro-Hungarian agreement of the previous year, granted Croatia limited internal autonomy within the Kingdom of Hungary**, an arrangement that did not satisfy and fed a growing Croatian national movement, articulated by figures such as Bishop Josip Juraj Strossmayer, who promoted the ideal of South Slavic unity as an alternative to Hungarian subordination.\n\n**The dissolution of Austria-Hungary in October 1918 allowed the Croatian Sabor to declare union with Serbia and Slovenia**, forming the short-lived State of Slovenes, Croats and Serbs before its rapid merger, in December of the same year, with the Kingdom led by the Serbian dynasty. The decision, taken under pressure from Italian territorial threats, was remembered by later Croatian historiography as hasty and poorly negotiated.",
+  "imagem": {
+   "alt": "A painting shows deputies gathered in the Croatian parliament in an ornate chamber.",
+   "legenda": "An 1885 painting depicts the 1848 session of the Croatian Sabor under Habsburg rule."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "p:eri-administracao-britanica-federacao-etiope": {
+  "rotulo": "Administración británica y la federación con Etiopía",
+  "regime": "administración militar británica, luego federación autónoma con Etiopía",
+  "textoMdx": "La administración militar británica gobierna Eritrea durante más de una década tras la derrota italiana, período en el que las potencias internacionales debaten intensamente el futuro estatus del territorio — sin un consenso claro entre la independencia plena, la integración con Etiopía u otras alternativas propuestas.\n\nLa Resolución 390 de la Asamblea General de la ONU, de 1952, establece la federación de Eritrea con Etiopía bajo la corona de Haile Selassie, preservando un parlamento y un gobierno eritreos autónomos dentro de la estructura federal.\n\n**Haile Selassie erosiona progresivamente esa autonomía a lo largo de la década siguiente, hasta culminar en la anexión unilateral de 1962, que declara a Eritrea simple provincia etíope y extingue por completo la federación** — decisión que precipitó de inmediato un movimiento armado de independencia eritrea, ya en gestación desde las primeras señales de erosión autonómica.",
+  "imagem": {
+   "alt": "Vehículos militares y soldados del Ejército indio avanzan por un camino de montaña hacia Asmara.",
+   "legenda": "Tropas y vehículos se dirigen a Asmara en mayo de 1941, al inicio de la ocupación británica de Eritrea."
+  }
+ },
+ "p:eri-colonia-italiana": {
+  "rotulo": "Colonia italiana",
+  "regime": "colonia italiana, la primera posesión africana de la Italia unificada",
+  "textoMdx": "Italia proclama la colonia de Eritrea en 1890, uniendo territorios costeros del mar Rojo adquiridos a lo largo de la década anterior — la primera colonia africana de la Italia recién unificada, que dio al territorio un nombre derivado del griego para “mar Rojo”.\n\n**La administración colonial italiana invierte de manera desproporcionada en infraestructura urbana en la capital, Asmara, que llegó a conocerse como “Pequeña Roma” por su arquitectura modernista y art déco, excepcional para una ciudad colonial africana** — legado arquitectónico que sobrevivió prácticamente intacto hasta ser reconocido como Patrimonio de la Humanidad por la UNESCO décadas después.\n\n**Eritrea sirve como principal base logística y militar para la invasión italiana de Etiopía en 1935-1936, y luego para la breve unificación de África Oriental Italiana** — la derrota italiana en la Segunda Guerra Mundial puso fin al dominio colonial en 1941, y la ocupación británica asumió la administración militar temporal.",
+  "imagem": {
+   "alt": "Vista en blanco y negro de Asmara que muestra una amplia avenida flanqueada por edificios, postes y algunos árboles.",
+   "legenda": "Asmara en la década de 1930, cuando la administración italiana ampliaba la capital colonial eritrea."
+  }
+ },
+ "p:eri-guerra-independencia": {
+  "rotulo": "Guerra de independencia",
+  "regime": "movimiento de liberación nacional en guerra prolongada contra Etiopía",
+  "textoMdx": "La guerra de independencia eritrea, iniciada en 1961, se extendió durante treinta años ininterrumpidos — una de las guerras más largas de la historia africana moderna, librada al principio por el Frente de Liberación de Eritrea y, progresivamente, por el Frente Popular de Liberación de Eritrea, que emergió como la fuerza dominante del movimiento.\n\nEl FPLE construye, en la región montañosa del Sahel, una extensa infraestructura subterránea de hospitales, escuelas y talleres — una sociedad paralela casi completamente autosuficiente que sostuvo la resistencia armada durante décadas sin un apoyo externo sustancial de las superpotencias.\n\nLa victoria final, en 1991, se produce en coordinación directa con las fuerzas del Frente de Liberación del Pueblo Tigray etíope: ambos frentes toman Asmara y Adís Abeba casi simultáneamente, derribando al mismo tiempo el dominio etíope sobre Eritrea y el propio régimen del Derg en Adís Abeba.",
+  "imagem": {
+   "alt": "Combatientes del Frente Popular de Liberación de Eritrea posan juntos, algunos con fusiles.",
+   "legenda": "Combatientes del FPLE aparecen en una fotografía tomada entre 1973 y la década de 1980, durante la guerra de independencia."
+  }
+ },
+ "p:eri-independencia-isaias-atual": {
+  "rotulo": "Independencia bajo Isaias Afwerki",
+  "regime": "república de partido único, bajo uno de los regímenes más cerrados y represivos del mundo",
+  "textoMdx": "La independencia de Eritrea, confirmada por referéndum en 1993 con más del 99% de los votos, lleva al poder a Isaias Afwerki, líder histórico del FPLE, que gobernó de forma ininterrumpida las décadas siguientes sin implementar jamás la constitución redactada en 1997 ni celebrar ninguna elección nacional.\n\nEl servicio militar nacional obligatorio y de duración indefinida, impuesto a prácticamente toda la población joven, ha sido clasificado por relatores de la ONU como una forma de trabajo forzado — sistema que impulsó un éxodo masivo de refugiados eritreos, entre las mayores poblaciones de solicitantes de asilo del mundo en relación con el tamaño del país.\n\n**La guerra etíope-eritrea de 1998-2000 y el estancamiento de “ni guerra ni paz” que se prolongó durante casi dos décadas se resolvieron finalmente con el acuerdo de paz de 2018 con el nuevo primer ministro etíope, Abiy Ahmed** — pero Eritrea se involucró, pocos años después, en la guerra de Tigré en Etiopía a partir de 2020, con tropas eritreas acusadas por organizaciones internacionales de participar en masacres y violencia sexual sistemática contra civiles tigriños.",
+  "imagem": {
+   "alt": "Isaias Afwerki habla ante micrófonos en una rueda de prensa, con saco oscuro y camisa clara.",
+   "legenda": "Isaias Afwerki participa de una rueda de prensa en Asmara en diciembre de 2002, nueve años después de la independencia."
+  }
+ }
+}

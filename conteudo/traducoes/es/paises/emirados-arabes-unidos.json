@@ -1,0 +1,20 @@
+{
+ "p:are-diversificacao-global-atual": {
+  "rotulo": "Diversificación económica y proyección global",
+  "regime": "federación bajo la presidencia de Abu Dabi, con Dubái como centro comercial y financiero global diversificado",
+  "textoMdx": "Dubái se transforma, a lo largo de los años 2000, en un centro financiero, comercial y turístico global — el Burj Khalifa, inaugurado en 2010, se convierte en el edificio más alto del mundo, símbolo de la ambición emiratí de diversificación económica.\n\n**La crisis financiera global de 2008-2009 expone la fragilidad del modelo de crecimiento de Dubái, basado en deuda inmobiliaria especulativa, y exige un rescate financiero sustancial de Abu Dabi para evitar el colapso** — episodio que reforzó la interdependencia práctica entre los dos principales emiratos de la federación.\n\n**Mohamed bin Zayed asume el control efectivo de Abu Dabi y de la federación en su conjunto durante la larga enfermedad de su hermano Jalifa, y se convierte en presidente formal en 2022** — bajo su liderazgo, los Emiratos adoptan una política exterior cada vez más asertiva, que incluye intervenciones militares en Libia y Yemen, y normalizan las relaciones diplomáticas con Israel mediante los Acuerdos de Abraham en 2020, los primeros de cualquier Estado del Golfo.",
+  "imagem": {
+   "alt": "Una vista aérea muestra el Burj Khalifa elevándose muy por encima de los edificios y las vías urbanas de Dubái.",
+   "legenda": "El Burj Khalifa visto desde el aire en septiembre de 2010, año de su inauguración como el edificio más alto del mundo."
+  }
+ },
+ "p:are-fundacao-federacao-zayed": {
+  "rotulo": "Fundación de la federación bajo el jeque Zayed",
+  "regime": "federación de siete emiratos bajo una monarquía hereditaria compartida",
+  "textoMdx": "Seis de los siete emiratos forman los Emiratos Árabes Unidos en diciembre de 1971, y Ras al-Jaima se une pocos meses después — el jeque Zayed bin Sultán Al Nahyan, gobernante de Abu Dabi, asume la presidencia federal, cargo que la familia Al Nahyan ha ocupado de forma ininterrumpida desde entonces.\n\n**Zayed invierte generosamente la riqueza petrolera de Abu Dabi en infraestructura básica compartida entre los emiratos menos ricos, promoviendo una integración nacional genuina a pesar de las rivalidades tribales históricas** — al mismo tiempo, Dubái, bajo el jeque Rashid, desarrolla el puerto de Jebel Ali y una infraestructura comercial ambiciosa, anticipándose a una estrategia de diversificación que redujo su dependencia del petróleo mucho antes que sus vecinos.\n\n**Zayed muere en 2004, tras 33 años consecutivos como presidente federal, y le sucede su hijo Jalifa** — transición que preservó la estabilidad institucional de la joven federación, incluso ante la inmensa transformación económica y demográfica que el país experimentó en las décadas siguientes.",
+  "imagem": {
+   "alt": "El jeque Zayed firma un documento sobre una mesa mientras el jeque Rashid y otras autoridades siguen la ceremonia.",
+   "legenda": "El jeque Zayed firma el acuerdo que creó los Emiratos Árabes Unidos el 2 de diciembre de 1971."
+  }
+ }
+}

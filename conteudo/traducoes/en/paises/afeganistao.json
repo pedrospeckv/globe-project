@@ -1,0 +1,47 @@
+{
+ "p:afg-golpes-invasao-sovietica-guerra-civil": {
+  "rotulo": "Coups, the Soviet invasion and the civil war",
+  "regime": "republic, then communist government under Soviet occupation, then a state fragmented by civil war among mujahideen factions",
+  "textoMdx": "Daoud’s republic is overthrown by the Saur Revolution in 1978, installing a communist government whose violent internal factional struggle provoked direct Soviet military intervention in December 1979.\n\nThe Soviet-Afghan War, from 1979 to 1989, becomes a Cold War proxy conflict, with the mujahideen receiving support from the United States, Pakistan and Saudi Arabia — a conflict that contributed to the collapse of the Soviet Union and shaped the experience of figures such as Osama bin Laden.\n\nThe Soviet withdrawal in 1989 does not end the conflict: Najibullah’s communist government survived until 1992, when the country plunged into civil war between rival mujahideen factions — chaos that created the conditions for the rise of the Taliban movement.",
+  "imagem": {
+   "alt": "Group of armed Afghan mujahideen poses in a rocky landscape, wearing traditional clothing and ammunition bandoliers.",
+   "legenda": "Mujahideen loyal to Mohammad Yunus Khalis, photographed in October 1987, during the war against the Soviet occupation."
+  }
+ },
+ "p:afg-grande-jogo-emirado": {
+  "rotulo": "The Great Game and the Emirate of Afghanistan",
+  "regime": "emirate, central field of dispute between the British and Russian empires",
+  "textoMdx": "Afghanistan becomes the central stage of the “Great Game,” the geopolitical rivalry between the British Empire, fearing a Russian advance on India, and the Russian Empire, expanding across Central Asia. The First Anglo-Afghan War, from 1839 to 1842, ends in British military disaster: of roughly 16,500 people in the retreat from Kabul, only one survivor reached Jalalabad.\n\nAbdur Rahman Khan, the “Iron Emir,” consolidates modern borders and central authority between 1880 and 1901 with British subsidies. The Durand Line, drawn in 1893 as the border with British India, divided Pashtun territories and generated persistent tension with what would become Pakistan.\n\nThe Third Anglo-Afghan War, in 1919, though brief, forces Britain to recognize full Afghan independence in foreign policy — ending decades of indirect British control over the country’s external relations.",
+  "imagem": {
+   "alt": "Black-and-white studio portrait shows Sher Ali Khan seated at the center, surrounded by Prince Abdullah Jan and Afghan chiefs.",
+   "legenda": "Emir Sher Ali Khan, his heir and Afghan chiefs, photographed in 1869."
+  }
+ },
+ "p:afg-imperio-durrani": {
+  "rotulo": "Durrani Empire",
+  "regime": "empire that founded the modern Afghan state",
+  "textoMdx": "Ahmad Shah Durrani, a former commander in Nader Shah’s Persian army, founds in 1747 the empire that Afghan historiography regards as the founding state of the modern nation — an expansion that stretched from Iran to Kashmir and to the gates of Delhi, making it one of the largest Islamic empires of its time.\n\nAhmad Shah is still celebrated as the “father of the nation” of Afghanistan, a title that reflects the founding role attributed to his reign in the formation of the contemporary Afghan state.\n\nThe death of Ahmad Shah in 1772 opens decades of succession disputes and territorial fragmentation among his heirs — a weakening that left Afghanistan vulnerable to the rivalry between the British and Russian empires, which intensified over the following century.",
+  "imagem": {
+   "alt": "Photograph shows the obverse and reverse of a gold coin covered in Persian inscriptions and ornamental motifs.",
+   "legenda": "Gold mohur of Ahmad Shah Durrani, minted in Multan in 1755."
+  }
+ },
+ "p:afg-independencia-monarquia-reformas": {
+  "rotulo": "Independence and the reformist monarchy",
+  "regime": "constitutional monarchy, with modernization attempts of varying pace and success",
+  "textoMdx": "King Amanullah Khan leads modernizing reforms — expanded women’s rights, secular education, changes to dress codes — which provoked a violent conservative backlash and his deposition in 1929.\n\nZahir Shah reigned for four decades, from 1933 to 1973, a period of relative stability and cautious modernization, often remembered with nostalgia as a “golden age” of comparative peace before the decades of conflict that followed.\n\nZahir Shah is deposed in a bloodless coup by his cousin Daoud Khan in 1973, who declares a republic — ending four decades of reign and the Afghan monarchy as an active political institution.",
+  "imagem": {
+   "alt": "Amanullah Khan and Gaston Doumergue ride in an open carriage, surrounded by guards and a crowd in Paris.",
+   "legenda": "King Amanullah Khan with French President Gaston Doumergue in Paris, January 1928."
+  }
+ },
+ "p:afg-taliban-guerra-eua-atual": {
+  "rotulo": "The Taliban, the US war and present-day Afghanistan",
+  "regime": "Islamic emirate under the Taliban, interrupted by two decades of international intervention",
+  "textoMdx": "The Taliban take Kabul in 1996, imposing a strict interpretation of Islamic law — banning music, restricting women’s education and employment — and hosting the leadership of al-Qaeda, including Osama bin Laden, whose planning of the September 11, 2001 attacks partly took place on Afghan soil.\n\nThe US-led invasion in October 2001 topples the Taliban within weeks — two decades of international intervention and state-building under the governments of Hamid Karzai and then Ashraf Ghani faced a Taliban insurgency throughout the period.\n\n**The 2020 Doha Agreement set a timetable for US withdrawal — the August 2021 withdrawal saw the Taliban retake control of the entire country within days, with Ghani’s government fleeing and Kabul falling without resistance.** The Taliban has since reimposed Islamic government, including renewed restrictions on women and girls — banned from secondary and university education and from most employment — and remains without broad international recognition as a legitimate government, amid a persistent humanitarian and economic crisis.",
+  "imagem": {
+   "alt": "Armed Taliban fighters stand in the bed of a pickup truck on a street in Kabul.",
+   "legenda": "Taliban fighters in Kabul on August 17, 2021, two days after the capture of the capital."
+  }
+ }
+}

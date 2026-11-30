@@ -1,0 +1,56 @@
+{
+ "p:alb-dominio-otomano": {
+  "rotulo": "Dominio otomano y despertar nacional",
+  "regime": "sanjacados y luego vilayatos del Imperio otomano",
+  "textoMdx": "Bajo dominio otomano durante más de cuatro siglos, el territorio albanés experimentó una conversión sustancial al islam — hoy mayoría religiosa del país —, aunque se mantuvieron minorías católicas en el norte y ortodoxas en el sur, y suministró al propio Imperio otomano numerosos administradores y grandes visires de origen albanés, incluida la poderosa dinastía de los Köprülü.\n\n**La Liga de Prizren, fundada en 1878 como reacción directa a las pérdidas territoriales que el Congreso de Berlín imponía a zonas de población albanesa, marca el inicio del movimiento nacional albanés moderno** — una organización que buscaba inicialmente la autonomía dentro del propio Imperio otomano, no la independencia plena, pero que evolucionó hacia una reivindicación nacionalista más amplia en las décadas siguientes.\n\n**El declive final del poder otomano en los Balcanes, que culmina en las guerras balcánicas de 1912-1913, crea a la vez oportunidad y amenaza: mientras Serbia, Montenegro y Grecia avanzan sobre territorio albanés, los líderes nacionales proclaman la independencia en Vlorë, en noviembre de 1912**, con el propósito de preservar la existencia de un Estado propio antes de que el territorio fuera repartido por completo entre los vecinos vencedores.",
+  "imagem": {
+   "alt": "Grabado en color que muestra guerreros albaneses con trajes tradicionales y armas largas.",
+   "legenda": "Guerreros albaneses representados en un grabado de 1820, durante el dominio otomano."
+  }
+ },
+ "p:alb-independencia-instabilidade": {
+  "rotulo": "Independencia, inestabilidad y el reinado de Zog",
+  "regime": "principado, luego república presidencialista, luego monarquía bajo Ahmet Zogu",
+  "textoMdx": "La independencia albanesa, reconocida internacionalmente por la Conferencia de Londres de 1913 pero con fronteras que dejaron fuera del nuevo Estado a una población albanesa significativa — sobre todo en Kosovo, asignado a Serbia —, comienza bajo el príncipe alemán Guillermo de Wied, cuyo reinado duró solo seis meses antes de colapsar con el estallido de la Primera Guerra Mundial.\n\n**La ocupación por múltiples ejércitos extranjeros durante la guerra — austrohúngaro, italiano, francés, serbio — deja a Albania prácticamente sin un gobierno central efectivo durante años**, situación que solo se estabiliza gradualmente en la década de 1920 bajo el liderazgo cada vez más autoritario de Ahmet Zogu.\n\n**Zogu se proclama primer presidente de la república en 1925 y luego rey, como Zog I, en 1928, consolidando un régimen personal apoyado financiera y militarmente por la Italia fascista** — una dependencia creciente que hizo al país vulnerable a la presión italiana directa; la economía albanesa siguió siendo, a lo largo de todo el período, la más pobre y menos desarrollada de los Balcanes.",
+  "imagem": {
+   "alt": "Ismail Qemali pronuncia un discurso desde un balcón ante partidarios reunidos en Vlorë.",
+   "legenda": "Ismail Qemali habla en Vlorë en 1912, año de la declaración de independencia albanesa."
+  }
+ },
+ "p:alb-liga-lezhe": {
+  "rotulo": "Liga de Lezhë bajo Skanderbeg",
+  "regime": "confederación militar de príncipes albaneses",
+  "textoMdx": "Gjergj Kastrioti, conocido como Skanderbeg, antiguo rehén otomano que había desertado del ejército del sultán, une a los príncipes albaneses rivales en la Liga de Lezhë, en 1444, formando un frente común contra el avance otomano en los Balcanes — una alianza que resistió, con notable éxito, campañas militares otomanas repetidas durante más de dos décadas.\n\n**Skanderbeg obtiene victorias sucesivas contra ejércitos otomanos superiores en número, incluso contra el propio sultán Mehmed II, conquistador de Constantinopla en 1453**, y se convierte en una figura celebrada en la cristiandad europea como baluarte contra el avance turco, con apoyo ocasional, aunque inconstante, de Venecia y del papado.\n\n**La muerte de Skanderbeg, en 1468, elimina el liderazgo que mantenía unida a la resistencia albanesa fragmentada**, y las últimas fortalezas resistentes caen bajo dominio otomano en 1479 — el inicio de más de cuatro siglos de dominio directo que borró, durante generaciones, la memoria política de la breve unidad albanesa del siglo XV, aunque Skanderbeg siguió siendo un símbolo nacional invocado siglos después por el movimiento independentista.",
+  "imagem": {
+   "alt": "Yelmo metálico atribuido a Skanderbeg, con banda dorada, rosetas y una cabeza de cabra en la parte superior.",
+   "legenda": "Yelmo decorativo atribuido a Skanderbeg y datado hacia 1460, durante la resistencia de la Liga de Lezhë."
+  }
+ },
+ "p:alb-ocupacao-italiana-alema": {
+  "rotulo": "Ocupación italiana y luego alemana",
+  "regime": "protectorado anexado a la corona italiana, luego ocupación alemana directa desde 1943",
+  "textoMdx": "La Italia fascista invade Albania en abril de 1939, meses antes de desencadenar la Segunda Guerra Mundial, depone a Zog — que huye al exilio — y une formalmente la corona albanesa con la italiana bajo Víctor Manuel III, en una anexión que sirvió de base para la invasión italiana de Grecia al año siguiente.\n\n**La resistencia albanesa se organiza en su mayoría bajo liderazgo comunista, unificada en el Movimiento de Liberación Nacional a partir de 1942 bajo Enver Hoxha**, que consolidó el control sobre las demás facciones de resistencia, incluidos los grupos nacionalistas rivales, a lo largo de la guerra.\n\n**La capitulación italiana de septiembre de 1943 traspasa el control del territorio a la ocupación alemana directa, que se retiró solo en noviembre de 1944 bajo la presión de la guerrilla partisana** — Albania se convirtió, entre los países europeos ocupados, en uno de los pocos liberados mayoritariamente por fuerzas de resistencia interna, sin una intervención decisiva de los ejércitos aliados regulares en su territorio.",
+  "imagem": {
+   "alt": "Documento de viaje albanés de 1940, con sellos, timbres y texto impreso en dos páginas.",
+   "legenda": "Salvoconducto emitido por el Reino de Albania en abril de 1940 para viajar a la Italia fascista."
+  }
+ },
+ "p:alb-republica-popular-hoxha": {
+  "rotulo": "República Popular bajo Enver Hoxha",
+  "regime": "república socialista de partido único, estalinista, progresivamente aislacionista",
+  "textoMdx": "A partir de 1944, Enver Hoxha establece uno de los regímenes comunistas más rígidos de Europa, manteniéndose en el poder durante cuatro décadas mediante sucesivas purgas contra rivales reales o imaginarios dentro del propio partido.\n\n**La ruptura con la Yugoslavia de Tito, en 1948, es seguida por la ruptura con la Unión Soviética en 1961, cuando Hoxha se niega a seguir la desestalinización de Jrushchov, y finalmente por la ruptura con China, en 1978, tras el acercamiento chino a Estados Unidos** — una secuencia de rupturas que dejó a Albania sin ningún aliado externo, en la situación más extrema de autoaislamiento entre los países comunistas del mundo.\n\n**El régimen construye cientos de miles de búnkeres de hormigón por todo el territorio — símbolo físico de la paranoia de seguridad del Estado —, prohíbe formalmente cualquier práctica religiosa a partir de 1967, declarando al país el primer Estado oficialmente ateo del mundo, y restringe severamente los viajes y la información del exterior**, manteniendo a la población en un aislamiento casi completo respecto del resto del continente hasta finales de los años 1980.\n\n**La muerte de Hoxha en 1985 no altera de inmediato el sistema, pero la presión económica y el ejemplo de las revoluciones de 1989 en Europa del Este llevan a protestas estudiantiles crecientes**, lo que obliga al régimen a permitir, en 1990 y 1991, las primeras elecciones multipartidistas de la historia albanesa desde la independencia.",
+  "imagem": {
+   "alt": "Enver Hoxha aparece con uniforme militar frente a una pared de piedra, en una fotografía en blanco y negro.",
+   "legenda": "Enver Hoxha es fotografiado durante el Congreso de Përmet en 1944, al inicio del orden comunista albanés."
+  }
+ },
+ "p:alb-republica-pos-comunista": {
+  "rotulo": "La República de Albania posterior al comunismo",
+  "regime": "república parlamentaria",
+  "textoMdx": "La transición albanesa posterior al comunismo es especialmente turbulenta: el colapso de esquemas financieros piramidales en 1997, en los que buena parte de la población había invertido sus ahorros, provoca un colapso casi total del orden público, con saqueos generalizados de arsenales militares y cientos de muertos en meses de anarquía armada.\n\n**La crisis de Kosovo, entre 1998 y 1999, se desborda directamente hacia Albania, que recibe cientos de miles de refugiados albanokosovares que huyen de la limpieza étnica serbia** — un episodio que reforzó los vínculos entre las dos poblaciones albanesas separadas por fronteras desde 1913, aunque sin llevar a un proyecto político de unificación formal entre los dos Estados.\n\n**Albania se adhiere a la OTAN en 2009, y su candidatura a la Unión Europea avanza lentamente, condicionada a reformas judiciales y a la lucha contra el crimen organizado y el tráfico** — el país sigue, décadas después de la apertura de 1991, entre los más pobres de Europa, con una emigración masiva de su población hacia Italia, Grecia y otros destinos occidentales desde el inicio de la transición.",
+  "imagem": {
+   "alt": "La primera página de un periódico albanés muestra el título RD, fotografías y columnas de texto.",
+   "legenda": "Primera edición del periódico Rilindja Demokratike, publicada en Tirana el 5 de enero de 1991."
+  }
+ }
+}

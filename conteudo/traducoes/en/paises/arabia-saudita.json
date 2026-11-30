@@ -1,0 +1,38 @@
+{
+ "p:sau-conquista-reino-unificado": {
+  "rotulo": "Reconquest and the Unified Kingdom",
+  "regime": "emirate expanding territorially, raised to a unified kingdom in 1932",
+  "textoMdx": "Abdulaziz ibn Saud retakes Riyadh in a bold night attack in 1902, with only a few dozen followers, beginning a territorial reunification that stretched over three decades — the conquest of the Hejaz, including the holy cities of Mecca and Medina, taken from the rival Hashemite dynasty in 1925, completes the territorial base of the future kingdom.\n\nAbdulaziz formally proclaims the Kingdom of Saudi Arabia in 1932, definitively unifying Najd and the Hejaz under centralized administration — the discovery of oil in commercial quantities, in 1938, radically transformed the kingdom's economic prospects in the following decades.\n\nAbdulaziz's meeting with US President Franklin Roosevelt, aboard the USS Quincy in the Suez Canal in 1945, established the strategic alliance between Saudi oil and American military protection that defined Saudi foreign policy for the following eight decades.",
+  "imagem": {
+   "alt": "Document in Arabic containing typed text, handwritten notes, stamps and a signature at the bottom.",
+   "legenda": "Document signed by Ibn Saud in 1930 belongs to the years of conquest that preceded the unification of the kingdom."
+  }
+ },
+ "p:sau-era-petroleo-guerra-fria-primavera-arabe": {
+  "rotulo": "Oil era, from Faisal to the Arab Spring",
+  "regime": "absolute monarchy, with succession among the sons of Abdulaziz",
+  "textoMdx": "Abdulaziz's sons succeed one another on the throne over the following decades — King Faisal leads a cautious modernization and the 1973 oil embargo, imposed in retaliation for Western support of Israel in the Yom Kippur War, which quadrupled world oil prices and demonstrated Saudi geopolitical power.\n\nThe armed seizure of the Grand Mosque of Mecca in 1979 by religious extremists who challenged the Islamic legitimacy of the monarchy itself is suppressed after weeks of bloody siege — an episode that led the regime to reinforce religious conservatism even further as a strategy of legitimation.\n\n**The Gulf War of 1990-1991, in which Saudi Arabia hosts American troops to expel Iraq from Kuwait, generates deep religious resentment among conservative sectors — a grievance that Osama bin Laden, a Saudi by birth, explicitly cited as the central motivation for founding al-Qaeda** — the organization responsible for the attacks of 11 September 2001, in which fifteen of the nineteen hijackers were Saudi citizens.",
+  "imagem": {
+   "alt": "King Faisal talks with Richard Nixon during a meeting, both seated side by side.",
+   "legenda": "King Faisal meets Richard Nixon in July 1974, at the height of Saudi oil-based influence."
+  }
+ },
+ "p:sau-era-salman-mbs": {
+  "rotulo": "Era of Salman and Mohammed bin Salman",
+  "regime": "absolute monarchy, with executive power increasingly concentrated in the crown prince",
+  "textoMdx": "King Salman ascends the throne in 2015 and in 2017 names his son Mohammed bin Salman crown prince, concentrating real executive power in the hands of the young prince in a way unprecedented in the kingdom's history — the \"Vision 2030\" he launched proposes an ambitious economic diversification to reduce oil dependence.\n\n**Significant social reforms, including the end of the historic ban on women driving, in 2018, and the reopening of cinemas and public entertainment previously banned, coexist with intensified political repression** — hundreds of businessmen, princes and clerics are detained at the Ritz-Carlton Hotel in Riyadh in 2017, under the pretext of fighting corruption, consolidating the crown prince's financial control.\n\nThe murder of dissident journalist Jamal Khashoggi, dismembered inside the Saudi consulate in Istanbul in 2018, is attributed by Western intelligence agencies directly to orders from the crown prince — an episode that shook Saudi Arabia's international reputation without, however, breaking its strategic Western alliances.\n\n**The Saudi military intervention in the Yemeni civil war, begun in 2015 against Iran-backed Houthi rebels, produces the humanitarian crisis that this atlas accounts for in the [[yem-unificacao-guerra-civil-atual|dossier on Yemen]]** — more than one hundred and fifty thousand deaths in combat and a much larger total when hunger and the collapse of health care are added. Nearly a decade of air campaign has given neither side a military victory.",
+  "imagem": {
+   "alt": "Mohammed bin Salman and Mike Pompeo talk seated in armchairs, surrounded by Saudi and American officials.",
+   "legenda": "Mohammed bin Salman receives Secretary of State Mike Pompeo in Riyadh in October 2018."
+  }
+ },
+ "p:sau-primeiro-segundo-estado-saudita": {
+  "rotulo": "First and Second Saudi States",
+  "regime": "religious-tribal emirate, founded on an alliance between the House of Saud and the Wahhabi movement",
+  "textoMdx": "Muhammad ibn Saud, local ruler of Diriyah, allies in 1744 with the reformist preacher Muhammad ibn Abd al-Wahhab, who preaches a return to a strictly literal interpretation of Islam — a religious-political alliance that became the ideological and dynastic basis of the Saudi state up to the present day.\n\n**The first Saudi state expands rapidly across the Arabian Peninsula over the following century, going so far as to sack the sacred Shia city of Karbala, in present-day Iraq, in 1802, and to take Mecca and Medina** — an expansion that alarmed the Ottoman sultan enough to order an Egyptian military campaign that destroyed Diriyah and the first Saudi state itself in 1818.\n\n**A second Saudi state, more modest in territory and centered on Riyadh, re-emerges in the mid-19th century, but succumbs to internal succession disputes and to military defeat at the hands of the rival Rashid clan in 1891** — forcing the Saud family into exile in Kuwait, from where it reconquered its territory decades later.",
+  "imagem": {
+   "alt": "Colorful historical map showing Najd, Egypt and neighboring regions, with cities, routes and territorial divisions.",
+   "legenda": "Map published in 1823 places Najd during the Egyptian campaigns against the First Saudi State."
+  }
+ }
+}

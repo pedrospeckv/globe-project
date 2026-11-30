@@ -1,0 +1,20 @@
+{
+ "p:bwa-independencia-diamantes-atual": {
+  "rotulo": "Independencia, los diamantes y el modelo botsuano",
+  "regime": "república democrática, transformada por una gestión excepcionalmente prudente de la riqueza diamantífera",
+  "textoMdx": "El descubrimiento de diamantes en Orapa, en 1967, meses después de la independencia, transformó radicalmente las perspectivas económicas de uno de los países más pobres del mundo. Pero, a diferencia del patrón de la \"maldición de los recursos\" observado en tantos otros contextos africanos, Botsuana convirtió esa riqueza en un desarrollo amplio y genuino.\n\nLas instituciones relativamente sólidas heredadas de la era colonial, combinadas con una asociación cuidadosamente negociada con De Beers y una gestión fiscal prudente y sostenida, financiaron una inversión sustancial en infraestructura, educación y salud. Botsuana se convirtió en uno de los casos de éxito económico más consistentes de toda África, manteniendo una democracia multipartidista ininterrumpida, sin ningún golpe militar desde la independencia.\n\nDesde los años 1990, el país enfrentó una de las tasas de prevalencia de VIH/sida más altas del mundo en su pico. Una respuesta sanitaria pública agresiva e internacionalmente reconocida ayudó a revertir parcialmente la crisis en las décadas siguientes, aunque el desafío de diversificar la economía más allá de la dependencia de los diamantes sigue siendo una tarea inconclusa.",
+  "imagem": {
+   "alt": "Retrato en color de Seretse Khama con traje, corbata a rayas y gafas oscuras.",
+   "legenda": "Seretse Khama, primer presidente de Botsuana, durante una visita a instituciones europeas en 1977."
+  }
+ },
+ "p:bwa-protetorado-bechuanalandia": {
+  "rotulo": "Protectorado de Bechuanalandia",
+  "regime": "protectorado británico, obtenido por iniciativa diplomática de reyes tswana para evitar la anexión por una compañía comercial",
+  "textoMdx": "Tres reyes tswana (Khama III, Sebele I y Bathoen I) viajan a Londres en 1895 y obtienen, directamente de la reina Victoria, la protección británica formal sobre sus territorios, específicamente para evitar la anexión por la Compañía Británica de Sudáfrica, de Cecil Rhodes. Es un episodio raro de liderazgo africano que usa la diplomacia con éxito para elegir la menos invasiva de las alternativas coloniales disponibles.\n\nEl protectorado resultante sigue siendo, durante siete décadas, un territorio de inversión colonial mínima: uno de los más pobres de África en cualquier medida al llegar a la independencia.\n\n**Seretse Khama, nieto de Khama III, provoca un escándalo internacional en 1948 al casarse con la británica Ruth Williams, una unión interracial que enfrenta la oposición tanto de las autoridades coloniales británicas, presionadas por la Sudáfrica del apartheid, como de sectores de su propia comunidad bangwato.** Su posterior reconciliación y su ascenso simultáneo como jefe tradicional y líder político llevaron al territorio a la independencia, obtenida en septiembre de 1966.",
+  "imagem": {
+   "alt": "Recorte de periódico en blanco y negro con Khama III sentado en una silla, con traje claro y sombrero.",
+   "legenda": "Khama III, líder tswana que preservó un margen de autonomía dentro del Protectorado de Bechuanalandia."
+  }
+ }
+}

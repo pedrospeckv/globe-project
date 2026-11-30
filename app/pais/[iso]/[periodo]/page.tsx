@@ -14,7 +14,7 @@ import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { eventosDoPeriodo, eventosPorParagrafo } from "@/lib/conteudo/evento";
 import { conexoesDoEvento } from "@/lib/conteudo/conexao";
 import { ConexoesDoEvento } from "@/components/conteudo/ConexoesDoEvento";
-import { obrasDoPeriodo, ROTULO_GENERO } from "@/lib/conteudo/obra";
+import { obrasDoPeriodo, ROTULO_GENERO, ROTULO_GENERO_POR_IDIOMA } from "@/lib/conteudo/obra";
 import { episodiosDoPeriodo, imagensDe } from "@/lib/conteudo/episodio";
 import { nacoesDoPeriodo } from "@/lib/conteudo/nacao";
 import { figurasDoPeriodo } from "@/lib/conteudo/figura";
@@ -22,6 +22,8 @@ import { vizinhosDe } from "@/lib/conteudo/pais";
 import { notasDoAlvo } from "@/lib/conteudo/nota";
 import { anoFracionarioDe, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
 import { Tutor } from "@/components/tutor/Tutor";
+import { carregarTraducoes, variantes, type Variantes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
 import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -54,6 +56,7 @@ export default async function PeriodoPage({
   const { iso, periodo: periodoId } = await params;
   const acervo = await carregarAcervo(RAIZ);
   const alvos = indexarAlvos(acervo);
+  const traducoes = await carregarTraducoes(RAIZ);
 
   const pais = acervo.paises.find((p) => p.iso === iso);
   if (!pais) notFound();
@@ -85,6 +88,16 @@ export default async function PeriodoPage({
    * fala. Sem texto, um parágrafo vazio segura os eventos para não sumirem.
    */
   const paragrafos = periodo.textoMdx ? periodo.textoMdx.split(/\n\n+/) : [""];
+  /*
+   * O texto nos três idiomas. A margem de eventos é por ÍNDICE de parágrafo, então
+   * uma tradução com outro número de parágrafos não serve: cai no português.
+   */
+  const vp = variantes(traducoes, `p:${periodo.id}`, periodo);
+  const dividir = (v: typeof periodo): string[] => {
+    const ps = v.textoMdx ? v.textoMdx.split(/\n\n+/) : [""];
+    return ps.length === paragrafos.length ? ps : paragrafos;
+  };
+  const paragrafosEm: Variantes<string[]> = { pt: paragrafos, en: dividir(vp.en), es: dividir(vp.es) };
   const porParagrafo = eventosPorParagrafo(paragrafos, eventos);
 
   /* Faixa dos períodos do país, proporcional ao tempo de cada um. */
@@ -169,12 +182,16 @@ export default async function PeriodoPage({
             <p className="font-mono text-sm tracking-wider text-amber-500">
               {pais.nome.toUpperCase()} · {intervalo}
             </p>
-            <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
-              {periodo.rotulo}
-            </h1>
-            <p className="mt-5 max-w-[32ch] font-serif text-2xl italic leading-snug text-zinc-400 [text-wrap:balance]">
-              {periodo.regime}
-            </p>
+            {em3(vp, (per) => (
+              <>
+                <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
+                  {per.rotulo}
+                </h1>
+                <p className="mt-5 max-w-[32ch] font-serif text-2xl italic leading-snug text-zinc-400 [text-wrap:balance]">
+                  {per.regime}
+                </p>
+              </>
+            ))}
             {eventos.length + obras.length > 0 && (
               <dl className="mt-8 flex gap-8 text-xs text-zinc-500">
                 {(
@@ -192,16 +209,19 @@ export default async function PeriodoPage({
               </dl>
             )}
           </div>
-          {periodo.imagem && (
+          {periodo.imagem &&
             /*
               A imagem abre o período, ao lado do título: é ela que dá lugar e
               época ao que vem a seguir. Feita durante o período, não sobre ele.
             */
-            <FotoHistorica
-              imagem={periodo.imagem}
-              anteriorAFotografia={anteriorAFotografia(periodo.fim)}
-            />
-          )}
+            em3(vp, (per) =>
+              per.imagem ? (
+                <FotoHistorica
+                  imagem={per.imagem}
+                  anteriorAFotografia={anteriorAFotografia(per.fim)}
+                />
+              ) : null
+            )}
         </header>
 
         {/*
@@ -230,7 +250,13 @@ export default async function PeriodoPage({
               const deste = porParagrafo[i];
               return (
                 <div key={i} className="grid gap-x-10 lg:grid-cols-[minmax(0,40rem)_1fr]">
-                  {texto ? <ParagrafoDeLeitura texto={texto} alvos={alvos} capitular={i === 0} /> : <div />}
+                  {texto ? (
+                    em3(paragrafosEm, (ps) => (
+                      <ParagrafoDeLeitura texto={ps[i]} alvos={alvos} capitular={i === 0} />
+                    ))
+                  ) : (
+                    <div />
+                  )}
                   {deste.length > 0 && (
                     <div className="mb-8 lg:mb-5 lg:pt-1.5">
                       <ol className="space-y-3 lg:space-y-4">{deste.slice(0, 3).map(nota)}</ol>
@@ -273,25 +299,29 @@ export default async function PeriodoPage({
                   key={o.id}
                   className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5"
                 >
-                  <div className="flex flex-wrap items-baseline justify-between gap-2">
-                    <span className="font-serif text-xl text-zinc-50 [text-wrap:balance]">
-                      {o.titulo}
-                      {o.tituloOriginal && (
-                        <span className="ml-2 text-base italic text-zinc-500">
-                          {o.tituloOriginal}
+                  {em3(variantes(traducoes, `o:${o.id}`, o), (ob, lg) => (
+                    <>
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <span className="font-serif text-xl text-zinc-50 [text-wrap:balance]">
+                          {ob.titulo}
+                          {ob.tituloOriginal && ob.tituloOriginal !== ob.titulo && (
+                            <span className="ml-2 text-base italic text-zinc-500">
+                              {ob.tituloOriginal}
+                            </span>
+                          )}
                         </span>
-                      )}
-                    </span>
-                    <span className="shrink-0 font-mono text-[10px] tracking-wider text-amber-500/70">
-                      {rotuloDeAnoHistorico(parseInt(o.data, 10))} · {ROTULO_GENERO[o.genero].toUpperCase()}
-                    </span>
-                  </div>
-                  <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
-                    {o.autor}
-                  </p>
-                  <div className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-400 [text-wrap:balance]">
-                    <Prosa texto={o.textoMdx} alvos={alvos} />
-                  </div>
+                        <span className="shrink-0 font-mono text-[10px] tracking-wider text-amber-500/70">
+                          {rotuloDeAnoHistorico(parseInt(ob.data, 10))} · {ROTULO_GENERO_POR_IDIOMA[lg][ob.genero].toUpperCase()}
+                        </span>
+                      </div>
+                      <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
+                        {ob.autor}
+                      </p>
+                      <div className="mt-3 max-w-2xl text-sm leading-relaxed text-zinc-400 [text-wrap:balance]">
+                        <Prosa texto={ob.textoMdx} alvos={alvos} />
+                      </div>
+                    </>
+                  ))}
                 </li>
               ))}
             </ul>
@@ -392,18 +422,25 @@ export default async function PeriodoPage({
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
-              {periodo.entidades.map((e) => (
+              {periodo.entidades.map((e, i) => (
                 <div
                   key={e.nome}
                   className="rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                 >
-                  <h3 className="font-serif text-lg text-zinc-50">{e.nome}</h3>
-                  <p className="mt-0.5 font-mono text-[11px] tracking-wide text-zinc-500">
-                    {e.regime}
-                  </p>
-                  <div className="text-zinc-400">
-                    <Prosa texto={e.textoMdx} alvos={alvos} />
-                  </div>
+                  {em3(vp, (per) => {
+                    const x = per.entidades[i] ?? e;
+                    return (
+                      <>
+                        <h3 className="font-serif text-lg text-zinc-50">{x.nome}</h3>
+                        <p className="mt-0.5 font-mono text-[11px] tracking-wide text-zinc-500">
+                          {x.regime}
+                        </p>
+                        <div className="text-zinc-400">
+                          <Prosa texto={x.textoMdx} alvos={alvos} />
+                        </div>
+                      </>
+                    );
+                  })}
                 </div>
               ))}
             </div>

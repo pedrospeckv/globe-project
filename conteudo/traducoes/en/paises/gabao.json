@@ -1,0 +1,29 @@
+{
+ "p:gab-dinastia-bongo": {
+  "rotulo": "Bongo Dynasty",
+  "regime": "presidential republic under personal and then prolonged dynastic rule, financed by oil wealth",
+  "textoMdx": "Omar Bongo takes the presidency in 1967, after the death of M’ba, and governs without interruption for 41 years — one of the longest reigns of any head of state in modern world political history.\n\nThe discovery of oil in the 1970s turns small Gabon into one of the highest per capita income economies in all of Africa, a wealth that nonetheless remained extremely concentrated among the political elite close to Bongo. The “Elf Affair,” a corruption scandal involving payments from the French oil company Elf Aquitaine to African leaders, including Bongo himself, exposed decades later the extent of this Franco-African patronage network.\n\nBongo dies in 2009, succeeded by his son Ali Bongo through an election widely contested — perpetuating a dynastic dominance that extended through further equally disputed elections in 2016 and 2023, even after Ali Bongo suffered a debilitating stroke in 2018 that raised serious doubts about his ability to govern.",
+  "imagem": {
+   "alt": "Omar Bongo and his wife walk alongside Queen Juliana and Prince Bernhard of the Netherlands.",
+   "legenda": "Omar Bongo during a visit to Soestdijk Palace in 1973, six years after taking over the presidency of Gabon."
+  }
+ },
+ "p:gab-golpe-militar-atual": {
+  "rotulo": "Military Coup and Transition",
+  "regime": "transitional military government",
+  "textoMdx": "The military coup of August 2023, launched immediately after the announcement of Ali Bongo’s controversial re-election, ends 56 years of uninterrupted Bongo family rule over Gabon.\n\nGeneral Brice Oligui Nguema, leader of the junta — and, in a way that reveals the dynamics of Gabonese power, himself a maternal cousin of the Bongo family — promises a transition back to constitutional civilian government, although the exact timetable and substance of that transition remain, at present, uncertain.\n\nThe Gabonese coup was part of a broader wave of military ruptures that struck several states in West and Central Africa over the 2020s, although Gabon, unlike Mali, Niger and Burkina Faso, did not break in a comparable way with traditional Western partnerships nor draw closer to Russia.",
+  "imagem": {
+   "alt": "Portrait of Brice Oligui Nguema wearing a dark suit, blue tie and glasses, in front of out-of-focus flags.",
+   "legenda": "Brice Oligui Nguema in 2024, during the transitional government established after the 2023 coup."
+  }
+ },
+ "p:gab-libreville-colonizacao-francesa": {
+  "rotulo": "Libreville and French Colonization",
+  "regime": "French naval post, later a colony within French Equatorial Africa",
+  "textoMdx": "France establishes a naval presence at the Gabon estuary from 1839, founding Libreville in 1849 as a settlement for enslaved people freed from intercepted slave ships — echoing, on a smaller scale, the founding logic of Freetown and Monrovia elsewhere on the African coast.\n\n**The colony of Gabon, integrated into French Equatorial Africa, receives relatively modest colonial development, with an economy based mainly on timber extraction and, later, mineral resources** — independence was obtained in August 1960 under Léon M’ba, with close ties maintained with the former French metropole.",
+  "imagem": {
+   "alt": "Old postcard showing a dirt road, colonial houses and vegetation along the Libreville quay.",
+   "legenda": "View of the left side of the Libreville quay around 1900, during French colonization."
+  }
+ }
+}

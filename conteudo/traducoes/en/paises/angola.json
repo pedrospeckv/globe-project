@@ -1,0 +1,38 @@
+{
+ "p:ago-angola-portuguesa-trafico-escravos": {
+  "rotulo": "Portuguese Angola and the slave trade",
+  "regime": "Portuguese colony, center of the largest regional flow of the transatlantic slave trade",
+  "textoMdx": "Luanda, founded in 1576, became the base of what was, over the following centuries, possibly the largest region of origin of enslaved people in the entire transatlantic trade — feeding the trade axis between Angola and Portuguese Brazil.\n\nEffective Portuguese control over the Angolan interior was only completed in the early 20th century, long after the establishment of the coastal presence — forced labor systems persisted, documented internationally, even decades after the formal abolition of slavery.\n\nAngolan nationalist movements emerged in the mid-20th century in response to this exploitation, organizing throughout the 1950s toward the armed struggle that broke out in the following decade.",
+  "imagem": {
+   "alt": "Colorful hand-drawn map showing the bay of Luanda, its forts, settlements, islands and ships.",
+   "legenda": "Map of 1626 detailing the entrance to the Kingdom of Angola and the Portuguese fortifications around Luanda."
+  }
+ },
+ "p:ago-guerra-independencia-guerra-civil": {
+  "rotulo": "War of Independence and Civil War",
+  "regime": "rival liberation movements at war, then a state fragmented by one of the longest civil wars of the Cold War",
+  "textoMdx": "Three rival movements — the Marxist MPLA, the FNLA and Jonas Savimbi's UNITA — launch an armed struggle for Angolan independence from 1961, a rivalry that shaped the following decades.\n\nIndependence, achieved in 1975 after the Carnation Revolution in Portugal, immediately plunges the country into civil war between the former liberation movements, now rivals — Cuba sent tens of thousands of troops in direct support of the MPLA government from 1975 onward, while apartheid-era South Africa repeatedly intervened in support of UNITA.\n\n**The Battle of Cuito Cuanavale, in 1987-1988, is often cited as a factor in accelerating Namibian independence and the negotiation process that led to the end of South African apartheid** — the war continued, with interruptions and renewed funding from UNITA's conflict-diamond trade in the 1990s, until Savimbi's death in combat in 2002 closed 27 years of almost uninterrupted conflict.",
+  "imagem": {
+   "alt": "Portuguese soldiers in uniform carry a religious image in a procession down a street in Songo.",
+   "legenda": "Portuguese soldiers take part in a procession in Songo in 1968, during the Angolan War of Independence."
+  }
+ },
+ "p:ago-reconstrucao-dos-santos-lourenco-atual": {
+  "rotulo": "Reconstruction, the Santos era and João Lourenço",
+  "regime": "presidential republic, under reconstruction financed by unequally distributed oil wealth",
+  "textoMdx": "José Eduardo dos Santos, president since 1979 and among the longest-serving leaders in Africa before the end of the war, led the post-conflict reconstruction financed by Angola's offshore oil wealth — a prosperity that coexisted with persistent social inequality.\n\nThe enrichment of the Santos family itself became a symbol of private appropriation of public wealth: his daughter Isabel dos Santos became the richest woman in Africa, until the international journalistic investigation known as the \"Luanda Leaks\" of 2020 exposed the scale of alleged diversion of state resources.\n\nJoão Lourenço succeeded dos Santos in 2017 and launched an anti-corruption campaign directly targeting the assets of the former first family — but Angola remains, decades after the end of the civil war, marked by oil dependence and social inequality that has been little reduced, despite this formal settling of accounts with the recent past.",
+  "imagem": {
+   "alt": "João Lourenço speaks in front of microphones during an interview, wearing a dark suit and a red tie.",
+   "legenda": "João Lourenço gives an interview in May 2017, a few months before taking office as president of Angola."
+  }
+ },
+ "p:ago-reino-ndongo-matamba-njinga": {
+  "rotulo": "Kingdoms of Ndongo and Matamba under Nzinga",
+  "regime": "African kingdoms that resisted Portuguese colonization for decades under notable female leadership",
+  "textoMdx": "The Kingdom of Ndongo, ruled by sovereigns holding the title of \"ngola\" — the direct origin of the modern name of Angola itself — maintains its own autonomy, distinct from the neighboring Kingdom of Kongo to the north, which was already established when the Portuguese arrived in the region at the end of the 15th century.\n\nQueen Nzinga Mbande takes over the leadership of Ndongo in 1624 and, for almost four decades, led resistance to European colonization — combining diplomacy, including an alliance with the Dutch against Portugal, and direct military command, first in Ndongo and later in the Kingdom of Matamba, which she also ruled.\n\nNzinga dies in 1663 and remains to this day a historical figure of Angola — her legacy of resistance survived the effective loss of Matamba's independence in the following decades, as Portuguese control expanded across the territory.",
+  "imagem": {
+   "alt": "Watercolor showing an Angolan procession with musicians, porters and figures carrying a bow, a drum and other ceremonial objects.",
+   "legenda": "An Angolan procession drawn between 1650 and 1660 by Giovanni Cavazzi, a contemporary of Nzinga's kingdom."
+  }
+ }
+}

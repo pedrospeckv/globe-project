@@ -1,0 +1,38 @@
+{
+ "p:btn-crise-etnica-transicao-democratica": {
+  "rotulo": "Ethnic crisis and the democratic transition",
+  "regime": "absolute monarchy, under an ethnic expulsion crisis followed by a democratic transition voluntarily initiated by the king himself",
+  "textoMdx": "Controversial citizenship and cultural assimilation policies in the early 1990s lead to the expulsion or flight of more than 100,000 Bhutanese of ethnic Nepali origin — the Lhotshampa —, about one-sixth of the country's total population at the time, to refugee camps in Nepal, a human rights episode that remains only partially resolved, with most refugees eventually resettled in third countries, including the United States, without ever returning to Bhutan.\n\nThe fourth king, Jigme Singye Wangchuck, voluntarily and proactively initiates a democratic transition — a rare and remarkable move for an absolute monarch who remains popular to deliberately reduce his own constitutional power — abdicating in favor of his son in 2006.",
+  "imagem": {
+   "alt": "Lhotshampa refugees, including adults and children, walk among tents in the Beldangi camp.",
+   "legenda": "Lhotshampa refugees are photographed in the Beldangi camp in Nepal in October 2007."
+  }
+ },
+ "p:btn-fundacao-zhabdrung-dual": {
+  "rotulo": "Foundation under the Zhabdrung and the dual system",
+  "regime": "dual theocracy, under civil and religious authority exercised separately",
+  "textoMdx": "The Tibetan lama Zhabdrung Ngawang Namgyal unifies Bhutan as a distinct state over the decades from the 1630s to the 1650s, establishing an unusual system of dual authority — the Druk Desi as civil leader and the Je Khenpo as supreme religious authority, both preserved institutionally to this day in adapted forms.\n\nBhutan faces periodic conflict with an expanding British India, including the Duar War of 1864–1865, which results in the loss of southern territories through the Treaty of Sinchula.\n\nThe dual system of governance gradually weakens over the 19th century in the face of growing power struggles among rival regional governors, the penlops, preparing the ground for a definitive political reorganization at the beginning of the following century.",
+  "imagem": {
+   "alt": "Ugyen Wangchuck sits at the center, wearing traditional dress and a hat, surrounded by advisers in Punakha.",
+   "legenda": "Ugyen Wangchuck poses in Punakha in 1905, still as penlop of Trongsa in the final years of the dual system."
+  }
+ },
+ "p:btn-monarquia-constitucional-atual": {
+  "rotulo": "Contemporary constitutional monarchy",
+  "regime": "democratic constitutional monarchy",
+  "textoMdx": "Bhutan holds its first democratic parliamentary elections in 2008, completing the formal transition to a constitutional monarchy.\n\n**The kingdom continues its careful and incremental modernization, deliberately preserving cultural distinctiveness and stringent environmental protections — Bhutan is constitutionally required to maintain at least 60% forest cover, and remains one of the only countries in the world with a carbon-negative balance**, balancing growing openness to the outside world with the same cautious and deliberate pace of change that has long characterized its modern governance.",
+  "imagem": {
+   "alt": "Queen Jetsun Pema sits beside officials, wearing a colorful traditional Bhutanese dress.",
+   "legenda": "Queen Jetsun Pema takes part in an official visit to India in January 2013, under the constitutional monarchy."
+  }
+ },
+ "p:btn-monarquia-wangchuck-isolamento": {
+  "rotulo": "Wangchuck monarchy and isolation",
+  "regime": "centralized hereditary monarchy, under a deliberate policy of international isolation",
+  "textoMdx": "Ugyen Wangchuck is elected the first hereditary king of Bhutan in 1907, uniting for the first time the former rival regional governors under centralized royal authority and founding the dynasty that governs the country to this day.\n\nBhutan adopts a policy of almost complete international isolation for much of the 20th century — television and the internet remained banned until 1999 —, while successive kings pursue an extremely gradual and carefully controlled modernization.\n\nFrom the 1970s, the kingdom develops its influential philosophy of development of \"Gross National Happiness\", explicitly proposed as an alternative to conventional GDP as a measure of national progress — a concept that gained international recognition and influence in the following decades.",
+  "imagem": {
+   "alt": "Jigme Wangchuck appears in a full-length portrait, wearing traditional clothing and holding a sword.",
+   "legenda": "Jigme Wangchuck is photographed in April 1926, a few months before becoming the second king of Bhutan."
+  }
+ }
+}

@@ -1,0 +1,48 @@
+"""
+Junta os lotes traduzidos (e validados) em conteudo/traducoes/<idioma>/.
+
+Um arquivo por país (paises/<slug>.json) e por literatura (obras/<slug>.json), com o
+nome do original, mapeando o id da unidade (p:<período> / o:<obra>) para os campos
+traduzidos. Só entra lote que passa em validar.py; o resto é listado e fica de fora.
+
+Uso: python3 scripts/traducao/juntar.py <pasta-dos-lotes>
+"""
+import json, glob, os, subprocess, sys
+
+pasta = sys.argv[1]
+raiz = os.path.dirname(os.path.abspath(__file__))
+validar = os.path.join(raiz, "validar.py")
+repo = os.path.abspath(os.path.join(raiz, "..", ".."))
+
+arquivo_de = {}
+for f in glob.glob(os.path.join(repo, "conteudo", "paises", "*.json")):
+    for p in json.load(open(f))["periodos"]:
+        arquivo_de[f"p:{p['id']}"] = ("paises", os.path.basename(f))
+for f in glob.glob(os.path.join(repo, "conteudo", "obras", "*.json")):
+    for o in json.load(open(f)):
+        arquivo_de[f"o:{o['id']}"] = ("obras", os.path.basename(f))
+
+saida = {"en": {}, "es": {}}
+pendentes = []
+for lote in sorted(glob.glob(os.path.join(pasta, "lote-*.json"))):
+    num = os.path.basename(lote)[5:8]
+    for lang in ("en", "es"):
+        if not os.path.exists(os.path.join(pasta, f"traducao-{num}-{lang}.json")):
+            pendentes.append(f"{num}-{lang}: sem arquivo"); continue
+        r = subprocess.run([sys.executable, validar, pasta, num, lang], capture_output=True, text=True)
+        if r.returncode != 0:
+            pendentes.append(f"{num}-{lang}: {len(r.stdout.splitlines())} problema(s)"); continue
+        for uid, campos in json.load(open(os.path.join(pasta, f"traducao-{num}-{lang}.json"))).items():
+            campos = {k: v for k, v in campos.items() if k != "tituloOriginal"}
+            tipo, arq = arquivo_de[uid]
+            saida[lang].setdefault((tipo, arq), {})[uid] = campos
+
+for lang, arquivos in saida.items():
+    for (tipo, arq), unidades in arquivos.items():
+        destino = os.path.join(repo, "conteudo", "traducoes", lang, tipo)
+        os.makedirs(destino, exist_ok=True)
+        with open(os.path.join(destino, arq), "w", encoding="utf-8") as f:
+            json.dump(dict(sorted(unidades.items())), f, ensure_ascii=False, indent=1)
+            f.write("\n")
+    print(lang, sum(len(u) for u in arquivos.values()), "unidades em", len(arquivos), "arquivos")
+print("fora:", f"{len(pendentes)} (ex.: {pendentes[:3]})" if pendentes else "nenhum")

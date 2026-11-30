@@ -1,0 +1,56 @@
+{
+ "p:arm-armenia-ciliciana": {
+  "rotulo": "Principado y Reino armenio de Cilicia",
+  "regime": "principado, luego reino desde 1198, estado cruzado y aliado de potencias europeas y después de los mongoles",
+  "textoMdx": "Refugiados armenios del centro de Anatolia, que huían del avance selyúcida poco después de la caída de Ani en 1045, migraron a Cilicia, región costera mediterránea, donde el noble Ruben I fundó hacia 1080 un principado que preservó la condición estatal armenia fuera de la meseta histórica armenia. Leon I elevó ese principado a reino en 1198, con una coronación reconocida por el papado y por el Sacro Imperio Romano Germánico.\n\n**La Armenia de Cilicia se convirtió en estrecha aliada de los Estados cruzados vecinos y, posteriormente, del Imperio mongol, adoptando una estrategia diplomática de alineamiento con potencias externas para sobrevivir entre vecinos mayores** — alianza mongola que demostró, al final, ser una protección insuficiente ante el ascenso del sultanato mameluco egipcio.\n\n**Las sucesivas campañas mamelucas a lo largo del siglo XIV desgastan progresivamente al reino, y culminan con la caída de su capital, Sis, en 1375** — extinción del último Estado armenio soberano durante más de cinco siglos, período en que la población armenia permaneció dispersa bajo dominio bizantino, luego otomano y persa, sin territorio político propio.",
+  "imagem": {
+   "alt": "Una miniatura iluminada muestra a Eusebio sentado bajo un arco, sosteniendo un manuscrito abierto.",
+   "legenda": "Hoja de los Evangelios de T’oros Roslin, realizada en la Cilicia armenia en 1262."
+  }
+ },
+ "p:arm-armenia-sovietica": {
+  "rotulo": "República Socialista Soviética de Armenia",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "La Armenia soviética, integrada inicialmente en la federación transcaucásica junto con Georgia y Azerbaiyán hasta 1936, recibe el papel simbólico de destino y refugio nacional armenio, con la repatriación organizada de parte de la diáspora a lo largo de las décadas siguientes.\n\n**La asignación de Nagorno Karabaj, región montañosa de mayoría armenia, como óblast autónomo dentro de la República Socialista Soviética de Azerbaiyán, decidida por Moscú en 1923, sembró la semilla del conflicto armenio-azerbaiyano que estalló seis décadas después** — decisión administrativa soviética que ambas partes, décadas más tarde, interpretaron de formas irreconciliables.\n\n**El terremoto de Spitak, en diciembre de 1988, mata a más de 25 000 personas y devasta la economía armenia** — tragedia natural que coincide con la escalada del movimiento por la reunificación de Karabaj con Armenia, movilización popular que se convirtió en el núcleo del movimiento de independencia armenio hacia el final de la década.",
+  "imagem": {
+   "alt": "Mosaico colorido con figuras femeninas que trabajan con husos, líneas y formas geométricas.",
+   "legenda": "Mosaico Hilos giratorios, creado por Minas Avetisyan en 1970 en la Armenia soviética."
+  }
+ },
+ "p:arm-independencia-atual": {
+  "rotulo": "República de Armenia independiente",
+  "regime": "república parlamentaria, después semipresidencialista",
+  "textoMdx": "La independencia armenia, declarada en septiembre de 1991, ocurre en medio de la primera guerra de Nagorno Karabaj, que se extendió hasta 1994 con victoria armenia — las fuerzas armenias ocupan no solo el propio Karabaj sino también territorios azerbaiyanos adyacentes, lo que genera más de seiscientos mil desplazados azerbaiyanos y una frontera cerrada con Turquía, que apoya a Azerbaiyán por afinidad étnica turca.\n\n**El bloqueo económico impuesto por Turquía y Azerbaiyán, mantenido durante décadas, aísla comercialmente a Armenia y la vuelve dependiente de Rusia e Irán como principales socios externos** — Armenia alberga una base militar rusa y sigue siendo miembro de la alianza militar liderada por Moscú, aun cuando sectores de la sociedad civil presionan por un mayor acercamiento a Occidente.\n\nLa Revolución de Terciopelo, en 2018, lleva pacíficamente al poder al periodista y activista Nikol Pashinián, poniendo fin a dos décadas de dominio político de veteranos de la guerra de Karabaj.\n\n**La Segunda Guerra de Nagorno Karabaj, en 2020, termina en una derrota militar armenia decisiva frente a un ejército azerbaiyano tecnológicamente superior, con uso extensivo de drones turcos e israelíes** — la declaración trilateral de alto el fuego, mediada por Rusia, reconoce amplias ganancias territoriales azerbaiyanas, y en 2023 Azerbaiyán recuperó el control total del resto de Karabaj, provocando un éxodo casi completo de la población armenia local, unas 100 000 personas, en pocos días.",
+  "imagem": {
+   "alt": "Una gran multitud ocupa una avenida de Ereván, con banderas armenias en alto entre los manifestantes.",
+   "legenda": "Manifestación de la Revolución de Terciopelo en Ereván, el 22 de abril de 2018."
+  }
+ },
+ "p:arm-primeira-republica": {
+  "rotulo": "Primera República de Armenia",
+  "regime": "república parlamentaria, formada en medio de la crisis humanitaria del genocidio",
+  "textoMdx": "Armenia proclama su independencia en mayo de 1918, días después del colapso de la breve federación transcaucásica, en circunstancias extremas: la población armenia del vecino Imperio Otomano acababa de sufrir el genocidio de 1915-1916, que exterminó a entre un millón y un millón y medio de personas, y la joven república recibe una oleada masiva de refugiados supervivientes en un territorio ya empobrecido por la guerra.\n\n**La guerra armenio-turca de 1920 termina en derrota militar armenia y en una pérdida territorial significativa, mientras el Ejército Rojo avanza simultáneamente por el este** — la república, aprisionada entre dos enemigos, colapsa en diciembre de 1920, cuando acepta la sovietización como alternativa a la conquista turca total del territorio restante.\n\n**Pese a su brevedad y a las condiciones extremas en que operó, la Primera República dejó un legado: la bandera tricolor, el himno nacional y símbolos que la Armenia independiente readoptó íntegramente tras 1991**, tratando el período 1918-1920 como precedente directo de la soberanía moderna, y no como un experimento aislado.",
+  "imagem": {
+   "alt": "Integrantes del gabinete armenio posan en dos filas frente a una pared de ladrillos.",
+   "legenda": "Gabinete de la Primera República de Armenia, fotografiado el 1 de octubre de 1919."
+  }
+ },
+ "p:arm-reino-antigo": {
+  "rotulo": "Antiguo reino armenio de las dinastías Artáxiada y Arsácida",
+  "regime": "monarquía helenística, luego reino vasallo romano-parto, primer Estado en adoptar el cristianismo como religión oficial",
+  "textoMdx": "Artaxias I funda, hacia 190 a. C., el reino armenio de la dinastía artáxiada, que alcanza su apogeo bajo Tigrán el Grande entre 95 y 55 a. C. —imperio que se extendió temporalmente desde Capadocia hasta el Cáucaso y el Levante, antes de ser reducido por la expansión romana.\n\n**La dinastía arsácida, rama de la familia real parta instalada en el trono armenio desde 52 d. C., gobierna durante casi cuatro siglos como reino vasallo, disputado entre las esferas de influencia romana y persa** —posición geográfica de frontera entre imperios que definió repetidamente el destino armenio en los siglos siguientes.\n\n**La conversión oficial al cristianismo, tradicionalmente fechada en 301 bajo el rey Tiridates III, hace de Armenia el primer Estado de la historia en adoptar el cristianismo como religión oficial**, décadas antes del propio Imperio romano —la Iglesia apostólica armenia, con jerarquía y liturgia propias, se convirtió en un elemento central de la identidad nacional armenia.\n\n**El reparto del reino entre el Imperio romano de Oriente y la Persia sasánida, en 387, y la abolición definitiva de la monarquía arsácida armenia por los persas en 428, extinguen la estatalidad armenia durante siglos** —el territorio permaneció bajo dominio sasánida, luego árabe, sin reino propio restaurado hasta finales del siglo IX.",
+  "imagem": {
+   "alt": "Moneda antigua de plata con el busto de un rey armenio y una figura de pie en el reverso.",
+   "legenda": "Moneda de Artavasdes II, rey artáxiada de Armenia entre 55 y 34 a. C."
+  }
+ },
+ "p:arm-reino-bagratuni": {
+  "rotulo": "Reino bagrátida de Armenia",
+  "regime": "monarquía medieval, reconocida por Bizancio y el califato abasí",
+  "textoMdx": "Ashot I Bagratuni obtiene, en 885, el reconocimiento simultáneo del califa abasí y del emperador bizantino como rey de Armenia, restaurando la condición estatal armenia tras más de cuatro siglos y medio de dominio extranjero directo.\n\n**El reinado de Gagik I, a comienzos del siglo XI, marca el apogeo del reino, con la capital Ani convertida en un próspero centro urbano conocido como “la ciudad de las mil y una iglesias”** — florecimiento arquitectónico y comercial que reflejaba su posición privilegiada en las rutas comerciales entre el mundo bizantino, el persa y la Ruta de la Seda.\n\n**La anexión bizantina de Ani en 1045, seguida pocas décadas después por la devastadora invasión selyúcida que culmina en la batalla de Manzikert en 1071, desmantela definitivamente el reino bagrátida** — muchos nobles y habitantes armenios emigraron, en los años siguientes, hacia el suroeste de Anatolia, rumbo a la región de Cilicia, donde reconstituyeron un Estado armenio en nuevo territorio.",
+  "imagem": {
+   "alt": "Miniatura armenia que muestra a Cristo entronizado, rodeado por un marco arquitectónico y colores vivos.",
+   "legenda": "Cristo entronizado en el Evangelio de Echmiadzin, manuscrito concluido en 989 en el reino bagrátida."
+  }
+ }
+}

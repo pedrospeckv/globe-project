@@ -1,0 +1,38 @@
+{
+ "p:cmr-camaroes-alemao": {
+  "rotulo": "German Cameroon",
+  "regime": "German protectorate",
+  "textoMdx": "Germany establishes a protectorate over Cameroon in 1884, through a treaty negotiated by the explorer Gustav Nachtigal with local coastal chiefs — a territory that became one of the main German colonial possessions in Africa.\n\nGerman administration imposes extensive forced labor for the development of plantations and infrastructure, while Anglo-French forces conquer the territory during the First World War, between 1914 and 1916, ending the brief period of German colonial rule.",
+  "imagem": {
+   "alt": "German colonial stamp shows the imperial yacht Hohenzollern within an ornate frame inscribed Kamerun.",
+   "legenda": "Stamp issued for German Cameroon in 1900 links the protectorate to German imperial power."
+  }
+ },
+ "p:cmr-crise-anglofona-atual": {
+  "rotulo": "Anglophone Crisis and contemporary Cameroon",
+  "regime": "presidential republic, fragmented by a separatist insurgency in the English-speaking regions",
+  "textoMdx": "Protests by English-speaking lawyers and teachers against linguistic and institutional marginalization, begun in 2016, rapidly escalate into open armed conflict: separatist militias declare, in 2017, the unrecognized independence of \"Ambazonia\" in the English-speaking regions.\n\nThe government's military response, combined with the violence of multiple rival separatist militias, has killed thousands of people and displaced hundreds of thousands over the following years — a conflict that remains largely invisible in international coverage despite its scale and duration.\n\nAt the same time, the far north of Cameroon faces spillover from the Boko Haram jihadist insurgency from neighboring Nigeria — Paul Biya, now in his nineties and in power uninterruptedly since 1982, signals no intention of leaving office, leaving an increasingly uncertain succession question hanging over the country.",
+  "imagem": {
+   "alt": "Displaced women and children from the Anglophone crisis gather in a covered space in Douala.",
+   "legenda": "Cameroonians displaced by the war in the Anglophone regions receive assistance in Douala in April 2020."
+  }
+ },
+ "p:cmr-federacao-unificacao-ahidjo-biya": {
+  "rotulo": "Federation, unification and the Ahidjo and Biya eras",
+  "regime": "bilingual federal state, later a unitary republic under prolonged presidential rule",
+  "textoMdx": "The southern British Cameroons vote, in a 1961 plebiscite, for unification with the newly independent French Cameroun, forming a bilingual federal state — while the northern British Cameroons opt, in the same plebiscite, for integration into Nigeria.\n\nThe federal structure is abolished in 1972, replaced by a centralized unitary state — a decision that the English-speaking minority came to regard, decades later, as the breach of a founding promise that generated deep resentment and.\n\nAhidjo peacefully transfers power to Paul Biya in 1982, a rare gesture of voluntary succession among African leaders of his generation — Biya has remained in power uninterruptedly since then, becoming one of the longest-serving non-monarchical heads of state in the world, with Anglophone tensions silently accumulating beneath the surface of apparent political stability.",
+  "imagem": {
+   "alt": "Ahmadou Ahidjo and Ronald Reagan talk while seated in armchairs in front of a fireplace in the White House.",
+   "legenda": "Ahmadou Ahidjo meets Ronald Reagan in July 1982, a few months before leaving the Cameroonian presidency."
+  }
+ },
+ "p:cmr-particao-anglo-francesa": {
+  "rotulo": "Anglo-French partition",
+  "regime": "territory divided under separate British and French mandates",
+  "textoMdx": "The League of Nations formally divides the former German Cameroons in 1922, between a larger French mandate and a smaller British mandate, the latter administered as two sections attached to neighboring Nigeria.\n\nA prolonged and brutal counterinsurgency war, between 1955 and 1971, pits the French colonial and then post-colonial forces against the radical nationalist movement Union of the Peoples of Cameroon — a conflict that killed tens of thousands of people and remained largely obscured in official historical memory for decades, until a report commissioned by the French government itself acknowledged, only in 2024, French responsibility for war crimes committed during the conflict.\n\nThe independence of French Cameroon, obtained in January 1960 under Ahmadou Ahidjo, occurs still amid this undeclared civil war, which continued for more than a further decade under the new independent government.",
+  "imagem": {
+   "alt": "Front and back of a 25-franc coin minted in 1958 show a gazelle, ears of grain and inscriptions of Cameroon.",
+   "legenda": "A 25-franc coin minted in 1958 records the monetary administration of Cameroon under French trusteeship."
+  }
+ }
+}

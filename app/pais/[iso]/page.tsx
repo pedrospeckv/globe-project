@@ -18,7 +18,7 @@ import { eventosDoPais } from "@/lib/conteudo/evento";
 import { episodiosDoPais, imagensDe } from "@/lib/conteudo/episodio";
 import { nacoesDoPais, ROTULO_COMPETENCIA } from "@/lib/conteudo/nacao";
 import { eleicoesDoPais } from "@/lib/conteudo/eleicao";
-import { obrasDoPeriodo, ROTULO_GENERO } from "@/lib/conteudo/obra";
+import { obrasDoPeriodo, ROTULO_GENERO, ROTULO_GENERO_POR_IDIOMA } from "@/lib/conteudo/obra";
 import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import {
   GradeDeFiguras,
@@ -31,6 +31,8 @@ import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { livros } from "@/lib/conteudo/nota";
 import { resumoDe } from "@/lib/conteudo/pais";
+import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
 import { DISPUTAS, paisesDaDisputa } from "@/lib/geo/disputas";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -78,6 +80,7 @@ export default async function PaisPage({
   const { iso } = await params;
   const acervo = await carregarAcervo(RAIZ);
   const alvos = indexarAlvos(acervo);
+  const traducoes = await carregarTraducoes(RAIZ);
   const pais = acervo.paises.find((p) => p.iso === iso);
   if (!pais) notFound();
 
@@ -357,13 +360,17 @@ export default async function PaisPage({
                   {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
                 </span>
                 <div className="space-y-3">
-                  <h3 className="font-serif text-3xl leading-tight tracking-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500 md:text-4xl">
-                    <Link href={`/pais/${pais.iso}/${p.id}`}>{p.rotulo}</Link>
-                  </h3>
-                  <p className="font-serif text-lg italic leading-snug text-zinc-400 [text-wrap:balance]">{p.regime}</p>
-                  <div className="max-w-[62ch] text-zinc-400">
-                    <Prosa texto={resumoDe(p)} alvos={alvos} />
-                  </div>
+                  {em3(variantes(traducoes, `p:${p.id}`, p), (per) => (
+                    <>
+                      <h3 className="font-serif text-3xl leading-tight tracking-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500 md:text-4xl">
+                        <Link href={`/pais/${pais.iso}/${p.id}`}>{per.rotulo}</Link>
+                      </h3>
+                      <p className="font-serif text-lg italic leading-snug text-zinc-400 [text-wrap:balance]">{per.regime}</p>
+                      <div className="max-w-[62ch] text-zinc-400">
+                        <Prosa texto={resumoDe(per)} alvos={alvos} />
+                      </div>
+                    </>
+                  ))}
                   <p className="flex flex-wrap items-center gap-3 pt-1">
                     <Link
                       href={`/pais/${pais.iso}/${p.id}`}
@@ -406,18 +413,22 @@ export default async function PaisPage({
                       {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
                     </span>
                     <span className="font-serif text-2xl leading-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500">
-                      {p.rotulo} →
+                      {em3(variantes(traducoes, `p:${p.id}`, p), (per) => per.rotulo)} →
                     </span>
                   </Link>
                   <ul className="mt-4 grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
                     {obras.map((o) => (
                       <li key={o.id}>
-                        <cite className="block font-serif text-lg not-italic leading-snug text-zinc-100 [text-wrap:balance]">
-                          {o.titulo}
-                        </cite>
-                        <p className="mt-1 font-mono text-[11px] leading-relaxed text-zinc-500">
-                          {o.autor} · {rotuloDeAnoHistorico(parseInt(o.data, 10))} · {ROTULO_GENERO[o.genero]}
-                        </p>
+                        {em3(variantes(traducoes, `o:${o.id}`, o), (ob, lg) => (
+                          <>
+                            <cite className="block font-serif text-lg not-italic leading-snug text-zinc-100 [text-wrap:balance]">
+                              {ob.titulo}
+                            </cite>
+                            <p className="mt-1 font-mono text-[11px] leading-relaxed text-zinc-500">
+                              {ob.autor} · {rotuloDeAnoHistorico(parseInt(ob.data, 10))} · {ROTULO_GENERO_POR_IDIOMA[lg][ob.genero]}
+                            </p>
+                          </>
+                        ))}
                       </li>
                     ))}
                   </ul>

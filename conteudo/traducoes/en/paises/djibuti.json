@@ -1,0 +1,20 @@
+{
+ "p:dji-colonizacao-francesa": {
+  "rotulo": "French colonization",
+  "regime": "trading post, then a strategic French colony on the Red Sea",
+  "textoMdx": "France establishes a trading post at Obock in 1862, a small settlement on the Red Sea coast that decades later became the base of the formal colony of French Somaliland, proclaimed in 1896.\n\n**The construction of the railway between Djibouti and Addis Ababa, completed in 1917, turns the small territory into a vital trade route for neighboring Ethiopia, which lacks its own access to the sea.** This infrastructure defined Djibouti's strategic importance far beyond its small territorial size.\n\n**A 1967 referendum on the future status of the territory, widely criticized as manipulated, expels thousands of Somalis who favored immediate independence and unification with Somalia. The territory is renamed the French Territory of the Afars and Issas that same year**, postponing full independence for another decade, until 1977, when Djibouti became the last African colony to gain independence from France.",
+  "imagem": {
+   "alt": "Black-and-white postcard showing workers and a rail-laying wagon on the Djibouti–Dire Dawa railway.",
+   "legenda": "Laying the rails of the Djibouti–Dire Dawa railway in the early twentieth century."
+  }
+ },
+ "p:dji-independencia-gouled-guelleh": {
+  "rotulo": "Independence under Gouled and Guelleh",
+  "regime": "dominant-party presidential republic, turned into a strategic multinational military base",
+  "textoMdx": "Hassan Gouled Aptidon, Djibouti's first president, consolidates one-party political dominance over his two decades in power. The civil war between the government, based on the Issa Somali population, and the Afar insurgency of the FRUD, between 1991 and 1994, ends in a peace agreement that integrated the Afar opposition into the government.\n\nIsmail Omar Guelleh, Gouled's nephew, takes office as president in 1999 and has since maintained practically uninterrupted political dominance under elections of limited competitiveness.\n\n**Djibouti's geographic position, controlling access to the Bab-el-Mandeb strait between the Red Sea and the Indian Ocean, has turned the small country into a military base simultaneously used by several rival foreign powers: France, the United States, with its largest permanent military base in Africa, Japan and, from 2017, China's first overseas military base.** This unusual arrangement generates significant revenue from military leases, while Djibouti's debt to China, incurred to finance a modernized port and railway, raises international concerns about the long-term financial sustainability of the country.",
+  "imagem": {
+   "alt": "Ahmed Dini Ahmed reads a statement before several microphones, accompanied by two men, with flags and a portrait in the background.",
+   "legenda": "Ahmed Dini Ahmed proclaims the independence of Djibouti on June 27, 1977."
+  }
+ }
+}

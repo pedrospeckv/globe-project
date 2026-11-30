@@ -1,0 +1,38 @@
+{
+ "p:bgd-guerra-libertacao": {
+  "rotulo": "Guerra de Liberación de Bangladés",
+  "regime": "movimiento de liberación nacional en guerra contra el ejército paquistaní",
+  "textoMdx": "La negativa a reconocer el mandato electoral de Mujib desencadena la Guerra de Liberación de Bangladés. La Operación Reflector del ejército paquistaní lanza una campaña de violencia extrema contra civiles bengalíes, intelectuales y, en particular, la minoría hindú.\n\nLas estimaciones de muertos varían de forma controvertida entre trescientas mil y tres millones de personas, con violación masiva empleada sistemáticamente como arma de guerra contra cientos de miles de mujeres: uno de los episodios de violencia de género en conflictos armados más ampliamente documentados del siglo XX.\n\nLa intervención militar india de diciembre de 1971 derrota a las fuerzas paquistaníes en apenas dos semanas, garantizando la independencia de Bangladés.",
+  "imagem": {
+   "alt": "A. A. K. Niazi firma un documento sobre una mesa, rodeado por Jagjit Singh Aurora y otros oficiales militares.",
+   "legenda": "La firma de la rendición paquistaní en Dacca, el 16 de diciembre de 1971, pone fin a la Guerra de Liberación de Bangladés."
+  }
+ },
+ "p:bgd-hasina-khaleda-democracia-atual": {
+  "rotulo": "Democracia bajo Hasina y Khaleda, y el levantamiento de 2024",
+  "regime": "república parlamentaria democrática, bajo décadas de rivalidad política entre dos dinastías familiares",
+  "textoMdx": "La transición democrática de 1990-1991 inaugura una amarga rivalidad política entre Sheikh Hasina, hija de Mujib al frente de la Liga Awami, y Khaleda Zia, viuda de Zia al frente del Partido Nacionalista de Bangladés. Las «begums rivales» dominaron la política bangladesí durante más de tres décadas, a través de períodos de gobierno alternados, a menudo disputados y ocasionalmente violentos.\n\nA pesar de esa inestabilidad política persistente, Bangladés logró un desarrollo económico significativo en ese período, sostenido sobre todo por la industria exportadora de confección, que se convirtió en el pilar central de la economía nacional.\n\n**El gobierno cada vez más prolongado y autoritario de Hasina, ininterrumpido desde 2009, estuvo marcado por un retroceso democrático significativo y la supresión de la oposición política, incluso en medio de un crecimiento económico continuo. Las masivas protestas estudiantiles contra las cuotas de empleo público, a mediados de 2024, escalaron de forma dramática hasta convertirse en un levantamiento antigubernamental más amplio que obligó a Hasina a huir a la India en agosto de ese año, tras quince años consecutivos en el poder.** El premio Nobel de la Paz y pionero del microcrédito Muhammad Yunus encabezó el gobierno interino posterior, encargado de conducir al país hacia nuevas elecciones y una reforma institucional.",
+  "imagem": {
+   "alt": "Una gran multitud de estudiantes ocupa una avenida con pancartas y banderas durante una manifestación.",
+   "legenda": "Estudiantes protestan en julio de 2024 durante el movimiento por la reforma de las cuotas en Bangladés."
+  }
+ },
+ "p:bgd-independencia-instabilidade-golpes": {
+  "rotulo": "Independencia e inestabilidad de los golpes",
+  "regime": "república presidencialista, marcada por asesinatos políticos y sucesivos golpes militares",
+  "textoMdx": "Sheikh Mujibur Rahman, líder fundador de la nueva nación, es asesinado junto con la mayor parte de su familia en un brutal golpe militar en 1975. Solo sobreviven sus hijas, Sheikh Hasina y Sheikh Rehana, que se encontraban en el extranjero en el momento del ataque.\n\nSiguieron años de dominio militar bajo Ziaur Rahman, quien también fue asesinado en 1981, y luego bajo Hussain Muhammad Ershad, cuyo gobierno autoritario persistió durante buena parte de la década de 1980.",
+  "imagem": {
+   "alt": "Ziaur Rahman aparece con traje y corbata en una fotografía en blanco y negro, mirando hacia un costado.",
+   "legenda": "El presidente Ziaur Rahman es fotografiado en abril de 1979, durante el período de gobiernos militares y golpes."
+  }
+ },
+ "p:bgd-paquistao-oriental": {
+  "rotulo": "Pakistán Oriental",
+  "regime": "ala oriental del Pakistán, geográficamente separada y marginada políticamente por el centro de poder occidental",
+  "textoMdx": "La región se convierte en Pakistán Oriental tras la Partición de 1947, separada del Pakistán Occidental por más de 1600 kilómetros de territorio indio — pese a albergar a la mayoría numérica de la población paquistaní total, sufrió una marginación política, económica y cultural persistente por parte del establishment dominado por el oeste.\n\nEl Movimiento por la Lengua de 1952, que se resistió a la imposición del urdu como único idioma oficial en detrimento del bengalí, se convierte en el momento fundacional del nacionalismo bengalí — episodio que la UNESCO honró décadas después al designar el 21 de febrero Día Internacional de la Lengua Materna.\n\nLa Liga Awami de Sheikh Mujibur Rahman gana una mayoría decisiva en las elecciones generales paquistaníes de 1970, pero el establishment del Pakistán Occidental se niega a entregarle el poder — negativa que precipitó la ruptura definitiva entre las dos alas del país.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro muestra a estudiantes mujeres marchando en fila junto al Colegio Médico de Daca.",
+   "legenda": "Estudiantes marchan en Daca el 21 de febrero de 1952 durante el Movimiento por la Lengua Bengalí."
+  }
+ }
+}

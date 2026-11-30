@@ -1,0 +1,38 @@
+{
+ "p:bfa-alto-volta-colonial": {
+  "rotulo": "Colonial Upper Volta",
+  "regime": "French colony, reorganized administratively several times for colonial convenience",
+  "textoMdx": "The colony of Upper Volta is formally created in 1919, but it was dissolved and redistributed among neighboring colonies in 1932 for French administrative convenience, only to be reconstituted in 1947 in the face of persistent local protest against this fragmentation.\n\n**Seasonal labor migration to the plantations of neighboring Ivory Coast becomes a structural feature of Upper Volta's economy throughout the colonial period**, creating a continuous migratory flow that persisted — and generated significant political tensions — well beyond independence.\n\n**Independence, obtained in August 1960, inherits one of the poorest and least developed territories of the former French West Africa**, with minimal infrastructure and an economy heavily dependent on remittances from migrant workers.",
+  "imagem": {
+   "alt": "Black-and-white aerial view shows Ouagadougou with scattered buildings, paths and fields around it.",
+   "legenda": "Ouagadougou is seen from the air between December 1930 and January 1931, during the colonial period of Upper Volta."
+  }
+ },
+ "p:bfa-compaore-instabilidade-atual": {
+  "rotulo": "Compaoré and contemporary instability",
+  "regime": "prolonged dictatorship, then a state in severe security crisis under successive military coups",
+  "textoMdx": "Blaise Compaoré governs for 27 years after deposing and replacing Sankara, cultivating a role as a regional mediator in neighboring conflicts despite the violent origin of his own power — he is overthrown by a massive popular uprising in October 2014, after an attempt to remove constitutional limits on his term.\n\nThe jihadist insurgency, spilling over from the neighboring Malian crisis from the mid-2010s onward, progressively devastates the north and east of the country, provoking one of the fastest-growing internal displacement crises in the world.\n\nTwo successive military coups, in January and September 2022, bring to power the young captain Ibrahim Traoré — his junta breaks military relations with France, moves closer to Russia and the Wagner Group, and joins, together with Mali and Niger, the new Alliance of Sahel States, which formally broke with the regional bloc ECOWAS in 2024.",
+  "imagem": {
+   "alt": "A crowd of protesters fills a street in Ouagadougou carrying Burkina Faso flags and placards.",
+   "legenda": "Protesters take the streets of Ouagadougou in October 2014 during the uprising that overthrew Blaise Compaoré."
+  }
+ },
+ "p:bfa-independencia-instabilidade-sankara": {
+  "rotulo": "Independence, instability and the Sankara era",
+  "regime": "chronically unstable republic, under a short-lived radical revolution",
+  "textoMdx": "The young Volta republic alternates between successive military coups during its first two decades of independence, without any government managing to consolidate stability.\n\n**Captain Thomas Sankara takes power in 1983 and renames the country Burkina Faso, \"land of upright men\", in 1984 — a name that combines terms from the Mossi and Dyula languages, reflecting an ambition of national unity above ethnic divisions** — his government launched radical campaigns of mass vaccination, land reform, tree planting against desertification and the promotion of women's rights, while at the same time imposing strict austerity on the political elite itself.\n\nSankara is assassinated in a coup led by his former comrade-in-arms Blaise Compaoré in October 1987 — the exact circumstances of the assassination remained contested and politically sensitive for decades, until a judicial investigation finally convicted Compaoré in absentia in 2022.",
+  "imagem": {
+   "alt": "Thomas Sankara appears facing forward, wearing a beret and military uniform, in a black-and-white photograph.",
+   "legenda": "Portrait of Thomas Sankara included in a US intelligence report in August 1986."
+  }
+ },
+ "p:bfa-reinos-mossi": {
+  "rotulo": "Mossi kingdoms",
+  "regime": "confederation of related kingdoms, notable for their prolonged resistance to neighboring empires",
+  "textoMdx": "The Kingdom of Ouagadougou, traditionally founded around 1495 under Naba Oubri, leads a confederation of related Mossi kingdoms that preserved, over centuries, a remarkable capacity to resist both the advance of the Mali Empire and, later, that of the Songhai.\n\nThe Mossi kingdoms also resisted, in a way unusual for the region, the widespread pressure of Islamic conversion that transformed much of the western Sahel — preserving their own traditional religious and political structure for much longer than most of their neighbors.\n\nThe institution of the Mogho Naaba, supreme sovereign of Ouagadougou, survived as a ceremonial and cultural authority of real significance even after the complete French conquest of the territory, concluded around 1896 — a rare symbolic continuity among traditional African monarchies under colonial rule.",
+  "imagem": {
+   "alt": "Illustration shows the Mossi king Boukary Koutou mounted on horseback and surrounded by his escort of horsemen.",
+   "legenda": "Boukary Koutou, Mossi king of Ouagadougou, appears with his cavalry in an illustration published in 1892."
+  }
+ }
+}
