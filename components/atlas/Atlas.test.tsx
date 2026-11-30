@@ -6,6 +6,7 @@ import {
   Atlas,
   VIAGENS_NO_MAPA,
   limitarDeslocamento,
+  zoomQuePreenche,
   tamanhoDoMapa,
 } from "./Atlas";
 import { semAnoCru } from "@/components/testes/dom";
@@ -704,5 +705,16 @@ describe("Atlas", () => {
     irPara("-221");
     const lista = container.querySelector("ul");
     expect(within(lista as HTMLElement).getByText(/Qin/)).toBeTruthy();
+  });
+});
+
+describe("zoomQuePreenche", () => {
+  it("no celular, caixa quase quadrada: abre em cerca de 2×, com o mapa de cima a baixo", () => {
+    const z = zoomQuePreenche(342, 342);
+    expect(z).toBeGreaterThan(2);
+    expect(z).toBeLessThan(2.3);
+  });
+  it("caixa mais baixa que o mapa: nunca abaixo de 1", () => {
+    expect(zoomQuePreenche(1200, 400)).toBe(1);
   });
 });

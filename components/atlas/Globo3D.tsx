@@ -16,6 +16,7 @@ import type { Feature } from "geojson";
 import { pintarCosta, pintarFeicoes, pintarGranulado, pintarPlataforma, pintarSombreado } from "./GlobeCanvas";
 import { carregarRasters, type Rasters } from "@/lib/geo/rasters";
 import { temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
+import { fatorDaRoda } from "@/lib/geo/gesto";
 import type { ArcoDeConexao } from "./GeoOverlay";
 import { precisaoBaixa, type Fatia } from "@/lib/geo/fatias";
 import type { PaisFeature } from "@/lib/geo/mundo";
@@ -136,12 +137,34 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     enableDamping: true,
     dampingFactor: 0.08,
     rotateSpeed: 0.45,
-    zoomSpeed: 0.7,
     enablePan: false,
+    /*
+     * O zoom do OrbitControls fica desligado e é feito abaixo. O dele anda em
+     * passos fixos por evento — e a pinça no trackpad, que chega como roda com
+     * `ctrlKey`, ainda é multiplicada por 10 —, então um gesto curto atravessava
+     * a faixa inteira de distância. Aqui o passo é proporcional ao gesto e a
+     * câmera chega lá amortecida, em vez de pular.
+     */
+    enableZoom: false,
     minDistance: 1.3,
     maxDistance: 6,
   });
+  /* Dois dedos: pinça nossa, e o OrbitControls fica parado (estado NONE). */
+  controles.touches.TWO = -1 as unknown as THREE.TOUCH;
   let voo: { de: THREE.Vector3; para: THREE.Vector3; t: number } | null = null;
+  /**
+   * Altitude pedida (distância ao centro menos o raio). Trabalhar na altitude,
+   * e não na distância, é o que deixa o zoom uniforme: perto da superfície cada
+   * passo aproxima tanto, proporcionalmente, quanto lá longe.
+   */
+  let altitudeAlvo: number | null = null;
+  const ALT_MIN = 1.3 - 1;
+  const ALT_MAX = 6 - 1;
+  const pedirAltitude = (fator: number) => {
+    voo = null;
+    const base = altitudeAlvo ?? camera.position.length() - 1;
+    altitudeAlvo = THREE.MathUtils.clamp(base / fator, ALT_MIN, ALT_MAX);
+  };
   controles.addEventListener("start", () => (voo = null));
   controles.addEventListener("end", () => {
     const v = camera.position;
@@ -473,6 +496,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   }
 
   function voarPara(lon: number, lat: number) {
+    altitudeAlvo = null;
     voo = { de: camera.position.clone(), para: vetor(lon, lat, Math.max(2.4, Math.min(camera.position.length(), DISTANCIA))), t: 0 };
   }
 
@@ -541,6 +565,40 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   tela3d.addEventListener("pointerup", aoSoltar);
   tela3d.addEventListener("dblclick", aoDuplo);
 
+  const aoRodar = (ev: WheelEvent) => {
+    ev.preventDefault();
+    pedirAltitude(fatorDaRoda(ev));
+  };
+  /* Pinça: a razão entre as distâncias dos dedos, de um evento para o outro. */
+  const dedos = new Map<number, [number, number]>();
+  let distDedos = 0;
+  const medirDedos = () => {
+    const [a, b] = [...dedos.values()];
+    return Math.hypot(a[0] - b[0], a[1] - b[1]);
+  };
+  const aoTocar = (ev: PointerEvent) => {
+    if (ev.pointerType !== "touch") return;
+    dedos.set(ev.pointerId, [ev.clientX, ev.clientY]);
+    if (dedos.size === 2) distDedos = medirDedos();
+  };
+  const aoArrastarDedo = (ev: PointerEvent) => {
+    if (!dedos.has(ev.pointerId)) return;
+    dedos.set(ev.pointerId, [ev.clientX, ev.clientY]);
+    if (dedos.size !== 2) return;
+    const d = medirDedos();
+    if (distDedos > 0 && d > 0) pedirAltitude(d / distDedos);
+    distDedos = d;
+  };
+  const aoSoltarDedo = (ev: PointerEvent) => {
+    dedos.delete(ev.pointerId);
+    distDedos = dedos.size === 2 ? medirDedos() : 0;
+  };
+  tela3d.addEventListener("wheel", aoRodar, { passive: false });
+  tela3d.addEventListener("pointerdown", aoTocar);
+  tela3d.addEventListener("pointermove", aoArrastarDedo);
+  tela3d.addEventListener("pointerup", aoSoltarDedo);
+  tela3d.addEventListener("pointercancel", aoSoltarDedo);
+
   const relogio = new THREE.Clock();
   let quadro = 0;
   const desenhar = () => {
@@ -551,7 +609,15 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       const r = THREE.MathUtils.lerp(voo.de.length(), voo.para.length(), s);
       camera.position.copy(voo.de.clone().normalize().lerp(voo.para.clone().normalize(), s).normalize().multiplyScalar(r));
       if (voo.t >= 1) voo = null;
+    } else if (altitudeAlvo !== null) {
+      /* Amortecimento exponencial: ~90% do caminho em 0,2 s, independente do fps. */
+      const alt = camera.position.length() - 1;
+      const proxima = alt + (altitudeAlvo - alt) * (1 - Math.exp(-dt * 12));
+      camera.position.setLength(1 + proxima);
+      if (Math.abs(altitudeAlvo - proxima) < 1e-4) altitudeAlvo = null;
     }
+    /* Perto da superfície o mesmo arrasto giraria o mundo rápido demais. */
+    controles.rotateSpeed = 0.45 * THREE.MathUtils.clamp((camera.position.length() - 1) / 2.9, 0.12, 1);
     controles.update();
     const t = relogio.elapsedTime;
     for (const o of grupoArcos.children) {
@@ -587,6 +653,11 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       tela3d.removeEventListener("pointerdown", aoPressionar);
       tela3d.removeEventListener("pointerup", aoSoltar);
       tela3d.removeEventListener("dblclick", aoDuplo);
+      tela3d.removeEventListener("wheel", aoRodar);
+      tela3d.removeEventListener("pointerdown", aoTocar);
+      tela3d.removeEventListener("pointermove", aoArrastarDedo);
+      tela3d.removeEventListener("pointerup", aoSoltarDedo);
+      tela3d.removeEventListener("pointercancel", aoSoltarDedo);
       controles.dispose();
       limpar(grupoEventos);
       limpar(grupoArcos);

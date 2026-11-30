@@ -22,29 +22,8 @@ const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr:
 
 const semAssinatura = () => () => {};
 
-/*
- * Estilo visual, lido de `?estilo=` para que um visual possa ser compartilhado
- * por link. Sem o parâmetro, vale o `ESTILO_PADRAO`.
- */
-const EVENTO_ESTILO = "atlas-estilo";
-const assinarEstilo = (cb: () => void) => {
-  window.addEventListener(EVENTO_ESTILO, cb);
-  window.addEventListener("popstate", cb);
-  return () => {
-    window.removeEventListener(EVENTO_ESTILO, cb);
-    window.removeEventListener("popstate", cb);
-  };
-};
-const lerEstilo = () => estiloDaUrl(window.location.search);
-function trocarEstilo(e: NomeDoEstilo) {
-  const u = new URL(window.location.href);
-  u.searchParams.set("estilo", e);
-  window.history.replaceState(null, "", u);
-  window.dispatchEvent(new Event(EVENTO_ESTILO));
-}
 /** Sem WebGL (navegador antigo, jsdom dos testes) o globo continua o 2D de sempre. */
 const temWebGL = () => typeof window !== "undefined" && "WebGLRenderingContext" in window;
-const em3DPossivel = (webgl: boolean, modo: string) => webgl && modo === "globo";
 import { prepararMundo, separarPaises, type PaisFeature } from "@/lib/geo/mundo";
 import {
   DISPUTAS,
@@ -65,17 +44,10 @@ import {
   rotuloDaFatia,
   type Fatia,
 } from "@/lib/geo/fatias";
-import { BALDES, corDaFeicao } from "@/lib/geo/cores";
-import {
-  ESTILOS,
-  ESTILO_PADRAO,
-  ROTULO_DO_ESTILO,
-  corNoTema,
-  estiloDaUrl,
-  temaDoEstilo,
-  type NomeDoEstilo,
-} from "@/lib/geo/estilos";
+import { BALDES } from "@/lib/geo/cores";
+import { ESTILO, corNoTema, temaDoEstilo } from "@/lib/geo/estilos";
 import { criarProjecao } from "@/lib/geo/projecao";
+import { fatorDaRoda } from "@/lib/geo/gesto";
 import { criarSeletor } from "@/lib/geo/seletor";
 import { rotaAte, type RotaFeature } from "@/lib/geo/rota";
 import {
@@ -179,6 +151,22 @@ const SEM_DESLOCAMENTO: [number, number] = [0, 0];
  */
 const ZOOM_MIN = 1;
 const ZOOM_MAX = 24;
+
+/** Abaixo desta largura, a caixa do mapa deixa de ser 2:1 e o mapa abre ampliado. */
+const LARGURA_CELULAR = 768;
+
+/**
+ * Ampliação em que o mapa plano ocupa a altura inteira da caixa.
+ *
+ * No mapa (`alpha` 1) a escala é `0,15 × largura` e a equirretangular tem
+ * `π × escala` de altura. No desktop a caixa já é 2:1 e isto dá menos de 1;
+ * no celular, onde a caixa é quase quadrada, dá cerca de 2: é por aí que o
+ * mapa abre, com a faixa de cima a baixo e o resto do mundo a um arrasto.
+ */
+export function zoomQuePreenche(largura: number, altura: number): number {
+  return Math.max(ZOOM_MIN, altura / (Math.PI * 0.15 * largura));
+}
+
 
 /** Metade da extensão desenhada, em pixels. Vem medida da própria projeção. */
 export interface Extensao {
@@ -330,32 +318,29 @@ export function Atlas({
   /* A escolha mora no ícone da barra do topo; aqui o mapa só lê o tema. */
   const [tema] = useTema();
   const claro = tema === "claro";
-  const estilo = useSyncExternalStore(assinarEstilo, lerEstilo, () => ESTILO_PADRAO);
-  const temaVisual = estilo === "atual" ? null : temaDoEstilo(estilo, claro);
+  const estilo = ESTILO;
+  const temaVisual = temaDoEstilo(estilo, claro);
   const webgl = useSyncExternalStore(semAssinatura, temWebGL, () => false);
 
-  const { largura: LARGURA, altura: ALTURA } = useMemo(
-    () =>
-      modo === "mapa" || webgl
-        ? tamanhoDoMapa(
-            espaco.largura,
-            espaco.alturaJanela,
-            telaCheia ? RESERVA_EM_TELA_CHEIA : RESERVA_VERTICAL
-          )
-        : { largura: LARGURA_GLOBO, altura: ALTURA_GLOBO },
-    [modo, espaco, telaCheia, webgl]
-  );
   /*
-   * No celular a faixa 2:1 do mapa deixaria o globo minúsculo: no modo globo a
-   * caixa fica quase quadrada, até 62% da altura da janela.
+   * No celular a faixa 2:1 do mapa deixaria tudo minúsculo — o mundo inteiro
+   * em 170 px de altura, sem dedo que acerte um país. Ali a caixa fica quase
+   * quadrada, até 62% da altura da janela, e é a MESMA caixa nos dois modos:
+   * trocar globo por mapa não faz a página pular.
    */
-  const ALTURA_DO_PALCO = useMemo(
-    () =>
-      em3DPossivel(webgl, modo) && LARGURA < 768
-        ? Math.round(Math.max(ALTURA, Math.min(LARGURA, espaco.alturaJanela * 0.62)))
-        : ALTURA,
-    [webgl, modo, LARGURA, ALTURA, espaco.alturaJanela]
-  );
+  const { largura: LARGURA, altura: ALTURA } = useMemo(() => {
+    if (modo !== "mapa" && !webgl) return { largura: LARGURA_GLOBO, altura: ALTURA_GLOBO };
+    const t = tamanhoDoMapa(
+      espaco.largura,
+      espaco.alturaJanela,
+      telaCheia ? RESERVA_EM_TELA_CHEIA : RESERVA_VERTICAL
+    );
+    if (t.largura >= LARGURA_CELULAR) return t;
+    return {
+      largura: t.largura,
+      altura: Math.round(Math.max(t.altura, Math.min(t.largura, espaco.alturaJanela * 0.62))),
+    };
+  }, [modo, espaco, telaCheia, webgl]);
 
   /*
    * Zoom e deslocamento valem só no mapa. No globo, aproximar não revela nada
@@ -819,6 +804,13 @@ export function Atlas({
 
   const arrastando = useRef(false);
   const ultimo = useRef<[number, number]>([0, 0]);
+  /*
+   * A vista vive também em refs. Pinça e trackpad mandam vários eventos entre
+   * dois renders; lendo o estado, cada um partiria do mesmo zoom velho e os
+   * passos se perderiam (ou, somados depois, dariam salto). A ref é atualizada
+   * na hora, o estado só segue para desenhar.
+   */
+  const vista = useRef({ zoom: 1, deslocamento: [0, 0] as [number, number] });
 
   const tween = useRef({ v: 0 });
   const animacao = useRef<gsap.core.Tween | null>(null);
@@ -847,8 +839,14 @@ export function Atlas({
         onUpdate: () => setAlpha(tween.current.v),
       });
       setModo(destino);
+      if (destino === "mapa" && LARGURA < LARGURA_CELULAR) {
+        const z = zoomQuePreenche(LARGURA, ALTURA);
+        vista.current = { zoom: z, deslocamento: [0, 0] };
+        setZoom(z);
+        setDeslocamento([0, 0]);
+      }
     },
-    [modo]
+    [modo, LARGURA, ALTURA]
   );
 
   /**
@@ -862,37 +860,50 @@ export function Atlas({
    *
    * Sem `ponto`, amplia pelo centro: é o caso dos botões, que não têm cursor.
    */
+  /* Extensão por unidade de zoom: no mapa ela cresce linear com o zoom. */
+  const extensaoPorZoom = useRef(extensao);
+  useEffect(() => {
+    extensaoPorZoom.current = {
+      meiaLargura: extensao.meiaLargura / zoomEfetivo,
+      meiaAltura: extensao.meiaAltura / zoomEfetivo,
+    };
+  }, [extensao, zoomEfetivo]);
+
+  const definirVista = useCallback(
+    (z: number, d: [number, number]) => {
+      const e = extensaoPorZoom.current;
+      const limitado = limitarDeslocamento(d, LARGURA, ALTURA, {
+        meiaLargura: e.meiaLargura * z,
+        meiaAltura: e.meiaAltura * z,
+      });
+      vista.current = { zoom: z, deslocamento: limitado };
+      setZoom(z);
+      setDeslocamento(limitado);
+    },
+    [LARGURA, ALTURA]
+  );
+
   const aplicarZoom = useCallback(
     (fator: number, ponto?: [number, number]) => {
-      const novo = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, zoom * fator));
-      if (novo === zoom) return;
-      const razao = novo / zoom;
+      const { zoom: velho, deslocamento: d } = vista.current;
+      const novo = Math.max(ZOOM_MIN, Math.min(ZOOM_MAX, velho * fator));
+      if (novo === velho) return;
+      const razao = novo / velho;
       const cx = LARGURA / 2;
       const cy = ALTURA / 2;
       const [px, py] = ponto ?? [cx, cy];
-      const alvo: [number, number] = [
-        deslocamento[0] + (px - cx - deslocamento[0]) * (1 - razao),
-        deslocamento[1] + (py - cy - deslocamento[1]) * (1 - razao),
-      ];
-      setZoom(novo);
-      /*
-       * A extensão cresce proporcionalmente ao zoom, então dá para escalar a que
-       * já foi medida em vez de construir outra projeção só para medir de novo.
-       */
-      setDeslocamento(
-        limitarDeslocamento(alvo, LARGURA, ALTURA, {
-          meiaLargura: (extensao.meiaLargura / zoom) * novo,
-          meiaAltura: (extensao.meiaAltura / zoom) * novo,
-        })
-      );
+      definirVista(novo, [
+        d[0] + (px - cx - d[0]) * (1 - razao),
+        d[1] + (py - cy - d[1]) * (1 - razao),
+      ]);
     },
-    [zoom, deslocamento, LARGURA, ALTURA, extensao]
+    [LARGURA, ALTURA, definirVista]
   );
 
+  /* "Mundo inteiro": no celular é a faixa de cima a baixo, que é onde o mapa abre. */
   const reenquadrar = useCallback(() => {
-    setZoom(1);
-    setDeslocamento([0, 0]);
-  }, []);
+    definirVista(LARGURA < LARGURA_CELULAR ? zoomQuePreenche(LARGURA, ALTURA) : 1, [0, 0]);
+  }, [definirVista, LARGURA, ALTURA]);
 
 
   useEffect(() => {
@@ -927,16 +938,27 @@ export function Atlas({
   useEffect(() => {
     const el = areaDoMapa.current;
     if (!el || modo !== "mapa") return;
+    /* Os eventos de um quadro se somam e são aplicados uma vez, no próximo quadro. */
+    let fator = 1;
+    let ponto: [number, number] = [0, 0];
+    let quadro = 0;
     const aoRodar = (e: WheelEvent) => {
       e.preventDefault();
       const r = el.getBoundingClientRect();
-      aplicarZoom(e.deltaY < 0 ? 1.25 : 1 / 1.25, [
-        e.clientX - r.left,
-        e.clientY - r.top,
-      ]);
+      fator *= fatorDaRoda(e);
+      ponto = [e.clientX - r.left, e.clientY - r.top];
+      if (!quadro)
+        quadro = requestAnimationFrame(() => {
+          quadro = 0;
+          aplicarZoom(fator, ponto);
+          fator = 1;
+        });
     };
     el.addEventListener("wheel", aoRodar, { passive: false });
-    return () => el.removeEventListener("wheel", aoRodar);
+    return () => {
+      el.removeEventListener("wheel", aoRodar);
+      cancelAnimationFrame(quadro);
+    };
   }, [modo, aplicarZoom]);
 
   /*
@@ -948,24 +970,57 @@ export function Atlas({
    * deslocamento é zero, então o mapa continua imóvel enquanto mostra o mundo
    * inteiro, e só ganha arrasto depois de aproximar.
    */
+  /*
+   * Dedos na tela, por `pointerId`. Com dois no mapa o gesto é pinça: a razão
+   * entre as distâncias dos dedos amplia em torno do ponto médio, e o ponto
+   * médio que anda arrasta junto — é o gesto de qualquer mapa de celular. O
+   * `touch-none` da caixa tira do navegador o zoom da página, então sem isto
+   * não havia zoom nenhum no celular, só os botões.
+   */
+  const dedos = useRef(new Map<number, [number, number]>());
+  const pinca = useRef<{ dist: number; meio: [number, number] } | null>(null);
+  const medirPinca = () => {
+    const [a, b] = [...dedos.current.values()];
+    return {
+      dist: Math.hypot(a[0] - b[0], a[1] - b[1]),
+      meio: [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2] as [number, number],
+    };
+  };
+
   const aoPressionar = useCallback((e: React.PointerEvent) => {
     arrastando.current = true;
     ultimo.current = [e.clientX, e.clientY];
     e.currentTarget.setPointerCapture?.(e.pointerId);
+    dedos.current.set(e.pointerId, [e.clientX, e.clientY]);
+    pinca.current = dedos.current.size === 2 ? medirPinca() : null;
   }, []);
 
   const aoMover = useCallback(
     (e: React.PointerEvent) => {
       if (!arrastando.current) return;
+      if (dedos.current.has(e.pointerId)) dedos.current.set(e.pointerId, [e.clientX, e.clientY]);
+
+      if (modo === "mapa" && pinca.current && dedos.current.size === 2) {
+        const agora = medirPinca();
+        const r = e.currentTarget.getBoundingClientRect();
+        const { meio: antes, dist } = pinca.current;
+        const d = vista.current.deslocamento;
+        definirVista(vista.current.zoom, [d[0] + agora.meio[0] - antes[0], d[1] + agora.meio[1] - antes[1]]);
+        if (dist > 0) aplicarZoom(agora.dist / dist, [agora.meio[0] - r.left, agora.meio[1] - r.top]);
+        pinca.current = agora;
+        return;
+      }
+      /* Um dedo que sobrou de uma pinça não deve dar tranco: recomeça dali. */
+      if (dedos.current.size > 1) return;
+
       const [px, py] = ultimo.current;
       const dx = e.clientX - px;
       const dy = e.clientY - py;
       ultimo.current = [e.clientX, e.clientY];
 
       if (modo === "mapa") {
-        setDeslocamento((d) =>
-          limitarDeslocamento([d[0] + dx, d[1] + dy], LARGURA, ALTURA, extensao)
-        );
+        const d = vista.current.deslocamento;
+        definirVista(vista.current.zoom, [d[0] + dx, d[1] + dy]);
         return;
       }
       setRotacao(([lambda, phi]) => [
@@ -973,11 +1028,16 @@ export function Atlas({
         Math.max(-90, Math.min(90, phi - dy * 0.35)),
       ]);
     },
-    [modo, LARGURA, ALTURA, extensao]
+    [modo, aplicarZoom, definirVista]
   );
 
-  const aoSoltar = useCallback(() => {
-    arrastando.current = false;
+  const aoSoltar = useCallback((e?: React.PointerEvent) => {
+    if (e) dedos.current.delete(e.pointerId);
+    else dedos.current.clear();
+    pinca.current = null;
+    const resta = [...dedos.current.values()][0];
+    if (resta) ultimo.current = resta;
+    arrastando.current = dedos.current.size > 0;
   }, []);
 
   /*
@@ -1024,7 +1084,7 @@ export function Atlas({
             ? "cursor-grab active:cursor-grabbing"
             : "cursor-default"
         }`}
-        style={{ width: LARGURA, height: em3D ? ALTURA_DO_PALCO : ALTURA }}
+        style={{ width: LARGURA, height: ALTURA }}
         onPointerDown={em3D ? undefined : aoPressionar}
         onPointerMove={
           em3D
@@ -1035,6 +1095,7 @@ export function Atlas({
               }
         }
         onPointerUp={em3D ? undefined : aoSoltar}
+        onPointerCancel={em3D ? undefined : aoSoltar}
         onPointerLeave={() => {
           aoSoltar();
           setSob(null);
@@ -1043,7 +1104,7 @@ export function Atlas({
         {em3D ? (
           <Globo3D
             largura={LARGURA}
-            altura={ALTURA_DO_PALCO}
+            altura={ALTURA}
             fatia={fatia}
             claro={claro}
             rotacao={rotacao}
@@ -1096,13 +1157,11 @@ export function Atlas({
                 aria-hidden
                 className="inline-block h-2.5 w-2.5 shrink-0 rounded-sm border border-zinc-700"
                 style={{
-                  background: temaVisual
-                    ? corNoTema(temaVisual, (() => {
-                        const n = feicaoSob.properties?.n;
-                        const b = n && !feicaoSob.properties?.ss ? fatia?.cores.get(n) : undefined;
-                        return b !== undefined && b < BALDES ? b : undefined;
-                      })())
-                    : corDaFeicao(feicaoSob, fatia?.cores ?? new Map(), claro),
+                  background: corNoTema(temaVisual, (() => {
+                    const n = feicaoSob.properties?.n;
+                    const b = n && !feicaoSob.properties?.ss ? fatia?.cores.get(n) : undefined;
+                    return b !== undefined && b < BALDES ? b : undefined;
+                  })()),
                 }}
               />
               {rotuloDaFatia(feicaoSob) ?? "sem atribuição na fonte"}
@@ -1225,27 +1284,6 @@ export function Atlas({
             </button>
           ))}
         </div>
-
-        {(
-          <div
-            role="group"
-            aria-label="Estilo visual"
-            className="flex flex-wrap overflow-hidden rounded border border-zinc-600"
-          >
-            {ESTILOS.map((e) => (
-              <button
-                key={e}
-                onClick={() => trocarEstilo(e)}
-                aria-pressed={estilo === e}
-                className={`px-2 py-1 transition-colors ${
-                  estilo === e ? "bg-zinc-700 text-zinc-100" : "text-zinc-400 hover:bg-zinc-800"
-                }`}
-              >
-                {ROTULO_DO_ESTILO[e]}
-              </button>
-            ))}
-          </div>
-        )}
 
         {/*
           Zoom só no mapa. É o que resolve o teto dos rótulos: a 900 px cabem 25
