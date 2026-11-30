@@ -24,6 +24,7 @@ import { anoFracionarioDe, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/cont
 import { Tutor } from "@/components/tutor/Tutor";
 import { carregarTraducoes, variantes, type Variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
+import { L } from "@/components/i18n/L";
 import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -119,7 +120,7 @@ export default async function PeriodoPage({
         <div className="mt-2 space-y-3 text-zinc-400">
           {e.paises.length > 1 && (
             <p className="font-mono text-[10px] tracking-wide text-zinc-600">
-              também: {e.paises.filter((x) => x !== iso).join(", ")}
+              <L pt="também:" en="also:" es="también:" /> {e.paises.filter((x) => x !== iso).join(", ")}
             </p>
           )}
           <Prosa texto={e.textoMdx} alvos={alvos} />
@@ -196,13 +197,21 @@ export default async function PeriodoPage({
               <dl className="mt-8 flex gap-8 text-xs text-zinc-500">
                 {(
                   [
-                    [eventos.length, "acontecimentos"],
-                    [obras.length, "obras escritas"],
-                    [fontes.length, fontes.length === 1 ? "fonte" : "fontes"],
+                    [eventos.length, "acontecimentos", <L pt="acontecimentos" en="events" es="acontecimientos" />],
+                    [obras.length, "obras", <L pt="obras escritas" en="written works" es="obras escritas" />],
+                    [
+                      fontes.length,
+                      "fontes",
+                      fontes.length === 1 ? (
+                        <L pt="fonte" en="source" es="fuente" />
+                      ) : (
+                        <L pt="fontes" en="sources" es="fuentes" />
+                      ),
+                    ],
                   ] as const
-                ).map(([n, r]) => (
-                  <div key={r} className="flex flex-col-reverse">
-                    <dt>{r}</dt>
+                ).map(([n, k, rotulo]) => (
+                  <div key={k} className="flex flex-col-reverse">
+                    <dt>{rotulo}</dt>
                     <dd className="font-serif text-3xl text-zinc-100">{n}</dd>
                   </div>
                 ))}
@@ -234,7 +243,7 @@ export default async function PeriodoPage({
           {eventos.length > 0 ? (
             <aside className="sticky top-20 hidden max-h-[calc(100dvh-6rem)] self-start lg:flex lg:flex-col">
               <p className="mb-3 flex items-baseline justify-between font-mono text-[11px] tracking-widest text-zinc-500">
-                ACONTECIMENTOS <span className="text-zinc-600">{eventos.length}</span>
+                <L pt="ACONTECIMENTOS" en="EVENTS" es="ACONTECIMIENTOS" /> <span className="text-zinc-600">{eventos.length}</span>
               </p>
               <div className="rolagem-fina min-h-0 overflow-y-auto pb-6">
                 <IndiceDeEventos
@@ -263,7 +272,7 @@ export default async function PeriodoPage({
                       {deste.length > 3 && (
                         <details className="mt-3 lg:mt-4">
                           <summary className="inline-block cursor-pointer list-none rounded-full bg-amber-500/10 px-3 py-1 text-xs text-amber-500 [&::-webkit-details-marker]:hidden">
-                            + {deste.length - 3} acontecimentos
+                            + {deste.length - 3} <L pt="acontecimentos" en="events" es="acontecimientos" />
                           </summary>
                           <ol className="mt-3 space-y-3 lg:space-y-4">{deste.slice(3).map(nota)}</ol>
                         </details>
@@ -287,10 +296,10 @@ export default async function PeriodoPage({
           <section id="literatura" className="mb-16 scroll-mt-20 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Literatura
+                <L pt="Literatura" en="Literature" es="Literatura" />
               </h2>
               <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                ESCRITA NESTE PERÍODO
+                <L pt="ESCRITA NESTE PERÍODO" en="WRITTEN IN THIS PERIOD" es="ESCRITA EN ESTE PERÍODO" />
               </p>
             </div>
             <ul className="grid gap-4 sm:grid-cols-2">
@@ -338,10 +347,10 @@ export default async function PeriodoPage({
           <section className="mb-16 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Nações neste Estado
+                <L pt="Nações neste Estado" en="Nations in this State" es="Naciones en este Estado" />
               </h2>
               <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                SEM SOBERANIA PRÓPRIA, COM IDENTIDADE RECONHECIDA
+                <L pt="SEM SOBERANIA PRÓPRIA, COM IDENTIDADE RECONHECIDA" en="WITHOUT OWN SOVEREIGNTY, WITH RECOGNIZED IDENTITY" es="SIN SOBERANÍA PROPIA, CON IDENTIDAD RECONOCIDA" />
               </p>
             </div>
             <ul className="space-y-3">
@@ -376,10 +385,10 @@ export default async function PeriodoPage({
           <section className="mb-16 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Episódios
+                <L pt="Episódios" en="Episodes" es="Episodios" />
               </h2>
               <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                DENTRO DESTE PERÍODO
+                <L pt="DENTRO DESTE PERÍODO" en="WITHIN THIS PERIOD" es="DENTRO DE ESTE PERÍODO" />
               </p>
             </div>
             <ul className="space-y-3">
@@ -396,7 +405,7 @@ export default async function PeriodoPage({
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                         {rotuloDeData(e.inicio)}–
                         {e.fim ? rotuloDeData(e.fim) : ""} ·{" "}
-                        {imagensDe(e)} IMAGENS
+                        {imagensDe(e)} <L pt="IMAGENS" en="IMAGES" es="IMÁGENES" />
                       </span>
                     </div>
                     {e.subtitulo && (
@@ -415,10 +424,10 @@ export default async function PeriodoPage({
           <section className="mb-16 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Estados neste território
+                <L pt="Estados neste território" en="States in this territory" es="Estados en este territorio" />
               </h2>
               <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-                {periodo.entidades.length} AO MESMO TEMPO
+                {periodo.entidades.length} <L pt="AO MESMO TEMPO" en="AT THE SAME TIME" es="AL MISMO TIEMPO" />
               </p>
             </div>
             <div className="grid gap-4 sm:grid-cols-2">
@@ -445,9 +454,11 @@ export default async function PeriodoPage({
               ))}
             </div>
             <p className="mt-4 text-xs leading-relaxed text-zinc-600">
-              O mapa desenha este território como uma forma só. A fronteira entre
-              estes Estados exigiria geometria histórica, que o atlas ainda não tem —
-              por isso o país aparece hachurado no globo neste período.
+              <L
+                pt="O mapa desenha este território como uma forma só. A fronteira entre estes Estados exigiria geometria histórica, que o atlas ainda não tem — por isso o país aparece hachurado no globo neste período."
+                en="The map draws this territory as a single shape. The border between these States would require historical geometry, which the atlas does not yet have, so the country appears hatched on the globe in this period."
+                es="El mapa dibuja este territorio como una sola forma. La frontera entre estos Estados requeriría geometría histórica, que el atlas todavía no tiene; por eso el país aparece rayado en el globo en este período."
+              />
             </p>
           </section>
         )}
@@ -456,7 +467,7 @@ export default async function PeriodoPage({
           <section className="mb-16 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Figuras com cargo no período
+                <L pt="Figuras com cargo no período" en="Office holders in this period" es="Figuras con cargo en este período" />
               </h2>
             </div>
             <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -490,7 +501,7 @@ export default async function PeriodoPage({
           <section className="mb-16 md:mb-20">
             <div className="mb-6 border-b border-zinc-800 pb-4">
               <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-                Anotações
+                <L pt="Anotações" en="Notes" es="Anotaciones" />
               </h2>
             </div>
             <ul className="space-y-2">
@@ -504,17 +515,24 @@ export default async function PeriodoPage({
                       {n.titulo}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                      {n.fontes.length > 0
-                        ? `REVISADA · ${n.fontes.length} FONTE(S)`
-                        : "RASCUNHO DO COFRE"}
+                      {n.fontes.length > 0 ? (
+                        <>
+                          <L pt="REVISADA" en="REVIEWED" es="REVISADA" /> · {n.fontes.length} <L pt="FONTE(S)" en="SOURCE(S)" es="FUENTE(S)" />
+                        </>
+                      ) : (
+                        <L pt="RASCUNHO DO COFRE" en="VAULT DRAFT" es="BORRADOR DEL COFRE" />
+                      )}
                     </span>
                   </Link>
                 </li>
               ))}
             </ul>
             <p className="mt-4 text-xs leading-relaxed text-zinc-600">
-              Caderno de leitura. As marcadas como revisadas foram conferidas e têm
-              fonte; as outras seguem como vieram do cofre, sem revisão.
+              <L
+                pt="Caderno de leitura. As marcadas como revisadas foram conferidas e têm fonte; as outras seguem como vieram do cofre, sem revisão."
+                en="Reading notebook. Entries marked as reviewed have been checked and have a source; the others remain as they came from the vault, unreviewed."
+                es="Cuaderno de lectura. Las marcadas como revisadas han sido verificadas y tienen fuente; las demás siguen tal como llegaron del cofre, sin revisión."
+              />
             </p>
           </section>
         )}
@@ -540,7 +558,7 @@ export default async function PeriodoPage({
               className="group rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 text-left transition-colors hover:border-amber-500/50"
             >
               <span className="block font-mono text-[10px] tracking-widest text-zinc-600">
-                ← ANTERIOR
+                <L pt="← ANTERIOR" en="← PREVIOUS" es="← ANTERIOR" />
               </span>
               <span className="mt-1 block font-serif text-2xl text-zinc-100 group-hover:text-amber-500">
                 {anterior.rotulo}
@@ -554,7 +572,7 @@ export default async function PeriodoPage({
               className="group rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 text-right transition-colors hover:border-amber-500/50 sm:col-start-2"
             >
               <span className="block font-mono text-[10px] tracking-widest text-zinc-600">
-                SEGUINTE →
+                <L pt="SEGUINTE →" en="NEXT →" es="SIGUIENTE →" />
               </span>
               <span className="mt-1 block font-serif text-2xl text-zinc-100 group-hover:text-amber-500">
                 {proximo.rotulo}
