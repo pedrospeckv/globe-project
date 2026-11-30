@@ -21,6 +21,28 @@ import { useTema } from "./useTema";
 const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr: false });
 
 const semAssinatura = () => () => {};
+
+/*
+ * Estilo visual em comparação, lido de `?estilo=`. O seletor só aparece com o
+ * parâmetro na URL: é ferramenta de decisão, não opção para o leitor.
+ */
+const EVENTO_ESTILO = "atlas-estilo";
+const assinarEstilo = (cb: () => void) => {
+  window.addEventListener(EVENTO_ESTILO, cb);
+  window.addEventListener("popstate", cb);
+  return () => {
+    window.removeEventListener(EVENTO_ESTILO, cb);
+    window.removeEventListener("popstate", cb);
+  };
+};
+const lerEstilo = () => estiloDaUrl(window.location.search);
+const emComparacao = () => new URLSearchParams(window.location.search).has("estilo");
+function trocarEstilo(e: NomeDoEstilo) {
+  const u = new URL(window.location.href);
+  u.searchParams.set("estilo", e);
+  window.history.replaceState(null, "", u);
+  window.dispatchEvent(new Event(EVENTO_ESTILO));
+}
 /** Sem WebGL (navegador antigo, jsdom dos testes) o globo continua o 2D de sempre. */
 const temWebGL = () => typeof window !== "undefined" && "WebGLRenderingContext" in window;
 const em3DPossivel = (webgl: boolean, modo: string) => webgl && modo === "globo";
@@ -44,7 +66,8 @@ import {
   rotuloDaFatia,
   type Fatia,
 } from "@/lib/geo/fatias";
-import { corDaFeicao } from "@/lib/geo/cores";
+import { BALDES, corDaFeicao } from "@/lib/geo/cores";
+import { ESTILOS, corNoTema, estiloDaUrl, temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
 import { criarProjecao } from "@/lib/geo/projecao";
 import { criarSeletor } from "@/lib/geo/seletor";
 import { rotaAte, type RotaFeature } from "@/lib/geo/rota";
@@ -300,6 +323,9 @@ export function Atlas({
   /* A escolha mora no ícone da barra do topo; aqui o mapa só lê o tema. */
   const [tema] = useTema();
   const claro = tema === "claro";
+  const estilo = useSyncExternalStore(assinarEstilo, lerEstilo, () => "atual" as NomeDoEstilo);
+  const comparando = useSyncExternalStore(assinarEstilo, emComparacao, () => false);
+  const temaVisual = estilo === "atual" ? null : temaDoEstilo(estilo, claro);
   const webgl = useSyncExternalStore(semAssinatura, temWebGL, () => false);
 
   const { largura: LARGURA, altura: ALTURA } = useMemo(
@@ -1025,6 +1051,7 @@ export function Atlas({
             eventoFoco={focoVisivel}
             onFocarEvento={focarEvento}
             arcos={conexoesDoFoco?.arcos}
+            estilo={estilo}
           />
         ) : (
         <GlobeCanvas
@@ -1037,6 +1064,7 @@ export function Atlas({
           rotacao={rotacaoEfetiva}
           zoom={zoomEfetivo}
           deslocamento={deslocamentoEfetivo}
+          estilo={estilo}
         />
         )}
         {/*
@@ -1061,7 +1089,15 @@ export function Atlas({
               <span
                 aria-hidden
                 className="inline-block h-2.5 w-2.5 shrink-0 rounded-sm border border-zinc-700"
-                style={{ background: corDaFeicao(feicaoSob, fatia?.cores ?? new Map(), claro) }}
+                style={{
+                  background: temaVisual
+                    ? corNoTema(temaVisual, (() => {
+                        const n = feicaoSob.properties?.n;
+                        const b = n && !feicaoSob.properties?.ss ? fatia?.cores.get(n) : undefined;
+                        return b !== undefined && b < BALDES ? b : undefined;
+                      })())
+                    : corDaFeicao(feicaoSob, fatia?.cores ?? new Map(), claro),
+                }}
               />
               {rotuloDaFatia(feicaoSob) ?? "sem atribuição na fonte"}
             </p>
@@ -1091,6 +1127,7 @@ export function Atlas({
           deslocamento={deslocamentoEfetivo}
           selecionado={selecionado}
           onSelecionar={setSelecionado}
+          tintaContorno={temaVisual ? { normal: temaVisual.contornoDossie, ativo: temaVisual.contornoAtivo } : undefined}
           onAbrir={abrirDossie}
           divididos={divididos}
           disputados={disputados}
@@ -1182,6 +1219,27 @@ export function Atlas({
             </button>
           ))}
         </div>
+
+        {comparando && (
+          <div
+            role="group"
+            aria-label="Estilo visual (comparação)"
+            className="flex overflow-hidden rounded border border-dashed border-zinc-600"
+          >
+            {ESTILOS.map((e) => (
+              <button
+                key={e}
+                onClick={() => trocarEstilo(e)}
+                aria-pressed={estilo === e}
+                className={`px-2 py-1 capitalize transition-colors ${
+                  estilo === e ? "bg-zinc-700 text-zinc-100" : "text-zinc-400 hover:bg-zinc-800"
+                }`}
+              >
+                {e}
+              </button>
+            ))}
+          </div>
+        )}
 
         {/*
           Zoom só no mapa. É o que resolve o teto dos rótulos: a 900 px cabem 25

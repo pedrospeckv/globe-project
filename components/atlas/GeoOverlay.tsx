@@ -115,6 +115,8 @@ interface Props {
    * Opcional para não quebrar quem monta o overlay só para ler.
    */
   onAbrir?: (a: Alpha3) => void;
+  /** Cor do contorno do país com dossiê, por estilo (protótipo). Sem ela, o ciano de sempre. */
+  tintaContorno?: { normal: string; ativo: string };
   /** Países cujo território abrigava mais de um Estado nesta data. */
   divididos?: readonly Alpha3[];
   /** Territórios de soberania disputada, marcados por polígono e não por país. */
@@ -179,6 +181,7 @@ export function GeoOverlay({
   selecionado,
   onSelecionar,
   onAbrir,
+  tintaContorno,
   divididos = [],
   disputados = [],
   disputasMarcadas = [],
@@ -280,9 +283,9 @@ export function GeoOverlay({
             <path
               key={alpha3}
               d={d}
-              fill={partido ? "url(#hachura-dividido)" : "#0ea5e9"}
-              fillOpacity={partido ? 1 : ativo ? 0.35 : 0}
-              stroke={ativo ? "#7dd3fc" : "#38bdf8"}
+              fill={partido ? "url(#hachura-dividido)" : (tintaContorno?.ativo ?? "#0ea5e9")}
+              fillOpacity={partido ? 1 : ativo ? (tintaContorno ? 0.22 : 0.35) : 0}
+              stroke={ativo ? (tintaContorno?.ativo ?? "#7dd3fc") : (tintaContorno?.normal ?? "#38bdf8")}
               /*
                 O selecionado fica firme em qualquer data: ali a afirmação deixa de
                 ser "esta era a fronteira" e passa a ser "este é o dossiê aberto".

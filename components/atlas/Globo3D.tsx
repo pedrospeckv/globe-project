@@ -13,7 +13,8 @@ import {
   geoPath,
 } from "d3-geo";
 import type { Feature } from "geojson";
-import { pintarFeicoes } from "./GlobeCanvas";
+import { pintarCosta, pintarFeicoes, pintarGranulado } from "./GlobeCanvas";
+import { temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
 import type { ArcoDeConexao } from "./GeoOverlay";
 import { precisaoBaixa, type Fatia } from "@/lib/geo/fatias";
 import type { PaisFeature } from "@/lib/geo/mundo";
@@ -39,6 +40,8 @@ interface Props {
   eventoFoco: string | null;
   onFocarEvento: (id: string) => void;
   arcos?: readonly ArcoDeConexao[];
+  /** Estilo visual em comparação (protótipo). Ver `lib/geo/estilos.ts`. */
+  estilo?: NomeDoEstilo;
 }
 
 /**
@@ -70,9 +73,9 @@ export function Globo3D(props: Props) {
     };
   }, []);
 
-  const { largura, altura, fatia, claro, eventos, eventoFoco, arcos, selecionado } = props;
+  const { largura, altura, fatia, claro, eventos, eventoFoco, arcos, selecionado, estilo = "atual" } = props;
   useEffect(() => cena.current?.tamanho(largura, altura), [largura, altura]);
-  useEffect(() => cena.current?.pintar(fatia, claro), [fatia, claro]);
+  useEffect(() => cena.current?.pintar(fatia, claro, estilo), [fatia, claro, estilo]);
   useEffect(() => cena.current?.marcar(eventos, eventoFoco, arcos ?? [], claro), [eventos, eventoFoco, arcos, claro]);
   useEffect(() => cena.current?.destacar(selecionado), [selecionado]);
   useEffect(() => {
@@ -216,6 +219,63 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   );
   cena.add(atmosfera);
 
+  /*
+   * Borda atmosférica SOBRE o planeta (fresnel), mais forte do lado do sol. É o
+   * que separa "esfera com textura" de "planeta": o limbo acende e o terminador
+   * esfria. Só nos estilos novos.
+   */
+  const limbo = new THREE.Mesh(
+    new THREE.SphereGeometry(1.002, 128, 64),
+    new THREE.ShaderMaterial({
+      uniforms: {
+        cor: { value: new THREE.Color(0x6d9cff) },
+        forca: { value: 0 },
+        sol: { value: new THREE.Vector3(-1.6, 1.3, 1.2).normalize() },
+      },
+      vertexShader:
+        "varying vec3 vN; varying vec3 vV; void main(){ vN = normalize(normalMatrix * normal); vec4 p = modelViewMatrix * vec4(position,1.0); vV = -p.xyz; gl_Position = projectionMatrix * p; }",
+      fragmentShader: `uniform vec3 cor; uniform float forca; uniform vec3 sol; varying vec3 vN; varying vec3 vV;
+        void main(){
+          vec3 n = normalize(vN);
+          float f = 1.0 - max(dot(n, normalize(vV)), 0.0);
+          float luz = smoothstep(-0.25, 0.6, dot(n, sol));
+          float i = pow(f, 3.2) * forca * (0.15 + 0.85 * luz);
+          gl_FragColor = vec4(cor * i, i);
+        }`,
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+    })
+  );
+  cena.add(limbo);
+
+  /*
+   * Relevo, em bump map, de `/geo/relevo.png` (altimetria em tons de cinza,
+   * equirretangular). Opcional: sem o arquivo, o globo continua liso. A fonte
+   * de produção sugerida é o Shaded Relief do Natural Earth, domínio público.
+   */
+  let relevo: THREE.Texture | null = null;
+  let relevoPedido = false;
+  let forcaRelevo = 0;
+  function aplicarRelevo() {
+    material.bumpMap = forcaRelevo > 0 ? relevo : null;
+    material.bumpScale = forcaRelevo * 100;
+    material.needsUpdate = true;
+  }
+  function pedirRelevo() {
+    if (relevoPedido) return;
+    relevoPedido = true;
+    new THREE.TextureLoader().load(
+      "/geo/relevo.png",
+      (t) => {
+        relevo = t;
+        aplicarRelevo();
+      },
+      undefined,
+      () => {}
+    );
+  }
+
   const estrelas = (() => {
     const g = new THREE.BufferGeometry();
     const pos: number[] = [];
@@ -256,7 +316,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
         ? [fatiaAtual.feicoes[Number(chave.slice(1))]].filter(Boolean)
         : fatiaAtual.feicoes.filter((f) => f.properties?.n === chave);
 
-  function pintar(fatia: Fatia | undefined, tema: boolean) {
+  function pintar(fatia: Fatia | undefined, tema: boolean, estilo: NomeDoEstilo = "atual") {
     if (fatia !== fatiaAtual) {
       if (sob?.startsWith("#")) sob = null;
       if (selecionada?.startsWith("#")) selecionada = null;
@@ -264,34 +324,54 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     fatiaAtual = fatia;
     claro = tema;
     historicos = fatia ? fatia.feicoes.map((f, i) => ({ b: caixa(f), i })) : [];
-    ctx.fillStyle = claro ? "#c6d5e3" : "#0b1930";
+    const t = temaDoEstilo(estilo, claro);
+    const novo = estilo !== "atual";
+    ctx.fillStyle = t.oceano;
     ctx.fillRect(0, 0, TW, TH);
     ctx.beginPath();
     caminho(geoGraticule10());
-    ctx.strokeStyle = claro ? "rgba(20,40,70,.08)" : "rgba(255,255,255,.05)";
+    ctx.strokeStyle = t.graticula;
     ctx.lineWidth = 1.5;
     ctx.stroke();
+    if (novo) pintarCosta(ctx, caminho, fatia?.feicoes ?? atual.current.mundo, t, 3);
     if (fatia) {
       const vazio = new Set<string>();
-      pintarFeicoes(ctx, caminho, fatia.feicoes.filter((f) => !precisaoBaixa(f)), fatia.cores, vazio, false, claro, 3);
-      pintarFeicoes(ctx, caminho, fatia.feicoes.filter(precisaoBaixa), fatia.cores, vazio, true, claro, 3);
+      const tm = novo ? t : undefined;
+      pintarFeicoes(ctx, caminho, fatia.feicoes.filter((f) => !precisaoBaixa(f)), fatia.cores, vazio, false, claro, 3, tm);
+      pintarFeicoes(ctx, caminho, fatia.feicoes.filter(precisaoBaixa), fatia.cores, vazio, true, claro, 3, tm);
     } else {
       ctx.beginPath();
       for (const f of atual.current.mundo) caminho(f);
       ctx.fillStyle = claro ? "#e3e7ec" : "#16203a";
       ctx.fill();
     }
+    if (novo) pintarGranulado(ctx, TW, TH, t.granulado);
     textura.needsUpdate = true;
 
-    estrelas.visible = !claro;
-    ambiente.intensity = claro ? 1.25 : 0.55;
-    sol.intensity = claro ? 1.5 : 2.2;
-    material.specular.set(claro ? 0x5a6a80 : 0x3a4658);
+    estrelas.visible = t.estrelas > 0;
+    (estrelas.material as THREE.PointsMaterial).opacity = t.estrelas;
+    ambiente.intensity = t.luz.ambiente;
+    sol.intensity = t.luz.sol;
+    sol.position.set(...t.luz.posicao);
+    material.specular.set(t.especular);
+    material.shininess = t.brilhoEspecular;
     const at = atmosfera.material as THREE.ShaderMaterial;
-    at.uniforms.cor.value.set(claro ? 0x8fbaf0 : 0x5aa8ff);
-    at.uniforms.forca.value = claro ? 0.75 : 0.85;
-    at.blending = claro ? THREE.NormalBlending : THREE.AdditiveBlending;
+    at.uniforms.cor.value.set(t.atmosfera.cor);
+    at.uniforms.forca.value = t.atmosfera.forca;
+    at.blending = t.atmosfera.aditiva ? THREE.AdditiveBlending : THREE.NormalBlending;
     at.needsUpdate = true;
+    /* A casca de 1,12 foi afinada para o shader de halo; os estilos novos a encolhem para um anel fino. */
+    atmosfera.scale.setScalar(novo ? t.atmosfera.raio / 1.12 : 1);
+    const lm = limbo.material as THREE.ShaderMaterial;
+    limbo.visible = novo;
+    lm.uniforms.cor.value.set(t.atmosfera.cor);
+    lm.uniforms.forca.value = claro ? 0.35 : 0.9;
+    lm.uniforms.sol.value.set(...t.luz.posicao).normalize();
+    renderer.toneMapping = t.toneMapping ? THREE.ACESFilmicToneMapping : THREE.NoToneMapping;
+    renderer.toneMappingExposure = t.exposicao;
+    forcaRelevo = t.relevo;
+    if (forcaRelevo > 0) pedirRelevo();
+    aplicarRelevo();
     pintarSobre();
   }
 
@@ -475,7 +555,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     quadro = requestAnimationFrame(desenhar);
   };
 
-  pintar(p0.fatia, p0.claro);
+  pintar(p0.fatia, p0.claro, p0.estilo);
   desenhar();
 
   return {
@@ -511,6 +591,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       });
       textura.dispose();
       brilho.dispose();
+      relevo?.dispose();
       texSobre.dispose();
       renderer.dispose();
       tela3d.remove();
