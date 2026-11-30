@@ -1,0 +1,65 @@
+{
+ "p:ukr-galicia-volinia": {
+  "rotulo": "Principado de Galicia-Volinia",
+  "regime": "principado medieval, sucesor occidental de la Rus de Kiev, luego vasallo mongol",
+  "textoMdx": "Román el Grande une los principados vecinos de Galicia y Volinia en 1199, creando el Estado sucesor de la Rus de Kiev más poderoso en el territorio que hoy constituye el oeste de Ucrania. Su hijo Daniel fue coronado rey en 1253, con la bendición papal, en un intento fallido de alianza católica contra los mongoles.\n\n**Incluso bajo soberanía tributaria de la Horda de Oro tras 1240, Galicia-Volinia conservó su administración y su dinastía propias durante más de un siglo**, y mantuvo relaciones diplomáticas y comerciales con Polonia, Hungría y los Estados cruzados bálticos vecinos.\n\n**La extinción de la línea dinástica local, en 1340, abrió una disputa sucesoria entre Polonia y Lituania que se resolvió, en las décadas siguientes, con la división del territorio entre ambos vecinos.** Galicia pasó a Polonia y Volinia al Gran Ducado de Lituania. Así terminó la última forma de Estado propio en el territorio ucraniano durante tres siglos.",
+  "imagem": {
+   "alt": "Sello medieval ovalado presenta la figura de un gobernante coronado, rodeada de una inscripción desgastada.",
+   "legenda": "Sello de Yuri I de Galicia-Volinia, usado entre 1301 y 1308."
+  }
+ },
+ "p:ukr-guerra-independencia": {
+  "rotulo": "Guerra de Independencia ucraniana",
+  "regime": "sucesión de gobiernos rivales —república nacional, hetmanato apoyado por Alemania y república popular occidental— en una guerra civil multifacética",
+  "textoMdx": "El colapso del Imperio ruso, en 1917, permite proclamar la República Popular Ucraniana en Kiev, que pronto entra en disputa con un gobierno alternativo apoyado por Alemania bajo el hetman Pavlo Skoropadski en 1918. Mientras tanto, en Galitzia occidental surge simultáneamente la República Popular Ucraniana Occidental.\n\n**El conflicto se convierte en una guerra multifacética que involucra a bolcheviques, ejércitos blancos rusos, fuerzas polacas, el movimiento anarquista de Néstor Majnó y sucesivos gobiernos ucranianos rivales.** Kiev cambió de manos varias veces entre 1918 y 1920, en un período de violencia extrema que incluyó pogromos generalizados contra la población judía.\n\n**La Paz de Riga, en 1921, entre Polonia y la Rusia soviética, dividió el territorio ucraniano sin consultar a ningún gobierno ucraniano. Galitzia y Volinia occidental pasaron a Polonia, y el resto se convirtió en república soviética.** Así terminó el intento de independencia ucraniana por siete décadas.",
+  "imagem": {
+   "alt": "Billete horizontal ornamentado con cifras, escudo, inscripciones en cirílico y marco geométrico.",
+   "legenda": "Billete de cien hryvnias de la República Popular de Ucrania, emitido en 1918."
+  }
+ },
+ "p:ukr-hetmanato-cossaco": {
+  "rotulo": "Hetmanato cosaco",
+  "regime": "Estado cosaco autónomo, bajo protectorado ruso creciente a partir de 1654",
+  "textoMdx": "Tras tres siglos bajo dominio lituano-polaco, sin un Estado ucraniano propio, la revuelta cosaca encabezada por Bohdan Jmelnitski en 1648 contra la explotación agraria y religiosa de la nobleza polaca católica establece el Hetmanato. Fue un Estado cosaco autónomo organizado en torno a la fortaleza-capital de Baturyn, con base social en los guerreros cosacos de las estepas del sur.\n\n**El Tratado de Perejaslav, de 1654, sella la alianza entre Jmelnitski y el zar ruso. La historiografía rusa lo interpreta como una sumisión voluntaria, y la ucraniana como una alianza militar de protección mutua.** Esta ambigüedad jurídica generó disputas de interpretación que ambos lados explotaron políticamente en los siglos siguientes.\n\n**La autonomía cosaca fue erosionada progresivamente durante el siglo siguiente, pese a intentos de revertirla, como la alianza del hetman Iván Mazepa con la Suecia de Carlos XII, derrotada en la batalla de Poltava en 1709.** Pedro el Grande usó esa derrota como pretexto para intensificar el control ruso directo sobre el territorio cosaco.\n\n**Catalina la Grande extinguió formalmente el Hetmanato en 1764 e incorporó definitivamente el territorio a la administración directa del Imperio ruso.** Fue el fin de la última forma sustancial de autogobierno ucraniano antes del siglo XX.",
+  "imagem": {
+   "alt": "Retrato pintado de Bohdan Jmelnitski con sombrero de piel, manto y una maza apoyada en la mano.",
+   "legenda": "Retrato de Bohdan Jmelnitski producido en la segunda mitad del siglo XVII."
+  }
+ },
+ "p:ukr-imperios-russo-austro-hungaro": {
+  "rotulo": "Ucrania dividida entre los imperios ruso y austrohúngaro",
+  "regime": "territorio dividido entre gobernaciones del Imperio ruso y la provincia de Galitzia bajo los Habsburgo",
+  "textoMdx": "La mayor parte del territorio ucraniano permanece bajo administración rusa directa, sujeta a políticas de rusificación que restringieron severamente el uso público de la lengua ucraniana. A partir de la década de 1870, decretos prohibieron publicaciones y representaciones teatrales en ese idioma.\n\n**Galitzia occidental, incorporada a los dominios de los Habsburgo ya en el primer reparto de Polonia, en 1772, desarrolló una trayectoria cultural distinta. Leópolis se convirtió en un centro relativamente tolerante del renacimiento nacional ucraniano**, con mayor libertad de prensa y de organización política que la permitida del lado ruso. Esa divergencia regional persistió durante generaciones.\n\n**La Primera Guerra Mundial devastó el territorio ucraniano como uno de los principales teatros del frente oriental**, con poblaciones civiles atrapadas entre los ejércitos ruso y austrohúngaro. El colapso de ambos imperios en 1917-1918 abrió una breve ventana de oportunidad para la independencia ucraniana.",
+  "imagem": {
+   "alt": "Vista coloreada de una catedral de cúpula blanca, con personas y carruajes en una plaza de Kiev.",
+   "legenda": "Catedral de San Alejandro, en Kiev, registrada en fotocromo entre 1890 y 1900."
+  }
+ },
+ "p:ukr-independencia-guerra-russa": {
+  "rotulo": "Ucrania independiente y guerra con Rusia",
+  "regime": "república semipresidencialista",
+  "textoMdx": "La independencia ucraniana, aprobada por referéndum en diciembre de 1991 con el apoyo de más del 90 % de los votantes, incluida la mayoría en Crimea y en el este russófono, puso fin definitivamente a la Unión Soviética. Ucrania y Rusia se reconocieron mutuamente sus fronteras en el Memorándum de Budapest de 1994, a cambio de la entrega del arsenal nuclear soviético heredado por Kiev.\n\n**La Revolución Naranja de 2004 y el Euromaidán de 2013-2014 marcaron dos puntos de inflexión hacia la integración occidental.** El segundo culminó con la huida del presidente Víktor Yanukóvich tras meses de protestas y de represión violenta que causó la muerte de más de cien manifestantes.\n\nRusia anexionó Crimea en marzo de 2014 mediante un referéndum no reconocido por la mayoría de la comunidad internacional, y apoyó a fuerzas separatistas en Donetsk y Lugansk. Esto desencadenó una guerra en el Donbás que causó más de 14 mil muertos antes de 2022.\n\n**La invasión rusa a gran escala, iniciada el 24 de febrero de 2022, se convirtió en el mayor conflicto armado convencional en Europa desde la Segunda Guerra Mundial.** Rusia anexionó formalmente cuatro regiones ucranianas parcialmente ocupadas en septiembre de ese año, sin reconocimiento internacional. En 2023, la Corte Penal Internacional emitió una orden de arresto contra el presidente ruso Vladímir Putin por la deportación ilegal de niños ucranianos. La guerra sigue en curso, con Ucrania recibiendo un apoyo militar occidental sustancial y manteniendo una resistencia que pocos analistas preveían en los primeros días del conflicto.",
+  "imagem": {
+   "alt": "Hoja mecanografiada en cirílico, con título centrado, párrafos cortos y firmas en la parte inferior.",
+   "legenda": "Declaración de Independencia de Ucrania aprobada el 24 de agosto de 1991."
+  }
+ },
+ "p:ukr-rus-de-kiev": {
+  "rotulo": "Rus de Kiev",
+  "regime": "monarquía medieval, principado federado bajo la dinastía rurikida",
+  "textoMdx": "El príncipe varego Oleg unifica hacia 882 los centros eslavos orientales de Nóvgorod y Kiev bajo un dominio único, y funda lo que la historiografía llama Rus de Kiev. Fue el primer gran Estado eslavo oriental y la raíz histórica común que reivindican ucranianos, rusos y bielorrusos, aunque cada tradición nacional la interpreta de manera distinta.\n\n**La conversión al cristianismo ortodoxo, bajo el príncipe Vladímir el Grande, en 988, integra a la Rus de Kiev en la órbita bizantina** y establece a la Iglesia ortodoxa como institución central de la vida política y cultural del Estado durante los siglos siguientes. El reinado de Yaroslav el Sabio, en el siglo XI, consolidó un código legal propio y alianzas dinásticas con casi toda la realeza europea de la época.\n\n**La fragmentación en principados rivales, desde mediados del siglo XII, debilitó progresivamente el poder central de Kiev**, aunque la ciudad conservó un prestigio simbólico como sede metropolitana. Esa vulnerabilidad la explotó de forma devastadora la invasión mongola.\n\n**El saqueo mongol de Kiev, en 1240, bajo Batú Kan, puso fin definitivamente a la era de la Rus de Kiev como potencia unificada**, y redujo a los principados eslavos orientales restantes a vasallos tributarios de la Horda de Oro. En el territorio ucraniano, el principado de Galicia-Volinia, al oeste, logró aplazar ese destino por otro siglo.",
+  "imagem": {
+   "alt": "Página de manuscrito medieval ricamente ornamentada, con texto en cirílico y una gran inicial de colores.",
+   "legenda": "Página del Evangelio de Ostromir, manuscrito producido en 1056."
+  }
+ },
+ "p:ukr-ucrania-sovietica": {
+  "rotulo": "República Socialista Soviética de Ucrania",
+  "regime": "república socialista soviética de partido único, miembro fundador de la URSS",
+  "textoMdx": "La Ucrania soviética, miembro fundador de la Unión Soviética en 1922, atravesó la política de ucranización de los años 1920, una promoción controlada de la lengua y la cultura ucranianas que se revirtió abruptamente a comienzos de la década siguiente con la represión estalinista.\n\n**El Holodomor, hambruna provocada por la colectivización forzada y por requisas extremas de grano entre 1932 y 1933, causó entre tres y cinco millones de muertos ucranianos.** Más de treinta países, incluida la propia Ucrania, reconocen oficialmente el episodio como un genocidio deliberado contra la población campesina ucraniana. Rusia rechaza esa clasificación y lo presenta como una hambruna de causas económicas generales, sin intención étnica específica.\n\n**La Segunda Guerra Mundial devastó Ucrania como uno de los principales teatros del conflicto, con pérdidas en el orden de millones, cuyas estimaciones varían en varios millones según lo que se contabilice**: militares, civiles, víctimas del Holocausto y muertes por hambre y desplazamiento. Incluye la masacre de Babi Yar, en Kiev, en 1941, donde las fuerzas alemanas ejecutaron a más de treinta mil judíos en dos días, uno de los mayores massacres únicos del Holocausto.\n\n**La transferencia de Crimea a la Ucrania soviética, en 1954, decisión administrativa de Nikita Jrushchov justificada por la proximidad geográfica y económica, se convirtió en una consecuencia política de largo alcance seis décadas después.** El desastre nuclear de Chernóbil, en 1986, expuso las fallas sistémicas del régimen soviético y alimentó directamente el movimiento independentista de finales de la década.",
+  "imagem": {
+   "alt": "Personas muy delgadas, sentadas y tendidas junto a una acera en una calle de Járkov.",
+   "legenda": "Víctimas del Holodomor en Járkov, fotografiadas por Alexander Wienerberger en 1933."
+  }
+ }
+}

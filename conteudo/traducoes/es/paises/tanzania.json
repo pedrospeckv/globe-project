@@ -1,0 +1,47 @@
+{
+ "p:tza-africa-oriental-alema": {
+  "rotulo": "África Oriental Alemana",
+  "regime": "colonia alemana bajo administración explotadora, marcada por una revuelta indígena masiva",
+  "textoMdx": "Alemania establece una colonia sobre el territorio continental que se convertiría en Tanganica en 1885, imponiendo trabajo forzado y cultivo obligatorio de productos de exportación a poblaciones locales numerosas y étnicamente diversas.\n\nLa revuelta maji-maji, entre 1905 y 1907, moviliza a decenas de grupos étnicos distintos en una de las mayores rebeliones anticoloniales panétnicas registradas en África; la respuesta alemana, que incluyó una táctica deliberada de tierra quemada que destruyó plantaciones y reservas de alimentos, provocó una hambruna que mató, según estimaciones, a entre doscientas y trescientas mil personas.\n\nLa derrota alemana en la Primera Guerra Mundial pone fin al dominio colonial alemán sobre la región en 1919: el territorio pasa, bajo mandato de la Sociedad de Naciones, a la administración británica.",
+  "imagem": {
+   "alt": "Vista panorámica del puerto de Dar es Salam, con embarcaciones a vela y edificios bajos a lo largo de la costa.",
+   "legenda": "Dar es Salam hacia 1905, durante el dominio de la África Oriental Alemana."
+  }
+ },
+ "p:tza-multipartidarismo-atual": {
+  "rotulo": "Multipartidismo y la Tanzania contemporánea",
+  "regime": "república democrática multipartidista, bajo el dominio electoral continuo de un partido dominante",
+  "textoMdx": "La liberalización económica bajo Mwinyi y la introducción del multipartidismo en 1992 no impidieron que el antiguo partido único, reorganizado como CCM, mantuviera victorias electorales ininterrumpidas en todas las elecciones nacionales posteriores. Tanzania siguió siendo, pese a la competencia formal, uno de los sistemas de partido dominante más consolidados de África.\n\nJohn Magufuli, presidente entre 2015 y 2021, inició su mandato como un reformador popular contra la corrupción —el apodo \"Bulldozer\" reflejaba su enfoque directo—, pero se volvió progresivamente autoritario, incluida la negación pública de la gravedad de la pandemia de covid-19, que contribuyó, según el consenso médico posterior, a una subnotificación masiva de muertes en el país.\n\n**Samia Suluhu Hassan sucede a Magufuli tras su muerte en 2021, convirtiéndose en la primera mujer presidenta de Tanzania y adoptando una postura más moderada, con la reapertura parcial del espacio político y el reconocimiento de la pandemia**. Zanzíbar, pese a su autonomía formal, sigue enfrentando elecciones recurrentemente disputadas y episodios esporádicos de violencia.",
+  "imagem": {
+   "alt": "Samia Suluhu Hassan y Droupadi Murmu conversan de pie durante una ceremonia oficial.",
+   "legenda": "La presidenta tanzana Samia Suluhu Hassan se reúne con Droupadi Murmu en septiembre de 2022."
+  }
+ },
+ "p:tza-tanganica-mandato-britanico": {
+  "rotulo": "Tanganica bajo mandato británico",
+  "regime": "territorio bajo mandato y luego tutela británica",
+  "textoMdx": "La administración británica gobierna Tanganica bajo mandato de la Sociedad de Naciones y, desde 1946, bajo tutela de las Naciones Unidas: un estatus jurídico que, a diferencia de las colonias plenas vecinas, obligó formalmente a preparar el territorio para un eventual autogobierno.\n\n**La Unión Nacional Africana de Tanganica, bajo el liderazgo del profesor Julius Nyerere desde 1954, conduce un movimiento independentista notablemente pacífico y disciplinado, que evitó la violencia armada que marcó los procesos de descolonización en territorios vecinos como Kenia**: la independencia plena se obtuvo en diciembre de 1961, y Nyerere se convirtió en su primer presidente.",
+  "imagem": {
+   "alt": "Julius Nyerere aparece de pie sobre un automóvil rodeado de una multitud durante una caravana.",
+   "legenda": "Multitud celebra la inminente independencia de Tanganica con Julius Nyerere, en marzo de 1961."
+  }
+ },
+ "p:tza-uniao-nyerere-ujamaa": {
+  "rotulo": "Unión y el Ujamaa de Nyerere",
+  "regime": "república socialista de partido único, que une Tanganica continental y Zanzíbar insular",
+  "textoMdx": "La Declaración de Arusha, de 1967, pone en marcha el programa Ujamaa, un socialismo africano basado en la colectivización de aldeas y la autosuficiencia comunitaria, bajo el liderazgo personal de Nyerere, que se convirtió en una de las figuras políticas africanas más respetadas en el plano internacional, pese a los resultados económicos decepcionantes de sus propias políticas.\n\n**La villagización forzada, que reasentó a millones de tanzanos en aldeas colectivas planificadas a lo largo de la década de 1970, provoca una caída acusada de la producción agrícola y una dependencia creciente de la ayuda alimentaria externa**, fracaso económico que contrastó con la estabilidad política y la cohesión nacional relativamente inusuales que el proyecto, paradójicamente, ayudó a consolidar.\n\n**Nyerere renuncia voluntariamente a la presidencia en 1985, un gesto poco frecuente de transferencia pacífica del poder entre líderes africanos de su generación**, abriendo el camino a reformas económicas liberalizadoras bajo su sucesor, Ali Hassan Mwinyi.",
+  "imagem": {
+   "alt": "Julius Nyerere habla con periodistas frente a micrófonos durante una visita oficial.",
+   "legenda": "El presidente Julius Nyerere en agosto de 1977, durante la política socialista del Ujamaa."
+  }
+ },
+ "p:tza-zanzibar-protetorado-revolucao": {
+  "rotulo": "Zanzíbar bajo protectorado británico y la revolución",
+  "regime": "sultanato bajo protectorado británico, derrocado por una revolución popular armada días después de la independencia",
+  "textoMdx": "Gran Bretaña establece un protectorado sobre el Sultanato de Zanzíbar en 1890, conservando la dinastía local de origen omaní como soberano nominal sobre el archipiélago: una sociedad estratificada racialmente entre una élite gobernante árabe e india y una mayoría de población africana.\n\nLa independencia de Zanzíbar, obtenida en diciembre de 1963 como monarquía constitucional, duró solo cinco semanas: en enero de 1964, una insurrección popular armada liderada por John Okello derriba violentamente al gobierno de mayoría árabe, matando a miles en un episodio de violencia intercomunitaria intensa.\n\nEl gobierno revolucionario de Abeid Karume negoció, meses después, una unión con la recién independizada Tanganica continental, formando la República Unida de Tanzania en abril de 1964; un arreglo que preservó, hasta hoy, un gobierno y una legislatura propios para Zanzíbar dentro de la unión federal.",
+  "imagem": {
+   "alt": "Palacio del sultán de Zanzíbar visto desde la orilla, con embarcaciones y construcciones costeras.",
+   "legenda": "Palacio del sultán de Zanzíbar fotografiado entre 1900 y 1920, durante el protectorado británico."
+  }
+ }
+}

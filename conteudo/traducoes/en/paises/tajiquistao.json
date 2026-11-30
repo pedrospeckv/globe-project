@@ -1,0 +1,47 @@
+{
+ "p:tjk-emirado-bukhara-imperio-russo": {
+  "rotulo": "Tajikistan under the Emirate of Bukhara and the Russian Empire",
+  "regime": "territory largely under the Emirate of Bukhara, a Russian protectorate from 1868",
+  "textoMdx": "Most of the territory that today constitutes Tajikistan remains, over the centuries following the collapse of the Samanids, under the rule of successive Turkic and Mongol dynasties, and finally under the Emirate of Bukhara. The emirate becomes a Russian protectorate in 1868, preserving nominal local administration under effective Russian supervision.\n\n**The Pamir Boundary Commission of 1895, negotiated between Russia and Britain in the context of the so-called Great Game for influence in Central Asia, arbitrarily divides Tajik-speaking populations between Russian territory and Afghanistan.** This border persists to this day, separating Tajik communities whom the colonial demarcation never consulted.\n\nThe 1916 revolt and the collapse of Russian rule in 1917 also reach the regions with Tajik populations, although the largest urban concentration of Persian speakers, Samarkand and Bukhara, remained, by a later administrative decision, outside the borders of the future Soviet Tajik territory.",
+  "imagem": {
+   "alt": "Emir Abd al-Ahad Khan poses in an embroidered robe and turban in a studio portrait.",
+   "legenda": "Abd al-Ahad Khan, emir of Bukhara under the Russian protectorate, is portrayed in 1895."
+  }
+ },
+ "p:tjk-guerra-civil-independencia": {
+  "rotulo": "Independence and civil war",
+  "regime": "collapsing state, fragmented by military control of regional factions and rival political groups",
+  "textoMdx": "Tajik independence, in 1991, quickly plunges the country into civil war between a governing coalition backed by regional networks from Kulyab and Leninabad, and a heterogeneous opposition that brings together democrats, nationalists and the Islamic Renaissance Party, with support bases in the Garm and Pamir regions.\n\n**The conflict, between 1992 and 1997, kills an estimated fifty thousand to one hundred thousand people and displaces hundreds of thousands. Proportionally, it is one of the bloodiest civil wars in the post-Soviet space**, with ethnic and clan cleansing documented on both sides of the conflict.\n\n**The General Peace Agreement, mediated by the UN and signed in Moscow in 1997, formally ends the conflict through a national reconciliation commission that partially integrated the opposition into the government.** This pacification in practice consolidated the dominance of Emomali Rahmon, president since 1992, over Tajik politics in the following decades.",
+  "imagem": {
+   "alt": "Group of armed soldiers poses in front of military vehicles on an arid landscape.",
+   "legenda": "Soldiers of the 15th Spetsnaz Brigade operate in Tajikistan during the civil war, around 1992."
+  }
+ },
+ "p:tjk-imperio-samanida": {
+  "rotulo": "Samanid Empire",
+  "regime": "governing dynasty under Abbasid suzerainty, later de facto independent",
+  "textoMdx": "The Samanid family, appointed governors of provinces in Central Asia by the Abbasid Caliphate from 819, progressively consolidates de facto independent authority with its capital at Bukhara. It becomes the first native Iranian dynasty to rule broadly after two centuries of direct Arab domination over the region.\n\n**The Samanid period promotes a decisive revival of the Persian language and literature, which had been marginalized by Arabic as the language of cultural and administrative prestige.** The Samanid court sponsors poets such as Rudaki, considered the father of modern Persian poetry, launching a literary tradition that influenced all of Asia that was later Persianized.\n\n**Under the Samanids, Bukhara becomes one of the greatest intellectual centers of the Islamic world, home to renowned libraries and a hub of medical, philosophical and scientific studies.** Avicenna himself, one of the greatest polymaths in Islamic history, formed his early thinking in this environment.\n\n**The dynasty declines throughout the 10th century under growing financial and military pressure, and is finally overthrown by the Turkic Karakhanid dynasty in 999.** This extinguishes the last great native Persian dynasty of the region before centuries of predominantly Turkic and Mongol rule.",
+  "imagem": {
+   "alt": "Silver coin bears concentric Arabic inscriptions on both faces.",
+   "legenda": "Coin of the Samanid emir Nuh I, minted in Nishapur in 948 or 949."
+  }
+ },
+ "p:tjk-rahmon-atual": {
+  "rotulo": "Tajikistan under Emomali Rahmon",
+  "regime": "authoritarian presidential republic",
+  "textoMdx": "Emomali Rahmon consolidates growing power over the decades following the civil war, gradually eliminating former partners of the 1997 peace coalition. The Islamic Renaissance Party, once legally integrated into the agreement, was banned and classified as a terrorist organization in 2015.\n\n**The Tajik economy remains extremely dependent on remittances from migrant workers in Russia, which in certain years have amounted to more than a third of the national gross domestic product.** This vulnerability directly exposes the country to Russian economic and political fluctuations, including the impact of Western sanctions after 2022.\n\n**Border disputes with neighboring Kyrgyzstan, inherited from poorly demarcated Soviet borders in the densely populated and fertile Fergana Valley, provoke recurring armed clashes in the 2020s, including fighting in 2021 and 2022 that killed dozens of people on both sides.** It is the most serious armed interstate violence between Central Asian republics since independence.",
+  "imagem": {
+   "alt": "Emomali Rahmon speaks before microphones while officials accompany him in Dushanbe.",
+   "legenda": "President Emomali Rahmon receives an American delegation in Dushanbe in November 2001."
+  }
+ },
+ "p:tjk-tajiquistao-sovietico": {
+  "rotulo": "Tajik Soviet Socialist Republic",
+  "regime": "autonomous region within Soviet Uzbekistan, then a full republic from 1929",
+  "textoMdx": "The National Delimitation of 1924 initially creates a Tajik autonomous region within the newly formed Uzbek Soviet Socialist Republic. It is elevated to a full, separate republic only in 1929. But Samarkand and Bukhara, the two largest historical centers of Tajik Persian culture in the region, remain within Uzbek borders. The Tajik intelligentsia regarded this decision as a permanent territorial injustice.\n\nSoviet Tajikistan remains the poorest and most mountainous of the Central Asian republics, with economic development concentrated in the fertile valleys of the north. The mountainous Pamir region in the east preserves a distinct cultural and religious autonomy as a predominantly Ismaili, rather than Sunni, territory.\n\n**The economic crisis of the late Soviet period exposes deep regional and clan divisions within the Tajik political elite.** These tensions exploded into open civil conflict as soon as Moscow’s centralizing control disappeared with the dissolution of the Soviet Union.",
+  "imagem": {
+   "alt": "Soviet stamp shows a government building in Dushanbe in front of mountains and a red flag.",
+   "legenda": "Stamp of 1964 celebrates forty years of Soviet Tajikistan with the headquarters of the Central Committee in Dushanbe."
+  }
+ }
+}

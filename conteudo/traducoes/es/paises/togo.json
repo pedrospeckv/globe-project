@@ -1,0 +1,38 @@
+{
+ "p:tgo-dinastia-gnassingbe-atual": {
+  "rotulo": "Dinastía Gnassingbé",
+  "regime": "dictadura militar prolongada, luego sucesión dinástica padre-hijo bajo fachada republicana",
+  "textoMdx": "Eyadéma gobierna Togo durante 38 años ininterrumpidos, uno de los reinados autoritarios más largos de toda la historia política africana. Cultivó un culto a la personalidad y sobrevivió a intentos de golpe y a la presión prodemocrática de comienzos de los años 1990 sin ceder jamás el poder real.\n\nEyadéma muere en el ejercicio del cargo en febrero de 2005. Los militares instalan de inmediato a su hijo Faure Gnassingbé como sucesor, en violación de la constitución, lo que provoca protestas y violencia que forzaron una posterior \"regularización\" mediante una elección apresurada y disputada.\n\nFaure Gnassingbé permanece en el poder hasta el presente, extendiendo el dominio combinado de padre e hijo hacia seis décadas ininterrumpidas. Es una de las dinastías políticas familiares más largas de toda la África republicana, objeto de protestas recurrentes de la oposición, que reclama límites de mandato y alternancia democrática.",
+  "imagem": {
+   "alt": "Gnassingbé Eyadéma, con traje oscuro y gafas, camina ante una guardia de honor al salir de una visita oficial.",
+   "legenda": "Gnassingbé Eyadéma al término de una visita de Estado a Estados Unidos, en octubre de 1983."
+  }
+ },
+ "p:tgo-olympio-eyadema-golpes": {
+  "rotulo": "Olympio y los primeros golpes",
+  "regime": "república presidencialista, interrumpida por el asesinato del primer presidente en un golpe militar",
+  "textoMdx": "Sylvanus Olympio es asesinado en un golpe militar en enero de 1963, el primer jefe de Estado africano asesinado en un golpe de Estado desde el inicio de la ola de independencias del continente. Fue un precedente sombrío para las décadas siguientes de inestabilidad política africana.\n\nNicolas Grunitzky asume la presidencia bajo tutela militar directa y gobierna durante un breve período antes de que un nuevo golpe, en 1967, lleve al poder a Gnassingbé Eyadéma, uno de los oficiales directamente implicados en el asesinato de Olympio cuatro años antes.",
+  "imagem": {
+   "alt": "Sylvanus Olympio aparece con traje oscuro y corbata, en retrato de medio cuerpo frente a una pared clara.",
+   "legenda": "El presidente Sylvanus Olympio durante una visita a Múnich en mayo de 1961."
+  }
+ },
+ "p:tgo-particao-anglo-francesa-independencia": {
+  "rotulo": "Partición anglo-francesa e independencia",
+  "regime": "territorio dividido bajo mandato británico y francés, luego colonia y territorio bajo tutela francesa",
+  "textoMdx": "La Sociedad de Naciones divide formalmente la antigua Togolandia alemana en 1922 entre un mandato británico al oeste y un mandato francés al este. La porción británica fue posteriormente integrada a la vecina Costa de Oro mediante un plebiscito en 1956, y pasó a formar parte del Ghana independiente.\n\nLa porción francesa, bajo tutela de la ONU tras la guerra, desarrolló un movimiento nacionalista liderado por Sylvanus Olympio. La independencia plena se obtuvo en abril de 1960, y Olympio se convirtió en el primer presidente de Togo.",
+  "imagem": {
+   "alt": "Primera página mecanografiada de una resolución de las Naciones Unidas, con encabezado oficial y párrafos numerados.",
+   "legenda": "Resolución 1417 de la Asamblea General de la ONU, aprobada en diciembre de 1959, que registra la independencia de Togo en 1960."
+  }
+ },
+ "p:tgo-togolandia-alema": {
+  "rotulo": "Togolandia Alemana",
+  "regime": "primer protectorado colonial alemán en África",
+  "textoMdx": "Alemania establece en 1884 su primer protectorado colonial africano sobre el territorio que se convertiría en Togolandia, mediante un tratado negociado con el jefe local Mlapa III de Togoville.\n\nLa administración alemana invirtió relativamente más en infraestructura, como los ferrocarriles que conectaban la costa con el interior, que otras potencias coloniales de la región. Posteriormente fue mitificada de forma simplificadora como una \"colonia modelo\" alemana, pese a las prácticas de trabajo forzado subyacentes, bien documentadas.\n\nEl estallido de la Primera Guerra Mundial, en 1914, lleva a fuerzas conjuntas británicas y francesas a conquistar rápidamente la Togolandia alemana. Fue el primer territorio colonial alemán en caer durante el conflicto, apenas semanas después de su inicio.",
+  "imagem": {
+   "alt": "Postal histórica muestra un hospital colonial de techo largo y un monumento rodeado de palmeras en Kleinpopo.",
+   "legenda": "Hospital Nachtigall y monumento a Wicke en Kleinpopo, en la Togolandia alemana, en 1904."
+  }
+ }
+}

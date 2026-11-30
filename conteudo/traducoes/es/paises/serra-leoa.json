@@ -1,0 +1,47 @@
+{
+ "p:sle-guerra-civil": {
+  "rotulo": "Guerra Civil",
+  "regime": "Estado en colapso, fragmentado por una insurgencia armada extremadamente violenta financiada con diamantes de conflicto",
+  "textoMdx": "El Frente Revolucionario Unido, bajo Foday Sankoh y apoyado inicialmente por el señor de la guerra liberiano Charles Taylor, invade Sierra Leona en 1991 e inicia una guerra civil marcada por la brutalidad contra la población civil: amputaciones masivas de manos, brazos y piernas como táctica deliberada de terror.\n\nLa financiación del conflicto mediante la explotación y el contrabando de diamantes —los llamados «diamantes de sangre»— atrajo una atención internacional que resultó, años después, en la creación del Proceso de Kimberley, un sistema de certificación destinado a impedir el comercio de piedras extraídas de zonas de conflicto.\n\nLa intervención militar británica de 2000, que complementó una fuerza de paz nigeriana y luego de la propia ONU, ayudó a poner fin al conflicto; la guerra fue declarada oficialmente terminada en enero de 2002, dejando entre cincuenta mil y setenta mil muertos. En 2012, el Tribunal Especial para Sierra Leona condenó al propio Charles Taylor por el apoyo prestado al RUF, primera condena de un exjefe de Estado por un tribunal internacional desde Núremberg.",
+  "imagem": {
+   "alt": "Civiles evacuados caminan en fila por una pista, escoltados por militares.",
+   "legenda": "Evacuación de civiles en Freetown el 30 de mayo de 1997, durante la guerra civil de Sierra Leona."
+  }
+ },
+ "p:sle-independencia-stevens-partido-unico": {
+  "rotulo": "Independencia y el partido único de Stevens",
+  "regime": "república parlamentaria, después Estado de partido único bajo dominio personal prolongado",
+  "textoMdx": "Milton Margai gobierna los primeros años de la independencia, pero su muerte en 1964 abre una disputa sucesoria que Siaka Stevens gana de forma impugnada, consolidando un poder personal durante las dos décadas siguientes.\n\n**Stevens formaliza un Estado de partido único en 1978, mientras la riqueza mineral del país, sobre todo los diamantes, fue desviada progresivamente por redes de corrupción y contrabando en lugar de financiar el desarrollo nacional**; el colapso económico e institucional que, a finales de la década de 1980, dejó al país vulnerable a la inestabilidad armada que siguió.",
+  "imagem": {
+   "alt": "El presidente Siaka Stevens conversa con invitados durante una recepción diplomática en Freetown.",
+   "legenda": "Siaka Stevens en una recepción de la embajada de los Estados Unidos en Freetown, en 1976."
+  }
+ },
+ "p:sle-protetorado-britanico": {
+  "rotulo": "Protectorado Británico",
+  "regime": "colonia costera y protectorado del interior, bajo estatutos legales distintos y desiguales",
+  "textoMdx": "Gran Bretaña extiende un protectorado formal sobre el interior de Sierra Leona en 1896, creando una estructura administrativa dual que distingue jurídicamente a la población de la colonia costera, con derechos más amplios, de la población del protectorado interior, sometida a reglas más restrictivas.\n\nLa imposición de un impuesto sobre viviendas, en 1898, provoca una revuelta armada liderada por el jefe Bai Bureh: la Guerra del Impuesto sobre las Chozas mató a cientos antes de ser sofocada, y dejó al descubierto el resentimiento contra el nuevo orden tributario colonial.\n\nEl movimiento nacionalista crece gradualmente a lo largo de la primera mitad del siglo XX, unificando políticamente, aunque de forma tensa, a las poblaciones de la colonia y del protectorado; la independencia plena se obtiene en abril de 1961, bajo el liderazgo de Milton Margai.",
+  "imagem": {
+   "alt": "Bai Bureh aparece sentado, con barba y vestimenta tradicional, bajo custodia británica.",
+   "legenda": "Bai Bureh fotografiado en 1898, durante la Guerra del Impuesto sobre las Chozas contra el protectorado británico."
+  }
+ },
+ "p:sle-provincia-liberdade-colonia-coroa": {
+  "rotulo": "Provincia de la Libertad y la Colonia de la Corona",
+  "regime": "asentamiento abolicionista británico, después colonia de la corona formada por sucesivas oleadas de población liberta",
+  "textoMdx": "Abolicionistas británicos fundan en 1787 un asentamiento para antiguos esclavizados liberados en la región que se convertiría en Sierra Leona: un proyecto bautizado «Provincia de la Libertad», cuya capital, Freetown, fue establecida en 1792 por colonos negros leales a la corona británica, llegados de Nueva Escocia, en Canadá, tras haber combatido junto a los británicos en la Revolución estadounidense.\n\n**Cimarrones jamaicanos, deportados tras una revuelta en Jamaica, llegan en 1800, y miles de africanos liberados de barcos negreros interceptados por la Marina Real británica tras la abolición del tráfico en 1807 se suman a la población en las décadas siguientes**; esta mezcla de orígenes dio forma a la cultura y la lengua criolla de Sierra Leona.\n\n**Freetown se convierte en base naval de la escuadra británica de lucha contra el tráfico transatlántico de esclavos, y la colonia es elevada a Colonia de la Corona británica en 1808**; los llamados «recaptivos», liberados directamente de los barcos negreros, se volvieron un elemento central e influyente de la sociedad criolla emergente.",
+  "imagem": {
+   "alt": "Grabado en color que muestra Freetown junto a la costa, con casas, vegetación tropical y embarcaciones en la bahía.",
+   "legenda": "Vista de Freetown publicada en 1803, durante la formación de la colonia de libertos en Sierra Leona."
+  }
+ },
+ "p:sle-reconstrucao-ebola-atual": {
+  "rotulo": "Reconstrucción, el ébola y la Sierra Leona contemporánea",
+  "regime": "república democrática en reconstrucción tras la guerra",
+  "textoMdx": "La reconstrucción posbélica incluye el desarme de excombatientes y reformas en la explotación diamantífera bajo el nuevo sistema de certificación internacional, mientras elecciones democráticas sucesivas consolidan transiciones pacíficas de poder entre partidos rivales.\n\nLa epidemia de ébola, entre 2014 y 2016, sobrecarga un sistema de salud ya debilitado por más de una década de guerra civil, causa miles de muertes y expone las carencias estructurales en la capacidad de respuesta sanitaria del país.\n\n**Sierra Leona mantuvo, pese a los desafíos de pobreza y de reconstrucción institucional, la estabilidad democrática y la paz civil en las décadas posteriores a la guerra**: una recuperación para un país que, pocos años antes, había estado entre los símbolos del colapso estatal en África Occidental.",
+  "imagem": {
+   "alt": "Profesionales con trajes de protección integral trabajan frente a un ala aislada de hospital.",
+   "legenda": "Personal del Hospital Gubernamental de Kenema durante la epidemia de ébola en Sierra Leona, en 2014."
+  }
+ }
+}

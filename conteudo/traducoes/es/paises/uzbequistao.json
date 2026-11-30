@@ -1,0 +1,56 @@
+{
+ "p:uzb-canatos-bukhara-khiva-kokand": {
+  "rotulo": "Janatos de Bujará, Jiva y Kokand",
+  "regime": "tres janatos uzbekos rivales, sucesores territoriales del dominio timúrida",
+  "textoMdx": "El territorio timúrida se dividió entre tres janatos uzbekos rivales: Bujará, el más poderoso y prestigioso culturalmente; Jiva, en la región del delta del río Amu Daria; y Kokand, formado más tardíamente en el valle de Fergana. Se disputaron entre sí y con sus vecinos durante siglos, mientras el comercio de la Ruta de la Seda entraba en un declive irreversible ante la apertura de las rutas marítimas europeas.\n\n**Bujará se consolida como centro religioso y educativo de prestigio en el mundo islámico sunita, con decenas de madrasas que atraen a estudiantes de toda Asia Central**, incluso mientras el poder político y económico regional declinaba frente a los imperios marítimos emergentes.\n\n**La conquista rusa, completada entre 1868 y 1876, absorbe Kokand directamente como territorio administrado, mientras que Bujará y Jiva quedan reducidas a protectorados nominalmente autónomos.** Este arreglo preservó los tronos locales hasta que, décadas después, la revolución soviética los extinguió definitivamente.",
+  "imagem": {
+   "alt": "Moneda circular de plata con líneas de escritura árabe en relieve sobre una superficie irregular.",
+   "legenda": "Moneda de plata acuñada en Bujará en 1812, durante el gobierno del emir Haidar."
+  }
+ },
+ "p:uzb-imperio-russo": {
+  "rotulo": "Uzbekistán dentro del Imperio ruso",
+  "regime": "Turquestán ruso, con los protectorados nominales de Bujará y Jiva preservados hasta 1920",
+  "textoMdx": "La administración colonial rusa convierte progresivamente la economía de la región al monocultivo de algodón, destinado a la industria textil rusa. Esta dependencia se profundizó de manera dramática bajo el régimen soviético posterior, con consecuencias ambientales catastróficas décadas después.\n\n**La revuelta de 1916, provocada por el reclutamiento forzoso para trabajar detrás de las líneas del frente de la Primera Guerra Mundial, se extiende por todo el Turquestán ruso, incluido el territorio uzbeko.** Fue reprimida con una violencia que radicalizó la resistencia local contra el dominio colonial.\n\n**El colapso del Imperio ruso, en 1917, deja a Bujará y Jiva nominalmente independientes por un breve período, antes de que el Ejército Rojo invada y depona a los últimos gobernantes locales en 1920.** Así se cierran de manera definitiva las formas de soberanía local que precedieron a la llegada rusa.",
+  "imagem": {
+   "alt": "Alim Jan aparece sentado con un traje azul bordado, turbante blanco y una espada apoyada entre las manos.",
+   "legenda": "Retrato en color del emir Alim Jan de Bujará, realizado por Serguéi Prokudín-Gorski en 1911."
+  }
+ },
+ "p:uzb-imperio-timurida": {
+  "rotulo": "Imperio timúrida",
+  "regime": "imperio conquistador, luego centro de florecimiento científico y artístico bajo los sucesores de Timur",
+  "textoMdx": "Timur, conocido en Occidente como Tamerlán, funda en 1370 un imperio que se extendió, a través de décadas de campañas militares de extrema brutalidad, desde Anatolia hasta la India. Reivindicó descendencia genghiscánida por matrimonio para legitimar ambiciones que rivalizaron, en escala, con las del propio Gengis Kan.\n\n**Las campañas de Timur incluyen la destrucción de Delhi en 1398, con la masacre de decenas de miles de prisioneros, y la derrota del sultán otomano Bayezid I en Ankara, en 1402. Esta victoria postergó durante décadas la conquista otomana de Constantinopla**, al desviar recursos otomanos hacia la reconstrucción interna tras la humillante captura del propio sultán.\n\n**Samarcanda, capital del imperio, se convierte bajo Timur y sus sucesores en una de las ciudades más magníficas del mundo islámico.** Su arquitectura monumental todavía define hoy la identidad nacional uzbeka. El nieto Ulugh Beg, gobernante y astrónomo, construyó un observatorio de notable precisión y produjo tablas astronómicas que se usaron en Europa siglos después.\n\n**La fragmentación del imperio entre príncipes rivales, a lo largo del siglo XV, lo deja vulnerable a la invasión de los uzbekos nómadas bajo Muhammad Shaybani, que toman Samarcanda en 1507.** Así se extinguió el dominio timúrida en Asia Central, aunque un príncipe timúrida exiliado, Babur, fundó décadas después el Imperio mogol en la India y llevó la herencia cultural timúrida a un nuevo territorio.",
+  "imagem": {
+   "alt": "Conjunto de antiguas monedas metálicas, circulares e irregulares, con inscripciones en relieve.",
+   "legenda": "Monedas producidas en el siglo XV durante el dominio timúrida."
+  }
+ },
+ "p:uzb-independencia-karimov-mirziyoyev": {
+  "rotulo": "Uzbekistán independiente",
+  "regime": "república presidencialista autoritaria",
+  "textoMdx": "Islam Karimov gobierna el Uzbekistán independiente de forma represiva durante más de dos décadas. Prohíbe de hecho cualquier oposición política organizada y mantiene un extenso aparato de seguridad, conocido por prácticas de tortura sistemática documentadas por organizaciones internacionales de derechos humanos.\n\n**La masacre de Andiján, en mayo de 2005, cuando las fuerzas de seguridad abren fuego contra manifestantes en su mayoría desarmados, causa, según estimaciones independientes, varios cientos de muertos. El gobierno uzbeko reconoció solo decenas de muertos, todos atribuidos a \"terroristas islámicos\"**. Este episodio aisló diplomáticamente a Uzbekistán de Occidente durante los años siguientes.\n\n**La muerte de Karimov, en 2016, lleva al poder a Shavkat Mirziyoyev, quien sorprendió a los analistas al impulsar una apertura económica y política significativa.** Liberó a presos políticos, puso fin al trabajo forzoso sistemático en la cosecha de algodón y mejoró notablemente las relaciones con todos los vecinos centroasiáticos. Sin embargo, según organizaciones de derechos humanos, el país sigue siendo autoritario en su estructura fundamental.",
+  "imagem": {
+   "alt": "Shavkat Mirziyoyev aparece con traje oscuro y corbata azul frente a un fondo claro, mirando a la cámara.",
+   "legenda": "Retrato oficial de Shavkat Mirziyoyev realizado en 2018, durante la apertura posterior al gobierno de Karimov."
+  }
+ },
+ "p:uzb-republicas-populares-sovieticas": {
+  "rotulo": "Repúblicas populares soviéticas de Bujará y Corasmia",
+  "regime": "repúblicas soviéticas nominalmente independientes, bajo control efectivo bolchevique",
+  "textoMdx": "La conquista soviética de Bujará y Jiva, en 1920, crea repúblicas populares nominalmente soberanas, la República Popular Soviética de Bujará y la de Corasmia, como fórmula de transición. Mantienen una fachada de independencia mientras el poder real permanece bajo control del Partido Comunista.\n\n**La resistencia armada basmachi, un movimiento guerrillero islámico y nacionalista que se opone a la sovietización, mantiene una insurgencia activa en partes del territorio a lo largo de la década de 1920.** Solo fue suprimida gradualmente por el Ejército Rojo, con un costo de miles de vidas.\n\n**La Delimitación Nacional soviética de 1924 disuelve las repúblicas populares y redibuja las fronteras de Asia Central según criterios etnolingüísticos aplicados de manera frecuentemente arbitraria.** Así se crea la República Socialista Soviética de Uzbekistán. Esta decisión administrativa dejó a Samarcanda y Bujará, centros históricos de la cultura persa tayika, dentro del territorio uzbeko, lo que generó resentimiento tayiko.",
+  "imagem": {
+   "alt": "Billete rectangular con marcos ornamentales, escritura árabe y el valor en grandes cifras.",
+   "legenda": "Billete de 5.000 tenge emitido por la República Popular Soviética de Bujará en 1920."
+  }
+ },
+ "p:uzb-uzbequistao-sovietico": {
+  "rotulo": "República Socialista Soviética de Uzbekistán",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "El monocultivo de algodón se intensifica de manera dramática bajo la planificación soviética, con un sistema de riego masivo que desvía los ríos Amu Daria y Syr Daria, que alimentaban el mar de Aral. Este proceso redujo, a lo largo de décadas, el lago a cerca de una décima parte de su volumen original, uno de los mayores desastres ambientales causados por el ser humano en el siglo XX.\n\n**El \"Caso del Algodón\", un escándalo de corrupción revelado a comienzos de los años 1980, expone un fraude sistemático en los informes de producción agrícola en toda la cadena de mando soviética uzbeka.** Esto llevó a purgas extensas que alcanzaron, entre otros, a futuros líderes de la era posindependencia.\n\n**Islam Karimov asume el liderazgo del Partido Comunista uzbeko en 1989, un cargo que heredó directamente en la transición a la independencia dos años después.** Esa continuidad personal en el poder se extendió por más de dos décadas y media adicionales bajo una nueva bandera nacional.",
+  "imagem": {
+   "alt": "Objetos de valor, joyas y fajos de dinero confiscados se exhiben sobre una mesa frente a carteles.",
+   "legenda": "Bienes confiscados en el caso de corrupción de la llamada mafia oficial de la RSS de Uzbekistán, presentados en 1988."
+  }
+ }
+}

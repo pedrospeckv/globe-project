@@ -8,6 +8,15 @@
    "legenda": "El corte de Culebra es excavado en 1907 durante la construcción del Canal de Panamá bajo administración estadounidense."
   }
  },
+ "p:pa-istmo-espanhol": {
+  "rotulo": "Istmo de Panamá español",
+  "regime": "audiencia y luego provincia de la Corona de Castilla; entrepuesto del comercio imperial",
+  "textoMdx": "Panamá existe desde la primera hora por causa de la geografía: es el lugar más estrecho entre dos océanos, y durante tres siglos fue el paso por donde la plata del Perú cruzaba hacia Europa.\n\n**La ciudad de Panamá se funda en 1519, la primera en el Pacífico americano.** De allí parten las expediciones que conquistan el Perú, y por allí regresa la plata: sube por el río Chagres, cruza a lomo de mula el Camino Real hasta Portobelo o Nombre de Dios, y embarca en las flotas.\n\n**Las ferias de Portobelo son el corazón del comercio imperial.** Durante semanas, galeones y mercaderes negocian plata a cambio de manufacturas europeas. La riqueza atrae ataques: Francis Drake, Henry Morgan (que saquea y quema la ciudad de Panamá en 1671) y el almirante Vernon, que destruye Portobelo en 1739.\n\n**La ruta decae cuando la Corona cambia el camino.** Después de los ataques del siglo XVIII, España pasa a enviar los barcos por el cabo de Hornos, y el istmo pierde su función. La provincia entra en declive y se anexa al Virreinato de Nueva Granada.\n\n**La independencia de 1821 es una adhesión a Colombia.** Panamá se separa de España en noviembre de 1821 y se une por decisión propia a la Gran Colombia. En las décadas siguientes se suceden varios intentos separatistas, y el istmo es una provincia colombiana con autonomía variable.\n\n**La fiebre del oro reactiva el paso en 1848.** Miles de norteamericanos atraviesan el istmo rumbo a California, y una compañía de Estados Unidos construye el ferrocarril transístmico, concluido en 1855: el primer ferrocarril interoceánico del mundo, levantado con trabajadores caribeños, chinos e irlandeses, con una mortalidad altísima por enfermedad.",
+  "imagem": {
+   "alt": "Mapa de Portobelo que muestra la bahía, la ciudad, fortalezas y posiciones defensivas marcadas a lo largo de la costa.",
+   "legenda": "Mapa producido hacia 1740 registra Portobelo, entrepuesto fortificado del comercio imperial español."
+  }
+ },
  "p:pa-militares": {
   "rotulo": "Gobiernos militares",
   "regime": "gobierno militar bajo la Guardia Nacional, luego Fuerzas de Defensa",

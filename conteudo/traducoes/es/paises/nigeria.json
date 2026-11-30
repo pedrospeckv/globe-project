@@ -17,6 +17,15 @@
    "legenda": "Jinete de Bornu representado por Gustav Nachtigal en una publicación de 1887."
   }
  },
+ "p:nga-ditaduras-militares-petroleo": {
+  "rotulo": "Dictaduras militares y la era del petróleo",
+  "regime": "sucesivos gobiernos militares, interrumpidos por una breve república civil",
+  "textoMdx": "La creciente riqueza petrolera a lo largo de los años 1970 transforma la economía nigeriana, pero también alimenta una corrupción sistémica a una escala descomunal: fenómeno conocido internacionalmente como «maldición de los recursos naturales», con miles de millones de dólares desviados por sucesivas élites políticas y militares.\n\nLa Segunda República, bajo el civil Shehu Shagari a partir de 1979, colapsa en un nuevo golpe militar en 1983. Nigeria alternó entre regímenes militares diversos durante la década y media siguiente, sin un retorno estable al gobierno civil.\n\n**El régimen de Sani Abacha, entre 1993 y 1998, se volvió notorio por una represión extrema, que incluyó la ejecución del escritor y activista ambiental Ken Saro-Wiwa y de ocho compañeros ogoni, en 1995, por protestas contra la contaminación petrolera en la región del delta del Níger** —ejecución que provocó una condena internacional generalizada y la suspensión temporal de Nigeria de la Mancomunidad de Naciones, levantada solo con la muerte súbita de Abacha en 1998.",
+  "imagem": {
+   "alt": "Firma manuscrita de Sani Abacha aparece en tinta oscura sobre fondo blanco.",
+   "legenda": "Firma de Sani Abacha producida antes de 1995, durante la sucesión de gobiernos militares nigerianos."
+  }
+ },
  "p:nga-independencia-guerra-biafra": {
   "rotulo": "Independencia y la guerra de Biafra",
   "regime": "federación parlamentaria, sumida en golpes militares y en una guerra civil separatista",
@@ -33,6 +42,15 @@
   "imagem": {
    "alt": "Un hombre trepa una palmera alta con ayuda de una cuerda en Calabar.",
    "legenda": "Trabajador fotografiado subiendo a una palmera en Calabar entre 1900 y 1920, durante la administración colonial británica."
+  }
+ },
+ "p:nga-quarta-republica-atual": {
+  "rotulo": "Cuarta República",
+  "regime": "república federal presidencialista democrática",
+  "textoMdx": "La transición democrática de 1999, bajo el ex general Olusegun Obasanjo, ahora elegido civilmente, inaugura el período de gobierno democrático ininterrumpido más largo de la historia nigeriana: un récord que persiste hasta hoy, pese a los desafíos de seguridad y de gobernanza.\n\nLa insurgencia de Boko Haram, grupo yihadista que surge en el noreste nigeriano hacia 2009, se convirtió en una de las amenazas de seguridad más persistentes y letales de la región. El secuestro de más de doscientas estudiantes en la ciudad de Chibok, en 2014, generó una campaña internacional de concienciación bajo la etiqueta #BringBackOurGirls, aunque muchas de las víctimas nunca llegaron a ser recuperadas.\n\n**Las elecciones de 2015 marcan la primera transferencia pacífica de poder en la historia nigeriana entre un presidente en ejercicio derrotado y un candidato de un partido de oposición: Muhammadu Buhari sucede a Goodluck Jonathan** —mientras el país, ya el más poblado de África, proyectó un crecimiento demográfico que lo convirtió, según proyecciones de la ONU, en uno de los países más poblados del mundo hasta mediados del siglo XXI.",
+  "imagem": {
+   "alt": "Olusegun Obasanjo y William Cohen caminan frente a una guardia de honor en el Pentágono.",
+   "legenda": "El presidente electo Olusegun Obasanjo visita el Pentágono en marzo de 1999, antes de la inauguración de la Cuarta República."
   }
  }
 }

@@ -1,0 +1,29 @@
+{
+ "p:kgz-imperio-russo": {
+  "rotulo": "Kyrgyzstan within the Russian Empire",
+  "regime": "territory of Russian Turkestan, formerly subject to the Khanate of Kokand",
+  "textoMdx": "The Kyrgyz tribes, nomads of the Tian Shan mountains and previously subject in varying degrees to the neighboring Khanate of Kokand, pass to direct Russian rule with the annexation of Kokand in 1876, losing traditional pastures to Slavic settlers who progressively settle the most fertile valleys.\n\n**The 1916 revolt against forced conscription hits Kyrgyz territory with particular violence: thousands flee in panic across the mountains toward China, in the episode known as Urkun, \"the great exodus\"**, with a significant number of deaths from exposure, famine and attacks during the flight — one of the most tragic and least internationally known chapters of the Central Asian revolt of 1916.\n\nThe collapse of Russian rule in 1917 and the subsequent civil war leave Kyrgyz territory in a condition of extreme instability, before Soviet consolidation around 1920.",
+  "imagem": {
+   "alt": "A nomadic Kyrgyz family poses in front of a yurt, with adults and children in traditional clothing.",
+   "legenda": "A nomadic Kyrgyz family photographed in 1911, during Russian rule over Central Asia."
+  }
+ },
+ "p:kgz-independencia-multiplas-revolucoes": {
+  "rotulo": "Independent Kyrgyzstan",
+  "regime": "parliamentary-presidential republic, marked by successive violent changes of government",
+  "textoMdx": "Askar Akayev, a physicist and the first post-independence president, initially promotes economic and political reforms more open than those of any Central Asian neighbor, earning the country a reputation as an \"island of democracy\" in the region — a reputation that progressively eroded through the 2000s, as Akayev concentrated power and favored family interests.\n\n**The Tulip Revolution, in March 2005, overthrows Akayev after protests against electoral fraud — the first of the so-called colored revolutions in Central Asia**, bringing to power Kurmanbek Bakiyev, who within a few years repeated the same pattern of nepotism and repression as his predecessor.\n\n**The unrest of 2010 overthrows Bakiyev in a far more violent way, with dozens dead in Bishkek, followed months later by devastating ethnic clashes between Kyrgyz and the Uzbek minority in the Osh region, which killed several hundred people** — the subsequent transition to a parliamentary system, unusual in the region for distributing power more evenly, did not prevent a new wave of instability in 2020, when post-electoral protests led to the rise of Sadyr Japarov in equally turbulent circumstances.",
+  "imagem": {
+   "alt": "Protesters occupy the lawn in front of the damaged government headquarters in Bishkek.",
+   "legenda": "Protesters enter the government complex in Bishkek in April 2010, after the fall of Kurmanbek Bakiyev."
+  }
+ },
+ "p:kgz-quirguistao-sovietico": {
+  "rotulo": "Kyrgyz Soviet Socialist Republic",
+  "regime": "autonomous region, then one-party Soviet socialist republic from 1936",
+  "textoMdx": "The National Delimitation of 1924 initially creates a Kyrgyz autonomous region within Soviet Russia, raised to a full Soviet socialist republic only in 1936 — Kyrgyzstan preserved, more than its neighbors, nomadic pastoral traditions and a social organization based on regional clans throughout the Soviet period.\n\n**The Kyrgyz economy remains the most dependent on central subsidies among the Central Asian republics, with limited industrialization concentrated mainly in the capital Frunze — today Bishkek**, leaving the country among the poorest in the Soviet Union at the end of the period.",
+  "imagem": {
+   "alt": "A Soviet stamp shows the coat of arms of the Kyrgyz republic, flags, mountains, an electricity pylon and traditional ornaments.",
+   "legenda": "A 1974 stamp celebrates the fiftieth anniversary of the Kyrgyz Soviet republic and its modernization."
+  }
+ }
+}

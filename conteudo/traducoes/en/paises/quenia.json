@@ -1,0 +1,38 @@
+{
+ "p:ken-kenyatta-moi-partido-unico": {
+  "rotulo": "Kenyatta, Moi and single-party rule",
+  "regime": "dominant-party presidential republic, then formally single-party from 1982",
+  "textoMdx": "Jomo Kenyatta governs independent Kenya until his death in 1978, consolidating KANU's political dominance and the concentration of land and wealth among Kikuyu elites close to power — an arrangement that bred ethnic resentment among the marginalized groups excluded from the process.\n\nDaniel arap Moi, Kenyatta's successor, formalizes a single-party state in 1982 after a failed military coup attempt, governing with growing repression of any organized political opposition for the following two decades.\n\n**Massive corruption scandals, including the Goldenberg scheme of gold export fraud that diverted hundreds of millions of dollars from public coffers, progressively undermined the legitimacy of Moi's regime through the 1990s**, a period in which growing international and domestic pressure eventually forced a reopening to multiparty politics.",
+  "imagem": {
+   "alt": "Jomo Kenyatta takes the oath with one hand raised before officials and documents on a table.",
+   "legenda": "Jomo Kenyatta takes the oath on 1 June 1963, shortly before Kenya's formal independence."
+  }
+ },
+ "p:ken-mau-mau-independencia": {
+  "rotulo": "Mau Mau revolt and independence",
+  "regime": "colony under a state of emergency, in a counterinsurgency war against a nationalist armed movement",
+  "textoMdx": "The Mau Mau revolt, an armed movement predominantly of Kikuyu people against colonial rule and land dispossession, prompts the declaration of a state of emergency in 1952 — the British response includes the mass detention of more than one hundred and fifty thousand people in camps where systematic torture was later extensively documented.\n\n**Jomo Kenyatta is arrested and convicted for allegedly leading the movement, although evidence of his direct involvement remains contested by historians** — the revolt was militarily defeated around 1956, but the political and moral cost of the repression accelerated the process of British decolonization.\n\n**The British government formally acknowledged, only in 2013, the abuses committed during the Mau Mau repression, paying compensation to thousands of elderly survivors** — full independence, obtained in December 1963 under Kenyatta's own leadership, first as prime minister and then as president, ended nearly seven decades of direct British colonial rule.",
+  "imagem": {
+   "alt": "Armed Kikuyu men advance in a line through vegetation during a tracking operation.",
+   "legenda": "Kikuyu members of a counter-guerrilla unit track Mau Mau insurgents during the state of emergency between 1952 and 1956."
+  }
+ },
+ "p:ken-multipartidarismo-crise-2008-atual": {
+  "rotulo": "Multiparty politics, the 2007–2008 crisis and contemporary Kenya",
+  "regime": "multiparty democratic republic, decentralized into counties since 2010",
+  "textoMdx": "The reintroduction of multiparty politics in 1991, under pressure from international donors, does not prevent Moi's successive electoral victories throughout the decade, widely considered fraudulent by observers — only in 2002 did a united opposition, under Mwai Kibaki, win the presidency for the first time since independence.\n\nThe disputed presidential election of 2007 unleashes widespread ethnic violence that kills more than a thousand people and displaces about six hundred thousand within a few weeks — a crisis that only international mediation led by former UN Secretary-General Kofi Annan managed to contain, through a power-sharing agreement between Kibaki and opposition leader Raila Odinga.\n\nThe new constitution of 2010, approved by an overwhelming referendum, decentralizes significant power to 47 newly created counties — Uhuru Kenyatta, son of the nation's founder, governed from 2013 to 2022, including under formal indictment by the International Criminal Court for the 2007–2008 violence, charges eventually withdrawn for lack of witness cooperation.",
+  "imagem": {
+   "alt": "William Ruto poses in a dark suit, yellow tie and presidential sash in front of the Kenyan flag.",
+   "legenda": "Official portrait of William Ruto, produced on 13 September 2022, the day of his presidential inauguration."
+  }
+ },
+ "p:ken-protetorado-colonia-britanica": {
+  "rotulo": "British Protectorate and Colony",
+  "regime": "protectorate, then British colony with extensive European settlement",
+  "textoMdx": "Britain establishes the Protectorate of British East Africa in 1895, raised to a formal colony in 1920 — the railway between Mombasa and Lake Victoria, completed in 1901, attracts European settlers to the fertile central highlands, which were reserved almost exclusively for white ownership.\n\nThe \"White Highlands\" policy systematically displaces African populations, above all the Kikuyu people, from their ancestral lands to designated reserves — a dispossession that bred deep resentment and became the direct basis of the armed revolt that broke out decades later.\n\n**Organized African political movements, including the Kikuyu Central Association, press growing demands for political representation and the return of land throughout the 1920s and 1930s**, without obtaining significant concessions from the colonial administration before the armed radicalization of the early 1950s.",
+  "imagem": {
+   "alt": "The Nairobi railway station appears in front of the tracks, with a Sikh guard and low buildings in the background.",
+   "legenda": "An early 20th-century postcard shows the Nairobi station of the Uganda Railway, the backbone of British colonial occupation."
+  }
+ }
+}

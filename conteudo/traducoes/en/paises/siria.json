@@ -1,4 +1,13 @@
 {
+ "p:syr-baath-hafez-al-assad": {
+  "rotulo": "Ba'ath Party and Hafez al-Assad",
+  "regime": "one-party republic under the growing personal rule of the Assad family",
+  "textoMdx": "The Ba'ath Party takes power definitively in 1963, but only the internal coup of Hafez al-Assad, in 1970 — the so-called “Corrective Movement” — stabilized the regime under a personal leadership that endured, with dynastic succession, for more than five decades.\n\n**The Hama massacre, in 1982, when government forces crush a Muslim Brotherhood revolt by bombarding entire neighborhoods of the city, kills between ten and forty thousand people in a few weeks** — one of the deadliest episodes of state repression in modern Arab history, carried out without any investigation or subsequent accountability.\n\n**The Syrian military intervention in Lebanon, begun in 1976 under the pretext of stabilizing the neighboring civil war, extended for almost three decades of de facto occupation, making Syria the dominant actor in Lebanese politics** — Hafez al-Assad dies in 2000, transferring power to his son Bashar through a hastily passed constitutional amendment that lowered the minimum presidential age requirement.",
+  "imagem": {
+   "alt": "Hafez al-Assad greets Richard Nixon at an official ceremony at Damascus airport.",
+   "legenda": "Hafez al-Assad receives President Richard Nixon in Damascus, in June 1974."
+  }
+ },
  "p:syr-bashar-al-assad-guerra-civil": {
   "rotulo": "Bashar al-Assad and the Civil War",
   "regime": "one-party republic under personal rule, plunged into civil war from 2011",
@@ -6,6 +15,24 @@
   "imagem": {
    "alt": "Nearly empty urban street seen through an opening, with vehicles and buildings under heavy surveillance.",
    "legenda": "Scene recorded in Syria in 2011 during the government crackdown that marked the start of the civil war."
+  }
+ },
+ "p:syr-independencia-instabilidade-uar": {
+  "rotulo": "Independence, instability and the union with Egypt",
+  "regime": "chronically unstable parliamentary republic, later a component of the United Arab Republic with Egypt",
+  "textoMdx": "The young independent Syrian republic suffers successive military coups already in the first years after 1946, reflecting institutional fragility and ideological polarization among Arab nationalists, communists and Islamists.\n\n**Nasser's union with Egypt, forming the United Arab Republic in 1958, represents an attempt at pan-Arab unification — but Syria's political and economic subordination to Egyptian interests generates resentment**, leading to a Syrian military coup that breaks the union in 1961, restoring Syria as an independent state.\n\n**Successive new coups over the following years culminate in the Ba'ath Party's seizure of power in 1963**, beginning a period of internal instability within the party itself that only stabilized with the personal rise of Hafez al-Assad, seven years later.",
+  "imagem": {
+   "alt": "Gamal Abdel Nasser and Shukri al-Quwatli sign documents, sitting side by side before officials.",
+   "legenda": "Gamal Abdel Nasser and Shukri al-Quwatli proclaim the United Arab Republic in February 1958."
+  }
+ },
+ "p:syr-mandato-frances": {
+  "rotulo": "French Mandate",
+  "regime": "ephemeral Arab kingdom, crushed militarily, then a French mandate administratively fragmented",
+  "textoMdx": "Prince Faisal of the Hashemites proclaims an independent Arab kingdom in Damascus in 1920, months after the Arab Revolt against the Ottomans during the First World War — a project crushed militarily by French forces at the Battle of Maysalun, in July of that year, which establishes the French mandate over the territory.\n\n**French administration initially fragments Syria into several small states — Damascus, Aleppo, the Alawite State and the Jabal Druze State —, a strategy of division that exploited religious and regional differences to facilitate colonial control**, before administratively reunifying most of the territory over the 1930s in the face of persistent nationalist resistance.\n\n**The Great Syrian Revolt, from 1925 to 1927, mobilizes Druze, urban Sunnis and other groups against French rule, suppressed with the bombardment of Damascus in 1926** — full independence was only achieved in 1946, when France finally withdrew its troops under postwar diplomatic pressure.",
+  "imagem": {
+   "alt": "French Renault FT tank parked on a Beirut street, surrounded by soldiers and residents.",
+   "legenda": "French tank in Beirut during the Great Syrian Revolt, in 1926, under the French mandate."
   }
  },
  "p:syr-transicao-atual": {

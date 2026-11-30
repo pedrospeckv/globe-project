@@ -1,0 +1,38 @@
+{
+ "p:caf-golpes-transicao-democratica": {
+  "rotulo": "Golpes y transición democrática",
+  "regime": "sucesivos regímenes militares y civiles, con breve interludio de democracia competitiva",
+  "textoMdx": "André Kolingba gobierna de forma autoritaria entre 1981 y 1993, período de estancamiento político y económico, antes de que la presión internacional y doméstica forzara una apertura multipartidista genuina.\n\nAnge-Félix Patassé gana la primera elección verdaderamente competitiva de la historia centroafricana, en 1993, inaugurando una década de gobierno civil relativamente estable — interrumpida por el golpe militar encabezado por François Bozizé en 2003, que puso fin a ese breve período democrático.",
+  "imagem": {
+   "alt": "Ange-Félix Patassé, con traje gris, estrecha la mano de Poul Nielson frente a una bandera de la Unión Europea.",
+   "legenda": "El presidente Ange-Félix Patassé en una reunión en la Comisión Europea, en 2001."
+  }
+ },
+ "p:caf-guerra-civil-selekas-atual": {
+  "rotulo": "Guerra civil, la Séléka y la República Centroafricana actual",
+  "regime": "Estado fragmentado por una guerra civil sectaria, bajo presencia creciente de mercenarios rusos",
+  "textoMdx": "El gobierno de Bozizé es derribado, en 2013, por la coalición rebelde Séléka, de composición predominantemente musulmana — toma del poder que provoca una reacción sectaria violenta de milicias cristianas y animistas conocidas como anti-balaka, sumergiendo al país en una guerra civil de contornos religiosos que la ONU clasificó como cercana a un riesgo de genocidio.\n\nFuerzas de paz francesas y luego de la propia ONU intervienen para impedir el colapso estatal completo, pero vastas áreas del territorio permanecieron, durante años, bajo control de decenas de grupos armados rivales, fuera de la autoridad efectiva del gobierno central.\n\n**Faustin-Archange Touadéra, elegido presidente en 2016, recurrió progresivamente a mercenarios rusos del Grupo Wagner para su seguridad personal y el acceso a recursos minerales a partir de 2018 — uno de los primeros y más extensos casos de presencia de Wagner en África, asociado a abusos de derechos humanos documentados** — la República Centroafricana sigue, pese a acuerdos formales de paz, entre los Estados más frágiles y territorialmente fragmentados del mundo contemporáneo.",
+  "imagem": {
+   "alt": "Grupo de hombres musulmanes sentados junto a la casa del alcalde de Boda, algunos mirando directamente a la cámara.",
+   "legenda": "Musulmanes rodeados por milicias anti-balaka en Boda durante el conflicto sectario, en septiembre de 2014."
+  }
+ },
+ "p:caf-instabilidade-bokassa": {
+  "rotulo": "Inestabilidad y el Imperio de Bokassa",
+  "regime": "república inestable, luego monarquía autoproclamada bajo uno de los regímenes más excéntricos del África poscolonial",
+  "textoMdx": "La ausencia de Boganda deja un vacío de liderazgo que David Dacko, su primer sucesor, no logra llenar — Jean-Bédel Bokassa depone a Dacko en un golpe militar en 1965, iniciando un reinado que se convirtió en uno de los más extravagantes de toda la historia política africana.\n\nBokassa se autoproclama emperador en 1976, en una ceremonia de coronación suntuosa que consumió una fracción sustancial del presupuesto anual del país — su gobierno estuvo marcado por abusos extensos de derechos humanos, incluidas alegaciones documentadas de canibalismo, y por el escándalo de los regalos de diamantes al presidente francés Valéry Giscard d'Estaing, que contribuyó a la propia caída política de este en el escenario francés.\n\nLa intervención militar francesa directa, en 1979, depone a Bokassa y restaura a Dacko en el poder — episodio que ilustraría, de forma particularmente flagrante, el patrón de intervención francesa recurrente en la política de sus antiguas colonias africanas a lo largo de décadas.",
+  "imagem": {
+   "alt": "Jean-Bédel Bokassa aparece con uniforme militar azul oscuro, cubierto de condecoraciones, haciendo el saludo militar.",
+   "legenda": "Jean-Bédel Bokassa en visita a Rumania, en julio de 1970."
+  }
+ },
+ "p:caf-ubangui-chari-frances": {
+  "rotulo": "Ubangui-Chari francés",
+  "regime": "colonia francesa, bajo un notorio sistema de concesiones privadas que reproduciría abusos comparables a los del Congo Belga",
+  "textoMdx": "La colonia de Ubangui-Chari, integrada en el África Ecuatorial Francesa, queda en gran parte en manos de compañías concesionarias privadas con poder casi absoluto sobre la explotación económica y del trabajo de la población local — sistema que reprodujo, bajo bandera francesa, abusos comparables a los documentados en el vecino Estado Libre del Congo.\n\nEl escritor francés André Gide, en su relato de viaje “Viaje al Congo”, de 1927, expone públicamente los abusos del sistema de concesiones centroafricano, contribuyendo a la presión internacional que forzó reformas parciales en las décadas siguientes.\n\nBarthélemy Boganda emerge como líder nacionalista carismático y unificador en los años 1950, pero muere en un accidente aéreo en 1959, meses antes de la independencia — pérdida que muchos historiadores consideran consecuencia directa y factor de la inestabilidad política que siguió, privando al país de su liderazgo más ampliamente respetado justo en el momento fundacional.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de grandes troncos sobre carretas de ruedas altas, tiradas por bueyes frente a trabajadores y construcciones con techo de paja.",
+   "legenda": "Transporte de madera en la misión de la Sagrada Familia, en el Alto Ubangui, hacia 1900."
+  }
+ }
+}

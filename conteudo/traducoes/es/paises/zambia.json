@@ -1,0 +1,29 @@
+{
+ "p:zmb-democracia-multipartidaria-atual": {
+  "rotulo": "Democracia multipartidista contemporánea",
+  "regime": "república democrática multipartidista",
+  "textoMdx": "Kaunda acepta la derrota en unas elecciones multipartidistas competitivas en 1991 y deja el poder pacíficamente — un ejemplo temprano y notable de transición democrática pacífica en África, especialmente inusual para la época.\n\nFrederick Chiluba conduce una liberalización económica significativa en los años siguientes, mientras Zambia mantuvo, a lo largo de sucesivas administraciones, una gobernanza democrática relativamente estable, incluso frente a desafíos recurrentes de endeudamiento y a la dependencia persistente de materias primas minerales.\n\nLa victoria electoral de Hakainde Hichilema en 2021 marca una nueva transferencia pacífica del poder a la oposición, reforzando la reputación zambiana de relativa estabilidad y madurez democrática en comparación con varios vecinos regionales.",
+  "imagem": {
+   "alt": "Hakainde Hichilema levanta la mano ante una multitud durante su ceremonia de toma de posesión presidencial.",
+   "legenda": "Hakainde Hichilema asume el cargo en agosto de 2021, tras ganar unas elecciones competitivas en Zambia."
+  }
+ },
+ "p:zmb-kaunda-partido-unico": {
+  "rotulo": "Era Kaunda y el Estado de partido único",
+  "regime": "república bajo ideología propia de humanismo africano, formalizada como Estado de partido único a partir de 1972",
+  "textoMdx": "Kenneth Kaunda gobierna la Zambia independiente promoviendo una ideología propia de \"Humanismo Zambiano\", formalizando un Estado de partido único en 1972 ante la creciente fragmentación política.\n\nEl colapso de los precios internacionales del cobre, a partir de mediados de la década de 1970, expone la vulnerabilidad estructural de una economía excesivamente dependiente de una única materia prima, sumergiendo al país en décadas de dificultades financieras y dependencia de acreedores internacionales.\n\nZambia acoge y apoya, a costa económica y de seguridad para sí misma, a numerosos movimientos de liberación que combaten regímenes de minoría blanca en países vecinos — Rodesia, Sudáfrica, Angola, Mozambique y Namibia —, sufriendo represalias militares directas de esos regímenes a lo largo de décadas.",
+  "imagem": {
+   "alt": "Kenneth Kaunda conversa con trabajadores y autoridades durante una visita a una instalación industrial.",
+   "legenda": "Kenneth Kaunda visita una fábrica en Frankfurt en mayo de 1970, en los primeros años de la Zambia independiente."
+  }
+ },
+ "p:zmb-rodesia-do-norte": {
+  "rotulo": "Rodesia del Norte",
+  "regime": "territorio bajo compañía comercial británica, luego protectorado directo",
+  "textoMdx": "La Compañía Británica de Sudáfrica, de Cecil Rhodes, extiende su control sobre el territorio que se convertiría en Rodesia del Norte a partir de 1890, cediendo la administración directa a la corona británica en 1924.\n\nEl descubrimiento y la explotación de cobre en el llamado Cinturón del Cobre transformaron dramáticamente la economía territorial a lo largo del siglo XX, convirtiendo al cobre en la base casi exclusiva de las exportaciones y de la propia identidad económica del futuro país.\n\nRodesia del Norte integra, entre 1953 y 1963, la Federación de África Central junto con Rodesia del Sur y Nyasalandia — un arreglo dominado por los intereses de colonos blancos surrodesianos, que generó un profundo resentimiento entre los nacionalistas zambianos, cuya lucha por la independencia culminó en octubre de 1964, bajo el liderazgo de Kenneth Kaunda.",
+  "imagem": {
+   "alt": "Sello postal de Rodesia del Norte que muestra a Hermes sobre un globo, rodeado de inscripciones y un marco ornamental.",
+   "legenda": "Sello de 1949 de Rodesia del Norte que conmemora los 75 años de la Unión Postal Universal."
+  }
+ }
+}

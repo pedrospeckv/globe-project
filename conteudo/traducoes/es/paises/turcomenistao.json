@@ -1,0 +1,29 @@
+{
+ "p:tkm-imperio-russo": {
+  "rotulo": "Turkmenistán dentro del Imperio ruso",
+  "regime": "región transcaspiana del Imperio ruso",
+  "textoMdx": "Las tribus turcomanas, organizadas en confederaciones nómadas sin un Estado unificado propio, resisten la conquista rusa hasta la batalla de Geok Tepe, en enero de 1881. Entonces, las fuerzas del general Mijaíl Skóbelev toman la fortaleza turcomana tras un asedio y matan indiscriminadamente a miles de combatientes y civiles en represalia. Es uno de los episodios más sangrientos de la expansión colonial rusa en Asia Central.\n\n**La administración rusa incorpora el territorio como región Transcaspiana, la conquista más tardía del Turquestán ruso.** Construye un ferrocarril estratégico que conectó el mar Caspio con la frontera afgana y consolidó el control militar sobre la región desértica.\n\n**La revuelta de 1916, contra el reclutamiento forzoso para trabajos en la retaguardia de la Primera Guerra Mundial, alcanza también al territorio turcomano.** El colapso del dominio ruso en 1917 sumió a la región transcaspiana en años de confusa guerra civil entre bolcheviques, fuerzas blancas, tribus locales e incluso tropas británicas intervencionistas, hasta la consolidación soviética definitiva hacia 1920.",
+  "imagem": {
+   "alt": "Mujer turcomana posa de pie frente a una yurta, con vestido largo, joyas y tocado tradicionales.",
+   "legenda": "Una mujer turcomana fotografiada en 1911 en la región transcaspiana del Imperio ruso."
+  }
+ },
+ "p:tkm-independencia-niyazov-berdimuhamedov": {
+  "rotulo": "Turkmenistán independiente",
+  "regime": "república presidencialista de culto extremo a la personalidad, bajo neutralidad permanente reconocida por la ONU",
+  "textoMdx": "Saparmurat Niyazov, autoproclamado Turkmenbashi, \"líder de todos los turcomanos\", construye un culto a la personalidad. Renombra los meses del calendario y las ciudades en honor a sí mismo y a su madre fallecida, levanta una estatua dorada de sí mismo que giraba en Asjabad, y prohíbe por decreto personal el ballet, la ópera, los dientes de oro y las radios en los automóviles.\n\n**La Asamblea General de la ONU reconoce formalmente la neutralidad permanente de Turkmenistán en 1995, un estatus que el régimen utiliza para justificar un aislamiento internacional extremo**, que incluye restricciones severísimas a la entrada de extranjeros y al acceso de la propia población a la información y a los viajes al exterior.\n\n**La muerte de Niyazov, en 2006, lleva al poder a Gurbanguly Berdimuhamedov, quien redujo algunos excesos del culto personal de su antecesor sin abandonar el autoritarismo estructural del régimen.** Turkmenistán sigue siendo, según organizaciones internacionales de libertad de prensa, uno de los países más cerrados del mundo, comparable a Corea del Norte, pese a poseer una de las mayores reservas de gas natural del planeta. En 2022, el poder pasó a su hijo Serdar Berdimuhamedov en una elección controlada.",
+  "imagem": {
+   "alt": "Saparmurat Niyazov habla frente a micrófonos, con traje oscuro y banderas al fondo.",
+   "legenda": "Saparmurat Niyazov en 2002, durante el régimen de culto a la personalidad que marcó al Turkmenistán independiente."
+  }
+ },
+ "p:tkm-turcomenistao-sovietico": {
+  "rotulo": "República Socialista Soviética de Turkmenistán",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "Formado por la delimitación nacional soviética de 1924, Turkmenistán sigue siendo, a lo largo de todo el período soviético, la más rural y la menos industrializada de las repúblicas de Asia Central. Su economía se basa en el algodón de regadío y en la cría extensiva de ganado en vastas zonas desérticas.\n\n**La construcción del Canal de Karakum, uno de los canales de riego más largos del mundo, iniciada en 1954 y extendida durante décadas, transforma partes del desierto turcomano en tierra agrícola.** Lo hizo a costa de desviar un volumen adicional significativo del río Amu Daria, lo que contribuyó directamente al colapso del mar de Aral, que se acentuó en las décadas siguientes.\n\n**Saparmurat Niyazov asume el liderazgo del Partido Comunista turcomano en 1985, un cargo que heredó directamente en la transición a la independencia seis años después.** Esa continuidad se transformó, en el Turkmenistán independiente, en uno de los regímenes de culto a la personalidad más extremos del mundo postsoviético.",
+  "imagem": {
+   "alt": "Sello soviético que reúne figuras humanas, una bandera roja, instalaciones industriales y ornamentos turcomanos.",
+   "legenda": "Sello de 1974 que conmemora los cincuenta años de la república soviética turcomana."
+  }
+ }
+}

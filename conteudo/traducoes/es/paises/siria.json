@@ -1,0 +1,47 @@
+{
+ "p:syr-baath-hafez-al-assad": {
+  "rotulo": "Partido Baaz y Hafez al-Asad",
+  "regime": "república de partido único bajo creciente dominio personal de la familia Asad",
+  "textoMdx": "El Partido Baaz asume el poder de manera definitiva en 1963, pero solo el golpe interno de Hafez al-Asad, en 1970 —el llamado «Movimiento Correctivo»—, estabilizó el régimen bajo un liderazgo personal que se mantuvo, con sucesión dinástica, durante más de cinco décadas.\n\n**La masacre de Hama, en 1982, cuando las fuerzas gubernamentales aplastan la revuelta de los Hermanos Musulmanes bombardeando barrios enteros de la ciudad, mata entre diez mil y cuarenta mil personas en pocas semanas**: uno de los episodios de represión estatal más letales de la historia árabe moderna, ejecutado sin investigación ni responsabilización posterior alguna.\n\n**La intervención militar siria en el Líbano, iniciada en 1976 con el pretexto de estabilizar la guerra civil vecina, se extendió durante casi tres décadas de ocupación de facto y convirtió a Siria en el actor dominante de la política libanesa**. Hafez al-Asad murió en 2000 y transfirió el poder a su hijo Bashar mediante una enmienda constitucional apresurada que redujo la edad mínima exigida para la presidencia.",
+  "imagem": {
+   "alt": "Hafez al-Asad saluda a Richard Nixon en una ceremonia oficial en el aeropuerto de Damasco.",
+   "legenda": "Hafez al-Asad recibe al presidente Richard Nixon en Damasco, en junio de 1974."
+  }
+ },
+ "p:syr-bashar-al-assad-guerra-civil": {
+  "rotulo": "Bashar al-Asad y la guerra civil",
+  "regime": "república de partido único bajo dominio personal, sumida en guerra civil desde 2011",
+  "textoMdx": "Bashar al-Asad sucede a su padre en 2000 generando esperanzas iniciales de apertura: la breve «Primavera de Damasco» de liberalización fue revertida, y se mantuvo la estructura autoritaria durante la década siguiente.\n\n**Las protestas de la Primavera Árabe, iniciadas en marzo de 2011, reciben una represión militar que convierte manifestaciones pacíficas en una guerra civil abierta**: el uso de armas químicas contra civiles en Guta, en 2013, que mató a cientos en un ataque con gas sarín, provocó condena internacional sin una intervención militar occidental directa.\n\n**El Estado Islámico controla, entre 2014 y 2017, vastas áreas del territorio sirio, mientras la intervención militar rusa, a partir de 2015, salva al régimen de Asad del colapso ante el avance de múltiples fuerzas rebeldes**: la guerra mató, a lo largo de más de una década, a más de medio millón de personas y desplazó a cerca de la mitad de la población siria anterior al conflicto, provocando una de las mayores crisis de refugiados desde la Segunda Guerra Mundial.\n\nUna ofensiva rebelde liderada por el grupo islamista Hayat Tahrir al-Sham, iniciada en noviembre de 2024, toma Alepo y avanza sobre Damasco, que cae en pocos días; Bashar al-Asad huye a Rusia en diciembre de ese año, poniendo fin a 54 años de dominio ininterrumpido de la familia Asad sobre Siria.",
+  "imagem": {
+   "alt": "Calle urbana casi vacía vista a través de una abertura, con vehículos y edificios bajo fuerte vigilancia.",
+   "legenda": "Escena registrada en Siria en 2011 durante la represión gubernamental que marcó el inicio de la guerra civil."
+  }
+ },
+ "p:syr-independencia-instabilidade-uar": {
+  "rotulo": "Independencia, inestabilidad y la unión con Egipto",
+  "regime": "república parlamentaria crónicamente inestable, después componente de la República Árabe Unida con Egipto",
+  "textoMdx": "La joven república siria independiente sufre sucesivos golpes militares ya en los primeros años posteriores a 1946, lo que refleja la fragilidad institucional y la polarización ideológica entre nacionalistas árabes, comunistas e islamistas.\n\n**La unión con el Egipto de Nasser, que forma la República Árabe Unida en 1958, representa un intento de unificación panarabista, pero la subordinación política y económica de Siria a los intereses egipcios genera resentimiento**, lo que lleva a un golpe militar sirio que rompe la unión ya en 1961 y restaura a Siria como Estado independiente.\n\n**Nuevos golpes sucesivos en los años siguientes culminan con la toma del poder por el Partido Baaz en 1963**, iniciando un período de inestabilidad interna dentro del propio partido que solo se estabilizó con el ascenso personal de Hafez al-Asad, siete años después.",
+  "imagem": {
+   "alt": "Gamal Abdel Nasser y Shukri al-Quwatli firman documentos sentados uno junto al otro, frente a autoridades.",
+   "legenda": "Gamal Abdel Nasser y Shukri al-Quwatli proclaman la República Árabe Unida en febrero de 1958."
+  }
+ },
+ "p:syr-mandato-frances": {
+  "rotulo": "Mandato francés",
+  "regime": "reino árabe efímero, aplastado militarmente, después mandato francés administrativamente fragmentado",
+  "textoMdx": "El príncipe hachemita Faisal proclama un reino árabe independiente en Damasco en 1920, pocos meses después de la revuelta árabe contra los otomanos durante la Primera Guerra Mundial; un proyecto aplastado militarmente por las fuerzas francesas en la batalla de Maysalun, en julio de ese año, que instala el mandato francés sobre el territorio.\n\n**La administración francesa fragmenta inicialmente Siria en varios pequeños Estados —Damasco, Alepo, el Estado alauita y el Estado del Yabal Druso—, una estrategia de división que explotó las diferencias religiosas y regionales para facilitar el control colonial**, antes de reunificar administrativamente la mayor parte del territorio a lo largo de la década de 1930, frente a una resistencia nacionalista persistente.\n\n**La Gran Revuelta Siria, de 1925 a 1927, moviliza a drusos, suníes urbanos y otros grupos contra el dominio francés, reprimida con el bombardeo de Damasco en 1926**; la independencia plena solo se alcanza en 1946, cuando Francia retira finalmente sus tropas bajo presión diplomática de la posguerra.",
+  "imagem": {
+   "alt": "Un tanque francés Renault FT estacionado en una calle de Beirut, rodeado de soldados y vecinos.",
+   "legenda": "Tanque francés en Beirut durante la Gran Revuelta Siria, en 1926, bajo el mandato francés."
+  }
+ },
+ "p:syr-transicao-atual": {
+  "rotulo": "Transición posterior a Asad",
+  "regime": "gobierno de transición encabezado por un excomandante rebelde islamista, de legitimidad internacional aún en construcción",
+  "textoMdx": "Ahmed al-Sharaa, comandante de Hayat Tahrir al-Sham conocido anteriormente por el nombre de guerra Abu Mohammad al-Jolani, y vinculado en otro tiempo a Al Qaeda antes de romper públicamente con la organización, asume la dirección del gobierno de transición sirio, en busca de reconocimiento internacional y de la reconstrucción de un Estado devastado por más de una década de guerra.\n\nLa transición enfrenta desafíos inmensos: tensiones sectarias latentes entre la mayoría suní, la minoría alauita de la que procedía la familia Asad, las comunidades drusas y kurdas con aspiraciones de autonomía propia, y la necesidad de reconstruir instituciones estatales prácticamente destruidas.\n\n**El levantamiento gradual de las sanciones internacionales impuestas al régimen de Asad, negociado con potencias occidentales y regionales a lo largo de 2025, depende de garantías de protección para las minorías y de un proceso político inclusivo**; el desenlace de esa transición sigue siendo incierto en el momento presente, mientras Siria busca reconstruir tanto sus instituciones estatales como la confianza social tras una de las guerras civiles más devastadoras del siglo XXI.",
+  "imagem": {
+   "alt": "Ahmed al-Sharaa habla en un atril, con traje oscuro frente a un fondo azul.",
+   "legenda": "Ahmed al-Sharaa en abril de 2025, ya como presidente de transición de Siria."
+  }
+ }
+}

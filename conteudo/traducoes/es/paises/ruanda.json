@@ -1,0 +1,47 @@
+{
+ "p:rwa-colonizacao-alema-belga": {
+  "rotulo": "Colonización alemana y después belga",
+  "regime": "colonia alemana y luego mandato/tutela belga, con administración indirecta a través de la monarquía tutsi existente",
+  "textoMdx": "El África Oriental Alemana incorpora Ruanda a partir de 1897, gobernando de forma indirecta a través de la estructura monárquica tutsi preexistente — Bélgica asumió el control después de la Primera Guerra Mundial, primero como mandato de la Sociedad de Naciones y luego como territorio bajo tutela de las Naciones Unidas, unificando administrativamente Ruanda y Burundi como Ruanda-Urundi.\n\nLa administración belga intensificó la rigidez de las categorías étnicas heredadas del período Nyiginya, al introducir, a partir de 1933, tarjetas de identidad obligatorias que clasificaban formalmente a cada persona como tutsi, hutu o twa — sistema de clasificación racializada, apoyado en la pseudociencia colonial europea sobre orígenes raciales distintos, que se convirtió en instrumento directo y documentado de la violencia genocida de décadas después.\n\nLa Iglesia Católica belga, inicialmente aliada de la élite tutsi dominante, cambia de posición en las décadas de 1950, pasando a apoyar las aspiraciones políticas de la mayoría hutu — realineamiento que preparó el terreno para la ruptura revolucionaria de finales de la década.",
+  "imagem": {
+   "alt": "El rey Yuhi V Musinga está sentado en el centro, rodeado de hombres de su familia, en una fotografía en blanco y negro.",
+   "legenda": "Yuhi V Musinga y familiares fotografiados hacia 1910, durante la administración colonial alemana indirecta a través de la monarquía ruandesa."
+  }
+ },
+ "p:rwa-habyarimana-guerra-genocidio": {
+  "rotulo": "Habyarimana, la guerra civil y el genocidio",
+  "regime": "régimen de partido único, sumergido en guerra civil y culminando en el genocidio contra los tutsis",
+  "textoMdx": "El régimen de partido único de Habyarimana mantiene un sistema de cuotas étnicas y regionales discriminatorias a lo largo de casi dos décadas, mientras el Frente Patriótico Ruandés, formado por descendientes de refugiados tutsis exiliados desde 1959, invade desde Uganda en 1990, desencadenando la Guerra Civil Ruandesa.\n\nLa muerte de Habyarimana, el 6 de abril de 1994, cuando su avión es derribado sobre Kigali en circunstancias que siguen en disputa, sirve de detonante inmediato del Genocidio contra los Tutsis — a lo largo de unos cien días, entre abril y julio de 1994, aproximadamente ochocientas mil personas, en su mayoría tutsis pero también hutus moderados, fueron asesinadas sistemáticamente por milicias interahamwe y ciudadanos comunes movilizados, en uno de los genocidios más rápidos e intensos documentados en la historia humana.\n\n**La comunidad internacional, incluida la fuerza de paz de la ONU presente en el país bajo el mando del general Roméo Dallaire, fracasó catastróficamente en intervenir para detener la matanza, pese a advertencias previas claras — fracaso que marcó la política humanitaria internacional posterior.** La victoria militar del Frente Patriótico Ruandés, en julio de 1994, puso fin al genocidio y a la guerra civil simultáneamente.",
+  "imagem": {
+   "alt": "Soldado francés ajusta una cerca de alambre frente a un campo de refugiados ruandeses, en una fotografía en color.",
+   "legenda": "Soldado de la fuerza internacional brinda apoyo a refugiados ruandeses el 14 de agosto de 1994, tras el genocidio contra los tutsis."
+  }
+ },
+ "p:rwa-pos-genocidio-atual": {
+  "rotulo": "Reconstrucción posgenocidio bajo Kagame",
+  "regime": "república presidencialista bajo dominio de partido dominante, que combina una reconstrucción económica notable con represión política documentada",
+  "textoMdx": "Paul Kagame, líder militar del Frente Patriótico Ruandés vencedor, consolida un control político efectivo desde 1994, y se convierte en presidente formal en 2000 — su gobierno condujo un proceso de reconciliación nacional mediante los tribunales comunitarios gacaca, y abolió formalmente la mención de categorías étnicas en la identificación oficial y en la vida pública.\n\nBajo Kagame, Ruanda logró un crecimiento económico y un desarrollo institucional notables, con avances expresivos en salud pública, tecnología y representación política femenina — desde 2008 el país tiene el parlamento con mayor proporción de mujeres del mundo.\n\nEse progreso material convive, sin embargo, con acusaciones ampliamente documentadas de severa represión política contra opositores y periodistas, control rígido del discurso público e intervención militar ruandesa recurrente en conflictos en la vecina República Democrática del Congo — Kagame sigue en el poder décadas después del genocidio, mediante enmiendas constitucionales que extendieron sus límites de mandato.",
+  "imagem": {
+   "alt": "Paul Kagame y Paul Wolfowitz caminan lado a lado frente a una fila de militares.",
+   "legenda": "El presidente Paul Kagame llega al Pentágono en marzo de 2003, durante la consolidación del gobierno posgenocidio."
+  }
+ },
+ "p:rwa-reino-nyiginya": {
+  "rotulo": "Reino Nyiginya",
+  "regime": "monarquía centralizada bajo la dinastía Nyiginya, con un sistema social jerárquico entre las categorías tutsi, hutu y twa",
+  "textoMdx": "El Reino Nyiginya se consolida en la meseta central ruandesa a partir de aproximadamente 1600, desarrollando a lo largo de siglos uno de los aparatos estatales precoloniales más centralizados y sofisticados de toda el África de los Grandes Lagos, sostenido por un complejo sistema de clientelismo pastoril conocido como ubuhake.\n\nEl reinado del mwami Kigeli IV Rwabugiri, entre 1867 y 1895, marca el apogeo de la expansión y la centralización del reino — sus reformas administrativas endurecieron las distinciones entre las categorías sociales tutsi, hutu y twa, históricamente más fluidas y permeables, sembrando semillas que la posterior colonización europea explotó y rigidizó de forma catastrófica.\n\nLa muerte de Rwabugiri, en 1895, deja al reino en medio de una disputa sucesoria interna justo cuando exploradores y, luego, colonizadores alemanes comienzan a establecer presencia en la región.",
+  "imagem": {
+   "alt": "Diadema real de pelo oscuro con bandas de tela y cuentas de colores, expuesta en una vitrina.",
+   "legenda": "Diadema usada por el mwami Kigeli IV Rwabugiri, cuyo reinado marcó el apogeo de la expansión del Reino Nyiginya en el siglo XIX."
+  }
+ },
+ "p:rwa-revolucao-social-independencia": {
+  "rotulo": "Revolución Social e independencia",
+  "regime": "república presidencialista, nacida de una revolución que abolió la monarquía tutsi",
+  "textoMdx": "La Revolución Social de 1959, también llamada Revolución Hutu, derroca con violencia a la monarquía tutsi centenaria y a la estructura de poder asociada a ella — decenas de miles de tutsis murieron o huyeron a países vecinos en ese período, creando una diáspora refugiada que se volvió central en la historia ruandesa posterior.\n\nRuanda alcanza la independencia formal en 1962 bajo la presidencia de Grégoire Kayibanda y el dominio del partido Parmehutu, invirtiendo formalmente la jerarquía étnica colonial al consolidar el poder político de la mayoría hutu.\n\nEpisodios recurrentes de violencia antitutsi, que incluyeron masacres significativas en 1963 y 1973, acompañaron ese período — el general Juvénal Habyarimana depone a Kayibanda en un golpe incruento en 1973, estableciendo un régimen de partido único que gobernó durante más de dos décadas.",
+  "imagem": {
+   "alt": "Sello postal ruandés de 1962 muestra una mano que levanta una antorcha frente al contorno del país.",
+   "legenda": "Sello emitido en 1962 para celebrar la independencia de Ruanda y el nacimiento de la república."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "p:omn-era-qaboos-haitham": {
+  "rotulo": "Era de Qabús y Haitham",
+  "regime": "sultanato absoluto, bajo modernización acelerada y una política exterior de mediación regional",
+  "textoMdx": "Qabús bin Said depone a su propio padre en un golpe palaciego incruento, apoyado por los británicos, en 1970, y lanza de inmediato un programa de modernización acelerada, el llamado «Renacimiento», que construye desde cero una infraestructura básica de educación, salud y transporte prácticamente inexistente hasta entonces.\n\n**La Rebelión de Dhofar, heredada del régimen anterior, se cierra hasta 1975 mediante una combinación de campaña militar y reformas sociales que minan el atractivo popular de la insurgencia** —victoria que consolidó definitivamente la autoridad del nuevo sultán sobre todo el territorio nacional.\n\nQabús cultiva, a lo largo de cuatro décadas en el poder, una política exterior de neutralidad y mediación inusual entre los Estados del Golfo: mantiene relaciones diplomáticas con Irán incluso durante períodos de tensión regional aguda, y llega a albergar un canal secreto de negociaciones entre Estados Unidos e Irán que ayudó a hacer viable el acuerdo nuclear de 2015.\n\n**Qabús muere en 2020 sin heredero directo, tras dejar instrucciones selladas que designan a su primo Haitham bin Tariq como sucesor: una transición sucesoria tranquila que preservó la estabilidad política omaní**, con Haitham manteniendo las líneas generales de la política exterior prudente y la diversificación económica gradual de su antecesor.",
+  "imagem": {
+   "alt": "Una multitud de omaníes se reúne en una calle para recibir al nuevo sultán Qabús, entre banderas y vehículos.",
+   "legenda": "Omaníes reciben al sultán Qabús en julio de 1970, al inicio de la transformación acelerada del país."
+  }
+ },
+ "p:omn-imamado-ibadita": {
+  "rotulo": "Imamato ibadí",
+  "regime": "imamato religioso del interior, que alterna unión y rivalidad con el poder comercial de la costa",
+  "textoMdx": "El ibadismo, rama del islam distinta tanto del sunismo como del chiismo, con origen en el movimiento jariyí primitivo, se consolida como tradición religiosa y política dominante del interior omaní a partir de mediados del siglo VIII. Omán sigue siendo, hasta hoy, el único país del mundo de mayoría ibadí.\n\n**La historia omaní premoderna está marcada por una tensión recurrente entre la autoridad religiosa del imamato del interior y el poder comercial y marítimo de la costa, centrado en Mascate**: ciudades portuarias volcadas al comercio del océano Índico que con frecuencia escapaban al control directo de los imanes del interior.\n\n**La ocupación portuguesa de Mascate y de otras ciudades costeras, a partir de 1507, impone un dominio extranjero sobre el litoral durante más de un siglo**, mientras el interior, bajo la autoridad del imamato, permanece en gran medida fuera del alcance portugués directo.",
+  "imagem": {
+   "alt": "Mapa grabado de Asia que representa la península arábiga, el golfo de Omán, ciudades, montañas y rutas marítimas.",
+   "legenda": "La edición de 1574 de la Asiae Nova Descriptio registra Omán durante el período del imamato ibadí."
+  }
+ },
+ "p:omn-imperio-yaruba-said": {
+  "rotulo": "Imperios Ya'aruba y Al Said",
+  "regime": "imamato reunificado, luego sultanato marítimo que, en su apogeo, fue uno de los mayores imperios comerciales del océano Índico",
+  "textoMdx": "La dinastía Ya'aruba reunifica el imamato omaní a partir de 1624 y expulsa definitivamente a los portugueses de Mascate en 1650, construyendo una flota naval que extendió la influencia omaní por toda la costa del golfo Pérsico y de África Oriental.\n\n**La dinastía Al Said, fundada por Ahmad bin Said en 1744 y que gobierna Omán sin interrupción hasta hoy, lleva al imperio omaní a su apogeo bajo Said bin Sultan, a comienzos del siglo XIX** —quien trasladó la propia capital a Zanzíbar, en la costa africana, en 1832, presidiendo un vasto imperio comercial basado en el lucrativo y brutal comercio de esclavos del océano Índico.\n\n**La muerte de Said bin Sultan, en 1856, provoca una disputa sucesoria que divide definitivamente el imperio entre dos hijos —uno hereda Omán y otro Zanzíbar—, arbitrada por el gobierno colonial británico**: una fragmentación que redujo la riqueza y la influencia omaníes durante las generaciones siguientes.",
+  "imagem": {
+   "alt": "Said bin Sultan aparece sentado en un retrato pintado, con turbante blanco y vestiduras tradicionales omaníes.",
+   "legenda": "Retrato contemporáneo de Said bin Sultan pintado hacia 1855, al final del auge marítimo del imperio omaní."
+  }
+ },
+ "p:omn-sultanato-dividido-imamado-interior": {
+  "rotulo": "Sultanato costero y el Imamato del interior",
+  "regime": "sultanato costero bajo creciente influencia británica, con el interior manteniendo autonomía bajo un imamato renovado",
+  "textoMdx": "La pérdida de Zanzíbar, con sus lucrativas plantaciones de clavo y sus rutas comerciales, empobrece al sultanato omaní remanente, que se vuelve cada vez más dependiente de subsidios y de la protección británica informal, sin llegar nunca a convertirse formalmente en colonia.\n\nEl imamato del interior, renovado formalmente en 1913, mantiene una autonomía de facto separada de la autoridad del sultán costero durante décadas: una división territorial que solo se resolvió por la fuerza en la Guerra de Jebel Akhdar, entre 1954 y 1959, cuando la aviación británica y las fuerzas especiales ayudan al sultán a someter definitivamente al imamato rebelde.\n\n**El sultán Said bin Taimur, en el poder desde 1932, impone un aislamiento extremo sobre el país incluso después del descubrimiento de petróleo en cantidades comerciales en 1964: las radios, las gafas de sol y la construcción de nuevas casas están prohibidas, y el país cuenta apenas con unos pocos kilómetros de carretera pavimentada y un puñado de escuelas en todo el territorio** —represión que alimentó la Rebelión de Dhofar, insurgencia de izquierda apoyada desde el exterior, que amenazó seriamente la supervivencia del propio sultanato hasta el golpe palaciego que depuso a Said bin Taimur en 1970.",
+  "imagem": {
+   "alt": "Vista panorámica de Mascate junto al mar, rodeada de montañas, con el palacio del sultán en el centro.",
+   "legenda": "Arne C. Wærn fotografió Mascate y el palacio del sultán en 1913, cuando el imamato mantenía autonomía en el interior."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "p:cod-congo-belga": {
+  "rotulo": "Congo Belga",
+  "regime": "colonia del Estado belga, con preparación mínima de la población congoleña para el autogobierno",
+  "textoMdx": "La administración colonial belga, aunque reformó algunos de los excesos más extremos del dominio personal de Leopoldo, mantuvo una estructura de explotación económica racialmente estratificada y una inversión educativa extremadamente limitada para la población congoleña.\n\nAl llegar la independencia, en 1960, el Congo contaba con un número extraordinariamente reducido de congoleños con formación universitaria completa y experiencia administrativa de alto nivel — carencia que Bélgica nunca buscó seriamente remediar, y que resultó catastrófica para la estabilidad del Estado recién independizado.",
+  "imagem": {
+   "alt": "Patrice Lumumba habla frente a micrófonos durante una reunión en Bruselas.",
+   "legenda": "Patrice Lumumba en la Conferencia de la Mesa Redonda de Bruselas, en enero de 1960, antes de la independencia congoleña."
+  }
+ },
+ "p:cod-crise-congo-mobutu": {
+  "rotulo": "Crisis del Congo y la era Mobutu",
+  "regime": "independencia caótica seguida de secesiones y guerra civil, luego dictadura personal prolongada",
+  "textoMdx": "La independencia de junio de 1960 sumerge de inmediato al país en una crisis: la rica provincia de Katanga declara la secesión bajo Moïse Tshombe, con apoyo de intereses mineros belgas, mientras el primer ministro Patrice Lumumba busca, sin éxito, apoyo soviético para restaurar la autoridad central.\n\nLumumba es capturado, torturado y asesinado en enero de 1961, con complicidad documentada de servicios de inteligencia belgas y estadounidenses — Bélgica reconoció formalmente su responsabilidad en el episodio solo en 2002, más de cuatro décadas después de los hechos.\n\nJoseph-Désiré Mobutu consolida el poder personal absoluto mediante un golpe en 1965, y renombra el país Zaire en 1971 como parte de una campaña de “autenticidad” cultural — su régimen se convirtió en símbolo global de cleptocracia, con una fortuna personal estimada en miles de millones de dólares acumulada mientras la infraestructura y la economía nacionales se colapsaban, tolerado por Occidente durante la Guerra Fría como baluarte anticomunista confiable pese a la corrupción flagrante.",
+  "imagem": {
+   "alt": "Mobutu Sese Seko aparece con uniforme militar, usando su característico gorro de piel.",
+   "legenda": "Mobutu Sese Seko en 1973, durante su régimen de partido único en el entonces Zaire."
+  }
+ },
+ "p:cod-estado-livre-congo-leopold": {
+  "rotulo": "Estado Libre del Congo bajo Leopoldo II",
+  "regime": "posesión personal del rey belga, no colonia del Estado belga",
+  "textoMdx": "La Conferencia de Berlín reconoce, en 1885, el Estado Libre del Congo como propiedad personal del rey Leopoldo II de Bélgica — no colonia del Estado belga, sino dominio privado del propio monarca, arreglo jurídico sin paralelo entre las posesiones coloniales de la época.\n\nLa explotación del caucho, mediante un sistema de trabajo forzado impuesto con cuotas violentamente coercitivas, provoca una de las mayores catástrofes demográficas coloniales documentadas — estimaciones históricas apuntan a hasta diez millones de muertos por violencia directa, hambre y enfermedad a lo largo de algo más de dos décadas de dominio personal de Leopoldo.\n\nLa práctica de cortar las manos de las víctimas, incluidos niños, como prueba del uso de munición por soldados y milicias locales, se convirtió en símbolo internacional de la atrocidad — las investigaciones del diplomático británico Roger Casement y las campañas del periodista E. D. Morel exponen el escándalo a escala mundial, y fuerzan al parlamento belga a asumir la administración directa del territorio en 1908, poniendo fin al dominio personal del rey.",
+  "imagem": {
+   "alt": "Hombre sentado observa los restos mortales de su hija dispuestos frente a él en un porche.",
+   "legenda": "Nsala de Wala contempla la mano y el pie de su hija, víctima del régimen del Estado Libre del Congo, en 1904."
+  }
+ },
+ "p:cod-guerras-congo-atual": {
+  "rotulo": "Guerras del Congo y la República Democrática actual",
+  "regime": "Estado fragmentado por conflictos armados sucesivos, entre los más letales desde la Segunda Guerra Mundial",
+  "textoMdx": "La Primera Guerra del Congo, entre 1996 y 1997, respaldada por Ruanda y Uganda, derroca a Mobutu y lleva al poder a Laurent-Désiré Kabila, que renombra el país República Democrática del Congo — pero la paz duró poco.\n\nLa Segunda Guerra del Congo, de 1998 a 2003, involucra directamente a hasta nueve países africanos y decenas de grupos armados, convirtiéndose en el conflicto más letal del mundo desde la Segunda Guerra Mundial — las estimaciones apuntan a hasta 5,4 millones de muertos, mayoritariamente por hambre y enfermedad provocadas por el colapso de las condiciones básicas de supervivencia, con la explotación de minerales como el coltán financiando directamente a múltiples bandos del conflicto.\n\n**Laurent Kabila es asesinado por sus guardaespaldas en 2001, y le sucede su hijo Joseph, que negoció un proceso de paz y celebró las primeras elecciones multipartidistas del país en 2006 — pero la violencia armada crónica persistió en la región minera del este del país durante décadas adicionales, con decenas de milicias involucradas, incluido el grupo M23.** Félix Tshisekedi sucede a Joseph Kabila en 2019, en la primera transferencia pacífica de poder de la historia congoleña mediante elecciones — aunque observadores internacionales y el propio antiguo aliado de Kabila, reconocido como derrotado, cuestionaron los resultados anunciados por no corresponder al recuento real de votos.",
+  "imagem": {
+   "alt": "Familias desplazadas cargan sus pertenencias y caminan por un camino de tierra.",
+   "legenda": "Refugiados de la rebelión del M23 abandonan sus comunidades en el este de la República Democrática del Congo, en 2012."
+  }
+ },
+ "p:cod-reino-congo": {
+  "rotulo": "Reino del Congo",
+  "regime": "monarquía centralizada, entre los primeros Estados africanos en convertirse oficialmente al cristianismo",
+  "textoMdx": "El Reino del Congo se consolida hacia 1390 en la desembocadura del río Congo, desarrollando una estructura administrativa sofisticada que impresionó a los primeros navegantes portugueses que llegaron a la región, en 1483.\n\nEl rey Nzinga a Nkuwu se convierte al cristianismo en 1491, adoptando el nombre bautismal de Juan I — su hijo y sucesor, Alfonso I, que mantenía correspondencia directa con la corona portuguesa a comienzos del siglo XVI, protestó repetidamente contra la devastación que el comercio de esclavos infligía al propio reino; cartas que sobreviven como uno de los registros más directos de resistencia africana a la trata transatlántica en su fase inicial.\n\n**La presión económica y social del propio comercio de esclavos, sumada a guerras civiles sucesorias recurrentes, fragmenta progresivamente la autoridad central congoleña a lo largo de los siglos XVII y XVIII** — el reino sobrevivió en forma nominal y territorialmente reducida durante generaciones adicionales, pero sin recuperar jamás la cohesión política de su apogeo, hasta ser finalmente absorbido por el reparto colonial europeo de finales del siglo XIX.",
+  "imagem": {
+   "alt": "Crucifijo de aleación de cobre con Cristo y pequeñas figuras humanas modeladas sobre la cruz.",
+   "legenda": "Crucifijo producido en el Reino del Congo entre los siglos XVI y XVII."
+  }
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "p:ukr-galicia-volinia": {
+  "rotulo": "Principality of Galicia-Volhynia",
+  "regime": "medieval principality, western successor of Kievan Rus', later a Mongol vassal",
+  "textoMdx": "Roman the Great unites the neighboring principalities of Galicia and Volhynia in 1199, creating the most powerful successor state to Kievan Rus' in the territory that today makes up western Ukraine — his son Daniel was crowned king in 1253, with papal blessing, in an unsuccessful attempt at a Catholic alliance against the Mongols.\n\n**Even under tributary suzerainty of the Golden Horde after 1240, Galicia-Volhynia preserves its own administration and dynasty for more than a century**, maintaining diplomatic and commercial relations with Poland, Hungary and the neighboring Baltic Crusader states.\n\n**The extinction of the local dynastic line, in 1340, opens a succession dispute between Poland and Lithuania that was resolved, over the following decades, by dividing the territory between the two neighbors** — Galicia absorbed by Poland, Volhynia by the Grand Duchy of Lithuania — ending the last form of independent state in Ukrainian territory for three centuries.",
+  "imagem": {
+   "alt": "Oval medieval seal shows the figure of a crowned ruler, surrounded by a worn inscription.",
+   "legenda": "Seal of Yuri I of Galicia-Volhynia, used between 1301 and 1308."
+  }
+ },
+ "p:ukr-guerra-independencia": {
+  "rotulo": "Ukrainian War of Independence",
+  "regime": "succession of rival governments — national republic, German-backed hetmanate, and western people's republic — in a multifaceted civil war",
+  "textoMdx": "The collapse of the Russian Empire, in 1917, allows the proclamation of the Ukrainian People's Republic in Kyiv, soon contested by an alternative government backed by Germany under Hetman Pavlo Skoropadsky in 1918, while in western Galicia the West Ukrainian People's Republic simultaneously emerges.\n\n**The conflict becomes a multifaceted war involving Bolsheviks, White Russian armies, Polish forces, Nestor Makhno's anarchist movement and successive rival Ukrainian governments**, with Kyiv changing hands several times between 1918 and 1920 — a period of extreme violence that includes widespread pogroms against the Jewish population.\n\n**The Peace of Riga, in 1921, between Poland and Soviet Russia, divides Ukrainian territory without consulting any Ukrainian government: Galicia and western Volhynia go to Poland, the rest becomes a Soviet republic** — ending the attempt at Ukrainian independence for seven decades.",
+  "imagem": {
+   "alt": "Ornate horizontal banknote with numerals, coat of arms, Cyrillic inscriptions and a geometric frame.",
+   "legenda": "One-hundred hryvnia note of the Ukrainian People's Republic, issued in 1918."
+  }
+ },
+ "p:ukr-hetmanato-cossaco": {
+  "rotulo": "Cossack Hetmanate",
+  "regime": "autonomous Cossack state, under growing Russian protectorate from 1654",
+  "textoMdx": "After three centuries under Lithuanian-Polish rule, without a Ukrainian state of its own, the Cossack revolt led by Bohdan Khmelnytsky, in 1648, against the land and religious exploitation by the Catholic Polish nobility, establishes the Hetmanate — an autonomous Cossack state organized around the fortress-capital of Baturyn, with a social base among the Cossack warriors of the southern steppes.\n\n**The Treaty of Pereyaslav, of 1654, seals an alliance between Khmelnytsky and the Russian tsar — interpreted by Russian historiography as voluntary submission, and by Ukrainian historiography as a military alliance of mutual protection** — a legal ambiguity that generated interpretive disputes, politically exploited by both sides in the centuries that followed.\n\n**Cossack autonomy is progressively eroded over the following century, despite attempts at reversal such as hetman Ivan Mazepa's alliance with Charles XII's Sweden, defeated at the Battle of Poltava in 1709** — a defeat that Peter the Great used as a pretext to intensify direct Russian control over Cossack territory.\n\n**Catherine the Great formally abolishes the Hetmanate in 1764, definitively incorporating the territory into the direct administration of the Russian Empire** — the end of the last substantial form of Ukrainian self-government before the 20th century.",
+  "imagem": {
+   "alt": "Painted portrait shows Bohdan Khmelnytsky wearing a fur hat and cloak, with a mace resting in his hand.",
+   "legenda": "Portrait of Bohdan Khmelnytsky produced in the second half of the 17th century."
+  }
+ },
+ "p:ukr-imperios-russo-austro-hungaro": {
+  "rotulo": "Ukraine divided between the Russian and Austro-Hungarian Empires",
+  "regime": "territory divided between governorates of the Russian Empire and the province of Galicia under the Habsburgs",
+  "textoMdx": "Most Ukrainian territory remains under direct Russian administration, subject to Russification policies that severely restrict public use of the Ukrainian language, including decrees banning publications and theatrical performances in the language from the 1870s onward.\n\n**Western Galicia, incorporated into the Habsburg domains already in the First Partition of Poland in 1772, develops a distinct cultural trajectory — Lviv becomes a relatively tolerant center of the Ukrainian national revival**, with greater freedom of the press and political organization than was allowed on the Russian side, shaping a regional divergence that persisted for generations.\n\n**The First World War devastates Ukrainian territory as one of the main theaters of the Eastern Front**, with civilian populations trapped between the Russian and Austro-Hungarian armies — a collapse that, with the fall of both empires in 1917–1918, opened a brief window of opportunity for Ukrainian independence.",
+  "imagem": {
+   "alt": "Colorized view shows a cathedral with a white dome, people and carriages in a square in Kyiv.",
+   "legenda": "St. Alexander's Cathedral, in Kyiv, recorded in photochrom between 1890 and 1900."
+  }
+ },
+ "p:ukr-independencia-guerra-russa": {
+  "rotulo": "Independent Ukraine and war with Russia",
+  "regime": "semi-presidential republic",
+  "textoMdx": "Ukrainian independence, approved by referendum in December 1991 with the support of more than 90% of voters, including a majority in Crimea and the Russian-speaking east, brings the Soviet Union definitively to an end — Ukraine and Russia mutually recognize their borders in the Budapest Memorandum of 1994, in exchange for the handover of the Soviet nuclear arsenal inherited by Kyiv.\n\n**The Orange Revolution of 2004 and the Euromaidan of 2013–2014 mark two turning points toward Western integration**, the second culminating in the flight of President Viktor Yanukovych after months of protests and violent repression that killed more than a hundred protesters.\n\nRussia annexed Crimea in March 2014, through a referendum not recognized by most of the international community, and supported separatist forces in Donetsk and Luhansk, triggering a war in Donbas that killed more than 14,000 people before 2022.\n\n**The large-scale Russian invasion, begun on 24 February 2022, becomes the largest conventional armed conflict in Europe since the Second World War** — Russia formally annexed four partially occupied Ukrainian regions in September of that year, without international recognition, and the International Criminal Court issued, in 2023, an arrest warrant against Russian President Vladimir Putin for the unlawful deportation of Ukrainian children — the war remains ongoing, with Ukraine receiving substantial Western military support and sustaining a resistance that few analysts foresaw in the first days of the conflict.",
+  "imagem": {
+   "alt": "Typed sheet in Cyrillic with a centered title, short paragraphs and signatures at the bottom.",
+   "legenda": "Declaration of Independence of Ukraine, approved on 24 August 1991."
+  }
+ },
+ "p:ukr-rus-de-kiev": {
+  "rotulo": "Kievan Rus'",
+  "regime": "medieval monarchy, federated principality under the Rurik dynasty",
+  "textoMdx": "The Varangian prince Oleg unites the East Slavic centers of Novgorod and Kiev under a single rule around 882, founding what historiography calls Kievan Rus' — the first great East Slavic state, and the common historical root claimed by Ukrainians, Russians and Belarusians, although each national tradition interprets it in distinct ways.\n\n**The conversion to Orthodox Christianity under Prince Vladimir the Great, in 988, integrates Kievan Rus' into the Byzantine sphere** and establishes the Orthodox Church as the central institution of the state's political and cultural life for the following centuries; the reign of Yaroslav the Wise, in the 11th century, consolidates a legal code of its own and dynastic alliances with almost every European royal house of the time.\n\n**The fragmentation into rival principalities, from the mid-12th century onward, progressively weakens Kiev's central power**, although the city kept symbolic prestige as a metropolitan see — a vulnerability that the Mongol invasion exploited devastatingly.\n\n**The Mongol sack of Kiev, in 1240, under Batu Khan, definitively ends the era of Kievan Rus' as a unified power**, reducing the remaining East Slavic principalities to tributary vassals of the Golden Horde — a fate that, in Ukrainian territory, the principality of Galicia-Volhynia, to the west, managed to postpone for another century.",
+  "imagem": {
+   "alt": "Richly ornamented medieval manuscript page, with Cyrillic text and a large colored initial.",
+   "legenda": "Page of the Ostromir Gospels, a manuscript produced in 1056."
+  }
+ },
+ "p:ukr-ucrania-sovietica": {
+  "rotulo": "Ukrainian Soviet Socialist Republic",
+  "regime": "single-party Soviet socialist republic, founding member of the USSR",
+  "textoMdx": "Soviet Ukraine, a founding member of the Soviet Union in 1922, goes through the Ukrainianization policy of the 1920s — controlled promotion of the Ukrainian language and culture — abruptly reversed in the early following decade by Stalinist repression.\n\n**The Holodomor, a famine caused by forced collectivization and extreme grain requisitioning between 1932 and 1933, kills between three and five million Ukrainians** — more than thirty countries, including Ukraine itself, officially recognize the episode as a deliberate genocide against the Ukrainian peasantry, a classification that Russia rejects, describing it as a famine caused by general economic conditions, without specific ethnic intent.\n\n**The Second World War devastates Ukraine as one of the main theaters of the conflict, with losses in the millions whose estimates vary by several million depending on what is counted** — military personnel, civilians, Holocaust victims, deaths from famine and displacement — including the Babi Yar massacre in Kyiv in 1941, in which German forces execute more than thirty thousand Jews over two days — one of the largest single massacres of the Holocaust.\n\n**The annexation of Crimea to Soviet Ukraine, in 1954, an administrative decision by Nikita Khrushchev justified by geographic and economic proximity, becomes a political consequence of long reach six decades later.** The Chernobyl nuclear disaster, in 1986, exposes the systemic failures of the Soviet regime and directly fueled the independence movement of the late decade.",
+  "imagem": {
+   "alt": "Very thin people sit and lie along a sidewalk on a street in Kharkiv.",
+   "legenda": "Holodomor victims in Kharkiv photographed by Alexander Wienerberger in 1933."
+  }
+ }
+}

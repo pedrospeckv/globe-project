@@ -1,0 +1,38 @@
+{
+ "p:tls-independencia-atual": {
+  "rotulo": "Timor Oriental independiente",
+  "regime": "república semipresidencialista",
+  "textoMdx": "Xanana Gusmão, líder histórico de la resistencia, se convierte en el primer presidente de Timor Oriental independiente en mayo de 2002. La nación nace como uno de los países más pobres de Asia, pese a contar con reservas significativas de petróleo y gas en el mar de Timor.\n\nUna grave crisis de seguridad en 2006, que involucró divisiones dentro de las propias fuerzas armadas y violencia entre facciones regionales, estuvo a punto de provocar el colapso del joven Estado y exigió una nueva intervención de fuerzas de paz internacionales durante varios años.\n\n**La disputa de frontera marítima con Australia por los ricos yacimientos de petróleo y gas del mar de Timor, fuente crucial de ingresos para el pequeño Estado, se resolvió finalmente mediante un tratado de delimitación solo en 2018**, décadas después de la independencia y tras años de negociaciones tensas sobre un recurso del que Timor Oriental dependía de forma casi existencial para su presupuesto nacional.",
+  "imagem": {
+   "alt": "Retrato oficial de Xanana Gusmão con traje oscuro, camisa blanca y corbata roja sobre un fondo neutro.",
+   "legenda": "Xanana Gusmão el 20 de mayo de 2002, fecha de la restauración de la independencia de Timor Oriental."
+  }
+ },
+ "p:tls-ocupacao-indonesia": {
+  "rotulo": "Ocupación indonesia",
+  "regime": "territorio anexionado por Indonesia como su vigésima séptima provincia, nunca reconocido por la ONU",
+  "textoMdx": "Indonesia invade Timor Oriental el 7 de diciembre de 1975, días después de la declaración de independencia, con la aprobación tácita de Estados Unidos y Australia en pleno contexto de la Guerra Fría. Anexiona el territorio como su vigésima séptima provincia, decisión que la Organización de las Naciones Unidas nunca reconoció.\n\n**La ocupación, que se extendió durante 24 años, causó entre cien y doscientos mil muertos timorenses según las estimaciones, una proporción de la población total comparable a las peores atrocidades del siglo XX, por combate directo, reasentamiento forzado, hambre y enfermedad**, mientras la guerrilla de las Falintil mantuvo la resistencia armada en las montañas durante todo el período.\n\n**La masacre de Santa Cruz, en noviembre de 1991, cuando tropas indonesias abrieron fuego contra manifestantes pacíficos a favor de la independencia en un cementerio de Dili, fue filmada por periodistas extranjeros presentes y difundida internacionalmente**. Se convirtió en un punto de inflexión decisivo en la atención internacional al conflicto. El líder resistente Xanana Gusmão fue capturado al año siguiente, y el obispo Carlos Filipe Ximenes Belo y José Ramos-Horta recibieron el Premio Nobel de la Paz en 1996 por su labor de resistencia no violenta.",
+  "imagem": {
+   "alt": "Imagen satelital en falso color muestra la costa y el área urbana de Dili, con focos claros y rastros de humo.",
+   "legenda": "Dili en llamas el 8 de septiembre de 1999, durante la violencia que siguió al referéndum de independencia."
+  }
+ },
+ "p:tls-referendo-transicao-onu": {
+  "rotulo": "Referéndum, violencia y transición de la ONU",
+  "regime": "territorio bajo administración transitoria de las Naciones Unidas",
+  "textoMdx": "La caída de Suharto, en 1998, abre el camino a una consulta popular timorense supervisada por la ONU en agosto de 1999. Más del 78 % de los votantes optan por la independencia, pese a la intimidación generalizada de milicias proindonesias en los meses previos a la votación.\n\n**El resultado desencadena una campaña de violencia incendiaria de las milicias, con complicidad documentada de elementos del propio ejército indonesio, que destruye cerca del 70 % de la infraestructura del territorio y desplaza por la fuerza a cientos de miles de personas en pocas semanas**. Esta devastación obliga a intervenir a una fuerza internacional de paz liderada por Australia, la INTERFET, para restablecer el orden.\n\n**La Administración Transitoria de las Naciones Unidas en Timor Oriental gobierna el territorio durante casi tres años, reconstruyendo desde cero las instituciones estatales básicas antes de transferir la soberanía plena en mayo de 2002**, uno de los ejercicios más extensos de administración territorial directa por parte de la ONU en la historia de la organización.",
+  "imagem": {
+   "alt": "Militares armados acompañan a un equipo de inspección junto a un pequeño puerto, con agua y vegetación al fondo.",
+   "legenda": "Equipo internacional inspecciona el puerto de Karabela bajo escolta neozelandesa en septiembre de 1999, al inicio de la misión INTERFET."
+  }
+ },
+ "p:tls-timor-portugues": {
+  "rotulo": "Timor Portugués",
+  "regime": "colonia portuguesa, una de las posesiones europeas más antiguas y más desatendidas de Asia",
+  "textoMdx": "Comerciantes portugueses establecen presencia comercial en la isla de Timor hacia 1515-1520, atraídos por el comercio de madera de sándalo. Durante los siglos siguientes, el territorio se convirtió en una de las colonias más pobres y administrativamente desatendidas de todo el imperio portugués.\n\nLa división de la isla entre Portugal, en la mitad oriental, y los Países Bajos, en la occidental, se formaliza mediante tratados sucesivos en 1859 y 1913. Esa frontera colonial sobrevivió, prácticamente sin cambios, a la independencia de Indonesia en 1945 y determinó, décadas después, qué mitad de la isla se convirtió en un Estado propio.\n\n**La Revolución de los Claveles de 1974, en Portugal, precipita un proceso de descolonización abrupto y mal preparado en el Timor Portugués. Una breve guerra civil entre las facciones timorenses FRETILIN y UDT estalla en 1975, y la FRETILIN declara la independencia unilateralmente el 28 de noviembre de ese año**, apenas días antes de la invasión indonesia que siguió.",
+  "imagem": {
+   "alt": "Fotografía histórica de una calle de tierra en Dili, con el edificio de la aduana, árboles y habitantes frente a las construcciones.",
+   "legenda": "Calle de la aduana en Dili hacia 1900, durante la administración colonial portuguesa."
+  }
+ }
+}

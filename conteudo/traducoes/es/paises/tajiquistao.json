@@ -1,0 +1,47 @@
+{
+ "p:tjk-emirado-bukhara-imperio-russo": {
+  "rotulo": "Tayikistán bajo el Emirato de Bujara y el Imperio ruso",
+  "regime": "territorio en su mayoría bajo el Emirato de Bujara, protectorado ruso desde 1868",
+  "textoMdx": "La mayor parte del territorio que hoy constituye Tayikistán permanece, durante los siglos posteriores al colapso samánida, bajo el dominio de sucesivas dinastías turcas y mongolas, y finalmente bajo el Emirato de Bujara, que se convierte en protectorado ruso en 1868, conservando una administración local nominal bajo supervisión rusa efectiva.\n\n**La Comisión de Fronteras del Pamir, de 1895, negociada entre Rusia y Gran Bretaña en el contexto del llamado Gran Juego por la influencia en Asia Central, divide arbitrariamente a poblaciones de habla tayika entre el territorio ruso y Afganistán**: una frontera que persiste hasta hoy, separando comunidades tayikas que la demarcación colonial jamás consultó.\n\nLa revuelta de 1916 y el colapso del dominio ruso en 1917 alcanzan también a las regiones de población tayika, aunque la mayor concentración urbana de habla persa —Samarcanda y Bujara— permaneció, por una decisión administrativa posterior, fuera de las fronteras del futuro territorio tayiko soviético.",
+  "imagem": {
+   "alt": "El emir Abd al-Ahad Khan posa con túnica bordada y turbante en un retrato de estudio.",
+   "legenda": "Abd al-Ahad Khan, emir de Bujara bajo el protectorado ruso, retratado en 1895."
+  }
+ },
+ "p:tjk-guerra-civil-independencia": {
+  "rotulo": "Independencia y guerra civil",
+  "regime": "Estado en colapso, fragmentado por el control militar de facciones regionales y políticas rivales",
+  "textoMdx": "La independencia tayika, en 1991, se hunde rápidamente en una guerra civil entre una coalición gobernante respaldada por redes regionales de Kulyab y Leninabad, y una oposición heterogénea que reúne a demócratas, nacionalistas y al Partido del Renacimiento Islámico, con base de apoyo en las regiones de Garm y del Pamir.\n\n**El conflicto, entre 1992 y 1997, mata según estimaciones entre cincuenta mil y cien mil personas y desplaza a cientos de miles; proporcionalmente, es una de las guerras civiles más sangrientas del espacio postsoviético**, con limpieza étnica y de clanes documentada en ambos bandos.\n\n**El Acuerdo General de Paz, mediado por la ONU y firmado en Moscú en 1997, pone fin formal al conflicto mediante una comisión de reconciliación nacional que integró parcialmente a la oposición en el gobierno**: una pacificación que consolidó, en la práctica, el dominio de Emomali Rahmon, presidente desde 1992, sobre la política tayika en las décadas siguientes.",
+  "imagem": {
+   "alt": "Grupo de soldados armados posa frente a vehículos militares en un paisaje árido.",
+   "legenda": "Soldados de la 15.ª Brigada Spetsnaz actúan en Tayikistán durante la guerra civil, hacia 1992."
+  }
+ },
+ "p:tjk-imperio-samanida": {
+  "rotulo": "Imperio samánida",
+  "regime": "dinastía gobernadora bajo soberanía abasí, después de facto independiente",
+  "textoMdx": "La familia samánida, designada gobernadora de provincias de Asia Central por el califato abasí a partir de 819, consolida progresivamente una autoridad de facto independiente con capital en Bujara, y se convierte en la primera dinastía nativa iraní que gobierna ampliamente tras dos siglos de dominio árabe directo sobre la región.\n\n**El período samánida promueve un renacimiento decisivo de la lengua y la literatura persas, entonces marginadas por el árabe como idioma de prestigio cultural y administrativo** —la corte samánida patrocina a poetas como Rudaki, considerado el padre de la poesía persa moderna, lanzando una tradición literaria que influyó en toda Asia posteriormente persianizada.\n\n**Bujara se convierte, bajo los samánidas, en uno de los mayores centros intelectuales del mundo islámico, sede de bibliotecas renombradas y polo de estudios médicos, filosóficos y científicos** —el propio Avicena, uno de los mayores polímatas de la historia islámica, formó su pensamiento inicial en ese ambiente.\n\n**La dinastía entra en declive a lo largo del siglo X ante la presión financiera y militar creciente, y finalmente es derribada por la dinastía turca karajánida en 999**, extinguiendo la última gran dinastía nativa persa de la región antes de siglos de dominio predominantemente turco y mongol.",
+  "imagem": {
+   "alt": "Moneda de plata que presenta inscripciones árabes concéntricas en ambas caras.",
+   "legenda": "Moneda del emir samánida Nuh I, acuñada en Nishapur en 948 o 949."
+  }
+ },
+ "p:tjk-rahmon-atual": {
+  "rotulo": "Tayikistán bajo Emomali Rahmon",
+  "regime": "república presidencialista autoritaria",
+  "textoMdx": "Emomali Rahmon consolida un poder creciente durante las décadas posteriores a la guerra civil, eliminando gradualmente a antiguos socios de la coalición de paz de 1997: el Partido del Renacimiento Islámico, antes integrado legalmente en el acuerdo, fue prohibido y clasificado como organización terrorista en 2015.\n\n**La economía tayika sigue siendo extremadamente dependiente de las remesas de trabajadores migrantes en Rusia, que llegan a representar más de un tercio del producto interno bruto nacional en determinados años**: una vulnerabilidad que expone al país directamente a las fluctuaciones económicas y políticas rusas, incluido el impacto de las sanciones occidentales posteriores a 2022.\n\n**Las disputas fronterizas con el vecino Kirguistán, heredadas de fronteras soviéticas mal demarcadas en el populoso y fértil valle de Fergana, provocan enfrentamientos armados recurrentes en la década de 2020, incluidos combates de 2021 y 2022 que mataron a decenas de personas de ambos bandos**: la violencia interestatal armada más grave entre repúblicas centroasiáticas desde la independencia.",
+  "imagem": {
+   "alt": "Emomali Rahmon habla frente a micrófonos mientras las autoridades lo acompañan en Dusambé.",
+   "legenda": "El presidente Emomali Rahmon recibe a una delegación estadounidense en Dusambé en noviembre de 2001."
+  }
+ },
+ "p:tjk-tajiquistao-sovietico": {
+  "rotulo": "República Socialista Soviética de Tayikistán",
+  "regime": "región autónoma dentro del Uzbekistán soviético, después república plena desde 1929",
+  "textoMdx": "La Delimitación Nacional de 1924 crea inicialmente una región autónoma tayika dentro de la recién formada República Socialista Soviética de Uzbekistán, elevada a república plena separada solo en 1929; pero Samarcanda y Bujara, los dos mayores centros históricos de la cultura persa tayika en la región, permanecen dentro de las fronteras uzbekas, una decisión que la intelectualidad tayika consideró una injusticia territorial permanente.\n\nEl Tayikistán soviético sigue siendo la más pobre y montañosa de las repúblicas centroasiáticas, con un desarrollo económico concentrado en los valles fértiles del norte, mientras las regiones montañosas del Pamir, al este, conservan una autonomía cultural y religiosa distinta, como territorio predominantemente ismailí, no suní.\n\n**La crisis económica del final del período soviético expone divisiones regionales y de clan profundas dentro de la élite política tayika**, tensiones que estallaron en un conflicto civil abierto en cuanto el control centralizador de Moscú desapareció con la disolución de la Unión Soviética.",
+  "imagem": {
+   "alt": "Sello soviético muestra un edificio gubernamental de Dusambé frente a montañas y una bandera roja.",
+   "legenda": "Sello de 1964 que celebra los cuarenta años del Tayikistán soviético con la sede del Comité Central en Dusambé."
+  }
+ }
+}
