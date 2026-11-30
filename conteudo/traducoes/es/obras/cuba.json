@@ -12,7 +12,11 @@
  "o:cub-1891-versos-simples": {
   "titulo": "Versos sencillos",
   "autor": "José Martí",
-  "textoMdx": "Colección de José Martí publicada en octubre de 1891, la última que vio impresa antes de morir en Dos Ríos, el 19 de mayo de 1895. Los poemas breves hablan de una América libre, y el verso inicial pasó después a la canción Guantanamera."
+  "textoMdx": "Colección de José Martí publicada en octubre de 1891, la última que vio impresa antes de morir en Dos Ríos, el 19 de mayo de 1895. Los poemas breves hablan de una América libre, y el verso inicial pasó después a la canción Guantanamera.",
+  "imagem": {
+   "alt": "Portada de «Versos sencillos», de José Martí (Nueva York, 1891)",
+   "legenda": "Portada de «Versos sencillos» (1891)."
+  }
  },
  "o:cub-1930-motivos-de-son": {
   "titulo": "Motivos de son",

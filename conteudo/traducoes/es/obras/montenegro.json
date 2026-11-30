@@ -7,7 +7,11 @@
  "o:mne-1845-luca-mikrokozma": {
   "titulo": "Luča mikrokozma",
   "autor": "Petar II Petrović-Njegoš",
-  "textoMdx": "Poema filosófico-religioso escrito por el príncipe-obispo de Montenegro, territorio todavía bajo soberanía otomana. Salió en 1845, antes de Gorski vijenac, y une la fe ortodoxa con la pregunta por el mal y el destino humano."
+  "textoMdx": "Poema filosófico-religioso escrito por el príncipe-obispo de Montenegro, territorio todavía bajo soberanía otomana. Salió en 1845, antes de Gorski vijenac, y une la fe ortodoxa con la pregunta por el mal y el destino humano.",
+  "imagem": {
+   "alt": "Portada de la primera edición de «Luča mikrokozma», de Petar II Petrović-Njegoš, en cirílico",
+   "legenda": "Portada de la primera edición (Belgrado, 1845)."
+  }
  },
  "o:mne-1847-gorski-vijenac": {
   "titulo": "Gorski vijenac",

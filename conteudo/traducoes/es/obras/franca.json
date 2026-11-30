@@ -57,7 +57,11 @@
  "o:fra-1857-madame-bovary": {
   "titulo": "Madame Bovary",
   "autor": "Gustave Flaubert",
-  "textoMdx": "Emma Bovary, esposa de un médico del interior de Normandía, busca en la lectura y en los amantes una vida que la provincia no le ofrece. Publicada en 1857, la obra fue llevada a juicio por ofensa a la moral pública y absuelta."
+  "textoMdx": "Emma Bovary, esposa de un médico del interior de Normandía, busca en la lectura y en los amantes una vida que la provincia no le ofrece. Publicada en 1857, la obra fue llevada a juicio por ofensa a la moral pública y absuelta.",
+  "imagem": {
+   "alt": "Portada de la primera edición de «Madame Bovary», de Gustave Flaubert (Michel Lévy, París, 1857)",
+   "legenda": "Portada de la primera edición (Lévy, París, 1857) de «Madame Bovary»."
+  }
  },
  "o:fra-1862-os-miseraveis": {
   "titulo": "Los miserables",

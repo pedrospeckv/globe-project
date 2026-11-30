@@ -193,7 +193,15 @@
     "fontes": [
       "miner-companheiro-classico-japones"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tales_of_Moonlight_and_Rain_cover.jpg",
+      "alt": "Capa de uma edição de «Contos de chuva e de lua», de Ueda Akinari",
+      "credito": "Ueda Akinari · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Tales_of_Moonlight_and_Rain_cover.jpg",
+      "legenda": "Capa de uma edição de «Contos de chuva e de lua» (Ugetsu monogatari), de Ueda Akinari."
+    }
   },
   {
     "id": "jpn-1906-botchan",

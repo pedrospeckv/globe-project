@@ -12,7 +12,11 @@
  "o:swe-1790-fredmans-epistlar": {
   "titulo": "Fredmans epistlar",
   "autor": "Carl Michael Bellman",
-  "textoMdx": "Canciones en forma de cartas de Fredman, relojero bohemio de Estocolmo, con humor y escenas de taberna. Publicado en 1790, bajo Gustavo III, retrata el Estocolmo popular del siglo XVIII y suele señalarse como la obra central de Bellman."
+  "textoMdx": "Canciones en forma de cartas de Fredman, relojero bohemio de Estocolmo, con humor y escenas de taberna. Publicado en 1790, bajo Gustavo III, retrata el Estocolmo popular del siglo XVIII y suele señalarse como la obra central de Bellman.",
+  "imagem": {
+   "alt": "Frontispicio de Fredmans epistlar (1790), de Carl Michael Bellman",
+   "legenda": "Frontispicio de Fredmans epistlar (1790), dibujado por Johan Tobias Sergel y grabado por Johan Fredrik Martin."
+  }
  },
  "o:swe-1888-froken-julie": {
   "titulo": "Señorita Julia",

@@ -45,7 +45,15 @@
     "fontes": [
       "britannica-literatura-sueca"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Fredmans_Epistlar_frontispiece.jpg",
+      "alt": "Frontispício da edição de 1790 de «Epístolas de Fredman», de Carl Michael Bellman",
+      "credito": "Carl Michael Bellman (autor), Johan Tobias Sergel (artista), Johan Fredrik Martin (gravador) · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Fredmans_Epistlar_frontispiece.jpg",
+      "legenda": "Frontispício de Fredmans epistlar (1790), desenhado por Johan Tobias Sergel e gravado por Johan Fredrik Martin."
+    }
   },
   {
     "id": "swe-1891-gosta-berlings-saga",

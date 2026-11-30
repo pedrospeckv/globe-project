@@ -7,7 +7,11 @@
  "o:ecu-1789-historia-do-reino-de-quito": {
   "titulo": "Historia del Reino de Quito",
   "autor": "Juan de Velasco",
-  "textoMdx": "Written in Italy, where Father Juan de Velasco lived as an expelled Jesuit, the history of the Kingdom of Quito was completed in 1789 and was published only between 1841 and 1844, in an edition from Quito whose editor, Agustín Yeroví, altered and cut entire passages."
+  "textoMdx": "Written in Italy, where Father Juan de Velasco lived as an expelled Jesuit, the history of the Kingdom of Quito was completed in 1789 and was published only between 1841 and 1844, in an edition from Quito whose editor, Agustín Yeroví, altered and cut entire passages.",
+  "imagem": {
+   "alt": "Title page of volume I of «Historia del Reino de Quito» by Juan de Velasco, in the edition printed in Quito in 1844",
+   "legenda": "Title page of volume I, in the Quito edition (1844) of a work from 1789."
+  }
  },
  "o:ecu-1825-canto-a-bolivar": {
   "titulo": "La victoria de Junín: Canto a Bolívar",

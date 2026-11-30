@@ -7,7 +7,11 @@
  "o:idn-1911-door-duisternis-tot-licht": {
   "titulo": "Door Duisternis tot Licht",
   "autor": "Raden Ajeng Kartini",
-  "textoMdx": "Cartas de Kartini, hija de un regente javanés, escritas en neerlandés a amigas de los Países Bajos entre 1899 y 1904. Publicadas en 1911, después de la muerte de la autora, defienden la educación de las mujeres javanesas en tiempos de las Indias Orientales Neerlandesas."
+  "textoMdx": "Cartas de Kartini, hija de un regente javanés, escritas en neerlandés a amigas de los Países Bajos entre 1899 y 1904. Publicadas en 1911, después de la muerte de la autora, defienden la educación de las mujeres javanesas en tiempos de las Indias Orientales Neerlandesas.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición (1911) de «Door Duisternis tot Licht», de Raden Ajeng Kartini",
+   "legenda": "Cubierta de la primera edición (1911) de «Door Duisternis tot Licht» (De la oscuridad a la luz), de Raden Ajeng Kartini."
+  }
  },
  "o:idn-1948-ave-maria": {
   "titulo": "Dari Ave Maria ke Jalan Lain ke Roma",

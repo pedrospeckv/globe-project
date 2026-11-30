@@ -57,7 +57,11 @@
  "o:fra-1857-madame-bovary": {
   "titulo": "Madame Bovary",
   "autor": "Gustave Flaubert",
-  "textoMdx": "Emma Bovary, wife of a country doctor in Normandy, seeks in reading and in lovers a life the provinces do not offer. Published in 1857, the book was brought to trial for offense against public morality and acquitted."
+  "textoMdx": "Emma Bovary, wife of a country doctor in Normandy, seeks in reading and in lovers a life the provinces do not offer. Published in 1857, the book was brought to trial for offense against public morality and acquitted.",
+  "imagem": {
+   "alt": "Title page of the first edition of «Madame Bovary» by Gustave Flaubert (Michel Lévy, Paris, 1857)",
+   "legenda": "Title page of the first edition (Lévy, Paris, 1857) of «Madame Bovary»."
+  }
  },
  "o:fra-1862-os-miseraveis": {
   "titulo": "Les Misérables",

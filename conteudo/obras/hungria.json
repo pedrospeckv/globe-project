@@ -93,7 +93,15 @@
     "fontes": [
       "britannica-kosztolanyi"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/%C3%89desels%C5%91bor%C3%ADt%C3%B3.jpg",
+      "alt": "Capa de uma edição de «Édes Anna», de Dezső Kosztolányi (Genius, 1930)",
+      "credito": "Kosztolányi Dezső · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:%C3%89desels%C5%91bor%C3%ADt%C3%B3.jpg",
+      "legenda": "Capa de uma edição de «Édes Anna» (Genius, 1930)."
+    }
   },
   {
     "id": "hun-1934-egy-polgar-vallomasai",

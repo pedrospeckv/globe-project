@@ -12,7 +12,11 @@
  "o:nic-1918-cidade-tropical": {
   "titulo": "Tropical Town and Other Poems",
   "autor": "Salomón de la Selva",
-  "textoMdx": "Poems in English by Salomón de la Selva, published in 1918 by John Lane, in New York and London. They speak of León and of a house in the city that the filibusters burned in 1860, and include a poem on the entry of the United States into the European war. The Marines had been in the country since 1912."
+  "textoMdx": "Poems in English by Salomón de la Selva, published in 1918 by John Lane, in New York and London. They speak of León and of a house in the city that the filibusters burned in 1860, and include a poem on the entry of the United States into the European war. The Marines had been in the country since 1912.",
+  "imagem": {
+   "alt": "Cover of «Tropical Town and Other Poems» by Salomón de la Selva",
+   "legenda": "Cover of «Tropical Town and Other Poems» (1918), by Salomón de la Selva, digitized by the Internet Archive."
+  }
  },
  "o:nic-1930-sangue-no-tropico": {
   "titulo": "Sangre en el trópico",

@@ -45,7 +45,15 @@
     "fontes": [
       "echevarria-historia-literatura-latino-americana"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Portada_de_Versos_Sencillos.png",
+      "alt": "Portada da publicação de «Versos sencillos», de José Martí, em 1891",
+      "credito": "Victor Valdes Rodda · Wikimedia Commons",
+      "licenca": "CC0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Portada_de_Versos_Sencillos.png",
+      "legenda": "Capa da publicação de «Versos sencillos» (1891)."
+    }
   },
   {
     "id": "cub-1930-motivos-de-son",

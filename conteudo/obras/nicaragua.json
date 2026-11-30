@@ -94,7 +94,15 @@
     "fontes": [
       "ol-cidade-tropical-1918"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Tropical_town%2C_and_other_poems_%28IA_tropicaltown00selvrich%29.pdf/page1-500px-Tropical_town%2C_and_other_poems_%28IA_tropicaltown00selvrich%29.pdf.jpg",
+      "alt": "Capa de «Tropical Town, and Other Poems» (Cidade tropical e outros poemas), de Salomón de la Selva",
+      "credito": "Selva, Salomón de la, 1893-1959 · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Tropical_town,_and_other_poems_(IA_tropicaltown00selvrich).pdf",
+      "legenda": "Capa de «Cidade tropical e outros poemas», de Salomón de la Selva, a partir de digitalização da Internet Archive."
+    }
   },
   {
     "id": "nic-1930-sangue-no-tropico",

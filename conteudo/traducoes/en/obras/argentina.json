@@ -12,7 +12,11 @@
  "o:arg-1845-facundo": {
   "titulo": "Facundo: Civilization and Barbarism",
   "autor": "Domingo Faustino Sarmiento",
-  "textoMdx": "Sarmiento wrote in Chilean exile the biography of Juan Facundo Quiroga, a federal caudillo allied with Rosas, to attack the Buenos Aires dictatorship. He opposes the civilization of the cities to the barbarism of the interior and the gaucho, and exposes the dispute between Buenos Aires and the provinces that national organization had not yet resolved."
+  "textoMdx": "Sarmiento wrote in Chilean exile the biography of Juan Facundo Quiroga, a federal caudillo allied with Rosas, to attack the Buenos Aires dictatorship. He opposes the civilization of the cities to the barbarism of the interior and the gaucho, and exposes the dispute between Buenos Aires and the provinces that national organization had not yet resolved.",
+  "imagem": {
+   "alt": "Cover of the 1845 Santiago de Chile edition of «Facundo», by Domingo Faustino Sarmiento",
+   "legenda": "Cover of the Santiago de Chile edition, Imprenta del Progreso (1845)."
+  }
  },
  "o:arg-1872-martin-fierro": {
   "titulo": "The Gaucho Martín Fierro",

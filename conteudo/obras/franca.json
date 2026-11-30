@@ -189,7 +189,15 @@
     "fontes": [
       "lanson-literatura-francesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Madame_Bovary_1857_%28hi-res%29.jpg/960px-Madame_Bovary_1857_%28hi-res%29.jpg",
+      "alt": "Folha de rosto da primeira edição (1857) de «Madame Bovary», de Gustave Flaubert",
+      "credito": "Gustave Flaubert · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Madame_Bovary_1857_(hi-res).jpg",
+      "legenda": "Folha de rosto da primeira edição (Lévy, Paris, 1857) de «Madame Bovary»."
+    }
   },
   {
     "id": "fra-1862-os-miseraveis",

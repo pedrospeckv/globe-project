@@ -37,7 +37,11 @@
  "o:jpn-1776-contos-de-chuva-e-lua": {
   "titulo": "Ugetsu monogatari",
   "autor": "Ueda Akinari",
-  "textoMdx": "Ueda Akinari publica en 1776 nueve cuentos de fantasmas, en gran parte reescritos a partir de historias japonesas y chinas. El libro sale en Osaka, en el circuito de impresión del período Tokugawa. Muertos, lluvia y luna entran en las casas de gente común, y el volumen une el monogatari antiguo con la lectura de entretenimiento de la ciudad."
+  "textoMdx": "Ueda Akinari publica en 1776 nueve cuentos de fantasmas, en gran parte reescritos a partir de historias japonesas y chinas. El libro sale en Osaka, en el circuito de impresión del período Tokugawa. Muertos, lluvia y luna entran en las casas de gente común, y el volumen une el monogatari antiguo con la lectura de entretenimiento de la ciudad.",
+  "imagem": {
+   "alt": "Cubierta de una edición de «Ugetsu monogatari» (Cuentos de lluvia y de luna), de Ueda Akinari",
+   "legenda": "Cubierta de una edición de «Ugetsu monogatari» (Cuentos de lluvia y de luna)."
+  }
  },
  "o:jpn-1906-botchan": {
   "titulo": "Botchan",

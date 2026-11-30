@@ -44,7 +44,15 @@
     "fontes": [
       "kulturaskanons-latvju-dainas"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Latwju_dainas_1894.jpg",
+      "alt": "Capa da primeira edição de «Canções populares letãs» (Latvju dainas, 1894)",
+      "credito": "K. Barons e H. Visendorffs · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Latwju_dainas_1894.jpg",
+      "legenda": "Capa da primeira edição de Latvju dainas (1894), organizada por K. Barons e H. Visendorffs."
+    }
   },
   {
     "id": "lva-1932-nevasca-de-almas",

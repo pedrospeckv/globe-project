@@ -7,7 +7,11 @@
  "o:idn-1911-door-duisternis-tot-licht": {
   "titulo": "Through Darkness to Light",
   "autor": "Raden Ajeng Kartini",
-  "textoMdx": "Letters by Kartini, daughter of a Javanese regent, written in Dutch to friends in the Netherlands between 1899 and 1904. Published in 1911, after the author’s death, they defend the education of Javanese women in the time of the Dutch East Indies."
+  "textoMdx": "Letters by Kartini, daughter of a Javanese regent, written in Dutch to friends in the Netherlands between 1899 and 1904. Published in 1911, after the author’s death, they defend the education of Javanese women in the time of the Dutch East Indies.",
+  "imagem": {
+   "alt": "Cover of the first edition (1911) of «Door Duisternis tot Licht», by Raden Ajeng Kartini",
+   "legenda": "Cover of the first edition (1911) of «Door Duisternis tot Licht» (From Darkness to Light), by Raden Ajeng Kartini."
+  }
  },
  "o:idn-1948-ave-maria": {
   "titulo": "Dari Ave Maria ke Jalan Lain ke Roma",

@@ -12,7 +12,11 @@
  "o:arg-1845-facundo": {
   "titulo": "Facundo: civilización y barbarie",
   "autor": "Domingo Faustino Sarmiento",
-  "textoMdx": "Sarmiento escribió en el exilio chileno la biografía de Juan Facundo Quiroga, caudillo federal aliado de Rosas, para atacar la dictadura porteña. Opone la civilización de las ciudades a la barbarie del interior y del gaucho, y expone la disputa entre Buenos Aires y las provincias que la organización nacional aún no había resuelto."
+  "textoMdx": "Sarmiento escribió en el exilio chileno la biografía de Juan Facundo Quiroga, caudillo federal aliado de Rosas, para atacar la dictadura porteña. Opone la civilización de las ciudades a la barbarie del interior y del gaucho, y expone la disputa entre Buenos Aires y las provincias que la organización nacional aún no había resuelto.",
+  "imagem": {
+   "alt": "Portada de la edición de Santiago de Chile de «Facundo», de Domingo Faustino Sarmiento (1845)",
+   "legenda": "Portada de la edición de Santiago de Chile, Imprenta del Progreso (1845)."
+  }
  },
  "o:arg-1872-martin-fierro": {
   "titulo": "El gaucho Martín Fierro",

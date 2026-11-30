@@ -37,7 +37,11 @@
  "o:jpn-1776-contos-de-chuva-e-lua": {
   "titulo": "Tales of Moonlight and Rain",
   "autor": "Ueda Akinari",
-  "textoMdx": "In 1776 Ueda Akinari publishes nine ghost stories, largely rewritten from Japanese and Chinese tales. The book comes out in Osaka, in the printing circuit of the Tokugawa period. The dead, rain and moon enter the houses of ordinary people, and the volume links the old monogatari to the city’s popular reading."
+  "textoMdx": "In 1776 Ueda Akinari publishes nine ghost stories, largely rewritten from Japanese and Chinese tales. The book comes out in Osaka, in the printing circuit of the Tokugawa period. The dead, rain and moon enter the houses of ordinary people, and the volume links the old monogatari to the city’s popular reading.",
+  "imagem": {
+   "alt": "Cover of an edition of «Ugetsu monogatari» (Tales of Moonlight and Rain), by Ueda Akinari",
+   "legenda": "Cover of an edition of «Ugetsu monogatari» (Tales of Moonlight and Rain)."
+  }
  },
  "o:jpn-1906-botchan": {
   "titulo": "Botchan",

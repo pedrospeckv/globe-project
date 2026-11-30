@@ -27,7 +27,11 @@
  "o:hun-1926-edes-anna": {
   "titulo": "Édes Anna",
   "autor": "Dezső Kosztolányi",
-  "textoMdx": "A novel about a domestic servant who kills the family she works for, in Budapest. Published in 1926, five years after the Treaty of Trianon, it shows the bourgeois city and the tensions of class and social origin in the interwar period."
+  "textoMdx": "A novel about a domestic servant who kills the family she works for, in Budapest. Published in 1926, five years after the Treaty of Trianon, it shows the bourgeois city and the tensions of class and social origin in the interwar period.",
+  "imagem": {
+   "alt": "Cover of an edition of «Édes Anna» by Dezső Kosztolányi (Genius, 1930)",
+   "legenda": "Cover of an edition of «Édes Anna» (Genius, 1930)."
+  }
  },
  "o:hun-1934-egy-polgar-vallomasai": {
   "titulo": "Egy polgár vallomásai",

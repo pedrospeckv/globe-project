@@ -12,7 +12,11 @@
  "o:nic-1918-cidade-tropical": {
   "titulo": "Tropical Town and Other Poems",
   "autor": "Salomón de la Selva",
-  "textoMdx": "Poemas en inglés de Salomón de la Selva, publicados en 1918 por John Lane, en Nueva York y en Londres. Hablan de León y de una casa de la ciudad que los filibusteros quemaron en 1860, y traen un poema sobre la entrada de Estados Unidos en la guerra europea. Los marines estaban en el país desde 1912."
+  "textoMdx": "Poemas en inglés de Salomón de la Selva, publicados en 1918 por John Lane, en Nueva York y en Londres. Hablan de León y de una casa de la ciudad que los filibusteros quemaron en 1860, y traen un poema sobre la entrada de Estados Unidos en la guerra europea. Los marines estaban en el país desde 1912.",
+  "imagem": {
+   "alt": "Cubierta de «Tropical Town and Other Poems», de Salomón de la Selva",
+   "legenda": "Cubierta de «Tropical Town and Other Poems» (1918), de Salomón de la Selva, digitalizada por el Internet Archive."
+  }
  },
  "o:nic-1930-sangue-no-tropico": {
   "titulo": "Sangre en el trópico",

@@ -12,7 +12,11 @@
  "o:swe-1790-fredmans-epistlar": {
   "titulo": "Fredman's Epistles",
   "autor": "Carl Michael Bellman",
-  "textoMdx": "Songs in the form of letters from Fredman, a Stockholm watchmaker and bohemian, full of humor and tavern scenes. Published in 1790, under Gustav III, it portrays popular Stockholm in the eighteenth century and is often identified as Bellman's central work."
+  "textoMdx": "Songs in the form of letters from Fredman, a Stockholm watchmaker and bohemian, full of humor and tavern scenes. Published in 1790, under Gustav III, it portrays popular Stockholm in the eighteenth century and is often identified as Bellman's central work.",
+  "imagem": {
+   "alt": "Frontispiece of Fredmans epistlar (1790), by Carl Michael Bellman",
+   "legenda": "Frontispiece of Fredmans epistlar (1790), drawn by Johan Tobias Sergel and engraved by Johan Fredrik Martin."
+  }
  },
  "o:swe-1888-froken-julie": {
   "titulo": "Miss Julie",

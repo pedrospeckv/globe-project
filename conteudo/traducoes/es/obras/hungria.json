@@ -27,7 +27,11 @@
  "o:hun-1926-edes-anna": {
   "titulo": "Anna Édes",
   "autor": "Dezső Kosztolányi",
-  "textoMdx": "Novela sobre una criada que mata a la familia para la que trabaja, en Budapest. Publicada en 1926, cinco años después del Tratado de Trianon, muestra la ciudad burguesa y las tensiones de clase y de origen social del período de entreguerras."
+  "textoMdx": "Novela sobre una criada que mata a la familia para la que trabaja, en Budapest. Publicada en 1926, cinco años después del Tratado de Trianon, muestra la ciudad burguesa y las tensiones de clase y de origen social del período de entreguerras.",
+  "imagem": {
+   "alt": "Cubierta de una edición de «Édes Anna», de Dezső Kosztolányi (Genius, 1930)",
+   "legenda": "Cubierta de una edición de «Édes Anna» (Genius, 1930)."
+  }
  },
  "o:hun-1934-egy-polgar-vallomasai": {
   "titulo": "Confesiones de un burgués",

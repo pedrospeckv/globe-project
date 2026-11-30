@@ -12,7 +12,11 @@
  "o:lva-1894-latvju-dainas": {
   "titulo": "Latvian Folk Songs",
   "autor": "oral tradition, recorded by Krišjānis Barons",
-  "textoMdx": "A collection of thousands of Latvian folk songs, organized by Krišjānis Barons into stages of life. It came out in six volumes between 1894 and 1915, with texts sent by local collectors, and became the basis of Latvian national identity."
+  "textoMdx": "A collection of thousands of Latvian folk songs, organized by Krišjānis Barons into stages of life. It came out in six volumes between 1894 and 1915, with texts sent by local collectors, and became the basis of Latvian national identity.",
+  "imagem": {
+   "alt": "Cover of the first edition of Latvju dainas (1894), compiled by Krišjānis Barons",
+   "legenda": "Cover of the first edition of Latvju dainas (1894), edited by K. Barons and H. Visendorffs."
+  }
  },
  "o:lva-1932-nevasca-de-almas": {
   "titulo": "Dvēseļu putenis",

@@ -12,7 +12,11 @@
  "o:lva-1894-latvju-dainas": {
   "titulo": "Latvju dainas",
   "autor": "tradición oral, registrada por Krišjānis Barons",
-  "textoMdx": "Colección de miles de cantos populares letones, organizada por Krišjānis Barons por fases de la vida. Salió en seis volúmenes entre 1894 y 1915, con textos enviados por recolectores locales, y se volvió base de la identidad nacional letona."
+  "textoMdx": "Colección de miles de cantos populares letones, organizada por Krišjānis Barons por fases de la vida. Salió en seis volúmenes entre 1894 y 1915, con textos enviados por recolectores locales, y se volvió base de la identidad nacional letona.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición de Latvju dainas (1894), reunidas por Krišjānis Barons",
+   "legenda": "Cubierta de la primera edición de Latvju dainas (1894), compilada por K. Barons y H. Visendorffs."
+  }
  },
  "o:lva-1932-nevasca-de-almas": {
   "titulo": "Dvēseļu putenis",

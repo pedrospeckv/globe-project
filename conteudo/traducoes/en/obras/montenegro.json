@@ -7,7 +7,11 @@
  "o:mne-1845-luca-mikrokozma": {
   "titulo": "Luča mikrokozma",
   "autor": "Petar II Petrović-Njegoš",
-  "textoMdx": "Philosophical-religious poem written by the prince-bishop of Montenegro, a territory still under Ottoman suzerainty. It appeared in 1845, before The Mountain Wreath, and joins Orthodox faith to the question of evil and human destiny."
+  "textoMdx": "Philosophical-religious poem written by the prince-bishop of Montenegro, a territory still under Ottoman suzerainty. It appeared in 1845, before The Mountain Wreath, and joins Orthodox faith to the question of evil and human destiny.",
+  "imagem": {
+   "alt": "Title page of the first edition of «Luča mikrokozma» by Petar II Petrović-Njegoš, in Cyrillic",
+   "legenda": "Title page of the first edition (Belgrade, 1845)."
+  }
  },
  "o:mne-1847-gorski-vijenac": {
   "titulo": "The Mountain Wreath",

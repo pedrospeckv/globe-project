@@ -12,7 +12,11 @@
  "o:cub-1891-versos-simples": {
   "titulo": "Simple Verses",
   "autor": "José Martí",
-  "textoMdx": "Collection by José Martí published in October 1891, the last he saw printed before dying at Dos Ríos on 19 May 1895. The short poems speak of a free America, and the opening verse later entered the song Guantanamera."
+  "textoMdx": "Collection by José Martí published in October 1891, the last he saw printed before dying at Dos Ríos on 19 May 1895. The short poems speak of a free America, and the opening verse later entered the song Guantanamera.",
+  "imagem": {
+   "alt": "Title page of «Versos sencillos» by José Martí (New York, 1891)",
+   "legenda": "Title page of «Versos sencillos» (1891)."
+  }
  },
  "o:cub-1930-motivos-de-son": {
   "titulo": "Motivos de son",
