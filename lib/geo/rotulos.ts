@@ -5,10 +5,17 @@ import type { FatiaFeature } from "./fatias";
 /**
  * Nomes escritos sobre o mapa, e o tamanho de cada entidade na tela.
  *
- * ## Por que só no mapa plano
+ * ## Mapa e globo, e o zoom que revela
  *
- * No globo não dá: metade do mundo está do outro lado, e a cada grau de giro os
- * nomes teriam de ser recolocados. O mapa é fixo por decisão (ver `Atlas.tsx`).
+ * Com o mundo inteiro à vista não há nome nenhum: o mapa fica só cor e relevo.
+ * Aproximando, os nomes nascem em ordem de tamanho na tela — os grandes, em
+ * versalete espaçado, primeiro; os países pequenos só de perto — e somem na
+ * ordem inversa ao afastar. É a lógica do Google Maps, com uma diferença: lá a
+ * ordem vem de uma lista de importância; aqui, da área de cada entidade NAQUELA
+ * data, porque o que é grande em 1492 não é o que é grande em 2018.
+ *
+ * O mesmo algoritmo serve ao globo 3D por meio de `VistaDeRotulos`: lá a escala
+ * muda de ponto a ponto e o lado oculto não recebe nome.
  *
  * ## O limite, medido antes de escrever
  *
@@ -60,6 +67,14 @@ export interface Rotulo {
   /** Centro do texto, em pixels do canvas. */
   x: number;
   y: number;
+  /** 0 a 1. Nasce transparente e firma conforme a entidade cresce na tela. */
+  opacidade: number;
+  /**
+   * Nome de entidade grande o bastante para ser lido como REGIÃO: vai em
+   * versalete espaçado, como os nomes de país do Google Maps em zoom baixo, e
+   * não compete com os nomes comuns.
+   */
+  destaque: boolean;
 }
 
 /**
@@ -414,7 +429,183 @@ const RESPIRO = 2;
  */
 const FOLGA_MINIMA = 0.25;
 
-export interface OpcoesRotulos {
+/**
+ * Como a tela vê o mundo, reduzido ao que a colocação de nomes precisa.
+ *
+ * Existe para o mesmo algoritmo servir ao mapa plano e ao globo 3D. No mapa,
+ * a escala é a mesma em todo ponto; no globo, encolhe na direção da borda
+ * (escorço) e com a distância da câmera — por isso é perguntada POR PONTO.
+ */
+export interface VistaDeRotulos {
+  largura: number;
+  altura: number;
+  /** Lon/lat em pixels; `null` se o ponto não está à vista (lado oculto). */
+  projetar: (p: [number, number]) => [number, number] | null;
+  /**
+   * Pixels por grau no ponto, em longitude e latitude; `null` se oculto.
+   * `fade` (0 a 1) apaga o nome perto do horizonte do globo.
+   */
+  escalaEm: (p: [number, number]) => { x: number; y: number; fade?: number } | null;
+}
+
+/** A vista do mapa plano, a partir da projeção do d3. */
+export function vistaDaProjecao(
+  projecao: GeoProjection,
+  largura: number,
+  altura: number
+): VistaDeRotulos {
+  const k = projecao.scale() * RAD;
+  return {
+    largura,
+    altura,
+    projetar: (p) => {
+      const xy = projecao(p);
+      return xy && Number.isFinite(xy[0]) && Number.isFinite(xy[1]) ? [xy[0], xy[1]] : null;
+    },
+    escalaEm: () => ({ x: k, y: k }),
+  };
+}
+
+export interface OpcoesDeRevelacao {
+  /**
+   * 0 a 1: quanto dos nomes a vista mostra. Zero com o mundo inteiro à vista
+   * (o mapa fica limpo, só cor e relevo) e sobe conforme se aproxima. Multiplica
+   * a opacidade de todos.
+   */
+  revelacao?: number;
+  /**
+   * Área mínima na tela, em px², para a entidade receber nome. É o que faz os
+   * nomes aparecerem em ordem de tamanho ao aproximar — as grandes primeiro,
+   * as pequenas só de perto —, já que a área na tela cresce com o quadrado do zoom.
+   * Zero desliga.
+   */
+  limiar?: number;
+  /** Acima de `limiar × multiplo`, o nome vai em destaque. Sem ele, nenhum vai. */
+  multiploDestaque?: number;
+  /** Corpo do nome em destaque. */
+  fonteDestaque?: number;
+}
+
+export interface OpcoesRotulosNaVista extends OpcoesDeRevelacao {
+  feicoes: readonly FatiaFeature[];
+  vista: VistaDeRotulos;
+  /** Largura do texto em pixels, já no corpo e na caixa de cada nível. */
+  medir: (texto: string, destaque: boolean) => number;
+  fonte: number;
+}
+
+const suave = (t: number) => {
+  const x = Math.max(0, Math.min(1, t));
+  return x * x * (3 - 2 * x);
+};
+
+/**
+ * O núcleo da colocação, para qualquer vista. Ver `colocarRotulos`.
+ */
+export function colocarRotulosNaVista({
+  feicoes,
+  vista,
+  medir,
+  fonte,
+  revelacao = 1,
+  limiar = 0,
+  multiploDestaque,
+  fonteDestaque = fonte,
+}: OpcoesRotulosNaVista): Rotulo[] {
+  if (revelacao <= 0) return [];
+  const resumo = resumirFatia(feicoes);
+  const { largura: larguraDaTela, altura: alturaDaTela } = vista;
+
+  /** A caixa do texto cabe, ao menos em parte, dentro do canvas? */
+  const naTela = (c: Caixa) =>
+    c.x1 > 0 && c.x0 < larguraDaTela && c.y1 > 0 && c.y0 < alturaDaTela;
+
+  const candidatos: (Rotulo & { area: number; caixa: Caixa })[] = [];
+  for (const [nome, r] of resumo) {
+    const [oeste, sul, leste, norte] = r.caixa;
+    const e = vista.escalaEm([(oeste + leste) / 2, (sul + norte) / 2]);
+    if (!e) continue;
+    const areaPx = r.areaPlana * e.x * e.y;
+    if (areaPx < limiar) continue;
+
+    const destaque = multiploDestaque !== undefined && areaPx >= limiar * multiploDestaque;
+    const corpo = destaque ? fonteDestaque : fonte;
+    const larguraCaixa = (leste - oeste) * e.x;
+    const alturaCaixa = (norte - sul) * e.y;
+    if (corpo > alturaCaixa) continue;
+    const largura = medir(nome, destaque);
+    if (largura > larguraCaixa) continue;
+
+    const caixaDoTexto = (xy: [number, number]): Caixa => ({
+      x0: xy[0] - largura / 2 - RESPIRO,
+      y0: xy[1] - corpo / 2 - RESPIRO,
+      x1: xy[0] + largura / 2 + RESPIRO,
+      y1: xy[1] + corpo / 2 + RESPIRO,
+    });
+
+    /*
+     * O primeiro lugar que está na tela E tem folga para o texto.
+     *
+     * As duas condições vêm de dois defeitos diferentes, ambos vistos na tela.
+     *
+     * A tela: a âncora fica no meio do território, e em zoom alto o meio sai do
+     * enquadramento — aproximar em Kyushu tirava o nome do Japão. As opções são
+     * pontos espalhados, então o nome migra para a parte visível e CONTINUA sobre
+     * a terra que nomeia. Empurrar o nome para dentro da tela por força bruta o
+     * colocaria no mar do vizinho, e por isso não é essa a saída.
+     *
+     * A folga: o rótulo "Antarctica" foi posto sobre a Península Antártica, numa
+     * língua de terra de UM pixel de espessura — dentro do território pela conta e
+     * no meio do mar para os olhos. Exigir uma fração da altura da fonte de folga
+     * até a costa é o que separa "está dentro" de "cabe dentro".
+     */
+    if (!r.ancoras) r.ancoras = ancorasDe(r.pol);
+    let caixa: Caixa | null = null;
+    let fade = 1;
+    for (const cand of r.ancoras) {
+      const ep = vista.escalaEm(cand.p);
+      if (!ep) continue;
+      if (cand.folga * Math.min(ep.x, ep.y) < FOLGA_MINIMA * corpo) continue;
+      const xy = vista.projetar(cand.p);
+      if (!xy) continue;
+      const c = caixaDoTexto(xy);
+      if (naTela(c)) {
+        caixa = c;
+        fade = ep.fade ?? 1;
+        break;
+      }
+    }
+    if (!caixa) continue;
+
+    /* Nasce em transparência e firma até o dobro e meio do limiar. */
+    const crescimento = limiar > 0 ? suave((areaPx / limiar - 1) / 1.5) : 1;
+    const opacidade = revelacao * crescimento * fade;
+    if (opacidade < 0.02) continue;
+
+    candidatos.push({
+      nome,
+      x: (caixa.x0 + caixa.x1) / 2,
+      y: (caixa.y0 + caixa.y1) / 2,
+      opacidade,
+      destaque,
+      area: r.areaPlana,
+      caixa,
+    });
+  }
+
+  candidatos.sort((a, b) => b.area - a.area || a.nome.localeCompare(b.nome));
+
+  const postos: Caixa[] = [];
+  const rotulos: Rotulo[] = [];
+  for (const c of candidatos) {
+    if (postos.some((p) => seCruzam(c.caixa, p))) continue;
+    postos.push(c.caixa);
+    rotulos.push({ nome: c.nome, x: c.x, y: c.y, opacidade: c.opacidade, destaque: c.destaque });
+  }
+  return rotulos;
+}
+
+export interface OpcoesRotulos extends OpcoesDeRevelacao {
   feicoes: readonly FatiaFeature[];
   projecao: GeoProjection;
   /**
@@ -432,7 +623,7 @@ export interface OpcoesRotulos {
    * Injetada porque só quem tem o contexto do canvas sabe medir de verdade, e
    * porque assim o teste roda sem canvas — no jsdom `measureText` não existe.
    */
-  medir: (texto: string) => number;
+  medir: (texto: string, destaque?: boolean) => number;
   /** Altura da linha, em pixels. */
   fonte: number;
 }
@@ -450,84 +641,17 @@ export interface OpcoesRotulos {
 export function colocarRotulos({
   feicoes,
   projecao,
-  largura: larguraDaTela,
-  altura: alturaDaTela,
+  largura,
+  altura,
   medir,
   fonte,
+  ...revelar
 }: OpcoesRotulos): Rotulo[] {
-  const resumo = resumirFatia(feicoes);
-  const escala = projecao.scale();
-
-  /** A caixa do texto cabe, ao menos em parte, dentro do canvas? */
-  const naTela = (c: Caixa) =>
-    c.x1 > 0 && c.x0 < larguraDaTela && c.y1 > 0 && c.y0 < alturaDaTela;
-
-  const candidatos: (Rotulo & { area: number; caixa: Caixa })[] = [];
-  for (const [nome, r] of resumo) {
-    const [oeste, sul, leste, norte] = r.caixa;
-    const larguraCaixa = (leste - oeste) * RAD * escala;
-    const alturaCaixa = (norte - sul) * RAD * escala;
-    const largura = medir(nome);
-    if (largura > larguraCaixa || fonte > alturaCaixa) continue;
-
-    const caixaDoTexto = (xy: [number, number]): Caixa => ({
-      x0: xy[0] - largura / 2 - RESPIRO,
-      y0: xy[1] - fonte / 2 - RESPIRO,
-      x1: xy[0] + largura / 2 + RESPIRO,
-      y1: xy[1] + fonte / 2 + RESPIRO,
-    });
-
-    const projetar = (p: [number, number]): Caixa | null => {
-      const xy = projecao(p);
-      if (!xy || !Number.isFinite(xy[0]) || !Number.isFinite(xy[1])) return null;
-      return caixaDoTexto(xy as [number, number]);
-    };
-
-    /*
-     * O primeiro lugar que está na tela E tem folga para o texto.
-     *
-     * As duas condições vêm de dois defeitos diferentes, ambos vistos na tela.
-     *
-     * A tela: a âncora fica no meio do território, e em zoom alto o meio sai do
-     * enquadramento — aproximar em Kyushu tirava o nome do Japão. As opções são
-     * pontos espalhados, então o nome migra para a parte visível e CONTINUA sobre
-     * a terra que nomeia. Empurrar o nome para dentro da tela por força bruta o
-     * colocaria no mar do vizinho, e por isso não é essa a saída.
-     *
-     * A folga: o rótulo "Antarctica" foi posto sobre a Península Antártica, numa
-     * língua de terra de UM pixel de espessura — dentro do território pela conta e
-     * no meio do mar para os olhos. Exigir meia altura de fonte de folga até a
-     * costa é o que separa "está dentro" de "cabe dentro".
-     */
-    if (!r.ancoras) r.ancoras = ancorasDe(r.pol);
-    let caixa: Caixa | null = null;
-    for (const cand of r.ancoras) {
-      if (cand.folga * RAD * escala < FOLGA_MINIMA * fonte) continue;
-      const c = projetar(cand.p);
-      if (c && naTela(c)) {
-        caixa = c;
-        break;
-      }
-    }
-    if (!caixa) continue;
-
-    candidatos.push({
-      nome,
-      x: (caixa.x0 + caixa.x1) / 2,
-      y: (caixa.y0 + caixa.y1) / 2,
-      area: r.areaPlana,
-      caixa,
-    });
-  }
-
-  candidatos.sort((a, b) => b.area - a.area || a.nome.localeCompare(b.nome));
-
-  const postos: Caixa[] = [];
-  const rotulos: Rotulo[] = [];
-  for (const c of candidatos) {
-    if (postos.some((p) => seCruzam(c.caixa, p))) continue;
-    postos.push(c.caixa);
-    rotulos.push({ nome: c.nome, x: c.x, y: c.y });
-  }
-  return rotulos;
+  return colocarRotulosNaVista({
+    feicoes,
+    vista: vistaDaProjecao(projecao, largura, altura),
+    medir: (t, d) => medir(t, d),
+    fonte,
+    ...revelar,
+  });
 }

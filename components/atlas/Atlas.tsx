@@ -13,6 +13,7 @@ import {
   type NacaoMarcada,
 } from "./GeoOverlay";
 import { RotulosCanvas } from "./RotulosCanvas";
+import { rampa } from "./desenhoDosRotulos";
 import { TimeScrubber } from "./TimeScrubber";
 import { CartaoDoPais } from "./CartaoDoPais";
 import { useTema } from "./useTema";
@@ -901,6 +902,15 @@ export function Atlas({
   );
 
   /* "Mundo inteiro": no celular é a faixa de cima a baixo, que é onde o mapa abre. */
+  /*
+   * Nomes conforme o zoom, como no Google Maps: nenhum com o mundo inteiro à
+   * vista — o mapa fica só cor e relevo —, aparecendo entre 1,15× e 1,7× da
+   * vista inicial (que no celular já abre ampliada), e daí em diante em ordem
+   * de tamanho (`lib/geo/rotulos.ts`).
+   */
+  const zoomDeAbertura = LARGURA < LARGURA_CELULAR ? zoomQuePreenche(LARGURA, ALTURA) : 1;
+  const revelacaoDosNomes = rampa(zoom / zoomDeAbertura, 1.15, 1.7);
+
   const reenquadrar = useCallback(() => {
     definirVista(LARGURA < LARGURA_CELULAR ? zoomQuePreenche(LARGURA, ALTURA) : 1, [0, 0]);
   }, [definirVista, LARGURA, ALTURA]);
@@ -1220,6 +1230,7 @@ export function Atlas({
           rotacao={rotacaoEfetiva}
           zoom={zoomEfetivo}
           deslocamento={deslocamentoEfetivo}
+          revelacao={revelacaoDosNomes}
         />
         )}
 

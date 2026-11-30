@@ -17,6 +17,8 @@ import { pintarCosta, pintarFeicoes, pintarGranulado, pintarPlataforma, pintarSo
 import { carregarRasters, type Rasters } from "@/lib/geo/rasters";
 import { temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
 import { fatorDaRoda } from "@/lib/geo/gesto";
+import { colocarRotulosNaVista, type VistaDeRotulos } from "@/lib/geo/rotulos";
+import { FONTE, REVELAR, criarMedidor, desenharRotulos, rampa } from "./desenhoDosRotulos";
 import type { ArcoDeConexao } from "./GeoOverlay";
 import { precisaoBaixa, type Fatia } from "@/lib/geo/fatias";
 import type { PaisFeature } from "@/lib/geo/mundo";
@@ -323,6 +325,8 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   const modernos = p0.mundo.map((f) => ({ f, b: caixa(f) }));
   let historicos: { b: Caixa; i: number }[] = [];
   let fatiaAtual: Fatia | undefined;
+  /* Pede recolocar os nomes no próximo quadro mesmo com a câmera parada. */
+  let nomesSujos = true;
   let claro = p0.claro;
   let estiloAtual: NomeDoEstilo = p0.estilo ?? "atual";
   /*
@@ -350,6 +354,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     fatiaAtual = fatia;
     claro = tema;
     estiloAtual = estilo;
+    nomesSujos = true;
     historicos = fatia ? fatia.feicoes.map((f, i) => ({ b: caixa(f), i })) : [];
     const t = temaDoEstilo(estilo, claro);
     const novo = estilo !== "atual";
@@ -599,6 +604,100 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
   tela3d.addEventListener("pointerup", aoSoltarDedo);
   tela3d.addEventListener("pointercancel", aoSoltarDedo);
 
+  /*
+   * Os nomes, numa camada 2D por cima do WebGL — texto na textura ficaria
+   * borrado de perto e não poderia sumir com o zoom. Recolocados só quando a
+   * câmera anda ou a fatia muda; parado, o globo não gasta nada com eles.
+   *
+   * A revelação vem da altitude relativa à de abertura: com o globo inteiro à
+   * vista não há nome nenhum, e eles nascem entre 1,3× e 1,9× mais perto.
+   */
+  const telaNomes = document.createElement("canvas");
+  telaNomes.style.cssText = "position:absolute;inset:0;pointer-events:none";
+  el.appendChild(telaNomes);
+  const ctxNomes = telaNomes.getContext("2d");
+  let medir = ctxNomes ? criarMedidor(ctxNomes) : null;
+  let tamNomes = { l: p0.largura, a: p0.altura };
+  const dimensionarNomes = (l: number, a: number) => {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    telaNomes.width = Math.round(l * dpr);
+    telaNomes.height = Math.round(a * dpr);
+    telaNomes.style.width = `${l}px`;
+    telaNomes.style.height = `${a}px`;
+    tamNomes = { l, a };
+    nomesSujos = true;
+  };
+  dimensionarNomes(p0.largura, p0.altura);
+  const altitudeDeAbertura = inicial - 1;
+  const ultimaCamera = new THREE.Vector3();
+  const tmpA = new THREE.Vector3();
+  const tmpB = new THREE.Vector3();
+  let haNomes = false;
+  const naTela = (v: THREE.Vector3): [number, number] => {
+    tmpB.copy(v).project(camera);
+    return [((tmpB.x + 1) / 2) * tamNomes.l, ((1 - tmpB.y) / 2) * tamNomes.a];
+  };
+  /** Cosseno entre o ponto e a câmera; o horizonte fica em 1/|câmera|. */
+  const voltado = (lon: number, lat: number) => {
+    tmpA.copy(vetor(lon, lat, 1));
+    return tmpA.dot(camera.position) / camera.position.length();
+  };
+  const vistaDoGlobo: VistaDeRotulos = {
+    get largura() {
+      return tamNomes.l;
+    },
+    get altura() {
+      return tamNomes.a;
+    },
+    projetar: ([lon, lat]) => {
+      const c = voltado(lon, lat);
+      return c > 1 / camera.position.length() ? naTela(tmpA) : null;
+    },
+    escalaEm: ([lon, lat]) => {
+      const horizonte = 1 / camera.position.length();
+      const c = voltado(lon, lat);
+      if (c <= horizonte) return null;
+      const [x0, y0] = naTela(tmpA);
+      const [x1, y1] = naTela(vetor(lon + 0.5, lat, 1));
+      const [x2, y2] = naTela(vetor(lon, lat > 89 ? lat - 0.5 : lat + 0.5, 1));
+      return {
+        x: Math.hypot(x1 - x0, y1 - y0) / 0.5,
+        y: Math.hypot(x2 - x0, y2 - y0) / 0.5,
+        /* Some antes do horizonte, onde o escorço espremeria o nome. */
+        fade: rampa(c, horizonte, horizonte + 0.25),
+      };
+    },
+  };
+  const atualizarNomes = () => {
+    if (!ctxNomes || !medir) return;
+    const mudou = nomesSujos || ultimaCamera.distanceToSquared(camera.position) > 1e-10;
+    if (!mudou) return;
+    nomesSujos = false;
+    ultimaCamera.copy(camera.position);
+    const revelacao = fatiaAtual ? rampa(altitudeDeAbertura / (camera.position.length() - 1), 1.3, 1.9) : 0;
+    if (revelacao <= 0 && !haNomes) return;
+    const dpr = telaNomes.width / tamNomes.l;
+    ctxNomes.setTransform(dpr, 0, 0, dpr, 0, 0);
+    ctxNomes.clearRect(0, 0, tamNomes.l, tamNomes.a);
+    haNomes = false;
+    if (revelacao <= 0 || !fatiaAtual) return;
+    const rotulos = colocarRotulosNaVista({
+      feicoes: fatiaAtual.feicoes,
+      vista: vistaDoGlobo,
+      medir,
+      fonte: FONTE,
+      ...REVELAR,
+      revelacao,
+    });
+    desenharRotulos(ctxNomes, rotulos, claro);
+    haNomes = rotulos.length > 0;
+  };
+  /* A fonte da web pode chegar depois do primeiro desenho: mede de novo. */
+  void document.fonts?.ready.then(() => {
+    if (ctxNomes) medir = criarMedidor(ctxNomes);
+    nomesSujos = true;
+  });
+
   const relogio = new THREE.Clock();
   let quadro = 0;
   const desenhar = () => {
@@ -619,6 +718,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     /* Perto da superfície o mesmo arrasto giraria o mundo rápido demais. */
     controles.rotateSpeed = 0.45 * THREE.MathUtils.clamp((camera.position.length() - 1) / 2.9, 0.12, 1);
     controles.update();
+    atualizarNomes();
     const t = relogio.elapsedTime;
     for (const o of grupoArcos.children) {
       const u = ((o as THREE.Mesh).material as THREE.ShaderMaterial).uniforms;
@@ -642,6 +742,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     },
     tamanho(l: number, a: number) {
       renderer.setSize(l, a);
+      dimensionarNomes(l, a);
       camera.aspect = l / a;
       camera.updateProjectionMatrix();
     },
@@ -659,6 +760,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       tela3d.removeEventListener("pointerup", aoSoltarDedo);
       tela3d.removeEventListener("pointercancel", aoSoltarDedo);
       controles.dispose();
+      telaNomes.remove();
       limpar(grupoEventos);
       limpar(grupoArcos);
       cena.traverse((o) => {
