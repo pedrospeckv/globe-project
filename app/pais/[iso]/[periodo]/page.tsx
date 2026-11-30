@@ -25,6 +25,7 @@ import { Tutor } from "@/components/tutor/Tutor";
 import { carregarTraducoes, variantes, type Variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
+import { Data } from "@/components/i18n/Data";
 import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -112,7 +113,7 @@ export default async function PeriodoPage({
     <li key={e.id} id={e.id} className="scroll-mt-24">
       <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
         <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <time className="font-mono text-[11px] text-amber-500">{rotuloDeData(e.data)}</time>
+          <time className="font-mono text-[11px] text-amber-500"><Data v={e.data} /></time>
           <h3 className="font-serif text-lg leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/nota:text-amber-500 lg:text-base">
             {e.titulo}
           </h3>
@@ -181,7 +182,7 @@ export default async function PeriodoPage({
         <header className="mt-12 grid items-end gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
             <p className="font-mono text-sm tracking-wider text-amber-500">
-              {pais.nome.toUpperCase()} · {intervalo}
+              {pais.nome.toUpperCase()} · <Data v={periodo.inicio} />–{periodo.fim ? <Data v={periodo.fim} /> : ""}
             </p>
             {em3(vp, (per) => (
               <>
@@ -403,8 +404,8 @@ export default async function PeriodoPage({
                         {e.titulo}
                       </span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                        {rotuloDeData(e.inicio)}–
-                        {e.fim ? rotuloDeData(e.fim) : ""} ·{" "}
+                        <Data v={e.inicio} />–
+                        {e.fim ? <Data v={e.fim} /> : ""} ·{" "}
                         {imagensDe(e)} <L pt="IMAGENS" en="IMAGES" es="IMÁGENES" />
                       </span>
                     </div>

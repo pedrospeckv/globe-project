@@ -34,6 +34,7 @@ import { resumoDe } from "@/lib/conteudo/pais";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
+import { Data } from "@/components/i18n/Data";
 import { DISPUTAS, paisesDaDisputa } from "@/lib/geo/disputas";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -197,9 +198,9 @@ export default async function PaisPage({
           {
             chave: "eleicoes",
             Icone: IconeEleicoes,
-            titulo: <L pt="Eleições" en="Elections" es="Elecciones" />,
+            titulo: <L key="t" pt="Eleições" en="Elections" es="Elecciones" />,
             texto: (
-              <L
+              <L key="x"
                 pt="A disputa em curso, chapa por chapa, com a situação de cada registro e a data em que a lista foi conferida."
                 en="The ongoing contest, slate by slate, with the status of each record and the date the list was verified."
                 es="La contienda en curso, plancha por plancha, con la situación de cada registro y la fecha en que se verificó la lista."
@@ -251,7 +252,7 @@ export default async function PaisPage({
   const ultimo = pais.periodos[pais.periodos.length - 1];
   const cobertura = primeiro ? (
     <>
-      {rotuloDeData(primeiro.inicio)} — {ultimo?.fim ? rotuloDeData(ultimo.fim) : <L pt="hoje" en="today" es="hoy" />}
+      <Data v={primeiro.inicio} /> — {ultimo?.fim ? <Data v={ultimo.fim} /> : <L pt="hoje" en="today" es="hoy" />}
     </>
   ) : null;
 
@@ -288,7 +289,7 @@ export default async function PaisPage({
           <L pt="períodos" en="periods" es="períodos" />
         ),
       ],
-      [eventos.length, <L pt="acontecimentos" en="events" es="acontecimientos" />],
+      [eventos.length, <L key="a" pt="acontecimentos" en="events" es="acontecimientos" />],
       [
         totalDeObras,
         totalDeObras === 1 ? (
@@ -383,8 +384,8 @@ export default async function PaisPage({
                 ))}
               </div>
               <div className="mt-2 flex justify-between font-mono text-[11px] text-zinc-600">
-                <span>{primeiro && rotuloDeData(primeiro.inicio)}</span>
-                <span>{ultimo?.fim ? rotuloDeData(ultimo.fim) : <L pt="hoje" en="today" es="hoy" />}</span>
+                <span>{primeiro && <Data v={primeiro.inicio} />}</span>
+                <span>{ultimo?.fim ? <Data v={ultimo.fim} /> : <L pt="hoje" en="today" es="hoy" />}</span>
               </div>
             </div>
           )}
@@ -426,7 +427,7 @@ export default async function PaisPage({
         */}
         <section id="periodos" className="scroll-mt-20">
           <CabecalhoDeSecao
-            titulo="Períodos"
+            titulo={<L pt="Períodos" en="Periods" es="Períodos" />}
             contador={
               <>
                 {pais.periodos.length} <L pt="REGIMES" en="REGIMES" es="REGÍMENES" />
@@ -440,7 +441,7 @@ export default async function PaisPage({
                 className="group grid gap-3 border-b border-zinc-800/70 py-10 first:pt-4 last:border-0 md:grid-cols-[10rem_minmax(0,1fr)] md:gap-10"
               >
                 <span className="font-mono text-sm leading-tight text-amber-500 md:pt-2 md:text-right">
-                  {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
+                  <Data v={p.inicio} />–{p.fim ? <Data v={p.fim} /> : ""}
                 </span>
                 <div className="space-y-3">
                   {em3(variantes(traducoes, `p:${p.id}`, p), (per) => (
@@ -481,7 +482,7 @@ export default async function PaisPage({
           */
           <section id="literatura" className="scroll-mt-20">
             <CabecalhoDeSecao
-              titulo="Literatura"
+              titulo={<L pt="Literatura" en="Literature" es="Literatura" />}
               contador={
                 <>
                   {totalDeObras}{" "}
@@ -508,7 +509,7 @@ export default async function PaisPage({
                     className="group inline-flex flex-wrap items-baseline gap-x-3 gap-y-1"
                   >
                     <span className="font-mono text-xs text-amber-500">
-                      {`${rotuloDeData(p.inicio)}–${p.fim ? rotuloDeData(p.fim) : ""}`}
+                      <Data v={p.inicio} />–{p.fim ? <Data v={p.fim} /> : ""}
                     </span>
                     <span className="font-serif text-2xl leading-tight text-zinc-50 transition-colors [text-wrap:balance] group-hover:text-amber-500">
                       {em3(variantes(traducoes, `p:${p.id}`, p), (per) => per.rotulo)} →
@@ -544,7 +545,7 @@ export default async function PaisPage({
           */
           <section id="nacoes" className="scroll-mt-20">
             <CabecalhoDeSecao
-              titulo="Nações"
+              titulo={<L pt="Nações" en="Nations" es="Naciones" />}
               contador={
                 <L
                   pt="RECONHECIDAS EM LEI, SEM CONTORNO PRÓPRIO NO MAPA"
@@ -569,7 +570,7 @@ export default async function PaisPage({
                     {n.legislatura && (
                       <span className="mt-2 text-sm leading-relaxed text-zinc-400">
                         {n.legislatura.nome}, <L pt="desde" en="since" es="desde" />{" "}
-                        {rotuloDeData(n.legislatura.desde)},{" "}
+                        <Data v={n.legislatura.desde} />,{" "}
                         {ROTULO_COMPETENCIA[n.legislatura.competencia]}.
                       </span>
                     )}
@@ -587,7 +588,7 @@ export default async function PaisPage({
           /* Os recortes que não são regime nenhum; o período dá a moldura, então vêm depois. */
           <section id="episodios" className="scroll-mt-20">
             <CabecalhoDeSecao
-              titulo="Episódios"
+              titulo={<L pt="Episódios" en="Episodes" es="Episodios" />}
               contador={
                 <>
                   {episodios.length}{" "}
@@ -607,7 +608,7 @@ export default async function PaisPage({
                     className="group flex h-full flex-col rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-mono text-[10px] tracking-wider text-zinc-600">
-                      {`${rotuloDeData(e.inicio)}–${e.fim ? rotuloDeData(e.fim) : ""}`}
+                      <Data v={e.inicio} />–{e.fim ? <Data v={e.fim} /> : ""}
                     </span>
                     <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500">
                       {e.titulo}
@@ -630,7 +631,7 @@ export default async function PaisPage({
           /* O presente em disputa, com a data da conferência visível já no cartão. */
           <section id="eleicoes" className="scroll-mt-20">
             <CabecalhoDeSecao
-              titulo="Eleições"
+              titulo={<L pt="Eleições" en="Elections" es="Elecciones" />}
               contador={
                 <>
                   {eleicoes.length} <L pt="COBERTA(S)" en="COVERED" es="CUBIERTA(S)" />
@@ -649,12 +650,12 @@ export default async function PaisPage({
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                         {e.chapas.length} <L pt="CHAPAS" en="SLATES" es="PLANCHAS" /> ·{" "}
                         <L pt="CONFERIDO EM" en="VERIFIED ON" es="VERIFICADO EL" />{" "}
-                        {rotuloDeData(e.conferidoEm)}
+                        <Data v={e.conferidoEm} />
                       </span>
                     </div>
                     <p className="mt-1 font-mono text-xs tracking-wide text-zinc-500">
                       {e.cargo} · <L pt="1º turno em" en="1st round on" es="1.ª vuelta el" />{" "}
-                      {rotuloDeData(e.primeiroTurno)}
+                      <Data v={e.primeiroTurno} />
                     </p>
                   </Link>
                 </li>
@@ -664,7 +665,7 @@ export default async function PaisPage({
         )}
 
         <div id="livros" className="scroll-mt-20">
-          <Estante notas={estante} titulo="Livros" subtitulo={`lidos sobre ${pais.nome}`} />
+          <Estante notas={estante} titulo={<L pt="Livros" en="Books" es="Libros" />} subtitulo={<><L pt="lidos sobre" en="read about" es="leídos sobre" /> {pais.nome}</>} />
         </div>
 
         {disputas.length > 0 && (
@@ -675,7 +676,7 @@ export default async function PaisPage({
           */
           <section>
             <CabecalhoDeSecao
-              titulo="Territórios de soberania disputada"
+              titulo={<L pt="Territórios de soberania disputada" en="Territories of disputed sovereignty" es="Territorios de soberanía disputada" />}
               contador={
                 <>
                   {disputas.length} <L pt="TERRITÓRIOS" en="TERRITORIES" es="TERRITORIOS" />
@@ -688,7 +689,7 @@ export default async function PaisPage({
                   <div className="flex flex-wrap items-baseline justify-between gap-3">
                     <h3 className="font-serif text-xl text-amber-200">{d.nome}</h3>
                     <span className="shrink-0 font-mono text-xs tracking-wider text-amber-500">
-                      <L pt="desde" en="since" es="desde" /> {rotuloDeData(d.desde)}
+                      <L pt="desde" en="since" es="desde" /> <Data v={d.desde} />
                     </span>
                   </div>
                   {d.recorte === "nenhum" && (
@@ -719,7 +720,7 @@ export default async function PaisPage({
           */
           <section>
             <CabecalhoDeSecao
-              titulo="Eventos"
+              titulo={<L pt="Eventos" en="Events" es="Eventos" />}
               contador={
                 <>
                   {eventos.length} <L pt="REGISTRADOS" en="RECORDED" es="REGISTRADOS" />
@@ -733,7 +734,7 @@ export default async function PaisPage({
                   <li key={e.id} className="-ml-px border-l border-transparent py-3 pl-5 transition-colors hover:border-amber-500">
                     <details className="group/ev">
                       <summary className="grid cursor-pointer list-none gap-1 sm:grid-cols-[7rem_minmax(0,1fr)] sm:gap-4 [&::-webkit-details-marker]:hidden">
-                        <time className="font-mono text-xs text-amber-500 sm:pt-1.5">{rotuloDeData(e.data)}</time>
+                        <time className="font-mono text-xs text-amber-500 sm:pt-1.5"><Data v={e.data} /></time>
                         <h3 className="font-serif text-xl leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/ev:text-amber-500">
                           {e.titulo}
                         </h3>
@@ -772,7 +773,7 @@ export default async function PaisPage({
 
         {indicadores.length > 0 && (
           <section>
-            <CabecalhoDeSecao titulo="Indicadores" />
+            <CabecalhoDeSecao titulo={<L pt="Indicadores" en="Indicators" es="Indicadores" />} />
             <div className="space-y-4">
               {indicadores.map((i) => (
                 <IndicadorChart

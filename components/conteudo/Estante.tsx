@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import Link from "next/link";
 import { resumoDaNota, type Nota } from "@/lib/conteudo/nota";
 
@@ -26,8 +27,8 @@ export function Estante({
   subtitulo,
 }: {
   notas: Nota[];
-  titulo?: string;
-  subtitulo?: string;
+  titulo?: ReactNode;
+  subtitulo?: ReactNode;
 }) {
   if (notas.length === 0) return null;
 

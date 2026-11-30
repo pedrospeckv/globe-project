@@ -20,7 +20,7 @@ export function CabecalhoDeSecao({
   acao,
   className,
 }: {
-  titulo: string;
+  titulo: ReactNode;
   /** A linha em mono sob o título: "3 PESSOAS", "8 MOMENTOS · 8 IMAGENS". */
   contador?: ReactNode;
   /** Controle do canto direito — busca, filtro, link. */

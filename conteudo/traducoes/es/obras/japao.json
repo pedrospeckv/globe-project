@@ -1,6 +1,6 @@
 {
  "o:jpn-1002-livro-do-travesseiro": {
-  "titulo": "O livro do travesseiro",
+  "titulo": "Makura no sōshi",
   "autor": "Sei Shōnagon",
   "textoMdx": "Sei Shōnagon, dama de la emperatriz Teishi, concluye en 1002 un cuaderno de listas, escenas y comentarios de la corte de Heian. Escribe en hiragana, la escritura usada por las mujeres, mientras el chino seguía siendo la lengua de los hombres letrados. El libro muestra el calendario, los gustos y las rivalidades del palacio a fines del siglo X."
  },
@@ -10,32 +10,32 @@
   "textoMdx": "Murasaki Shikibu, también dama de la corte, concluye hacia 1010 la historia del príncipe Genji, hijo de un emperador apartado de la sucesión, y de las mujeres con quienes se relaciona en Heian-kyō. Son 54 capítulos en kana, con cerca de 800 poemas cortesanos. El libro describe protocolo, matrimonio y luto de la aristocracia de Kioto."
  },
  "o:jpn-1212-relato-da-cabana": {
-  "titulo": "Relato da cabana",
+  "titulo": "Hōjōki",
   "autor": "Kamo no Chōmei",
   "textoMdx": "En marzo de 1212, Kamo no Chōmei, ya monje en una cabaña de diez pies en el monte Hino, describe el terremoto, el hambre, el vendaval y el incendio que habían golpeado Kioto. En los primeros años del shogunato de Kamakura, el texto lee la capital imperial a través de la idea budista de que ni casas ni gente permanecen."
  },
  "o:jpn-1330-ensaios-sobre-o-ocio": {
-  "titulo": "Ensaios sobre o ócio",
+  "titulo": "Tsurezuregusa",
   "autor": "Yoshida Kenkō",
   "textoMdx": "Entre 1330 y 1332, el monje Kenkō anota 243 pasajes sobre la muerte, lo inacabado y las costumbres de una época en que el poder de los guerreros ya había ocupado el lugar de la corte. El cuaderno circula sin numeración; la división en secciones es posterior. Son los últimos años del shogunato Kamakura."
  },
  "o:jpn-1371-conto-dos-heike": {
-  "titulo": "O conto dos Heike",
+  "titulo": "Heike monogatari",
   "autor": "Kakuichi",
   "textoMdx": "En 1371 el monje ciego Kakuichi fija la versión del Heike monogatari que los lectores posteriores tomaron como texto estándar: la guerra entre Taira y Minamoto, de 1180 a 1185, en prosa rítmica para el biwa. El relato ya era cantado por monjes. El libro, del shogunato Ashikaga, trata la caída de los Taira como ejemplo de que el poder pasa."
  },
  "o:jpn-1682-vida-de-um-homem-amoroso": {
-  "titulo": "A vida de um homem amoroso",
+  "titulo": "Kōshoku ichidai otoko",
   "autor": "Ihara Saikaku",
   "textoMdx": "En 1682, en Osaka, Ihara Saikaku publica Kōshoku ichidai otoko, prosa sobre la vida amorosa de un hombre de la ciudad mercantil. El autor venía del haikai cómico. El libro recorre los barrios de placer y el dinero de los chōnin, comerciantes del shogunato Tokugawa sin rango de samurái."
  },
  "o:jpn-1702-senda-estreita-para-o-norte": {
-  "titulo": "A senda estreita para o norte",
+  "titulo": "Oku no hosomichi",
   "autor": "Matsuo Bashō",
   "textoMdx": "La primera edición impresa de Oku no hosomichi aparece en 1702, después de la muerte de Matsuo Bashō. El diario mezcla prosa y haikai del viaje a pie de 1689, desde Edo hacia el norte, por Nikkō, la barrera de Shirakawa y Matsushima. Bashō reescribió el texto durante años. El libro registra caminos, posadas y templos del Japón del shogunato."
  },
  "o:jpn-1776-contos-de-chuva-e-lua": {
-  "titulo": "Contos de chuva e de lua",
+  "titulo": "Ugetsu monogatari",
   "autor": "Ueda Akinari",
   "textoMdx": "Ueda Akinari publica en 1776 nueve cuentos de fantasmas, en gran parte reescritos a partir de historias japonesas y chinas. El libro sale en Osaka, en el circuito de impresión del período Tokugawa. Muertos, lluvia y luna entran en las casas de gente común, y el volumen une el monogatari antiguo con la lectura de entretenimiento de la ciudad."
  },
@@ -70,7 +70,7 @@
   "textoMdx": "En 1956 Mishima publica Kinkaku-ji. Un acólito del Templo del Pabellón Dorado, en Kioto, incendia el edificio porque no soporta la belleza que no alcanza. El incendio real es de 1950, todavía bajo ocupación; la novela es de 1956, con Japón otra vez soberano, y lee el gesto como rechazo a habitar lo que se admira."
  },
  "o:jpn-1987-norwegian-wood": {
-  "titulo": "Norwegian Wood",
+  "titulo": "Noruwei no mori",
   "autor": "Murakami Haruki",
   "textoMdx": "Haruki Murakami publica Noruwei no mori en 1987. Tōru Watanabe recuerda el Tokio de fines de los años 1960: las huelgas en las universidades, el suicidio de un amigo y dos mujeres, Naoko y Midori. El título repite el de una canción de los Beatles. La novela muestra a la generación que estudió después de la ocupación, entre la protesta y el duelo privado."
  },
@@ -80,22 +80,22 @@
   "textoMdx": "El primer libro de Nejimaki-dori kuronikuru sale en 1994 y la obra se cierra en 1995. Tōru Okada, en Tokio, busca a la mujer y al gato que desaparecieron, y el relato desciende a la guerra japonesa en el continente asiático. Es una novela del Japón urbano de fines del siglo XX que trata el militarismo imperial como pesadilla."
  },
  "o:jpn-712-kojiki": {
-  "titulo": "Registro dos feitos antigos",
+  "titulo": "Kojiki",
   "autor": "Ō no Yasumaro",
   "textoMdx": "Por orden de la corte, Ō no Yasumaro concluye en 712 el Kojiki. Escrito con caracteres chinos al servicio del sonido japonés, narra el origen de los dioses, el linaje del trono y los reinados hasta la emperatriz Suiko. La corte, instalada en Heijō-kyō desde 710, fija en ese registro el mito que liga la casa imperial a los kami."
  },
  "o:jpn-720-nihon-shoki": {
-  "titulo": "Crônicas do Japão",
+  "titulo": "Nihon shoki",
   "autor": "corte de Nara",
   "textoMdx": "En 720 la corte de Nara concluye el Nihon shoki, treinta capítulos en chino, desde el mito de origen hasta el año 697. El texto busca una crónica a la altura de los anales chinos. Registra la llegada del budismo y la Reforma Taika de 645. La historiografía discute cuánto de lo que describe ya regía en la época de los hechos."
  },
  "o:jpn-759-manyoshu": {
-  "titulo": "Coletânea das dez mil folhas",
+  "titulo": "Man'yōshū",
   "autor": "Ōtomo no Yakamochi",
   "textoMdx": "La colección se cierra después de 759, todavía en el período de Nara, y Ōtomo no Yakamochi es considerado el último compilador. Reúne poemas de cerca de un siglo, desde Kakinomoto no Hitomaro, a fines del siglo VII, hasta los versos del propio Yakamochi, en japonés antiguo. Conserva la poesía anterior a las antologías imperiales de Heian."
  },
  "o:jpn-905-kokinshu": {
-  "titulo": "Coletânea de poemas antigos e modernos",
+  "titulo": "Kokin wakashū",
   "autor": "Ki no Tsurayuki",
   "textoMdx": "Por orden del emperador Daigo, Ki no Tsurayuki y otros tres poetas de corte presentan hacia 905 la antología imperial de waka. El prefacio japonés de Tsurayuki trata la poesía del país sin pasar por el chino. Poemas de estación y de amor, puestos en secuencia, se convierten en el modelo de las colecciones oficiales que la corte encarga después."
  }

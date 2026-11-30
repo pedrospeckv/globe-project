@@ -15,12 +15,14 @@ validar = os.path.join(raiz, "validar.py")
 repo = os.path.abspath(os.path.join(raiz, "..", ".."))
 
 arquivo_de = {}
+obras_originais = {}
 for f in glob.glob(os.path.join(repo, "conteudo", "paises", "*.json")):
     for p in json.load(open(f))["periodos"]:
         arquivo_de[f"p:{p['id']}"] = ("paises", os.path.basename(f))
 for f in glob.glob(os.path.join(repo, "conteudo", "obras", "*.json")):
     for o in json.load(open(f)):
         arquivo_de[f"o:{o['id']}"] = ("obras", os.path.basename(f))
+        obras_originais[f"o:{o['id']}"] = o
 
 saida = {"en": {}, "es": {}}
 pendentes = []
@@ -34,6 +36,11 @@ for lote in sorted(glob.glob(os.path.join(pasta, "lote-*.json"))):
             pendentes.append(f"{num}-{lang}: {len(r.stdout.splitlines())} problema(s)"); continue
         for uid, campos in json.load(open(os.path.join(pasta, f"traducao-{num}-{lang}.json"))).items():
             campos = {k: v for k, v in campos.items() if k != "tituloOriginal"}
+            # Sem título consagrado no idioma, o ORIGINAL é a referência de quem não lê
+            # o português; o título da edição brasileira não diz nada a um leitor de inglês.
+            o = obras_originais.get(uid)
+            if o and o.get("tituloOriginal") and campos.get("titulo") == o["titulo"]:
+                campos["titulo"] = o["tituloOriginal"]
             tipo, arq = arquivo_de[uid]
             saida[lang].setdefault((tipo, arq), {})[uid] = campos
 
