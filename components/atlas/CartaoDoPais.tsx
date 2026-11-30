@@ -63,7 +63,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
         ) : (
           <p className="text-sm leading-relaxed text-zinc-400">{pais.nome} não existia nesta data.</p>
         )}
-        <div className="flex items-center gap-2 pt-2">
+        <div className="flex flex-wrap items-center gap-2 pt-2">
           {pais ? (
             <Link
               href={periodo ? `/pais/${pais.iso}/${periodo.id}` : `/pais/${pais.iso}`}
@@ -78,6 +78,15 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
             >
               Como contribuir
             </a>
+          )}
+          {pais && periodo && (
+            /* `#tutor` abre o painel do tutor já na chegada: ver `Tutor`. */
+            <Link
+              href={`/pais/${pais.iso}/${periodo.id}#tutor`}
+              className="rounded-xl border border-amber-500/50 px-4 py-2 text-sm text-amber-300 transition-colors hover:border-amber-400 hover:bg-amber-500/10"
+            >
+              Perguntar
+            </Link>
           )}
           <button
             type="button"

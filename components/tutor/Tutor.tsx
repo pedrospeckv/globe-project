@@ -49,6 +49,22 @@ export function Tutor({ contexto }: { contexto: ContextoDoPeriodo }) {
 
   const parar = useCallback(() => controle.current?.abort(), []);
 
+  /*
+   * `#tutor` na URL abre o painel na chegada. É o que o botão "Perguntar" do
+   * cartão do mapa usa, e o que torna o tutor de um período compartilhável.
+   */
+  useEffect(() => {
+    const verHash = () => {
+      if (window.location.hash === "#tutor") abrir();
+    };
+    const t = setTimeout(verHash, 0);
+    window.addEventListener("hashchange", verHash);
+    return () => {
+      clearTimeout(t);
+      window.removeEventListener("hashchange", verHash);
+    };
+  }, []);
+
   useEffect(() => {
     if (!aberto) return;
     const tecla = (e: KeyboardEvent) => {

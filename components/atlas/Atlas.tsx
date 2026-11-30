@@ -23,8 +23,8 @@ const Globo3D = dynamic(() => import("./Globo3D").then((m) => m.Globo3D), { ssr:
 const semAssinatura = () => () => {};
 
 /*
- * Estilo visual em comparação, lido de `?estilo=`. O seletor só aparece com o
- * parâmetro na URL: é ferramenta de decisão, não opção para o leitor.
+ * Estilo visual, lido de `?estilo=` para que um visual possa ser compartilhado
+ * por link. Sem o parâmetro, vale o `ESTILO_PADRAO`.
  */
 const EVENTO_ESTILO = "atlas-estilo";
 const assinarEstilo = (cb: () => void) => {
@@ -36,7 +36,6 @@ const assinarEstilo = (cb: () => void) => {
   };
 };
 const lerEstilo = () => estiloDaUrl(window.location.search);
-const emComparacao = () => new URLSearchParams(window.location.search).has("estilo");
 function trocarEstilo(e: NomeDoEstilo) {
   const u = new URL(window.location.href);
   u.searchParams.set("estilo", e);
@@ -67,7 +66,15 @@ import {
   type Fatia,
 } from "@/lib/geo/fatias";
 import { BALDES, corDaFeicao } from "@/lib/geo/cores";
-import { ESTILOS, corNoTema, estiloDaUrl, temaDoEstilo, type NomeDoEstilo } from "@/lib/geo/estilos";
+import {
+  ESTILOS,
+  ESTILO_PADRAO,
+  ROTULO_DO_ESTILO,
+  corNoTema,
+  estiloDaUrl,
+  temaDoEstilo,
+  type NomeDoEstilo,
+} from "@/lib/geo/estilos";
 import { criarProjecao } from "@/lib/geo/projecao";
 import { criarSeletor } from "@/lib/geo/seletor";
 import { rotaAte, type RotaFeature } from "@/lib/geo/rota";
@@ -323,8 +330,7 @@ export function Atlas({
   /* A escolha mora no ícone da barra do topo; aqui o mapa só lê o tema. */
   const [tema] = useTema();
   const claro = tema === "claro";
-  const estilo = useSyncExternalStore(assinarEstilo, lerEstilo, () => "atual" as NomeDoEstilo);
-  const comparando = useSyncExternalStore(assinarEstilo, emComparacao, () => false);
+  const estilo = useSyncExternalStore(assinarEstilo, lerEstilo, () => ESTILO_PADRAO);
   const temaVisual = estilo === "atual" ? null : temaDoEstilo(estilo, claro);
   const webgl = useSyncExternalStore(semAssinatura, temWebGL, () => false);
 
@@ -1220,22 +1226,22 @@ export function Atlas({
           ))}
         </div>
 
-        {comparando && (
+        {(
           <div
             role="group"
-            aria-label="Estilo visual (comparação)"
-            className="flex overflow-hidden rounded border border-dashed border-zinc-600"
+            aria-label="Estilo visual"
+            className="flex flex-wrap overflow-hidden rounded border border-zinc-600"
           >
             {ESTILOS.map((e) => (
               <button
                 key={e}
                 onClick={() => trocarEstilo(e)}
                 aria-pressed={estilo === e}
-                className={`px-2 py-1 capitalize transition-colors ${
+                className={`px-2 py-1 transition-colors ${
                   estilo === e ? "bg-zinc-700 text-zinc-100" : "text-zinc-400 hover:bg-zinc-800"
                 }`}
               >
-                {e}
+                {ROTULO_DO_ESTILO[e]}
               </button>
             ))}
           </div>

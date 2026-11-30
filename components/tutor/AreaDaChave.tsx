@@ -144,6 +144,7 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
           Modelo
         </label>
         {c.provedor === "anthropic" ? (
+          <>
           <select
             id="tutor-modelo"
             className={campo}
@@ -152,10 +153,14 @@ export function AreaDaChave({ inicial, temSalva, onSalvar, onApagar, onCancelar 
           >
             {MODELOS_ANTHROPIC.map((m) => (
               <option key={m.id} value={m.id}>
-                {m.nome} — {m.nota}
+                {m.nome} · {m.nota}
               </option>
             ))}
           </select>
+          <p className="text-xs text-zinc-500">
+            Custo aproximado por pergunta, cobrado na sua conta. O Opus é o mais capaz; o Haiku, o mais rápido.
+          </p>
+          </>
         ) : (
           <input
             id="tutor-modelo"

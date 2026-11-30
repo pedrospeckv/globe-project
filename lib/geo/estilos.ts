@@ -309,10 +309,25 @@ export function temaDoEstilo(nome: NomeDoEstilo, claro: boolean): Tema {
   return TABELA[nome][claro ? "claro" : "escuro"];
 }
 
-/** O estilo pedido na URL; qualquer outra coisa é o `atual`. */
+/**
+ * O estilo de quem abre o atlas sem escolher nada: Relevo à noite, Pergaminho de
+ * dia. O visual anterior continua disponível como "Original".
+ */
+export const ESTILO_PADRAO: NomeDoEstilo = "atlas";
+
+/** Como cada estilo aparece no seletor. */
+export const ROTULO_DO_ESTILO: Record<NomeDoEstilo, string> = {
+  atual: "Original",
+  atlas: "Atlas",
+  obsidiana: "Obsidiana",
+  pergaminho: "Pergaminho",
+  relevo: "Relevo",
+};
+
+/** O estilo pedido na URL (`?estilo=`); sem pedido, o padrão. */
 export function estiloDaUrl(busca: string): NomeDoEstilo {
   const v = new URLSearchParams(busca).get("estilo");
-  return (ESTILOS as readonly string[]).includes(v ?? "") ? (v as NomeDoEstilo) : "atual";
+  return (ESTILOS as readonly string[]).includes(v ?? "") ? (v as NomeDoEstilo) : ESTILO_PADRAO;
 }
 
 /** A cor de um balde no tema. Fora da faixa, o neutro. */

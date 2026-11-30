@@ -29,9 +29,9 @@ export interface Modelo {
 
 /** IDs exatos, sem sufixo de data. A chave é do leitor, então a escolha também. */
 export const MODELOS_ANTHROPIC: readonly Modelo[] = [
-  { id: "claude-opus-5-5", nome: "Claude Opus 5.5", nota: "o mais capaz · ~US$ 0,04 por pergunta" },
-  { id: "claude-sonnet-5-5", nome: "Claude Sonnet 5.5", nota: "equilíbrio · ~US$ 0,02" },
-  { id: "claude-haiku-5-5", nome: "Claude Haiku 5.5", nota: "o mais rápido · ~US$ 0,001" },
+  { id: "claude-opus-5-5", nome: "Claude Opus 5.5", nota: "~US$ 0,04" },
+  { id: "claude-sonnet-5-5", nome: "Claude Sonnet 5.5", nota: "~US$ 0,02" },
+  { id: "claude-haiku-5-5", nome: "Claude Haiku 5.5", nota: "~US$ 0,001" },
 ];
 
 /** Atalhos para APIs no formato da OpenAI. O leitor pode digitar qualquer outra. */
