@@ -17,7 +17,7 @@ const ESPACO_DESTAQUE = "0.2em";
  * Revelação comum aos dois modos: um nome precisa de ~30 × 30 px de território
  * para nascer, e vai em destaque acima de 30 vezes isso.
  */
-export const REVELAR: Required<Omit<OpcoesDeRevelacao, "revelacao">> = {
+export const REVELAR: Required<Omit<OpcoesDeRevelacao, "revelacao" | "exibir">> = {
   limiar: 900,
   multiploDestaque: 30,
   fonteDestaque: FONTE_DESTAQUE,
@@ -92,7 +92,7 @@ export function desenharRotulos(ctx: CanvasRenderingContext2D, rotulos: Rotulo[]
       : claro
         ? "#231a10"
         : "#f1f5f9";
-    const t = textoDe(r.nome, r.destaque);
+    const t = textoDe(r.texto, r.destaque);
     c.strokeText(t, r.x, r.y);
     c.fillText(t, r.x, r.y);
   }

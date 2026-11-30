@@ -20,6 +20,8 @@ interface Props {
    * inteiro à vista, um depois de aproximar. Sem ele, todos os que cabem.
    */
   revelacao?: number;
+  /** O nome da entidade no idioma do leitor. */
+  exibir?: (nome: string) => string;
 }
 
 /**
@@ -61,6 +63,7 @@ export function RotulosCanvas({
   deslocamento = [0, 0],
   claro = false,
   revelacao,
+  exibir,
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -96,10 +99,11 @@ export function RotulosCanvas({
       altura,
       medir: criarMedidor(ctx),
       fonte: FONTE,
+      exibir,
       ...(revelacao === undefined ? {} : { ...REVELAR, revelacao }),
     });
     desenharRotulos(ctx, rotulos, claro);
-  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro, revelacao]);
+  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro, revelacao, exibir]);
 
   return (
     <canvas ref={ref} className="pointer-events-none absolute inset-0" />

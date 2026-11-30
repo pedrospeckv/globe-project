@@ -46,6 +46,8 @@ interface Props {
   arcos?: readonly ArcoDeConexao[];
   /** Estilo visual em comparação (protótipo). Ver `lib/geo/estilos.ts`. */
   estilo?: NomeDoEstilo;
+  /** O nome da entidade no idioma do leitor, para os rótulos. */
+  exibir?: (nome: string) => string;
 }
 
 /**
@@ -82,6 +84,7 @@ export function Globo3D(props: Props) {
   useEffect(() => cena.current?.pintar(fatia, claro, estilo), [fatia, claro, estilo]);
   useEffect(() => cena.current?.marcar(eventos, eventoFoco, arcos ?? [], claro), [eventos, eventoFoco, arcos, claro]);
   useEffect(() => cena.current?.destacar(selecionado), [selecionado]);
+  useEffect(() => cena.current?.renomear(), [props.exibir]);
   useEffect(() => {
     const e = eventos.find((x) => x.id === eventoFoco);
     if (e) cena.current?.voarPara(e.ponto[0], e.ponto[1]);
@@ -688,6 +691,7 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
       fonte: FONTE,
       ...REVELAR,
       revelacao,
+      exibir: atual.current.exibir,
     });
     desenharRotulos(ctxNomes, rotulos, claro);
     haNomes = rotulos.length > 0;
@@ -739,6 +743,10 @@ function montarCena(el: HTMLDivElement, atual: { current: Props }) {
     destacar(f: PaisFeature | null) {
       if (!f) selecionada = null;
       pintarSobre();
+    },
+    /* O idioma mudou: os mesmos lugares, outros nomes. */
+    renomear() {
+      nomesSujos = true;
     },
     tamanho(l: number, a: number) {
       renderer.setSize(l, a);

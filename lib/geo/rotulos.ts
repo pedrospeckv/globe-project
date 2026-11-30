@@ -63,7 +63,10 @@ import type { FatiaFeature } from "./fatias";
  */
 
 export interface Rotulo {
+  /** A chave da entidade, como a base a escreve. */
   nome: string;
+  /** O que se escreve na tela: o nome no idioma do leitor. */
+  texto: string;
   /** Centro do texto, em pixels do canvas. */
   x: number;
   y: number;
@@ -484,6 +487,8 @@ export interface OpcoesDeRevelacao {
   multiploDestaque?: number;
   /** Corpo do nome em destaque. */
   fonteDestaque?: number;
+  /** O nome no idioma do leitor. Medido e escrito no lugar da chave. */
+  exibir?: (nome: string) => string;
 }
 
 export interface OpcoesRotulosNaVista extends OpcoesDeRevelacao {
@@ -511,6 +516,7 @@ export function colocarRotulosNaVista({
   limiar = 0,
   multiploDestaque,
   fonteDestaque = fonte,
+  exibir = (n) => n,
 }: OpcoesRotulosNaVista): Rotulo[] {
   if (revelacao <= 0) return [];
   const resumo = resumirFatia(feicoes);
@@ -533,7 +539,8 @@ export function colocarRotulosNaVista({
     const larguraCaixa = (leste - oeste) * e.x;
     const alturaCaixa = (norte - sul) * e.y;
     if (corpo > alturaCaixa) continue;
-    const largura = medir(nome, destaque);
+    const texto = exibir(nome);
+    const largura = medir(texto, destaque);
     if (largura > larguraCaixa) continue;
 
     const caixaDoTexto = (xy: [number, number]): Caixa => ({
@@ -584,6 +591,7 @@ export function colocarRotulosNaVista({
 
     candidatos.push({
       nome,
+      texto,
       x: (caixa.x0 + caixa.x1) / 2,
       y: (caixa.y0 + caixa.y1) / 2,
       opacidade,
@@ -600,7 +608,14 @@ export function colocarRotulosNaVista({
   for (const c of candidatos) {
     if (postos.some((p) => seCruzam(c.caixa, p))) continue;
     postos.push(c.caixa);
-    rotulos.push({ nome: c.nome, x: c.x, y: c.y, opacidade: c.opacidade, destaque: c.destaque });
+    rotulos.push({
+      nome: c.nome,
+      texto: c.texto,
+      x: c.x,
+      y: c.y,
+      opacidade: c.opacidade,
+      destaque: c.destaque,
+    });
   }
   return rotulos;
 }

@@ -9,6 +9,21 @@ const MESES = [
 ];
 
 /**
+ * Idioma das datas. O tipo é repetido de `lib/i18n/idioma.ts` de propósito:
+ * aquele módulo é de cliente, e este roda também no servidor e nos scripts.
+ */
+export type IdiomaDaData = "pt" | "en" | "es";
+
+const MESES_POR_IDIOMA: Record<IdiomaDaData, string[]> = {
+  pt: MESES,
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  es: ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sept", "oct", "nov", "dic"],
+};
+
+/** "a.C." em português, "BC" em inglês, "a. C." em espanhol (norma da RAE). */
+const ANTES_DE_CRISTO: Record<IdiomaDaData, string> = { pt: "a.C.", en: "BC", es: "a. C." };
+
+/**
  * O ano escrito vira posição numa linha numérica contínua, e vice-versa.
  *
  * Não existe ano zero: 1 a.C. é seguido diretamente por 1 d.C. Para que a
@@ -125,13 +140,15 @@ export function interpretarData(texto: string): string | null {
   const t = texto.trim();
   if (!t) return null;
 
-  const antes = /^(\d{1,4})\s*a\.?\s*c\.?$/i.exec(t);
+  /* Também como se digita em inglês e espanhol: `500 BC`, `500 BCE`, `500 a. C.`. */
+  const antes = /^(\d{1,4})\s*(?:a\.?\s*c\.?|b\.?\s*c\.?(?:\s*e\.?)?)$/i.exec(t);
   if (antes) {
     const ano = Number(antes[1]);
     return ano === 0 ? null : `-${ano}`;
   }
 
-  const depois = /^(\d{1,4})\s*d\.?\s*c\.?$/i.exec(t);
+  const depois =
+    /^(\d{1,4})\s*(?:d\.?\s*c\.?|a\.?\s*d\.?|c\.?\s*e\.?)$/i.exec(t) ?? /^a\.?\s*d\.?\s*(\d{1,4})$/i.exec(t);
   if (depois) {
     const ano = Number(depois[1]);
     return ano === 0 ? null : String(ano);
@@ -141,12 +158,12 @@ export function interpretarData(texto: string): string | null {
   return r.success ? r.data : null;
 }
 
-export function rotuloDeData(data: string): string {
+export function rotuloDeData(data: string, idioma: IdiomaDaData = "pt"): string {
   const [ano] = partesDe(data);
   if (ano >= 0) return data;
 
   const resto = data.replace(/^-\d{1,4}/, "");
-  return `${Math.abs(ano)} a.C.${resto ? ` (${resto.slice(1)})` : ""}`;
+  return `${Math.abs(ano)} ${ANTES_DE_CRISTO[idioma]}${resto ? ` (${resto.slice(1)})` : ""}`;
 }
 
 /**
@@ -162,16 +179,17 @@ export function rotuloDeData(data: string): string {
  * querem o rótulo do ano, sem o mês que `rotuloDeAno` acrescenta em escala
  * curta.
  */
-export function rotuloDeAnoHistorico(anoEscrito: number): string {
-  return anoEscrito < 0 ? `${Math.abs(anoEscrito)} a.C.` : String(anoEscrito);
+export function rotuloDeAnoHistorico(anoEscrito: number, idioma: IdiomaDaData = "pt"): string {
+  return anoEscrito < 0 ? `${Math.abs(anoEscrito)} ${ANTES_DE_CRISTO[idioma]}` : String(anoEscrito);
 }
 
-export function rotuloDeAno(anoFrac: number, amplitude: number): string {
+export function rotuloDeAno(anoFrac: number, amplitude: number, idioma: IdiomaDaData = "pt"): string {
   const anoEscrito = linhaParaAnoEscrito(Math.floor(anoFrac));
-  const rotuloAno = rotuloDeAnoHistorico(anoEscrito);
+  const rotuloAno = rotuloDeAnoHistorico(anoEscrito, idioma);
 
   if (amplitude > 5) return rotuloAno;
 
   const [, mes] = partesDe(dataDeAnoFracionario(anoFrac));
-  return `${MESES[Math.max(0, mes - 1)]} de ${rotuloAno}`;
+  const m = MESES_POR_IDIOMA[idioma][Math.max(0, mes - 1)];
+  return idioma === "en" ? `${m} ${rotuloAno}` : `${m} de ${rotuloAno}`;
 }

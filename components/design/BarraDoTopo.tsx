@@ -1,5 +1,7 @@
 import Link from "next/link";
 import { SeletorDeTema } from "@/components/conteudo/SeletorDeTema";
+import { SeletorDeIdioma } from "@/components/i18n/SeletorDeIdioma";
+import { Traduzido } from "@/components/i18n/Traduzido";
 
 interface Props {
   /** Para onde a página volta. Sem ele, a barra abre com o nome do atlas. */
@@ -24,7 +26,7 @@ export function BarraDoTopo({ voltar, links = [], largura = "max-w-6xl" }: Props
             href={voltar.href}
             className="truncate text-sm text-zinc-400 transition-colors hover:text-amber-500"
           >
-            ← {voltar.rotulo}
+            ← <Traduzido pt={voltar.rotulo} />
           </Link>
         ) : (
           <Link href="/" className="font-serif text-2xl leading-none tracking-tight text-zinc-100">
@@ -38,9 +40,10 @@ export function BarraDoTopo({ voltar, links = [], largura = "max-w-6xl" }: Props
               href={l.href}
               className="rounded-full px-3 py-1.5 text-sm text-zinc-400 transition-colors hover:text-zinc-100"
             >
-              {l.rotulo}
+              <Traduzido pt={l.rotulo} />
             </Link>
           ))}
+          <SeletorDeIdioma />
           <SeletorDeTema />
         </div>
       </div>
