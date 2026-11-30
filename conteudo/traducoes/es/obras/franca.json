@@ -1,0 +1,107 @@
+{
+ "o:fra-0880-sequencia-de-santa-eulalia": {
+  "titulo": "Sequência de Santa Eulália",
+  "autor": "Anónimo",
+  "textoMdx": "Poema de 29 versos sobre el martirio de Santa Eulalia, escrito hacia 880 y copiado en un manuscrito de Valenciennes. Suele señalarse como el poema más antiguo conservado en francés, en una época en que la lengua todavía se separaba del latín."
+ },
+ "o:fra-1177-lancelote": {
+  "titulo": "Lancelote, o cavaleiro da carreta",
+  "autor": "Chrétien de Troyes",
+  "textoMdx": "Romance de caballería en verso sobre Lancelote, que atraviesa un reino enemigo para rescatar a la reina Ginebra, raptada por Meléagant. Compuesto hacia 1177 y 1181 en la corte de Champaña, marca el paso de la epopeya a la novela cortés."
+ },
+ "o:fra-1230-romance-da-rosa": {
+  "titulo": "O romance da rosa",
+  "autor": "Guillaume de Lorris y Jean de Meun",
+  "textoMdx": "Poema alegórico de amor escrito en dos partes: la primera por Guillaume de Lorris hacia 1230, la segunda por Jean de Meun unos cuarenta años después. La continuación, más extensa y satírica, se lee como debate sobre el amor, la clerecía y la condición de las mujeres."
+ },
+ "o:fra-1309-historia-de-sao-luis": {
+  "titulo": "História de São Luís",
+  "autor": "Jean de Joinville",
+  "textoMdx": "Crónica escrita por un señor de Champaña que acompañó a Luis IX en la séptima cruzada y fue capturado en Egipto en 1250. Concluida hacia 1309, ya después de la canonización del rey, en 1297, es una de las primeras narraciones personales en francés."
+ },
+ "o:fra-1405-cidade-das-damas": {
+  "titulo": "A cidade das damas",
+  "autor": "Christine de Pizan",
+  "textoMdx": "Escrito por Christine de Pizan, poeta de origen italiano radicada en París, responde a la misoginia de textos como el Romance de la rosa. Concluido en 1405, en medio de la Guerra de los Cien Años, circuló en manuscritos y reúne ejemplos de mujeres para levantar una ciudad alegórica de defensa."
+ },
+ "o:fra-1534-gargantua": {
+  "titulo": "Gargântua",
+  "autor": "François Rabelais",
+  "textoMdx": "Libro de gigantes publicado en Lyon en 1534, bajo el seudónimo Alcofribas Nasier. Narra la infancia y la educación de Gargantúa y satiriza las universidades, los teólogos y las costumbres de un reino todavía católico, con lenguaje popular y erudito."
+ },
+ "o:fra-1580-ensaios": {
+  "titulo": "Ensayos",
+  "autor": "Michel de Montaigne",
+  "textoMdx": "Primera edición de los Ensayos, en dos libros, publicada en Burdeos en 1580, en medio de las guerras de religión. Montaigne parte de sí mismo para pensar la duda, las costumbres y la crueldad, en un reino dividido entre católicos y protestantes."
+ },
+ "o:fra-1678-princesa-de-cleves": {
+  "titulo": "A princesa de Clèves",
+  "autor": "Madame de La Fayette",
+  "textoMdx": "Novela publicada anónimamente en 1678 y ambientada en la corte del rey Enrique II. Una joven se casa con un príncipe y se enamora de un duque; la trama expone la vida cortesana y la contención de los sentimientos en una sociedad de apariencias."
+ },
+ "o:fra-1791-justine": {
+  "titulo": "Justine o los infortunios de la virtud",
+  "autor": "Marqués de Sade",
+  "textoMdx": "Novela de Sade publicada en 1791, ya en el curso de la Revolución. Sigue a una joven virtuosa que es sucesivamente robada y violentada, y expone la crueldad de una sociedad que se decía ilustrada."
+ },
+ "o:fra-1801-atala": {
+  "titulo": "Atala",
+  "autor": "François-René de Chateaubriand",
+  "textoMdx": "Novela ambientada en Luisiana, sobre el amor entre un indígena natchez y una joven cristiana. Publicada en 1801, durante el Consulado de Napoleón, la crítica la lee como parte del regreso del catolicismo después de la Revolución."
+ },
+ "o:fra-1830-vermelho-e-negro": {
+  "titulo": "Rojo y negro",
+  "autor": "Stendhal",
+  "textoMdx": "Julien Sorel, hijo de un carpintero del interior, intenta subir por la Iglesia y por la casa de un aristócrata, y acaba condenado a muerte por intento de homicidio. Publicada en 1830, muestra la ambición de quien no tenía nombre en la Restauración."
+ },
+ "o:fra-1857-madame-bovary": {
+  "titulo": "Madame Bovary",
+  "autor": "Gustave Flaubert",
+  "textoMdx": "Emma Bovary, esposa de un médico del interior de Normandía, busca en la lectura y en los amantes una vida que la provincia no le ofrece. Publicada en 1857, la obra fue llevada a juicio por ofensa a la moral pública y absuelta."
+ },
+ "o:fra-1862-os-miseraveis": {
+  "titulo": "Los miserables",
+  "autor": "Victor Hugo",
+  "textoMdx": "Novela sobre el ex presidiario Jean Valjean y el París hasta la revuelta de junio de 1832, con la barricada y la miseria urbana tratadas como problema político. Publicada en 1862, durante el Segundo Imperio, fue escrita con Hugo exiliado en las islas del Canal."
+ },
+ "o:fra-1885-germinal": {
+  "titulo": "Germinal",
+  "autor": "Émile Zola",
+  "textoMdx": "Huelga de mineros del carbón en el norte de Francia, narrada desde Étienne Lantier, mecánico desempleado que llega a la mina. Publicada en 1885, en la Tercera República, usa la mina como escenario del conflicto entre patrones y obreros."
+ },
+ "o:fra-1913-no-caminho-de-swann": {
+  "titulo": "Por el camino de Swann",
+  "autor": "Marcel Proust",
+  "textoMdx": "Primer volumen de En busca del tiempo perdido, publicado en 1913 por el propio autor tras las negativas de las editoriales. Narra la infancia del narrador en Combray y el amor de Swann por Odette, en la Francia de la Belle Époque."
+ },
+ "o:fra-1942-o-estrangeiro": {
+  "titulo": "El extranjero",
+  "autor": "Albert Camus",
+  "textoMdx": "Meursault, empleado de Argel, es juzgado por un asesinato y condenado también por lo que no demuestra en el entierro de su madre. Publicada en 1942, durante la ocupación alemana, muestra a un hombre que rechaza la moral que la sociedad le exige."
+ },
+ "o:fra-1942-o-silencio-do-mar": {
+  "titulo": "O silêncio do mar",
+  "autor": "Vercors",
+  "textoMdx": "Novela corta publicada clandestinamente en 1942 por las Éditions de Minuit, durante la ocupación. Un tío y su sobrina se niegan a hablar con un oficial alemán alojado en su casa, y el silencio se convierte en forma de resistencia."
+ },
+ "o:fra-1947-a-peste": {
+  "titulo": "La peste",
+  "autor": "Albert Camus",
+  "textoMdx": "Una epidemia de peste aísla la ciudad argelina de Orán, y un médico organiza la lucha contra la enfermedad. Publicada en 1947, poco después de la guerra, fue leída como alegoría de la ocupación y de la resistencia."
+ },
+ "o:fra-1949-segundo-sexo": {
+  "titulo": "El segundo sexo",
+  "autor": "Simone de Beauvoir",
+  "textoMdx": "Ensayo en dos volúmenes sobre la condición femenina, publicado en 1949. Beauvoir sostiene que la mujer se construye en la sociedad, y la frase de que no se nace mujer se convirtió en una de las más citadas del feminismo francés de la posguerra."
+ },
+ "o:fra-1978-a-vida-modo-de-usar": {
+  "titulo": "La vida: instrucciones de uso",
+  "autor": "Georges Perec",
+  "textoMdx": "Novela organizada como un edificio parisino de diez pisos, en la que cada capítulo describe un apartamento y sus habitantes en un momento dado. Publicada en 1978, bajo Giscard d'Estaing, retrata la vida burguesa de París con enumeraciones y juegos formales."
+ },
+ "o:fra-1998-as-particulas-elementares": {
+  "titulo": "Las partículas elementales",
+  "autor": "Michel Houellebecq",
+  "textoMdx": "Dos medio hermanos, Bruno y Michel, crecieron sin padre y llevan una vida de sexo, consumo y frustración en la Francia de los años 1990. Publicada en 1998, la novela fue leída como diagnóstico del individualismo contemporáneo."
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "o:rou-1879-uma-noite-tempestuosa": {
+  "titulo": "A Stormy Night",
+  "autor": "Ion Luca Caragiale",
+  "textoMdx": "Comedy by Ion Luca Caragiale, staged in Bucharest in January 1879, months after the Congress of Berlin recognized Romanian independence. It mocks the petty bourgeoisie and the patriotic rhetoric of the capital, in a city undergoing rapid transformation."
+ },
+ "o:rou-1883-luceafarul": {
+  "titulo": "Luceafărul",
+  "autor": "Mihai Eminescu",
+  "textoMdx": "Poem by Mihai Eminescu published in 1883, in which a celestial being falls in love with a mortal young woman and lives the dilemma between eternity and love. It appears in the kingdom that Romania had proclaimed in 1881, and critics usually read it as a landmark of national romantic poetry."
+ },
+ "o:rou-1920-ion": {
+  "titulo": "Ion",
+  "autor": "Liviu Rebreanu",
+  "textoMdx": "Novel by Liviu Rebreanu about a Transylvanian peasant who marries in order to get the land of another family. Published in 1920, a year after the union of Transylvania with Romania, it shows the rural world that the new state was incorporating."
+ },
+ "o:rou-1932-rascoala": {
+  "titulo": "A revolta",
+  "autor": "Liviu Rebreanu",
+  "textoMdx": "Novel by Liviu Rebreanu about the peasant revolt of 1907, suppressed by the army, and the violence between landowners and peasants. Published in 1932, when Romania faced an agrarian crisis, it shows the memory of an uprising that the state treated as a threat."
+ },
+ "o:rou-1955-morometi": {
+  "titulo": "Moromeții",
+  "autor": "Marin Preda",
+  "textoMdx": "Novel by Marin Preda about a peasant family from the Teleorman plain, in southern Romania, on the eve of forced collectivization. Written between 1949 and 1955, it is semi-autobiographical, and Preda received the State Prize for it in 1956."
+ },
+ "o:rou-1993-nostalgia": {
+  "titulo": "Nostalgia",
+  "autor": "Mircea Cărtărescu",
+  "textoMdx": "Interconnected stories by Mircea Cărtărescu about life in apartment blocks in Bucharest under Ceaușescu's dictatorship, with first-person narrators. The censored version came out in 1989 under the title Visul; the complete edition is from 1993, and it mixes childhood, sexuality and fantasy."
+ },
+ "o:rou-1996-orbitor": {
+  "titulo": "Orbitor",
+  "autor": "Mircea Cărtărescu",
+  "textoMdx": "First volume of Orbitor, a trilogy by Mircea Cărtărescu published by Humanitas in Bucharest in 1996. It narrates the childhood and youth of an aspiring writer in a neighborhood of apartment blocks in the capital, in the final years of communism, in an autobiographical and dreamlike tone."
+ }
+}

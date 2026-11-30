@@ -1,0 +1,57 @@
+{
+ "o:hun-1200-gesta-hungarorum": {
+  "titulo": "Gesta de los húngaros",
+  "autor": "Anónimo, conocido como Anonymus",
+  "textoMdx": "Crónica latina de los orígenes de los húngaros, escrita por un notario anónimo de un rey húngaro, quizá Béla III. Cuenta la llegada de los magiares a Panonia y el origen de los jefes de la conquista; suele datarse hacia 1200, aunque parte de la crítica la sitúa en el reinado de Andrés II."
+ },
+ "o:hun-1651-szigeti-veszedelem": {
+  "titulo": "O cerco de Sziget",
+  "autor": "Miklós Zrínyi",
+  "textoMdx": "Epopeya en húngaro sobre la defensa de Szigetvár en 1566, cuando el abuelo del autor, Miklós Zrínyi, resistió al ejército de Solimán. Publicada en Viena en 1651, cuando Hungría estaba dividida entre el dominio de los Habsburgo y el otomano, usa la memoria de la fortaleza para hablar de la nación."
+ },
+ "o:hun-1829-himnusz": {
+  "titulo": "Himnusz",
+  "autor": "Ferenc Kölcsey",
+  "textoMdx": "Poema escrito por Kölcsey en 1823 y publicado en el almanaque Aurora en 1829, sin el subtítulo del manuscrito. Se convirtió en himno nacional, con música de Erkel, y lee la historia húngara como prueba, en una época en que el país formaba parte del Imperio de los Habsburgo."
+ },
+ "o:hun-1861-az-ember-tragediaja": {
+  "titulo": "La tragedia del hombre",
+  "autor": "Imre Madách",
+  "textoMdx": "Drama filosófico en quince escenas que rehace el Fausto de Goethe en clave húngara, con Adán recorriendo la historia de la humanidad. Escrito entre 1859 y 1860 y fechado en 1861, fue compuesto bajo el absolutismo de Bach, después de la represión de la revolución de 1848."
+ },
+ "o:hun-1907-ver-es-arany": {
+  "titulo": "Sangre y oro",
+  "autor": "Endre Ady",
+  "textoMdx": "Cuarta colección de Endre Ady, publicada en 1907. Reúne poemas sobre el dinero, el deseo y la muerte, y sobre la Hungría rural y pobre, en la época del dualismo austrohúngaro, cuando Ady era el nombre más atacado y más leído de la nueva poesía húngara."
+ },
+ "o:hun-1926-edes-anna": {
+  "titulo": "Anna Édes",
+  "autor": "Dezső Kosztolányi",
+  "textoMdx": "Novela sobre una criada que mata a la familia para la que trabaja, en Budapest. Publicada en 1926, cinco años después del Tratado de Trianon, muestra la ciudad burguesa y las tensiones de clase y de origen social del período de entreguerras."
+ },
+ "o:hun-1934-egy-polgar-vallomasai": {
+  "titulo": "Confesiones de un burgués",
+  "autor": "Sándor Márai",
+  "textoMdx": "Memorias de Sándor Márai sobre la infancia y la juventud de un hijo de la burguesía de Kassa y Budapest. Publicado en 1934, describe la clase media húngara que perdió tierra e imperio después de 1918 y no encontró lugar en el país que quedó."
+ },
+ "o:hun-1975-sorstalansag": {
+  "titulo": "Sin destino",
+  "autor": "Imre Kertész",
+  "textoMdx": "Novela semiautobiográfica sobre un niño judío de Budapest deportado a Auschwitz y Buchenwald en 1944, a los 14 años. Publicada en 1975, en la Hungría de Kádár, trata el Holocausto como experiencia de quien volvió sin que el país quisiera escucharla."
+ },
+ "o:hun-1985-satantango": {
+  "titulo": "Sátántangó",
+  "autor": "László Krasznahorkai",
+  "textoMdx": "Novela sobre una cooperativa agrícola en ruinas en un pueblo húngaro, donde el regreso de dos hombres que habían desaparecido desata una serie de engaños. Publicada en 1985, en los años finales del socialismo de Kádár, muestra la colectivización como ruina y no como proyecto."
+ },
+ "o:hun-1990-kaddis": {
+  "titulo": "Kaddish por el hijo no nacido",
+  "autor": "Imre Kertész",
+  "textoMdx": "Monólogo de un superviviente de Auschwitz que se niega a tener hijos, escrito por Imre Kertész en 1990. Habla de un judío húngaro después del Holocausto y del socialismo, en un país que empezaba su transición democrática en el mismo año."
+ },
+ "o:hun-2000-harmonia-caelestis": {
+  "titulo": "Harmonia caelestis",
+  "autor": "Péter Esterházy",
+  "textoMdx": "Novela de Péter Esterházy sobre la historia de una familia aristocrática húngara, desde el siglo XVII hasta el socialismo, en estilo de pastiche barroco. Publicada en 2000, al comienzo de la democracia, muestra a la familia como espejo de la propia nación y de su relación con el poder."
+ }
+}

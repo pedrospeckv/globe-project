@@ -1,4 +1,9 @@
 {
+ "o:grc-1824-hino-a-liberdade": {
+  "titulo": "Hymn to Liberty",
+  "autor": "Dionysios Solomos",
+  "textoMdx": "Poem by Dionysios Solomos completed in May 1823 in Zakynthos and printed in Missolonghi in 1824, during the war against the Ottoman Empire. In 158 stanzas it traverses the uprising of 1821. The first two quatrains have been, since 1864, the national anthem of Greece."
+ },
  "o:grc-1824-lira": {
   "titulo": "A lira",
   "autor": "Andreas Kalvos",
@@ -8,5 +13,60 @@
   "titulo": "Leandro",
   "autor": "Panagiotis Soutsos",
   "textoMdx": "Epistolary novel by Panagiotis Soutsos, published in 1834 during the reign of Otto. Born in Constantinople, he arrived in Greece in 1825. The book follows the model of the letters of Werther and of Jacopo Ortis. Critics often point to it as the first novel of the independent Greek state."
+ },
+ "o:grc-1886-cancoes-da-minha-patria": {
+  "titulo": "Canções da minha pátria",
+  "autor": "Kostis Palamas",
+  "textoMdx": "First collection by Kostis Palamas, published in 1886. Born in Patras, he was at the center of the demotic movement of the 1880s, which sought a literature in the language and life of the people, outside purist Greek. The book came out in the reign of George I, when he founded the new school of Athens."
+ },
+ "o:grc-1907-doze-cantos-do-cigano": {
+  "titulo": "Os doze cantos do cigano",
+  "autor": "Kostis Palamas",
+  "textoMdx": "Long poem by Kostis Palamas published in 1907. He refashions Greek history, mythology and philosophy and expresses national suffering and longings in a language close to the speech of the people. The book came out in the reign of George I, five years before the capture of Thessaloniki."
+ },
+ "o:grc-1910-flauta-do-rei": {
+  "titulo": "A flauta do rei",
+  "autor": "Kostis Palamas",
+  "textoMdx": "Long poem by Kostis Palamas published in 1910, three years after Os doze cantos do cigano. Again he fuses Greek history and myth in the demotic language and treats national longings. The book came out two years before the capture of Thessaloniki, still in the reign of George I."
+ },
+ "o:grc-1935-mitistorema": {
+  "titulo": "Mitistorema",
+  "autor": "Giorgos Seferis",
+  "textoMdx": "Sequence of 24 short poems by Giorgos Seferis, published in 1935. It transposes the myths of the Odyssey into the idiom of the present. Seferis, born in Smyrna in 1900 and a diplomat since 1926, writes in the Generation of the 1930s, after the loss of Asia Minor and before Metaxas's dictatorship."
+ },
+ "o:grc-1938-odisseia": {
+  "titulo": "The Odyssey: A Modern Sequel",
+  "autor": "Nikos Kazantzakis",
+  "textoMdx": "Epic by Nikos Kazantzakis published in 1938, with 33,333 verses, a sequel to the Homeric poem. Born in Heraklion, in a Crete still Ottoman, he had settled in Aegina before the war. The poem came out under Metaxas's dictatorship, two years after it began and three before the occupation of Athens."
+ },
+ "o:grc-1940-orientacoes": {
+  "titulo": "Orientações",
+  "autor": "Odysseas Elytis",
+  "textoMdx": "Collection by Odysseas Elytis published in 1940, with what he had written up to then. Born in Heraklion in 1911, he published in Nea Grammata, the journal of the Generation of the 1930s, and read French surrealism, especially Paul Éluard. The book came out in the last year before the occupation of Athens."
+ },
+ "o:grc-1946-zorba": {
+  "titulo": "Zorba the Greek",
+  "autor": "Nikos Kazantzakis",
+  "textoMdx": "Narrated by an intellectual who goes to Crete to reopen a lignite mine, the novel sets against him Zorba, a free and exuberant laborer. It came out in Athens in 1946, shortly after the occupation and the resistance, when Greece was entering civil war."
+ },
+ "o:grc-1947-tordo": {
+  "titulo": "Tordo",
+  "autor": "Giorgos Seferis",
+  "textoMdx": "Long poem by Giorgos Seferis published in 1947. It continues the themes of Mitistorema, from 1935: the Greek past in the present and the Odyssey as a source of images. It came out three years after his return to liberated Athens in 1944, with the country already in the civil war, which lasted until 1949."
+ },
+ "o:grc-1955-diario-de-bordo-iii": {
+  "titulo": "Diário de bordo III",
+  "autor": "Giorgos Seferis",
+  "textoMdx": "Third logbook by Giorgos Seferis, published in 1955. It takes up the themes of Mitistorema: the Greek past in the present and the Odyssey as a reserve of images. That year he was minister in Lebanon, Syria, Jordan and Iraq, between the end of the civil guerrilla war and the colonels' coup."
+ },
+ "o:grc-1959-digno-e": {
+  "titulo": "Axion Esti",
+  "autor": "Odysseas Elytis",
+  "textoMdx": "Long poem by Odysseas Elytis published in 1959, after almost fifteen years without a new book. The lyric self traverses what he is and what the country is. Mikis Theodorakis set the text to music, and it circulated widely from then on, between the civil war and the colonels' dictatorship."
+ },
+ "o:grc-1991-elegias-de-oxopetra": {
+  "titulo": "As elegias de Oxópetra",
+  "autor": "Odysseas Elytis",
+  "textoMdx": "Collection of elegies by Odysseas Elytis published in 1991, twelve years after the Nobel Prize for Literature. Born in Heraklion in 1911, he had published To Axion Esti in 1959, later set to music by Mikis Theodorakis. The elegies came out in the Third Republic, with the colonels out of power since 1974."
  }
 }

@@ -1,0 +1,37 @@
+{
+ "o:ind-0300-arthashastra": {
+  "titulo": "Arthashastra",
+  "autor": "Kautilya (atribuido)",
+  "textoMdx": "Tratado sánscrito de gobierno atribuido a Kautilya, ministro vinculado al imperio maurya. La datación es debatida y va desde finales del siglo IV a. C. hasta los primeros siglos de la era cristiana; el texto describe impuestos, espionaje, ciudades y derecho en un reino grande y centralizado."
+ },
+ "o:ind-0400-shakuntala": {
+  "titulo": "Shakuntala",
+  "autor": "Kalidasa",
+  "textoMdx": "Drama sánscrito sobre el rey Dushyanta y la joven Shakuntala, atribuido a Kalidasa, poeta vinculado a la corte gupta. La fecha de composición es incierta, hacia el siglo V; la obra muestra el teatro cortesano en un período en que los reyes patrocinaban las letras sánscritas."
+ },
+ "o:ind-1574-ramcharitmanas": {
+  "titulo": "O lago de feitos de Rama",
+  "autor": "Tulsidas",
+  "textoMdx": "Poema sobre Rama escrito por Tulsidas a partir de 1574 en awadhi, lengua del norte de la India, y no en sánscrito. Vuelve a contar la epopeya de Valmiki para la devoción popular en el tiempo del emperador Akbar, cuando la corte mogol escribía en persa."
+ },
+ "o:ind-1910-gitanjali": {
+  "titulo": "Ofrenda lírica",
+  "autor": "Rabindranath Tagore",
+  "textoMdx": "Colección de poemas en bengalí de Rabindranath Tagore, publicada en 1910 y traducida por el propio autor al inglés en 1912. Le valió el Nobel de 1913 y muestra la poesía religiosa bengalí en la época en que Calcuta era la capital del Raj británico."
+ },
+ "o:ind-1936-godaan": {
+  "titulo": "A doação da vaca",
+  "autor": "Premchand",
+  "textoMdx": "Novela en hindi sobre un campesino del norte de la India que se endeuda tratando de comprar una vaca. Publicada en 1936, año de la muerte de Premchand, muestra la deuda, la casta y el latifundio en el campo bajo el dominio británico."
+ },
+ "o:ind-1981-midnights-children": {
+  "titulo": "Los hijos de la medianoche",
+  "autor": "Salman Rushdie",
+  "textoMdx": "Novela sobre niños nacidos a medianoche de la independencia, en 1947. Publicada en 1981, cuenta la historia de la India y de Pakistán desde la partición hasta el estado de emergencia de 1975 a 1977, por la mirada de una generación nacida con el país."
+ },
+ "o:ind-1997-god-of-small-things": {
+  "titulo": "El dios de las pequeñas cosas",
+  "autor": "Arundhati Roy",
+  "textoMdx": "Novela ambientada en Ayemenem, en Kerala, sobre una familia cristiana siríaca y la relación prohibida entre Ammu y Velutha, un dalit. Publicada en 1997, con el Booker de ese año, expone las reglas de casta y de clase del sur de la India de los años 1960."
+ }
+}

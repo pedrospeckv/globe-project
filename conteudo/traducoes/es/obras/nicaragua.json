@@ -1,0 +1,42 @@
+{
+ "o:nic-1888-azul": {
+  "titulo": "Azul...",
+  "autor": "Rubén Darío",
+  "textoMdx": "Libro de cuentos, crónicas y versos que Rubén Darío publicó en Valparaíso, Chile, donde vivía. La crítica lo señala como el libro que dio inicio al modernismo hispanoamericano. Salió en julio de 1888, con ayuda de dos amigos chilenos."
+ },
+ "o:nic-1896-prosas-profanas": {
+  "titulo": "Prosas profanas",
+  "autor": "Rubén Darío",
+  "textoMdx": "Libro de poemas publicado en Buenos Aires, con 33 poemas en la primera edición y otros 21 agrupados después. Trae el simbolismo francés y una métrica nueva, y la crítica suele señalarlo como el apogeo del modernismo de Darío."
+ },
+ "o:nic-1918-cidade-tropical": {
+  "titulo": "Cidade tropical e outros poemas",
+  "autor": "Salomón de la Selva",
+  "textoMdx": "Poemas en inglés de Salomón de la Selva, publicados en 1918 por John Lane, en Nueva York y en Londres. Hablan de León y de una casa de la ciudad que los filibusteros quemaron en 1860, y traen un poema sobre la entrada de Estados Unidos en la guerra europea. Los marines estaban en el país desde 1912."
+ },
+ "o:nic-1930-sangue-no-tropico": {
+  "titulo": "Sangue no trópico",
+  "autor": "Hernán Robleto",
+  "textoMdx": "Novela de Hernán Robleto. La primera edición, en Madrid, por Editorial Cenit, en 1930, trae en el subtítulo la novela de la intervención yanqui en Nicaragua. El libro sale con los marines de Estados Unidos todavía en el país, ocupación iniciada en 1912."
+ },
+ "o:nic-1934-poemas-nicaraguenses": {
+  "titulo": "Poemas nicaraguenses",
+  "autor": "Pablo Antonio Cuadra",
+  "textoMdx": "Poemas de Pablo Antonio Cuadra. La edición de Santiago, por Nascimento, en 1934, fecha en el título los textos de 1930 a 1933. El volumen sale en el año en que Sandino es asesinado en Managua, al año siguiente del fin de la ocupación de los marines."
+ },
+ "o:nic-1957-hora-0": {
+  "titulo": "Hora zero",
+  "autor": "Ernesto Cardenal",
+  "textoMdx": "Poema documental sobre la dinastía Somoza y la presencia de Estados Unidos en Centroamérica, hecho con fragmentos de documentos y hechos de la historia de la región. Salió en la Revista Mexicana de Literatura en 1957 y en folleto en 1960, y la crítica suele tratarlo como hito de la poesía documental de Cardenal."
+ },
+ "o:nic-1988-la-mujer-habitada": {
+  "titulo": "A mulher habitada",
+  "autor": "Gioconda Belli",
+  "textoMdx": "Novela de Gioconda Belli que alterna dos épocas: una indígena del siglo XVI y una guerrillera sandinista, con la resistencia como hilo de las dos historias. Salió en 1988, con la revolución ya en el poder, y la crítica suele leerla como novela política de la década."
+ },
+ "o:nic-1998-margarita-esta-linda-la-mar": {
+  "titulo": "Margarita, está linda la mar",
+  "autor": "Sergio Ramírez",
+  "textoMdx": "Novela que parte del verso de Rubén Darío escrito en 1907 en un abanico de niña y sigue la historia de Nicaragua hasta los años de Somoza, con una conspiración para matar al dictador. Salió en 1998 y ganó ese año el Premio Alfaguara de Novela."
+ }
+}
