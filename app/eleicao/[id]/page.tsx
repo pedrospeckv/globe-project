@@ -7,10 +7,36 @@ import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { ParagrafoDeLeitura, Prosa } from "@/components/conteudo/Prosa";
 import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
-import { ROTULO_DA_SITUACAO } from "@/lib/conteudo/eleicao";
-import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { ROTULO_DA_SITUACAO, type SituacaoDaCandidatura } from "@/lib/conteudo/eleicao";
+import { Data } from "@/components/i18n/Data";
+import { L } from "@/components/i18n/L";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
+
+/**
+ * Os rótulos de situação em inglês e espanhol.
+ *
+ * Só os dois idiomas de fora ficam aqui: o português continua vindo de
+ * `ROTULO_DA_SITUACAO`, no módulo da entidade, para a tela e o validador nunca
+ * discordarem sobre o que cada estado quer dizer. A distinção que importa —
+ * protocolado ≠ deferido, deferido ≠ elegível — está na escolha das palavras e
+ * não pode se perder na tradução.
+ */
+const SITUACAO_EN: Record<SituacaoDaCandidatura, string> = {
+  "registro-protocolado": "registration filed",
+  "registro-deferido": "registration granted",
+  "registro-indeferido": "registration denied",
+  "registro-impugnado": "registration challenged",
+  renuncia: "withdrawal",
+};
+
+const SITUACAO_ES: Record<SituacaoDaCandidatura, string> = {
+  "registro-protocolado": "registro presentado",
+  "registro-deferido": "registro admitido",
+  "registro-indeferido": "registro rechazado",
+  "registro-impugnado": "registro impugnado",
+  renuncia: "renuncia",
+};
 
 export async function generateStaticParams() {
   const acervo = await carregarAcervo(RAIZ);
@@ -60,7 +86,11 @@ export default async function EleicaoPage({
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-12 md:mb-16">
           <p className="font-mono text-sm tracking-wider text-amber-500">
-            ELEIÇÃO · {eleicao.cargo.toUpperCase()}
+            <L
+              pt={`ELEIÇÃO · ${eleicao.cargo.toUpperCase()}`}
+              en={`ELECTION · ${eleicao.cargo.toUpperCase()}`}
+              es={`ELECCIÓN · ${eleicao.cargo.toUpperCase()}`}
+            />
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {eleicao.titulo}
@@ -68,21 +98,36 @@ export default async function EleicaoPage({
 
           <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 border-y border-zinc-800 py-5 sm:grid-cols-4">
             {[
-              ["1º TURNO", rotuloDeData(eleicao.primeiroTurno)],
-              ["2º TURNO", eleicao.segundoTurno && rotuloDeData(eleicao.segundoTurno)],
-              [
-                "PRAZO DE REGISTRO",
-                eleicao.prazoDeRegistro && rotuloDeData(eleicao.prazoDeRegistro),
-              ],
-              ["CHAPAS", String(eleicao.chapas.length)],
+              {
+                chave: "primeiroTurno",
+                rotulo: <L pt="1º TURNO" en="1st ROUND" es="1.ª VUELTA" />,
+                valor: <Data v={eleicao.primeiroTurno} />,
+              },
+              {
+                chave: "segundoTurno",
+                rotulo: <L pt="2º TURNO" en="2nd ROUND" es="2.ª VUELTA" />,
+                valor: eleicao.segundoTurno && <Data v={eleicao.segundoTurno} />,
+              },
+              {
+                chave: "prazoDeRegistro",
+                rotulo: (
+                  <L pt="PRAZO DE REGISTRO" en="FILING DEADLINE" es="PLAZO DE REGISTRO" />
+                ),
+                valor: eleicao.prazoDeRegistro && <Data v={eleicao.prazoDeRegistro} />,
+              },
+              {
+                chave: "chapas",
+                rotulo: <L pt="CHAPAS" en="TICKETS" es="FÓRMULAS" />,
+                valor: String(eleicao.chapas.length),
+              },
             ]
-              .filter(([, valor]) => valor)
-              .map(([rotulo, valor]) => (
-                <div key={rotulo}>
+              .filter((x) => x.valor)
+              .map((x) => (
+                <div key={x.chave}>
                   <dt className="font-mono text-[10px] tracking-widest text-zinc-600">
-                    {rotulo}
+                    {x.rotulo}
                   </dt>
-                  <dd className="mt-1 font-serif text-2xl text-zinc-100">{valor}</dd>
+                  <dd className="mt-1 font-serif text-2xl text-zinc-100">{x.valor}</dd>
                 </div>
               ))}
           </dl>
@@ -94,8 +139,14 @@ export default async function EleicaoPage({
 
         <section className="mb-16 md:mb-20">
           <CabecalhoDeSecao
-            titulo="As chapas"
-            contador={`${eleicao.chapas.length} · EM ORDEM ALFABÉTICA`}
+            titulo={<L pt="As chapas" en="The tickets" es="Las fórmulas" />}
+            contador={
+              <L
+                pt={`${eleicao.chapas.length} · EM ORDEM ALFABÉTICA`}
+                en={`${eleicao.chapas.length} · IN ALPHABETICAL ORDER`}
+                es={`${eleicao.chapas.length} · EN ORDEN ALFABÉTICO`}
+              />
+            }
           />
 
           {/*
@@ -104,9 +155,11 @@ export default async function EleicaoPage({
             depois seria tarde.
           */}
           <p className="mb-4 text-sm leading-relaxed text-zinc-500">
-            A lista está em ordem alfabética pelo primeiro nome do candidato — não
-            por pesquisa, tamanho de partido ou tempo de propaganda. Todos os
-            cartões têm o mesmo tamanho pelo mesmo motivo.
+            <L
+              pt="A lista está em ordem alfabética pelo primeiro nome do candidato — não por pesquisa, tamanho de partido ou tempo de propaganda. Todos os cartões têm o mesmo tamanho pelo mesmo motivo."
+              en="The list is in alphabetical order by the candidate's first name — not by polling, party size or broadcast time. Every card is the same size for the same reason."
+              es="La lista está en orden alfabético por el primer nombre del candidato — no por encuestas, tamaño de partido ni tiempo de propaganda. Todas las tarjetas tienen el mismo tamaño por el mismo motivo."
+            />
           </p>
 
           {/*
@@ -120,9 +173,11 @@ export default async function EleicaoPage({
           */}
           {eleicao.chapas.every((c) => c.foto) && (
             <p className="mb-8 text-sm leading-relaxed text-zinc-500">
-              Os retratos são os que cada candidato entregou ao tribunal no
-              registro: mesma origem, mesmo enquadramento, mesmo tamanho para
-              todos. Não houve escolha de foto a fazer, que é a intenção.
+              <L
+                pt="Os retratos são os que cada candidato entregou ao tribunal no registro: mesma origem, mesmo enquadramento, mesmo tamanho para todos. Não houve escolha de foto a fazer, que é a intenção."
+                en="The portraits are the ones each candidate filed with the court: same origin, same framing, same size for everyone. There was no choice of photo to make, which is the point."
+                es="Los retratos son los que cada candidato entregó al tribunal en el registro: mismo origen, mismo encuadre, mismo tamaño para todos. No hubo elección de foto que hacer, que es la intención."
+              />
             </p>
           )}
 
@@ -188,12 +243,17 @@ export default async function EleicaoPage({
 
                 {c.vice && (
                   <p className="mt-1 text-sm text-zinc-400">
-                    vice: <span className="text-zinc-300">{c.vice}</span>
+                    <L pt="vice" en="running mate" es="vicepresidente" />:{" "}
+                    <span className="text-zinc-300">{c.vice}</span>
                   </p>
                 )}
 
                 <p className="mt-3 font-mono text-[10px] uppercase tracking-widest text-zinc-500">
-                  {ROTULO_DA_SITUACAO[c.situacao]}
+                  <L
+                    pt={ROTULO_DA_SITUACAO[c.situacao]}
+                    en={SITUACAO_EN[c.situacao]}
+                    es={SITUACAO_ES[c.situacao]}
+                  />
                 </p>
 
                 {c.nota && (
@@ -241,7 +301,8 @@ export default async function EleicaoPage({
             outro.
           */}
           <p className="mt-10 font-mono text-[10px] tracking-widest text-zinc-600">
-            LISTA CONFERIDA EM {rotuloDeData(eleicao.conferidoEm)}
+            <L pt="LISTA CONFERIDA EM" en="LIST CHECKED ON" es="LISTA VERIFICADA EL" />{" "}
+            <Data v={eleicao.conferidoEm} />
           </p>
       </div>
     </main>
