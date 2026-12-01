@@ -18,7 +18,7 @@ import path from "node:path";
  * escape daqui quebra o `pnpm validar` em vez de aparecer publicada.
  */
 
-const DESTINO = path.join(process.cwd(), "conteudo", "notas");
+const DESTINO = path.join(process.cwd(), "conteudo", "privado", "notas");
 
 /**
  * Extensões de anexo que o cofre embute.

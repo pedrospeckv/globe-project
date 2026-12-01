@@ -8,6 +8,17 @@ import { indexarAlvos } from "./ligacoes";
 
 const acervo = await carregarAcervo(path.join(process.cwd(), "conteudo"));
 
+/*
+ * As anotações pessoais moram em conteudo/privado/ (fora do git): numa cópia limpa do
+ * repositório o acervo não tem nota nenhuma, e é assim que o site público é. Os testes
+ * abaixo que olham notas REAIS só rodam onde elas existem (a máquina de quem as tem);
+ * o comportamento em si é coberto com notas de mentira.
+ */
+const TEM_NOTAS = acervo.notas.length > 0;
+
+const nota = (id: string, titulo: string, alvos: string[]) =>
+  Nota.parse({ id, titulo, pasta: "P", corpo: "texto", atualizadaEm: "2025-01-01", alvos });
+
 describe("Nota", () => {
   it("recusa nota vazia — rascunho não vira publicação", () => {
     const r = Nota.safeParse({
@@ -33,7 +44,20 @@ describe("Nota", () => {
   });
 });
 
-describe("notas importadas do cofre", () => {
+describe("notasDoAlvo", () => {
+  const notas = [nota("b", "Zebra", ["RUS", "FRA"]), nota("a", "Ábaco", ["RUS"]), nota("c", "Outra", ["FRA"])];
+
+  it("devolve em ordem alfabética e só as do alvo", () => {
+    const titulos = notasDoAlvo(notas, "RUS").map((n) => n.titulo);
+    expect(titulos).toEqual(["Ábaco", "Zebra"]);
+  });
+
+  it("alvo sem nota devolve lista vazia, não erro", () => {
+    expect(notasDoAlvo(notas, "alvo-inexistente")).toEqual([]);
+  });
+});
+
+describe.skipIf(!TEM_NOTAS)("anotações locais (conteudo/privado)", () => {
   it("o acervo tem notas, e nenhuma vazia", () => {
     expect(acervo.notas.length).toBeGreaterThan(0);
     for (const n of acervo.notas) expect(n.corpo.length).toBeGreaterThan(0);
@@ -47,27 +71,9 @@ describe("notas importadas do cofre", () => {
     }
   });
 
-  it("a nota de Joana d'Arc encontra a figura que já existia", () => {
-    const joana = acervo.notas.find((n) => n.id === "historia-de-joana-d-arc");
-    expect(joana?.alvos).toContain("joana-darc");
-    expect(notasDoAlvo(acervo.notas, "joana-darc").map((n) => n.id)).toContain(
-      "historia-de-joana-d-arc"
-    );
-  });
-
-  it("notasDoAlvo devolve em ordem alfabética e só as do alvo", () => {
-    const daRussia = notasDoAlvo(acervo.notas, "RUS");
-    expect(daRussia.length).toBeGreaterThan(1);
-    const titulos = daRussia.map((n) => n.titulo);
-    expect(titulos).toEqual([...titulos].sort((a, b) => a.localeCompare(b, "pt-BR")));
-    for (const n of daRussia) expect(n.alvos).toContain("RUS");
-  });
-
-  it("alvo sem nota devolve lista vazia, não erro", () => {
-    expect(notasDoAlvo(acervo.notas, "alvo-inexistente")).toEqual([]);
-  });
-
   it("nenhuma nota publicada veio de fora da triagem", async () => {
+    const fsx = await import("node:fs");
+    if (!fsx.existsSync(path.join(process.cwd(), "conteudo", "privado", "selecao-obsidian.json"))) return;
     /*
      * Leitura e Podcast misturam estudo histórico com saúde, negócios, fé
      * pessoal e anotações sobre conversas de terceiros nomeados. Só entra o
@@ -77,7 +83,7 @@ describe("notas importadas do cofre", () => {
     const fs = await import("node:fs/promises");
     const { titulos } = JSON.parse(
       await fs.readFile(
-        path.join(process.cwd(), "scripts", "selecao-obsidian.json"),
+        path.join(process.cwd(), "conteudo", "privado", "selecao-obsidian.json"),
         "utf8"
       )
     );
@@ -97,7 +103,7 @@ describe("notas importadas do cofre", () => {
      *
      * Livro lido e resumo não escrito é estado normal e volta quando o texto
      * existir; o que não pode é o esqueleto virar página. O vínculo com o
-     * atlas fica guardado em scripts/selecao-obsidian.json enquanto isso.
+     * atlas fica guardado em conteudo/privado/selecao-obsidian.json enquanto isso.
      */
     for (const n of acervo.notas) {
       const util = n.corpo

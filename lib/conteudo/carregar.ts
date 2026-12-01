@@ -16,6 +16,20 @@ import { Conexao } from "./conexao";
 import { Obra } from "./obra";
 import type { Acervo } from "./integridade";
 
+/**
+ * As anotações: as do acervo (`notas/`) e as PRIVADAS (`privado/notas/`).
+ *
+ * A pasta `conteudo/privado/` é ignorada pelo git: nada do que está nela vai para o
+ * repositório nem para o site publicado. Na máquina de quem a tem, as anotações
+ * aparecem no atlas local como qualquer outra — é o jeito de usar o atlas com notas
+ * próprias sem publicá-las. Ver `docs/notas-privadas.md`.
+ */
+async function lerNotas(raiz: string) {
+  const publicas = await lerJsonDoDiretorio(path.join(raiz, "notas"), Nota);
+  const privadas = await lerJsonDoDiretorio(path.join(raiz, "privado", "notas"), Nota);
+  return [...publicas, ...privadas];
+}
+
 async function lerJsonDoDiretorio<T extends z.ZodTypeAny>(
   dir: string,
   schema: T
@@ -87,7 +101,7 @@ export async function carregarAcervo(raiz: string): Promise<Acervo> {
     lerJsonDoDiretorio(path.join(raiz, "eventos"), Evento),
     lerJsonDoDiretorio(path.join(raiz, "episodios"), Episodio),
     lerJsonDoDiretorio(path.join(raiz, "eleicoes"), Eleicao),
-    lerJsonDoDiretorio(path.join(raiz, "notas"), Nota),
+    lerNotas(raiz),
     lerJsonDoDiretorio(path.join(raiz, "ilhas"), Ilha),
     lerJsonDoDiretorio(path.join(raiz, "nacoes"), Nacao),
     lerJsonDoDiretorio(path.join(raiz, "conexoes"), Conexao),

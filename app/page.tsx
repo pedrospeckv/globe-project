@@ -14,7 +14,7 @@ export default async function Home() {
       <BarraDoTopo
         largura="max-w-[1700px]"
         links={[
-          { href: "/biblioteca", rotulo: "Biblioteca" },
+          ...(acervo.notas.some((n) => n.livro) ? [{ href: "/biblioteca", rotulo: "Biblioteca" }] : []),
           { href: "/sobre", rotulo: "Sobre" },
         ]}
       />

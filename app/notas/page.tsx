@@ -16,6 +16,26 @@ export default async function NotasPage() {
   const alvos = indexarAlvos(acervo);
   const cobertura = coberturaDeNotas(acervo);
 
+  if (acervo.notas.length === 0) {
+    return (
+      <main className="min-h-screen bg-zinc-950 text-zinc-100">
+        <BarraDoTopo largura="max-w-2xl" voltar={{ href: "/", rotulo: "globo" }} />
+        <div className="mx-auto max-w-2xl space-y-6 px-6 py-12 md:py-20">
+          <h1 className="font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
+            <L pt="Anotações" en="Notes" es="Anotaciones" />
+          </h1>
+          <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
+            <L
+              pt="O acervo público não tem anotações pessoais. Quem usa o atlas pode manter as suas em conteudo/privado/, uma pasta fora do git que só aparece na própria máquina: docs/notas-privadas.md explica como."
+              en="The public collection has no personal notes. Anyone using the atlas can keep their own in conteudo/privado/, a folder outside git that only shows up on their own machine: docs/notas-privadas.md explains how."
+              es="El acervo público no tiene anotaciones personales. Quien usa el atlas puede guardar las suyas en conteudo/privado/, una carpeta fuera de git que solo aparece en la propia máquina: docs/notas-privadas.md explica cómo."
+            />
+          </p>
+        </div>
+      </main>
+    );
+  }
+
   const porPasta = new Map<string, typeof acervo.notas>();
   for (const n of [...acervo.notas].sort((a, b) =>
     a.titulo.localeCompare(b.titulo, "pt-BR")

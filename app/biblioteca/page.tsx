@@ -39,6 +39,26 @@ export default async function BibliotecaPage() {
   const alvos = indexarAlvos(acervo);
   const estante = livros(acervo.notas);
 
+  if (estante.length === 0) {
+    return (
+      <main className="min-h-screen bg-zinc-950 text-zinc-100">
+        <BarraDoTopo largura="max-w-3xl" voltar={{ href: "/", rotulo: "globo" }} />
+        <div className="mx-auto max-w-3xl space-y-6 px-6 py-12 md:py-20">
+          <h1 className="font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
+            <L pt="Biblioteca" en="Library" es="Biblioteca" />
+          </h1>
+          <p className="text-sm leading-relaxed text-zinc-400 [text-wrap:pretty]">
+            <L
+              pt="Ainda não há livros na estante. Uma nota de livro entra por contribuição, ligada aos países de que o livro trata: o molde e um exemplo completo estão em docs/exemplos/livros."
+              en="There are no books on the shelf yet. A book note comes in by contribution, linked to the countries the book is about: the template and a full example are in docs/exemplos/livros."
+              es="Todavía no hay libros en la estantería. Una nota de libro entra por contribución, vinculada a los países de que trata el libro: la plantilla y un ejemplo completo están en docs/exemplos/livros."
+            />
+          </p>
+        </div>
+      </main>
+    );
+  }
+
   const paginas = estante.reduce((n, x) => n + (x.livro?.paginas ?? 0), 0);
   const semDossie = estante.filter((n) => n.alvos.length === 0);
 

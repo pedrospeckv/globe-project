@@ -34,7 +34,7 @@ Três consequências práticas:
 | **um país novo** | `conteudo/paises/` | escrever muito, programar quase nada |
 | um período novo num país que já existe | `conteudo/paises/<pais>.json` | menor ainda |
 | corrigir erro de fato, com fonte ([abrir issue](https://github.com/pedrospeckv/globe-project/issues/new?template=erro-de-fato.yml)) | qualquer lugar | pequena |
-| nota, figura, evento, ilha | `conteudo/notas/`, `figuras/`, ... | pequena |
+| nota de livro, figura, evento, ilha | `conteudo/notas/`, `figuras/`, ... (molde de nota de livro: `docs/exemplos/livros/`) | pequena |
 | fatia de fronteira de uma data que falta | `conteudo/fatias/` | precisa de base real, ver abaixo |
 | mapa, interface, desempenho | `lib/geo/`, `components/` | precisa de TypeScript |
 
@@ -134,3 +134,8 @@ conseguir, não vai contribuir aqui.
 Ao abrir um PR você concorda em licenciar o que enviou sob as licenças do projeto:
 **MIT** para código, **CC BY-SA 4.0** para texto e geometria. Ver
 [`LICENSE-CONTEUDO.md`](LICENSE-CONTEUDO.md).
+
+## Anotações pessoais
+
+Anotações suas (de estudo, do Obsidian, etc.) **não vão para o repositório**: ficam em `conteudo/privado/`, pasta ignorada pelo git
+que só aparece na sua máquina. Ver [`docs/notas-privadas.md`](docs/notas-privadas.md).

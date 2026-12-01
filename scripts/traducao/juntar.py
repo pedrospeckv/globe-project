@@ -37,7 +37,7 @@ for tipo_de_ficha, prefixo in (("nacoes", "n"), ("episodios", "ep"), ("figuras",
     for f in glob.glob(os.path.join(repo, "conteudo", tipo_de_ficha, "*.json")):
         arquivo_de[f"{prefixo}:{json.load(open(f))['id']}"] = (tipo_de_ficha, os.path.basename(f))
 
-for f in glob.glob(os.path.join(repo, "conteudo", "notas", "*.json")):
+for f in glob.glob(os.path.join(repo, "conteudo", "notas", "*.json")) + glob.glob(os.path.join(repo, "conteudo", "privado", "notas", "*.json")):
     arquivo_de[f"no:{json.load(open(f))['id']}"] = ("notas", os.path.basename(f))
 for f in glob.glob(os.path.join(repo, "conteudo", "conexoes", "*.json")):
     for c in json.load(open(f)):
@@ -65,7 +65,9 @@ for lote in sorted(glob.glob(os.path.join(pasta, "lote-*.json"))):
 
 for lang, arquivos in saida.items():
     for (tipo, arq), unidades in arquivos.items():
-        destino = os.path.join(repo, "conteudo", "traducoes", lang, tipo)
+        # anotações são pessoais: a tradução delas fica em conteudo/privado/ (fora do git)
+        base = os.path.join(repo, "conteudo", "privado") if tipo == "notas" else os.path.join(repo, "conteudo")
+        destino = os.path.join(base, "traducoes", lang, tipo)
         os.makedirs(destino, exist_ok=True)
         with open(os.path.join(destino, arq), "w", encoding="utf-8") as f:
             json.dump(dict(sorted(unidades.items())), f, ensure_ascii=False, indent=1)

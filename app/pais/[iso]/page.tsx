@@ -238,25 +238,29 @@ export default async function PaisPage({
           },
         ]
       : []),
-    {
-      chave: "livros",
-      Icone: IconeLivros,
-      titulo: <L pt="Livros" en="Books" es="Libros" />,
-      texto: (
-        <L
-          pt="O que foi lido sobre este país, com a nota de leitura de cada título."
-          en="What has been read about this country, with the reading note of each title."
-          es="Lo que se ha leído sobre este país, con la nota de lectura de cada título."
-        />
-      ),
-      href: estante.length > 0 ? "#livros" : "/biblioteca",
-      contador:
-        estante.length > 0 ? (
-          <>{estante.length} →</>
-        ) : (
-          <L pt="a biblioteca →" en="the library →" es="la biblioteca →" />
+    ...(livros(acervo.notas).length > 0
+      ? [
+      {
+        chave: "livros",
+        Icone: IconeLivros,
+        titulo: <L pt="Livros" en="Books" es="Libros" />,
+        texto: (
+          <L
+            pt="O que foi lido sobre este país, com a nota de leitura de cada título."
+            en="What has been read about this country, with the reading note of each title."
+            es="Lo que se ha leído sobre este país, con la nota de lectura de cada título."
+          />
         ),
-    },
+        href: estante.length > 0 ? "#livros" : "/biblioteca",
+        contador:
+          estante.length > 0 ? (
+            <>{estante.length} →</>
+          ) : (
+            <L pt="a biblioteca →" en="the library →" es="la biblioteca →" />
+          ),
+      },
+        ]
+      : []),
   ];
 
   const primeiro = pais.periodos[0];

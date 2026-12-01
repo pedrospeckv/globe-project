@@ -96,6 +96,8 @@ export function carregarTraducoes(raiz: string): Promise<Traducoes> {
           ...(await lerPasta(path.join(base, "episodios"))),
           ...(await lerPasta(path.join(base, "figuras"))),
           ...(await lerPasta(path.join(base, "notas"))),
+          // as traduções das anotações privadas moram junto delas (conteudo/privado/, fora do git)
+          ...(await lerPasta(path.join(raiz, "privado", "traducoes", l, "notas"))),
           ...(await lerPasta(path.join(base, "conexoes"))),
           ...(await lerPasta(path.join(base, "eleicoes"))),
         };

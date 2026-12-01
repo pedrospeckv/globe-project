@@ -55,7 +55,7 @@ def bloco(b):
     return u
 
 if so_notas:
-    for f in sorted(glob.glob("conteudo/notas/*.json")):
+    for f in sorted(glob.glob("conteudo/notas/*.json") + glob.glob("conteudo/privado/notas/*.json")):
         n = json.load(open(f))
         unidades.append({"id": f"no:{n['id']}", "titulo": n["titulo"], "pasta": n["pasta"], "corpo": n["corpo"]})
 if so_conexoes:
