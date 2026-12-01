@@ -1,0 +1,89 @@
+{
+ "f:lula": {
+  "textoMdx": "Metalúrgico, sindicalista, fundador del PT, derrotado tres veces antes de ser elegido, preso y luego con las condenas anuladas. Es el único brasileño que ejerció la presidencia en tres mandatos no consecutivos.",
+  "cargos": [
+   {
+    "titulo": "Presidente de la República"
+   },
+   {
+    "titulo": "Presidente de la República"
+   }
+  ],
+  "alegacoes": [
+   {
+    "enunciado": "Recibió el triplex de Guarujá como ventaja indebida pagada por la constructora OAS",
+    "nota": "Condenado en 2017 por el entonces juez Sergio Moro, llegó a cumplir 580 días de prisión. El 15/04/2021 el Pleno del STF confirmó, por 8 votos contra 3, la anulación de las acciones penales por incompetencia de la 13.ª Vara Federal de Curitiba: los hechos no tenían correlación con desvíos de Petrobras. El 23/06/2021 el Pleno confirmó, por 7 contra 4, la sospecha de parcialidad de Moro (suspeição), anulando también los actos de la fase preprocesal. El 27/01/2022 la 12.ª Vara Federal Criminal de Brasilia archivó el caso, siguiendo al MPF (Ministerio Público Federal), que señaló que las pruebas no podían reutilizarse y que los delitos estaban prescritos. Ninguna de estas decisiones se pronunció sobre el fondo de la acusación: la anulación por vicio de competencia y por parcialidad del juzgador no es absolución, así como no es confirmación de los hechos."
+   },
+   {
+    "enunciado": "Recibió reformas en la casa de campo de Atibaia como ventaja indebida de constructoras",
+    "nota": "La acción fue anulada en 2021 cuando el ministro Gilmar Mendes extendió al caso los efectos de la parcialidad de Moro. Remitidos los autos a la Justicia Federal del DF, el MPF ratificó la denuncia, pero la jueza Pollyanna Alves la rechazó, reconociendo la prescripción de la pretensión acusatoria: Lula tiene más de 70 años, condición que reduce el plazo a la mitad conforme al artículo 115 del Código Penal. El 30/07/2025 la 10.ª Turma del TRF-1 mantuvo el rechazo, por unanimidad. La extinción por plazo no afirma ni niega que los hechos hayan ocurrido."
+   }
+  ],
+  "trajetoria": [
+   {
+    "titulo": "Caetés, y el «pau-de-arara»",
+    "textoMdx": "Nació en octubre de 1945 en Caetés, entonces distrito de Garanhuns, en el Agreste de Pernambuco, séptimo de ocho hijos de campesinos sin tierra propia. El padre ya se había ido al Sudeste antes de que él naciera.\n\nEn 1952, a los siete años, hizo con su madre y sus hermanos el viaje de trece días en «pau-de-arara» hasta Santos. **La trayectoria comienza en una estadística**: el Brasil que se industrializaba en el Sudeste era abastecido por familias como aquella, y la migración nordestina de la posguerra es el telón de fondo de buena parte de la política brasileña de las cinco décadas siguientes."
+   },
+   {
+    "titulo": "El torno, y el dedo",
+    "textoMdx": "Hizo el curso de tornero mecánico del SENAI y entró en las metalúrgicas del ABC. En un turno de noche, una prensa le arrancó el dedo meñique de la mano izquierda — el accidente que se volvió marca física y, más tarde, símbolo de campaña.\n\nLa formación técnica importa para lo que sigue: el nuevo sindicalismo del ABC nace entre obreros **calificados**, de las automotrices y de las autopartes, no entre los más pobres. Era la categoría mejor pagada de la industria brasileña, y fue la primera en parar."
+   },
+   {
+    "titulo": "Presidente del sindicato",
+    "textoMdx": "Elegido en 1975 presidente del Sindicato de los Metalúrgicos de São Bernardo do Campo y Diadema, con más del 90 % de los votos, y reelegido en 1978. La entrada en la vida sindical fue por insistencia de su hermano, y él mismo describió después la resistencia inicial.\n\nEn mayo de 1978 paró la Scania. La huelga se extendió por el ABC y rompió once años de silencio: era la primera paralización de masas desde 1968, **dentro de la dictadura y fuera de la estructura sindical que el Estado controlaba**."
+   },
+   {
+    "titulo": "El partido, y la prisión",
+    "textoMdx": "El 10 de febrero de 1980, en el Colegio Sion, en São Paulo, se fundó el Partido de los Trabajadores — reuniendo al sindicalismo del ABC, a las comunidades eclesiales de base ligadas a la Iglesia, a intelectuales y a militantes de la izquierda clandestina. Era la primera vez que un partido brasileño de masas nacía fuera del parlamento y fuera de un cuartel.\n\nEn abril, durante la huelga de 41 días, el gobierno intervino en el sindicato y detuvo a la dirección bajo la Ley de Seguridad Nacional. **Lula permaneció detenido 31 días.**",
+    "imagem": {
+     "alt": "Ficha policial mecanografiada de 1980 con fotografías de frente y perfil de Lula, huellas dactilares y datos de identificación.",
+     "legenda": "La ficha del DOPS, 1980. El documento pertenece al aparato de vigilancia política de la dictadura y registra cómo el Estado describía a quien paraba la línea de montaje."
+    }
+   },
+   {
+    "titulo": "Diputado federal más votado del país",
+    "textoMdx": "Elegido diputado federal por São Paulo en 1986 con la mayor votación del país, participó de la Asamblea Nacional Constituyente que produjo la Constitución de 1988.\n\nNo se postuló a la reelección. Fue el único mandato legislativo de su carrera: desde 1990 en adelante, todas sus candidaturas fueron al Ejecutivo.",
+    "imagem": {
+     "alt": "Lula hablando ante el micrófono en el pleno de la Cámara de Diputados, de traje, en fotografía en blanco y negro.",
+     "legenda": "Lula en el pleno de la Cámara durante su mandato de diputado federal. La foto integra la exposición por los quince años de la Constituyente, montada en 2003."
+    }
+   },
+   {
+    "titulo": "Tres derrotas seguidas",
+    "textoMdx": "En 1989, en la primera elección directa en 29 años, llegó a la segunda vuelta y perdió contra Fernando Collor por 53 % a 47 %. En 1994 y 1998 perdió contra Fernando Henrique Cardoso, ambas veces en la primera vuelta — el Plan Real había derribado una inflación de más de 2.000 % anual, y ninguna campaña podía competir con eso.\n\n**Tres derrotas en nueve años es el dato que explica 2002**: el cambio de estrategia que vino después no fue una conversión súbita, fue una conclusión aritmética."
+   },
+   {
+    "titulo": "La Carta al Pueblo Brasileño",
+    "textoMdx": "En junio de 2002, con el mercado financiero reaccionando a la posibilidad de su victoria, el candidato publicó la *Carta al Pueblo Brasileño*: compromiso de honrar contratos, mantener el superávit primario y no romper con el Fondo Monetario Internacional.\n\nFue leída como garantía por los acreedores y como retroceso por la izquierda del propio partido. En octubre ganó la segunda vuelta con **61,3 %**, la mayor votación absoluta de la historia del país hasta entonces.",
+    "imagem": {
+     "alt": "Fernando Henrique Cardoso entrega la banda presidencial a Lula en el parlatorio del Palacio del Planalto, ambos de traje, rodeados de autoridades.",
+     "legenda": "Fernando Henrique Cardoso entrega la banda a Lula en el parlatorio del Planalto, 1 de enero de 2003 — la primera transmisión de mando entre dos presidentes electos por partidos opuestos desde 1961."
+    }
+   },
+   {
+    "titulo": "Dos mandatos",
+    "textoMdx": "Bolsa Familia, creado en octubre de 2003 por la unificación de programas anteriores, llegó a más de doce millones de familias y se convirtió en referencia internacional de transferencia condicionada de ingresos. El salario mínimo subió por encima de la inflación durante los ocho años, y el desempleo bajó.\n\nEl mismo período tuvo la crisis del mensalão, en 2005, que llevó a la caída del jefe de la Casa Civil y a la condena de dirigentes del partido. **Lula no fue denunciado en el caso.**\n\nDejó el cargo en diciembre de 2010 con una aprobación por encima del 80 % en las encuestas — la más alta registrada para un presidente brasileño al final del mandato.",
+    "imagem": {
+     "alt": "Lula pronunciando un discurso ante el micrófono en una ceremonia pública al aire libre, con público al fondo.",
+     "legenda": "Lula en una ceremonia de entrega de viviendas en Diadema, junio de 2005."
+    }
+   },
+   {
+    "titulo": "Quinientos ochenta días",
+    "textoMdx": "Condenado en 2017 por el entonces juez Sergio Moro en el caso del triplex de Guarujá, se entregó el 7 de abril de 2018 y permaneció detenido en la Superintendencia de la Policía Federal en Curitiba hasta el 8 de noviembre de 2019 — **580 días**. Estaba en primer lugar en las encuestas cuando su candidatura fue vetada por la Ley de la Ficha Limpa.\n\nLo que pasó con esa condena después está registrado en la sección de alegaciones de esta página, con el estado procesal de cada caso. Aquí queda solo el hecho: hubo prisión, y duró ese tiempo."
+   },
+   {
+    "titulo": "Las condenas caen",
+    "textoMdx": "En marzo de 2021 el ministro Edson Fachin anuló las condenas por incompetencia de la Vara Federal de Curitiba, y el 15 de abril el Pleno del STF confirmó la decisión por 8 votos contra 3. En junio el mismo Pleno reconoció la parcialidad de Moro.\n\n**La anulación por vicio de competencia y por parcialidad del juzgador no es absolución**, así como no es confirmación de los hechos: ninguna de las decisiones se pronunció sobre el fondo. El efecto práctico fue la devolución de los derechos políticos, y con ella la candidatura de 2022."
+   },
+   {
+    "titulo": "El tercer mandato",
+    "textoMdx": "Ganó la elección de 2022 por 50,9 % a 49,1 %, el margen más estrecho desde la redemocratización, y asumió el 1 de enero de 2023. Una semana después, miles de personas invadieron y depredaron las sedes de los tres Poderes.\n\nEs el tercer mandato de un presidente que empezó su vida pública deteniendo una línea de montaje, y el primer caso en la historia republicana de alguien que vuelve al cargo después de haber sido preso y de haber visto anuladas sus condenas.",
+    "imagem": {
+     "alt": "Lula llega al Parlamento en la ceremonia de asunción de 2023, rodeado de guardias de seguridad y fotógrafos.",
+     "legenda": "Ceremonia de asunción en el Congreso Nacional, 1 de enero de 2023."
+    }
+   }
+  ]
+ }
+}

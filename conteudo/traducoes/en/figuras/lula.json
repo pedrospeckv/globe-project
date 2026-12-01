@@ -1,0 +1,89 @@
+{
+ "f:lula": {
+  "textoMdx": "Metalworker, trade unionist and founder of the Workers' Party (PT), defeated three times before being elected, imprisoned, and later with his convictions annulled. He is the only Brazilian to hold the presidency in three non-consecutive terms.",
+  "cargos": [
+   {
+    "titulo": "President of Brazil"
+   },
+   {
+    "titulo": "President of Brazil"
+   }
+  ],
+  "alegacoes": [
+   {
+    "enunciado": "Received the Guarujá triplex as an improper benefit paid by the construction company OAS",
+    "nota": "Convicted in 2017 by then-judge Sergio Moro, he served 580 days in prison. On 15 April 2021 the Plenary of the Supreme Federal Court (STF) confirmed, by 8 votes to 3, the annulment of the criminal proceedings for lack of jurisdiction of the 13th Federal Court of Curitiba: the facts had no connection with the Petrobras diversions. On 23 June 2021 the Plenary confirmed, by 7 votes to 4, Moro's partiality, also annulling the acts of the pre-trial phase. On 27 January 2022 the 12th Federal Criminal Court of Brasília dismissed the case, following the Federal Public Prosecutor's Office (MPF), which argued that the evidence could not be reused and that the crimes were time-barred. None of these decisions ruled on the merits of the accusation: annulment for lack of jurisdiction and for the judge's partiality is neither acquittal nor confirmation of the facts."
+   },
+   {
+    "enunciado": "Received renovations at the Atibaia farm as an improper benefit from construction firms",
+    "nota": "The case was annulled in 2021 when Justice Gilmar Mendes extended to it the effects of Moro's partiality. After the case file was sent to the Federal Court of the Federal District, the MPF reaffirmed the charge, but Judge Pollyanna Alves rejected it, recognising that the claim had become time-barred: Lula is over 70 years old, a condition that halves the limitation period under article 115 of the Penal Code. On 30 July 2025 the 10th Panel of the Federal Regional Court of the 1st Region (TRF-1) unanimously upheld the rejection. The extinction on grounds of time neither affirms nor denies that the facts occurred."
+   }
+  ],
+  "trajetoria": [
+   {
+    "titulo": "Caetés, and the pau-de-arara",
+    "textoMdx": "Born in October 1945 in Caetés, then a district of Garanhuns, in the Agreste region of Pernambuco, the seventh of eight children of farm labourers who owned no land. His father had left for the Southeast before he was born.\n\nIn 1952, at the age of seven, he made the thirteen-day journey to Santos by *pau-de-arara* (open truck) with his mother and siblings. **The trajectory begins with a statistic**: the Brazil that was industrialising in the Southeast was supplied by families like that one, and the post-war migration from the Northeast is the backdrop to much of Brazilian politics over the following five decades."
+   },
+   {
+    "titulo": "The lathe, and the finger",
+    "textoMdx": "He took the machinist course at SENAI and joined the metalworks of the ABC industrial belt in São Paulo. On a night shift, a press took the little finger of his left hand — the accident that became a physical mark and, later, a campaign symbol.\n\nHis technical training matters for what follows: the new trade unionism of the ABC was born among **skilled** workers at the car assembly and auto-parts plants, not among the poorest. It was the best-paid category in Brazilian industry, and it was they who stopped first."
+   },
+   {
+    "titulo": "Union president",
+    "textoMdx": "Elected president of the Metalworkers' Union of São Bernardo do Campo and Diadema in 1975, with more than 90% of the vote, and re-elected in 1978. He entered union life at his brother's insistence, and he himself later described his initial reluctance.\n\nIn May 1978 Scania stopped work. The strike spread across the ABC region and broke eleven years of silence: it was the first mass stoppage since 1968, **inside the dictatorship and outside the union structure that the state controlled**."
+   },
+   {
+    "titulo": "The party, and the prison",
+    "textoMdx": "On 10 February 1980, at the Colégio Sion in São Paulo, the Workers' Party (PT) was founded — bringing together the ABC trade unionism, base communities linked to the Church, intellectuals and militants of the clandestine left. It was the first time a mass Brazilian party was born outside parliament and outside a barracks.\n\nIn April, during the 41-day strike, the government intervened in the union and arrested its board under the National Security Law. **Lula was held for 31 days.**",
+    "imagem": {
+     "alt": "Typewritten 1980 police record card with front and profile photographs of Lula, fingerprints and identification details.",
+     "legenda": "The DOPS file, 1980. The document comes from the political surveillance apparatus of the dictatorship, and records how the state described those who stopped the assembly line."
+    }
+   },
+   {
+    "titulo": "Most-voted deputy in the country",
+    "textoMdx": "Elected federal deputy for São Paulo in 1986 with the largest vote in the country, he took part in the National Constituent Assembly that produced the 1988 Constitution.\n\nHe did not seek re-election. It was the only legislative mandate of his career: from 1990 onwards, all his candidacies were for the executive.",
+    "imagem": {
+     "alt": "Lula speaking into a microphone in the Chamber of Deputies plenary, in a suit, in a black-and-white photograph.",
+     "legenda": "Lula in the Chamber plenary during his term as federal deputy. The photo is part of the exhibition marking fifteen years of the Constituent Assembly, mounted in 2003."
+    }
+   },
+   {
+    "titulo": "Three defeats in a row",
+    "textoMdx": "In 1989, in the first direct election in 29 years, he reached the runoff and lost to Fernando Collor by 53% to 47%. In 1994 and 1998 he lost to Fernando Henrique Cardoso, both times in the first round — the Real Plan had brought inflation of more than 2,000% a year down, and no campaign could compete with that.\n\n**Three defeats in nine years is the fact that explains 2002**: the change of strategy that followed was not a sudden conversion, it was an arithmetical conclusion."
+   },
+   {
+    "titulo": "The Letter to the Brazilian People",
+    "textoMdx": "In June 2002, as the financial market reacted to the prospect of his victory, the candidate published the *Letter to the Brazilian People*: a commitment to honour contracts, maintain the primary surplus and not break with the International Monetary Fund.\n\nIt was read as a guarantee by creditors and as a retreat by the left of his own party. In October he won the runoff with **61.3%**, the largest absolute vote in the country's history up to that point.",
+    "imagem": {
+     "alt": "Fernando Henrique Cardoso hands the presidential sash to Lula at the Planalto's balcony, both in suits, surrounded by officials.",
+     "legenda": "Fernando Henrique Cardoso hands the sash to Lula at the Planalto's parlatório (balcony), 1 January 2003 — the first handover between two elected presidents from opposing parties since 1961."
+    }
+   },
+   {
+    "titulo": "Two terms",
+    "textoMdx": "The Bolsa Família programme, created in October 2003 by merging earlier schemes, reached more than 12 million families and became an international reference for conditional cash transfers. The minimum wage rose above inflation over the eight years, and unemployment fell.\n\nThe same period saw the *mensalão* scandal in 2005, which led to the fall of the Chief of Staff and the conviction of party leaders. **Lula was not charged in the case.**\n\nHe left office in December 2010 with approval above 80% in polls — the highest ever recorded for a Brazilian president at the end of a term.",
+    "imagem": {
+     "alt": "Lula speaking into a microphone at an outdoor public ceremony, with a crowd in the background.",
+     "legenda": "Lula at a ceremony handing over housing units in Diadema, June 2005."
+    }
+   },
+   {
+    "titulo": "Five hundred and eighty days",
+    "textoMdx": "Convicted in 2017 by then-judge Sergio Moro in the Guarujá triplex case, he surrendered on 7 April 2018 and was held at the Federal Police Superintendency in Curitiba until 8 November 2019 — **580 days**. He was leading the polls when his candidacy was blocked under the Ficha Limpa (Clean Record) Law.\n\nWhat happened to that conviction afterwards is recorded in the allegations section of this page, with the procedural status of each case. Here only the fact is stated: there was imprisonment, and it lasted that long."
+   },
+   {
+    "titulo": "The convictions fall",
+    "textoMdx": "In March 2021 Justice Edson Fachin annulled the convictions for lack of jurisdiction of the Federal Court in Curitiba, and on 15 April the STF Plenary upheld the decision by 8 votes to 3. In June the same Plenary recognised Moro's partiality.\n\n**Annulment for lack of jurisdiction and for the judge's partiality is neither acquittal nor confirmation of the facts**: none of the decisions ruled on the merits. The practical effect was the restoration of his political rights, and with it the 2022 candidacy."
+   },
+   {
+    "titulo": "The third term",
+    "textoMdx": "He won the 2022 election by 50.9% to 49.1%, the narrowest margin since redemocratisation, and took office on 1 January 2023. A week later, thousands of people invaded and vandalised the headquarters of the three branches of government.\n\nIt is the third term of a president who began his public life by stopping an assembly line, and the first case in republican history of someone returning to office after having been imprisoned and having his convictions annulled.",
+    "imagem": {
+     "alt": "Lula arrives at Parliament for the 2023 inauguration ceremony, surrounded by security guards and photographers.",
+     "legenda": "Inauguration ceremony at the National Congress, 1 January 2023."
+    }
+   }
+  ]
+ }
+}

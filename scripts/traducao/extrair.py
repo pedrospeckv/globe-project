@@ -8,12 +8,16 @@ Cada unidade é um período ou uma obra, com só os campos de texto. Chaves:
 Uso: python3 scripts/traducao/extrair.py <pasta-de-saida> [palavras-por-lote] [eventos]
 
 Com o terceiro argumento "eventos" extrai só os eventos (e:<id>: titulo, textoMdx, imagem).
+Com "fichas" extrai nações (n:<id>), episódios (ep:<id>) e figuras (f:<id>): só os campos de texto
+que aparecem na tela (nomes próprios de pessoas, ids, datas, fontes e enums ficam de fora).
 """
 import json, glob, os, sys
 
 saida = sys.argv[1]
 teto = int(sys.argv[2]) if len(sys.argv) > 2 else 5000
 so_eventos = len(sys.argv) > 3 and sys.argv[3] == "eventos"
+so_fichas = len(sys.argv) > 3 and sys.argv[3] == "fichas"
+SO_UM_TIPO = so_eventos or so_fichas
 os.makedirs(saida, exist_ok=True)
 
 def palavras(u):
@@ -31,14 +35,48 @@ if so_eventos:
             u = {"id": f"e:{e['id']}", "titulo": e["titulo"], "textoMdx": e.get("textoMdx", "")}
             if imagem(e.get("imagem")): u["imagem"] = imagem(e["imagem"])
             unidades.append(u)
-for f in ([] if so_eventos else sorted(glob.glob("conteudo/paises/*.json"))):
+def tem_letra(x):
+    import re
+    return bool(re.search(r"[A-Za-zÀ-ÿ]", x or ""))
+
+def bloco(b):
+    u = {}
+    if tem_letra(b.get("rotulo")): u["rotulo"] = b["rotulo"]
+    u["titulo"] = b["titulo"]; u["textoMdx"] = b.get("textoMdx", "")
+    if imagem(b.get("imagem")): u["imagem"] = imagem(b["imagem"])
+    return u
+
+if so_fichas:
+    for f in sorted(glob.glob("conteudo/nacoes/*.json")):
+        n = json.load(open(f))
+        u = {"id": f"n:{n['id']}", "nome": n["nome"], "abertura": n["abertura"]}
+        if n.get("reconhecimento"): u["reconhecimento"] = {"textoMdx": n["reconhecimento"]["textoMdx"]}
+        if n.get("legislatura"):
+            u["legislatura"] = {k: n["legislatura"][k] for k in ("nome", "nota") if n["legislatura"].get(k)}
+        unidades.append(u)
+    for f in sorted(glob.glob("conteudo/episodios/*.json")):
+        e = json.load(open(f))
+        u = {"id": f"ep:{e['id']}", "titulo": e["titulo"], "subtitulo": e["subtitulo"], "abertura": e["abertura"],
+             "blocos": [bloco(b) for b in e["blocos"]]}
+        if e.get("fecho"): u["fecho"] = e["fecho"]
+        unidades.append(u)
+    for f in sorted(glob.glob("conteudo/figuras/*.json")):
+        g = json.load(open(f))
+        u = {"id": f"f:{g['id']}"}
+        if g.get("textoMdx"): u["textoMdx"] = g["textoMdx"]
+        if g.get("cargos"): u["cargos"] = [{"titulo": c["titulo"]} for c in g["cargos"]]
+        if g.get("alegacoes"):
+            u["alegacoes"] = [{k: a[k] for k in ("enunciado", "nota") if a.get(k)} for a in g["alegacoes"]]
+        if g.get("trajetoria"): u["trajetoria"] = [bloco(b) for b in g["trajetoria"]]
+        unidades.append(u)
+for f in ([] if SO_UM_TIPO else sorted(glob.glob("conteudo/paises/*.json"))):
     for p in json.load(open(f))["periodos"]:
         u = {"id": f"p:{p['id']}", "rotulo": p["rotulo"], "regime": p["regime"], "textoMdx": p.get("textoMdx", "")}
         if p.get("entidades"):
             u["entidades"] = [{k: e[k] for k in ("nome", "regime", "textoMdx") if k in e} for e in p["entidades"]]
         if imagem(p.get("imagem")): u["imagem"] = imagem(p["imagem"])
         unidades.append(u)
-for f in ([] if so_eventos else sorted(glob.glob("conteudo/obras/*.json"))):
+for f in ([] if SO_UM_TIPO else sorted(glob.glob("conteudo/obras/*.json"))):
     for o in json.load(open(f)):
         u = {"id": f"o:{o['id']}", "titulo": o["titulo"], "autor": o["autor"], "textoMdx": o["textoMdx"]}
         if o.get("tituloOriginal"): u["tituloOriginal"] = o["tituloOriginal"]

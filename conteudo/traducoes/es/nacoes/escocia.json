@@ -1,0 +1,13 @@
+{
+ "n:escocia": {
+  "nome": "Escocia",
+  "abertura": "Reino soberano durante casi novecientos años, y nación dentro de otro Estado desde 1707. La Unión no fundió a Escocia con Inglaterra: los Actos de aquel año preservaron expresamente el derecho escocés, los tribunales escoceses y la Iglesia de Escocia. Por eso tres siglos de parlamento único no produjeron un solo país: lo que regresó en 1999 fue la cámara legislativa, y lo demás nunca se había ido.",
+  "reconhecimento": {
+   "textoMdx": "La ley creó el Parlamento Escocés según el modelo de **poderes reservados**: la cámara legisla sobre todo lo que la ley no reserve expresamente a Westminster. Lo que está escrito es la lista de reservas, no la lista de competencias, y la diferencia no es técnica: es la que separa la autonomía concedida punto por punto de la autonomía limitada por excepción.\n\nProvino de un referéndum de septiembre de 1997 que aprobó el parlamento con el 74,3 % y la potestad de variar impuestos con el 63,5 %, con una participación del 60,2 %. Ninguna de las dos preguntas fue reñida.\n\nLo que la ley **no** hace es crear la nación, y no finge hacerlo: las instituciones que sostienen la distinción escocesa son anteriores a ella, y sobrevivieron precisamente por haber sido salvaguardadas en el tratado que fusionó los parlamentos. La disputa sobre la independencia versa sobre la soberanía; la existencia de la nación no la cuestiona ninguna de las partes."
+  },
+  "legislatura": {
+   "nome": "Parlamento Escocés — Pàrlamaid na h-Alba",
+   "nota": "Reunido por primera vez el 12 de mayo de 1999; recibió sus poderes el 1 de julio. Modelo de poderes reservados desde el inicio."
+  }
+ }
+}

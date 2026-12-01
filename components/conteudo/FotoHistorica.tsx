@@ -1,4 +1,5 @@
 import type { Imagem } from "@/lib/conteudo/imagem";
+import { L } from "@/components/i18n/L";
 
 /**
  * A moldura de imagem do memorial: 16/10, borda que acende em amber no hover,
@@ -71,11 +72,11 @@ export function FotoHistorica({
         */}
         {anteriorAFotografia && (
           <p className="text-[10px] leading-relaxed text-zinc-600">
-            Período anterior à fotografia: a peça é de época, mas a imagem dela
-            é de hoje. Onde a peça é um objeto — moeda, manuscrito, escultura —,
-            a fotografia é só o meio de olhá-la; onde é um edifício ainda de pé,
-            ela mostra o prédio como está agora, com restauros e entorno que o
-            período não tinha.
+            <L
+              pt="Período anterior à fotografia: a peça é de época, mas a imagem dela é de hoje. Onde a peça é um objeto — moeda, manuscrito, escultura —, a fotografia é só o meio de olhá-la; onde é um edifício ainda de pé, ela mostra o prédio como está agora, com restauros e entorno que o período não tinha."
+              en="Period before photography: the piece is from the time, but its image is from today. Where the piece is an object — a coin, a manuscript, a sculpture — the photograph is only a way of looking at it; where it is a building still standing, it shows the building as it is now, with restorations and surroundings the period did not have."
+              es="Período anterior a la fotografía: la pieza es de época, pero su imagen es de hoy. Cuando la pieza es un objeto —una moneda, un manuscrito, una escultura—, la fotografía es solo el medio de mirarla; cuando es un edificio aún en pie, muestra el edificio tal como está ahora, con restauraciones y un entorno que el período no tenía."
+            />
           </p>
         )}
       </figcaption>

@@ -1,0 +1,82 @@
+{
+ "f:bolsonaro": {
+  "textoMdx": "Capitán del Ejército apartado de la carrera en 1988, concejal, siete mandatos como diputado federal y presidente entre 2019 y 2022. Es el primer presidente brasileño condenado penalmente por intento de golpe de Estado.",
+  "cargos": [
+   {
+    "titulo": "Presidente de la República"
+   }
+  ],
+  "alegacoes": [
+   {
+    "enunciado": "Lideró una trama para dar un golpe de Estado y abolir violentamente el Estado Democrático de Derecho",
+    "nota": "Condenado por la Primera Turma del STF en la Acción Penal 2668 a 27 años y 3 meses, por los delitos de organización criminal armada, abolición violenta del Estado Democrático de Derecho, golpe de Estado, daño calificado al patrimonio público y deterioro de patrimonio protegido. La firmeza de la condena (tránsito en julgado) fue reconocida el 25/11/2025, cuando comenzó a cumplir la pena. El 12/05/2026 la defensa presentó la Revisión Criminal 6021, distribuida al ministro Nunes Marques. La revisión criminal es una acción admisible justamente después del tránsito en julgado y no lo suspende — mientras no sea juzgada y estimada, la condena permanece firme."
+   },
+   {
+    "enunciado": "Insertó datos falsos en el sistema del Ministerio de Salud para simular vacunación contra la covid-19",
+    "nota": "La investigación se abrió en 2022 a pedido de la Policía Federal, que en marzo de 2024 imputó a Bolsonaro y a Mauro Cid por asociación criminal e inserción de datos falsos. El ministro Alexandre de Moraes archivó la indagación el 28/03/2025, atendiendo a pedido de la PGR (Procuraduría-General de la República): la legislación prohíbe recibir una denuncia basada únicamente en declaraciones de un colaborador, y no se levantaron pruebas más allá de la colaboración de Mauro Cid. El archivo por insuficiencia de prueba no equivale a refutación del hecho — nunca hubo pronunciamiento judicial sobre si la inserción ocurrió."
+   },
+   {
+    "enunciado": "Desvió joyas recibidas como regalo de Estado durante viajes oficiales",
+    "nota": "El 18/03/2026 el ministro Alexandre de Moraes determinó que la PGR presentara un nuevo dictamen, después de que la procuraduría hubiera pedido el archivo alegando una laguna legislativa. El caso no fue archivado ni denunciado: sigue en fase de manifestación de la PGR."
+   }
+  ],
+  "trajetoria": [
+   {
+    "titulo": "Glicério, y el Vale do Ribeira",
+    "textoMdx": "Nació el 21 de marzo de 1955 en Glicério, en el interior de São Paulo, hijo de un práctico de odontología sin título. La familia se mudó varias veces hasta asentarse en Eldorado, en el Vale do Ribeira — por entonces la región más pobre del estado.\n\nFue allí, siendo adolescente, donde tuvo el primer contacto con el Ejército: en 1970 la tropa rastreaba la región en busca de los sobrevivientes de la guerrilla de Carlos Lamarca. Describió después el episodio como el que lo llevó a la carrera militar."
+   },
+   {
+    "titulo": "El cuartel",
+    "textoMdx": "Se graduó en la Academia Militar das Agulhas Negras en 1977, pasó a la artillería y luego a la Escuela de Educación Física del Ejército. Sirvió como paracaidista.\n\nLa carrera fue de oficial de tropa, sin paso por la Escuela de Comando y Estado Mayor — el camino que separa a quien llega al generalato de quien no llega. Salió como capitán."
+   },
+   {
+    "titulo": "El artículo, el proceso y la absolución",
+    "textoMdx": "En septiembre de 1986 publicó en la revista *Veja* un artículo quejándose de los sueldos y sugiriendo que los oficiales estaban insatisfechos. Fue castigado con quince días de arresto.\n\nAl año siguiente la misma revista publicó que planeaba hacer explotar bombas en unidades militares para presionar por un aumento. Instaurado el Consejo de Justificación, el Ejército lo consideró culpable de transgresión; en 1988 el **Superior Tribunal Militar lo absolvió**, por mayoría, entendiendo que no había prueba del plan.\n\nLa distinción importa y suele perderse en ambas direcciones: hubo proceso, hubo castigo disciplinario por el artículo, y hubo absolución en lo referente al plan de las bombas."
+   },
+   {
+    "titulo": "Del uniforme al concejo municipal",
+    "textoMdx": "Pasó a la reserva como capitán y, semanas después, fue elegido concejal en Río de Janeiro por el PDC, con algo más de once mil votos. La candidatura se construyó sobre la notoriedad del episodio militar y sobre la agenda corporativa de los sueldos.\n\n**La base electoral quedó definida desde entonces**: las zonas de Río con mayor concentración de militares y policías."
+   },
+   {
+    "titulo": "Veintiocho años de Cámara",
+    "textoMdx": "Elegido diputado federal en 1990 y reelegido seis veces, cumplió siete mandatos consecutivos. Pasó por nueve partidos en el período.\n\nLa producción legislativa fue de las más bajas de la Casa — dos proyectos de su autoría se convirtieron en ley en veintiocho años. Lo que construyó la proyección nacional fue la palabra pública: declaraciones sobre la dictadura militar, sobre la tortura, sobre minorías y sobre adversarias, algunas de las cuales le valieron procesos.\n\nEn noviembre de 2016 el Consejo de Ética rechazó una representación contra él por elogiar al coronel Brilhante Ustra, jefe del DOI-CODI de São Paulo, durante la votación del juicio político a Dilma Rousseff.",
+    "imagem": {
+     "alt": "Jair Bolsonaro sentado en una audiencia en la Cámara de Diputados, de traje oscuro, con micrófono delante.",
+     "legenda": "Bolsonaro en una audiencia del Consejo de Ética de la Cámara de Diputados, noviembre de 2016 — en el vigésimo sexto año de mandato."
+    }
+   },
+   {
+    "titulo": "La puñalada y la elección",
+    "textoMdx": "El 6 de septiembre de 2018, en un acto de campaña en Juiz de Fora, fue apuñalado en el abdomen y pasó semanas internado. Desde entonces no participó en ningún debate televisivo.\n\nGanó la segunda vuelta con **55,1 %** frente a Fernando Haddad. El análisis de los datos electorales muestra un desplazamiento que no se explica solo por el candidato: el rechazo al PT tras la recesión de 2015-16 y el Lava Jato, la inseguridad pública y la difusión de contenido político por aplicaciones de mensajería, en un año en que su campaña televisiva tenía ocho segundos de tiempo por bloque.",
+    "imagem": {
+     "alt": "Jair Bolsonaro, recién elegido, en una reunión en el Palacio del Planalto, sentado a la mesa con autoridades.",
+     "legenda": "Bolsonaro como presidente electo, en encuentro de transición en el Planalto, 7 de noviembre de 2018."
+    }
+   },
+   {
+    "titulo": "La asunción",
+    "textoMdx": "Asumió el 1 de enero de 2019 con un gabinete de veintidós ministerios, siete de ellos ocupados por militares — la mayor presencia de uniformados en el primer nivel desde el fin de la dictadura.\n\nLos dos primeros años estuvieron marcados por una alta rotación: la Casa Civil cambió de titular cuatro veces, Salud tres, Educación tres, y el ministro de Justicia dejó el cargo en abril de 2020 acusando al presidente de interferir en la Policía Federal.",
+    "imagem": {
+     "alt": "Jair Bolsonaro de pie en el Palacio del Planalto el día de su asunción, de traje, recibiendo saludos.",
+     "legenda": "Bolsonaro en el Palacio del Planalto el día de la asunción, 1 de enero de 2019."
+    }
+   },
+   {
+    "titulo": "La pandemia",
+    "textoMdx": "Brasil registró más de setecientas mil muertes por covid-19. El gobierno defendió públicamente el uso de cloroquina, minimizó las medidas de distanciamiento y tardó en cerrar contratos de vacunas — la vacuna de Pfizer fue ofrecida en agosto de 2020 y el contrato se firmó en marzo de 2021.\n\nLa Comisión Parlamentaria de Investigación (CPI) de la Pandemia, en el Senado, concluyó en octubre de 2021 pidiendo la imputación del presidente por nueve delitos. **El informe de una CPI es un documento político e investigativo, no una decisión judicial**, y el pedido no derivó en una denuncia."
+   },
+   {
+    "titulo": "La derrota no reconocida",
+    "textoMdx": "Perdió la segunda vuelta por 50,9 % a 49,1 % y no reconoció públicamente el resultado. Dejó el país el 30 de diciembre, dos días antes de la asunción de su sucesor, y no participó de la transmisión de la banda presidencial.\n\nEl 8 de enero de 2023, miles de personas invadieron y depredaron las sedes del Congreso, del Planalto y del Supremo Tribunal Federal, tras semanas de campamentos frente a cuarteles pidiendo intervención militar."
+   },
+   {
+    "titulo": "Inelegible hasta 2030",
+    "textoMdx": "El 30 de junio de 2023, por 5 votos a 2, el Pleno del Tribunal Superior Electoral lo declaró inelegible por abuso de poder político y uso indebido de los medios de comunicación: la reunión de julio de 2022 en el Alvorada en la que presentó a embajadores extranjeros alegaciones sobre las urnas electrónicas.\n\nLa inelegibilidad corre por ocho años a partir de la elección de 2022. **Es una decisión electoral, no una condena penal** — las dos cosas corren por vías separadas, y por eso la segunda llegó después."
+   },
+   {
+    "titulo": "La condena",
+    "textoMdx": "La Primera Turma del Supremo Tribunal Federal lo condenó en la Acción Penal 2668 a 27 años y 3 meses de prisión, y la firmeza de la condena fue reconocida el 25 de noviembre de 2025, cuando comenzó a cumplir la pena.\n\nEs el primer expresidente brasileño condenado por intento de golpe de Estado. El estado procesal actual, incluida la revisión criminal presentada por la defensa, está en la sección de alegaciones de esta página — donde se mantiene actualizado con la fuente de cada etapa."
+   }
+  ]
+ }
+}

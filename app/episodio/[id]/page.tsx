@@ -9,6 +9,10 @@ import { ParagrafoDeLeitura, Prosa } from "@/components/conteudo/Prosa";
 import { BlocoNarrado } from "@/components/conteudo/BlocoNarrado";
 import { imagensDe } from "@/lib/conteudo/episodio";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
+import { L } from "@/components/i18n/L";
+import { Data } from "@/components/i18n/Data";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -38,15 +42,15 @@ export default async function EpisodioPage({
 
   const episodio = acervo.episodios.find((e) => e.id === id);
   if (!episodio) notFound();
+  /* O episódio nos três idiomas: título, abertura, blocos e fecho. As datas, as imagens e as fontes não mudam. */
+  const traducoes = await carregarTraducoes(RAIZ);
+  const ve = variantes(traducoes, `ep:${episodio.id}`, episodio);
 
   const fontes = acervo.fontes.filter((f) => episodio.fontes.includes(f.id));
   const paises = episodio.paises
     .map((iso) => acervo.paises.find((p) => p.iso === iso))
     .filter((p) => p !== undefined);
 
-  const intervalo = `${rotuloDeData(episodio.inicio)}–${
-    episodio.fim ? rotuloDeData(episodio.fim) : ""
-  }`;
 
   return (
     <main className="min-h-screen bg-zinc-950 text-zinc-100">
@@ -67,29 +71,32 @@ export default async function EpisodioPage({
 
         <header className="mt-10 mb-14 md:mb-20">
           <p className="font-mono text-sm tracking-wider text-amber-500">
-            EPISÓDIO · {intervalo}
+            <L pt="EPISÓDIO" en="EPISODE" es="EPISODIO" /> · <Data v={episodio.inicio} />–{episodio.fim ? <Data v={episodio.fim} /> : ""}
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
-            {episodio.titulo}
+            {em3(ve, (e) => e.titulo)}
           </h1>
           {episodio.subtitulo && (
             <p className="mt-5 max-w-[40ch] font-serif text-2xl italic leading-snug text-zinc-400 [text-wrap:balance]">
-              {episodio.subtitulo}
+              {em3(ve, (e) => e.subtitulo)}
             </p>
           )}
         </header>
 
         <article className="mb-16 md:mb-24">
-          <ParagrafoDeLeitura texto={episodio.abertura} alvos={alvos} capitular />
+          {em3(ve, (e) => (
+            <ParagrafoDeLeitura texto={e.abertura} alvos={alvos} capitular />
+          ))}
         </article>
 
         <section className="mb-16 md:mb-24">
           <div className="mb-10 border-b border-zinc-800 pb-4">
             <h2 className="font-serif text-3xl tracking-tight text-zinc-50 md:text-4xl">
-              Como aconteceu
+              <L pt="Como aconteceu" en="How it happened" es="Cómo ocurrió" />
             </h2>
             <p className="mt-1 font-mono text-xs tracking-widest text-amber-500/80">
-              {episodio.blocos.length} MOMENTOS · {imagensDe(episodio)} IMAGENS
+              {episodio.blocos.length} <L pt="MOMENTOS" en="MOMENTS" es="MOMENTOS" /> · {imagensDe(episodio)}{" "}
+              <L pt="IMAGENS" en="IMAGES" es="IMÁGENES" />
             </p>
           </div>
 
@@ -97,12 +104,18 @@ export default async function EpisodioPage({
             <div className="absolute left-0 top-0 bottom-0 w-px bg-zinc-800 md:left-[120px]" />
 
             <ol className="space-y-20 md:space-y-28">
-              {episodio.blocos.map((b) => (
+              {episodio.blocos.map((b, i) => (
                 <BlocoNarrado
                   key={b.id}
                   bloco={b}
                   alvos={alvos}
                   rotulo={b.rotulo ?? rotuloDeData(b.data)}
+                  variantes={{ pt: b, en: ve.en.blocos[i] ?? b, es: ve.es.blocos[i] ?? b }}
+                  rotulos={{
+                    pt: b.rotulo ?? rotuloDeData(b.data),
+                    en: ve.en.blocos[i]?.rotulo ?? rotuloDeData(b.data, "en"),
+                    es: ve.es.blocos[i]?.rotulo ?? rotuloDeData(b.data, "es"),
+                  }}
                 />
               ))}
             </ol>
@@ -119,7 +132,9 @@ export default async function EpisodioPage({
           <section className="mt-24 md:mt-32">
             <div className="mb-10 h-px bg-zinc-800" />
             <div className="max-w-3xl border-l-2 border-amber-500/60 pl-6 text-lg text-zinc-400">
-              <Prosa texto={episodio.fecho} alvos={alvos} />
+              {em3(ve, (e) => (
+                <Prosa texto={e.fecho ?? ""} alvos={alvos} />
+              ))}
             </div>
           </section>
         )}
@@ -132,10 +147,11 @@ export default async function EpisodioPage({
           pela página e não pela legenda.
         */}
         <p className="mt-16 max-w-3xl text-xs leading-relaxed text-zinc-600">
-          As imagens vêm do Wikimedia Commons, cada uma com o crédito e a licença
-          declarados na própria legenda. Pintura e gravura de época retratam o que
-          o autor quis mostrar a quem o pagava — são documento do olhar, não
-          fotografia do fato.
+          <L
+            pt="As imagens vêm do Wikimedia Commons, cada uma com o crédito e a licença declarados na própria legenda. Pintura e gravura de época retratam o que o autor quis mostrar a quem o pagava — são documento do olhar, não fotografia do fato."
+            en="The images come from Wikimedia Commons, each with its credit and licence stated in its own caption. Period paintings and engravings show what the author wanted to show whoever paid for them — they are documents of a point of view, not photographs of the fact."
+            es="Las imágenes provienen de Wikimedia Commons, cada una con su crédito y licencia declarados en su propio pie. La pintura y el grabado de época muestran lo que el autor quiso mostrar a quien le pagaba — son documentos de una mirada, no fotografías del hecho."
+          />
         </p>
       </div>
     </main>

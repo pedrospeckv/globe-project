@@ -31,7 +31,7 @@ import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { livros } from "@/lib/conteudo/nota";
 import { resumoDe } from "@/lib/conteudo/pais";
-import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
+import { carregarTraducoes, variantes, type Traducoes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
@@ -47,14 +47,23 @@ const RAIZ = path.join(process.cwd(), "conteudo");
  * alegações — o texto mais pesado e mais sensível do acervo — não atravesse
  * para o navegador só para a lista poder contá-las.
  */
-function paraGrade(figura: Figura): FiguraNaGrade {
+function paraGrade(figura: Figura, traducoes: Traducoes): FiguraNaGrade {
+  const v = variantes(traducoes, `f:${figura.id}`, figura);
   return {
     id: figura.id,
     nome: figura.nome,
     cargo: cargoMaisRecente(figura)?.titulo,
+    cargoEn: cargoMaisRecente(v.en)?.titulo,
+    cargoEs: cargoMaisRecente(v.es)?.titulo,
     alegacoes: figura.alegacoes.length,
   };
 }
+
+const COMPETENCIA_EM = {
+  primaria: { en: "with primary legislative competence", es: "con competencia legislativa primaria" },
+  delegada: { en: "with delegated powers only", es: "con poderes solo delegados" },
+  nenhuma: { en: "with no legislative competence of its own", es: "sin competencia legislativa propia" },
+} as const;
 
 export async function generateStaticParams() {
   const acervo = await carregarAcervo(RAIZ);
@@ -565,13 +574,18 @@ export default async function PaisPage({
                       {n.outrosNomes.join(" · ")}
                     </span>
                     <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500">
-                      {n.nome}
+                      {em3(variantes(traducoes, `n:${n.id}`, n), (nn) => nn.nome)}
                     </span>
                     {n.legislatura && (
                       <span className="mt-2 text-sm leading-relaxed text-zinc-400">
-                        {n.legislatura.nome}, <L pt="desde" en="since" es="desde" />{" "}
-                        <Data v={n.legislatura.desde} />,{" "}
-                        {ROTULO_COMPETENCIA[n.legislatura.competencia]}.
+                        {em3(variantes(traducoes, `n:${n.id}`, n), (nn) => nn.legislatura?.nome)},{" "}
+                        <L pt="desde" en="since" es="desde" /> <Data v={n.legislatura.desde} />,{" "}
+                        <L
+                          pt={ROTULO_COMPETENCIA[n.legislatura.competencia]}
+                          en={COMPETENCIA_EM[n.legislatura.competencia].en}
+                          es={COMPETENCIA_EM[n.legislatura.competencia].es}
+                        />
+                        .
                       </span>
                     )}
                     <span className="mt-4 font-mono text-[10px] tracking-wider text-amber-500/70">
@@ -611,10 +625,12 @@ export default async function PaisPage({
                       <Data v={e.inicio} />–{e.fim ? <Data v={e.fim} /> : ""}
                     </span>
                     <span className="mt-1 font-serif text-xl text-zinc-50 group-hover:text-amber-500">
-                      {e.titulo}
+                      {em3(variantes(traducoes, `ep:${e.id}`, e), (ep) => ep.titulo)}
                     </span>
                     {e.subtitulo && (
-                      <span className="mt-2 text-sm leading-relaxed text-zinc-400">{e.subtitulo}</span>
+                      <span className="mt-2 text-sm leading-relaxed text-zinc-400">
+                        {em3(variantes(traducoes, `ep:${e.id}`, e), (ep) => ep.subtitulo)}
+                      </span>
                     )}
                     <span className="mt-4 font-mono text-[10px] tracking-wider text-amber-500/70">
                       {e.blocos.length} <L pt="MOMENTOS" en="MOMENTS" es="MOMENTOS" /> · {imagensDe(e)}{" "}
@@ -770,7 +786,7 @@ export default async function PaisPage({
             A grade é de cliente porque a busca acontece no navegador. Atravessa
             a fronteira só o que a tela mostra — nunca as alegações inteiras.
           */
-          <GradeDeFiguras figuras={figuras.map(paraGrade)} />
+          <GradeDeFiguras figuras={figuras.map((f) => paraGrade(f, traducoes))} />
         )}
 
         {indicadores.length > 0 && (

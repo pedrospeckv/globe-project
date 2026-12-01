@@ -1,0 +1,74 @@
+{
+ "ep:brasil-holandes": {
+  "titulo": "El Brasil holandés",
+  "subtitulo": "Veinticuatro años en que el Nordeste azucarero tuvo capital protestante, sinagoga abierta, urbanismo planificado — y una compañía de accionistas en lugar del rey.",
+  "abertura": "Entre 1630 y 1654 la región más rica de la América portuguesa no era portuguesa. El Nordeste azucarero —Pernambuco, Itamaracá, Paraíba, Río Grande y, por períodos, Sergipe— fue gobernado desde Recife por una empresa privada de accionistas neerlandeses, con moneda, tribunales, una sinagoga en funcionamiento y un levantamiento científico que se convirtió en el primer tratado de historia natural de Brasil.\n\nNo fue un saqueo de paso ni una ocupación militar breve: fue un Estado, de veinticuatro años de duración, sobre un territorio que el mapa moderno dibuja como una sola cosa. Es el tipo de recorte que la línea de tiempo del atlas no puede mostrar, y por eso está aquí.",
+  "blocos": [
+   {
+    "titulo": "La Compañía cruza el Atlántico",
+    "textoMdx": "La Compañía Neerlandesa de las Indias Occidentales se crea en 1621, al final de la tregua entre España y las Provincias Unidas. Como Portugal y sus colonias estaban bajo la Corona española desde 1580, atacar Brasil era atacar a España, y el azúcar del Nordeste era el objetivo más rentable del Atlántico.\n\nLa flota llega a Salvador en mayo de 1624 y toma la ciudad. No se queda: una escuadra luso-española con más de cincuenta navíos la recupera en mayo de 1625, en la mayor operación naval enviada al Atlántico Sur hasta entonces. La Compañía concluye que se había equivocado de objetivo, no de plan.",
+    "imagem": {
+     "alt": "Grabado del siglo XVII que muestra la bahía de Salvador tomada por navíos de guerra neerlandeses, con la ciudad fortificada al fondo.",
+     "legenda": "Grabado neerlandés de la toma de Salvador, publicado en caliente, durante el episodio. Es propaganda impresa para accionistas: muestra la victoria de 1624 y no la reconquista del año siguiente."
+    }
+   },
+   {
+    "titulo": "Olinda arde, Recife queda",
+    "textoMdx": "En febrero de 1630 la Compañía vuelve, ahora contra Pernambuco, la capitanía más rica de la América portuguesa. Olinda, la sede, es tomada y luego incendiada por los propios neerlandeses: ciudad de colinas, era indefendible con pocos hombres. La administración se traslada al poblado portuario de Recife —llano, rodeado de agua, fácil de cerrar—, y es allí donde se instala el Brasil holandés.\n\nLos cinco años siguientes son una guerra de desgaste en el interior, contra ingenios que no se rinden. El territorio solo se estabiliza hacia 1635.",
+    "imagem": {
+     "alt": "Pintura de paisaje con ruinas de iglesia invadidas por la vegetación, figuras pequeñas en primer plano y el mar a lo lejos.",
+     "legenda": "Frans Post pintó las ruinas de Olinda hacia 1665, dos décadas después de haber regresado a los Países Bajos. La ruina es el tema, no el accidente: era lo que el comprador europeo quería ver."
+    }
+   },
+   {
+    "titulo": "Nassau desembarca con pintores junto a los soldados",
+    "textoMdx": "João Maurício de Nassau-Siegen gobierna de enero de 1637 a mayo de 1644, y es el motivo por el que el episodio se recuerda. Trae consigo, además de tropas, una comitiva de especialistas: los pintores Frans Post y Albert Eckhout, el médico Willem Piso, el naturalista y astrónomo Georg Marcgrave, arquitectos y cartógrafos.\n\n**La decisión no es filantropía.** Conocer el territorio —clima, enfermedades, plantas, pueblos— era condición para explotarlo, y documentar la conquista servía a la Compañía ante los accionistas en Ámsterdam. Lo que quedó de todo ello es un acervo visual y científico que ninguna otra parte de la colonia tuvo en el siglo XVII.",
+    "imagem": {
+     "alt": "Retrato al óleo de un hombre de mediana edad con armadura y banda, cabello largo, en pose formal del siglo XVII.",
+     "legenda": "Retrato pintado por Pieter Nason en 1666, más de veinte años después de que Nassau dejara Recife, cuando ya era una figura consolidada de la nobleza europea. No es el administrador de Pernambuco: es la imagen que quiso dejar después."
+    }
+   },
+   {
+    "titulo": "Mauritsstad, la ciudad diseñada antes de existir",
+    "textoMdx": "Nassau manda levantar, al otro lado del canal, en la isla de Antônio Vaz, una ciudad nueva: Mauritsstad, con trazado ortogonal, puente que la une con Recife, canales, jardín botánico, colección de animales y dos palacios —Vrijburg y Boa Vista. Es urbanismo planificado en un continente donde las ciudades crecían sobre el relieve.\n\nCasi nada quedó en pie. Los palacios fueron demolidos, el puente rehecho, y el trazado sobrevive solo en fragmentos. El proyecto entero existe hoy solo en los mapas y en los cuadros, lo que equivale a decir que nos llegó de la mano de quien lo construyó.",
+    "imagem": {
+     "alt": "Grabado panorámico del siglo XVII que muestra una ciudad portuaria con casas de techo alto, fortificaciones, puente y navíos anclados.",
+     "legenda": "Vista de Mauritsstad publicada por Joan Blaeu en 1647, grabada a partir de dibujos hechos en el lugar por Frans Post."
+    }
+   },
+   {
+    "titulo": "La tolerancia, y lo que la sostenía",
+    "textoMdx": "Bajo la Compañía, los judíos podían practicar abiertamente. La congregación Kahal Zur Israel funcionaba en Recife con sinagoga propia —la primera de las Américas—, y buena parte de sus miembros eran cristianos nuevos llegados de Portugal o de Ámsterdam que volvían públicamente al judaísmo. Los católicos mantuvieron sus iglesias, con restricciones.\n\n**Y la misma administración organizó el tráfico a gran escala.** La Compañía tomó Elmina, en la Costa del Oro, en 1637, y Luanda en 1641, con la finalidad declarada de poner los ingenios de Pernambuco al final de una cadena que controlara por completo. La libertad de culto en Recife y el comercio de personas esclavizadas en el Atlántico no son dos capítulos de este episodio: son el mismo gobierno, en los mismos años.",
+    "imagem": {
+     "alt": "Fachada de casa colonial estrecha, pintada de blanco con detalles oscuros, en una calle de caserío antiguo de Recife.",
+     "legenda": "El edificio de la Rua do Bom Jesus, antigua Rua dos Judeus, hoy. El sitio fue identificado por excavación en los años 1990, cuando se halló el baño ritual, y funciona como museo desde 2001: la fotografía es del lugar, no del edificio del siglo XVII."
+    }
+   },
+   {
+    "titulo": "Lo que quedó impreso",
+    "textoMdx": "El levantamiento de la comitiva se convirtió en libro en 1648: la *Historia Naturalis Brasiliae*, de Piso y Marcgrave —primer tratado de historia natural de Brasil, con plantas, animales, enfermedades y vocabulario indígena, y referencia en Europa durante más de un siglo. Marcgrave también levantó el mapa que Joan Blaeu grabó y publicó, el *Brasilia qua parte paret Belgis*: la representación más detallada del Nordeste hasta entonces, con ríos, villas e ingenios nombrados uno a uno.\n\n**Ese acervo es un sesgo, además de un tesoro.** Sabemos más sobre estos veinticuatro años que sobre siglos vecinos porque fue el lado neerlandés el que documentó —y documentó lo que interesaba a quien pagaba el levantamiento.",
+    "imagem": {
+     "alt": "Mapa grabado del siglo XVII del litoral nordestino de Brasil, con leyendas en latín, rosa de los vientos, navíos dibujados en el mar y cartelas decoradas.",
+     "legenda": "El mapa de Georg Marcgrave grabado por Joan Blaeu. Ejemplares suyos están en el Instituto de Estudios Brasileños de la USP, en la colección de cartografía histórica descrita por el laboratorio de la FFLCH."
+    }
+   },
+   {
+    "titulo": "La insurrección, y los primos en bandos opuestos",
+    "textoMdx": "Nassau parte en 1644, y la Compañía aprieta el cobro de las deudas de los señores de ingenio, que habían comprado propiedades a plazos. En junio de 1645 comienza la insurrección pernambucana, que reúne a propietarios endeudados, tropas portuguesas sin orden oficial de Lisboa, el tercio de Henrique Dias, formado por hombres negros, y el de Filipe Camarão, potiguar.\n\n**La guerra divide familias.** Antônio Filipe Camarão luchaba con los portugueses; su pariente Pedro Poti servía a la Compañía y había sido educado en las Provincias Unidas. En 1645 los dos intercambiaron cartas escritas en tupí, cada uno intentando llevar al otro a su lado. Las cartas sobrevivieron, y están entre los poquísimos documentos del período escritos por indígenas, y no sobre ellos.\n\nLas dos batallas de Guararapes, en abril de 1648 y febrero de 1649, deciden el campo.",
+    "imagem": {
+     "alt": "Gran pintura histórica al óleo con soldados en combate cuerpo a cuerpo, banderas en alto y humo de pólvora sobre terreno accidentado.",
+     "legenda": "La batalla de Guararapes, de Victor Meirelles, concluida en 1879 —más de dos siglos después del acontecimiento, por encargo del Imperio de Brasil. Es una pintura de fundación nacional, no un registro de la batalla."
+    }
+   },
+   {
+    "titulo": "La salida, y adónde fueron los que salieron",
+    "textoMdx": "Recife capitula en enero de 1654. La guarnición embarca, y con ella buena parte de la comunidad judía, que no tendría cómo permanecer bajo un gobierno portugués que traía de vuelta a la Inquisición. Un grupo de veintitrés personas llegó a Nueva Ámsterdam en septiembre de ese año, tras un desvío por el Caribe, y fundó allí la primera comunidad judía de América del Norte —la ciudad se convertiría en Nueva York diez años después.\n\n**Portugal conservó el territorio y, aun así, pagó por él.** El acuerdo con las Provincias Unidas, negociado a lo largo de los años siguientes, previó una indemnización en dinero y sal, saldada en cuotas durante décadas. Ganar la guerra no bastó para cerrar el asunto.",
+    "imagem": {
+     "alt": "Pintura de paisaje con un ingenio de azúcar entre palmeras, caserío bajo, figuras trabajando y colinas al fondo.",
+     "legenda": "Ingenio pintado por Frans Post. La técnica azucarera que la Compañía observó de cerca en el Nordeste reaparece luego en las colonias del Caribe, y la competencia que de ahí nace es una de las explicaciones corrientes para el declive del azúcar brasileño."
+    }
+   }
+  ],
+  "fecho": "*Tres cosas que este episodio suele cargar y que el atlas no confirma.*\n\n*La primera es el Nassau tolerante como personaje moral. La libertad de culto en Recife está documentada, y convivió con la toma de Elmina y de Luanda por la misma administración, en los mismos años, con la finalidad declarada de abastecer los ingenios. Las dos cosas son verdaderas al mismo tiempo, y elegir una de ellas es lo que produce las dos versiones que circulan.*\n\n*La segunda es la fecha de nacimiento del Ejército brasileño en Guararapes. Es la lectura oficial de la institución, y proyecta sobre 1648 una idea de nación que todavía no existía: quienes lucharon allí servían al rey de Portugal.*\n\n*La tercera es el declive del azúcar brasileño como consecuencia directa del paso neerlandés por el Caribe. La tesis es antigua y tiene defensores, pero compite con explicaciones de suelo, crédito y transporte, y la historiografía no ha cerrado la cuenta.*"
+ }
+}

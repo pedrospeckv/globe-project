@@ -1,0 +1,82 @@
+{
+ "ep:escocia-reino-e-uniao": {
+  "titulo": "Kingdom, Union and the return of parliament",
+  "subtitulo": "Eight hundred and fifty years of sovereign kingdom, three centuries of union — and a law, a church and a school that were never merged into English ones.",
+  "abertura": "Scotland is not a region of the United Kingdom that gained autonomy in 1999. It is a state that existed on its own account from the mid-9th century until 1707, that entered the union by treaty and not by conquest, and that negotiated in that treaty the preservation of the three institutions that define the day-to-day life of a country: the law, the church and the school.\n\nThat is why, after three hundred years inside another state, there is still a Scottish legal system with its own categories, a national church distinct from the Anglican one and a separate educational system — and why the devolution of 1999 gave a parliament back to a place that had once had one.",
+  "blocos": [
+   {
+    "rotulo": "c. 750–1058",
+    "titulo": "From the Picts to Alba",
+    "textoMdx": "The north of the island was divided among Picts, Scots of Dál Riata, Britons and Norsemen. The fusion of the first two into a kingdom called **Alba**, traditionally attributed to Cináed mac Ailpín around 843, produced the core of what would become Scotland — and archaeology suggests a slower and less heroic process than the list of kings.\n\nWhat remains of that world is mainly ecclesiastical and portable: reliquaries, carved stones and manuscripts. The church was the only institution with continuous writing, and that is why almost all the record comes from it.",
+    "imagem": {
+     "alt": "Small house-shaped reliquary made of wood covered with silver and bronze plates engraved with interlace, displayed in a museum case.",
+     "legenda": "The Monymusk Reliquary, made around 750. The object dates from the period; the photograph is from 2013 — the same rule as the parchment of Magna Carta in the collection. It is twelve centimetres tall and was carried at the head of the army: the reliquary served as a banner before banners existed."
+    }
+   },
+   {
+    "titulo": "The Wars of Independence",
+    "textoMdx": "Edward I of England was invited to arbitrate a disputed succession in 1291 and used the arbitration to claim overlordship. The war that followed produced William Wallace, Robert Bruce and, in 1314, the victory at Bannockburn.\n\nBut the document that survives is from 1320. **The Declaration of Arbroath** is a letter to the pope arguing for Scottish independence, and what makes it unusual is not the request: it is the justification. It says that the barons made Robert king and that, if he submitted to the English, they would depose him and choose another. In 1320, to assert that the authority of the king comes from the community of the realm and can be withdrawn by it is an argument rare enough to still be cited.",
+    "imagem": {
+     "alt": "Medieval parchment document covered in Latin writing, with dozens of wax seals hanging by cords from the lower edge.",
+     "legenda": "The Declaration of Arbroath, 1320. The seals hanging from the edge are the signatures: around fifty barons each affixed their own, so that the pope could see it was not the letter of one man."
+    }
+   },
+   {
+    "titulo": "The Reformation and the queen who lost her throne",
+    "textoMdx": "The Scottish parliament broke with Rome in 1560 and adopted a **Presbyterian** reform, without bishops — a difference that is not a matter of detail: the church came to be governed by assemblies of elected ministers and elders, and that structure became a school of representative politics running parallel to the state.\n\nJohn Knox's plan foresaw a school in every parish, and although its implementation took centuries, Scottish literacy stood above the European average. Mary Stuart, Catholic and raised in France, returned to reign over a country that had just become Protestant; she lost the throne in 1567, fled to England and spent nineteen years imprisoned before being executed.",
+    "imagem": {
+     "alt": "Portrait of Mary, Queen of Scots, in a white veil and dark embroidered dress, against a plain background.",
+     "legenda": "Mary Stuart in 1578, in English captivity. It is one of the so-called Sheffield portraits, painted during the nineteen years of imprisonment — the image of a queen who no longer reigned, made while she was still alive."
+    }
+   },
+   {
+    "titulo": "Two crowns, one king, two states",
+    "textoMdx": "Elizabeth I died without heirs, and the English throne passed to James VI of Scotland, who also became James I of England. **It was the king who changed country, not the countries that merged**: for another century Scotland and England kept separate parliaments, separate laws, separate churches and even wars against each other.\n\nJames wanted full union and the English parliament refused. The century that followed was one of friction — civil wars, the Covenanters, Cromwell's occupation — under a common monarch who governed from London and returned to Scotland only once in twenty-two years.",
+    "imagem": {
+     "alt": "Allegorical baroque painting in which crowned figures and a naked boy are surrounded by putti, with two crowns being joined above.",
+     "legenda": "Rubens painted the Union of the Crowns around 1632 as an allegory commissioned for the ceiling of Whitehall. It is dynastic propaganda made within the period: the painting asserts as accomplished a political marriage that the English parliament had refused."
+    }
+   },
+   {
+    "titulo": "Darien and the price of the Union",
+    "textoMdx": "In 1698 Scotland staked the national savings on a colony of its own on the Isthmus of Panama. The Company of Scotland raised a sum that, by estimates, came to much of the liquid capital available in the country. **The colony of Darien died of fever, hunger and blockade within two years**, and it took with it the fortune of a large part of the nobility and the mercantile bourgeoisie.\n\nThe Union of 1707 was negotiated in this context: its articles included compensation in money to the ruined investors. Robert Burns would later write that Scotland was “bought and sold for English gold”. The treaty also **expressly preserved Scots law, the courts and the Church of Scotland** — and that is why the union erased the parliament without erasing the institutions.",
+    "imagem": {
+     "alt": "Manuscript volume bound in parchment, open, with the articles of the treaty in cursive script and signatures at the foot.",
+     "legenda": "The Articles of Union, agreed by the commissioners appointed by Queen Anne and dated 28 January 1707. The volume is signed and sealed — the end of a state, registered in a notary's office."
+    }
+   },
+   {
+    "titulo": "Culloden and the dismantling of the clans",
+    "textoMdx": "The last Jacobite attempt to recover the throne for the Stuarts reached within two hundred kilometres of London before retreating. In April 1746, on the open moor of Culloden, the government army undid, in less than an hour, a force that was exhausted and badly positioned.\n\nWhat came afterwards matters more than the battle. The Act of Proscription disarmed the Highlands, banned tartan outside the army and dismantled the hereditary jurisdictions of the clan chiefs. **The kinship relation between chief and clan became a relation between landlord and tenant** — and it is this conversion that makes it possible, half a century later, to empty the glens.",
+    "imagem": {
+     "alt": "Oil painting of hand-to-hand combat between soldiers in red coats with bayonets and men in tartan with swords and round shields.",
+     "legenda": "Morier painted the scene shortly after the battle and, according to the tradition attached to the painting, used Jacobite prisoners as models for the figures in tartan. It is a reconstruction made in the heat of the event, commissioned by the winning side."
+    }
+   },
+   {
+    "rotulo": "c. 1740–1800",
+    "titulo": "The Scottish Enlightenment",
+    "textoMdx": "A small country, recently deprived of its own parliament and without a political capital, produced David Hume, Adam Smith, Adam Ferguson, Joseph Black and James Hutton within two generations. The most widely accepted explanation links this to the institutions the Union preserved: **five universities for a population of barely over a million**, against two in the whole of England, and a parish network of schools inherited from the Reformation.\n\nEdinburgh gained in this period the New Town, laid out on a grid from 1767 — a city built on purpose for a society that saw itself as modern.",
+    "imagem": {
+     "alt": "Oil portrait of David Hume in a red coat with gold braid and a hat, seated in three-quarter view.",
+     "legenda": "David Hume by Allan Ramsay, 1754 — painted by a friend, in the year Hume published the first volume of his History of England. The philosopher never obtained a chair at any of the Scottish universities: he was blocked on suspicion of atheism."
+    }
+   },
+   {
+    "rotulo": "c. 1780–1880",
+    "titulo": "The Highland Clearances",
+    "textoMdx": "Over the course of a century, whole populations of the Highlands and islands were removed from lands they had occupied for generations, to make way for sheep — more profitable per acre than people. The removals were lawful: the clan chiefs had become titled landowners, and tenants without written contracts had nothing to oppose them with.\n\nSome of those removed went to the coast to gather seaweed, some to the industrial cities of the south, some to Canada, Australia and New Zealand. **The Highlands' population never recovered**, and Gaelic, which had been the language of the region, entered a decline from which it did not return: today it is spoken by about 1% of the Scottish population.\n\nResistance came late and won in part — the Crofters' War, in the 1880s, wrested a security-of-tenure law that is still in force."
+   },
+   {
+    "rotulo": "1997–present",
+    "titulo": "Devolution and the referendum",
+    "textoMdx": "A referendum in 1979 approved devolution by simple majority and even so it did not come: an amendment required 40% of the total electorate, and abstention defeated the result. Only in 1997 did a new referendum approve it by a comfortable margin, and the **Scottish Parliament reopened in 1999, after 292 years closed.**\n\nThe Scottish design is stronger than the Welsh one: the 1998 Act gave parliament competence over everything not expressly reserved to Westminster — the inverse of a list of granted powers.\n\nThe 2014 independence referendum had a turnout of almost 85% and ended 55% to 45% in favour of remaining. The result did not close the question: two years later, Brexit was approved in the United Kingdom while Scotland voted 62% to remain in the European Union, and the argument that circumstances have changed sustains the dispute to this day.",
+    "imagem": {
+     "alt": "Contemporary building with irregular forms in concrete, steel and oak, with projecting panels on the façade, at the foot of a green slope.",
+     "legenda": "The Scottish Parliament building at Holyrood, opened in 2004. It cost about ten times the initial budget and became a national scandal — yet it is the seat of an institution that spent 292 years not existing."
+    }
+   }
+  ],
+  "fecho": "What Scotland kept within the union was not folklore: it was a legal system with its own categories, a distinct national church and a separate school. That is why devolution could restore a parliament rather than invent one, and why the question of independence, unlike in most European regionalisms, is discussed in terms of treaty rather than secession."
+ }
+}

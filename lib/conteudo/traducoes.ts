@@ -23,17 +23,34 @@ export interface TraducaoDeImagem {
   legenda?: string;
 }
 
+/**
+ * O que uma unidade traduzida pode trazer. A forma é a do original, só com os
+ * campos de texto: o que não está aqui (ids, datas, fontes, enums, nomes de
+ * pessoas) nunca se traduz. Listas e objetos aninhados são mesclados POR POSIÇÃO
+ * sobre o original (`mesclar`), então `blocos[2].titulo` traduzido só troca esse
+ * campo.
+ */
 export interface Traducao {
   rotulo?: string;
   regime?: string;
   textoMdx?: string;
   titulo?: string;
   autor?: string;
+  nome?: string;
+  subtitulo?: string;
+  abertura?: string;
+  fecho?: string;
   entidades?: { nome?: string; regime?: string; textoMdx?: string }[];
   imagem?: TraducaoDeImagem;
+  reconhecimento?: { textoMdx?: string };
+  legislatura?: { nome?: string; nota?: string };
+  blocos?: unknown[];
+  trajetoria?: unknown[];
+  cargos?: { titulo?: string }[];
+  alegacoes?: { enunciado?: string; nota?: string }[];
 }
 
-/** id da unidade (`p:<período>`, `o:<obra>` ou `e:<evento>`) → campos traduzidos. */
+/** id da unidade (`p:` período, `o:` obra, `e:` evento, `n:` nação, `ep:` episódio, `f:` figura) → campos traduzidos. */
 export type TabelaDeTraducoes = Record<string, Traducao>;
 export type Traducoes = Record<IdiomaTraduzido, TabelaDeTraducoes>;
 
@@ -65,6 +82,9 @@ export function carregarTraducoes(raiz: string): Promise<Traducoes> {
           ...(await lerPasta(path.join(base, "paises"))),
           ...(await lerPasta(path.join(base, "obras"))),
           ...(await lerPasta(path.join(base, "eventos"))),
+          ...(await lerPasta(path.join(base, "nacoes"))),
+          ...(await lerPasta(path.join(base, "episodios"))),
+          ...(await lerPasta(path.join(base, "figuras"))),
         };
       }
       return out;
@@ -74,24 +94,30 @@ export function carregarTraducoes(raiz: string): Promise<Traducoes> {
   return p;
 }
 
-type ComImagem = { imagem?: { alt: string; legenda?: string } & Record<string, unknown> };
-
-/** A unidade com os campos traduzidos por cima; o que não foi traduzido fica como está. */
-function sobrepor<T extends { entidades?: { nome: string; regime: string; textoMdx?: string }[] } & ComImagem>(
-  base: T,
-  t: Traducao | undefined
-): T {
-  if (!t) return base;
-  const { entidades, imagem, ...campos } = t;
-  const defined = Object.fromEntries(Object.entries(campos).filter(([, v]) => v !== undefined && v !== ""));
-  return {
-    ...base,
-    ...defined,
-    ...(entidades && base.entidades
-      ? { entidades: base.entidades.map((e, i) => ({ ...e, ...(entidades[i] ?? {}) })) }
-      : {}),
-    ...(imagem && base.imagem ? { imagem: { ...base.imagem, ...imagem } } : {}),
-  };
+/**
+ * O original com a tradução por cima, em qualquer profundidade.
+ *
+ * - texto: a tradução vale se não for vazia;
+ * - lista: item a item, por posição (item sem tradução fica como está);
+ * - objeto: campo a campo, e só onde o original TEM o campo — uma tradução de
+ *   `imagem` não inventa imagem em quem não tem;
+ * - tudo que a tradução não diz fica como o original.
+ */
+export function mesclar<T>(base: T, t: unknown): T {
+  if (t === undefined || t === null) return base;
+  if (typeof t === "string") return (t === "" ? base : (t as unknown as T));
+  if (Array.isArray(t)) {
+    return Array.isArray(base) ? (base.map((b, i) => (i < t.length ? mesclar(b, t[i]) : b)) as unknown as T) : base;
+  }
+  if (typeof t === "object" && base && typeof base === "object" && !Array.isArray(base)) {
+    const out: Record<string, unknown> = { ...(base as Record<string, unknown>) };
+    for (const [k, v] of Object.entries(t as Record<string, unknown>)) {
+      if (k in out) out[k] = mesclar(out[k], v);
+      else if (typeof v === "string" && v !== "") out[k] = v;
+    }
+    return out as T;
+  }
+  return base;
 }
 
 export interface Variantes<T> {
@@ -101,14 +127,10 @@ export interface Variantes<T> {
 }
 
 /** A mesma unidade nos três idiomas, para a página montar as três e o cliente escolher. */
-export function variantes<T extends { entidades?: { nome: string; regime: string; textoMdx?: string }[] } & ComImagem>(
-  traducoes: Traducoes,
-  chave: string,
-  base: T
-): Variantes<T> {
-  return {
-    pt: base,
-    en: sobrepor(base, traducoes.en[chave]),
-    es: sobrepor(base, traducoes.es[chave]),
+export function variantes<T extends object>(traducoes: Traducoes, chave: string, base: T): Variantes<T> {
+  const em = (l: IdiomaTraduzido): T => {
+    const t = traducoes[l][chave];
+    return t ? mesclar(base, t) : base;
   };
+  return { pt: base, en: em("en"), es: em("es") };
 }

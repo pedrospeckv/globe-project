@@ -372,7 +372,7 @@ export default async function PeriodoPage({
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">
-                        {n.nome}
+                        {em3(variantes(traducoes, `n:${n.id}`, n), (nn) => nn.nome)}
                       </span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                         {n.outrosNomes.join(" · ")}
@@ -410,7 +410,7 @@ export default async function PeriodoPage({
                   >
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <span className="font-serif text-xl text-zinc-50 group-hover:text-amber-500">
-                        {e.titulo}
+                        {em3(variantes(traducoes, `ep:${e.id}`, e), (ep) => ep.titulo)}
                       </span>
                       <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                         <Data v={e.inicio} />–
@@ -420,7 +420,7 @@ export default async function PeriodoPage({
                     </div>
                     {e.subtitulo && (
                       <p className="mt-1 text-sm leading-relaxed text-zinc-400">
-                        {e.subtitulo}
+                        {em3(variantes(traducoes, `ep:${e.id}`, e), (ep) => ep.subtitulo)}
                       </p>
                     )}
                   </Link>

@@ -1,0 +1,84 @@
+{
+ "ep:brasil-na-segunda-guerra": {
+  "titulo": "Brazil in the Second World War",
+  "subtitulo": "A dictatorship that sold cotton to the Reich and ended up sending twenty-five thousand men to fight it — and that did not survive the contradiction.",
+  "abertura": "In 1938 Germany was vying with the United States for first place among buyers of Brazilian goods, and the Brazilian section of the Nazi Party was the largest outside Germany. Seven years later, Brazilian soldiers were accepting the surrender of an entire German division in northern Italy.\n\nThe path between these two things was not a conversion. It was a negotiation — conducted by an authoritarian government that had something both sides wanted, and that charged for it right up to the last moment when it could still charge.",
+  "blocos": [
+   {
+    "titulo": "The best customer was the Reich",
+    "textoMdx": "Trade with Germany had been growing since 1934 through a specific mechanism: the **compensation mark**, a book-entry currency that could only be spent on buying German products. Brazil sold cotton and coffee and received blocked credit — which was bad in theory and excellent in practice, for a country without convertible foreign exchange and with its coffee unsold.\n\nIn 1938 Germany was contesting first place with the United States as a destination for Brazilian exports, and it was the main supplier of armaments to the Army. Disengaging from that was not an ideological decision: it meant giving up the only commercial arrangement that was working."
+   },
+   {
+    "titulo": "The largest party branch, and its end",
+    "textoMdx": "The Brazilian section of the NSDAP was the largest party branch outside Germany, concentrated in the colonies of the South and Southeast. **Not because there were more Germans here than anywhere else** — the United States had far more —, but because the party's overseas organisation found dense communities here, with their own schools, press and associations, and little surveillance.\n\nIn April 1938, after the failed integralist putsch, a decree-law prohibited foreign political parties in the territory. Along with it came the nationalisation campaign: schools closed, teaching and publication in foreign languages restricted, associations dissolved — first against the German, then against the Italian and the Japanese.\n\nThe same dictatorship that admired the order of European regimes dismantled the Nazi organisation in the country. Both things are true at once, and that is the key to reading what follows."
+   },
+   {
+    "rotulo": "June 1940",
+    "titulo": "The speech aboard the Minas Gerais",
+    "textoMdx": "France fell in six weeks. For the Brazilian Army, trained since 1920 by a French military mission, it was more than news: it was the entire doctrine collapsing along with it.\n\nOn 11 June 1940, aboard the battleship *Minas Gerais*, Vargas spoke of the end of “outdated systems” and the hour of “vigorous peoples”. Two days later Italy entered the war. In Washington the speech was read as what it appeared to be — a gesture towards the Axis — and it is from this speech that the price of keeping Brazil on the American side begins to rise."
+   },
+   {
+    "titulo": "The steel that Germany offered and the United States paid for",
+    "textoMdx": "Brazil had wanted a steel mill for years and did not have the capital to build one. When Krupp offered to finance the project, the government let the proposal circulate.\n\nIt worked. **Oswaldo Aranha**, foreign minister and the most pro-American name in the government, made sure Washington knew. In September 1940 the Eximbank approved the loan, and on 9 April 1941 the Companhia Siderúrgica Nacional was born, in Volta Redonda.\n\nIt is the clearest case of what Gerson Moura called autonomy within dependence: Brazil did not choose a side; it sold its hesitation between the two.",
+    "imagem": {
+     "alt": "View of the steelworks under construction in Volta Redonda in 1941, with metal structures rising and open ground around them.",
+     "legenda": "The works of the Companhia Siderúrgica Nacional in Volta Redonda, photographed on 30 April 1941 — three weeks after the company was created."
+    }
+   },
+   {
+    "titulo": "The springboard",
+    "textoMdx": "The northeastern bulge is the point on the American continent closest to Africa. For the United States, without it there was no air route to North Africa or to Europe; **Natal became the most expensive piece of the negotiation**.\n\nParnamirim, on the outskirts of the city, became the largest American base outside United States territory. In exchange came military equipment under Lend-Lease — the programme through which the Americans **supplied** war materiel to the allies, and not the other way round — and a commitment to buy Brazilian strategic materials: rubber, quartz, ore.\n\nGeneral Dutra kept Brazilian troops on standby in the region. The public justification was the German threat; behind the scenes, the distrust was aimed at those who were arriving."
+   },
+   {
+    "rotulo": "January 1942",
+    "titulo": "The Rio conference",
+    "textoMdx": "In January 1942 the American foreign ministers met in Rio de Janeiro to decide what to do after Pearl Harbor. The pressure was for a collective break with the Axis.\n\nBrazil broke off relations on 28 January. **Argentina and Chile did not** — and the difference would mark the following decade: the Axis embassies closed here reopened on the other side of the Río de la Plata, and with them the information network that came to operate from Buenos Aires."
+   },
+   {
+    "rotulo": "August 1942",
+    "titulo": "Bodies on the beaches of Sergipe",
+    "textoMdx": "Between 15 and 17 August 1942 the submarine **U-507** sank five Brazilian merchant ships off the coast of Sergipe and Bahia — the *Baependi* first, then *Araraquara*, *Aníbal Benévolo*, *Itagiba* and *Arará*. Around six hundred people died, almost all of them civilians; the exact count varies between sources. The bodies washed ashore.\n\nThere were street demonstrations in several capitals, and German and Italian establishments were stoned. On 22 August the government recognised a state of belligerency; on 31 August, a decree declared a state of war throughout the territory.\n\nBrazil's entry into the war was not decided at a negotiating table. It was decided by a submarine commander.",
+    "imagem": {
+     "alt": "Old black-and-white photograph of the merchant ship Baependi under way.",
+     "legenda": "The steamer Baependi, first of the five ships sunk by U-507 in August 1942. She was carrying troops and civilians; 270 people died aboard."
+    }
+   },
+   {
+    "rotulo": "January 1943",
+    "titulo": "Roosevelt in Natal",
+    "textoMdx": "Returning from the Casablanca conference, Roosevelt stopped at Natal and met Vargas aboard the *USS Humboldt*, on the Potengi River, on 28 January 1943.\n\nThe commitment that was still missing came out of it: Brazil would send an expeditionary force to Europe. **The Americans did not want it** — an army with no combat experience, poorly equipped and trained in an obsolete French doctrine was more of a problem than a help. Dutra had to negotiate in Washington to cut the initial plan of several divisions down to just one, and even so it took another year before embarkation.",
+    "imagem": {
+     "alt": "Roosevelt and Vargas sitting side by side on the deck of a warship, surrounded by uniformed officers.",
+     "legenda": "Roosevelt and Vargas aboard the USS Humboldt, anchored on the Potengi River, in Natal, on 28 January 1943."
+    }
+   },
+   {
+    "rotulo": "July 1944",
+    "titulo": "Five thousand men, in secret",
+    "textoMdx": "The first echelon of the Brazilian Expeditionary Force left Rio on 2 July 1944, about five thousand men, under secrecy. It disembarked at Naples on 16 July.\n\nBrazilian equipment was exchanged for American equipment in Italy itself: uniforms, weapons, rations. **Much of the force received the materiel with which it would fight only after it was already in the theatre of operations** — and the real training took place there, between one march and the next.",
+    "imagem": {
+     "alt": "Brazilian soldiers gathered in Naples in 1944, in field uniform, with equipment on the ground.",
+     "legenda": "The Brazilian Expeditionary Force in Naples, 1944."
+    }
+   },
+   {
+    "titulo": "Monte Castello, four times",
+    "textoMdx": "The height dominated the road to Bologna, and the FEB attacked four times between November 1944 and February 1945. The first three failed. The position fell on **21 February 1945**.\n\nIt is the episode that the Army's memory holds, and what historiography adds is the cost of learning: the early failures came from insufficient reconnaissance, poorly coordinated artillery and troops thrown against a prepared position, in the Apennine winter, with equipment received only weeks before.",
+    "imagem": {
+     "alt": "Brazilian soldiers advancing across open, muddy ground during the assault on Monte Castello, in the Italian winter.",
+     "legenda": "FEB soldiers in the second assault on Monte Castello, near Torre Corneta, on 29 November 1944 — one of the three that failed."
+    }
+   },
+   {
+    "rotulo": "April 1945",
+    "titulo": "Collecchio and Fornovo",
+    "textoMdx": "Between 26 and 29 April 1945 the FEB surrounded at Collecchio and Fornovo di Taro what remained of the German and Italian forces trying to reach the Po. The surrender was accepted on the morning of 29 April: about **fifteen thousand men at once**, including the German 148th Infantry Division and the Italian Bersaglieri and Monte Rosa divisions.\n\nOver the course of the campaign the FEB took about twenty thousand prisoners. It spent two hundred and thirty-nine days on the front line, and suffered four hundred and fifty-seven dead.",
+    "imagem": {
+     "alt": "Brazilian soldier seen from behind, with the smoking-snake insignia on his arm, facing a column of German prisoners.",
+     "legenda": "A Brazilian soldier, wearing the 'Cobra Fumando' (Smoking Snake) insignia, facing German prisoners at Collecchio, 29 April 1945."
+    }
+   }
+  ],
+  "fecho": "*Two things remain in dispute, and a third does not.*\n\n*The first is the nature of the equidistance. Gerson Moura reads it as a deliberate strategy — the government would have exploited the competition between Berlin and Washington to extract from both what it could not get from either. Ricardo Seitenfus sees less calculation and more genuine affinity with the Axis regimes between 1937 and 1939, with the turn coming through pressure and opportunity rather than through a plan. The two readings work from the same documents.*\n\n*The second is the military weight of the FEB. Twenty-five thousand men in a theatre of millions is a small contribution, and the institutional memory of the Army counts it as an epic. Neither description is wrong; they measure different things.*\n\n*What is not in dispute is the internal effect. A regime that had shut Congress, censored the press and jailed opponents sent a force to fight fascism in Europe — and the contradiction was voiced aloud as soon as the soldiers returned. The Estado Novo fell in October 1945, five months after Fornovo, and the [[br-republica-de-46|Republic of 1946]] began there.*"
+ }
+}

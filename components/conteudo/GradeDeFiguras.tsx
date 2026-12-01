@@ -5,6 +5,8 @@ import Link from "next/link";
 import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import { CampoDeBusca } from "@/components/design/CampoDeBusca";
 import { filtrar } from "@/lib/ui/busca";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_GRADE_DE_FIGURAS } from "./GradeDeFiguras.textos";
 
 /**
  * Só o que a grade precisa saber de uma figura.
@@ -19,6 +21,9 @@ export interface FiguraNaGrade {
   nome: string;
   /** Cargo mais recente, quando há — é o que distingue homônimos na busca. */
   cargo?: string;
+  /** O cargo nos outros idiomas; sem ele, o português. */
+  cargoEn?: string;
+  cargoEs?: string;
   alegacoes: number;
 }
 
@@ -36,33 +41,38 @@ export interface FiguraNaGrade {
  * peças, em vez de reescrever cabeçalho e campo.
  */
 export function GradeDeFiguras({ figuras }: { figuras: FiguraNaGrade[] }) {
+  const t = useTextos(TEXTOS_GRADE_DE_FIGURAS);
   const [consulta, definirConsulta] = useState("");
+  /* O cargo no idioma do leitor; a busca varre o do idioma que se vê. */
+  const cargoDe = (f: FiguraNaGrade) =>
+    (t.idioma === "en" ? f.cargoEn : t.idioma === "es" ? f.cargoEs : undefined) ?? f.cargo;
 
   const visiveis = useMemo(
     // O cargo entra no que a busca varre: "presidente" acha quem governou sem
     // que seja preciso lembrar o nome.
-    () => filtrar(figuras, consulta, (f) => `${f.nome} ${f.cargo ?? ""}`),
-    [figuras, consulta]
+    () => filtrar(figuras, consulta, (f) => `${f.nome} ${cargoDe(f) ?? ""}`),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [figuras, consulta, t.idioma]
   );
 
   const buscando = consulta.trim().length > 0;
-  const substantivo = figuras.length === 1 ? "PESSOA" : "PESSOAS";
+  const substantivo = figuras.length === 1 ? t("pessoa") : t("pessoas");
 
   return (
     <section id="figuras" className="scroll-mt-8">
       <CabecalhoDeSecao
-        titulo="Figuras"
+        titulo={t("titulo")}
         contador={
           buscando
-            ? `${visiveis.length} DE ${figuras.length} ${substantivo}`
+            ? `${visiveis.length} ${t("de")} ${figuras.length} ${substantivo}`
             : `${figuras.length} ${substantivo}`
         }
         acao={
           <CampoDeBusca
             valor={consulta}
             aoMudar={definirConsulta}
-            rotulo="Buscar figura por nome ou cargo"
-            placeholder="Buscar figura…"
+            rotulo={t("rotuloBusca")}
+            placeholder={t("placeholder")}
           />
         }
       />
@@ -77,9 +87,8 @@ export function GradeDeFiguras({ figuras }: { figuras: FiguraNaGrade[] }) {
           role="status"
           className="rounded-2xl border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500"
         >
-          Nenhuma figura com <span className="text-zinc-300">{consulta}</span> no
-          nome ou no cargo. O país tem {figuras.length}{" "}
-          {figuras.length === 1 ? "registrada" : "registradas"}.
+          {t("nenhumaCom")} <span className="text-zinc-300">{consulta}</span> {t("noNomeOuCargo")} {figuras.length}{" "}
+          {figuras.length === 1 ? t("registrada") : t("registradas")}.
         </p>
       ) : (
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -93,16 +102,14 @@ export function GradeDeFiguras({ figuras }: { figuras: FiguraNaGrade[] }) {
                   <span className="block font-serif text-lg text-zinc-50 group-hover:text-amber-500">
                     {f.nome}
                   </span>
-                  {f.cargo && (
+                  {cargoDe(f) && (
                     <span className="mt-0.5 block font-mono text-[10px] tracking-wide text-zinc-600">
-                      {f.cargo}
+                      {cargoDe(f)}
                     </span>
                   )}
                 </span>
                 <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                  {f.alegacoes > 0
-                    ? `${f.alegacoes} ALEGAÇÃO(ÕES)`
-                    : "SEM ALEGAÇÕES"}
+                  {f.alegacoes > 0 ? t("alegacoes", { n: f.alegacoes }) : t("semAlegacoes")}
                 </span>
               </Link>
             </li>

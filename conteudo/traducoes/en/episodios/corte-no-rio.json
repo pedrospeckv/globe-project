@@ -1,0 +1,70 @@
+{
+ "ep:corte-no-rio": {
+  "titulo": "The court in the tropics",
+  "subtitulo": "Fourteen years in which Rio de Janeiro was the capital of a European empire — and in which the colony received, one by one, all the things that had been forbidden to it.",
+  "abertura": "No other European monarchy governed its possessions from one of them. The Portuguese one governed, for fourteen years, from Rio de Janeiro — and did so because it had no alternative: Napoleon's army was a few days from Lisbon.\n\nThe [[br-reino-unido|corresponding period]] covers the political arc. This episode looks at what the change did to the city and to those who already lived in it, which is where the images are — and where the bill was paid.",
+  "blocos": [
+   {
+    "titulo": "The crossing",
+    "textoMdx": "In October 1807 France and Spain agree on the partition of Portugal, and in November Junot's troops cross the border. The court embarks at Lisbon between 27 and 29 November, under escort from the British Navy, and sails before the French army reaches the capital.\n\n**How many people went is a question without a firm answer:** the current estimates range from ten to fifteen thousand, and no complete embarkation list survives. The fleet scatters in a storm, and the part carrying the prince regent puts in at Salvador, not Rio, on 22 January 1808.",
+    "imagem": {
+     "alt": "Oil portrait of a stocky man in court dress with sash and decorations, in an official pose of the early nineteenth century.",
+     "legenda": "D. João VI, portrayed by Simplício Rodrigues de Sá around 1820, when he already reigned and still governed from Rio de Janeiro."
+    }
+   },
+   {
+    "titulo": "The royal charter that dismantles the colony's rationale",
+    "textoMdx": "Six days after landing in Bahia, on 28 January, the prince regent signs the opening of the ports to friendly nations. The rule that gave economic meaning to the colonial system — all trade passing through Lisbon — falls by decree, and it falls before any decision about what Brazil would become from then on.\n\nOn 1 April, now in Rio, another royal decree revokes the prohibition on manufacturing in the territory, in force since 1785. Within three months, the two pillars of the colonial pact had ceased to exist."
+   },
+   {
+    "titulo": "The state that appears all at once",
+    "textoMdx": "In little more than two years there appear in Rio the Banco do Brasil, the Imprensa Régia — the first authorised to operate in the territory —, the Junta do Comércio, the Botanical Garden, the Military Academy, surgery schools in Salvador and in Rio, and the Royal Library, with the volumes brought from Lisbon.\n\n**None of this existed before, and it was not for lack of means: it was prohibition.** The list serves as an exact measure of what colonial policy prevented — and of how much it depended on continuing to prevent it.",
+    "imagem": {
+     "alt": "Handwritten page of an official early-nineteenth-century document, with dark ink calligraphy and an ornate header.",
+     "legenda": "Statute of the Banco do Brasil, created by royal warrant of 12 October 1808 — the first bank in the country and the fourth in the world to issue paper money."
+    }
+   },
+   {
+    "titulo": "The bill for protection",
+    "textoMdx": "The 1810 treaties with Great Britain charge the price of the escort. British goods begin to pay lower tariffs than Portuguese ones in the very market of the Kingdom of Portugal; English subjects gain their own jurisdiction in Brazil; and Portugal commits to gradually restricting the slave trade — a commitment left unfulfilled for forty years, as recorded in the [[br-imperio|Empire]].\n\nOpening the ports and signing the 1810 treaties are the same movement seen from two sides: the end of the Portuguese monopoly and the beginning of English preponderance."
+   },
+   {
+    "titulo": "Brazil stops being a colony on paper",
+    "textoMdx": "The law of 16 December 1815 creates the United Kingdom of Portugal, Brazil and the Algarves. The gesture resolves a diplomatic embarrassment in the month the Congress of Vienna was redrawing Europe: the Portuguese monarchy was negotiating on equal terms with the great powers while governing from a territory that its own law classified as a colony.\n\nMaria I dies in 1816, and D. João is acclaimed king in February 1818 — the only time a king of Portugal was acclaimed outside Portugal."
+   },
+   {
+    "titulo": "The painters arrive",
+    "textoMdx": "The French artistic mission lands in March 1816: Joachim Lebreton, the painter Jean-Baptiste Debret, the architect Grandjean de Montigny, Nicolas-Antoine Taunay. They came from a France that had just expelled the Bonapartists, and they brought neoclassicism as the language of the state.\n\n**The side effect is the one that matters most today.** Debret stayed fifteen years and drew what he saw — the street, the market, the punishment, the festival. Much of what we know about the appearance of Rio under D. João comes from the hand of someone hired to paint something else.",
+    "imagem": {
+     "alt": "Watercolour of a simple studio interior, with a thatched roof, an easel, sparse furniture and a view of tropical vegetation.",
+     "legenda": "Watercolour by Jean-Baptiste Debret, *Meu ateliê do Catumbi* (My Studio in Catumbi), Rio de Janeiro, made in 1816, the year of his arrival."
+    }
+   },
+   {
+    "titulo": "The republic that lasted two months",
+    "textoMdx": "On 6 March 1817 a republican revolution breaks out in Recife. It brings together priests, soldiers, merchants and sugar planters, governs for a little over two months, goes so far as to send an emissary to the United States, and is crushed, with summary executions and the public display of the bodies.\n\n**The motive is fiscal before it is ideological:** the Northeast was paying, through taxation, for a court installed in the Southeast, and had no part in its decisions. It is the first bill charged for the change of capital, and it would be charged again in 1824.",
+    "imagem": {
+     "alt": "Historical painting showing men in dramatic confrontation inside an interior, in dark colours and a theatrical composition.",
+     "legenda": "José Peregrino, by Antônio Parreiras, painted in 1918. The canvas commemorates the centenary of the revolution, not the episode itself: civic memory commissioned a century later."
+    }
+   },
+   {
+    "titulo": "The acclamation",
+    "textoMdx": "The ceremony of February 1818 is the peak of the arrangement: a gallery erected in the Largo do Paço, religious orders, troops, the city summoned. Debret drew the scene and later engraved it in Paris, for the *Voyage pittoresque et historique au Brésil*.\n\n**It is also where the contradiction becomes visible.** The most complete European court in the Americas functioned in a city that was, at the same time, the largest landing port for enslaved Africans in the world.",
+    "imagem": {
+     "alt": "Nineteenth-century engraving of a crowd gathered before a decorated ceremonial gallery, with troops drawn up and the court on high.",
+     "legenda": "Acclamation of King D. João VI in Rio de Janeiro, plate by Jean-Baptiste Debret published in 1834, sixteen years after the ceremony it depicts."
+    }
+   },
+   {
+    "titulo": "The return, and what stayed behind",
+    "textoMdx": "The Porto Revolution of 1820 demands the king's return and the restoration of the commercial monopoly. D. João VI embarks on 26 April 1821 taking back a substantial part of what the Banco do Brasil held — how much exactly is an old debate; that he took some of it is not.\n\nLeft behind are the son as regent, the institutions, the bureaucracy, and a group of landowners and merchants based in Rio who had everything to lose from recolonisation. When D. Pedro refuses to return, on 9 January 1822, he is not breaking with Portugal in the name of a nation: he is defending a centre of power that the court itself had built here.",
+    "imagem": {
+     "alt": "Nineteenth-century lithographic plate with several figures of enslaved African men and women, shown full-length side by side.",
+     "legenda": "Plate by Jean-Baptiste Debret. Through the Valongo wharf, in Rio under D. João, passed the largest flow of enslaved Africans of any port in the Americas."
+    }
+   }
+  ],
+  "fecho": "*Independence is usually told from the Ipiranga. Seen from these fourteen years, it looks like something else: the predictable outcome of a process in which the colony gained an open port, permitted industry, a bank, a press, courts and the status of a kingdom — all before any movement for separation existed. Maria Odila Dias called this the interiorisation of the metropolis, and it is the reading that explains why Brazil separated without a war of independence and kept the same dynasty.*\n\n*What the reading does not resolve: none of this was decided by those who lived here. The measures came from a court in flight responding to its own emergency, and those who paid the bill — in taxes, in requisitioned houses, in enslaved labour — had no voice in any of them. Recife in 1817 is a reminder that the bill was unequal, and that there were those who refused to pay it.*"
+ }
+}

@@ -1,0 +1,74 @@
+{
+ "ep:brasil-holandes": {
+  "titulo": "Dutch Brazil",
+  "subtitulo": "Twenty-four years in which the sugar-producing Northeast had a Protestant capital, an open synagogue and planned urban design — and a company of shareholders in place of the king.",
+  "abertura": "Between 1630 and 1654 the richest region of Portuguese America was not Portuguese. The sugar-producing Northeast — Pernambuco, Itamaracá, Paraíba, Rio Grande and, for periods, Sergipe — was governed from Recife by a private company of Dutch shareholders, with its own currency, courts, a functioning synagogue and a scientific survey that became the first treatise on the natural history of Brazil.\n\nIt was neither a passing raid nor a brief military occupation: it was a state, lasting twenty-four years, over a territory that the modern map draws as a single thing. It is the kind of cut that the atlas's timeline has no means of showing, which is why it is here.",
+  "blocos": [
+   {
+    "titulo": "The Company crosses the Atlantic",
+    "textoMdx": "The Dutch West India Company is founded in 1621, at the end of the truce between Spain and the United Provinces. Since Portugal and its colonies had been under the Spanish Crown since 1580, attacking Brazil meant attacking Spain — and the Northeast's sugar was the most profitable target in the Atlantic.\n\nThe fleet reaches Salvador in May 1624 and takes the city. It does not stay: a Luso-Spanish squadron of more than fifty ships retakes it in May 1625, the largest naval operation sent to the South Atlantic until then. The Company concluded that it had chosen the wrong target, not the wrong plan.",
+    "imagem": {
+     "alt": "Seventeenth-century engraving of the bay of Salvador taken by Dutch warships, with the fortified city in the background.",
+     "legenda": "Dutch engraving of the capture of Salvador, published in the heat of the episode. It is printed propaganda for shareholders: it shows the 1624 victory, not the reconquest of the following year."
+    }
+   },
+   {
+    "titulo": "Olinda burns, Recife stays",
+    "textoMdx": "In February 1630 the Company returns, this time against Pernambuco, the richest captaincy in Portuguese America. Olinda, the seat of government, is taken and then burned by the Dutch themselves: a city of hills, it was indefensible with few men. The administration moves to the port village of Recife — flat, surrounded by water, easy to close off — and it is there that Dutch Brazil is established.\n\nThe following five years are a war of attrition in the interior, against sugar mills that do not surrender. The territory only stabilises around 1635.",
+    "imagem": {
+     "alt": "Landscape painting with the ruins of a church overgrown by vegetation, small figures in the foreground and the sea in the distance.",
+     "legenda": "Frans Post painted the ruins of Olinda around 1665, two decades after returning to the Netherlands. The ruin is the subject, not the accident: it was what the European buyer wanted to see."
+    }
+   },
+   {
+    "titulo": "Nassau lands with painters alongside the soldiers",
+    "textoMdx": "João Maurício de Nassau-Siegen governs from January 1637 to May 1644, and is the reason the episode is remembered. He brings, besides troops, a retinue of specialists: the painters Frans Post and Albert Eckhout, the physician Willem Piso, the naturalist and astronomer Georg Marcgrave, architects and cartographers.\n\n**The decision is not philanthropy.** Knowing the territory — its climate, diseases, plants, peoples — was a condition for exploiting it, and documenting the conquest served the Company before its shareholders in Amsterdam. What remains of this is a visual and scientific archive that no other part of the colony had in the 17th century.",
+    "imagem": {
+     "alt": "Oil portrait of a middle-aged man with armour and sash, long hair, in a formal seventeenth-century pose.",
+     "legenda": "Portrait painted by Pieter Nason in 1666, more than twenty years after Nassau left Recife, when he was already an established figure of the European nobility. It is not the administrator of Pernambuco: it is the image he wished to leave behind."
+    }
+   },
+   {
+    "titulo": "Mauritsstad, the city designed before it existed",
+    "textoMdx": "Nassau orders the construction, across the channel, on the island of Antônio Vaz, of a new city: Mauritsstad, with an orthogonal layout, a bridge linking it to Recife, canals, a botanical garden, a collection of animals and two palaces — Vrijburg and Boa Vista. It is planned urbanism on a continent where cities grew over the terrain.\n\nAlmost nothing has survived standing. The palaces were demolished, the bridge rebuilt, and the layout survives only in fragments. The whole project exists today only in maps and paintings — which is a way of saying that it reached us through the hands of those who built it.",
+    "imagem": {
+     "alt": "Seventeenth-century panoramic engraving of a port city with tall-roofed houses, fortifications, a bridge and anchored ships.",
+     "legenda": "View of Mauritsstad published by Joan Blaeu in 1647, engraved from drawings made on site by Frans Post."
+    }
+   },
+   {
+    "titulo": "Tolerance, and what sustained it",
+    "textoMdx": "Under the Company, Jews could practise openly. The Kahal Zur Israel congregation operated in Recife with its own synagogue — the first in the Americas — and many of its members were New Christians who had come from Portugal or Amsterdam and openly returned to Judaism. Catholics kept their churches, with restrictions.\n\n**And the same administration organised the trade on a large scale.** The Company took Elmina, on the Gold Coast, in 1637, and Luanda in 1641, with the declared aim of placing the Pernambuco sugar mills at the end of a chain that it controlled entirely. Freedom of worship in Recife and the trade in enslaved people across the Atlantic are not two chapters of this episode: they are the same government, in the same years.",
+    "imagem": {
+     "alt": "Façade of a narrow colonial townhouse, painted white with dark details, on an old-building street in Recife.",
+     "legenda": "The building on Rua do Bom Jesus, formerly the Rua dos Judeus, today. The site was identified by excavation in the 1990s, when the ritual bath was found, and has operated as a museum since 2001 — the photograph is of the place, not of the seventeenth-century building."
+    }
+   },
+   {
+    "titulo": "What was printed",
+    "textoMdx": "The expedition's survey became a book in 1648: the *Historia Naturalis Brasiliae*, by Piso and Marcgrave — the first treatise on the natural history of Brazil, with plants, animals, diseases and indigenous vocabulary, and a reference in Europe for more than a century. Marcgrave also drew the map that Joan Blaeu engraved and published, the *Brasilia qua parte paret Belgis*: the most detailed representation of the Northeast until then, with rivers, villages and sugar mills named one by one.\n\n**This archive is a bias, as well as a treasure.** We know more about these twenty-four years than about neighbouring centuries because it was the Dutch side that documented them — and it documented what interested whoever paid for the survey.",
+    "imagem": {
+     "alt": "Engraved seventeenth-century map of Brazil's northeastern coast, with Latin captions, a compass rose, ships drawn on the sea and decorated cartouches.",
+     "legenda": "The map by Georg Marcgrave, engraved by Joan Blaeu. Copies are held at the Institute of Brazilian Studies (IEB) of the University of São Paulo, in the historical cartography collection described by the FFLCH laboratory."
+    }
+   },
+   {
+    "titulo": "The insurrection, and the cousins on opposite sides",
+    "textoMdx": "Nassau leaves in 1644, and the Company tightens the collection of debts from sugar planters, who had bought their properties on credit. In June 1645 the Pernambucan insurrection begins, bringing together indebted landowners, Portuguese troops without official orders from Lisbon, the regiment of Henrique Dias, made up of Black men, and that of Filipe Camarão, a Potiguar.\n\n**The war divides families.** Antônio Filipe Camarão fought with the Portuguese; his relative Pedro Poti served the Company and had been educated in the United Provinces. In 1645 the two exchanged letters written in Tupi, each trying to bring the other over to his side. The letters survived, and they are among the very few documents of the period written by Indigenous people, and not about them.\n\nThe two battles of Guararapes, in April 1648 and February 1649, decide the field.",
+    "imagem": {
+     "alt": "Large oil history painting with soldiers in hand-to-hand combat, raised banners and gunpowder smoke over uneven terrain.",
+     "legenda": "The Battle of Guararapes, by Victor Meirelles, completed in 1879 — more than two centuries after the event, commissioned by the Empire of Brazil. It is a painting of national foundation, not a record of the combat."
+    }
+   },
+   {
+    "titulo": "The departure, and where those who left went",
+    "textoMdx": "Recife capitulates in January 1654. The garrison embarks, and with it a large part of the Jewish community, which would have no way of remaining under a Portuguese government that brought back the Inquisition. A group of twenty-three people reached New Amsterdam in September of that year, after a detour through the Caribbean, and founded there the first Jewish community in North America — the city would become New York ten years later.\n\n**Portugal kept the territory and still paid for it.** The agreement with the United Provinces, negotiated over the following years, provided for compensation in money and salt, paid in instalments over decades. Winning the war was not enough to close the matter.",
+    "imagem": {
+     "alt": "Landscape painting with a sugar mill among palm trees, low houses, figures at work and hills in the background.",
+     "legenda": "Sugar mill painted by Frans Post. The sugar-making technique that the Company observed closely in the Northeast reappears shortly afterwards in the Caribbean colonies, and the competition that arises from this is one of the common explanations for the decline of Brazilian sugar."
+    }
+   }
+  ],
+  "fecho": "*Three things this episode often carries and that the atlas does not confirm.*\n\n*The first is the tolerant Nassau as a moral character. Freedom of worship in Recife is documented, and it coexisted with the capture of Elmina and Luanda by the same administration, in the same years, with the declared aim of supplying the sugar mills. Both things are true at once, and choosing one of them is what produces the two versions that circulate.*\n\n*The second is the birth date of the Brazilian Army at Guararapes. It is the official reading of the institution, and it projects onto 1648 an idea of the nation that did not yet exist — those who fought there served the King of Portugal.*\n\n*The third is the decline of Brazilian sugar as a direct consequence of the Dutch passage through the Caribbean. The thesis is old and has defenders, but it competes with explanations of soil, credit and transport, and historiography has not settled the account.*"
+ }
+}
