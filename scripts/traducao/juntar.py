@@ -37,8 +37,13 @@ for tipo_de_ficha, prefixo in (("nacoes", "n"), ("episodios", "ep"), ("figuras",
     for f in glob.glob(os.path.join(repo, "conteudo", tipo_de_ficha, "*.json")):
         arquivo_de[f"{prefixo}:{json.load(open(f))['id']}"] = (tipo_de_ficha, os.path.basename(f))
 
-for f in glob.glob(os.path.join(repo, "conteudo", "notas", "*.json")) + glob.glob(os.path.join(repo, "conteudo", "privado", "notas", "*.json")):
+for f in glob.glob(os.path.join(repo, "conteudo", "notas", "*.json")):
     arquivo_de[f"no:{json.load(open(f))['id']}"] = ("notas", os.path.basename(f))
+# anotações privadas: a tradução delas também fica em conteudo/privado/ (fora do git)
+privadas = set()
+for f in glob.glob(os.path.join(repo, "conteudo", "privado", "notas", "*.json")):
+    uid = f"no:{json.load(open(f))['id']}"
+    arquivo_de[uid] = ("notas", os.path.basename(f)); privadas.add(uid)
 for f in glob.glob(os.path.join(repo, "conteudo", "conexoes", "*.json")):
     for c in json.load(open(f)):
         arquivo_de[f"cx:{c['de']}|{c['para']}|{c['tipo']}"] = ("conexoes", os.path.basename(f))
@@ -61,12 +66,12 @@ for lote in sorted(glob.glob(os.path.join(pasta, "lote-*.json"))):
             if o and o.get("tituloOriginal") and campos.get("titulo") == o["titulo"]:
                 campos["titulo"] = o["tituloOriginal"]
             tipo, arq = arquivo_de[uid]
-            saida[lang].setdefault((tipo, arq), {})[uid] = campos
+            saida[lang].setdefault((tipo, arq, uid in privadas), {})[uid] = campos
 
 for lang, arquivos in saida.items():
-    for (tipo, arq), unidades in arquivos.items():
+    for (tipo, arq, privada), unidades in arquivos.items():
         # anotações são pessoais: a tradução delas fica em conteudo/privado/ (fora do git)
-        base = os.path.join(repo, "conteudo", "privado") if tipo == "notas" else os.path.join(repo, "conteudo")
+        base = os.path.join(repo, "conteudo", "privado") if privada else os.path.join(repo, "conteudo")
         destino = os.path.join(base, "traducoes", lang, tipo)
         os.makedirs(destino, exist_ok=True)
         with open(os.path.join(destino, arq), "w", encoding="utf-8") as f:
