@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { resumoDaNota, type Nota } from "@/lib/conteudo/nota";
+import { L } from "@/components/i18n/L";
+import { CapaDoLivro } from "./CapaDoLivro";
 
 /**
  * A ala de livros — os livros lidos sobre aquele assunto.
@@ -20,10 +22,16 @@ import { resumoDaNota, type Nota } from "@/lib/conteudo/nota";
  * `<img>` e não `next/image` de propósito — `next.config.ts` não declara
  * `remotePatterns` para books.google.com, e otimizar capa de 15 KB não paga a
  * configuração.
+ *
+ * Continua componente de SERVIDOR, e isso é decisão: `Nota` carrega o `corpo`
+ * inteiro da anotação, e virar cliente empurraria esse texto todo pela
+ * fronteira só para trocar quatro rótulos. O único pedaço que precisa do
+ * cliente é o `alt` da capa — atributo não aceita `<L>` — e ele mora sozinho
+ * em `CapaDoLivro`.
  */
 export function Estante({
   notas,
-  titulo = "Livros",
+  titulo,
   subtitulo,
 }: {
   notas: Nota[];
@@ -36,10 +44,18 @@ export function Estante({
     <section className="space-y-6">
       <div className="flex flex-col gap-1 border-b border-zinc-800 pb-4">
         <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-50 md:text-4xl">
-          {titulo}
+          {titulo ?? <L pt="Livros" en="Books" es="Libros" />}
         </h2>
         <p className="font-mono text-xs tracking-widest text-amber-500/80">
-          {notas.length === 1 ? "1 LIVRO" : `${notas.length} LIVROS`}
+          {notas.length === 1 ? (
+            <L pt="1 LIVRO" en="1 BOOK" es="1 LIBRO" />
+          ) : (
+            <L
+              pt={`${notas.length} LIVROS`}
+              en={`${notas.length} BOOKS`}
+              es={`${notas.length} LIBROS`}
+            />
+          )}
           {subtitulo && ` — ${subtitulo}`}
         </p>
       </div>
@@ -70,12 +86,7 @@ export function Estante({
               <div className="flex items-center justify-center bg-zinc-950/40 px-6 pt-6 pb-4">
                 <div className="relative aspect-[2/3] w-32 overflow-hidden rounded shadow-xl shadow-black/70 ring-1 ring-zinc-700/60 transition-transform duration-700 group-hover:scale-105">
                   {l.capa ? (
-                    <img
-                      src={l.capa}
-                      alt={`Capa de ${l.titulo}`}
-                      loading="lazy"
-                      className="h-full w-full object-cover"
-                    />
+                    <CapaDoLivro capa={l.capa} titulo={l.titulo} />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center bg-zinc-900 p-3">
                       <span className="font-serif text-sm leading-tight text-zinc-400">
@@ -103,7 +114,15 @@ export function Estante({
                   </span>
                   {l.paginas && (
                     <span className="rounded-full border border-amber-500/20 bg-amber-500/5 px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-amber-500/70">
-                      {l.paginas} páginas
+                      {l.paginas === 1 ? (
+                        <L pt="1 página" en="1 page" es="1 página" />
+                      ) : (
+                        <L
+                          pt={`${l.paginas} páginas`}
+                          en={`${l.paginas} pages`}
+                          es={`${l.paginas} páginas`}
+                        />
+                      )}
                     </span>
                   )}
                 </div>
@@ -116,7 +135,7 @@ export function Estante({
                   href={`/nota/${n.id}`}
                   className="mt-auto rounded-full border border-zinc-800 px-4 py-2 text-center text-sm text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500 active:scale-[0.98]"
                 >
-                  Ler a nota →
+                  <L pt="Ler a nota →" en="Read the note →" es="Leer la nota →" />
                 </Link>
               </div>
             </li>

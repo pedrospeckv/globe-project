@@ -1,6 +1,7 @@
 "use client";
 
 import { useId, useRef } from "react";
+import { useIdioma } from "@/lib/i18n/idioma";
 import { IconeLimpar, IconeLupa } from "./Icones";
 
 /**
@@ -41,6 +42,8 @@ export function CampoDeBusca({
 }) {
   const id = useId();
   const campo = useRef<HTMLInputElement>(null);
+  const [idioma] = useIdioma();
+  const rotuloLimpar = idioma === "en" ? "Clear search" : idioma === "es" ? "Limpiar búsqueda" : "Limpar busca";
 
   return (
     <div className={`relative ${className ?? ""}`}>
@@ -79,7 +82,7 @@ export function CampoDeBusca({
           className="absolute right-2 top-1/2 -translate-y-1/2 rounded p-1 text-zinc-500 transition-colors hover:text-amber-500 focus:outline-none focus-visible:ring-1 focus-visible:ring-amber-500/40"
         >
           <IconeLimpar className="h-3.5 w-3.5" />
-          <span className="sr-only">Limpar busca</span>
+          <span className="sr-only">{rotuloLimpar}</span>
         </button>
       )}
     </div>
