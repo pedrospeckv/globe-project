@@ -13,6 +13,10 @@ que aparecem na tela (nomes próprios de pessoas, ids, datas, fontes e enums fic
 Com "notas" extrai as anotações (no:<id>: titulo, pasta, corpo); com "conexoes", a nota de cada conexão
 (cx:<de>|<para>|<tipo>: nota).
 """
+import builtins, functools, sys
+# Windows: o padrão de open() é cp1252 e o console não é UTF-8; os dados do atlas são UTF-8.
+open = functools.partial(builtins.open, encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 import json, glob, os, sys
 
 saida = sys.argv[1]

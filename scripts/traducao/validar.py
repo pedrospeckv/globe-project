@@ -12,6 +12,10 @@ O que se checa é o que quebra o site, não a qualidade do texto:
 Uso: python3 scripts/traducao/validar.py <pasta> <NNN> <en|es>
 Imprime as unidades com problema, uma por linha; sai com 1 se houver alguma.
 """
+import builtins, functools, sys
+# Windows: o padrão de open() é cp1252 e o console não é UTF-8; os dados do atlas são UTF-8.
+open = functools.partial(builtins.open, encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 import json, re, sys, os
 
 pasta, num, lang = sys.argv[1], sys.argv[2], sys.argv[3]

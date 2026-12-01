@@ -7,6 +7,10 @@ as três em notas/traducao-008-<idioma>.json, que é o que o validar.py e o junt
 
 Uso: python3 scripts/traducao/pendentes/unir-partes.py <en|es>
 """
+import builtins, functools, sys
+# Windows: o padrão de open() é cp1252 e o console não é UTF-8; os dados do atlas são UTF-8.
+open = functools.partial(builtins.open, encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 import json, os, sys
 lang = sys.argv[1]
 aqui = os.path.join(os.path.dirname(os.path.abspath(__file__)), "notas")

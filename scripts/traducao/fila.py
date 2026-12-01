@@ -1,4 +1,8 @@
 """Lista o que falta traduzir: pares (lote, idioma) sem arquivo ou que não passam em validar.py."""
+import builtins, functools, sys
+# Windows: o padrão de open() é cp1252 e o console não é UTF-8; os dados do atlas são UTF-8.
+open = functools.partial(builtins.open, encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 import glob, os, subprocess, sys
 pasta = sys.argv[1]
 validar = os.path.join(os.path.dirname(os.path.abspath(__file__)), "validar.py")

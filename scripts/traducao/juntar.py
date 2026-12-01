@@ -8,6 +8,10 @@ traduzidos. Só entra lote que passa em validar.py; o resto é listado e fica de
 
 Uso: python3 scripts/traducao/juntar.py <pasta-dos-lotes>
 """
+import builtins, functools, sys
+# Windows: o padrão de open() é cp1252 e o console não é UTF-8; os dados do atlas são UTF-8.
+open = functools.partial(builtins.open, encoding="utf-8")
+if hasattr(sys.stdout, "reconfigure"): sys.stdout.reconfigure(encoding="utf-8")
 import json, glob, os, subprocess, sys
 
 pasta = sys.argv[1]
@@ -46,7 +50,7 @@ for lote in sorted(glob.glob(os.path.join(pasta, "lote-*.json"))):
     for lang in ("en", "es"):
         if not os.path.exists(os.path.join(pasta, f"traducao-{num}-{lang}.json")):
             pendentes.append(f"{num}-{lang}: sem arquivo"); continue
-        r = subprocess.run([sys.executable, validar, pasta, num, lang], capture_output=True, text=True)
+        r = subprocess.run([sys.executable, validar, pasta, num, lang], capture_output=True, text=True, encoding="utf-8")
         if r.returncode != 0:
             pendentes.append(f"{num}-{lang}: {len(r.stdout.splitlines())} problema(s)"); continue
         for uid, campos in json.load(open(os.path.join(pasta, f"traducao-{num}-{lang}.json"))).items():
