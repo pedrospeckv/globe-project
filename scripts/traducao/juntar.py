@@ -1,8 +1,9 @@
 """
 Junta os lotes traduzidos (e validados) em conteudo/traducoes/<idioma>/.
 
-Um arquivo por país (paises/<slug>.json) e por literatura (obras/<slug>.json), com o
-nome do original, mapeando o id da unidade (p:<período> / o:<obra>) para os campos
+Um arquivo por país (paises/<slug>.json), por literatura (obras/<slug>.json) e por país de
+eventos (eventos/<slug>.json), com o nome do original, mapeando o id da unidade
+(p:<período> / o:<obra> / e:<evento>) para os campos
 traduzidos. Só entra lote que passa em validar.py; o resto é listado e fica de fora.
 
 Uso: python3 scripts/traducao/juntar.py <pasta-dos-lotes>
@@ -23,6 +24,10 @@ for f in glob.glob(os.path.join(repo, "conteudo", "obras", "*.json")):
     for o in json.load(open(f)):
         arquivo_de[f"o:{o['id']}"] = ("obras", os.path.basename(f))
         obras_originais[f"o:{o['id']}"] = o
+
+for f in glob.glob(os.path.join(repo, "conteudo", "eventos", "*.json")):
+    for e in json.load(open(f)):
+        arquivo_de[f"e:{e['id']}"] = ("eventos", os.path.basename(f))
 
 saida = {"en": {}, "es": {}}
 pendentes = []

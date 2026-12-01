@@ -1,0 +1,56 @@
+// @vitest-environment jsdom
+import { describe, expect, it, vi } from "vitest";
+import { renderHook, waitFor } from "@testing-library/react";
+import fs from "node:fs";
+import path from "node:path";
+
+vi.mock("./eventos/en.json", () => ({ default: { "a-1": "First event" } }));
+vi.mock("./eventos/es.json", () => ({ default: { "a-1": "Primer evento" } }));
+
+import { useEventosNoIdioma } from "./eventos";
+
+const eventos = [
+  { id: "a-1", titulo: "Primeiro evento" },
+  { id: "a-2", titulo: "Segundo evento" },
+];
+
+describe("useEventosNoIdioma", () => {
+  it("em português devolve a própria lista", () => {
+    const { result } = renderHook(() => useEventosNoIdioma(eventos, "pt"));
+    expect(result.current).toBe(eventos);
+  });
+
+  it("troca o título pelo do idioma quando o arquivo chega", async () => {
+    const { result } = renderHook(() => useEventosNoIdioma(eventos, "en"));
+    await waitFor(() => expect(result.current[0]!.titulo).toBe("First event"));
+  });
+
+  it("evento sem tradução fica em português", async () => {
+    const { result } = renderHook(() => useEventosNoIdioma(eventos, "es"));
+    await waitFor(() => expect(result.current[0]!.titulo).toBe("Primer evento"));
+    expect(result.current[1]!.titulo).toBe("Segundo evento");
+  });
+});
+
+/**
+ * Os arquivos de `lib/i18n/eventos/` são derivados de `conteudo/traducoes`; se alguém
+ * traduz um evento e esquece de rodar o gerador, o mapa mostra o título em português
+ * enquanto a página mostra o inglês. Este teste é o que acusa a diferença.
+ */
+describe("títulos de eventos do mapa", () => {
+  const raiz = path.resolve(__dirname, "../..");
+  for (const lang of ["en", "es"] as const) {
+    it(`${lang}: o arquivo está em dia com conteudo/traducoes/${lang}/eventos`, () => {
+      const pasta = path.join(raiz, "conteudo", "traducoes", lang, "eventos");
+      const esperado: Record<string, string> = {};
+      if (fs.existsSync(pasta)) {
+        for (const f of fs.readdirSync(pasta).filter((n) => n.endsWith(".json")).sort()) {
+          const t = JSON.parse(fs.readFileSync(path.join(pasta, f), "utf8")) as Record<string, { titulo?: string }>;
+          for (const [id, c] of Object.entries(t)) if (c.titulo) esperado[id.slice(2)] = c.titulo;
+        }
+      }
+      const atual = JSON.parse(fs.readFileSync(path.join(raiz, "lib", "i18n", "eventos", `${lang}.json`), "utf8"));
+      expect(atual).toEqual(esperado);
+    });
+  }
+});

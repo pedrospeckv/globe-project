@@ -2,11 +2,12 @@ import fs from "node:fs/promises";
 import path from "node:path";
 
 /**
- * Traduções do conteúdo (dossiês e obras), em `conteudo/traducoes/<idioma>/`.
+ * Traduções do conteúdo (dossiês, obras e eventos), em `conteudo/traducoes/<idioma>/`.
  *
  * O português é o original e mora onde sempre morou. As traduções são uma
- * CAMADA POR CIMA: um arquivo por país (`paises/<slug>.json`, períodos) e por
- * literatura (`obras/<slug>.json`), com o mesmo nome do original, mapeando o id
+ * CAMADA POR CIMA: um arquivo por país (`paises/<slug>.json`, períodos), por
+ * literatura (`obras/<slug>.json`) e por país de eventos (`eventos/<slug>.json`),
+ * com o mesmo nome do original, mapeando o id
  * da unidade para os campos traduzidos. Campo ausente cai no português — uma
  * tradução pela metade nunca deixa buraco na tela.
  *
@@ -32,7 +33,7 @@ export interface Traducao {
   imagem?: TraducaoDeImagem;
 }
 
-/** id da unidade (`p:<período>` ou `o:<obra>`) → campos traduzidos. */
+/** id da unidade (`p:<período>`, `o:<obra>` ou `e:<evento>`) → campos traduzidos. */
 export type TabelaDeTraducoes = Record<string, Traducao>;
 export type Traducoes = Record<IdiomaTraduzido, TabelaDeTraducoes>;
 
@@ -60,7 +61,11 @@ export function carregarTraducoes(raiz: string): Promise<Traducoes> {
       const out = {} as Traducoes;
       for (const l of IDIOMAS_TRADUZIDOS) {
         const base = path.join(raiz, "traducoes", l);
-        out[l] = { ...(await lerPasta(path.join(base, "paises"))), ...(await lerPasta(path.join(base, "obras"))) };
+        out[l] = {
+          ...(await lerPasta(path.join(base, "paises"))),
+          ...(await lerPasta(path.join(base, "obras"))),
+          ...(await lerPasta(path.join(base, "eventos"))),
+        };
       }
       return out;
     })();

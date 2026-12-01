@@ -732,30 +732,32 @@ export default async function PaisPage({
                 const per = periodoDoEvento(e.data);
                 return (
                   <li key={e.id} className="-ml-px border-l border-transparent py-3 pl-5 transition-colors hover:border-amber-500">
-                    <details className="group/ev">
-                      <summary className="grid cursor-pointer list-none gap-1 sm:grid-cols-[7rem_minmax(0,1fr)] sm:gap-4 [&::-webkit-details-marker]:hidden">
-                        <time className="font-mono text-xs text-amber-500 sm:pt-1.5"><Data v={e.data} /></time>
-                        <h3 className="font-serif text-xl leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/ev:text-amber-500">
-                          {e.titulo}
-                        </h3>
-                      </summary>
-                      <div className="mt-2 max-w-[65ch] space-y-3 text-zinc-400 sm:ml-[8rem]">
-                        {e.paises.length > 1 && (
-                          <p className="font-mono text-[10px] tracking-wide text-zinc-600">
-                            <L pt="também:" en="also:" es="también:" /> {e.paises.filter((p) => p !== iso).join(", ")}
-                          </p>
-                        )}
-                        <Prosa texto={e.textoMdx} alvos={alvos} />
-                        {per && (
-                          <Link
-                            href={`/pais/${pais.iso}/${per.id}#${e.id}`}
-                            className="inline-block rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
-                          >
-                            <L pt="Ler em" en="Read in" es="Leer en" /> {per.rotulo} →
-                          </Link>
-                        )}
-                      </div>
-                    </details>
+                    {em3(variantes(traducoes, `e:${e.id}`, e), (ev) => (
+                      <details className="group/ev">
+                        <summary className="grid cursor-pointer list-none gap-1 sm:grid-cols-[7rem_minmax(0,1fr)] sm:gap-4 [&::-webkit-details-marker]:hidden">
+                          <time className="font-mono text-xs text-amber-500 sm:pt-1.5"><Data v={ev.data} /></time>
+                          <h3 className="font-serif text-xl leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/ev:text-amber-500">
+                            {ev.titulo}
+                          </h3>
+                        </summary>
+                        <div className="mt-2 max-w-[65ch] space-y-3 text-zinc-400 sm:ml-[8rem]">
+                          {ev.paises.length > 1 && (
+                            <p className="font-mono text-[10px] tracking-wide text-zinc-600">
+                              <L pt="também:" en="also:" es="también:" /> {ev.paises.filter((p) => p !== iso).join(", ")}
+                            </p>
+                          )}
+                          <Prosa texto={ev.textoMdx} alvos={alvos} />
+                          {per && (
+                            <Link
+                              href={`/pais/${pais.iso}/${per.id}#${e.id}`}
+                              className="inline-block rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
+                            >
+                              <L pt="Ler em" en="Read in" es="Leer en" /> {em3(variantes(traducoes, `p:${per.id}`, per), (pp) => pp.rotulo)} →
+                            </Link>
+                          )}
+                        </div>
+                      </details>
+                    ))}
                   </li>
                 );
               })}

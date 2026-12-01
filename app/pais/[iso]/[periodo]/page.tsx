@@ -112,26 +112,28 @@ export default async function PeriodoPage({
 
   const nota = (e: Evento) => (
     <li key={e.id} id={e.id} className="scroll-mt-24">
-      <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
-        <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-          <time className="font-mono text-[11px] text-amber-500"><Data v={e.data} /></time>
-          <h3 className="font-serif text-lg leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/nota:text-amber-500 lg:text-base">
-            {e.titulo}
-          </h3>
-        </summary>
-        <div className="mt-2 space-y-3 text-zinc-400">
-          {e.paises.length > 1 && (
-            <p className="font-mono text-[10px] tracking-wide text-zinc-600">
-              <L pt="também:" en="also:" es="también:" /> {e.paises.filter((x) => x !== iso).join(", ")}
-            </p>
-          )}
-          <Prosa texto={e.textoMdx} alvos={alvos} />
-          {e.imagem && (
-            <FotoHistorica imagem={e.imagem} anteriorAFotografia={anteriorAFotografia(e.data)} />
-          )}
-          <ConexoesDoEvento {...conexoesDoEvento(acervo, e.id)} fontes={fontesPorId} />
-        </div>
-      </details>
+      {em3(variantes(traducoes, `e:${e.id}`, e), (ev) => (
+        <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
+          <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
+            <time className="font-mono text-[11px] text-amber-500"><Data v={ev.data} /></time>
+            <h3 className="font-serif text-lg leading-snug text-zinc-100 transition-colors [text-wrap:balance] group-hover/nota:text-amber-500 lg:text-base">
+              {ev.titulo}
+            </h3>
+          </summary>
+          <div className="mt-2 space-y-3 text-zinc-400">
+            {ev.paises.length > 1 && (
+              <p className="font-mono text-[10px] tracking-wide text-zinc-600">
+                <L pt="também:" en="also:" es="también:" /> {ev.paises.filter((x) => x !== iso).join(", ")}
+              </p>
+            )}
+            <Prosa texto={ev.textoMdx} alvos={alvos} />
+            {ev.imagem && (
+              <FotoHistorica imagem={ev.imagem} anteriorAFotografia={anteriorAFotografia(ev.data)} />
+            )}
+            <ConexoesDoEvento {...conexoesDoEvento(acervo, e.id)} fontes={fontesPorId} />
+          </div>
+        </details>
+      ))}
     </li>
   );
 
@@ -249,7 +251,10 @@ export default async function PeriodoPage({
               </p>
               <div className="rolagem-fina min-h-0 overflow-y-auto pb-6">
                 <IndiceDeEventos
-                  itens={eventos.map((e) => ({ id: e.id, ano: rotuloDeData(e.data).slice(0, 4), titulo: e.titulo }))}
+                  itens={eventos.map((e) => {
+                    const v = variantes(traducoes, `e:${e.id}`, e);
+                    return { id: e.id, ano: rotuloDeData(e.data).slice(0, 4), titulo: e.titulo, en: v.en.titulo, es: v.es.titulo };
+                  })}
                 />
               </div>
             </aside>
