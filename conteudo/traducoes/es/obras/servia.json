@@ -7,12 +7,20 @@
  "o:srb-1783-zivot-i-prikljucenija": {
   "titulo": "Život i priključenija",
   "autor": "Dositej Obradović",
-  "textoMdx": "Autobiografía de Dositej Obradović, exmonje que se convirtió en profesor y viajero, publicada en Leipzig en 1783. Escrita en lengua popular serbia, suele señalarse como uno de los primeros libros impresos en esa lengua, y muestra a un intelectual que regresó de Europa para enseñar a los serbios bajo dominio otomano."
+  "textoMdx": "Autobiografía de Dositej Obradović, exmonje que se convirtió en profesor y viajero, publicada en Leipzig en 1783. Escrita en lengua popular serbia, suele señalarse como uno de los primeros libros impresos en esa lengua, y muestra a un intelectual que regresó de Europa para enseñar a los serbios bajo dominio otomano.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Leipzig, 1783) de «Život i priključenija», de Dositej Obradović",
+   "legenda": "Portada de la primera edición (Leipzig, 1783) de «Život i priključenija»."
+  }
  },
  "o:srb-1823-poemas-populares": {
   "titulo": "Poemas populares serbios",
   "autor": "tradición oral, registrada por Vuk Stefanović Karadžić",
-  "textoMdx": "Poemas populares serbios recogidos por Vuk Stefanović Karadžić y publicados en cuatro volúmenes entre 1823 y 1833. Vuk anotó epopeyas y cantos que circulaban de boca en boca en Serbia, Bosnia y Montenegro, en la época en que el principado serbio conquistaba autonomía frente al Imperio otomano."
+  "textoMdx": "Poemas populares serbios recogidos por Vuk Stefanović Karadžić y publicados en cuatro volúmenes entre 1823 y 1833. Vuk anotó epopeyas y cantos que circulaban de boca en boca en Serbia, Bosnia y Montenegro, en la época en que el principado serbio conquistaba autonomía frente al Imperio otomano.",
+  "imagem": {
+   "alt": "Portada del primer volumen de la edición de Viena (1841) de «Poemas populares serbios», de tradición oral, registrada por Vuk Stefanović Karadžić",
+   "legenda": "Portada del primer volumen de la edición de Viena (1841) de «Poemas populares serbios»."
+  }
  },
  "o:srb-1910-sangue-impuro": {
   "titulo": "Sangre impura",

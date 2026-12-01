@@ -72,7 +72,11 @@
  "o:gbr-1897-dracula": {
   "titulo": "Dracula",
   "autor": "Bram Stoker",
-  "textoMdx": "Epistolary novel by Bram Stoker, an Irishman who managed the Lyceum Theatre in London. A count from Transylvania arrives in the city, and the narrative is made of letters, diaries and newspaper clippings. Published in 1897, it exposes Victorian fears about foreigners, sexuality and the order of the family."
+  "textoMdx": "Epistolary novel by Bram Stoker, an Irishman who managed the Lyceum Theatre in London. A count from Transylvania arrives in the city, and the narrative is made of letters, diaries and newspaper clippings. Published in 1897, it exposes Victorian fears about foreigners, sexuality and the order of the family.",
+  "imagem": {
+   "alt": "Cover of the first edition (Archibald Constable, London, 1897) of «Dracula» by Bram Stoker",
+   "legenda": "Cover of the first edition (Archibald Constable, London, 1897) of «Dracula»."
+  }
  },
  "o:gbr-1899-coracao-das-trevas": {
   "titulo": "Heart of Darkness",

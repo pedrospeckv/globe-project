@@ -29,7 +29,15 @@
     "fontes": [
       "britannica-ukrainian-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/1860_Kobzar_by_Shevchenko_-_frontispiece_by_Mikeshyn_-.jpg/960px-1860_Kobzar_by_Shevchenko_-_frontispiece_by_Mikeshyn_-.jpg",
+      "alt": "Frontispício da edição de 1860, com retrato do autor de «Kobzar», de Taras Shevchenko",
+      "credito": "Taras Shevchenko · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:1860_Kobzar_by_Shevchenko_-_frontispiece_by_Mikeshyn_-.jpg",
+      "legenda": "Frontispício da edição de 1860, com retrato do autor de «Kobzar»."
+    }
   },
   {
     "id": "ukr-1928-misto",
@@ -95,7 +103,15 @@
     "fontes": [
       "zalizniak-slovo-igor"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/Slovo_o_polku_igoreve_1800.djvu/page1-960px-Slovo_o_polku_igoreve_1800.djvu.jpg",
+      "alt": "Folha de rosto da primeira edição (Tipografia do Senado, Moscou, 1800) de «O canto da campanha de Igor», de anônimo",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Slovo_o_polku_igoreve_1800.djvu",
+      "legenda": "Folha de rosto da primeira edição (Tipografia do Senado, Moscou, 1800) de «O canto da campanha de Igor»."
+    }
   },
   {
     "id": "ukr-1292-cronica-da-galicia-volinia",

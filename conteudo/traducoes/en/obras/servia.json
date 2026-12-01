@@ -7,12 +7,20 @@
  "o:srb-1783-zivot-i-prikljucenija": {
   "titulo": "Život i priključenija",
   "autor": "Dositej Obradović",
-  "textoMdx": "Autobiography of Dositej Obradović, a former monk who became a teacher and traveler, published in Leipzig in 1783. Written in the popular Serbian language, it is often regarded as one of the first books printed in that language, and it shows an intellectual who returned from Europe to teach Serbs under Ottoman rule."
+  "textoMdx": "Autobiography of Dositej Obradović, a former monk who became a teacher and traveler, published in Leipzig in 1783. Written in the popular Serbian language, it is often regarded as one of the first books printed in that language, and it shows an intellectual who returned from Europe to teach Serbs under Ottoman rule.",
+  "imagem": {
+   "alt": "Title page of the first edition (Leipzig, 1783) of «Život i priključenija» by Dositej Obradović",
+   "legenda": "Title page of the first edition (Leipzig, 1783) of «Život i priključenija»."
+  }
  },
  "o:srb-1823-poemas-populares": {
   "titulo": "Srpske narodne pjesme",
   "autor": "oral tradition, recorded by Vuk Stefanović Karadžić",
-  "textoMdx": "Serbian folk poems collected by Vuk Stefanović Karadžić and published in four volumes between 1823 and 1833. Vuk recorded epics and songs that circulated orally in Serbia, Bosnia and Montenegro, at a time when the Serbian principality was winning autonomy from the Ottoman Empire."
+  "textoMdx": "Serbian folk poems collected by Vuk Stefanović Karadžić and published in four volumes between 1823 and 1833. Vuk recorded epics and songs that circulated orally in Serbia, Bosnia and Montenegro, at a time when the Serbian principality was winning autonomy from the Ottoman Empire.",
+  "imagem": {
+   "alt": "Title page of volume one of the Vienna edition (1841) of «Srpske narodne pjesme» by oral tradition, recorded by Vuk Stefanović Karadžić",
+   "legenda": "Title page of volume one of the Vienna edition (1841) of «Srpske narodne pjesme»."
+  }
  },
  "o:srb-1910-sangue-impuro": {
   "titulo": "Nečista krv",

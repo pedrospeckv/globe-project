@@ -214,7 +214,15 @@
       "oxford-companion-english-literature",
       "stoker-dracula-1897"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Dracula-First-Edition-1897.jpg/960px-Dracula-First-Edition-1897.jpg",
+      "alt": "Capa da primeira edição (Archibald Constable, Londres, 1897) de «Drácula», de Bram Stoker",
+      "credito": "British Library Board · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Dracula-First-Edition-1897.jpg",
+      "legenda": "Capa da primeira edição (Archibald Constable, Londres, 1897) de «Drácula»."
+    }
   },
   {
     "id": "gbr-1899-coracao-das-trevas",

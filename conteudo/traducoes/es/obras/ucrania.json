@@ -7,7 +7,11 @@
  "o:ukr-1185-canto-da-campanha-de-igor": {
   "titulo": "El cantar de la campaña de Ígor",
   "autor": "anónimo",
-  "textoMdx": "Poema anónimo sobre la incursión fracasada del príncipe Ígor Sviatoslávich contra los cumanos del Don, en 1185. El narrador pide que los príncipes de la Rus dejen de guerrear entre sí. La crítica lingüística sitúa la composición a finales del siglo XII."
+  "textoMdx": "Poema anónimo sobre la incursión fracasada del príncipe Ígor Sviatoslávich contra los cumanos del Don, en 1185. El narrador pide que los príncipes de la Rus dejen de guerrear entre sí. La crítica lingüística sitúa la composición a finales del siglo XII.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Imprenta del Senado, Moscú, 1800) de «El cantar de la campaña de Ígor», de anónimo",
+   "legenda": "Portada de la primera edición (Imprenta del Senado, Moscú, 1800) de «El cantar de la campaña de Ígor»."
+  }
  },
  "o:ukr-1292-cronica-da-galicia-volinia": {
   "titulo": "Halytsko-Volynskyi litopys",
@@ -22,7 +26,11 @@
  "o:ukr-1840-kobzar": {
   "titulo": "Кобзар",
   "autor": "Taras Shevchenko",
-  "textoMdx": "Primera colección de poemas de Taras Shevchenko, escrita en ucraniano por un antiguo siervo del Imperio ruso. Los poemas tratan de la historia cosaca y de la opresión rusa, y la crítica suele señalar el libro como hito de la poesía ucraniana del siglo XIX."
+  "textoMdx": "Primera colección de poemas de Taras Shevchenko, escrita en ucraniano por un antiguo siervo del Imperio ruso. Los poemas tratan de la historia cosaca y de la opresión rusa, y la crítica suele señalar el libro como hito de la poesía ucraniana del siglo XIX.",
+  "imagem": {
+   "alt": "Frontispicio de la edición de 1860, con retrato del autor de «Кобзар», de Taras Shevchenko",
+   "legenda": "Frontispicio de la edición de 1860, con retrato del autor de «Кобзар»."
+  }
  },
  "o:ukr-1918-clarinetes-do-sol": {
   "titulo": "Clarinetes del sol",

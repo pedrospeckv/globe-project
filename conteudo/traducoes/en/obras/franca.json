@@ -83,7 +83,11 @@
  "o:fra-1885-germinal": {
   "titulo": "Germinal",
   "autor": "Émile Zola",
-  "textoMdx": "Coal miners' strike in northern France, narrated from the point of view of Étienne Lantier, an unemployed mechanic who arrives at the mine. Published in 1885, in the Third Republic, it uses the mine as the setting for the conflict between bosses and workers."
+  "textoMdx": "Coal miners' strike in northern France, narrated from the point of view of Étienne Lantier, an unemployed mechanic who arrives at the mine. Published in 1885, in the Third Republic, it uses the mine as the setting for the conflict between bosses and workers.",
+  "imagem": {
+   "alt": "Cover of the first edition (G. Charpentier, Paris, 1885) of «Germinal» by Émile Zola",
+   "legenda": "Cover of the first edition (G. Charpentier, Paris, 1885) of «Germinal»."
+  }
  },
  "o:fra-1913-no-caminho-de-swann": {
   "titulo": "Swann's Way",

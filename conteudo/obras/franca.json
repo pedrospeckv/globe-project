@@ -253,7 +253,15 @@
     "fontes": [
       "lanson-literatura-francesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Germinal_first_edition_cover.jpg",
+      "alt": "Capa da primeira edição (G. Charpentier, Paris, 1885) de «Germinal», de Émile Zola",
+      "credito": "G. Charpentier · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Germinal_first_edition_cover.jpg",
+      "legenda": "Capa da primeira edição (G. Charpentier, Paris, 1885) de «Germinal»."
+    }
   },
   {
     "id": "fra-1913-no-caminho-de-swann",

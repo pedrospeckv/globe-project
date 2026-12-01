@@ -83,7 +83,11 @@
  "o:fra-1885-germinal": {
   "titulo": "Germinal",
   "autor": "Émile Zola",
-  "textoMdx": "Huelga de mineros del carbón en el norte de Francia, narrada desde Étienne Lantier, mecánico desempleado que llega a la mina. Publicada en 1885, en la Tercera República, usa la mina como escenario del conflicto entre patrones y obreros."
+  "textoMdx": "Huelga de mineros del carbón en el norte de Francia, narrada desde Étienne Lantier, mecánico desempleado que llega a la mina. Publicada en 1885, en la Tercera República, usa la mina como escenario del conflicto entre patrones y obreros.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición (G. Charpentier, París, 1885) de «Germinal», de Émile Zola",
+   "legenda": "Cubierta de la primera edición (G. Charpentier, París, 1885) de «Germinal»."
+  }
  },
  "o:fra-1913-no-caminho-de-swann": {
   "titulo": "Por el camino de Swann",

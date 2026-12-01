@@ -72,7 +72,11 @@
  "o:gbr-1897-dracula": {
   "titulo": "Dracula",
   "autor": "Bram Stoker",
-  "textoMdx": "Novela epistolar de Bram Stoker, irlandés que dirigía el Lyceum Theatre de Londres. Un conde de Transilvania llega a la ciudad, y la narración se hace de cartas, diarios y recortes de periódico. Publicada en 1897, expone los temores victorianos sobre los extranjeros, la sexualidad y el orden de la familia."
+  "textoMdx": "Novela epistolar de Bram Stoker, irlandés que dirigía el Lyceum Theatre de Londres. Un conde de Transilvania llega a la ciudad, y la narración se hace de cartas, diarios y recortes de periódico. Publicada en 1897, expone los temores victorianos sobre los extranjeros, la sexualidad y el orden de la familia.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición (Archibald Constable, Londres, 1897) de «Dracula», de Bram Stoker",
+   "legenda": "Cubierta de la primera edición (Archibald Constable, Londres, 1897) de «Dracula»."
+  }
  },
  "o:gbr-1899-coracao-das-trevas": {
   "titulo": "El corazón de las tinieblas",

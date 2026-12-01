@@ -7,7 +7,11 @@
  "o:uzb-1529-baburnama": {
   "titulo": "El libro de Babur",
   "autor": "Babur (Zahir al-Din Muhammad)",
-  "textoMdx": "Memorias en turco chagatai escritas por Babur, nacido en el valle de Fergana, entre hacia 1493 y 1529. Cuentan la pérdida de Samarcanda ante Muhammad Shaybani en 1501, los años en Kabul y la campaña de Panipat, en 1526, de la que surgió el Imperio mogol. La prosa describe ciudades, batallas y la vida del autor."
+  "textoMdx": "Memorias en turco chagatai escritas por Babur, nacido en el valle de Fergana, entre hacia 1493 y 1529. Cuentan la pérdida de Samarcanda ante Muhammad Shaybani en 1501, los años en Kabul y la campaña de Panipat, en 1526, de la que surgió el Imperio mogol. La prosa describe ciudades, batallas y la vida del autor.",
+  "imagem": {
+   "alt": "Cubierta de una edición de 1308 (Hégira) de «El libro de Babur», de Babur (Zahir al-Din Muhammad)",
+   "legenda": "Cubierta de una edición de 1308 (Hégira) de «El libro de Babur»."
+  }
  },
  "o:uzb-1913-padarkush": {
   "titulo": "El parricida",

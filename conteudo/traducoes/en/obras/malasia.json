@@ -7,7 +7,11 @@
  "o:mys-1849-hikayat-abdullah": {
   "titulo": "Hikayat Abdullah",
   "autor": "Abdullah bin Abdul Kadir",
-  "textoMdx": "An autobiography completed in 1843 and printed in 1849. Abdullah bin Abdul Kadir, born in Malacca, recounts his life as a scribe and as a teacher of Malay to missionaries and British officials. He describes Malacca, Singapore and Raffles’s circle in a prose close to speech, far from the court hikayat."
+  "textoMdx": "An autobiography completed in 1843 and printed in 1849. Abdullah bin Abdul Kadir, born in Malacca, recounts his life as a scribe and as a teacher of Malay to missionaries and British officials. He describes Malacca, Singapore and Raffles’s circle in a prose close to speech, far from the court hikayat.",
+  "imagem": {
+   "alt": "Page of a manuscript of «Hikayat Abdullah» by Abdullah bin Abdul Kadir",
+   "legenda": "Page of a manuscript of «Hikayat Abdullah»."
+  }
  },
  "o:mys-1925-hikayat-faridah-hanum": {
   "titulo": "Hikayat Faridah Hanum",

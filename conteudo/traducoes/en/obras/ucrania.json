@@ -7,7 +7,11 @@
  "o:ukr-1185-canto-da-campanha-de-igor": {
   "titulo": "The Tale of Igor's Campaign",
   "autor": "Anonymous",
-  "textoMdx": "Anonymous poem about the failed raid of Prince Igor Sviatoslavich against the Cumans of the Don, in 1185. The narrator asks the princes of Rus' to stop fighting among themselves. Linguistic criticism places the composition in the late twelfth century."
+  "textoMdx": "Anonymous poem about the failed raid of Prince Igor Sviatoslavich against the Cumans of the Don, in 1185. The narrator asks the princes of Rus' to stop fighting among themselves. Linguistic criticism places the composition in the late twelfth century.",
+  "imagem": {
+   "alt": "Title page of the first edition (Senate Press, Moscow, 1800) of «The Tale of Igor's Campaign» by Anonymous",
+   "legenda": "Title page of the first edition (Senate Press, Moscow, 1800) of «The Tale of Igor's Campaign»."
+  }
  },
  "o:ukr-1292-cronica-da-galicia-volinia": {
   "titulo": "Halytsko-Volynskyi litopys",
@@ -22,7 +26,11 @@
  "o:ukr-1840-kobzar": {
   "titulo": "Кобзар",
   "autor": "Taras Shevchenko",
-  "textoMdx": "First collection of poems by Taras Shevchenko, written in Ukrainian by a former serf of the Russian Empire. The poems deal with Cossack history and Russian oppression, and critics often point to the book as a landmark of nineteenth-century Ukrainian poetry."
+  "textoMdx": "First collection of poems by Taras Shevchenko, written in Ukrainian by a former serf of the Russian Empire. The poems deal with Cossack history and Russian oppression, and critics often point to the book as a landmark of nineteenth-century Ukrainian poetry.",
+  "imagem": {
+   "alt": "Frontispiece of the 1860 edition, with a portrait of the author of «Кобзар» by Taras Shevchenko",
+   "legenda": "Frontispiece of the 1860 edition, with a portrait of the author of «Кобзар»."
+  }
  },
  "o:ukr-1918-clarinetes-do-sol": {
   "titulo": "Soniashni klarnety",

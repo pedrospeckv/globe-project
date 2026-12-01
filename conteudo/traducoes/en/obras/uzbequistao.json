@@ -7,7 +7,11 @@
  "o:uzb-1529-baburnama": {
   "titulo": "Baburnama",
   "autor": "Babur (Zahir al-Din Muhammad)",
-  "textoMdx": "Memoirs in Chagatai Turkic written by Babur, born in the Fergana Valley, covering roughly 1493 to 1529. They recount the loss of Samarkand to Muhammad Shaybani in 1501, the years in Kabul and the campaign of Panipat, in 1526, from which the Mughal Empire emerged. The prose describes cities, battles and the author's life."
+  "textoMdx": "Memoirs in Chagatai Turkic written by Babur, born in the Fergana Valley, covering roughly 1493 to 1529. They recount the loss of Samarkand to Muhammad Shaybani in 1501, the years in Kabul and the campaign of Panipat, in 1526, from which the Mughal Empire emerged. The prose describes cities, battles and the author's life.",
+  "imagem": {
+   "alt": "Cover of an edition dated 1308 AH of «Baburnama» by Babur (Zahir al-Din Muhammad)",
+   "legenda": "Cover of an edition dated 1308 AH of «Baburnama»."
+  }
  },
  "o:uzb-1913-padarkush": {
   "titulo": "Padarkush",

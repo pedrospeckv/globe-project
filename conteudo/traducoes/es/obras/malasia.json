@@ -7,7 +7,11 @@
  "o:mys-1849-hikayat-abdullah": {
   "titulo": "Hikayat Abdullah",
   "autor": "Abdullah bin Abdul Kadir",
-  "textoMdx": "Autobiografía concluida en 1843 e impresa en 1849. Abdullah bin Abdul Kadir, nacido en Malaca, cuenta la vida de escriba y de profesor de malayo para misioneros y funcionarios británicos. Describe Malaca, Singapur y el círculo de Raffles en una prosa cercana al habla, distante de las hikayat de corte."
+  "textoMdx": "Autobiografía concluida en 1843 e impresa en 1849. Abdullah bin Abdul Kadir, nacido en Malaca, cuenta la vida de escriba y de profesor de malayo para misioneros y funcionarios británicos. Describe Malaca, Singapur y el círculo de Raffles en una prosa cercana al habla, distante de las hikayat de corte.",
+  "imagem": {
+   "alt": "Página de un manuscrito de «Hikayat Abdullah», de Abdullah bin Abdul Kadir",
+   "legenda": "Página de un manuscrito de «Hikayat Abdullah»."
+  }
  },
  "o:mys-1925-hikayat-faridah-hanum": {
   "titulo": "Hikayat Faridah Hanum",
