@@ -684,7 +684,7 @@ export default async function PaisPage({
         )}
 
         <div id="livros" className="scroll-mt-20">
-          <Estante notas={estante} titulo={<L pt="Livros" en="Books" es="Libros" />} subtitulo={<><L pt="lidos sobre" en="read about" es="leídos sobre" /> <NomeDoPais pt={pais.nome} /></>} />
+          <Estante notas={estante} traducoes={traducoes} titulo={<L pt="Livros" en="Books" es="Libros" />} subtitulo={<><L pt="lidos sobre" en="read about" es="leídos sobre" /> <NomeDoPais pt={pais.nome} /></>} />
         </div>
 
         {disputas.length > 0 && (

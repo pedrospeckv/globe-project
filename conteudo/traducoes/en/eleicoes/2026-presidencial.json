@@ -1,0 +1,78 @@
+{
+ "el:2026-presidencial": {
+  "titulo": "2026 presidential election",
+  "cargo": "President of the Republic",
+  "abertura": "The deadline closed at 7 p.m. on 15 August 2026 with **thirteen registration requests** for the Presidency — one more than in 2022. Nationwide there were 20,506 requests, for all offices.\n\n**A request filed is not an approved candidacy.** The electoral courts are still reviewing the documentation, the eligibility conditions and any grounds of ineligibility for each ticket, and parties, candidates, coalitions and the Electoral Public Prosecution Service may challenge any registration at this stage. Until that is over, the correct status of all thirteen is the same: filed.\n\nThis page is a dated snapshot, and says in the footer when it was checked.",
+  "fecho": "*What can still change, and why.*\n\n*A registration can be denied by the TSE (the Superior Electoral Court) and the candidate still runs — a pending appeal keeps the candidacy sub judice, and votes are counted until the final decision. A ticket can be challenged by an opponent or by the Electoral Public Prosecution Service. A candidate can withdraw, and the party has a deadline to replace them. None of these scenarios is remote: in 2022, rulings on registrations dragged on for weeks after the deadline.*\n\n*That is why this page records each ticket's status with a closed label, instead of saying \"is a candidate\". The phrase is short and fits in a headline, and it is imprecise in the three senses that matter most here: a request filed is not a registration granted, a registration granted does not close the discussion on eligibility, and a registration denied is not, on its own, the end of the race.*\n\n*The atlas does not publish voting-intention polls or classify candidates by position on the political spectrum. Both age in days, and they are exactly what makes left-wing and right-wing readers see different screens.*",
+  "chapas": [
+   {
+    "foto": {
+     "alt": "Official portrait of Augusto Cury, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Clariana Barão, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Edmilson Costa, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Flávio Bolsonaro, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Hertz Dias, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "nota": "Running for re-election, with the same running mate as in the current term. Alckmin is a member of the PSB — the ticket brings together two parties, as in 2022.",
+    "foto": {
+     "alt": "Official portrait of Luiz Inácio Lula da Silva, filed with the Superior Electoral Court when registering the 2022 candidacy.",
+     "legenda": "Portrait from 2022: the 2026 registration has not yet been published in the TSE's open archive."
+    }
+   },
+   {
+    "nota": "**Registered and ineligible at the same time.** Earlier electoral convictions made him ineligible until 2032, and the injunction that provisionally recognised his membership of the PRTB **did not suspend that ineligibility**. The request was filed anyway, on the last day of the deadline; whether he runs is for the TSE to decide. It is the case that shows why this archive separates registration filed from registration granted, and both from eligibility.",
+    "foto": {
+     "alt": "Official portrait of Pablo Marçal, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Renan Santos, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Romeu Zema, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Ronaldo Caiado, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Rui Costa Pimenta, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Samara Martins, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Official portrait of Wilson Grassi, filed with the Superior Electoral Court when registering the 2026 candidacy."
+    }
+   }
+  ]
+ }
+}

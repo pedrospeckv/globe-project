@@ -10,6 +10,9 @@ import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import { ROTULO_DA_SITUACAO, type SituacaoDaCandidatura } from "@/lib/conteudo/eleicao";
 import { Data } from "@/components/i18n/Data";
 import { L } from "@/components/i18n/L";
+import { em3 } from "@/components/i18n/em3";
+import { RetratoDeChapa } from "@/components/conteudo/RetratoDeChapa";
+import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -77,6 +80,10 @@ export default async function EleicaoPage({
   const eleicao = acervo.eleicoes.find((e) => e.id === id);
   if (!eleicao) notFound();
 
+  const traducoes = await carregarTraducoes(RAIZ);
+  const v = variantes(traducoes, `el:${eleicao.id}`, eleicao);
+  const ELEICAO = { pt: "ELEIÇÃO", en: "ELECTION", es: "ELECCIÓN" } as const;
+
   const pais = acervo.paises.find((p) => p.iso === eleicao.paisIso);
   const fontes = acervo.fontes.filter((f) => eleicao.fontes.includes(f.id));
 
@@ -86,14 +93,10 @@ export default async function EleicaoPage({
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-12 md:mb-16">
           <p className="font-mono text-sm tracking-wider text-amber-500">
-            <L
-              pt={`ELEIÇÃO · ${eleicao.cargo.toUpperCase()}`}
-              en={`ELECTION · ${eleicao.cargo.toUpperCase()}`}
-              es={`ELECCIÓN · ${eleicao.cargo.toUpperCase()}`}
-            />
+            {em3(v, (x, lg) => `${ELEICAO[lg]} · ${x.cargo.toUpperCase()}`)}
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
-            {eleicao.titulo}
+            {em3(v, (x) => x.titulo)}
           </h1>
 
           <dl className="mt-8 grid grid-cols-2 gap-x-8 gap-y-4 border-y border-zinc-800 py-5 sm:grid-cols-4">
@@ -134,7 +137,9 @@ export default async function EleicaoPage({
         </header>
 
         <article className="mb-14 md:mb-20">
-          <ParagrafoDeLeitura texto={eleicao.abertura} alvos={alvos} />
+          {em3(v, (x) => (
+            <ParagrafoDeLeitura texto={x.abertura} alvos={alvos} />
+          ))}
         </article>
 
         <section className="mb-16 md:mb-20">
@@ -182,7 +187,7 @@ export default async function EleicaoPage({
           )}
 
           <ul className="space-y-3">
-            {eleicao.chapas.map((c) => (
+            {eleicao.chapas.map((c, i) => (
               <li
                 key={c.id}
                 className="flex gap-5 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-5 transition-colors hover:border-amber-500/40"
@@ -197,10 +202,9 @@ export default async function EleicaoPage({
                     quadro comum em vez de esticar o cartão dele.
                   */
                   <figure className="w-20 shrink-0 space-y-1.5 sm:w-24">
-                    <img
+                    <RetratoDeChapa
                       src={c.foto.url}
-                      alt={c.foto.alt}
-                      loading="lazy"
+                      alt={{ pt: v.pt.chapas[i].foto!.alt, en: v.en.chapas[i].foto!.alt, es: v.es.chapas[i].foto!.alt }}
                       className="aspect-[161/225] w-full rounded-2xl border border-zinc-800 bg-zinc-950 object-cover object-top"
                     />
                     <figcaption className="font-mono text-[9px] leading-tight tracking-wide text-zinc-600">
@@ -263,7 +267,9 @@ export default async function EleicaoPage({
                     inelegível ao mesmo tempo".
                   */
                   <div className="mt-2 border-l-2 border-zinc-800 pl-4">
-                    <Prosa texto={c.nota} alvos={alvos} />
+                    {em3(v, (x) => (
+                      <Prosa texto={x.chapas[i].nota ?? c.nota!} alvos={alvos} />
+                    ))}
                   </div>
                 )}
 
@@ -276,7 +282,7 @@ export default async function EleicaoPage({
                     outras doze sem explicação nenhuma.
                   */
                   <p className="mt-3 font-mono text-[10px] leading-relaxed tracking-wide text-zinc-600">
-                    {c.foto.legenda}
+                    {em3(v, (x) => x.chapas[i].foto?.legenda)}
                   </p>
                 )}
                 </div>
@@ -288,7 +294,9 @@ export default async function EleicaoPage({
         {eleicao.fecho && (
           <section className="mb-16 md:mb-20">
             <div className="max-w-3xl border-l-2 border-amber-500/60 pl-6 text-zinc-400">
-              <Prosa texto={eleicao.fecho} alvos={alvos} />
+              {em3(v, (x) => (
+                <Prosa texto={x.fecho ?? eleicao.fecho!} alvos={alvos} />
+              ))}
             </div>
           </section>
         )}

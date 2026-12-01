@@ -5,6 +5,9 @@ import { carregarAcervo } from "@/lib/conteudo/carregar";
 import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { Estante } from "@/components/conteudo/Estante";
 import { livros } from "@/lib/conteudo/nota";
+import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
 
@@ -32,6 +35,7 @@ export const metadata = {
  */
 export default async function BibliotecaPage() {
   const acervo = await carregarAcervo(RAIZ);
+  const traducoes = await carregarTraducoes(RAIZ);
   const alvos = indexarAlvos(acervo);
   const estante = livros(acervo.notas);
 
@@ -62,7 +66,7 @@ export default async function BibliotecaPage() {
           </h1>
         </header>
 
-        <Estante notas={estante} titulo={<L pt="Lido" en="Read" es="Leído" />} />
+        <Estante notas={estante} traducoes={traducoes} titulo={<L pt="Lido" en="Read" es="Leído" />} />
 
         {/*
           A lista repete a estante em texto, e não é redundância: a estante é
@@ -85,7 +89,7 @@ export default async function BibliotecaPage() {
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="font-serif text-xl leading-snug text-zinc-50 [text-wrap:balance]">
                       <Link href={`/nota/${n.id}`} className="transition-colors hover:text-amber-500">
-                        {l.titulo}
+                        {em3(variantes(traducoes, `no:${n.id}`, n), (x) => x.livro!.titulo)}
                       </Link>
                     </h3>
                     {l.terminadoEm && (
@@ -110,7 +114,13 @@ export default async function BibliotecaPage() {
                             href={alvo.href}
                             className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
                           >
-                            {alvo.rotulo}
+                            {alvo.tipo === "pais" ? (
+                              <NomeDoPais pt={alvo.rotulo} />
+                            ) : alvo.tipo === "periodo" ? (
+                              em3(variantes(traducoes, `p:${a}`, { rotulo: alvo.rotulo }), (x) => x.rotulo)
+                            ) : (
+                              alvo.rotulo
+                            )}
                           </Link>
                         );
                       })}

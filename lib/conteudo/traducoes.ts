@@ -43,6 +43,8 @@ export interface Traducao {
   /** Anotação: o texto e a subpasta. */
   corpo?: string;
   pasta?: string;
+  /** Anotação de livro: o título da edição que o idioma conhece. */
+  livro?: { titulo?: string };
   /** Conexão: o mecanismo, numa frase. */
   nota?: string;
   entidades?: { nome?: string; regime?: string; textoMdx?: string }[];
@@ -53,9 +55,12 @@ export interface Traducao {
   trajetoria?: unknown[];
   cargos?: { titulo?: string }[];
   alegacoes?: { enunciado?: string; nota?: string }[];
+  /** Eleição: o cargo e, por posição, a nota e a foto de cada chapa. */
+  cargo?: string;
+  chapas?: { nota?: string; foto?: TraducaoDeImagem }[];
 }
 
-/** id da unidade (`p:` período, `o:` obra, `e:` evento, `n:` nação, `ep:` episódio, `f:` figura, `no:` anotação, `cx:de|para|tipo` conexão) → campos traduzidos. */
+/** id da unidade (`p:` período, `o:` obra, `e:` evento, `n:` nação, `ep:` episódio, `f:` figura, `no:` anotação, `cx:de|para|tipo` conexão, `el:` eleição) → campos traduzidos. */
 export type TabelaDeTraducoes = Record<string, Traducao>;
 export type Traducoes = Record<IdiomaTraduzido, TabelaDeTraducoes>;
 
@@ -92,6 +97,7 @@ export function carregarTraducoes(raiz: string): Promise<Traducoes> {
           ...(await lerPasta(path.join(base, "figuras"))),
           ...(await lerPasta(path.join(base, "notas"))),
           ...(await lerPasta(path.join(base, "conexoes"))),
+          ...(await lerPasta(path.join(base, "eleicoes"))),
         };
       }
       return out;

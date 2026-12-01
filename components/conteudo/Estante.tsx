@@ -1,6 +1,8 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import { resumoDaNota, type Nota } from "@/lib/conteudo/nota";
+import { variantes, type Traducoes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
 import { CapaDoLivro } from "./CapaDoLivro";
 
@@ -31,10 +33,13 @@ import { CapaDoLivro } from "./CapaDoLivro";
  */
 export function Estante({
   notas,
+  traducoes,
   titulo,
   subtitulo,
 }: {
   notas: Nota[];
+  /** As traduções do acervo; sem elas a estante sai em português. */
+  traducoes?: Traducoes;
   titulo?: ReactNode;
   subtitulo?: ReactNode;
 }) {
@@ -68,6 +73,8 @@ export function Estante({
       <ul className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         {notas.map((n) => {
           const l = n.livro!;
+          const v = traducoes ? variantes(traducoes, `no:${n.id}`, n) : { pt: n, en: n, es: n };
+          const tituloDoLivro = (x: Nota) => x.livro!.titulo;
           const ano = l.publicado?.slice(0, 4);
           return (
             <li
@@ -86,11 +93,11 @@ export function Estante({
               <div className="flex items-center justify-center bg-zinc-950/40 px-6 pt-6 pb-4">
                 <div className="relative aspect-[2/3] w-32 overflow-hidden rounded shadow-xl shadow-black/70 ring-1 ring-zinc-700/60 transition-transform duration-700 group-hover:scale-105">
                   {l.capa ? (
-                    <CapaDoLivro capa={l.capa} titulo={l.titulo} />
+                    <CapaDoLivro capa={l.capa} titulo={{ pt: tituloDoLivro(v.pt), en: tituloDoLivro(v.en), es: tituloDoLivro(v.es) }} />
                   ) : (
                     <div className="flex h-full w-full items-center justify-center bg-zinc-900 p-3">
                       <span className="font-serif text-sm leading-tight text-zinc-400">
-                        {l.titulo}
+                        {em3(v, tituloDoLivro)}
                       </span>
                     </div>
                   )}
@@ -100,7 +107,7 @@ export function Estante({
               <div className="flex flex-1 flex-col gap-3 p-5">
                 <div className="space-y-1">
                   <h3 className="font-serif text-xl leading-tight tracking-tight text-zinc-50 transition-colors duration-300 group-hover:text-amber-500">
-                    {l.titulo}
+                    {em3(v, tituloDoLivro)}
                   </h3>
                   <p className="font-mono text-xs tracking-wide text-zinc-500">
                     {l.autor}
@@ -110,7 +117,7 @@ export function Estante({
 
                 <div className="flex flex-wrap gap-2">
                   <span className="rounded-full border border-zinc-700 bg-zinc-800/60 px-2.5 py-0.5 font-mono text-[10px] uppercase tracking-wider text-zinc-400">
-                    {n.pasta}
+                    {em3(v, (x) => x.pasta)}
                   </span>
                   {l.paginas && (
                     <span className="rounded-full border border-amber-500/20 bg-amber-500/5 px-2.5 py-0.5 font-mono text-[10px] tracking-wider text-amber-500/70">
@@ -128,7 +135,7 @@ export function Estante({
                 </div>
 
                 <p className="line-clamp-3 text-sm leading-relaxed text-zinc-400">
-                  {resumoDaNota(n)}
+                  {em3(v, (x) => resumoDaNota(x))}
                 </p>
 
                 <Link

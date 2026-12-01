@@ -1,0 +1,78 @@
+{
+ "el:2026-presidencial": {
+  "titulo": "Elección presidencial de 2026",
+  "cargo": "Presidente de la República",
+  "abertura": "El plazo cerró a las 19 h del 15 de agosto de 2026 con **trece solicitudes de registro** para la Presidencia — una más que en 2022. En todo el país fueron 20.506 solicitudes, para todos los cargos.\n\n**Solicitud presentada no es candidatura aprobada.** La Justicia Electoral todavía analiza la documentación, las condiciones de elegibilidad y las eventuales causas de inelegibilidad de cada fórmula, y partidos, candidatos, coaliciones y el Ministerio Público Electoral pueden impugnar cualquier registro en esta fase. Hasta que eso termine, el estado correcto de las trece es el mismo: presentado.\n\nEsta página es una instantánea fechada, y dice al pie cuándo fue verificada.",
+  "fecho": "*Lo que aún puede cambiar, y por qué.*\n\n*Un registro puede ser rechazado por el TSE (el Tribunal Superior Electoral) y el candidato igualmente compite — un recurso pendiente mantiene la candidatura sub judice, y los votos se cuentan hasta la decisión final. Una fórmula puede ser impugnada por un adversario o por el Ministerio Público Electoral. Un candidato puede renunciar, y el partido tiene plazo para sustituirlo. Ninguna de estas hipótesis es remota: en 2022, las decisiones sobre registros se extendieron durante semanas después del plazo.*\n\n*Por eso esta página registra la situación de cada fórmula con una etiqueta cerrada, en lugar de decir \"es candidato\". La frase es corta y cabe en un titular, y es imprecisa en los tres sentidos que más importan aquí: una solicitud presentada no es un registro admitido, un registro admitido no cierra la discusión sobre la elegibilidad, y un registro rechazado no es, por sí solo, el fin de la contienda.*\n\n*El atlas no publica encuestas de intención de voto ni clasifica a los candidatos por su posición en el espectro político. Ambas cosas envejecen en días, y son exactamente lo que hace que lectores de izquierda y de derecha vean pantallas distintas.*",
+  "chapas": [
+   {
+    "foto": {
+     "alt": "Retrato oficial de Augusto Cury, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Clariana Barão, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Edmilson Costa, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Flávio Bolsonaro, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Hertz Dias, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "nota": "Compite por la reelección, con el mismo vicepresidente del mandato actual. Alckmin está afiliado al PSB — la fórmula reúne a dos partidos, como en 2022.",
+    "foto": {
+     "alt": "Retrato oficial de Luiz Inácio Lula da Silva, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2022.",
+     "legenda": "Retrato de 2022: el registro de 2026 aún no se ha publicado en el acervo abierto del TSE."
+    }
+   },
+   {
+    "nota": "**Registrado e inelegible al mismo tiempo.** Condenas electorales anteriores lo volvieron inelegible hasta 2032, y la medida cautelar que reconoció provisionalmente su afiliación al PRTB **no suspendió esa inelegibilidad**. La solicitud se presentó igualmente, el último día del plazo; quien decide si compite es el TSE. Es el caso que muestra por qué este acervo separa registro presentado de registro admitido, y ambos de la elegibilidad.",
+    "foto": {
+     "alt": "Retrato oficial de Pablo Marçal, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Renan Santos, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Romeu Zema, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Ronaldo Caiado, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Rui Costa Pimenta, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Samara Martins, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   },
+   {
+    "foto": {
+     "alt": "Retrato oficial de Wilson Grassi, entregado al Tribunal Superior Electoral en el registro de la candidatura de 2026."
+    }
+   }
+  ]
+ }
+}
