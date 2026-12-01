@@ -85,5 +85,30 @@ describe("títulos de eventos do mapa", () => {
       const atual = JSON.parse(fs.readFileSync(path.join(raiz, "lib", "i18n", "conexoes", `${lang}.json`), "utf8"));
       expect(atual).toEqual(esperado);
     });
+    it(`${lang}: os períodos do mapa estão em dia com conteudo/traducoes/${lang}/paises`, () => {
+      const pasta = path.join(raiz, "conteudo", "traducoes", lang, "paises");
+      const esperado: Record<string, { rotulo?: string; regime?: string; alt?: string }> = {};
+      for (const f of fs.readdirSync(pasta).filter((n) => n.endsWith(".json")).sort()) {
+        const t = JSON.parse(fs.readFileSync(path.join(pasta, f), "utf8")) as Record<
+          string,
+          { rotulo?: string; regime?: string; imagem?: { alt?: string } }
+        >;
+        for (const [id, c] of Object.entries(t)) {
+          if (!id.startsWith("p:")) continue;
+          esperado[id.slice(2)] = { rotulo: c.rotulo, regime: c.regime, alt: c.imagem?.alt };
+        }
+      }
+      const atual = JSON.parse(fs.readFileSync(path.join(raiz, "lib", "i18n", "periodos", `${lang}.json`), "utf8")) as Record<
+        string,
+        { rotulo?: string; regime?: string; alt?: string; resumo?: string }
+      >;
+      const comConteudo = Object.keys(esperado).filter((k) => esperado[k].rotulo || esperado[k].regime || esperado[k].alt);
+      expect(Object.keys(atual).sort()).toEqual(comConteudo.sort());
+      for (const [id, p] of Object.entries(atual)) {
+        expect(p.rotulo, id).toBe(esperado[id].rotulo);
+        expect(p.regime, id).toBe(esperado[id].regime);
+        expect(p.alt, id).toBe(esperado[id].alt);
+      }
+    });
   }
 });

@@ -78,7 +78,7 @@ export default async function NotaPage({
               <L
                 pt="O texto foi conferido e as afirmações têm fonte declarada no fim da página. Continua sendo uma leitura sobre um assunto, e não a unidade do atlas, que é país × período — por isso mora aqui e não num dossiê."
                 en="The text was checked and its claims have a source declared at the end of the page. It is still a reading on a subject, not the atlas's unit, which is country × period — so it lives here and not in a dossier."
-                es="El texto fue verificado y sus afirmaciones tienen fuente declarada al final de la página. Sigue siendo una lectura sobre un tema, y no la unidad del atlas, que es país × período — por eso vive aquí y no en un dosier."
+                es="El texto fue verificado y sus afirmaciones tienen fuente declarada al final de la página. Sigue siendo una lectura sobre un tema, y no la unidad del atlas, que es país × período — por eso vive aquí y no en un dossier."
               />
             </p>
           ) : (

@@ -130,7 +130,7 @@ export const TEXTOS_TUTOR = definirTextos({
     respostaFalhou: "La respuesta falló.",
     aberturaTutor: "¿Qué quieres entender de este período?",
     aberturaFontes:
-      "Las respuestas parten del dosier y citan sus {total} fuentes por número. Lo que venga de fuera del dosier se indica como tal.",
+      "Las respuestas parten del dossier y citan sus {total} fuentes por número. Lo que venga de fuera del dossier se indica como tal.",
     suaPergunta: "Tu pregunta",
     perguntaPlaceholder: "Tu pregunta…",
     pararResposta: "Detener la respuesta",
@@ -168,7 +168,7 @@ export const TEXTOS_TUTOR = definirTextos({
     recusaModelo: "El modelo no quiso responder esta pregunta. Intenta reformularla o cambiar de modelo en la clave.",
     naoRespondeu: "No respondió: {erro}",
     interrompido: "Interrumpido.",
-    numeroSemFonte: "Número que no corresponde a ninguna fuente del dosier",
+    numeroSemFonte: "Número que no corresponde a ninguna fuente del dossier",
     copiado: "copiado",
     copiar: "copiar",
     refazer: "rehacer",

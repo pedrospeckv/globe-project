@@ -146,7 +146,7 @@ export default async function BibliotecaPage() {
                 <L
                   pt={`${semDossie.length} destes livros não abrem de nenhum dossiê.`}
                   en={`${semDossie.length} of these books open from no dossier.`}
-                  es={`${semDossie.length} de estos libros no se abren desde ningún dosier.`}
+                  es={`${semDossie.length} de estos libros no se abren desde ningún dossier.`}
                 />
               </strong>{" "}
               <L

@@ -344,7 +344,7 @@ export default async function PaisPage({
             <div>
               {cobertura && (
                 <p className="font-mono text-sm tracking-wider text-amber-500">
-                  <L pt="DOSSIÊ" en="DOSSIER" es="EXPEDIENTE" /> · {cobertura}
+                  <L pt="DOSSIÊ" en="DOSSIER" es="DOSSIER" /> · {cobertura}
                 </p>
               )}
               <h1 className="mt-4 font-serif text-6xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-8xl">

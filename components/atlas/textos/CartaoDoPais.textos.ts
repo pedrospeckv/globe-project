@@ -32,11 +32,11 @@ export const TEXTOS_CARTAO_DO_PAIS = definirTextos({
     paisSelecionado: "País seleccionado",
     pontoEm: "En este punto en {ano}: ",
     semDossie:
-      "Este territorio todavía no tiene dosier en el atlas. Es uno de los casos abiertos a contribuciones.",
+      "Este territorio todavía no tiene dossier en el atlas. Es uno de los casos abiertos a contribuciones.",
     intervalo: "{inicio} a {fim}",
     hoje: "hoy",
     naoExistia: "{nome} no existía en esta fecha.",
-    abrirDossie: "Abrir dosier →",
+    abrirDossie: "Abrir dossier →",
     comoContribuir: "Cómo contribuir",
     perguntar: "Preguntar",
     fechar: "Cerrar",

@@ -83,7 +83,7 @@ const LIMITACOES = [
       titulo: "La geometría de los países resaltados es moderna",
       texto:
         "Dibujar la frontera interalemana de 1961 exigiría una geometría histórica " +
-        "propia para cada dosier; donde falta, el mapa usa un tramado y lo reconoce.",
+        "propia para cada dossier; donde falta, el mapa usa un tramado y lo reconoce.",
     },
   },
 ];
@@ -119,7 +119,7 @@ export default function SobrePage() {
             <L
               pt=": um mapa que mostra as fronteiras de qualquer data entre 123.000 a.C. e hoje, e dossiês que contam o que estava acontecendo dentro delas. Não é obra acadêmica e não é produto — é uma ferramenta de estudo, aberta, mantida por quem quiser ajudar a escrevê-la."
               en=": a map showing the borders on any date between 123,000 BC and today, with dossiers that tell what was happening within them. It is not academic work and it is not a product — it is an open study tool, maintained by anyone who wants to help write it."
-              es=": un mapa que muestra las fronteras en cualquier fecha entre 123.000 a. C. y hoy, y dosieres que cuentan lo que ocurría dentro de ellas. No es una obra académica ni un producto: es una herramienta de estudio abierta, mantenida por quienes quieran ayudar a escribirla."
+              es=": un mapa que muestra las fronteras en cualquier fecha entre 123.000 a. C. y hoy, y dossiers que cuentan lo que ocurría dentro de ellas. No es una obra académica ni un producto: es una herramienta de estudio abierta, mantenida por quienes quieran ayudar a escribirla."
             />
           </p>
           <p className="text-lg leading-relaxed text-zinc-300 [text-wrap:pretty]">
