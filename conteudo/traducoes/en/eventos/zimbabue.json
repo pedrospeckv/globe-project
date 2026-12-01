@@ -1,0 +1,54 @@
+{
+ "e:abandono-do-dolar-zimbabuano": {
+  "titulo": "Zimbabwe abandons its own currency",
+  "textoMdx": "After one of the ten worst hyperinflations ever recorded, with the central bank financing deficits by money creation and periods of price doubling that came to be counted in hours, the country stops using the Zimbabwean dollar and begins to operate in US dollars and South African rand. In the same year, the unity government negotiated by the region after the 2008 election takes office."
+ },
+ "e:acordo-unidade-zimbabue": {
+  "titulo": "Unity Accord ends the Gukurahundi",
+  "textoMdx": "ZAPU, led by Joshua Nkomo, merges into ZANU-PF, ending the fighting in Matabeleland and the Midlands and in practice establishing a single-party state. Nkomo becomes vice president. The literature calls the result \"peace without reconciliation\": there was no public inquiry, accountability or reparation, and the report that the government itself had commissioned in 1983 was never published."
+ },
+ "e:changamire-expulsa-portugueses": {
+  "titulo": "The Rozvi expel the Portuguese from the plateau",
+  "textoMdx": "The forces of Changamire Dombo defeat the Portuguese and sack the market at Dembarare, ending almost two centuries of Portuguese mercantile presence and dynastic interference in the interior plateau. Gold and ivory trade continues, but it is now conducted on Rozvi terms, with the Portuguese confined to the Zambezi valley and the coast."
+ },
+ "e:coluna-pioneiros-fort-salisbury": {
+  "titulo": "The Pioneer Column raises the flag at Fort Salisbury",
+  "textoMdx": "The armed column of the British South Africa Company enters the eastern plateau, skirting the heart of the Ndebele kingdom, and founds a fortified post in Shona territory. There was no battle: the occupation rested on the Rudd Concession, which Lobengula had signed in 1888 believing it authorised digging rights. For three years the plateau has two powers at the same time: the kingdom in the west, the Company in the east.",
+  "imagem": {
+   "alt": "Illustration of a group of men in uniform and hats gathered around an improvised mast, raising the British flag on an open clearing.",
+   "legenda": "The raising of the flag at Fort Salisbury, in September 1890, in a publication of the Company itself. The image is the version the occupier made of the act of occupation."
+  }
+ },
+ "e:declaracao-unilateral-independencia-rodesia": {
+  "titulo": "Unilateral Declaration of Independence",
+  "textoMdx": "Ian Smith's government declares independence from Britain in a text deliberately modelled on the American declaration of 1776, so as not to have to accept a path towards majority rule. The next day, Security Council Resolution 216 condemns the declaration as made by \"a racist minority\" and calls on states to refuse recognition. No country ever recognised Rhodesia."
+ },
+ "e:deposicao-de-mugabe": {
+  "titulo": "The army ousts Mugabe",
+  "textoMdx": "After 37 years in power, Mugabe is deposed by the army days after firing Vice President Emmerson Mnangagwa, apparently to clear the way for the succession of his own wife. Mnangagwa takes over promising a break, but he had served as minister of State Security during the Gukurahundi, and the election the following year would end with the army firing on protesters in Harare."
+ },
+ "e:governo-responsavel-rodesia": {
+  "titulo": "Southern Rhodesia gains responsible government",
+  "textoMdx": "After white settlers reject, in a referendum in 1922, incorporation into the South African Union, the Crown takes the territory out of the Company's hands and grants it self-government. The parliament is elected on an electoral roll that does not mention race, but requires an income and property that almost no African could reach."
+ },
+ "e:independencia-zimbabue": {
+  "titulo": "Zimbabwe's independence",
+  "textoMdx": "The country is born with broad international recognition, after an election by universal suffrage won by Mugabe's ZANU. The ruins of Great Zimbabwe give the state its name, a deliberate choice against decades of colonial archaeology that had attributed the city to Phoenicians or the Queen of Sheba, because admitting African construction contradicted the justification for colonisation."
+ },
+ "e:primeira-chimurenga": {
+  "titulo": "First Chimurenga: the Ndebele and Shona uprisings",
+  "textoMdx": "Ndebele in the west and Shona in the east rebel almost simultaneously against Company rule. Among the Shona chieftaincies, which had no common command, the coordination passed through spirit mediums, which led later historiography to treat the uprising as coordinated resistance rather than a tribal outburst. Repression included dynamiting the caves where the population sheltered; the mediums Nehanda and Kaguvi were hanged in 1898, and their names would return as the banner of the guerrilla war eighty years later."
+ },
+ "e:primeira-guerra-matabele": {
+  "titulo": "Fall of Bulawayo and the end of the Ndebele kingdom",
+  "textoMdx": "The Company's columns advance on the kingdom after a border incident. Battles in the field are decided by Maxim machine guns, and Lobengula orders his own capital burned before abandoning it. The king dies in flight in early 1894, at a place never confirmed, and the whole plateau passes under Company control.",
+  "imagem": {
+   "alt": "Press engraving from 1893 depicting King Lobengula beside one of his wives.",
+   "legenda": "Lobengula in an engraving from the British press of 1893, published in the year of the war that destroyed his kingdom: a portrait of the adversary made for the public that financed the Company."
+  }
+ },
+ "e:zwe-1888-concessao-rudd": {
+  "titulo": "Lobengula signs the Rudd Concession",
+  "textoMdx": "On 30 October 1888, Lobengula signs the Rudd Concession at the kraal of Bulawayo. The English text cedes the mineral rights of the Ndebele kingdom to the agents of Cecil Rhodes in exchange for a thousand rifles, ammunition and a monthly payment. The king understood he was authorising digging. In London, the document is used to obtain the royal charter of the British South Africa Company in the following year."
+ }
+}
