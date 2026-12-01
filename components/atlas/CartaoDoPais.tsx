@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { resumoDe, type Pais, type Periodo } from "@/lib/conteudo/pais";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { nomeDoPais } from "@/lib/i18n/paises";
 import { useTextos } from "@/lib/i18n/textos";
 import { TEXTOS_CARTAO_DO_PAIS } from "./textos/CartaoDoPais.textos";
 
@@ -30,7 +31,7 @@ function semMarcacao(t: string): string {
  */
 export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFechar }: Props) {
   const t = useTextos(TEXTOS_CARTAO_DO_PAIS);
-  const nome = pais?.nome ?? nomeSemDossie ?? "";
+  const nome = pais ? nomeDoPais(pais.nome, t.idioma) : (nomeSemDossie ?? "");
   return (
     <section
       aria-label={t("paisSelecionado")}
@@ -67,7 +68,7 @@ export function CartaoDoPais({ pais, nomeSemDossie, periodo, entidade, ano, onFe
             )}
           </>
         ) : (
-          <p className="text-sm leading-relaxed text-zinc-400">{t("naoExistia", { nome: pais.nome })}</p>
+          <p className="text-sm leading-relaxed text-zinc-400">{t("naoExistia", { nome })}</p>
         )}
         <div className="flex flex-wrap items-center gap-2 pt-2">
           {pais ? (

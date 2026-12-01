@@ -25,16 +25,18 @@ import {
   type FiguraNaGrade,
 } from "@/components/conteudo/GradeDeFiguras";
 import { cargoMaisRecente, type Figura } from "@/lib/conteudo/figura";
-import { anoFracionarioDe, periodoVigente, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
+import { anoFracionarioDe, periodoVigente, rotuloDeAnoHistorico } from "@/lib/conteudo/tempo";
 import { BarraDoTopo } from "@/components/design/BarraDoTopo";
 import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { livros } from "@/lib/conteudo/nota";
 import { resumoDe } from "@/lib/conteudo/pais";
-import { carregarTraducoes, variantes, type Traducoes } from "@/lib/conteudo/traducoes";
+import { carregarTraducoes, rotulosDoPeriodo, variantes, type Traducoes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
+import { FaixaDePeriodos } from "@/components/conteudo/FaixaDePeriodos";
 import { DISPUTAS, paisesDaDisputa } from "@/lib/geo/disputas";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -346,7 +348,7 @@ export default async function PaisPage({
                 </p>
               )}
               <h1 className="mt-4 font-serif text-6xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-8xl">
-                {pais.nome}
+                <NomeDoPais pt={pais.nome} />
               </h1>
               <dl className="mt-8 flex flex-wrap gap-x-8 gap-y-4 text-xs text-zinc-500">
                 {numeros.map(([n, r], i) => (
@@ -380,18 +382,19 @@ export default async function PaisPage({
 
           {faixa.length > 1 && (
             <div className="mt-14">
-              <div aria-label={`Períodos de ${pais.nome}`} className="flex h-2 gap-0.5 overflow-hidden rounded-full">
-                {faixa.map(({ p, anos }) => (
-                  <Link
-                    key={p.id}
-                    href={`/pais/${pais.iso}/${p.id}`}
-                    title={`${p.rotulo} · ${rotuloDeData(p.inicio)}${p.fim ? ` a ${rotuloDeData(p.fim)}` : ""}`}
-                    aria-label={p.rotulo}
-                    style={{ flexGrow: anos }}
-                    className="basis-0 bg-zinc-700 transition-colors hover:bg-amber-500"
-                  />
-                ))}
-              </div>
+              <FaixaDePeriodos
+                pais={pais.nome}
+                trechos={faixa.map(({ p, anos }) => ({
+                  id: p.id,
+                  href: `/pais/${pais.iso}/${p.id}`,
+                  anos,
+                  inicio: p.inicio,
+                  fim: p.fim,
+                  rotulo: rotulosDoPeriodo(traducoes, p),
+                }))}
+                className="flex h-2 gap-0.5 overflow-hidden rounded-full"
+                classeDoTrecho="basis-0 bg-zinc-700 transition-colors hover:bg-amber-500"
+              />
               <div className="mt-2 flex justify-between font-mono text-[11px] text-zinc-600">
                 <span>{primeiro && <Data v={primeiro.inicio} />}</span>
                 <span>{ultimo?.fim ? <Data v={ultimo.fim} /> : <L pt="hoje" en="today" es="hoy" />}</span>
@@ -681,7 +684,7 @@ export default async function PaisPage({
         )}
 
         <div id="livros" className="scroll-mt-20">
-          <Estante notas={estante} titulo={<L pt="Livros" en="Books" es="Libros" />} subtitulo={<><L pt="lidos sobre" en="read about" es="leídos sobre" /> {pais.nome}</>} />
+          <Estante notas={estante} titulo={<L pt="Livros" en="Books" es="Libros" />} subtitulo={<><L pt="lidos sobre" en="read about" es="leídos sobre" /> <NomeDoPais pt={pais.nome} /></>} />
         </div>
 
         {disputas.length > 0 && (

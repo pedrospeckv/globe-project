@@ -12,6 +12,7 @@ import { rotuloDeData } from "@/lib/conteudo/tempo";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
 import { Data } from "@/components/i18n/Data";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -64,7 +65,7 @@ export default async function EpisodioPage({
               href={`/pais/${p.iso}`}
               className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
             >
-              ← {p.nome}
+              ← <NomeDoPais pt={p.nome} />
             </Link>
           ))}
         </div>

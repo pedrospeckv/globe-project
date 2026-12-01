@@ -11,6 +11,8 @@ import { imagensDe } from "@/lib/conteudo/episodio";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
+import { nomeDoPais } from "@/lib/i18n/paises";
 import { Data } from "@/components/i18n/Data";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -76,7 +78,12 @@ export default async function NacaoPage({
         <header className="mb-14 md:mb-20">
           <p className="font-mono text-sm tracking-wider text-amber-500">
             <L pt="NAÇÃO" en="NATION" es="NACIÓN" />
-            {anfitriao && ` · ${anfitriao.nome.toUpperCase()}`}
+            {anfitriao && (
+              <>
+                {" · "}
+                <NomeDoPais pt={anfitriao.nome} caixaAlta />
+              </>
+            )}
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {em3(vn, (n) => n.nome)}
@@ -171,8 +178,8 @@ export default async function NacaoPage({
             <h2 className="border-t border-zinc-800 pt-8 font-serif text-2xl tracking-tight text-zinc-200 md:text-3xl">
               <L
                 pt={`Nos períodos de ${anfitriao.nome}`}
-                en={`In the periods of ${anfitriao.nome}`}
-                es={`En los períodos de ${anfitriao.nome}`}
+                en={`In the periods of ${nomeDoPais(anfitriao.nome, "en")}`}
+                es={`En los períodos de ${nomeDoPais(anfitriao.nome, "es")}`}
               />
             </h2>
             <ul className="mt-6 space-y-3">

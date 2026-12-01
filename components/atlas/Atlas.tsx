@@ -20,6 +20,7 @@ import { useTema } from "./useTema";
 import { useTextos } from "@/lib/i18n/textos";
 import { useNomes } from "@/lib/i18n/nomes";
 import { bcp47 } from "@/lib/i18n/idioma";
+import { nomeDoPais } from "@/lib/i18n/paises";
 import { TEXTOS_ATLAS } from "./textos/Atlas.textos";
 
 /* Three.js só no cliente e só na página do mapa: fica fora do bundle do resto. */
@@ -776,7 +777,7 @@ export function Atlas({
       : paises.flatMap((p) =>
           p.periodos.map((per) => ({
             pos: anoFracionarioDe(per.inicio),
-            rotulo: `${p.nome} · ${per.rotulo}`,
+            rotulo: `${nomeDoPais(p.nome, t.idioma)} · ${per.rotulo}`,
             tipo: "periodo" as const,
           }))
         );

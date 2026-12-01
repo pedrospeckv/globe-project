@@ -141,3 +141,9 @@ export function variantes<T extends object>(traducoes: Traducoes, chave: string,
   };
   return { pt: base, en: em("en"), es: em("es") };
 }
+
+/** O rótulo de um período nos três idiomas, para o que não pode usar `em3` (atributos). */
+export function rotulosDoPeriodo(traducoes: Traducoes, p: { id: string; rotulo: string }): { pt: string; en: string; es: string } {
+  const v = variantes(traducoes, `p:${p.id}`, p);
+  return { pt: v.pt.rotulo, en: v.en.rotulo, es: v.es.rotulo };
+}

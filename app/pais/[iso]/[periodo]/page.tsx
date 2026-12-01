@@ -23,10 +23,12 @@ import { vizinhosDe } from "@/lib/conteudo/pais";
 import { notasDoAlvo } from "@/lib/conteudo/nota";
 import { anoFracionarioDe, rotuloDeAnoHistorico, rotuloDeData } from "@/lib/conteudo/tempo";
 import { Tutor } from "@/components/tutor/Tutor";
-import { carregarTraducoes, variantes, type Variantes } from "@/lib/conteudo/traducoes";
+import { carregarTraducoes, rotulosDoPeriodo, variantes, type Variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
+import { FaixaDePeriodos } from "@/components/conteudo/FaixaDePeriodos";
 import { CapaDaObra } from "@/components/conteudo/CapaDaObra";
 import { limparLigacoes, rotuloDeFonte, type ContextoDoPeriodo } from "@/lib/tutor/contexto";
 
@@ -168,25 +170,26 @@ export default async function PeriodoPage({
 
       <div className="mx-auto max-w-6xl px-6">
         {/* Onde este período cai na história do país; cada trecho leva ao seu período. */}
-        <div aria-label={`Períodos de ${pais.nome}`} className="mt-8 flex h-2 gap-0.5 overflow-hidden rounded-full">
-          {faixa.map(({ p, anos }) => (
-            <Link
-              key={p.id}
-              href={`/pais/${pais.iso}/${p.id}`}
-              title={`${p.rotulo} · ${rotuloDeData(p.inicio)}${p.fim ? ` a ${rotuloDeData(p.fim)}` : ""}`}
-              aria-label={p.rotulo}
-              style={{ flexGrow: anos }}
-              className={`basis-0 transition-colors ${
-                p.id === periodo.id ? "bg-amber-500" : "bg-zinc-800 hover:bg-zinc-600"
-              }`}
-            />
-          ))}
-        </div>
+        <FaixaDePeriodos
+          pais={pais.nome}
+          atual={periodo.id}
+          trechos={faixa.map(({ p, anos }) => ({
+            id: p.id,
+            href: `/pais/${pais.iso}/${p.id}`,
+            anos,
+            inicio: p.inicio,
+            fim: p.fim,
+            rotulo: rotulosDoPeriodo(traducoes, p),
+          }))}
+          className="mt-8 flex h-2 gap-0.5 overflow-hidden rounded-full"
+          classeDoTrecho="basis-0 transition-colors bg-zinc-800 hover:bg-zinc-600"
+          classeDoAtual="basis-0 transition-colors bg-amber-500"
+        />
 
         <header className="mt-12 grid items-end gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
           <div>
             <p className="font-mono text-sm tracking-wider text-amber-500">
-              {pais.nome.toUpperCase()} · <Data v={periodo.inicio} />–{periodo.fim ? <Data v={periodo.fim} /> : ""}
+              <NomeDoPais pt={pais.nome} caixaAlta /> · <Data v={periodo.inicio} />–{periodo.fim ? <Data v={periodo.fim} /> : ""}
             </p>
             {em3(vp, (per) => (
               <>
