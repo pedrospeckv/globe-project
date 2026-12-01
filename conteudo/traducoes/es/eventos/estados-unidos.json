@@ -1,0 +1,66 @@
+{
+ "e:pearl-harbor": {
+  "titulo": "Ataque a Pearl Harbor",
+  "textoMdx": "La Marina japonesa ataca la base naval estadounidense en Hawái, con unas 2400 muertes. Estados Unidos declara la guerra al día siguiente, poniendo fin a su política de no intervención y abriendo el frente del Pacífico."
+ },
+ "e:usa-1654-chegada-a-nova-amsterda": {
+  "titulo": "Refugiados de Recife llegan a Nueva Ámsterdam",
+  "textoMdx": "Veintitrés judíos que habían dejado Recife tras la capitulación desembarcan en Nueva Ámsterdam, la colonia neerlandesa en la punta de la isla de Manhattan. El gobernador Peter Stuyvesant intenta expulsarlos; la Compañía de las Indias Occidentales, que tenía accionistas judíos, ordena que se queden. Es el origen de la primera comunidad judía de América del Norte."
+ },
+ "e:usa-1776-declaracao-de-independencia": {
+  "titulo": "Declaración de Independencia de los Estados Unidos",
+  "textoMdx": "El Segundo Congreso Continental aprueba en Filadelfia la declaración redactada por Thomas Jefferson, que rompe las trece colonias con la Corona británica. El texto funda la legitimidad del gobierno en el consentimiento de los gobernados y en el derecho a abolir el gobierno que lo viole. La guerra sigue hasta 1783, cuando el Tratado de París reconoce la independencia."
+ },
+ "e:usa-1803-compra-da-louisiana": {
+  "titulo": "Traspaso de Luisiana en Nueva Orleans",
+  "textoMdx": "El 20 de diciembre de 1803, en una ceremonia en Nueva Orleans, se arría la bandera francesa y se iza la estadounidense. La compra había sido acordada en abril, por quince millones de dólares, y duplica el área del país. Napoleón vendió el territorio tras perder Saint-Domingue a manos de la revolución de los esclavizados, de modo que la mayor expansión territorial estadounidense surge de una derrota francesa en el Caribe. El río Misisipi pasa a ser enteramente estadounidense."
+ },
+ "e:usa-1830-lei-de-remocao": {
+  "titulo": "Ley de Remoción Indígena",
+  "textoMdx": "El 28 de mayo de 1830, el presidente Andrew Jackson sanciona la ley que autoriza canjear tierras indígenas al este del Misisipi por tierras al oeste y destinar fondos para el traslado. La ley no obliga a nadie a salir, y se aplica mediante tratados firmados con facciones minoritarias. Cuando la nación cherokee gana en la Corte Suprema, en 1832, el gobierno no ejecuta la decisión. La marcha forzada de 1838 mata a unos cuatro mil cherokees en el camino."
+ },
+ "e:usa-1848-convencao-de-seneca-falls": {
+  "titulo": "Convención de Seneca Falls",
+  "textoMdx": "Los días 19 y 20 de julio de 1848, en una capilla metodista de Seneca Falls, en el estado de Nueva York, unas trescientas personas se reúnen en la primera convención por los derechos de las mujeres del país. La declaración de sentimientos, redactada por Elizabeth Cady Stanton, copia la forma de la Declaración de Independencia e incluye la reivindicación del voto. La resolución sobre el voto es la única aprobada sin unanimidad. El sufragio femenino llega recién en 1920, con la Decimonovena Enmienda."
+ },
+ "e:usa-1857-dred-scott": {
+  "titulo": "Decisión Dred Scott",
+  "textoMdx": "El 6 de marzo de 1857, la Corte Suprema decide, por siete votos contra dos, que las personas de ascendencia africana no pueden ser ciudadanas de Estados Unidos y que el Congreso no tiene poder para prohibir la esclavitud en los territorios. El caso nace de un hombre esclavizado que demandó por su propia libertad tras vivir en territorio libre. La decisión anula el Compromiso de Misuri y quita al Legislativo la vía de acuerdo que sostenía la política nacional desde 1820."
+ },
+ "e:usa-1861-forte-monroe": {
+  "titulo": "Butler retiene a fugitivos en el fuerte Monroe",
+  "textoMdx": "El 24 de mayo de 1861, tres personas esclavizadas del coronel Mallory se presentan ante los centinelas de Benjamin Butler en el fuerte Monroe, en Virginia. Butler no las devuelve: se queda con su trabajo y solo las restituye si el dueño jura lealtad a la Unión. El 27 de mayo avisa a Winfield Scott de que llegan familias enteras y de que privar a los insurgentes de ese trabajo es una necesidad militar. Scott no condena la decisión, el secretario de Guerra Cameron está de acuerdo, y en el fuerte quien huye deja de ser devuelto a su dueño."
+ },
+ "e:usa-1863-proclamacao-de-emancipacao": {
+  "titulo": "Proclamación de Emancipación",
+  "textoMdx": "El 1 de enero de 1863, Lincoln firma la proclamación que declara libres a las personas esclavizadas en los estados en rebelión, precisamente donde la autoridad federal no llegaba, y mantiene la esclavitud en los estados esclavistas que quedaron en la Unión. El efecto práctico viene del alistamiento: unos 180 000 hombres negros sirven en el ejército de la Unión, cerca de una décima parte de los efectivos. A partir de allí, cada avance militar federal se convierte en emancipación en el terreno."
+ },
+ "e:usa-1865-decima-terceira-emenda": {
+  "titulo": "Ratificación de la Decimotercera Enmienda",
+  "textoMdx": "El 6 de diciembre de 1865 se ratifica la Decimotercera Enmienda, que abole la esclavitud y la servidumbre involuntaria en todo el país, salvo como castigo por un delito del que la persona haya sido condenada. La excepción de pocas palabras se usa poco después para arrestar a hombres negros por vagancia y arrendarlos a minas, siderúrgicas y haciendas, con el Estado cobrando por el alquiler. La práctica sobrevive hasta los años 1940."
+ },
+ "e:usa-1868-decima-quarta-emenda": {
+  "titulo": "Ratificación de la Decimocuarta Enmienda",
+  "textoMdx": "El 9 de julio de 1868 se ratifica la Decimocuarta Enmienda. El texto hace ciudadana a toda persona nacida o naturalizada en Estados Unidos y prohíbe a un estado negar la igual protección de las leyes o el debido proceso. La ciudadanía, que cada estado definía por su cuenta, pasa a valer para todo el país, y el Congreso recibe el poder de hacerla cumplir."
+ },
+ "e:usa-1896-plessy": {
+  "titulo": "Decisión Plessy contra Ferguson",
+  "textoMdx": "El 18 de mayo de 1896, la Corte Suprema valida, por siete votos contra uno, la ley de Luisiana que separa a blancos y negros en los trenes, con la fórmula de que las instalaciones separadas pueden ser iguales. El caso fue armado por comités de ciudadanos negros de Nueva Orleans, que avisaron a la compañía ferroviaria del viaje de prueba. La decisión da cobertura constitucional a la segregación durante casi sesenta años, hasta ser revertida en 1954."
+ },
+ "e:usa-1917-entrada-na-guerra": {
+  "titulo": "Entrada de Estados Unidos en la Primera Guerra",
+  "textoMdx": "El 6 de abril de 1917, el Congreso declara la guerra a Alemania, cuatro días después de que el presidente Wilson pidiera la medida, invocando el hundimiento de buques mercantes y el telegrama Zimmermann. El país entra con un ejército pequeño, que crece por reclutamiento, y con crédito que pasa a sostener a los aliados. Termina la guerra como acreedor de Europa y mayor poseedor de oro del mundo, y se niega a ingresar en la Sociedad de Naciones que el propio presidente había propuesto."
+ },
+ "e:usa-1935-seguridade-social": {
+  "titulo": "Ley de Seguridad Social",
+  "textoMdx": "El 14 de agosto de 1935, Roosevelt sanciona la ley que crea jubilaciones y seguro de desempleo federales, núcleo del New Deal. Según Ira Katznelson, para obtener los votos de senadores del Sur el texto excluye a trabajadores agrícolas y domésticos, categorías que reunían a la mayoría de los trabajadores negros del país. El crédito para vivienda del mismo período usa mapas que clasifican los barrios negros como de riesgo máximo y no presta en ellos. El programa deja fuera a parte de la clase media."
+ },
+ "e:usa-1964-lei-dos-direitos-civis": {
+  "titulo": "Ley de Derechos Civiles",
+  "textoMdx": "El 2 de julio de 1964, el presidente Johnson sanciona la ley que prohíbe la discriminación por raza, color, religión, sexo u origen nacional en el empleo, las escuelas y los lugares públicos, y autoriza al gobierno federal a cortar fondos a los programas que segreguen. El texto se aprueba tras una obstrucción de cincuenta y cuatro días en el Senado. Es la primera ley de derechos civiles de alcance amplio desde la Reconstrucción, y su ejecución real lleva más de una década."
+ },
+ "e:usa-2021-invasao-do-capitolio": {
+  "titulo": "Irrupción en el Capitolio",
+  "textoMdx": "El 6 de enero de 2021, durante la sesión que certificaba el resultado de la elección presidencial, partidarios del presidente derrotado irrumpen en el Capitolio, interrumpen el conteo y ocupan el pleno del Senado durante horas. La sesión se reanuda esa noche y el resultado se certifica en la madrugada siguiente. Es la primera interrupción violenta de la transmisión del poder en la historia del país. Más de mil personas fueron acusadas, y la comisión parlamentaria publicó el informe final en diciembre de 2022."
+ }
+}

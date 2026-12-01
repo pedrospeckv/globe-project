@@ -1,0 +1,54 @@
+{
+ "e:abandono-do-dolar-zimbabuano": {
+  "titulo": "Zimbabue abandona su propia moneda",
+  "textoMdx": "Tras una de las diez peores hiperinflaciones jamás registradas, con el banco central financiando el déficit mediante emisión y plazos de duplicación de precios que llegaron a contarse en horas, el país deja de usar el dólar zimbabuense y pasa a operar con dólar estadounidense y rand sudafricano. El mismo año asume el gobierno de unidad negociado por la región tras la elección de 2008."
+ },
+ "e:acordo-unidade-zimbabue": {
+  "titulo": "El Acuerdo de Unidad pone fin al Gukurahundi",
+  "textoMdx": "La ZAPU de Joshua Nkomo se funde en la ZANU-PF, poniendo fin a los combates en Matabeleland y en Midlands e instaurando en la práctica un Estado de partido único. Nkomo se convierte en vicepresidente. La literatura llama al resultado \"paz sin reconciliación\": no hubo investigación pública, responsabilización ni reparación, y el informe que el propio gobierno había encargado en 1983 nunca fue divulgado."
+ },
+ "e:changamire-expulsa-portugueses": {
+  "titulo": "Los rozvi expulsan a los portugueses del altiplano",
+  "textoMdx": "Las fuerzas del Changamire Dombo derrotan a los portugueses y saquean la feria de Dembarare, poniendo fin a casi dos siglos de presencia mercantil y de injerencia dinástica portuguesa en el interior del altiplano. El comercio de oro y marfil continúa, pero pasa a conducirse en los términos de los rozvi, con los portugueses confinados al valle del Zambeze y a la costa."
+ },
+ "e:coluna-pioneiros-fort-salisbury": {
+  "titulo": "La Columna de los Pioneros izan la bandera en Fort Salisbury",
+  "textoMdx": "La columna armada de la Compañía Británica de Sudáfrica entra en el altiplano oriental rodeando el corazón del reino ndebele, y funda un puesto fortificado en territorio shona. No hubo batalla: la ocupación se apoyó en la Concesión Rudd, que Lobengula había firmado en 1888 creyendo que concedía derechos de excavación. Durante tres años, el altiplano tiene dos poderes al mismo tiempo: el reino en el oeste, la Compañía en el este.",
+  "imagem": {
+   "alt": "Ilustración de un grupo de hombres de uniforme y sombrero reunidos alrededor de un mástil improvisado, izando la bandera británica en un descampado.",
+   "legenda": "El izado de la bandera en Fort Salisbury, en septiembre de 1890, en una publicación de la propia Compañía. La imagen es la versión que el ocupante hizo del acto de ocupar."
+  }
+ },
+ "e:declaracao-unilateral-independencia-rodesia": {
+  "titulo": "Declaración Unilateral de Independencia",
+  "textoMdx": "El gobierno de Ian Smith declara la independencia de Gran Bretaña en un texto redactado con clara imitación de la declaración estadounidense de 1776, para no tener que aceptar un camino hacia el voto de la mayoría. Al día siguiente, la Resolución 216 del Consejo de Seguridad condena la declaración como hecha por \"una minoría racista\" y pide a los Estados que nieguen el reconocimiento. Ningún país reconoció jamás a Rodesia."
+ },
+ "e:deposicao-de-mugabe": {
+  "titulo": "El ejército depone a Mugabe",
+  "textoMdx": "Tras 37 años en el poder, Mugabe es depuesto por el ejército días después de destituir al vicepresidente Emmerson Mnangagwa, aparentemente para allanar el camino a la sucesión de su propia esposa. Mnangagwa asume prometiendo una ruptura, pero había sido ministro de Seguridad del Estado durante el Gukurahundi, y la elección del año siguiente terminaría con el ejército disparando contra manifestantes en Harare."
+ },
+ "e:governo-responsavel-rodesia": {
+  "titulo": "Rodesia del Sur recibe gobierno responsable",
+  "textoMdx": "Después de que los colonos blancos rechazaran en un referéndum, en 1922, la incorporación a la Unión Sudafricana, la Corona asume el territorio de manos de la Compañía y concede gobierno propio. El parlamento es elegido por un censo electoral que no menciona la raza, pero exige ingresos y propiedad que casi ningún africano alcanzaba."
+ },
+ "e:independencia-zimbabue": {
+  "titulo": "Independencia de Zimbabue",
+  "textoMdx": "El país nace con un amplio reconocimiento internacional, tras una elección con sufragio universal ganada por la ZANU de Mugabe. Las ruinas del Gran Zimbabue dan nombre al Estado, una elección deliberada frente a décadas de arqueología colonial que había atribuido la ciudad a los fenicios o a la reina de Saba, porque admitir una construcción africana contradecía la justificación de la colonización."
+ },
+ "e:primeira-chimurenga": {
+  "titulo": "Primera Chimurenga: los levantamientos ndebele y shona",
+  "textoMdx": "Los ndebele en el oeste y los shona en el este se rebelan casi simultáneamente contra el dominio de la Compañía. Entre las jefaturas shona, que no tenían un mando común, la articulación pasa por los médiums espirituales, lo que llevó a la historiografía posterior a tratar el levantamiento como una resistencia coordinada y no como un estallido tribal. La represión incluyó dinamitar las cuevas donde se refugiaba la población; los médiums Nehanda y Kaguvi fueron ahorcados en 1898, y sus nombres volverían como bandera de la guerrilla ochenta años después."
+ },
+ "e:primeira-guerra-matabele": {
+  "titulo": "Caída de Bulawayo y fin del reino ndebele",
+  "textoMdx": "Las columnas de la Compañía avanzan sobre el reino tras un incidente fronterizo. Los enfrentamientos en campo abierto se deciden por las ametralladoras Maxim, y Lobengula ordena quemar la propia capital antes de abandonarla. El rey muere en la huida a comienzos de 1894, en un lugar nunca confirmado, y todo el altiplano pasa al control de la Compañía.",
+  "imagem": {
+   "alt": "Grabado de prensa de 1893 que retrata al rey Lobengula junto a una de sus esposas.",
+   "legenda": "Lobengula en un grabado de la prensa británica de 1893, publicado el año de la guerra que destruyó su reino: retrato del adversario hecho para el público que financiaba a la Compañía."
+  }
+ },
+ "e:zwe-1888-concessao-rudd": {
+  "titulo": "Lobengula firma la Concesión Rudd",
+  "textoMdx": "El 30 de octubre de 1888, Lobengula firma en el kraal de Bulawayo la Concesión Rudd. El texto en inglés cede los derechos mineros del reino ndebele a los agentes de Cecil Rhodes a cambio de mil rifles, munición y un pago mensual. El rey entendía que autorizaba una excavación. En Londres, el documento se usa para obtener la carta real de la Compañía Británica de Sudáfrica, al año siguiente."
+ }
+}

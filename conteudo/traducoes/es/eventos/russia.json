@@ -1,0 +1,34 @@
+{
+ "e:revolucao-outubro": {
+  "titulo": "Revolución de Octubre",
+  "textoMdx": "Los bolcheviques toman el Palacio de Invierno en Petrogrado y derrocan al gobierno provisional. El nombre viene del calendario juliano, entonces en uso en Rusia, en el que la fecha correspondía al 25 de octubre."
+ },
+ "e:rus-1380-kulikovo": {
+  "titulo": "Dmitri Donskói vence a los tártaros en Kulikovo",
+  "textoMdx": "Dmitri Donskói, príncipe de Moscú, reúne tropas de varios principados y derrota al emir Mamai en la llanura de Kulikovo, a orillas del río Don. La victoria no pone fin al dominio tártaro, que vuelve a cobrar tributo y a saquear Moscú en 1382, pero muestra que una coalición de príncipes rusos puede vencer al ejército de la Horda. A partir de entonces, Moscú aparece como líder de la reunión de las tierras rusas."
+ },
+ "e:rus-1480-ugra": {
+  "titulo": "Iván III se enfrenta a la Horda en el río Ugra",
+  "textoMdx": "Iván III, gran príncipe de Moscú, y el kan Ajmat se enfrentan durante semanas en las orillas del río Ugra, al sur de Moscú. Sin combate decisivo, el ejército tártaro se retira en noviembre, y Moscú deja de pagar tributo a la Horda, lo que tradicionalmente se interpreta como el fin del yugo mongol. Iván III ya había sometido Nóvgorod en 1478 y anexiona Tver en 1485, y el principado de Moscú se convierte en el mayor Estado ruso."
+ },
+ "e:rus-1649-codigo-conciliar": {
+  "titulo": "El Código Conciliar fija la servidumbre de la gleba",
+  "textoMdx": "El Zemski Sobor aprueba el Código Conciliar, que prohíbe a los campesinos abandonar la tierra de los señores y convierte la servidumbre en hereditaria y permanente. El texto también amplía la lista de delitos castigados con la muerte y fija la propiedad de siervos y de tierras como derecho de nobles y monasterios. La norma consolida una servidumbre que se había formado en el siglo anterior y que rige hasta la emancipación de 1861."
+ },
+ "e:rus-1905-domingo-sangrento": {
+  "titulo": "Las tropas disparan contra obreros ante el Palacio de Invierno",
+  "textoMdx": "Una marcha de obreros encabezada por el sacerdote Gapón se dirige al Palacio de Invierno, en San Petersburgo, para entregar una petición al zar. Las tropas abren fuego contra la multitud, y cientos de personas mueren o resultan heridas. El episodio, conocido como Domingo Sangriento, desencadena huelgas y la revolución de 1905, que obliga a Nicolás II a crear una asamblea legislativa, la Duma, y a aceptar una constitución."
+ },
+ "e:rus-1922-uniao-sovietica": {
+  "titulo": "El congreso de los sóviets proclama la Unión Soviética",
+  "textoMdx": "El congreso de los sóviets aprueba el 30 de diciembre de 1922 la unión de la RSFSR con Ucrania, Bielorrusia y Transcaucasia, creando la URSS. La RSFSR deja de ser un Estado separado y pasa a ser la mayor república de la unión, con capital en Moscú. Stalin, entonces comisario de las nacionalidades y secretario general del partido, participa en la negociación del modelo federal, que da a las repúblicas una autonomía solo formal."
+ },
+ "e:rus-1956-discurso-secreto": {
+  "titulo": "Jrushchov denuncia el culto a Stalin en sesión cerrada",
+  "textoMdx": "En sesión cerrada del XX Congreso del Partido, Jrushchov denuncia el culto a la personalidad de Stalin y las purgas. El texto no se publica oficialmente en la Unión, pero circula entre los militantes y llega a los partidos comunistas extranjeros. Las comisiones de revisión comienzan a rehabilitar a miles de víctimas del gulag y a liberar presos políticos, en un proceso que avanza de forma desigual hasta fines de la década."
+ },
+ "e:rus-1993-constituicao-federal": {
+  "titulo": "Un referéndum aprueba la Constitución de la Federación Rusa",
+  "textoMdx": "Un referéndum nacional aprueba el 12 de diciembre de 1993 la Constitución de la Federación Rusa, que crea un presidente con amplios poderes y un Parlamento bicameral, formado por la Duma y el Consejo de la Federación. La aprobación llega dos meses después de que el presidente Yeltsin bombardeara la Casa Blanca, sede del Parlamento, en un conflicto con el Legislativo. El texto define a Rusia como un Estado federal de repúblicas, regiones y distritos autónomos."
+ }
+}

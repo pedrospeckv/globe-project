@@ -42,6 +42,7 @@ describe("conteúdo traduzido commitado", () => {
     const originais = new Map<string, { textoMdx?: string; entidades?: { textoMdx?: string }[] }>();
     for (const p of acervo.paises) for (const per of p.periodos) originais.set(`p:${per.id}`, per);
     for (const o of acervo.obras ?? []) originais.set(`o:${o.id}`, o);
+    for (const e of acervo.eventos) originais.set(`e:${e.id}`, e);
 
     const traducoes = await carregarTraducoes(RAIZ);
     const problemas: string[] = [];

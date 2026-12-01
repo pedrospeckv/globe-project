@@ -1,0 +1,34 @@
+{
+ "e:che-1315-morgarten": {
+  "titulo": "The cantons defeat the Habsburgs at Morgarten",
+  "textoMdx": "Peasants from Schwyz, Uri and Unterwalden, united by a mutual defense alliance, ambush the cavalry of Duke Leopold of Austria in the Morgarten pass. The Austrian defeat prevents an attempt to recover the cantons' territories and strengthens the newly formed confederation. In the following decades, other cantons join the alliance, which becomes the core of what will later be Switzerland."
+ },
+ "e:che-1499-paz-de-basileia": {
+  "titulo": "Peace of Basel ends the war with the Holy Roman Empire",
+  "textoMdx": "At the end of the Swabian War, the treaty signed at Basel separates the Confederation in practice from the courts and demands of the Empire, although formal independence is only recognized in 1648. The peace consolidates the autonomy of the cantons, which already control Aargau and Thurgau. From then on, the Confederation defines itself through its own alliances and through the military service of mercenaries hired by foreign powers."
+ },
+ "e:che-1798-republica-helvetica": {
+  "titulo": "French army imposes the Helvetic Republic",
+  "textoMdx": "French troops invade the Confederation and impose a unitary constitution, which creates the Helvetic Republic on 12 April 1798, with its capital at Aarau. The new state abolishes the privileges of cantons and cities and centralizes the administration. The resistance of the mountain cantons, such as Nidwalden, repressed by the French army as late as 1798, shows the difficulty of imposing centralization, and the Republic dissolves in 1803."
+ },
+ "e:che-1815-pacto-federal": {
+  "titulo": "Federal Pact restores the Confederation with 22 cantons",
+  "textoMdx": "After the fall of Napoleon, the Congress of Vienna recognizes the neutrality of Switzerland, and in August 1815 the cantons sign a federal pact with 22 members. The agreement returns most local powers and maintains a federal diet without a strong central government. The confederal structure survives until 1848 and remains a reference for the country's later organization."
+ },
+ "e:che-1847-guerra-do-sonderbund": {
+  "titulo": "The Sonderbund War sets the Catholic cantons against the liberals",
+  "textoMdx": "The separate alliance of seven conservative Catholic cantons, the Sonderbund, is defeated in November 1847 by a federal army under General Dufour. The war lasts only a few weeks and ends with the surrender of Lucerne. The defeat leads to the dissolution of the alliance and the expulsion of the Jesuits, and the liberal victory creates the conditions for revising the constitution the following year."
+ },
+ "e:che-1848-constituicao-federal": {
+  "titulo": "The federal constitution of 1848 creates the modern federal state",
+  "textoMdx": "The new federal constitution, approved on 12 September 1848, replaces the confederation with a federal state with a central government, a bicameral parliament and its capital at Bern. The cantons keep their own powers, but lose part of their military and customs functions. The text is the basis of the model that Switzerland maintains, with later revisions, to this day."
+ },
+ "e:che-1859-tratado-de-zurique": {
+  "titulo": "Treaties of Zurich",
+  "textoMdx": "In Zurich, Austria, France and Piedmont-Sardinia sign the three treaties that turn the terms of Villafranca into peace. Lombardy passes to Piedmont, except the fortresses of Mantua and Peschiera. The treaties provide for an Italian confederation presided over by the pope, which never materializes: in March 1860 the central duchies vote for annexation to Piedmont."
+ },
+ "e:che-1971-voto-feminino": {
+  "titulo": "Swiss voters approve women's suffrage in federal elections",
+  "textoMdx": "In a federal referendum on 7 February 1971, voters approve women's suffrage in federal elections, after rejecting the proposal in 1959. The cantons continue to regulate local voting, and some grant the right to women only decades later. Appenzell Inner Rhodes, for example, does so only in 1990, by decision of the Federal Supreme Court."
+ }
+}

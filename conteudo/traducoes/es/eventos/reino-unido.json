@@ -1,0 +1,66 @@
+{
+ "e:acordo-lancaster-house": {
+  "titulo": "Acuerdo de Lancaster House",
+  "textoMdx": "Negociado en Londres entre el gobierno británico, el régimen de Salisbury y el Frente Patriótico de Mugabe y Nkomo. Devuelve brevemente el territorio a Gran Bretaña, desarma a los frentes y fija una elección por sufragio universal. También congela durante diez años la redistribución de tierras, admitiendo solo la compra voluntaria: cláusula que decidiría buena parte de la historia posterior del país.",
+  "imagem": {
+   "alt": "Robert Mugabe en 1979, de traje, hablando al micrófono durante una entrevista.",
+   "legenda": "Mugabe en octubre de 1979, durante las negociaciones de Lancaster House. Llevaba trece años al frente de la guerrilla y en seis meses sería primer ministro."
+  }
+ },
+ "e:gbr-1534-ato-de-supremacia": {
+  "titulo": "Acta de Supremacía",
+  "textoMdx": "En noviembre de 1534, el Parlamento aprueba el Acta de Supremacía, que declara al rey Enrique VIII jefe supremo de la Iglesia de Inglaterra y rompe con Roma. El motivo inmediato es la negativa papal a anular el matrimonio con Catalina de Aragón. Entre 1536 y 1541, la Corona disuelve los monasterios e incorpora cerca de un cuarto de las tierras del reino, que revende a la nobleza y a la pequeña aristocracia rural para financiar la guerra."
+ },
+ "e:gbr-1588-armada-espanhola": {
+  "titulo": "Combates navales contra la Armada Invencible",
+  "textoMdx": "En julio de 1588, la flota enviada por Felipe II para escoltar un ejército de invasión es avistada en la costa de Cornualles y atacada a lo largo del Canal por navíos ingleses más maniobrables. En Calais es dispersada por brulotes, y en el regreso las tormentas en las costas de Irlanda y Escocia destruyen buena parte de los barcos. Inglaterra pierde menos gente, pero la contraarmada enviada en 1589 fracasa de modo parecido, y la supremacía naval británica solo se afianza dos siglos después."
+ },
+ "e:gbr-1600-companhia-das-indias": {
+  "titulo": "Carta de la Compañía de las Indias Orientales",
+  "textoMdx": "El 31 de diciembre de 1600, Isabel I firma la carta que da a la Compañía de las Indias Orientales el monopolio del comercio inglés al este del cabo de Buena Esperanza. La compañía es una sociedad por acciones con flota y tropa propias y, un siglo y medio después, recauda tributos en Bengala y administra decenas de millones de personas, con un ejército mayor que el del Estado británico. El imperio de la India nace de una empresa privada."
+ },
+ "e:gbr-1649-execucao-de-carlos-i": {
+  "titulo": "Ejecución de Carlos I",
+  "textoMdx": "El 30 de enero de 1649, en Whitehall, Carlos I es decapitado ante la multitud, tras un juicio en el que se negó a reconocer la autoridad del tribunal. La Cámara de los Comunes había creado el tribunal en enero, pese al rechazo de los Lores. Es la primera vez que un monarca en ejercicio es juzgado y condenado por un tribunal en Inglaterra. La monarquía es abolida, y Oliver Cromwell gobierna como Lord Protector de 1653 a 1658."
+ },
+ "e:gbr-1689-declaracao-de-direitos": {
+  "titulo": "Declaración de Derechos",
+  "textoMdx": "El 16 de diciembre de 1689, Guillermo III sanciona la Declaración de Derechos, aprobada por el Parlamento tras la huida de Jacobo II. El texto prohíbe al rey suspender leyes, cobrar impuestos o mantener un ejército permanente sin consentimiento parlamentario, y garantiza elecciones libres y libertad de debate en el Parlamento. Cinco años después se crea el Banco de Inglaterra, y con él la deuda pública que financia guerras largas a bajos intereses."
+ },
+ "e:gbr-1707-uniao-em-vigor": {
+  "titulo": "Entrada en vigor de las Actas de Unión",
+  "textoMdx": "El 1 de mayo de 1707 entran en vigor las Actas de Unión aprobadas por los parlamentos de Westminster y de Edimburgo, y los dos reinos pasan a formar uno solo: el Reino de Gran Bretaña, con un parlamento único en Westminster. El tratado incluye una indemnización en dinero inglés que cubre las pérdidas de los inversores escoceses en el fracasado proyecto colonial de Darién. Escocia mantiene su derecho, su iglesia y su sistema de enseñanza propios, y la unión es ratificada en Edimburgo entre protestas callejeras."
+ },
+ "e:gbr-1807-abolicao-do-trafico": {
+  "titulo": "Ley de abolición del tráfico de esclavizados",
+  "textoMdx": "El 25 de marzo de 1807, la ley que prohíbe el tráfico de esclavizados en barcos británicos recibe sanción real, tras veinte años de campaña, con la acción de Thomas Clarkson y un debate parlamentario conducido por William Wilberforce. La ley no libera a nadie: prohíbe el comercio. La Marina Real pasa a patrullar el Atlántico, y la presión británica es la que arranca de Brasil el compromiso de 1826 y, incumplido durante veinte años, la ley de 1850."
+ },
+ "e:gbr-1833-abolicao-da-escravidao": {
+  "titulo": "Ley de abolición de la esclavitud",
+  "textoMdx": "El 28 de agosto de 1833, la ley que abole la esclavitud en las colonias británicas recibe sanción real y entra en vigor en agosto del año siguiente. El Estado paga veinte millones de libras de indemnización, cerca del cuarenta por ciento del presupuesto anual, no a las personas liberadas sino a los propietarios; el préstamo solo es saldado por el Tesoro en 2015. Los libertos cumplen además cuatro años de trabajo compulsorio con otro nombre."
+ },
+ "e:gbr-1846-revogacao-das-leis-dos-cereais": {
+  "titulo": "Derogación de las Leyes de Cereales",
+  "textoMdx": "El 26 de junio de 1846, el primer ministro Robert Peel obtiene la sanción real de la ley que deroga los aranceles sobre cereales importados, aprobada con votos de los dos partidos contra la mayoría del propio partido conservador. Las leyes protegían desde 1815 el precio del trigo de los productores británicos y encarecían el pan. La derogación se decide en el segundo año de la hambruna en Irlanda y marca el paso del país al librecambio, que orienta su política económica hasta la Primera Guerra Mundial."
+ },
+ "e:gbr-1948-nhs": {
+  "titulo": "Apertura del Servicio Nacional de Salud",
+  "textoMdx": "El 5 de julio de 1948 entra en funcionamiento el Servicio Nacional de Salud, gratuito en el punto de uso y financiado con impuestos, tres años después de que el gobierno laborista elegido en 1945 adoptara el informe Beveridge. Los hospitales son nacionalizados y los médicos se incorporan por contrato, tras negociación con la profesión. El racionamiento de guerra solo termina en 1954, y la salud sigue siendo el tema que decide elecciones setenta años después."
+ },
+ "e:gbr-1998-acordo-de-belfast": {
+  "titulo": "Acuerdo de Belfast",
+  "textoMdx": "El 10 de abril de 1998, en Belfast, los partidos norirlandeses y los gobiernos británico e irlandés firman el acuerdo que instituye una asamblea con reparto obligatorio del poder entre las comunidades y el principio de que la unión con Gran Bretaña depende del consentimiento de la mayoría. Se crea también un consejo ministerial entre las dos partes de la isla. El texto es aprobado en referéndum en ambos lados de la frontera en mayo, y el conflicto de treinta años, con unos 3.500 muertos, llega a su fin."
+ },
+ "e:magna-carta": {
+  "titulo": "Sellado de la Carta Magna",
+  "textoMdx": "En Runnymede, a orillas del Támesis, barones rebeldes imponen a Juan sin Tierra un documento que somete al rey a la ley. Anulado por el papa pocas semanas después, fue reeditado varias veces y se convirtió en referencia fundadora del constitucionalismo.",
+  "imagem": {
+   "alt": "Pergamino de la Carta Magna cubierto de escritura latina diminuta en columnas densas, con el borde inferior irregular y sin sello.",
+   "legenda": "Una de las cuatro copias sobrevivientes de 1215. El documento es una lista de concesiones arrancadas bajo coacción, no una declaración de principios: la lectura constitucional llega siglos después."
+  }
+ },
+ "e:tratado-anglo-irlandes-assinatura": {
+  "titulo": "Tratado anglo-irlandés",
+  "textoMdx": "Firmado en Londres, crea el Estado Libre Irlandés como dominio autónomo dentro del Imperio, con juramento de lealtad a la Corona, y formaliza la partición de seis condados de Ulster. Michael Collins, uno de los firmantes, describió el acto como firmar su propia sentencia de muerte; fue asesinado en una emboscada ocho meses después, en la guerra civil que provocó el Tratado."
+ }
+}
