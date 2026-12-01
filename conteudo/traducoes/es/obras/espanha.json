@@ -27,12 +27,20 @@
  "o:esp-1605-dom-quixote": {
   "titulo": "Don Quijote",
   "autor": "Miguel de Cervantes",
-  "textoMdx": "Primera parte de la novela de Miguel de Cervantes, publicada en 1605. El hidalgo lee el mundo a través de los libros de caballerías y Sancho Panza lo lee de otro modo: donde uno ve un ejército, el otro ve un rebaño. La historia de la literatura española lo trata como prototipo de la novela moderna."
+  "textoMdx": "Primera parte de la novela de Miguel de Cervantes, publicada en 1605. El hidalgo lee el mundo a través de los libros de caballerías y Sancho Panza lo lee de otro modo: donde uno ve un ejército, el otro ve un rebaño. La historia de la literatura española lo trata como prototipo de la novela moderna.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Juan de la Cuesta, Madrid, 1605) de «Don Quijote», de Miguel de Cervantes",
+   "legenda": "Portada de la primera edición (Juan de la Cuesta, Madrid, 1605) de «Don Quijote»."
+  }
  },
  "o:esp-1844-don-juan-tenorio": {
   "titulo": "Don Juan Tenorio",
   "autor": "José Zorrilla",
-  "textoMdx": "Drama de José Zorrilla, de 1844. Retoma la leyenda de don Juan, que Tirso de Molina había llevado a la escena en 1630 con El burlador de Sevilla. Salió en el romanticismo español, después de la muerte de Fernando VII, cuando la escena volvió a mezclar tonos que el neoclasicismo separaba."
+  "textoMdx": "Drama de José Zorrilla, de 1844. Retoma la leyenda de don Juan, que Tirso de Molina había llevado a la escena en 1630 con El burlador de Sevilla. Salió en el romanticismo español, después de la muerte de Fernando VII, cuando la escena volvió a mezclar tonos que el neoclasicismo separaba.",
+  "imagem": {
+   "alt": "Cubierta de la traducción francesa de Henri de Curzon (París, 1899) de «Don Juan Tenorio», de José Zorrilla",
+   "legenda": "Cubierta de la traducción francesa de Henri de Curzon (París, 1899) de «Don Juan Tenorio»."
+  }
  },
  "o:esp-1876-dona-perfecta": {
   "titulo": "Doña Perfecta",

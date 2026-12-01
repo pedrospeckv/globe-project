@@ -17,7 +17,11 @@
  "o:cze-1920-rur": {
   "titulo": "R.U.R. (Rossum's Universal Robots)",
   "autor": "Karel Čapek",
-  "textoMdx": "A play in three acts published in Prague in 1920 and staged in 1921. Factories produce artificial beings for labour until they rise up. By introducing the word 'robot', derived from the Czech for forced labour, the play brings to the stage the anxiety about mechanized work in the interwar period."
+  "textoMdx": "A play in three acts published in Prague in 1920 and staged in 1921. Factories produce artificial beings for labour until they rise up. By introducing the word 'robot', derived from the Czech for forced labour, the play brings to the stage the anxiety about mechanized work in the interwar period.",
+  "imagem": {
+   "alt": "Cover of the 1920 edition of «R.U.R. (Rossum's Universal Robots)» by Karel Čapek",
+   "legenda": "Cover of the 1920 edition of «R.U.R. (Rossum's Universal Robots)»."
+  }
  },
  "o:cze-1921-as-aventuras-do-bom-soldado-svejk": {
   "titulo": "The Good Soldier Švejk",

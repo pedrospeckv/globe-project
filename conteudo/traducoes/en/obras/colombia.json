@@ -12,7 +12,11 @@
  "o:col-1867-maria": {
   "titulo": "María",
   "autor": "Jorge Isaacs",
-  "textoMdx": "A novel from 1867 about the love of Efraín and María in the Cauca valley. Isaacs, the son of a ruined English Jew, whose family estates were destroyed by the war of 1860-1863, writes in Bogotá the life of the hacienda: the sick cousin, the slaves and the river."
+  "textoMdx": "A novel from 1867 about the love of Efraín and María in the Cauca valley. Isaacs, the son of a ruined English Jew, whose family estates were destroyed by the war of 1860-1863, writes in Bogotá the life of the hacienda: the sick cousin, the slaves and the river.",
+  "imagem": {
+   "alt": "Cover of an illustrated edition (c. 1899) of «María» by Jorge Isaacs",
+   "legenda": "Cover of an illustrated edition (c. 1899) of «María»."
+  }
  },
  "o:col-1877-cantos-populares-da-minha-terra": {
   "titulo": "Cantos populares de mi tierra",

@@ -47,7 +47,15 @@
       "williams-romance-colombiano",
       "britannica-jorge-isaacs"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Mar%C3%ADa_%281899%29.jpg",
+      "alt": "Capa de uma edição ilustrada (c. 1899) de «Maria», de Jorge Isaacs",
+      "credito": "Éditions Mateu · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Mar%C3%ADa_(1899).jpg",
+      "legenda": "Capa de uma edição ilustrada (c. 1899) de «Maria»."
+    }
   },
   {
     "id": "col-1877-cantos-populares-da-minha-terra",

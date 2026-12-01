@@ -17,7 +17,11 @@
  "o:usa-1862-hino-de-batalha-da-republica": {
   "titulo": "Himno de batalla de la República",
   "autor": "Julia Ward Howe",
-  "textoMdx": "Poema de Julia Ward Howe publicado en la Atlantic Monthly en febrero de 1862. Lo escribió en 1861, durante una visita a un campamento de la Unión cerca de Washington, con la melodía ya usada en \"John Brown's Body\". El canto acompañó a la tropa del Norte en la guerra."
+  "textoMdx": "Poema de Julia Ward Howe publicado en la Atlantic Monthly en febrero de 1862. Lo escribió en 1861, durante una visita a un campamento de la Unión cerca de Washington, con la melodía ya usada en \"John Brown's Body\". El canto acompañó a la tropa del Norte en la guerra.",
+  "imagem": {
+   "alt": "Portada de la edición en partitura (Oliver Ditson, Boston) de «Himno de batalla de la República», de Julia Ward Howe",
+   "legenda": "Portada de la edición en partitura (Oliver Ditson, Boston) de «Himno de batalla de la República»."
+  }
  },
  "o:usa-1863-esbocos-de-hospital": {
   "titulo": "Esbozos de hospital",
@@ -32,17 +36,29 @@
  "o:usa-1885-huckleberry-finn": {
   "titulo": "Las aventuras de Huckleberry Finn",
   "autor": "Mark Twain",
-  "textoMdx": "Huck desciende el Misisipi con Jim, un hombre que huye de la esclavitud, en un Misuri de antes de la guerra. El libro salió en 1885, después del fin de la Reconstrucción. El viaje muestra lo que la ley de la esclavitud hacía con el niño libre y con el fugitivo."
+  "textoMdx": "Huck desciende el Misisipi con Jim, un hombre que huye de la esclavitud, en un Misuri de antes de la guerra. El libro salió en 1885, después del fin de la Reconstrucción. El viaje muestra lo que la ley de la esclavitud hacía con el niño libre y con el fugitivo.",
+  "imagem": {
+   "alt": "Cubierta de una edición de Charles L. Webster & Co. de «Las aventuras de Huckleberry Finn», de Mark Twain",
+   "legenda": "Cubierta de una edición de Charles L. Webster & Co. de «Las aventuras de Huckleberry Finn»."
+  }
  },
  "o:usa-1925-o-grande-gatsby": {
   "titulo": "El gran Gatsby",
   "autor": "F. Scott Fitzgerald",
-  "textoMdx": "Jay Gatsby, nuevo rico de Long Island, intenta reconquistar a Daisy Buchanan. La novela salió en 1925 y muestra la fiesta y el derroche de los años 1920 junto a la fortuna antigua de Nueva York, en la prosperidad que precedió al crac de 1929."
+  "textoMdx": "Jay Gatsby, nuevo rico de Long Island, intenta reconquistar a Daisy Buchanan. La novela salió en 1925 y muestra la fiesta y el derroche de los años 1920 junto a la fortuna antigua de Nueva York, en la prosperidad que precedió al crac de 1929.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Scribner's, Nueva York, 1925) de «El gran Gatsby», de F. Scott Fitzgerald",
+   "legenda": "Portada de la primera edición (Scribner's, Nueva York, 1925) de «El gran Gatsby»."
+  }
  },
  "o:usa-1929-o-som-e-a-furia": {
   "titulo": "El ruido y la furia",
   "autor": "William Faulkner",
-  "textoMdx": "Los tres hermanos Compson narran, en Misisipi, la ruina de una familia blanca del Sur, con la criada Dilsey al fondo. La novela salió en octubre de 1929 y muestra una casa de plantación que ya no logra sostenerse."
+  "textoMdx": "Los tres hermanos Compson narran, en Misisipi, la ruina de una familia blanca del Sur, con la criada Dilsey al fondo. La novela salió en octubre de 1929 y muestra una casa de plantación que ya no logra sostenerse.",
+  "imagem": {
+   "alt": "Cubierta de la sobrecubierta de la primera edición (1929) de «El ruido y la furia», de William Faulkner",
+   "legenda": "Cubierta de la sobrecubierta de la primera edición (1929) de «El ruido y la furia»."
+  }
  },
  "o:usa-1937-seus-olhos-viam-deus": {
   "titulo": "Sus ojos contemplaban a Dios",

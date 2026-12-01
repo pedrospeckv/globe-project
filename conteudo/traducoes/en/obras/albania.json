@@ -7,7 +7,11 @@
  "o:alb-1685-cuneus-prophetarum": {
   "titulo": "Cuneus Prophetarum",
   "autor": "Pjetër Bogdani",
-  "textoMdx": "Treatise in Albanian and Latin, printed in Padua in 1685 with the support of Cardinal Gregorio Barbarigo. Bogdani, archbishop of Skopje, had the text ready since 1675 and waited for the license of the Propaganda Fide. It gathers biblical history, prophecies and a chapter on the Antichrist. It is the prose of a bishop who published outside the Ottoman Empire."
+  "textoMdx": "Treatise in Albanian and Latin, printed in Padua in 1685 with the support of Cardinal Gregorio Barbarigo. Bogdani, archbishop of Skopje, had the text ready since 1675 and waited for the license of the Propaganda Fide. It gathers biblical history, prophecies and a chapter on the Antichrist. It is the prose of a bishop who published outside the Ottoman Empire.",
+  "imagem": {
+   "alt": "Frontispiece of the 1685 edition of «Cuneus Prophetarum» by Pjetër Bogdani",
+   "legenda": "Frontispiece of the 1685 edition of «Cuneus Prophetarum»."
+  }
  },
  "o:alb-1886-bageti-e-bujqesi": {
   "titulo": "Bagëti e bujqësi",

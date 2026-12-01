@@ -2,7 +2,11 @@
  "o:per-1609-comentarios-reales": {
   "titulo": "Comentarios reales de los incas",
   "autor": "Inca Garcilaso de la Vega",
-  "textoMdx": "Historia de los incas escrita en español por un autor nacido en el Perú, hijo de madre inca y padre español. Impresa en Lisboa en 1609, corrige las crónicas españolas sobre la conquista de los Andes y defiende la civilización incaica frente a la versión de los conquistadores."
+  "textoMdx": "Historia de los incas escrita en español por un autor nacido en el Perú, hijo de madre inca y padre español. Impresa en Lisboa en 1609, corrige las crónicas españolas sobre la conquista de los Andes y defiende la civilización incaica frente a la versión de los conquistadores.",
+  "imagem": {
+   "alt": "Portada de la edición de 1800 (Villalpando, Madrid) de «Comentarios reales de los incas», de Inca Garcilaso de la Vega",
+   "legenda": "Portada de la edición de 1800 (Villalpando, Madrid) de «Comentarios reales de los incas»."
+  }
  },
  "o:per-1615-nueva-coronica": {
   "titulo": "Nueva corónica y buen gobierno",
@@ -12,7 +16,11 @@
  "o:per-1872-tradiciones-peruanas": {
   "titulo": "Tradiciones peruanas",
   "autor": "Ricardo Palma",
-  "textoMdx": "Colección de relatos breves sobre la vida de Lima, contados en un lenguaje coloquial que reconstruye el pasado virreinal. La primera serie salió en Lima en 1872, en plena era del guano, cuando la república buscaba una memoria propia para el pasado colonial."
+  "textoMdx": "Colección de relatos breves sobre la vida de Lima, contados en un lenguaje coloquial que reconstruye el pasado virreinal. La primera serie salió en Lima en 1872, en plena era del guano, cuando la república buscaba una memoria propia para el pasado colonial.",
+  "imagem": {
+   "alt": "Cubierta de la edición de 1893 de «Tradiciones peruanas», de Ricardo Palma",
+   "legenda": "Cubierta de la edición de 1893 de «Tradiciones peruanas»."
+  }
  },
  "o:per-1928-siete-ensayos": {
   "titulo": "Siete ensayos de interpretación de la realidad peruana",

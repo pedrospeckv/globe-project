@@ -2,7 +2,11 @@
  "o:gtm-1554-popol-vuh": {
   "titulo": "Popol Vuh",
   "autor": "Anónimo",
-  "textoMdx": "Libro quiché escrito en alfabeto latino entre 1554 y 1558, en Guatemala ya bajo dominio español. Narra la creación, los dioses, el origen del pueblo quiché y los reyes hasta 1550. El padre Francisco Ximénez, en Chichicastenango, copió el manuscrito en el siglo XVIII."
+  "textoMdx": "Libro quiché escrito en alfabeto latino entre 1554 y 1558, en Guatemala ya bajo dominio español. Narra la creación, los dioses, el origen del pueblo quiché y los reyes hasta 1550. El padre Francisco Ximénez, en Chichicastenango, copió el manuscrito en el siglo XVIII.",
+  "imagem": {
+   "alt": "Página de un manuscrito de «Popol Vuh», de Anónimo",
+   "legenda": "Página de un manuscrito de «Popol Vuh»."
+  }
  },
  "o:gtm-1781-rusticatio-mexicana": {
   "titulo": "Rusticatio Mexicana",

@@ -61,7 +61,15 @@
     "fontes": [
       "britannica-keller"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Der_gr%C3%BCne_Heinrich_Neue_Ausgabe_1879.jpg",
+      "alt": "Folha de rosto do segundo volume da primeira edição (Braunschweig, 1854) de «O verde Henrique», de Gottfried Keller",
+      "credito": "Gottfried Keller · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Der_gr%C3%BCne_Heinrich_Neue_Ausgabe_1879.jpg",
+      "legenda": "Folha de rosto do segundo volume da primeira edição (Braunschweig, 1854) de «O verde Henrique»."
+    }
   },
   {
     "id": "che-1954-eu-nao-sou-stiller",

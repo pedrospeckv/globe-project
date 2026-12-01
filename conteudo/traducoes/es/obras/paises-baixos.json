@@ -17,7 +17,11 @@
  "o:nld-1654-lucifer": {
   "titulo": "Lucifer",
   "autor": "Joost van den Vondel",
-  "textoMdx": "Tragedia en versos sobre la revuelta de los ángeles en el cielo, escrita por Vondel a los 67 años y representada en Ámsterdam en febrero de 1654. Según relatos de la época, salió de cartel tras dos funciones, por pedido de las autoridades religiosas."
+  "textoMdx": "Tragedia en versos sobre la revuelta de los ángeles en el cielo, escrita por Vondel a los 67 años y representada en Ámsterdam en febrero de 1654. Según relatos de la época, salió de cartel tras dos funciones, por pedido de las autoridades religiosas.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Abraham de Wees, Ámsterdam, 1654) de «Lucifer», de Joost van den Vondel",
+   "legenda": "Portada de la primera edición (Abraham de Wees, Ámsterdam, 1654) de «Lucifer»."
+  }
  },
  "o:nld-1810-ondergang-eerste-wareld": {
   "titulo": "De ondergang der eerste wareld",
@@ -27,7 +31,11 @@
  "o:nld-1860-max-havelaar": {
   "titulo": "Max Havelaar",
   "autor": "Multatuli (Eduard Douwes Dekker)",
-  "textoMdx": "Novela satírica de Multatuli, seudónimo de Eduard Douwes Dekker, exfuncionario colonial en las Indias Orientales Neerlandesas. Publicada en 1860, denuncia las subastas de café de la Sociedad Neerlandesa de Comercio y la explotación de los cultivadores de Java."
+  "textoMdx": "Novela satírica de Multatuli, seudónimo de Eduard Douwes Dekker, exfuncionario colonial en las Indias Orientales Neerlandesas. Publicada en 1860, denuncia las subastas de café de la Sociedad Neerlandesa de Comercio y la explotación de los cultivadores de Java.",
+  "imagem": {
+   "alt": "Cubierta de la 9.ª edición de «Max Havelaar», de Multatuli (Eduard Douwes Dekker)",
+   "legenda": "Cubierta de la 9.ª edición de «Max Havelaar»."
+  }
  },
  "o:nld-1982-o-atentado": {
   "titulo": "El atentado",

@@ -2,7 +2,11 @@
  "o:deu-1827-livro-das-cancoes": {
   "titulo": "Buch der Lieder",
   "autor": "Heinrich Heine",
-  "textoMdx": "Colección de poemas de amor, ironía y melancolía, que reúne versos ya publicados en periódicos y almanaques. Salió en Hamburgo por Hoffmann und Campe, en 1827, bajo la censura de los Estados alemanes instituida después de 1819."
+  "textoMdx": "Colección de poemas de amor, ironía y melancolía, que reúne versos ya publicados en periódicos y almanaques. Salió en Hamburgo por Hoffmann und Campe, en 1827, bajo la censura de los Estados alemanes instituida después de 1819.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Hoffmann und Campe, Hamburgo, 1827) de «Buch der Lieder», de Heinrich Heine",
+   "legenda": "Portada de la primera edición (Hoffmann und Campe, Hamburgo, 1827) de «Buch der Lieder»."
+  }
  },
  "o:deu-1835-a-morte-de-danton": {
   "titulo": "La muerte de Danton",
@@ -17,12 +21,20 @@
  "o:deu-1901-buddenbrooks": {
   "titulo": "Buddenbrooks",
   "autor": "Thomas Mann",
-  "textoMdx": "Saga de una familia de comerciantes de Lübeck, de 1835 a 1877, del auge a la decadencia. Publicada en dos partes por S. Fischer, en Berlín, en 1901, es la primera novela de Mann y acompaña el paso de la burguesía mercantil al mundo industrial del Imperio alemán."
+  "textoMdx": "Saga de una familia de comerciantes de Lübeck, de 1835 a 1877, del auge a la decadencia. Publicada en dos partes por S. Fischer, en Berlín, en 1901, es la primera novela de Mann y acompaña el paso de la burguesía mercantil al mundo industrial del Imperio alemán.",
+  "imagem": {
+   "alt": "Portada de la primera edición (S. Fischer, Berlín, 1901) de «Buddenbrooks», de Thomas Mann",
+   "legenda": "Portada de la primera edición (S. Fischer, Berlín, 1901) de «Buddenbrooks»."
+  }
  },
  "o:deu-1929-berlin-alexanderplatz": {
   "titulo": "Berlin Alexanderplatz",
   "autor": "Alfred Döblin",
-  "textoMdx": "Franz Biberkopf, pequeño delincuente que sale de la prisión e intenta rehabilitarse, es el centro de la novela sobre Berlín a finales de los años 1920. Publicada por S. Fischer en 1929, mezcla monólogo interior, montaje y voces de la calle, en la ciudad de desempleo y violencia política de la República de Weimar."
+  "textoMdx": "Franz Biberkopf, pequeño delincuente que sale de la prisión e intenta rehabilitarse, es el centro de la novela sobre Berlín a finales de los años 1920. Publicada por S. Fischer en 1929, mezcla monólogo interior, montaje y voces de la calle, en la ciudad de desempleo y violencia política de la República de Weimar.",
+  "imagem": {
+   "alt": "Cubierta de la edición de 1929 de «Berlin Alexanderplatz», de Alfred Döblin",
+   "legenda": "Cubierta de la edición de 1929 de «Berlin Alexanderplatz»."
+  }
  },
  "o:deu-1939-penhascos-de-marmore": {
   "titulo": "Sobre los acantilados de mármol",

@@ -29,7 +29,15 @@
     "fontes": [
       "britannica-undset"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Sigrid_Undset_bokomslag_Kristin_Lavransdatter_Kransen.png/960px-Sigrid_Undset_bokomslag_Kristin_Lavransdatter_Kransen.png",
+      "alt": "Capa do primeiro volume, «Kransen» (Aschehoug, Kristiania, 1920) de «Kristin Lavransdatter», de Sigrid Undset",
+      "credito": "Aschehoug forlag · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Sigrid_Undset_bokomslag_Kristin_Lavransdatter_Kransen.png",
+      "legenda": "Capa do primeiro volume, «Kransen» (Aschehoug, Kristiania, 1920) de «Kristin Lavransdatter»."
+    }
   },
   {
     "id": "nor-1250-espelho-do-rei",

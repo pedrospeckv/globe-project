@@ -44,7 +44,15 @@
     "fontes": [
       "collier-sater-chile"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Portada_Martin_Rivas.jpg",
+      "alt": "Folha de rosto de uma edição de Buenos Aires de «Martín Rivas», de Alberto Blest Gana",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Portada_Martin_Rivas.jpg",
+      "legenda": "Folha de rosto de uma edição de Buenos Aires de «Martín Rivas»."
+    }
   },
   {
     "id": "chl-1882-recordacoes-do-passado",
@@ -75,7 +83,15 @@
     "fontes": [
       "collier-sater-chile"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Portada_Sub_terra_-_1904.jpg",
+      "alt": "Folha de rosto da primeira edição (1904) de «Sub terra», de Baldomero Lillo",
+      "credito": "Santiago : Impr. Moderna, 1904 · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Portada_Sub_terra_-_1904.jpg",
+      "legenda": "Folha de rosto da primeira edição (1904) de «Sub terra»."
+    }
   },
   {
     "id": "chl-1933-residencia-na-terra",

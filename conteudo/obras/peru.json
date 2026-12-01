@@ -13,7 +13,15 @@
     "fontes": [
       "britannica-literatura-latino-americana"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Historia_general_del_Per%C3%BA_%C3%B3_Comentarios_reales_de_los_Incas_%281800-1801%29.jpg/960px-Historia_general_del_Per%C3%BA_%C3%B3_Comentarios_reales_de_los_Incas_%281800-1801%29.jpg",
+      "alt": "Folha de rosto da edição de 1800 (Villalpando, Madri) de «Comentários reais dos incas», de Inca Garcilaso de la Vega",
+      "credito": "Inca Garcilaso de la Vega · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Historia_general_del_Per%C3%BA_%C3%B3_Comentarios_reales_de_los_Incas_(1800-1801).jpg",
+      "legenda": "Folha de rosto da edição de 1800 (Villalpando, Madri) de «Comentários reais dos incas»."
+    }
   },
   {
     "id": "per-1615-nueva-coronica",
@@ -45,7 +53,15 @@
     "fontes": [
       "britannica-ricardo-palma"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/Tradiciones_peruanas_1893.jpg",
+      "alt": "Capa da edição de 1893 de «Tradições peruanas», de Ricardo Palma",
+      "credito": "Ricardo Palma · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Tradiciones_peruanas_1893.jpg",
+      "legenda": "Capa da edição de 1893 de «Tradições peruanas»."
+    }
   },
   {
     "id": "per-1928-siete-ensayos",

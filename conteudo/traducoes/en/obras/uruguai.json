@@ -17,7 +17,11 @@
  "o:ury-1917-cuentos-de-amor": {
   "titulo": "Tales of Love, Madness and Death",
   "autor": "Horacio Quiroga",
-  "textoMdx": "Collection of short stories published in Buenos Aires in 1917, gathering narratives that had first appeared in magazines. Quiroga, born in Salto, brings the jungle of northern Argentina into prose, along with the figure of the man defeated by nature and disease."
+  "textoMdx": "Collection of short stories published in Buenos Aires in 1917, gathering narratives that had first appeared in magazines. Quiroga, born in Salto, brings the jungle of northern Argentina into prose, along with the figure of the man defeated by nature and disease.",
+  "imagem": {
+   "alt": "Cover of the first edition (Buenos Aires, 1917) of «Tales of Love, Madness and Death» by Horacio Quiroga",
+   "legenda": "Cover of the first edition (Buenos Aires, 1917) of «Tales of Love, Madness and Death»."
+  }
  },
  "o:ury-1971-venas-abiertas": {
   "titulo": "Open Veins of Latin America",

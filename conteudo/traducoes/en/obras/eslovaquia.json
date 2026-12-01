@@ -2,7 +2,11 @@
  "o:svk-1824-slavy-dcera": {
   "titulo": "Slávy dcera",
   "autor": "Ján Kollár",
-  "textoMdx": "Collection of sonnets by the Lutheran pastor Ján Kollár, printed in Pest in 1824 with about 150 pieces, drawn from the 86 sonnets of 1821. Written under the Kingdom of Hungary, it carries the ideal of Slavic unity, and it is usually read as a landmark of Slavic romanticism."
+  "textoMdx": "Collection of sonnets by the Lutheran pastor Ján Kollár, printed in Pest in 1824 with about 150 pieces, drawn from the 86 sonnets of 1821. Written under the Kingdom of Hungary, it carries the ideal of Slavic unity, and it is usually read as a landmark of Slavic romanticism.",
+  "imagem": {
+   "alt": "Title page of the 1852 edition (Vienna) of «Slávy dcera» by Ján Kollár",
+   "legenda": "Title page of the 1852 edition (Vienna) of «Slávy dcera»."
+  }
  },
  "o:svk-1927-zivy-bic": {
   "titulo": "Živý bič",

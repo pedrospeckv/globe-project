@@ -27,7 +27,11 @@
  "o:fra-1534-gargantua": {
   "titulo": "Gargantua",
   "autor": "François Rabelais",
-  "textoMdx": "Libro de gigantes publicado en Lyon en 1534, bajo el seudónimo Alcofribas Nasier. Narra la infancia y la educación de Gargantúa y satiriza las universidades, los teólogos y las costumbres de un reino todavía católico, con lenguaje popular y erudito."
+  "textoMdx": "Libro de gigantes publicado en Lyon en 1534, bajo el seudónimo Alcofribas Nasier. Narra la infancia y la educación de Gargantúa y satiriza las universidades, los teólogos y las costumbres de un reino todavía católico, con lenguaje popular y erudito.",
+  "imagem": {
+   "alt": "Portada de una edición de Lyon (Denis de Harsy, 1537) de «Gargantua», de François Rabelais",
+   "legenda": "Portada de una edición de Lyon (Denis de Harsy, 1537) de «Gargantua»."
+  }
  },
  "o:fra-1580-ensaios": {
   "titulo": "Ensayos",
@@ -37,12 +41,20 @@
  "o:fra-1678-princesa-de-cleves": {
   "titulo": "La Princesse de Clèves",
   "autor": "Madame de La Fayette",
-  "textoMdx": "Novela publicada anónimamente en 1678 y ambientada en la corte del rey Enrique II. Una joven se casa con un príncipe y se enamora de un duque; la trama expone la vida cortesana y la contención de los sentimientos en una sociedad de apariencias."
+  "textoMdx": "Novela publicada anónimamente en 1678 y ambientada en la corte del rey Enrique II. Una joven se casa con un príncipe y se enamora de un duque; la trama expone la vida cortesana y la contención de los sentimientos en una sociedad de apariencias.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Claude Barbin, París, 1678) de «La Princesse de Clèves», de Madame de La Fayette",
+   "legenda": "Portada de la primera edición (Claude Barbin, París, 1678) de «La Princesse de Clèves»."
+  }
  },
  "o:fra-1791-justine": {
   "titulo": "Justine o los infortunios de la virtud",
   "autor": "Marqués de Sade",
-  "textoMdx": "Novela de Sade publicada en 1791, ya en el curso de la Revolución. Sigue a una joven virtuosa que es sucesivamente robada y violentada, y expone la crueldad de una sociedad que se decía ilustrada."
+  "textoMdx": "Novela de Sade publicada en 1791, ya en el curso de la Revolución. Sigue a una joven virtuosa que es sucesivamente robada y violentada, y expone la crueldad de una sociedad que se decía ilustrada.",
+  "imagem": {
+   "alt": "Frontispicio de una edición antigua de «Justine o los infortunios de la virtud», de Marqués de Sade",
+   "legenda": "Frontispicio de una edición antigua de «Justine o los infortunios de la virtud»."
+  }
  },
  "o:fra-1801-atala": {
   "titulo": "Atala",

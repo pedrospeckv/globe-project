@@ -27,7 +27,11 @@
  "o:fra-1534-gargantua": {
   "titulo": "Gargantua",
   "autor": "François Rabelais",
-  "textoMdx": "Book of giants published in Lyon in 1534, under the pseudonym Alcofribas Nasier. It recounts the childhood and education of Gargantua and satirizes the universities, the theologians and the customs of a kingdom still Catholic, in popular and learned language."
+  "textoMdx": "Book of giants published in Lyon in 1534, under the pseudonym Alcofribas Nasier. It recounts the childhood and education of Gargantua and satirizes the universities, the theologians and the customs of a kingdom still Catholic, in popular and learned language.",
+  "imagem": {
+   "alt": "Title page of a Lyon edition (Denis de Harsy, 1537) of «Gargantua» by François Rabelais",
+   "legenda": "Title page of a Lyon edition (Denis de Harsy, 1537) of «Gargantua»."
+  }
  },
  "o:fra-1580-ensaios": {
   "titulo": "Essays",
@@ -37,12 +41,20 @@
  "o:fra-1678-princesa-de-cleves": {
   "titulo": "The Princess of Clèves",
   "autor": "Madame de La Fayette",
-  "textoMdx": "Novel published anonymously in 1678 and set at the court of King Henry II. A young woman marries a prince and falls in love with a duke; the plot exposes court life and the restraint of feelings in a society of appearances."
+  "textoMdx": "Novel published anonymously in 1678 and set at the court of King Henry II. A young woman marries a prince and falls in love with a duke; the plot exposes court life and the restraint of feelings in a society of appearances.",
+  "imagem": {
+   "alt": "Title page of the first edition (Claude Barbin, Paris, 1678) of «The Princess of Clèves» by Madame de La Fayette",
+   "legenda": "Title page of the first edition (Claude Barbin, Paris, 1678) of «The Princess of Clèves»."
+  }
  },
  "o:fra-1791-justine": {
   "titulo": "Justine, or The Misfortunes of Virtue",
   "autor": "Marquis de Sade",
-  "textoMdx": "Novel by Sade published in 1791, already in the course of the Revolution. It follows a virtuous young woman who is successively robbed and assaulted, and exposes the cruelty of a society that called itself enlightened."
+  "textoMdx": "Novel by Sade published in 1791, already in the course of the Revolution. It follows a virtuous young woman who is successively robbed and assaulted, and exposes the cruelty of a society that called itself enlightened.",
+  "imagem": {
+   "alt": "Frontispiece of an early edition of «Justine, or The Misfortunes of Virtue» by Marquis de Sade",
+   "legenda": "Frontispiece of an early edition of «Justine, or The Misfortunes of Virtue»."
+  }
  },
  "o:fra-1801-atala": {
   "titulo": "Atala",

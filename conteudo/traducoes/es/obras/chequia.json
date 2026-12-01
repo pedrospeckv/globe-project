@@ -17,7 +17,11 @@
  "o:cze-1920-rur": {
   "titulo": "R.U.R. (Los robots universales de Rossum)",
   "autor": "Karel Čapek",
-  "textoMdx": "Obra en tres actos publicada en Praga en 1920 y estrenada en 1921. Las fábricas producen seres artificiales para el trabajo hasta que se rebelan. Al introducir la palabra 'robot', derivada del checo para trabajo forzado, la obra lleva a escena la ansiedad por el trabajo mecanizado en el periodo de entreguerras."
+  "textoMdx": "Obra en tres actos publicada en Praga en 1920 y estrenada en 1921. Las fábricas producen seres artificiales para el trabajo hasta que se rebelan. Al introducir la palabra 'robot', derivada del checo para trabajo forzado, la obra lleva a escena la ansiedad por el trabajo mecanizado en el periodo de entreguerras.",
+  "imagem": {
+   "alt": "Cubierta de la edición de 1920 de «R.U.R. (Los robots universales de Rossum)», de Karel Čapek",
+   "legenda": "Cubierta de la edición de 1920 de «R.U.R. (Los robots universales de Rossum)»."
+  }
  },
  "o:cze-1921-as-aventuras-do-bom-soldado-svejk": {
   "titulo": "Las aventuras del buen soldado Švejk",

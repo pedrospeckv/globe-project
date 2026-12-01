@@ -2,7 +2,11 @@
  "o:bih-1404-codice-de-hval": {
   "titulo": "Hvalov zbornik",
   "autor": "Hval",
-  "textoMdx": "A manuscript copied in 1404 by the krstjanin Hval, in bosančica, for the duke Hrvoje Vukčić Hrvatinić. It gathers the New Testament, a psalter, canticles and some apocryphal texts, transcribed from a model in Glagolitic. It is a book of the Church of Bosnia at the end of the medieval kingdom."
+  "textoMdx": "A manuscript copied in 1404 by the krstjanin Hval, in bosančica, for the duke Hrvoje Vukčić Hrvatinić. It gathers the New Testament, a psalter, canticles and some apocryphal texts, transcribed from a model in Glagolitic. It is a book of the Church of Bosnia at the end of the medieval kingdom.",
+  "imagem": {
+   "alt": "Page of a manuscript of «Hvalov zbornik» by Hval",
+   "legenda": "Page of a manuscript of «Hvalov zbornik»."
+  }
  },
  "o:bih-1611-doutrina-crista-para-o-povo-eslavo": {
   "titulo": "Nauk krstjanski za narod slovinski",

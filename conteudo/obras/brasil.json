@@ -29,7 +29,15 @@
     "textoMdx": "Poema em cinco cantos sobre a guerra de Portugal e Espanha contra as missões guaranis depois do Tratado de Madri. Publicado em Lisboa com apoio de Pombal, ataca os jesuítas e dá aos indígenas, como Cacambo e Lindoia, um lugar de heróis trágicos.",
     "fontes": [
       "bosi-historia-concisa"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/O_Uraguai.jpg",
+      "alt": "Folha de rosto da primeira edição (Régia Oficina Tipográfica, Lisboa, 1769) de «O Uraguai», de Basílio da Gama",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:O_Uraguai.jpg",
+      "legenda": "Folha de rosto da primeira edição (Régia Oficina Tipográfica, Lisboa, 1769) de «O Uraguai»."
+    }
   },
   {
     "id": "bra-1792-marilia-de-dirceu",
@@ -75,7 +83,15 @@
     "textoMdx": "Um defunto narra a própria vida de proprietário ocioso no Rio do Segundo Reinado. Saiu em folhetim em 1880 e em livro em 1881, e expõe a elite escravista pelos seus gestos miúdos, como o do ex-escravo Prudêncio que compra um escravo e o chicoteia.",
     "fontes": [
       "bosi-historia-concisa"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Memorias_Posthumas_de_Braz_Cubas.jpg",
+      "alt": "Folha de rosto de uma edição antiga de «Memórias póstumas de Brás Cubas», de Machado de Assis",
+      "credito": "Biblioteca Nacional (Brasil) · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Memorias_Posthumas_de_Braz_Cubas.jpg",
+      "legenda": "Folha de rosto de uma edição antiga de «Memórias póstumas de Brás Cubas»."
+    }
   },
   {
     "id": "bra-1890-o-cortico",
@@ -106,7 +122,15 @@
     "textoMdx": "Relato da guerra de Canudos, que Euclides cobriu como correspondente em 1897. Parte do determinismo racial da época para chegar à denúncia: a República massacrou o arraial de Antônio Conselheiro, e o livro chama a campanha de crime.",
     "fontes": [
       "bosi-historia-concisa"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Os_Sert%C3%B5es_livro_1902.jpg",
+      "alt": "Folha de rosto da primeira edição (Laemmert, Rio de Janeiro, 1902) de «Os sertões», de Euclides da Cunha",
+      "credito": "Euclides da Cunha · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Os_Sert%C3%B5es_livro_1902.jpg",
+      "legenda": "Folha de rosto da primeira edição (Laemmert, Rio de Janeiro, 1902) de «Os sertões»."
+    }
   },
   {
     "id": "bra-1928-macunaima",

@@ -7,7 +7,11 @@
  "o:nzl-1922-a-festa-no-jardim": {
   "titulo": "The Garden Party and Other Stories",
   "autor": "Katherine Mansfield",
-  "textoMdx": "Collection of stories by Katherine Mansfield, a New Zealander who wrote much of her work in Europe. Published in 1922, near the author's death from tuberculosis, it shows middle-class domestic life and the memory of a colonial childhood."
+  "textoMdx": "Collection of stories by Katherine Mansfield, a New Zealander who wrote much of her work in Europe. Published in 1922, near the author's death from tuberculosis, it shows middle-class domestic life and the memory of a colonial childhood.",
+  "imagem": {
+   "alt": "Cover of an early edition of «The Garden Party and Other Stories» by Katherine Mansfield",
+   "legenda": "Cover of an early edition of «The Garden Party and Other Stories»."
+  }
  },
  "o:nzl-1957-as-corujas-choram": {
   "titulo": "Owls Do Cry",

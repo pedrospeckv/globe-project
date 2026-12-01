@@ -17,7 +17,11 @@
  "o:che-1854-o-verde-henrique": {
   "titulo": "Der grüne Heinrich",
   "autor": "Gottfried Keller",
-  "textoMdx": "Novela autobiográfica de Gottfried Keller sobre un joven pintor que deja Zúrich para estudiar en Múnich y regresa a su ciudad natal. Publicada en 1854-1855 y revisada en 1879-1880, acompaña la formación de un ciudadano suizo en la época del Estado federal, creado en 1848."
+  "textoMdx": "Novela autobiográfica de Gottfried Keller sobre un joven pintor que deja Zúrich para estudiar en Múnich y regresa a su ciudad natal. Publicada en 1854-1855 y revisada en 1879-1880, acompaña la formación de un ciudadano suizo en la época del Estado federal, creado en 1848.",
+  "imagem": {
+   "alt": "Portada del segundo volumen de la primera edición (Braunschweig, 1854) de «Der grüne Heinrich», de Gottfried Keller",
+   "legenda": "Portada del segundo volumen de la primera edición (Braunschweig, 1854) de «Der grüne Heinrich»."
+  }
  },
  "o:che-1954-eu-nao-sou-stiller": {
   "titulo": "Yo no soy Stiller",

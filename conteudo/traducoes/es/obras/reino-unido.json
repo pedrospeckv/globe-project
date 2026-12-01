@@ -12,12 +12,20 @@
  "o:gbr-1590-a-rainha-das-fadas": {
   "titulo": "La reina de las hadas",
   "autor": "Edmund Spenser",
-  "textoMdx": "Epopeya alegórica de Edmund Spenser dedicada a Isabel I, en la que los caballeros personifican virtudes. Los tres primeros libros salieron en 1590, en plena guerra con España, y toman la corte de la reina como modelo de virtud política."
+  "textoMdx": "Epopeya alegórica de Edmund Spenser dedicada a Isabel I, en la que los caballeros personifican virtudes. Los tres primeros libros salieron en 1590, en plena guerra con España, y toman la corte de la reina como modelo de virtud política.",
+  "imagem": {
+   "alt": "Portada de la primera edición (William Ponsonbie, Londres, 1590) de «La reina de las hadas», de Edmund Spenser",
+   "legenda": "Portada de la primera edición (William Ponsonbie, Londres, 1590) de «La reina de las hadas»."
+  }
  },
  "o:gbr-1597-romeu-e-julieta": {
   "titulo": "Romeo y Julieta",
   "autor": "William Shakespeare",
-  "textoMdx": "Tragedia de Shakespeare sobre dos jóvenes de Verona, hijos de familias rivales. Impresa en 1597 en una edición en cuarto, muestra el teatro londinense de público que pagaba entrada, en el que la riña entre familias se hacía eco de la violencia callejera y de las disputas de honor de la época."
+  "textoMdx": "Tragedia de Shakespeare sobre dos jóvenes de Verona, hijos de familias rivales. Impresa en 1597 en una edición en cuarto, muestra el teatro londinense de público que pagaba entrada, en el que la riña entre familias se hacía eco de la violencia callejera y de las disputas de honor de la época.",
+  "imagem": {
+   "alt": "Portada del segundo in-quarto (Thomas Creede, Londres, 1599) de «Romeo y Julieta», de William Shakespeare",
+   "legenda": "Portada del segundo in-quarto (Thomas Creede, Londres, 1599) de «Romeo y Julieta»."
+  }
  },
  "o:gbr-1651-leviata": {
   "titulo": "Leviatán",
@@ -27,17 +35,29 @@
  "o:gbr-1667-paraiso-perdido": {
   "titulo": "Paradise Lost",
   "autor": "John Milton",
-  "textoMdx": "Epopeya en diez libros sobre la caída de Adán y Eva, dictada por John Milton ya ciego y publicada en 1667, tras la Restauración que derribó la República a la que él había servido. Expone la crisis de un puritano en la monarquía restaurada de Carlos II."
+  "textoMdx": "Epopeya en diez libros sobre la caída de Adán y Eva, dictada por John Milton ya ciego y publicada en 1667, tras la Restauración que derribó la República a la que él había servido. Expone la crisis de un puritano en la monarquía restaurada de Carlos II.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Peter Parker, Londres, 1667) de «Paradise Lost», de John Milton",
+   "legenda": "Portada de la primera edición (Peter Parker, Londres, 1667) de «Paradise Lost»."
+  }
  },
  "o:gbr-1678-o-peregrino": {
   "titulo": "El progreso del peregrino",
   "autor": "John Bunyan",
-  "textoMdx": "Alegoría de John Bunyan sobre un hombre que deja la Ciudad de la Destrucción rumbo a la Ciudad Celestial. Bunyan, hojalatero y predicador bautista, pasó años preso por predicar sin licencia, y la primera parte, de 1678, refleja la persecución de los disidentes religiosos en la Inglaterra de la época."
+  "textoMdx": "Alegoría de John Bunyan sobre un hombre que deja la Ciudad de la Destrucción rumbo a la Ciudad Celestial. Bunyan, hojalatero y predicador bautista, pasó años preso por predicar sin licencia, y la primera parte, de 1678, refleja la persecución de los disidentes religiosos en la Inglaterra de la época.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Nath. Ponder, Londres, 1678) de «El progreso del peregrino», de John Bunyan",
+   "legenda": "Portada de la primera edición (Nath. Ponder, Londres, 1678) de «El progreso del peregrino»."
+  }
  },
  "o:gbr-1719-robinson-crusoe": {
   "titulo": "Robinson Crusoe",
   "autor": "Daniel Defoe",
-  "textoMdx": "Novela de Daniel Defoe sobre un marinero de York que naufraga en una isla cerca de la desembocadura del Orinoco y vive en ella veintiocho años, trabajando y rezando. Publicada en 1719, cuando Inglaterra consolidaba el comercio colonial, muestra el trabajo disciplinado como virtud y la ganancia como horizonte."
+  "textoMdx": "Novela de Daniel Defoe sobre un marinero de York que naufraga en una isla cerca de la desembocadura del Orinoco y vive en ella veintiocho años, trabajando y rezando. Publicada en 1719, cuando Inglaterra consolidaba el comercio colonial, muestra el trabajo disciplinado como virtud y la ganancia como horizonte.",
+  "imagem": {
+   "alt": "Portada y frontispicio de la primera edición (W. Taylor, Londres, 1719) de «Robinson Crusoe», de Daniel Defoe",
+   "legenda": "Portada y frontispicio de la primera edición (W. Taylor, Londres, 1719) de «Robinson Crusoe»."
+  }
  },
  "o:gbr-1726-as-viagens-de-gulliver": {
   "titulo": "Los viajes de Gulliver",

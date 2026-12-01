@@ -7,12 +7,20 @@
  "o:fin-1835-kalevala": {
   "titulo": "Kalevala",
   "autor": "Elias Lönnrot",
-  "textoMdx": "Lönnrot gathered oral songs from Karelia and published the first version in two parts, in 1835 and 1836, under the Russian grand duchy. The longer edition of 1849 is the one that endured. The work gave Finland an epic of its own, at a time when the country was seeking a tradition in the Finnish language."
+  "textoMdx": "Lönnrot gathered oral songs from Karelia and published the first version in two parts, in 1835 and 1836, under the Russian grand duchy. The longer edition of 1849 is the one that endured. The work gave Finland an epic of its own, at a time when the country was seeking a tradition in the Finnish language.",
+  "imagem": {
+   "alt": "Title page of the first edition (Helsinki, 1835) of «Kalevala» by Elias Lönnrot",
+   "legenda": "Title page of the first edition (Helsinki, 1835) of «Kalevala»."
+  }
  },
  "o:fin-1848-fanrik-stals-sagner": {
   "titulo": "The Tales of Ensign Stål",
   "autor": "Johan Ludvig Runeberg",
-  "textoMdx": "Cycle of poems in Swedish about Finnish soldiers in the war of 1808 and 1809, when Sweden lost Finland to Russia. The first part came out in 1848 and gave Runeberg the title of national poet, in a country whose elite spoke Swedish."
+  "textoMdx": "Cycle of poems in Swedish about Finnish soldiers in the war of 1808 and 1809, when Sweden lost Finland to Russia. The first part came out in 1848 and gave Runeberg the title of national poet, in a country whose elite spoke Swedish.",
+  "imagem": {
+   "alt": "Cover of the 1864 edition (Albert Bonnier, Stockholm) of «The Tales of Ensign Stål» by Johan Ludvig Runeberg",
+   "legenda": "Cover of the 1864 edition (Albert Bonnier, Stockholm) of «The Tales of Ensign Stål»."
+  }
  },
  "o:fin-1919-hurskas-kurjuus": {
   "titulo": "Hurskas kurjuus",

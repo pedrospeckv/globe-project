@@ -13,7 +13,15 @@
     "fontes": [
       "britannica-conscience"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/De_Leeuw_van_Vlaanderen%2C_Hendrik_Conscience%2C_boekomslag.png/960px-De_Leeuw_van_Vlaanderen%2C_Hendrik_Conscience%2C_boekomslag.png",
+      "alt": "Capa de uma edição (Office de Publicité, Bruxelas) de «O leão de Flandres», de Hendrik Conscience",
+      "credito": "Hendrik Conscience · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:De_Leeuw_van_Vlaanderen,_Hendrik_Conscience,_boekomslag.png",
+      "legenda": "Capa de uma edição (Office de Publicité, Bruxelas) de «O leão de Flandres»."
+    }
   },
   {
     "id": "bel-1892-pelleas-e-melisanda",

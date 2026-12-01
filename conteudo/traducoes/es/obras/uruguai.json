@@ -17,7 +17,11 @@
  "o:ury-1917-cuentos-de-amor": {
   "titulo": "Cuentos de amor, de locura y de muerte",
   "autor": "Horacio Quiroga",
-  "textoMdx": "Colección de cuentos publicada en Buenos Aires en 1917, que reúne relatos antes aparecidos en revistas. Quiroga, nacido en Salto, lleva a la prosa la selva del norte argentino y la figura del hombre vencido por la naturaleza y la enfermedad."
+  "textoMdx": "Colección de cuentos publicada en Buenos Aires en 1917, que reúne relatos antes aparecidos en revistas. Quiroga, nacido en Salto, lleva a la prosa la selva del norte argentino y la figura del hombre vencido por la naturaleza y la enfermedad.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición (Buenos Aires, 1917) de «Cuentos de amor, de locura y de muerte», de Horacio Quiroga",
+   "legenda": "Cubierta de la primera edición (Buenos Aires, 1917) de «Cuentos de amor, de locura y de muerte»."
+  }
  },
  "o:ury-1971-venas-abiertas": {
   "titulo": "Las venas abiertas de América Latina",

@@ -7,7 +7,11 @@
  "o:isl-1270-edda-poetica": {
   "titulo": "Poetic Edda",
   "autor": "Anonymous",
-  "textoMdx": "The Codex Regius, from around 1270, already under the king of Norway, gathers poems of gods and heroes that had once circulated by word of mouth. The Völuspá moves through the world from its birth to the twilight of the gods. The poems of Sigurd preserve the Norse version of the legend that, in the south, became the Nibelungen cycle."
+  "textoMdx": "The Codex Regius, from around 1270, already under the king of Norway, gathers poems of gods and heroes that had once circulated by word of mouth. The Völuspá moves through the world from its birth to the twilight of the gods. The poems of Sigurd preserve the Norse version of the legend that, in the south, became the Nibelungen cycle.",
+  "imagem": {
+   "alt": "Title page of the Afzelius edition (Stockholm, 1818) of «Poetic Edda» by Anonymous",
+   "legenda": "Title page of the Afzelius edition (Stockholm, 1818) of «Poetic Edda»."
+  }
  },
  "o:isl-1666-hinos-da-paixao": {
   "titulo": "Passion Hymns",

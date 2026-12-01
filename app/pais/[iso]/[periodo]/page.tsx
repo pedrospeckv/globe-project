@@ -199,8 +199,8 @@ export default async function PeriodoPage({
               <dl className="mt-8 flex gap-8 text-xs text-zinc-500">
                 {(
                   [
-                    [eventos.length, "acontecimentos", <L pt="acontecimentos" en="events" es="acontecimientos" />],
-                    [obras.length, "obras", <L pt="obras escritas" en="written works" es="obras escritas" />],
+                    [eventos.length, "acontecimentos", <L key="e" pt="acontecimentos" en="events" es="acontecimientos" />],
+                    [obras.length, "obras", <L key="o" pt="obras escritas" en="written works" es="obras escritas" />],
                     [
                       fontes.length,
                       "fontes",

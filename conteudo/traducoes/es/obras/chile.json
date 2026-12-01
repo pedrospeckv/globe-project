@@ -22,7 +22,11 @@
  "o:chl-1862-martin-rivas": {
   "titulo": "Martín Rivas",
   "autor": "Alberto Blest Gana",
-  "textoMdx": "Publicada por entregas en el diario santiaguino La Voz de Chile en 1862, la novela sigue a un joven de clase media que asciende socialmente, con la revuelta política de 1851 al fondo. Suele señalarse como hito de la novela realista chilena, con un Santiago dividido por clases, a la manera de Balzac."
+  "textoMdx": "Publicada por entregas en el diario santiaguino La Voz de Chile en 1862, la novela sigue a un joven de clase media que asciende socialmente, con la revuelta política de 1851 al fondo. Suele señalarse como hito de la novela realista chilena, con un Santiago dividido por clases, a la manera de Balzac.",
+  "imagem": {
+   "alt": "Portada de una edición de Buenos Aires de «Martín Rivas», de Alberto Blest Gana",
+   "legenda": "Portada de una edición de Buenos Aires de «Martín Rivas»."
+  }
  },
  "o:chl-1882-recordacoes-do-passado": {
   "titulo": "Recuerdos del pasado",
@@ -32,7 +36,11 @@
  "o:chl-1904-sub-terra": {
   "titulo": "Sub terra",
   "autor": "Baldomero Lillo",
-  "textoMdx": "Ocho cuentos publicados en 1904, ambientados en las minas de carbón de Lota. Narran el trabajo y la vida de los mineros bajo la tierra. Leídos como retrato del naturalismo de protesta social, llamaron la atención de los activistas de la época y siguen usándose como fuente sobre la minería chilena."
+  "textoMdx": "Ocho cuentos publicados en 1904, ambientados en las minas de carbón de Lota. Narran el trabajo y la vida de los mineros bajo la tierra. Leídos como retrato del naturalismo de protesta social, llamaron la atención de los activistas de la época y siguen usándose como fuente sobre la minería chilena.",
+  "imagem": {
+   "alt": "Portada de la primera edición (1904) de «Sub terra», de Baldomero Lillo",
+   "legenda": "Portada de la primera edición (1904) de «Sub terra»."
+  }
  },
  "o:chl-1933-residencia-na-terra": {
   "titulo": "Residencia en la tierra",

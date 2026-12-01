@@ -7,7 +7,11 @@
  "o:isl-1270-edda-poetica": {
   "titulo": "Sæmundar Edda",
   "autor": "Anónimo",
-  "textoMdx": "El Codex Regius, de hacia 1270, ya bajo el rey de Noruega, reúne poemas de dioses y de héroes que antes circulaban de boca en boca. La Völuspá recorre el mundo desde el nacimiento hasta el crepúsculo de los dioses. Los poemas de Sigurd conservan la versión nórdica de la leyenda que, en el sur, se llamó ciclo de los Nibelungos."
+  "textoMdx": "El Codex Regius, de hacia 1270, ya bajo el rey de Noruega, reúne poemas de dioses y de héroes que antes circulaban de boca en boca. La Völuspá recorre el mundo desde el nacimiento hasta el crepúsculo de los dioses. Los poemas de Sigurd conservan la versión nórdica de la leyenda que, en el sur, se llamó ciclo de los Nibelungos.",
+  "imagem": {
+   "alt": "Portada de la edición de Afzelius (Estocolmo, 1818) de «Sæmundar Edda», de Anónimo",
+   "legenda": "Portada de la edición de Afzelius (Estocolmo, 1818) de «Sæmundar Edda»."
+  }
  },
  "o:isl-1666-hinos-da-paixao": {
   "titulo": "Himnos de la Pasión",

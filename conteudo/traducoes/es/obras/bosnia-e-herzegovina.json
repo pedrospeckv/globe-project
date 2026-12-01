@@ -2,7 +2,11 @@
  "o:bih-1404-codice-de-hval": {
   "titulo": "Hvalov zbornik",
   "autor": "Hval",
-  "textoMdx": "Manuscrito copiado en 1404 por el krstjanin Hval, en bosančica, para el duque Hrvoje Vukčić Hrvatinić. Reúne el Nuevo Testamento, salterio, cánticos y algunos textos apócrifos, pasados de un modelo en glagolítico. Es un libro de la Iglesia de Bosnia al final del reino medieval."
+  "textoMdx": "Manuscrito copiado en 1404 por el krstjanin Hval, en bosančica, para el duque Hrvoje Vukčić Hrvatinić. Reúne el Nuevo Testamento, salterio, cánticos y algunos textos apócrifos, pasados de un modelo en glagolítico. Es un libro de la Iglesia de Bosnia al final del reino medieval.",
+  "imagem": {
+   "alt": "Página de un manuscrito de «Hvalov zbornik», de Hval",
+   "legenda": "Página de un manuscrito de «Hvalov zbornik»."
+  }
  },
  "o:bih-1611-doutrina-crista-para-o-povo-eslavo": {
   "titulo": "Nauk krstjanski za narod slovinski",

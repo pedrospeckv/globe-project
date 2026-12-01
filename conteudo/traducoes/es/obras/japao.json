@@ -51,7 +51,11 @@
  "o:jpn-1914-kokoro": {
   "titulo": "Kokoro",
   "autor": "Natsume Sōseki",
-  "textoMdx": "Sōseki publica Kokoro en 1914. Un estudiante traba amistad con un hombre mayor, llamado Sensei, que deja una carta sobre la culpa por la muerte de un amigo al final de la era Meiji. La novela sigue a los letrados de la capital imperial que habían estudiado a la manera occidental y ya no se reconocían en el código antiguo."
+  "textoMdx": "Sōseki publica Kokoro en 1914. Un estudiante traba amistad con un hombre mayor, llamado Sensei, que deja una carta sobre la culpa por la muerte de un amigo al final de la era Meiji. La novela sigue a los letrados de la capital imperial que habían estudiado a la manera occidental y ya no se reconocían en el código antiguo.",
+  "imagem": {
+   "alt": "Cubierta de una edición antigua de «Kokoro», de Natsume Sōseki",
+   "legenda": "Cubierta de una edición antigua de «Kokoro»."
+  }
  },
  "o:jpn-1915-rashomon": {
   "titulo": "Rashōmon",

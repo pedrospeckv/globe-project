@@ -46,7 +46,15 @@
     "fontes": [
       "elsie-literatura-albanesa-2005"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Bogdani.jpg",
+      "alt": "Frontispício da edição de 1685 de «A hoste dos profetas», de Pjetër Bogdani",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Bogdani.jpg",
+      "legenda": "Frontispício da edição de 1685 de «A hoste dos profetas»."
+    }
   },
   {
     "id": "alb-1886-bageti-e-bujqesi",

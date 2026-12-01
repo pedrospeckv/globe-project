@@ -233,7 +233,15 @@
     "fontes": [
       "britannica-soseki"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Natsume_S%C3%B4seki_Umschlag_%22Kokoro%22.jpg",
+      "alt": "Capa de uma edição antiga de «Kokoro», de Natsume Sōseki",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Natsume_S%C3%B4seki_Umschlag_%22Kokoro%22.jpg",
+      "legenda": "Capa de uma edição antiga de «Kokoro»."
+    }
   },
   {
     "id": "jpn-1915-rashomon",

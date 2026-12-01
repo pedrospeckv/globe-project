@@ -93,7 +93,15 @@
     "fontes": [
       "lanson-literatura-francesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/Fran%C3%A7ois_Rabelais%2C_Gargantua%2C_Lyon%2C_Denis_de_Harsy%2C_1537.jpg",
+      "alt": "Folha de rosto de uma edição de Lyon (Denis de Harsy, 1537) de «Gargântua», de François Rabelais",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Rabelais,_Gargantua,_Lyon,_Denis_de_Harsy,_1537.jpg",
+      "legenda": "Folha de rosto de uma edição de Lyon (Denis de Harsy, 1537) de «Gargântua»."
+    }
   },
   {
     "id": "fra-1580-ensaios",
@@ -125,7 +133,15 @@
     "fontes": [
       "lanson-literatura-francesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Laprincessedecleves1678.jpeg",
+      "alt": "Folha de rosto da primeira edição (Claude Barbin, Paris, 1678) de «A princesa de Clèves», de Madame de La Fayette",
+      "credito": "Marie-Madeleine de la Fayette · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Laprincessedecleves1678.jpeg",
+      "legenda": "Folha de rosto da primeira edição (Claude Barbin, Paris, 1678) de «A princesa de Clèves»."
+    }
   },
   {
     "id": "fra-1791-justine",
@@ -141,7 +157,15 @@
     "fontes": [
       "lanson-literatura-francesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Sade_-_Justine%2C_ou_les_Malheurs_de_la_vertu_-_frontispice.png/960px-Sade_-_Justine%2C_ou_les_Malheurs_de_la_vertu_-_frontispice.png",
+      "alt": "Frontispício de uma edição antiga de «Justine ou os infortúnios da virtude», de Marquês de Sade",
+      "credito": "Philippe Chéry · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Sade_-_Justine,_ou_les_Malheurs_de_la_vertu_-_frontispice.png",
+      "legenda": "Frontispício de uma edição antiga de «Justine ou os infortúnios da virtude»."
+    }
   },
   {
     "id": "fra-1801-atala",

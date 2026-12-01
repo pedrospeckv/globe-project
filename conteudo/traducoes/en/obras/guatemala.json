@@ -2,7 +2,11 @@
  "o:gtm-1554-popol-vuh": {
   "titulo": "Popol Vuh",
   "autor": "Anonymous",
-  "textoMdx": "A K’iche’ book written in the Latin alphabet between 1554 and 1558, in Guatemala already under Spanish rule. It recounts the creation, the gods, the origin of the K’iche’ people and their kings up to 1550. Father Francisco Ximénez copied the manuscript in Chichicastenango in the 18th century."
+  "textoMdx": "A K’iche’ book written in the Latin alphabet between 1554 and 1558, in Guatemala already under Spanish rule. It recounts the creation, the gods, the origin of the K’iche’ people and their kings up to 1550. Father Francisco Ximénez copied the manuscript in Chichicastenango in the 18th century.",
+  "imagem": {
+   "alt": "Page of a manuscript of «Popol Vuh» by Anonymous",
+   "legenda": "Page of a manuscript of «Popol Vuh»."
+  }
  },
  "o:gtm-1781-rusticatio-mexicana": {
   "titulo": "Rusticatio Mexicana",

@@ -60,7 +60,15 @@
     "fontes": [
       "hrvatska-enciklopedija-hval"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Hvalov_zbornik1.jpg",
+      "alt": "Página de um manuscrito de «Códice de Hval», de Hval",
+      "credito": "Hval krstjanin · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Hvalov_zbornik1.jpg",
+      "legenda": "Página de um manuscrito de «Códice de Hval»."
+    }
   },
   {
     "id": "bih-1898-torrao-verde",

@@ -17,7 +17,11 @@
  "o:nld-1654-lucifer": {
   "titulo": "Lucifer",
   "autor": "Joost van den Vondel",
-  "textoMdx": "Verse tragedy on the revolt of the angels in heaven, written by Vondel at the age of 67 and staged in Amsterdam in February 1654. According to accounts of the time, it was taken off the stage after two performances, at the request of the religious authorities."
+  "textoMdx": "Verse tragedy on the revolt of the angels in heaven, written by Vondel at the age of 67 and staged in Amsterdam in February 1654. According to accounts of the time, it was taken off the stage after two performances, at the request of the religious authorities.",
+  "imagem": {
+   "alt": "Title page of the first edition (Abraham de Wees, Amsterdam, 1654) of «Lucifer» by Joost van den Vondel",
+   "legenda": "Title page of the first edition (Abraham de Wees, Amsterdam, 1654) of «Lucifer»."
+  }
  },
  "o:nld-1810-ondergang-eerste-wareld": {
   "titulo": "De ondergang der eerste wareld",
@@ -27,7 +31,11 @@
  "o:nld-1860-max-havelaar": {
   "titulo": "Max Havelaar",
   "autor": "Multatuli (Eduard Douwes Dekker)",
-  "textoMdx": "Satirical novel by Multatuli, pseudonym of Eduard Douwes Dekker, a former colonial official in the Dutch East Indies. Published in 1860, it denounces the coffee auctions of the Netherlands Trading Society and the exploitation of the cultivators of Java."
+  "textoMdx": "Satirical novel by Multatuli, pseudonym of Eduard Douwes Dekker, a former colonial official in the Dutch East Indies. Published in 1860, it denounces the coffee auctions of the Netherlands Trading Society and the exploitation of the cultivators of Java.",
+  "imagem": {
+   "alt": "Cover of the 9th edition of «Max Havelaar» by Multatuli (Eduard Douwes Dekker)",
+   "legenda": "Cover of the 9th edition of «Max Havelaar»."
+  }
  },
  "o:nld-1982-o-atentado": {
   "titulo": "The Assault",

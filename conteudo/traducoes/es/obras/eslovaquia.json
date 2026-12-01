@@ -2,7 +2,11 @@
  "o:svk-1824-slavy-dcera": {
   "titulo": "Slávy dcera",
   "autor": "Ján Kollár",
-  "textoMdx": "Colección de sonetos del pastor luterano Ján Kollár, impresa en Pest en 1824 con unas 150 piezas, a partir de los 86 sonetos de 1821. Escrita bajo el Reino de Hungría, lleva el ideal de una unidad eslava, y suele leerse como hito del romanticismo eslavo."
+  "textoMdx": "Colección de sonetos del pastor luterano Ján Kollár, impresa en Pest en 1824 con unas 150 piezas, a partir de los 86 sonetos de 1821. Escrita bajo el Reino de Hungría, lleva el ideal de una unidad eslava, y suele leerse como hito del romanticismo eslavo.",
+  "imagem": {
+   "alt": "Portada de la edición de 1852 (Viena) de «Slávy dcera», de Ján Kollár",
+   "legenda": "Portada de la edición de 1852 (Viena) de «Slávy dcera»."
+  }
  },
  "o:svk-1927-zivy-bic": {
   "titulo": "Živý bič",

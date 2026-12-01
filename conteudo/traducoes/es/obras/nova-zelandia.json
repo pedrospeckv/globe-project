@@ -7,7 +7,11 @@
  "o:nzl-1922-a-festa-no-jardim": {
   "titulo": "La fiesta en el jardín",
   "autor": "Katherine Mansfield",
-  "textoMdx": "Colección de cuentos de Katherine Mansfield, neozelandesa que escribió gran parte de su obra en Europa. Publicada en 1922, poco antes de la muerte de la autora por tuberculosis, muestra la vida doméstica de la clase media y la memoria de la infancia colonial."
+  "textoMdx": "Colección de cuentos de Katherine Mansfield, neozelandesa que escribió gran parte de su obra en Europa. Publicada en 1922, poco antes de la muerte de la autora por tuberculosis, muestra la vida doméstica de la clase media y la memoria de la infancia colonial.",
+  "imagem": {
+   "alt": "Cubierta de una edición antigua de «La fiesta en el jardín», de Katherine Mansfield",
+   "legenda": "Cubierta de una edición antigua de «La fiesta en el jardín»."
+  }
  },
  "o:nzl-1957-as-corujas-choram": {
   "titulo": "Owls Do Cry",

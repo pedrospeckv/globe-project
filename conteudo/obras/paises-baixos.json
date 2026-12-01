@@ -13,7 +13,15 @@
     "fontes": [
       "schama-riqueza-embaracosa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/TitelpaginaLucifer1654.jpg/960px-TitelpaginaLucifer1654.jpg",
+      "alt": "Folha de rosto da primeira edição (Abraham de Wees, Amsterdã, 1654) de «Lúcifer», de Joost van den Vondel",
+      "credito": "Abraham de Wees · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:TitelpaginaLucifer1654.jpg",
+      "legenda": "Folha de rosto da primeira edição (Abraham de Wees, Amsterdã, 1654) de «Lúcifer»."
+    }
   },
   {
     "id": "nld-1860-max-havelaar",
@@ -29,7 +37,15 @@
     "fontes": [
       "canon-nl-max-havelaar"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Max_Havelaar_9e_druk.jpg",
+      "alt": "Capa da 9.ª edição de «Max Havelaar», de Multatuli (Eduard Douwes Dekker)",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Max_Havelaar_9e_druk.jpg",
+      "legenda": "Capa da 9.ª edição de «Max Havelaar»."
+    }
   },
   {
     "id": "nld-1982-o-atentado",

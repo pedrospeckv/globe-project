@@ -2,7 +2,11 @@
  "o:bel-1838-o-leao-de-flandres": {
   "titulo": "The Lion of Flanders",
   "autor": "Hendrik Conscience",
-  "textoMdx": "A historical novel about the Battle of the Golden Spurs, in 1302, when peasant militias of Flanders defeated French knights. Written in Dutch, it appeared in 1838 and is usually regarded as the founder of the Flemish novel. Inspired by Walter Scott, it gave the Flemish cause a national symbol."
+  "textoMdx": "A historical novel about the Battle of the Golden Spurs, in 1302, when peasant militias of Flanders defeated French knights. Written in Dutch, it appeared in 1838 and is usually regarded as the founder of the Flemish novel. Inspired by Walter Scott, it gave the Flemish cause a national symbol.",
+  "imagem": {
+   "alt": "Cover of an edition (Office de Publicité, Brussels) of «The Lion of Flanders» by Hendrik Conscience",
+   "legenda": "Cover of an edition (Office de Publicité, Brussels) of «The Lion of Flanders»."
+  }
  },
  "o:bel-1892-pelleas-e-melisanda": {
   "titulo": "Pelléas et Mélisande",

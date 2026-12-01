@@ -29,7 +29,15 @@
     "fontes": [
       "britannica-heine"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Buch_der_Lieder_Heinrich_Heine_1827_Cover.jpg/960px-Buch_der_Lieder_Heinrich_Heine_1827_Cover.jpg",
+      "alt": "Folha de rosto da primeira edição (Hoffmann und Campe, Hamburgo, 1827) de «Livro das canções», de Heinrich Heine",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Buch_der_Lieder_Heinrich_Heine_1827_Cover.jpg",
+      "legenda": "Folha de rosto da primeira edição (Hoffmann und Campe, Hamburgo, 1827) de «Livro das canções»."
+    }
   },
   {
     "id": "deu-1901-buddenbrooks",
@@ -45,7 +53,15 @@
     "fontes": [
       "britannica-mann"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/-2.2-_thomas_mann_buddenbrooks_erstdruck_1901.jpg/960px--2.2-_thomas_mann_buddenbrooks_erstdruck_1901.jpg",
+      "alt": "Folha de rosto da primeira edição (S. Fischer, Berlim, 1901) de «Buddenbrooks», de Thomas Mann",
+      "credito": "H.-P.Haack, Leipzig · Wikimedia Commons",
+      "licenca": "CC BY-SA 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:-2.2-_thomas_mann_buddenbrooks_erstdruck_1901.jpg",
+      "legenda": "Folha de rosto da primeira edição (S. Fischer, Berlim, 1901) de «Buddenbrooks»."
+    }
   },
   {
     "id": "deu-1929-berlin-alexanderplatz",
@@ -61,7 +77,15 @@
     "fontes": [
       "britannica-doblin"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/82/Berlin-alexanderplatz-1929.jpg/960px-Berlin-alexanderplatz-1929.jpg",
+      "alt": "Capa da edição de 1929 de «Berlin Alexanderplatz», de Alfred Döblin",
+      "credito": "S. Fischer Verlag · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Berlin-alexanderplatz-1929.jpg",
+      "legenda": "Capa da edição de 1929 de «Berlin Alexanderplatz»."
+    }
   },
   {
     "id": "deu-1947-do-lado-de-fora-da-porta",

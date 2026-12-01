@@ -27,12 +27,20 @@
  "o:esp-1605-dom-quixote": {
   "titulo": "Don Quixote",
   "autor": "Miguel de Cervantes",
-  "textoMdx": "First part of Miguel de Cervantes's novel, published in 1605. The gentleman reads the world through books of chivalry, and Sancho Panza reads it another way: where one sees an army, the other sees a flock. The history of Spanish literature treats it as the prototype of the modern novel."
+  "textoMdx": "First part of Miguel de Cervantes's novel, published in 1605. The gentleman reads the world through books of chivalry, and Sancho Panza reads it another way: where one sees an army, the other sees a flock. The history of Spanish literature treats it as the prototype of the modern novel.",
+  "imagem": {
+   "alt": "Title page of the first edition (Juan de la Cuesta, Madrid, 1605) of «Don Quixote» by Miguel de Cervantes",
+   "legenda": "Title page of the first edition (Juan de la Cuesta, Madrid, 1605) of «Don Quixote»."
+  }
  },
  "o:esp-1844-don-juan-tenorio": {
   "titulo": "Don Juan Tenorio",
   "autor": "José Zorrilla",
-  "textoMdx": "Drama by José Zorrilla, from 1844. It takes up the legend of Don Juan, which Tirso de Molina had brought to the stage in 1630 with El burlador de Sevilla. It came out in Spanish Romanticism, after the death of Ferdinand VII, when the stage again mixed tones that neoclassicism had kept apart."
+  "textoMdx": "Drama by José Zorrilla, from 1844. It takes up the legend of Don Juan, which Tirso de Molina had brought to the stage in 1630 with El burlador de Sevilla. It came out in Spanish Romanticism, after the death of Ferdinand VII, when the stage again mixed tones that neoclassicism had kept apart.",
+  "imagem": {
+   "alt": "Cover of Henri de Curzon's French translation (Paris, 1899) of «Don Juan Tenorio» by José Zorrilla",
+   "legenda": "Cover of Henri de Curzon's French translation (Paris, 1899) of «Don Juan Tenorio»."
+  }
  },
  "o:esp-1876-dona-perfecta": {
   "titulo": "Doña Perfecta",

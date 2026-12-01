@@ -12,7 +12,11 @@
  "o:pol-1834-pan-tadeusz": {
   "titulo": "Pan Tadeusz, czyli ostatni zajazd na Litwie",
   "autor": "Adam Mickiewicz",
-  "textoMdx": "Epic in twelve books about the Polish and Lithuanian gentry on the eve of the war of 1812. Mickiewicz wrote it in exile and published it in Paris in 1834, when Poland was divided among Russia, Prussia and Austria. The poem fixes the manor houses of Lithuania as the memory of a country without a state."
+  "textoMdx": "Epic in twelve books about the Polish and Lithuanian gentry on the eve of the war of 1812. Mickiewicz wrote it in exile and published it in Paris in 1834, when Poland was divided among Russia, Prussia and Austria. The poem fixes the manor houses of Lithuania as the memory of a country without a state.",
+  "imagem": {
+   "alt": "Title page of volume two of the first edition (Paris, 1834) of «Pan Tadeusz, czyli ostatni zajazd na Litwie» by Adam Mickiewicz",
+   "legenda": "Title page of volume two of the first edition (Paris, 1834) of «Pan Tadeusz, czyli ostatni zajazd na Litwie»."
+  }
  },
  "o:pol-1937-ferdydurke": {
   "titulo": "Ferdydurke",

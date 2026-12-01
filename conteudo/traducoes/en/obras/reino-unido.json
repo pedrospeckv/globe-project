@@ -12,12 +12,20 @@
  "o:gbr-1590-a-rainha-das-fadas": {
   "titulo": "The Faerie Queene",
   "autor": "Edmund Spenser",
-  "textoMdx": "Allegorical epic by Edmund Spenser dedicated to Elizabeth I, in which knights personify virtues. The first three books came out in 1590, in the midst of the war with Spain, and take the queen's court as a model of political virtue."
+  "textoMdx": "Allegorical epic by Edmund Spenser dedicated to Elizabeth I, in which knights personify virtues. The first three books came out in 1590, in the midst of the war with Spain, and take the queen's court as a model of political virtue.",
+  "imagem": {
+   "alt": "Title page of the first edition (William Ponsonbie, London, 1590) of «The Faerie Queene» by Edmund Spenser",
+   "legenda": "Title page of the first edition (William Ponsonbie, London, 1590) of «The Faerie Queene»."
+  }
  },
  "o:gbr-1597-romeu-e-julieta": {
   "titulo": "Romeo and Juliet",
   "autor": "William Shakespeare",
-  "textoMdx": "Shakespeare's tragedy about two young people of Verona, children of rival families. Printed in 1597 in a quarto edition, it shows the London theater with its paying audience, in which the feud between families echoed the street violence and the honor disputes of the time."
+  "textoMdx": "Shakespeare's tragedy about two young people of Verona, children of rival families. Printed in 1597 in a quarto edition, it shows the London theater with its paying audience, in which the feud between families echoed the street violence and the honor disputes of the time.",
+  "imagem": {
+   "alt": "Title page of the second quarto (Thomas Creede, London, 1599) of «Romeo and Juliet» by William Shakespeare",
+   "legenda": "Title page of the second quarto (Thomas Creede, London, 1599) of «Romeo and Juliet»."
+  }
  },
  "o:gbr-1651-leviata": {
   "titulo": "Leviathan",
@@ -27,17 +35,29 @@
  "o:gbr-1667-paraiso-perdido": {
   "titulo": "Paradise Lost",
   "autor": "John Milton",
-  "textoMdx": "Epic in ten books on the fall of Adam and Eve, dictated by John Milton, already blind, and published in 1667, after the Restoration that overthrew the Republic he had served. It exposes the crisis of a Puritan under the restored monarchy of Charles II."
+  "textoMdx": "Epic in ten books on the fall of Adam and Eve, dictated by John Milton, already blind, and published in 1667, after the Restoration that overthrew the Republic he had served. It exposes the crisis of a Puritan under the restored monarchy of Charles II.",
+  "imagem": {
+   "alt": "Title page of the first edition (Peter Parker, London, 1667) of «Paradise Lost» by John Milton",
+   "legenda": "Title page of the first edition (Peter Parker, London, 1667) of «Paradise Lost»."
+  }
  },
  "o:gbr-1678-o-peregrino": {
   "titulo": "The Pilgrim's Progress",
   "autor": "John Bunyan",
-  "textoMdx": "Allegory by John Bunyan about a man who leaves the City of Destruction for the Celestial City. Bunyan, a tinker and Baptist preacher, spent years in prison for preaching without a license, and the first part, from 1678, reflects the persecution of religious dissenters in England at the time."
+  "textoMdx": "Allegory by John Bunyan about a man who leaves the City of Destruction for the Celestial City. Bunyan, a tinker and Baptist preacher, spent years in prison for preaching without a license, and the first part, from 1678, reflects the persecution of religious dissenters in England at the time.",
+  "imagem": {
+   "alt": "Title page of the first edition (Nath. Ponder, London, 1678) of «The Pilgrim's Progress» by John Bunyan",
+   "legenda": "Title page of the first edition (Nath. Ponder, London, 1678) of «The Pilgrim's Progress»."
+  }
  },
  "o:gbr-1719-robinson-crusoe": {
   "titulo": "Robinson Crusoe",
   "autor": "Daniel Defoe",
-  "textoMdx": "Novel by Daniel Defoe about a sailor from York who is shipwrecked on an island near the mouth of the Orinoco and lives there for twenty-eight years, working and praying. Published in 1719, when England was consolidating colonial trade, it presents disciplined labor as virtue and profit as the horizon."
+  "textoMdx": "Novel by Daniel Defoe about a sailor from York who is shipwrecked on an island near the mouth of the Orinoco and lives there for twenty-eight years, working and praying. Published in 1719, when England was consolidating colonial trade, it presents disciplined labor as virtue and profit as the horizon.",
+  "imagem": {
+   "alt": "Title page and frontispiece of the first edition (W. Taylor, London, 1719) of «Robinson Crusoe» by Daniel Defoe",
+   "legenda": "Title page and frontispiece of the first edition (W. Taylor, London, 1719) of «Robinson Crusoe»."
+  }
  },
  "o:gbr-1726-as-viagens-de-gulliver": {
   "titulo": "Gulliver's Travels",

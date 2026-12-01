@@ -12,7 +12,11 @@
  "o:pol-1834-pan-tadeusz": {
   "titulo": "Pan Tadeusz, czyli ostatni zajazd na Litwie",
   "autor": "Adam Mickiewicz",
-  "textoMdx": "Epopeya en doce libros sobre la hidalguía polaca y lituana en vísperas de la guerra de 1812. Mickiewicz la escribió en el exilio y la publicó en París en 1834, cuando Polonia estaba repartida entre Rusia, Prusia y Austria. El poema fija las haciendas de Lituania como memoria de un país sin Estado."
+  "textoMdx": "Epopeya en doce libros sobre la hidalguía polaca y lituana en vísperas de la guerra de 1812. Mickiewicz la escribió en el exilio y la publicó en París en 1834, cuando Polonia estaba repartida entre Rusia, Prusia y Austria. El poema fija las haciendas de Lituania como memoria de un país sin Estado.",
+  "imagem": {
+   "alt": "Portada del segundo volumen de la primera edición (París, 1834) de «Pan Tadeusz, czyli ostatni zajazd na Litwie», de Adam Mickiewicz",
+   "legenda": "Portada del segundo volumen de la primera edición (París, 1834) de «Pan Tadeusz, czyli ostatni zajazd na Litwie»."
+  }
  },
  "o:pol-1937-ferdydurke": {
   "titulo": "Ferdydurke",

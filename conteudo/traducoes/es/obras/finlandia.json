@@ -7,12 +7,20 @@
  "o:fin-1835-kalevala": {
   "titulo": "Kalevala",
   "autor": "Elias Lönnrot",
-  "textoMdx": "Lönnrot reunió cantos orales de Carelia y publicó la primera versión en dos partes, en 1835 y 1836, bajo el gran ducado ruso. La edición de 1849, más extensa, es la que quedó. La obra dio a Finlandia una epopeya propia, en un momento en que el país buscaba una tradición en lengua finlandesa."
+  "textoMdx": "Lönnrot reunió cantos orales de Carelia y publicó la primera versión en dos partes, en 1835 y 1836, bajo el gran ducado ruso. La edición de 1849, más extensa, es la que quedó. La obra dio a Finlandia una epopeya propia, en un momento en que el país buscaba una tradición en lengua finlandesa.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Helsinki, 1835) de «Kalevala», de Elias Lönnrot",
+   "legenda": "Portada de la primera edición (Helsinki, 1835) de «Kalevala»."
+  }
  },
  "o:fin-1848-fanrik-stals-sagner": {
   "titulo": "Fänrik Ståls sägner",
   "autor": "Johan Ludvig Runeberg",
-  "textoMdx": "Ciclo de poemas en sueco sobre soldados finlandeses en la guerra de 1808 y 1809, cuando Suecia perdió Finlandia frente a Rusia. La primera parte salió en 1848 y dio a Runeberg el título de poeta nacional, en un país cuya élite hablaba sueco."
+  "textoMdx": "Ciclo de poemas en sueco sobre soldados finlandeses en la guerra de 1808 y 1809, cuando Suecia perdió Finlandia frente a Rusia. La primera parte salió en 1848 y dio a Runeberg el título de poeta nacional, en un país cuya élite hablaba sueco.",
+  "imagem": {
+   "alt": "Cubierta de la edición de 1864 (Albert Bonnier, Estocolmo) de «Fänrik Ståls sägner», de Johan Ludvig Runeberg",
+   "legenda": "Cubierta de la edición de 1864 (Albert Bonnier, Estocolmo) de «Fänrik Ståls sägner»."
+  }
  },
  "o:fin-1919-hurskas-kurjuus": {
   "titulo": "Hurskas kurjuus",

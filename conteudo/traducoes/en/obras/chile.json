@@ -22,7 +22,11 @@
  "o:chl-1862-martin-rivas": {
   "titulo": "Martín Rivas",
   "autor": "Alberto Blest Gana",
-  "textoMdx": "Published as a serial in the Santiago newspaper La Voz de Chile in 1862, the novel follows a young middle-class man who rises socially, with the political revolt of 1851 in the background. It is usually regarded as a landmark of the Chilean realist novel, with a Santiago divided by class, in the manner of Balzac."
+  "textoMdx": "Published as a serial in the Santiago newspaper La Voz de Chile in 1862, the novel follows a young middle-class man who rises socially, with the political revolt of 1851 in the background. It is usually regarded as a landmark of the Chilean realist novel, with a Santiago divided by class, in the manner of Balzac.",
+  "imagem": {
+   "alt": "Title page of a Buenos Aires edition of «Martín Rivas» by Alberto Blest Gana",
+   "legenda": "Title page of a Buenos Aires edition of «Martín Rivas»."
+  }
  },
  "o:chl-1882-recordacoes-do-passado": {
   "titulo": "Recuerdos del pasado",
@@ -32,7 +36,11 @@
  "o:chl-1904-sub-terra": {
   "titulo": "Sub terra",
   "autor": "Baldomero Lillo",
-  "textoMdx": "Eight stories published in 1904, set in the coal mines of Lota. They narrate the work and the life of the miners beneath the earth. Read as a portrait of protest naturalism, they drew the attention of activists of the time and are still used as a source on Chilean mining."
+  "textoMdx": "Eight stories published in 1904, set in the coal mines of Lota. They narrate the work and the life of the miners beneath the earth. Read as a portrait of protest naturalism, they drew the attention of activists of the time and are still used as a source on Chilean mining.",
+  "imagem": {
+   "alt": "Title page of the first edition (1904) of «Sub terra» by Baldomero Lillo",
+   "legenda": "Title page of the first edition (1904) of «Sub terra»."
+  }
  },
  "o:chl-1933-residencia-na-terra": {
   "titulo": "Residencia en la tierra",

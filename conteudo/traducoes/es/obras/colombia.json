@@ -12,7 +12,11 @@
  "o:col-1867-maria": {
   "titulo": "María",
   "autor": "Jorge Isaacs",
-  "textoMdx": "Novela de 1867 sobre el amor de Efraín y María en el valle del Cauca. Isaacs, hijo de un judío inglés arruinado cuando la guerra de 1860-1863 destruyó las haciendas de la familia, escribe en Bogotá la vida de la hacienda: la prima enferma, los esclavos y el río."
+  "textoMdx": "Novela de 1867 sobre el amor de Efraín y María en el valle del Cauca. Isaacs, hijo de un judío inglés arruinado cuando la guerra de 1860-1863 destruyó las haciendas de la familia, escribe en Bogotá la vida de la hacienda: la prima enferma, los esclavos y el río.",
+  "imagem": {
+   "alt": "Cubierta de una edición ilustrada (h. 1899) de «María», de Jorge Isaacs",
+   "legenda": "Cubierta de una edición ilustrada (h. 1899) de «María»."
+  }
  },
  "o:col-1877-cantos-populares-da-minha-terra": {
   "titulo": "Cantos populares de mi tierra",

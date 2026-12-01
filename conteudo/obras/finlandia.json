@@ -27,7 +27,15 @@
     "fontes": [
       "kalevala-sks-lonnrot"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Kalevala1.jpg/960px-Kalevala1.jpg",
+      "alt": "Folha de rosto da primeira edição (Helsinque, 1835) de «Kalevala», de Elias Lönnrot",
+      "credito": "Elias Lönnrot · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Kalevala1.jpg",
+      "legenda": "Folha de rosto da primeira edição (Helsinque, 1835) de «Kalevala»."
+    }
   },
   {
     "id": "fin-1848-fanrik-stals-sagner",
@@ -43,7 +51,15 @@
     "fontes": [
       "britannica-literatura-sueca-finlandia"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Book_cover_of_%22F%C3%A4nrik_St%C3%A5ls_s%C3%A4gner%22_1864%2C_Society_of_Swedish_Literature_in_Finland%2C_Runebergbibliotekets_bildsamling%2C_slsa1160_467.jpg/960px-Book_cover_of_%22F%C3%A4nrik_St%C3%A5ls_s%C3%A4gner%22_1864%2C_Society_of_Swedish_Literature_in_Finland%2C_Runebergbibliotekets_bildsamling%2C_slsa1160_467.jpg",
+      "alt": "Capa da edição de 1864 (Albert Bonnier, Estocolmo) de «As histórias do alferes Stål», de Johan Ludvig Runeberg",
+      "credito": "Svenska litteratursällskapet i Finland · Wikimedia Commons",
+      "licenca": "No restrictions",
+      "origem": "https://commons.wikimedia.org/wiki/File:Book_cover_of_%22F%C3%A4nrik_St%C3%A5ls_s%C3%A4gner%22_1864,_Society_of_Swedish_Literature_in_Finland,_Runebergbibliotekets_bildsamling,_slsa1160_467.jpg",
+      "legenda": "Capa da edição de 1864 (Albert Bonnier, Estocolmo) de «As histórias do alferes Stål»."
+    }
   },
   {
     "id": "fin-1919-hurskas-kurjuus",

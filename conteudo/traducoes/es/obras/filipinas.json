@@ -17,7 +17,11 @@
  "o:phl-1921-filho-da-dor": {
   "titulo": "A Child of Sorrow",
   "autor": "Zoilo Galang",
-  "textoMdx": "Novela de Zoilo Galang impresa en Manila en 1921. Lucio termina la secundaria en una escuela provincial y, en las vacaciones en el interior, conoce a Rosa Garcia, criada en las escuelas públicas del gobierno. El prólogo, de diciembre de ese año, habla de unir lo local y lo que vino de fuera. La crítica suele señalarla como la primera novela filipina en inglés."
+  "textoMdx": "Novela de Zoilo Galang impresa en Manila en 1921. Lucio termina la secundaria en una escuela provincial y, en las vacaciones en el interior, conoce a Rosa Garcia, criada en las escuelas públicas del gobierno. El prólogo, de diciembre de ese año, habla de unir lo local y lo que vino de fuera. La crítica suele señalarla como la primera novela filipina en inglés.",
+  "imagem": {
+   "alt": "Cubierta de la edición de 1921 de «A Child of Sorrow», de Zoilo Galang",
+   "legenda": "Cubierta de la edición de 1921 de «A Child of Sorrow»."
+  }
  },
  "o:phl-1925-estrelas-mortas": {
   "titulo": "Dead Stars",

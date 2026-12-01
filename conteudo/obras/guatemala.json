@@ -15,7 +15,15 @@
     ],
     "eventos": [
       "gtm-1524-santiago-em-iximche"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Empiezan_las_historias%28Popol_vuh%29.jpg",
+      "alt": "Página de um manuscrito de «Popol Vuh», de Anônimo",
+      "credito": "Francisco Ximénez · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Empiezan_las_historias(Popol_vuh).jpg",
+      "legenda": "Página de um manuscrito de «Popol Vuh»."
+    }
   },
   {
     "id": "gtm-1781-rusticatio-mexicana",

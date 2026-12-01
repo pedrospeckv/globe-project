@@ -2,7 +2,11 @@
  "o:per-1609-comentarios-reales": {
   "titulo": "Royal Commentaries of the Incas",
   "autor": "Inca Garcilaso de la Vega",
-  "textoMdx": "History of the Incas written in Spanish by an author born in Peru, son of an Inca mother and a Spanish father. Printed in Lisbon in 1609, it corrects the Spanish chronicles of the conquest of the Andes and defends Inca civilization against the version of the conquerors."
+  "textoMdx": "History of the Incas written in Spanish by an author born in Peru, son of an Inca mother and a Spanish father. Printed in Lisbon in 1609, it corrects the Spanish chronicles of the conquest of the Andes and defends Inca civilization against the version of the conquerors.",
+  "imagem": {
+   "alt": "Title page of the 1800 edition (Villalpando, Madrid) of «Royal Commentaries of the Incas» by Inca Garcilaso de la Vega",
+   "legenda": "Title page of the 1800 edition (Villalpando, Madrid) of «Royal Commentaries of the Incas»."
+  }
  },
  "o:per-1615-nueva-coronica": {
   "titulo": "The First New Chronicle and Good Government",
@@ -12,7 +16,11 @@
  "o:per-1872-tradiciones-peruanas": {
   "titulo": "Tradiciones peruanas",
   "autor": "Ricardo Palma",
-  "textoMdx": "Collection of short stories about life in Lima, told in a colloquial language that reconstructs the viceregal past. The first series appeared in Lima in 1872, at the height of the guano era, when the republic sought a memory of its own for the colonial past."
+  "textoMdx": "Collection of short stories about life in Lima, told in a colloquial language that reconstructs the viceregal past. The first series appeared in Lima in 1872, at the height of the guano era, when the republic sought a memory of its own for the colonial past.",
+  "imagem": {
+   "alt": "Cover of the 1893 edition of «Tradiciones peruanas» by Ricardo Palma",
+   "legenda": "Cover of the 1893 edition of «Tradiciones peruanas»."
+  }
  },
  "o:per-1928-siete-ensayos": {
   "titulo": "Seven Interpretive Essays on Peruvian Reality",

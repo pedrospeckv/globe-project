@@ -17,7 +17,11 @@
  "o:usa-1862-hino-de-batalha-da-republica": {
   "titulo": "Battle Hymn of the Republic",
   "autor": "Julia Ward Howe",
-  "textoMdx": "Poem by Julia Ward Howe published in the Atlantic Monthly in February 1862. She wrote it in 1861, during a visit to a Union camp near Washington, to the tune already used by \"John Brown's Body\". The song accompanied the Northern troops in the war."
+  "textoMdx": "Poem by Julia Ward Howe published in the Atlantic Monthly in February 1862. She wrote it in 1861, during a visit to a Union camp near Washington, to the tune already used by \"John Brown's Body\". The song accompanied the Northern troops in the war.",
+  "imagem": {
+   "alt": "Title page of the sheet-music edition (Oliver Ditson, Boston) of «Battle Hymn of the Republic» by Julia Ward Howe",
+   "legenda": "Title page of the sheet-music edition (Oliver Ditson, Boston) of «Battle Hymn of the Republic»."
+  }
  },
  "o:usa-1863-esbocos-de-hospital": {
   "titulo": "Hospital Sketches",
@@ -32,17 +36,29 @@
  "o:usa-1885-huckleberry-finn": {
   "titulo": "The Adventures of Huckleberry Finn",
   "autor": "Mark Twain",
-  "textoMdx": "Huck travels down the Mississippi with Jim, a man escaping slavery, in a Missouri from before the war. The book came out in 1885, after the end of Reconstruction. The journey shows what the law of slavery did to the free child and to the fugitive."
+  "textoMdx": "Huck travels down the Mississippi with Jim, a man escaping slavery, in a Missouri from before the war. The book came out in 1885, after the end of Reconstruction. The journey shows what the law of slavery did to the free child and to the fugitive.",
+  "imagem": {
+   "alt": "Cover of a Charles L. Webster & Co. edition of «The Adventures of Huckleberry Finn» by Mark Twain",
+   "legenda": "Cover of a Charles L. Webster & Co. edition of «The Adventures of Huckleberry Finn»."
+  }
  },
  "o:usa-1925-o-grande-gatsby": {
   "titulo": "The Great Gatsby",
   "autor": "F. Scott Fitzgerald",
-  "textoMdx": "Jay Gatsby, a nouveau riche from Long Island, tries to win back Daisy Buchanan. The novel came out in 1925 and shows the partying and spending of the 1920s alongside the old fortunes of New York, in the prosperity that preceded the crash of 1929."
+  "textoMdx": "Jay Gatsby, a nouveau riche from Long Island, tries to win back Daisy Buchanan. The novel came out in 1925 and shows the partying and spending of the 1920s alongside the old fortunes of New York, in the prosperity that preceded the crash of 1929.",
+  "imagem": {
+   "alt": "Title page of the first edition (Scribner's, New York, 1925) of «The Great Gatsby» by F. Scott Fitzgerald",
+   "legenda": "Title page of the first edition (Scribner's, New York, 1925) of «The Great Gatsby»."
+  }
  },
  "o:usa-1929-o-som-e-a-furia": {
   "titulo": "The Sound and the Fury",
   "autor": "William Faulkner",
-  "textoMdx": "The three Compson brothers narrate, in Mississippi, the ruin of a white Southern family, with the servant Dilsey in the background. The novel came out in October 1929 and shows a plantation house that can no longer sustain itself."
+  "textoMdx": "The three Compson brothers narrate, in Mississippi, the ruin of a white Southern family, with the servant Dilsey in the background. The novel came out in October 1929 and shows a plantation house that can no longer sustain itself.",
+  "imagem": {
+   "alt": "Cover of the first edition's dust jacket (1929) of «The Sound and the Fury» by William Faulkner",
+   "legenda": "Cover of the first edition's dust jacket (1929) of «The Sound and the Fury»."
+  }
  },
  "o:usa-1937-seus-olhos-viam-deus": {
   "titulo": "Their Eyes Were Watching God",

@@ -51,7 +51,11 @@
  "o:jpn-1914-kokoro": {
   "titulo": "Kokoro",
   "autor": "Natsume Sōseki",
-  "textoMdx": "Sōseki publishes Kokoro in 1914. A student becomes friends with an older man, called Sensei, who leaves a letter about his guilt for the death of a friend at the end of the Meiji era. The novel follows educated people of the imperial capital who had studied in the Western manner and no longer recognized themselves in the old code."
+  "textoMdx": "Sōseki publishes Kokoro in 1914. A student becomes friends with an older man, called Sensei, who leaves a letter about his guilt for the death of a friend at the end of the Meiji era. The novel follows educated people of the imperial capital who had studied in the Western manner and no longer recognized themselves in the old code.",
+  "imagem": {
+   "alt": "Cover of an early edition of «Kokoro» by Natsume Sōseki",
+   "legenda": "Cover of an early edition of «Kokoro»."
+  }
  },
  "o:jpn-1915-rashomon": {
   "titulo": "Rashōmon",

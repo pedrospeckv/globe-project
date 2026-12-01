@@ -17,7 +17,11 @@
  "o:che-1854-o-verde-henrique": {
   "titulo": "Green Henry",
   "autor": "Gottfried Keller",
-  "textoMdx": "Autobiographical novel by Gottfried Keller about a young painter who leaves Zurich to study in Munich and returns to his hometown. Published in 1854–1855 and revised in 1879–1880, it follows the formation of a Swiss citizen during the period of the federal state created in 1848."
+  "textoMdx": "Autobiographical novel by Gottfried Keller about a young painter who leaves Zurich to study in Munich and returns to his hometown. Published in 1854–1855 and revised in 1879–1880, it follows the formation of a Swiss citizen during the period of the federal state created in 1848.",
+  "imagem": {
+   "alt": "Title page of volume two of the first edition (Braunschweig, 1854) of «Green Henry» by Gottfried Keller",
+   "legenda": "Title page of volume two of the first edition (Braunschweig, 1854) of «Green Henry»."
+  }
  },
  "o:che-1954-eu-nao-sou-stiller": {
   "titulo": "I'm Not Stiller",

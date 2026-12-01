@@ -7,7 +7,11 @@
  "o:bra-1769-o-uraguai": {
   "titulo": "O Uraguai",
   "autor": "Basílio da Gama",
-  "textoMdx": "A poem in five cantos about the war of Portugal and Spain against the Guarani missions after the Treaty of Madrid. Published in Lisbon with the support of Pombal, it attacks the Jesuits and gives the Indigenous characters, such as Cacambo and Lindoia, a place as tragic heroes."
+  "textoMdx": "A poem in five cantos about the war of Portugal and Spain against the Guarani missions after the Treaty of Madrid. Published in Lisbon with the support of Pombal, it attacks the Jesuits and gives the Indigenous characters, such as Cacambo and Lindoia, a place as tragic heroes.",
+  "imagem": {
+   "alt": "Title page of the first edition (Régia Oficina Tipográfica, Lisbon, 1769) of «O Uraguai» by Basílio da Gama",
+   "legenda": "Title page of the first edition (Régia Oficina Tipográfica, Lisbon, 1769) of «O Uraguai»."
+  }
  },
  "o:bra-1792-marilia-de-dirceu": {
   "titulo": "Marília de Dirceu",
@@ -32,7 +36,11 @@
  "o:bra-1881-memorias-postumas": {
   "titulo": "Posthumous Memoirs of Brás Cubas",
   "autor": "Machado de Assis",
-  "textoMdx": "A dead man narrates the life of an idle landowner in Rio during the Second Reign. It was serialized in 1880 and published as a book in 1881, and it exposes the slaveholding elite through its small gestures, such as that of the former slave Prudêncio, who buys a slave and whips him."
+  "textoMdx": "A dead man narrates the life of an idle landowner in Rio during the Second Reign. It was serialized in 1880 and published as a book in 1881, and it exposes the slaveholding elite through its small gestures, such as that of the former slave Prudêncio, who buys a slave and whips him.",
+  "imagem": {
+   "alt": "Title page of an early edition of «Posthumous Memoirs of Brás Cubas» by Machado de Assis",
+   "legenda": "Title page of an early edition of «Posthumous Memoirs of Brás Cubas»."
+  }
  },
  "o:bra-1890-o-cortico": {
   "titulo": "The Slum",
@@ -42,7 +50,11 @@
  "o:bra-1902-os-sertoes": {
   "titulo": "Rebellion in the Backlands",
   "autor": "Euclides da Cunha",
-  "textoMdx": "An account of the war of Canudos, which Euclides covered as a correspondent in 1897. It starts from the racial determinism of the time to reach denunciation: the Republic massacred the settlement of Antônio Conselheiro, and the book calls the campaign a crime."
+  "textoMdx": "An account of the war of Canudos, which Euclides covered as a correspondent in 1897. It starts from the racial determinism of the time to reach denunciation: the Republic massacred the settlement of Antônio Conselheiro, and the book calls the campaign a crime.",
+  "imagem": {
+   "alt": "Title page of the first edition (Laemmert, Rio de Janeiro, 1902) of «Rebellion in the Backlands» by Euclides da Cunha",
+   "legenda": "Title page of the first edition (Laemmert, Rio de Janeiro, 1902) of «Rebellion in the Backlands»."
+  }
  },
  "o:bra-1928-macunaima": {
   "titulo": "Macunaíma",

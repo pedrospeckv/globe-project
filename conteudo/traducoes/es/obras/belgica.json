@@ -2,7 +2,11 @@
  "o:bel-1838-o-leao-de-flandres": {
   "titulo": "El león de Flandes",
   "autor": "Hendrik Conscience",
-  "textoMdx": "Novela histórica sobre la batalla de las Espuelas de Oro, en 1302, cuando milicias campesinas de Flandes vencieron a caballeros franceses. Escrita en neerlandés, salió en 1838 y suele considerarse fundadora de la novela flamenca. Inspirada en Walter Scott, dio a la causa flamenca un símbolo nacional."
+  "textoMdx": "Novela histórica sobre la batalla de las Espuelas de Oro, en 1302, cuando milicias campesinas de Flandes vencieron a caballeros franceses. Escrita en neerlandés, salió en 1838 y suele considerarse fundadora de la novela flamenca. Inspirada en Walter Scott, dio a la causa flamenca un símbolo nacional.",
+  "imagem": {
+   "alt": "Cubierta de una edición (Office de Publicité, Bruselas) de «El león de Flandes», de Hendrik Conscience",
+   "legenda": "Cubierta de una edición (Office de Publicité, Bruselas) de «El león de Flandes»."
+  }
  },
  "o:bel-1892-pelleas-e-melisanda": {
   "titulo": "Pelléas y Mélisande",

@@ -37,7 +37,11 @@
  "o:nor-1920-kristin-lavransdatter": {
   "titulo": "Kristin Lavransdatter",
   "autor": "Sigrid Undset",
-  "textoMdx": "Trilogía sobre Kristin, hija de un propietario rural de la Noruega medieval. Publicada en tres volúmenes entre 1920 y 1922 (Kransen, Husfrue y Korset), la obra le valió a Sigrid Undset el Nobel de 1928."
+  "textoMdx": "Trilogía sobre Kristin, hija de un propietario rural de la Noruega medieval. Publicada en tres volúmenes entre 1920 y 1922 (Kransen, Husfrue y Korset), la obra le valió a Sigrid Undset el Nobel de 1928.",
+  "imagem": {
+   "alt": "Cubierta del primer volumen, «Kransen» (Aschehoug, Kristiania, 1920) de «Kristin Lavransdatter», de Sigrid Undset",
+   "legenda": "Cubierta del primer volumen, «Kransen» (Aschehoug, Kristiania, 1920) de «Kristin Lavransdatter»."
+  }
  },
  "o:nor-1957-os-passaros": {
   "titulo": "Fuglane",

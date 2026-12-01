@@ -7,7 +7,11 @@
  "o:bra-1769-o-uraguai": {
   "titulo": "O Uraguai",
   "autor": "Basílio da Gama",
-  "textoMdx": "Poema en cinco cantos sobre la guerra de Portugal y España contra las misiones guaraníes después del Tratado de Madrid. Publicado en Lisboa con apoyo de Pombal, ataca a los jesuitas y da a los indígenas, como Cacambo y Lindoia, un lugar de héroes trágicos."
+  "textoMdx": "Poema en cinco cantos sobre la guerra de Portugal y España contra las misiones guaraníes después del Tratado de Madrid. Publicado en Lisboa con apoyo de Pombal, ataca a los jesuitas y da a los indígenas, como Cacambo y Lindoia, un lugar de héroes trágicos.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Régia Oficina Tipográfica, Lisboa, 1769) de «O Uraguai», de Basílio da Gama",
+   "legenda": "Portada de la primera edición (Régia Oficina Tipográfica, Lisboa, 1769) de «O Uraguai»."
+  }
  },
  "o:bra-1792-marilia-de-dirceu": {
   "titulo": "Marília de Dirceo",
@@ -32,7 +36,11 @@
  "o:bra-1881-memorias-postumas": {
   "titulo": "Memorias póstumas de Blas Cubas",
   "autor": "Machado de Assis",
-  "textoMdx": "Un difunto narra su propia vida de propietario ocioso en Río durante el Segundo Reinado. Salió por entregas en 1880 y en libro en 1881, y expone a la élite esclavista a través de sus gestos menudos, como el del ex esclavo Prudêncio, que compra un esclavo y lo azota."
+  "textoMdx": "Un difunto narra su propia vida de propietario ocioso en Río durante el Segundo Reinado. Salió por entregas en 1880 y en libro en 1881, y expone a la élite esclavista a través de sus gestos menudos, como el del ex esclavo Prudêncio, que compra un esclavo y lo azota.",
+  "imagem": {
+   "alt": "Portada de una edición antigua de «Memorias póstumas de Blas Cubas», de Machado de Assis",
+   "legenda": "Portada de una edición antigua de «Memorias póstumas de Blas Cubas»."
+  }
  },
  "o:bra-1890-o-cortico": {
   "titulo": "O cortiço",
@@ -42,7 +50,11 @@
  "o:bra-1902-os-sertoes": {
   "titulo": "Los sertones",
   "autor": "Euclides da Cunha",
-  "textoMdx": "Relato de la guerra de Canudos, que Euclides cubrió como corresponsal en 1897. Parte del determinismo racial de la época para llegar a la denuncia: la República masacró el poblado de Antônio Conselheiro, y el libro llama crimen a la campaña."
+  "textoMdx": "Relato de la guerra de Canudos, que Euclides cubrió como corresponsal en 1897. Parte del determinismo racial de la época para llegar a la denuncia: la República masacró el poblado de Antônio Conselheiro, y el libro llama crimen a la campaña.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Laemmert, Río de Janeiro, 1902) de «Los sertones», de Euclides da Cunha",
+   "legenda": "Portada de la primera edición (Laemmert, Río de Janeiro, 1902) de «Los sertones»."
+  }
  },
  "o:bra-1928-macunaima": {
   "titulo": "Macunaíma",

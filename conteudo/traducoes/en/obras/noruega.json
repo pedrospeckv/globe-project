@@ -37,7 +37,11 @@
  "o:nor-1920-kristin-lavransdatter": {
   "titulo": "Kristin Lavransdatter",
   "autor": "Sigrid Undset",
-  "textoMdx": "Trilogy about Kristin, daughter of a rural landowner in medieval Norway. Published in three volumes between 1920 and 1922 (The Wreath, The Wife and The Cross), the work earned Sigrid Undset the Nobel Prize of 1928."
+  "textoMdx": "Trilogy about Kristin, daughter of a rural landowner in medieval Norway. Published in three volumes between 1920 and 1922 (The Wreath, The Wife and The Cross), the work earned Sigrid Undset the Nobel Prize of 1928.",
+  "imagem": {
+   "alt": "Cover of the first volume, «Kransen» (Aschehoug, Kristiania, 1920) of «Kristin Lavransdatter» by Sigrid Undset",
+   "legenda": "Cover of the first volume, «Kransen» (Aschehoug, Kristiania, 1920) of «Kristin Lavransdatter»."
+  }
  },
  "o:nor-1957-os-passaros": {
   "titulo": "The Birds",

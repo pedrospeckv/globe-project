@@ -45,7 +45,15 @@
     "fontes": [
       "oxford-companion-english-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/The_Faerie_Queene_frontispiece.jpg",
+      "alt": "Folha de rosto da primeira edição (William Ponsonbie, Londres, 1590) de «A rainha das fadas», de Edmund Spenser",
+      "credito": "William Ponsonby, 16th century printer · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:The_Faerie_Queene_frontispiece.jpg",
+      "legenda": "Folha de rosto da primeira edição (William Ponsonbie, Londres, 1590) de «A rainha das fadas»."
+    }
   },
   {
     "id": "gbr-1597-romeu-e-julieta",
@@ -61,7 +69,15 @@
     "fontes": [
       "oxford-companion-english-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Romeo_and_Juliet%2C_1599_Shakespeare%2C_William.jpg/960px-Romeo_and_Juliet%2C_1599_Shakespeare%2C_William.jpg",
+      "alt": "Folha de rosto da segunda edição in-quarto (Thomas Creede, Londres, 1599) de «Romeu e Julieta», de William Shakespeare",
+      "credito": "The University of Edinburgh Heritage Collection · Wikimedia Commons",
+      "licenca": "CC BY 3.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Romeo_and_Juliet,_1599_Shakespeare,_William.jpg",
+      "legenda": "Folha de rosto da segunda edição in-quarto (Thomas Creede, Londres, 1599) de «Romeu e Julieta»."
+    }
   },
   {
     "id": "gbr-1651-leviata",
@@ -93,7 +109,15 @@
     "fontes": [
       "oxford-companion-english-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Houghton_EC65.M6427P.1667aa_-_Paradise_Lost%2C_1667.jpg/960px-Houghton_EC65.M6427P.1667aa_-_Paradise_Lost%2C_1667.jpg",
+      "alt": "Folha de rosto da primeira edição (Peter Parker, Londres, 1667) de «Paraíso perdido», de John Milton",
+      "credito": "John Milton · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Houghton_EC65.M6427P.1667aa_-_Paradise_Lost,_1667.jpg",
+      "legenda": "Folha de rosto da primeira edição (Peter Parker, Londres, 1667) de «Paraíso perdido»."
+    }
   },
   {
     "id": "gbr-1678-o-peregrino",
@@ -109,7 +133,15 @@
     "fontes": [
       "oxford-companion-english-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Pilgrim%27s_Progress_first_edition_1678.jpg/960px-Pilgrim%27s_Progress_first_edition_1678.jpg",
+      "alt": "Folha de rosto da primeira edição (Nath. Ponder, Londres, 1678) de «O peregrino», de John Bunyan",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Pilgrim%27s_Progress_first_edition_1678.jpg",
+      "legenda": "Folha de rosto da primeira edição (Nath. Ponder, Londres, 1678) de «O peregrino»."
+    }
   },
   {
     "id": "gbr-1719-robinson-crusoe",
@@ -125,7 +157,15 @@
     "fontes": [
       "oxford-companion-english-literature"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Robinson_Crusoe_1719_1st_edition.jpg",
+      "alt": "Folha de rosto e frontispício da primeira edição (W. Taylor, Londres, 1719) de «Robinson Crusoé», de Daniel Defoe",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Robinson_Crusoe_1719_1st_edition.jpg",
+      "legenda": "Folha de rosto e frontispício da primeira edição (W. Taylor, Londres, 1719) de «Robinson Crusoé»."
+    }
   },
   {
     "id": "gbr-1726-as-viagens-de-gulliver",

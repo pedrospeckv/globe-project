@@ -61,7 +61,15 @@
     "fontes": [
       "bercovitch-cambridge-american-1994"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/The_Battle_Hymn_of_the_Republic_-_Project_Gutenberg_eText_21566.png",
+      "alt": "Folha de rosto da edição em partitura (Oliver Ditson, Boston) de «Hino de batalha da República», de Julia Ward Howe",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:The_Battle_Hymn_of_the_Republic_-_Project_Gutenberg_eText_21566.png",
+      "legenda": "Folha de rosto da edição em partitura (Oliver Ditson, Boston) de «Hino de batalha da República»."
+    }
   },
   {
     "id": "usa-1863-esbocos-de-hospital",
@@ -109,7 +117,15 @@
     "fontes": [
       "bercovitch-cambridge-american-1994"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/Huckleberry_Finn_book.JPG",
+      "alt": "Capa de uma edição de Charles L. Webster & Co. de «As aventuras de Huckleberry Finn», de Mark Twain",
+      "credito": "E. W. Kemble · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Huckleberry_Finn_book.JPG",
+      "legenda": "Capa de uma edição de Charles L. Webster & Co. de «As aventuras de Huckleberry Finn»."
+    }
   },
   {
     "id": "usa-1925-o-grande-gatsby",
@@ -125,7 +141,15 @@
     "fontes": [
       "bercovitch-cambridge-american-1994"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/F._Scott_Fitzgerald%2C_The_Great_Gatsby%2C_1925%2C_title_page.jpg/960px-F._Scott_Fitzgerald%2C_The_Great_Gatsby%2C_1925%2C_title_page.jpg",
+      "alt": "Folha de rosto da primeira edição (Scribner's, Nova York, 1925) de «O grande Gatsby», de F. Scott Fitzgerald",
+      "credito": "F. Scott Fitzgerald · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:F._Scott_Fitzgerald,_The_Great_Gatsby,_1925,_title_page.jpg",
+      "legenda": "Folha de rosto da primeira edição (Scribner's, Nova York, 1925) de «O grande Gatsby»."
+    }
   },
   {
     "id": "usa-1929-o-som-e-a-furia",
@@ -141,7 +165,15 @@
     "fontes": [
       "bercovitch-cambridge-american-1994"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Sound_and_the_Fury_%281929_1st_ed_dust_jacket%29.jpg/960px-The_Sound_and_the_Fury_%281929_1st_ed_dust_jacket%29.jpg",
+      "alt": "Capa da sobrecapa da primeira edição (1929) de «O som e a fúria», de William Faulkner",
+      "credito": "Heritage Auctions · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:The_Sound_and_the_Fury_(1929_1st_ed_dust_jacket).jpg",
+      "legenda": "Capa da sobrecapa da primeira edição (1929) de «O som e a fúria»."
+    }
   },
   {
     "id": "usa-1937-seus-olhos-viam-deus",

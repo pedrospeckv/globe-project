@@ -2,7 +2,11 @@
  "o:deu-1827-livro-das-cancoes": {
   "titulo": "Buch der Lieder",
   "autor": "Heinrich Heine",
-  "textoMdx": "A collection of poems of love, irony and melancholy, gathering verses already published in newspapers and almanacs. It appeared in Hamburg with Hoffmann und Campe in 1827, under the censorship of the German states introduced after 1819."
+  "textoMdx": "A collection of poems of love, irony and melancholy, gathering verses already published in newspapers and almanacs. It appeared in Hamburg with Hoffmann und Campe in 1827, under the censorship of the German states introduced after 1819.",
+  "imagem": {
+   "alt": "Title page of the first edition (Hoffmann und Campe, Hamburg, 1827) of «Buch der Lieder» by Heinrich Heine",
+   "legenda": "Title page of the first edition (Hoffmann und Campe, Hamburg, 1827) of «Buch der Lieder»."
+  }
  },
  "o:deu-1835-a-morte-de-danton": {
   "titulo": "Danton's Death",
@@ -17,12 +21,20 @@
  "o:deu-1901-buddenbrooks": {
   "titulo": "Buddenbrooks",
   "autor": "Thomas Mann",
-  "textoMdx": "A saga of a merchant family of Lübeck from 1835 to 1877, from wealth to decline. Published in two parts by S. Fischer, in Berlin, in 1901, it is Mann's first novel and follows the transition of the mercantile bourgeoisie to the industrial world of the German Empire."
+  "textoMdx": "A saga of a merchant family of Lübeck from 1835 to 1877, from wealth to decline. Published in two parts by S. Fischer, in Berlin, in 1901, it is Mann's first novel and follows the transition of the mercantile bourgeoisie to the industrial world of the German Empire.",
+  "imagem": {
+   "alt": "Title page of the first edition (S. Fischer, Berlin, 1901) of «Buddenbrooks» by Thomas Mann",
+   "legenda": "Title page of the first edition (S. Fischer, Berlin, 1901) of «Buddenbrooks»."
+  }
  },
  "o:deu-1929-berlin-alexanderplatz": {
   "titulo": "Berlin Alexanderplatz",
   "autor": "Alfred Döblin",
-  "textoMdx": "Franz Biberkopf, a petty criminal who leaves prison and tries to rehabilitate himself, is the centre of the novel about Berlin at the end of the 1920s. Published by S. Fischer in 1929, it mixes interior monologue, montage and the voices of the street, in the city of unemployment and political violence of the Weimar Republic."
+  "textoMdx": "Franz Biberkopf, a petty criminal who leaves prison and tries to rehabilitate himself, is the centre of the novel about Berlin at the end of the 1920s. Published by S. Fischer in 1929, it mixes interior monologue, montage and the voices of the street, in the city of unemployment and political violence of the Weimar Republic.",
+  "imagem": {
+   "alt": "Cover of the 1929 edition of «Berlin Alexanderplatz» by Alfred Döblin",
+   "legenda": "Cover of the 1929 edition of «Berlin Alexanderplatz»."
+  }
  },
  "o:deu-1939-penhascos-de-marmore": {
   "titulo": "On the Marble Cliffs",
