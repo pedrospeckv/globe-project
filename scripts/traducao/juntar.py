@@ -3,7 +3,7 @@ Junta os lotes traduzidos (e validados) em conteudo/traducoes/<idioma>/.
 
 Um arquivo por país (paises/<slug>.json), por literatura (obras/<slug>.json) e por país de
 eventos (eventos/<slug>.json), com o nome do original, mapeando o id da unidade
-(p:<período> / o:<obra> / e:<evento> / n:<nação> / ep:<episódio> / f:<figura>) para os campos
+(p:<período> / o:<obra> / e:<evento> / n:<nação> / ep:<episódio> / f:<figura> / no:<anotação> / cx:<de>|<para>|<tipo>) para os campos
 traduzidos. Só entra lote que passa em validar.py; o resto é listado e fica de fora.
 
 Uso: python3 scripts/traducao/juntar.py <pasta-dos-lotes>
@@ -32,6 +32,12 @@ for f in glob.glob(os.path.join(repo, "conteudo", "eventos", "*.json")):
 for tipo_de_ficha, prefixo in (("nacoes", "n"), ("episodios", "ep"), ("figuras", "f")):
     for f in glob.glob(os.path.join(repo, "conteudo", tipo_de_ficha, "*.json")):
         arquivo_de[f"{prefixo}:{json.load(open(f))['id']}"] = (tipo_de_ficha, os.path.basename(f))
+
+for f in glob.glob(os.path.join(repo, "conteudo", "notas", "*.json")):
+    arquivo_de[f"no:{json.load(open(f))['id']}"] = ("notas", os.path.basename(f))
+for f in glob.glob(os.path.join(repo, "conteudo", "conexoes", "*.json")):
+    for c in json.load(open(f)):
+        arquivo_de[f"cx:{c['de']}|{c['para']}|{c['tipo']}"] = ("conexoes", os.path.basename(f))
 
 saida = {"en": {}, "es": {}}
 pendentes = []

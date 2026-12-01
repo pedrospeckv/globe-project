@@ -221,7 +221,7 @@ export default async function FiguraPage({
                     className="group flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
-                      {n.titulo}
+                      {em3(variantes(traducoes, `no:${n.id}`, n), (nn) => nn.titulo)}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                       {n.fontes.length > 0 ? (

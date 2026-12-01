@@ -67,6 +67,8 @@ describe("conteúdo traduzido commitado", () => {
     for (const n of acervo.nacoes ?? []) originais.set(`n:${n.id}`, n);
     for (const e of acervo.episodios ?? []) originais.set(`ep:${e.id}`, e);
     for (const f of acervo.figuras ?? []) originais.set(`f:${f.id}`, f);
+    for (const n of acervo.notas ?? []) originais.set(`no:${n.id}`, n);
+    for (const c of acervo.conexoes ?? []) originais.set(`cx:${c.de}|${c.para}|${c.tipo}`, c);
 
     const traducoes = await carregarTraducoes(RAIZ);
     const problemas: string[] = [];

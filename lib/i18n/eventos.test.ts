@@ -6,8 +6,10 @@ import path from "node:path";
 
 vi.mock("./eventos/en.json", () => ({ default: { "a-1": "First event" } }));
 vi.mock("./eventos/es.json", () => ({ default: { "a-1": "Primer evento" } }));
+vi.mock("./conexoes/en.json", () => ({ default: { "a|b|levou-a": "A led to B" } }));
+vi.mock("./conexoes/es.json", () => ({ default: {} }));
 
-import { useEventosNoIdioma } from "./eventos";
+import { useConexoesNoIdioma, useEventosNoIdioma } from "./eventos";
 
 const eventos = [
   { id: "a-1", titulo: "Primeiro evento" },
@@ -32,6 +34,24 @@ describe("useEventosNoIdioma", () => {
   });
 });
 
+describe("useConexoesNoIdioma", () => {
+  const conexoes = [
+    { de: "a", para: "b", tipo: "levou-a", nota: "A levou a B" },
+    { de: "b", para: "c", tipo: "levou-a", nota: "B levou a C" },
+  ];
+
+  it("em português devolve a própria lista", () => {
+    const { result } = renderHook(() => useConexoesNoIdioma(conexoes, "pt"));
+    expect(result.current).toBe(conexoes);
+  });
+
+  it("troca a nota pela do idioma e deixa em português a que não tem tradução", async () => {
+    const { result } = renderHook(() => useConexoesNoIdioma(conexoes, "en"));
+    await waitFor(() => expect(result.current[0]!.nota).toBe("A led to B"));
+    expect(result.current[1]!.nota).toBe("B levou a C");
+  });
+});
+
 /**
  * Os arquivos de `lib/i18n/eventos/` são derivados de `conteudo/traducoes`; se alguém
  * traduz um evento e esquece de rodar o gerador, o mapa mostra o título em português
@@ -50,6 +70,19 @@ describe("títulos de eventos do mapa", () => {
         }
       }
       const atual = JSON.parse(fs.readFileSync(path.join(raiz, "lib", "i18n", "eventos", `${lang}.json`), "utf8"));
+      expect(atual).toEqual(esperado);
+    });
+
+    it(`${lang}: as notas de conexão do mapa estão em dia com conteudo/traducoes/${lang}/conexoes`, () => {
+      const pasta = path.join(raiz, "conteudo", "traducoes", lang, "conexoes");
+      const esperado: Record<string, string> = {};
+      if (fs.existsSync(pasta)) {
+        for (const f of fs.readdirSync(pasta).filter((n) => n.endsWith(".json")).sort()) {
+          const t = JSON.parse(fs.readFileSync(path.join(pasta, f), "utf8")) as Record<string, { nota?: string }>;
+          for (const [id, c] of Object.entries(t)) if (c.nota) esperado[id.slice(3)] = c.nota;
+        }
+      }
+      const atual = JSON.parse(fs.readFileSync(path.join(raiz, "lib", "i18n", "conexoes", `${lang}.json`), "utf8"));
       expect(atual).toEqual(esperado);
     });
   }

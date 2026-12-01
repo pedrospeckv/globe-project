@@ -13,6 +13,7 @@ import { FotoHistorica } from "@/components/conteudo/FotoHistorica";
 import { anteriorAFotografia } from "@/lib/conteudo/imagem";
 import { eventosDoPeriodo, eventosPorParagrafo } from "@/lib/conteudo/evento";
 import { conexoesDoEvento } from "@/lib/conteudo/conexao";
+import { acervoNoIdioma } from "@/lib/conteudo/acervo-idioma";
 import { ConexoesDoEvento } from "@/components/conteudo/ConexoesDoEvento";
 import { obrasDoPeriodo, ROTULO_GENERO, ROTULO_GENERO_POR_IDIOMA } from "@/lib/conteudo/obra";
 import { episodiosDoPeriodo, imagensDe } from "@/lib/conteudo/episodio";
@@ -112,7 +113,7 @@ export default async function PeriodoPage({
 
   const nota = (e: Evento) => (
     <li key={e.id} id={e.id} className="scroll-mt-24">
-      {em3(variantes(traducoes, `e:${e.id}`, e), (ev) => (
+      {em3(variantes(traducoes, `e:${e.id}`, e), (ev, lg) => (
         <details className="group/nota rounded-xl border border-zinc-800 bg-zinc-900/40 px-4 py-3 lg:rounded-none lg:border-0 lg:border-l-2 lg:border-amber-500 lg:bg-transparent lg:px-0 lg:py-0.5 lg:pl-3">
           <summary className="cursor-pointer list-none [&::-webkit-details-marker]:hidden">
             <time className="font-mono text-[11px] text-amber-500"><Data v={ev.data} /></time>
@@ -130,7 +131,7 @@ export default async function PeriodoPage({
             {ev.imagem && (
               <FotoHistorica imagem={ev.imagem} anteriorAFotografia={anteriorAFotografia(ev.data)} />
             )}
-            <ConexoesDoEvento {...conexoesDoEvento(acervo, e.id)} fontes={fontesPorId} />
+            <ConexoesDoEvento {...conexoesDoEvento(acervoNoIdioma(acervo, traducoes, lg), e.id)} fontes={fontesPorId} />
           </div>
         </details>
       ))}
@@ -522,7 +523,7 @@ export default async function PeriodoPage({
                     className="group flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
-                      {n.titulo}
+                      {em3(variantes(traducoes, `no:${n.id}`, n), (nn) => nn.titulo)}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
                       {n.fontes.length > 0 ? (

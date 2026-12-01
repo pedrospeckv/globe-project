@@ -5,11 +5,13 @@ Cada unidade é um período ou uma obra, com só os campos de texto. Chaves:
   p:<id do período>   rotulo, regime, textoMdx, entidades[{nome,regime,textoMdx}], imagem{alt,legenda}
   o:<id da obra>      titulo, tituloOriginal?, autor, textoMdx, imagem{alt,legenda}
 
-Uso: python3 scripts/traducao/extrair.py <pasta-de-saida> [palavras-por-lote] [eventos]
+Uso: python3 scripts/traducao/extrair.py <pasta-de-saida> [palavras-por-lote] [eventos|fichas|notas|conexoes]
 
 Com o terceiro argumento "eventos" extrai só os eventos (e:<id>: titulo, textoMdx, imagem).
 Com "fichas" extrai nações (n:<id>), episódios (ep:<id>) e figuras (f:<id>): só os campos de texto
 que aparecem na tela (nomes próprios de pessoas, ids, datas, fontes e enums ficam de fora).
+Com "notas" extrai as anotações (no:<id>: titulo, pasta, corpo); com "conexoes", a nota de cada conexão
+(cx:<de>|<para>|<tipo>: nota).
 """
 import json, glob, os, sys
 
@@ -17,7 +19,9 @@ saida = sys.argv[1]
 teto = int(sys.argv[2]) if len(sys.argv) > 2 else 5000
 so_eventos = len(sys.argv) > 3 and sys.argv[3] == "eventos"
 so_fichas = len(sys.argv) > 3 and sys.argv[3] == "fichas"
-SO_UM_TIPO = so_eventos or so_fichas
+so_notas = len(sys.argv) > 3 and sys.argv[3] == "notas"
+so_conexoes = len(sys.argv) > 3 and sys.argv[3] == "conexoes"
+SO_UM_TIPO = so_eventos or so_fichas or so_notas or so_conexoes
 os.makedirs(saida, exist_ok=True)
 
 def palavras(u):
@@ -46,6 +50,14 @@ def bloco(b):
     if imagem(b.get("imagem")): u["imagem"] = imagem(b["imagem"])
     return u
 
+if so_notas:
+    for f in sorted(glob.glob("conteudo/notas/*.json")):
+        n = json.load(open(f))
+        unidades.append({"id": f"no:{n['id']}", "titulo": n["titulo"], "pasta": n["pasta"], "corpo": n["corpo"]})
+if so_conexoes:
+    for f in sorted(glob.glob("conteudo/conexoes/*.json")):
+        for c in json.load(open(f)):
+            unidades.append({"id": f"cx:{c['de']}|{c['para']}|{c['tipo']}", "nota": c["nota"]})
 if so_fichas:
     for f in sorted(glob.glob("conteudo/nacoes/*.json")):
         n = json.load(open(f))

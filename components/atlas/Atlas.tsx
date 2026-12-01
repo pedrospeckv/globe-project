@@ -69,7 +69,7 @@ import { Prosa } from "@/components/conteudo/Prosa";
 import type { Fonte } from "@/lib/conteudo/fonte";
 import type { Viagem } from "@/lib/conteudo/viagem";
 import { eventosEm, type Evento } from "@/lib/conteudo/evento";
-import { useEventosNoIdioma } from "@/lib/i18n/eventos";
+import { useConexoesNoIdioma, useEventosNoIdioma } from "@/lib/i18n/eventos";
 import { conexoesDoEvento, type Conexao } from "@/lib/conteudo/conexao";
 import type { Acervo } from "@/lib/conteudo/integridade";
 import { ConexoesDoEvento } from "@/components/conteudo/ConexoesDoEvento";
@@ -266,11 +266,12 @@ export function Atlas({
   ilhas = [],
   nacoes = [],
   fontes = [],
-  conexoes = [],
+  conexoes: conexoesDaBase = [],
 }: Props) {
   const t = useTextos(TEXTOS_ATLAS);
   /* Os eventos chegam em português; o título troca para o idioma do leitor (e as conexões, que saem desta lista, vão junto). */
   const eventos = useEventosNoIdioma(eventosDaBase, t.idioma);
+  const conexoes = useConexoesNoIdioma(conexoesDaBase, t.idioma);
   /* Nome de entidade no idioma do leitor; a chave (inglês da base) segue sendo a da cor. */
   const exibir = useNomes(t.idioma);
   const [alpha, setAlpha] = useState(0);
