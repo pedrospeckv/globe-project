@@ -71,3 +71,6 @@ desktop.ini
 
 # anotações pessoais: ficam só na máquina de quem as tem (docs/notas-privadas.md)
 /conteudo/privado/
+
+__pycache__/
+*.pyc
