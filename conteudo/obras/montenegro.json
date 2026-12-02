@@ -55,7 +55,15 @@
     "fontes": [
       "britannica-njegos"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Gorski_Vijenac.jpg",
+      "alt": "Folha de rosto da primeira edição (Viena, 1847) de «A coroa da montanha», de Petar II Petrović-Njegoš",
+      "credito": "Petar II Petrović-Njegoš · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Gorski_Vijenac.jpg",
+      "legenda": "Folha de rosto da primeira edição (Viena, 1847) de «A coroa da montanha»."
+    }
   },
   {
     "id": "mne-1901-exemplos-de-humanidade",

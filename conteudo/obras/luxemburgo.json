@@ -29,7 +29,15 @@
     "fontes": [
       "luxembourg-gov-literatura"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/E%27_Schrek_op_de_Lezeburger_Parnassus_vum_A._Meyer._Lezeburg_bei_J._Lamort_ob_der_Place-D%27Aarem%2C_1829.jpg",
+      "alt": "Folha de rosto de «E' Schrek ob de' Lezeburger Parnassus», de Anton Meyer (Luxemburgo, J. Lamort, 1829)",
+      "credito": "Antoine Meyer · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:E%27_Schrek_op_de_Lezeburger_Parnassus_vum_A._Meyer._Lezeburg_bei_J._Lamort_ob_der_Place-D%27Aarem,_1829.jpg",
+      "legenda": "Folha de rosto de «E' Schrek ob de' Lezeburger Parnassus»."
+    }
   },
   {
     "id": "lux-1855-marc-bruno",

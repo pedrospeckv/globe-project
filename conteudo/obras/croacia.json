@@ -12,7 +12,15 @@
     "fontes": [
       "britannica-judita"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Judita-str1.gif",
+      "alt": "Folha de rosto da primeira edição (Veneza, 1521) de «Judita», de Marko Marulić",
+      "credito": "Marko Marulić · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Judita-str1.gif",
+      "legenda": "Folha de rosto da primeira edição (Veneza, 1521) de «Judita»."
+    }
   },
   {
     "id": "hrv-1932-o-retorno-de-filip-latinovicz",

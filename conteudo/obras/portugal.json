@@ -28,7 +28,15 @@
     "fontes": [
       "britannica-gil-vicente"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Auto_da_barca_do_inferno_%28Gil_Vicente%29.jpg",
+      "alt": "Folha de rosto de uma edição antiga do «Auto da Barca do Inferno», de Gil Vicente (c. 1520)",
+      "credito": "Gil Vicente · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Auto_da_barca_do_inferno_(Gil_Vicente).jpg",
+      "legenda": "Folha de rosto de uma edição antiga do «Auto da Barca do Inferno»."
+    }
   },
   {
     "id": "prt-1572-os-lusiadas",

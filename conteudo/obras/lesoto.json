@@ -33,7 +33,15 @@
       "britannica-mofolo",
       "rosenberg-weisfelder-lesoto"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Thomas-Mofolo-Chaka-1925-cover.png/500px-Thomas-Mofolo-Chaka-1925-cover.png",
+      "alt": "Capa da primeira edição (1925) de «Chaka», de Thomas Mofolo",
+      "credito": "Autor desconhecido · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Thomas-Mofolo-Chaka-1925-cover.png",
+      "legenda": "Capa da primeira edição (1925) de «Chaka»."
+    }
   },
   {
     "id": "lso-1910-pitseng",

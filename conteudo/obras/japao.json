@@ -33,7 +33,15 @@
     ],
     "eventos": [
       "jpn-645-reforma-taika"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nihon_Shoki_Maeda.jpg",
+      "alt": "Início do 11.º rolo do «Nihon Shoki» (Crônicas do Japão), no manuscrito da família Maeda, século XI",
+      "credito": "Autor desconhecido · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Nihon_Shoki_Maeda.jpg",
+      "legenda": "Início do 11.º rolo do «Nihon Shoki» (Crônicas do Japão), no manuscrito da família Maeda, século XI."
+    }
   },
   {
     "id": "jpn-759-manyoshu",
