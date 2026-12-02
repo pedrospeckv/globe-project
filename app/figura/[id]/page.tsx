@@ -11,6 +11,10 @@ import { CabecalhoDeSecao } from "@/components/design/CabecalhoDeSecao";
 import { Prosa } from "@/components/conteudo/Prosa";
 import { imagensDaTrajetoria } from "@/lib/conteudo/figura";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
+import { em3 } from "@/components/i18n/em3";
+import { L } from "@/components/i18n/L";
+import { Data } from "@/components/i18n/Data";
 import { notasDoAlvo } from "@/lib/conteudo/nota";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
@@ -44,6 +48,9 @@ export default async function FiguraPage({
   const alvos = indexarAlvos(acervo);
   const figura = acervo.figuras.find((f) => f.id === id);
   if (!figura) notFound();
+  /* A pessoa nos três idiomas: texto, cargos, trajetória e alegações. O nome, as datas e as fontes não mudam. */
+  const traducoes = await carregarTraducoes(RAIZ);
+  const vf = variantes(traducoes, `f:${figura.id}`, figura);
 
   const pais = acervo.paises.find((p) => p.iso === figura.paisIso);
   const notas = notasDoAlvo(acervo.notas, figura.id);
@@ -58,14 +65,17 @@ export default async function FiguraPage({
       <div className="mx-auto max-w-4xl px-6 py-12 md:px-10 md:py-20">
         <header className="mb-14 md:mb-20">
           <p className="font-mono text-sm tracking-wider text-amber-500">
-            FIGURA{pais && ` · ${pais.nome.toUpperCase()}`}
+            <L pt="FIGURA" en="FIGURE" es="FIGURA" />
+            {pais && ` · ${pais.nome.toUpperCase()}`}
           </p>
           <h1 className="mt-4 font-serif text-5xl leading-[0.95] tracking-tight text-zinc-50 [text-wrap:balance] md:text-7xl">
             {figura.nome}
           </h1>
           {figura.textoMdx && (
             <div className="mt-6 max-w-2xl text-zinc-400">
-              <Prosa texto={figura.textoMdx} alvos={alvos} />
+              {em3(vf, (f) => (
+                <Prosa texto={f.textoMdx ?? ""} alvos={alvos} />
+              ))}
             </div>
           )}
         </header>
@@ -78,10 +88,17 @@ export default async function FiguraPage({
           */
           <section className="mb-16 md:mb-20">
             <CabecalhoDeSecao
-              titulo="Cargos"
-              contador={`${figura.cargos.length} ${
-                figura.cargos.length === 1 ? "REGISTRADO" : "REGISTRADOS"
-              }`}
+              titulo={<L pt="Cargos" en="Offices" es="Cargos" />}
+              contador={
+                <>
+                  {figura.cargos.length}{" "}
+                  {figura.cargos.length === 1 ? (
+                    <L pt="REGISTRADO" en="RECORDED" es="REGISTRADO" />
+                  ) : (
+                    <L pt="REGISTRADOS" en="RECORDED" es="REGISTRADOS" />
+                  )}
+                </>
+              }
             />
             <div className="relative">
               <div className="absolute left-0 top-0 bottom-0 w-px bg-zinc-800 md:left-[200px]" />
@@ -92,11 +109,11 @@ export default async function FiguraPage({
                     <div className="grid grid-cols-1 gap-1 pl-6 md:grid-cols-[200px_1fr] md:gap-10 md:pl-0">
                       <div className="md:pr-10 md:text-right">
                         <span className="font-mono text-sm text-amber-500">
-                          {`${rotuloDeData(c.inicio)}–${c.fim ? rotuloDeData(c.fim) : ""}`}
+                          <Data v={c.inicio} />–{c.fim ? <Data v={c.fim} /> : ""}
                         </span>
                       </div>
                       <span className="font-serif text-lg text-zinc-50">
-                        {c.titulo}
+                        {em3(vf, (f) => f.cargos[i]?.titulo ?? c.titulo)}
                       </span>
                     </div>
                   </li>
@@ -115,21 +132,30 @@ export default async function FiguraPage({
           */
           <section className="mb-16 md:mb-24">
             <CabecalhoDeSecao
-              titulo="Trajetória"
-              contador={`${figura.trajetoria.length} MOMENTOS · ${imagensDaTrajetoria(
-                figura
-              )} IMAGENS`}
+              titulo={<L pt="Trajetória" en="Life path" es="Trayectoria" />}
+              contador={
+                <>
+                  {figura.trajetoria.length} <L pt="MOMENTOS" en="MOMENTS" es="MOMENTOS" /> · {imagensDaTrajetoria(figura)}{" "}
+                  <L pt="IMAGENS" en="IMAGES" es="IMÁGENES" />
+                </>
+              }
               className="mb-10"
             />
             <div className="relative">
               <div className="absolute left-0 top-0 bottom-0 w-px bg-zinc-800 md:left-[120px]" />
               <ol className="space-y-20 md:space-y-28">
-                {figura.trajetoria.map((b) => (
+                {figura.trajetoria.map((b, i) => (
                   <BlocoNarrado
                     key={b.id}
                     bloco={b}
                     alvos={alvos}
                     rotulo={b.rotulo ?? rotuloDeData(b.data)}
+                    variantes={{ pt: b, en: vf.en.trajetoria[i] ?? b, es: vf.es.trajetoria[i] ?? b }}
+                    rotulos={{
+                      pt: b.rotulo ?? rotuloDeData(b.data),
+                      en: vf.en.trajetoria[i]?.rotulo ?? rotuloDeData(b.data, "en"),
+                      es: vf.es.trajetoria[i]?.rotulo ?? rotuloDeData(b.data, "es"),
+                    }}
                   />
                 ))}
               </ol>
@@ -139,11 +165,15 @@ export default async function FiguraPage({
 
         <section className="mb-16 md:mb-20">
           <CabecalhoDeSecao
-            titulo="Alegações"
+            titulo={<L pt="Alegações" en="Allegations" es="Alegaciones" />}
             contador={
-              figura.alegacoes.length > 0
-                ? `${figura.alegacoes.length} COM FONTE E STATUS`
-                : "NENHUMA REGISTRADA"
+              figura.alegacoes.length > 0 ? (
+                <>
+                  {figura.alegacoes.length} <L pt="COM FONTE E STATUS" en="WITH SOURCE AND STATUS" es="CON FUENTE Y ESTADO" />
+                </>
+              ) : (
+                <L pt="NENHUMA REGISTRADA" en="NONE RECORDED" es="NINGUNA REGISTRADA" />
+              )
             }
           />
 
@@ -154,16 +184,21 @@ export default async function FiguraPage({
              * projeto operando.
              */
             <p className="rounded-2xl border border-dashed border-zinc-800 p-6 text-sm leading-relaxed text-zinc-500">
-              Nenhuma alegação registrada. Alegações só entram acompanhadas de fonte
-              verificada e de um status processual explícito — sem isso, o conteúdo
-              não passa na validação e o site não publica. A ausência aqui não diz
-              nada sobre a pessoa; diz que o atlas ainda não registrou nada com
-              lastro.
+              <L
+                pt="Nenhuma alegação registrada. Alegações só entram acompanhadas de fonte verificada e de um status processual explícito — sem isso, o conteúdo não passa na validação e o site não publica. A ausência aqui não diz nada sobre a pessoa; diz que o atlas ainda não registrou nada com lastro."
+                en="No allegations recorded. Allegations only enter with a verified source and an explicit procedural status — without them, the content fails validation and the site does not publish it. The absence here says nothing about the person; it says the atlas has not yet recorded anything with backing."
+                es="Ninguna alegación registrada. Las alegaciones solo entran acompañadas de una fuente verificada y de un estado procesal explícito — sin eso, el contenido no pasa la validación y el sitio no lo publica. La ausencia aquí no dice nada sobre la persona; dice que el atlas aún no ha registrado nada con respaldo."
+              />
             </p>
           ) : (
             <div className="space-y-3">
-              {figura.alegacoes.map((a) => (
-                <AlegacaoCard key={a.id} alegacao={a} fontes={acervo.fontes} />
+              {figura.alegacoes.map((a, i) => (
+                <AlegacaoCard
+                  key={a.id}
+                  alegacao={a}
+                  fontes={acervo.fontes}
+                  variantes={{ pt: a, en: vf.en.alegacoes[i] ?? a, es: vf.es.alegacoes[i] ?? a }}
+                />
               ))}
             </div>
           )}
@@ -177,7 +212,7 @@ export default async function FiguraPage({
             manter.
           */
           <section className="mb-16 md:mb-20">
-            <CabecalhoDeSecao titulo="Anotações" />
+            <CabecalhoDeSecao titulo={<L pt="Anotações" en="Notes" es="Anotaciones" />} />
             <ul className="space-y-2">
               {notas.map((n) => (
                 <li key={n.id}>
@@ -186,20 +221,28 @@ export default async function FiguraPage({
                     className="group flex flex-wrap items-baseline justify-between gap-2 rounded-2xl border border-zinc-800 bg-zinc-900/40 p-4 transition-colors hover:border-amber-500/40"
                   >
                     <span className="font-serif text-lg text-zinc-50 group-hover:text-amber-500">
-                      {n.titulo}
+                      {em3(variantes(traducoes, `no:${n.id}`, n), (nn) => nn.titulo)}
                     </span>
                     <span className="shrink-0 font-mono text-[10px] tracking-wider text-zinc-600">
-                      {n.fontes.length > 0
-                        ? `REVISADA · ${n.fontes.length} FONTE(S)`
-                        : "RASCUNHO DO COFRE"}
+                      {n.fontes.length > 0 ? (
+                        <>
+                          <L pt="REVISADA" en="REVIEWED" es="REVISADA" /> · {n.fontes.length}{" "}
+                          <L pt="FONTE(S)" en="SOURCE(S)" es="FUENTE(S)" />
+                        </>
+                      ) : (
+                        <L pt="RASCUNHO DO COFRE" en="VAULT DRAFT" es="BORRADOR DEL ARCHIVO" />
+                      )}
                     </span>
                   </Link>
                 </li>
               ))}
             </ul>
             <p className="mt-4 text-xs leading-relaxed text-zinc-600">
-              Caderno de leitura. As marcadas como revisadas foram conferidas e têm
-              fonte; as outras seguem como vieram do cofre, sem revisão.
+              <L
+                pt="Caderno de leitura. As marcadas como revisadas foram conferidas e têm fonte; as outras seguem como vieram do cofre, sem revisão."
+                en="Reading notebook. Those marked as reviewed were checked and have a source; the others stay as they came from the vault, unreviewed."
+                es="Cuaderno de lectura. Las marcadas como revisadas fueron verificadas y tienen fuente; las demás siguen tal como vinieron del archivo, sin revisión."
+              />
             </p>
           </section>
         )}
@@ -211,7 +254,10 @@ export default async function FiguraPage({
             específica com status processual, e afastá-la do enunciado que ela
             lastreia enfraqueceria exatamente o que o cartão existe para fazer.
           */
-          <ListaDeFontes fontes={fontes} titulo="Fontes da trajetória" />
+          <ListaDeFontes
+            fontes={fontes}
+            titulo={<L pt="Fontes da trajetória" en="Sources for the life path" es="Fuentes de la trayectoria" />}
+          />
         )}
       </div>
     </main>

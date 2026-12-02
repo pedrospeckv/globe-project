@@ -1,0 +1,29 @@
+{
+ "p:tkm-imperio-russo": {
+  "rotulo": "Turkmenistan within the Russian Empire",
+  "regime": "Trans-Caspian region of the Russian Empire",
+  "textoMdx": "The Turkmen tribes, organized into nomadic confederations without a unified state of their own, resist Russian conquest until the Battle of Geok Tepe in January 1881. Forces under General Mikhail Skobelev then take the Turkmen fortress after a siege, indiscriminately killing thousands of combatants and civilians in retaliation. It is one of the bloodiest episodes of Russian colonial expansion in Central Asia.\n\n**Russian administration incorporates the territory as the Trans-Caspian region, the latest conquest of Russian Turkestan.** It builds a strategic railway connecting the Caspian Sea to the Afghan border and consolidates military control over the desert region.\n\n**The 1916 revolt against forced recruitment for labor behind the lines of the First World War also reaches Turkmen territory.** The collapse of Russian rule in 1917 plunges the Trans-Caspian region into years of confused civil war among Bolsheviks, White forces, local tribes and even British interventionist troops, before the definitive Soviet consolidation around 1920.",
+  "imagem": {
+   "alt": "Turkmen woman stands before a yurt, wearing a long dress, traditional jewelry and headdress.",
+   "legenda": "A Turkmen woman photographed in 1911 in the Trans-Caspian region of the Russian Empire."
+  }
+ },
+ "p:tkm-independencia-niyazov-berdimuhamedov": {
+  "rotulo": "Independent Turkmenistan",
+  "regime": "presidential republic with an extreme personality cult, under permanent neutrality recognized by the UN",
+  "textoMdx": "Saparmurat Niyazov, self-proclaimed Turkmenbashi (“leader of all Turkmen”), builds a personality cult. He renames months of the calendar and cities in his own honor and in honor of his late mother. He raises a golden statue of himself that rotated in Ashgabat, and bans ballet, opera, gold teeth and car radios by personal decree.\n\n**The UN General Assembly formally recognizes Turkmenistan’s permanent neutrality in 1995, a status the regime uses to justify extreme international isolation,** including severe restrictions on the entry of foreigners and on the population’s own access to information and travel abroad.\n\n**Niyazov’s death, in 2006, brings Gurbanguly Berdimuhamedov to power. He reduced some of his predecessor’s excesses of personal cult without abandoning the regime’s structural authoritarianism.** According to international press freedom organizations, Turkmenistan remains among the most closed countries in the world, comparable to North Korea, despite having one of the largest natural gas reserves on the planet. Power was transferred to his son, Serdar Berdimuhamedov, in a controlled election in 2022.",
+  "imagem": {
+   "alt": "Saparmurat Niyazov speaks before microphones, wearing a dark suit, with flags in the background.",
+   "legenda": "Saparmurat Niyazov in 2002, during the personality-cult regime that marked independent Turkmenistan."
+  }
+ },
+ "p:tkm-turcomenistao-sovietico": {
+  "rotulo": "Turkmen Soviet Socialist Republic",
+  "regime": "single-party Soviet socialist republic",
+  "textoMdx": "Formed by the Soviet National Delimitation of 1924, Turkmenistan remains the most rural and least industrialized of the Central Asian republics throughout the Soviet period. Its economy is based on irrigated cotton and extensive livestock raising across vast desert areas.\n\n**The construction of the Karakum Canal, one of the longest irrigation canals in the world, begun in 1954 and extended over decades, transforms parts of the Turkmen desert into farmland.** The cost is a significant additional diversion of water from the Amu Darya River, which directly contributed to the collapse of the Aral Sea that intensified in the following decades.\n\n**Saparmurat Niyazov assumes the leadership of the Turkmen Communist Party in 1985, a position he inherits directly into the transition to independence six years later.** This continuity became, in independent Turkmenistan, one of the most extreme personality-cult regimes in the post-Soviet world.",
+  "imagem": {
+   "alt": "Soviet stamp brings together human figures, a red flag, industrial installations and Turkmen ornaments.",
+   "legenda": "Stamp of 1974 commemorates the fiftieth anniversary of the Turkmen Soviet republic."
+  }
+ }
+}

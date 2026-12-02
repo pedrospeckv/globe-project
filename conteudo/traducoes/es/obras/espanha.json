@@ -1,0 +1,100 @@
+{
+ "o:esp-1200-cantar-de-mio-cid": {
+  "titulo": "Cantar de mio Cid",
+  "autor": "Anónimo",
+  "textoMdx": "Epopeya en castellano sobre Rodrigo Díaz, el Cid, noble desterrado por el rey Alfonso VI que conquista Valencia. Sobrevive en un códice del siglo XIV cuyo colofón nombra a Per Abbat y el año 1207; la fecha de composición sigue en debate entre el siglo XII y el comienzo del XIII."
+ },
+ "o:esp-1330-libro-de-buen-amor": {
+  "titulo": "Libro de buen amor",
+  "autor": "Juan Ruiz",
+  "textoMdx": "Poema de Juan Ruiz, arcipreste de Hita. La primera redacción es de 1330 y una versión ampliada, de 1343. Mezcla fábulas, liturgia y materia amorosa en el castellano del siglo XIV, cuando la poesía clerical y la prosa de Juan Manuel convivían con los libros de caballerías."
+ },
+ "o:esp-1444-laberinto-de-fortuna": {
+  "titulo": "El laberinto de fortuna",
+  "autor": "Juan de Mena",
+  "textoMdx": "Poema alegórico de Juan de Mena, de 1444, que dispone la historia pasada, presente y futura en un laberinto. Escrito en la corte de Juan II de Castilla, latiniza la sintaxis y trata de medirse con Dante, en un siglo en que la nobleza cultivaba la poesía como señal de linaje y de educación."
+ },
+ "o:esp-1499-la-celestina": {
+  "titulo": "La Celestina",
+  "autor": "Fernando de Rojas",
+  "textoMdx": "Obra en diálogos atribuida a Fernando de Rojas, publicada en 1499 con el título Comedia de Calisto y Melibea. El personaje dominante es la alcahueta Celestina, y el conflicto nace del deseo. Salió al comienzo de la unión dinástica, y la historia de la literatura a veces la considera la primera novela realista española."
+ },
+ "o:esp-1554-lazarillo-de-tormes": {
+  "titulo": "Lazarillo de Tormes",
+  "autor": "Anónimo",
+  "textoMdx": "Relato anónimo publicado en 1554. Lázaro cuenta la vida que llevó de amo en amo y mira la sociedad desde abajo. La historia de la literatura española señala con este libro el inicio de la novela picaresca, género después muy imitado, en el Siglo de Oro de los Habsburgo."
+ },
+ "o:esp-1605-dom-quixote": {
+  "titulo": "Don Quijote",
+  "autor": "Miguel de Cervantes",
+  "textoMdx": "Primera parte de la novela de Miguel de Cervantes, publicada en 1605. El hidalgo lee el mundo a través de los libros de caballerías y Sancho Panza lo lee de otro modo: donde uno ve un ejército, el otro ve un rebaño. La historia de la literatura española lo trata como prototipo de la novela moderna.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Juan de la Cuesta, Madrid, 1605) de «Don Quijote», de Miguel de Cervantes",
+   "legenda": "Portada de la primera edición (Juan de la Cuesta, Madrid, 1605) de «Don Quijote»."
+  }
+ },
+ "o:esp-1844-don-juan-tenorio": {
+  "titulo": "Don Juan Tenorio",
+  "autor": "José Zorrilla",
+  "textoMdx": "Drama de José Zorrilla, de 1844. Retoma la leyenda de don Juan, que Tirso de Molina había llevado a la escena en 1630 con El burlador de Sevilla. Salió en el romanticismo español, después de la muerte de Fernando VII, cuando la escena volvió a mezclar tonos que el neoclasicismo separaba.",
+  "imagem": {
+   "alt": "Cubierta de la traducción francesa de Henri de Curzon (París, 1899) de «Don Juan Tenorio», de José Zorrilla",
+   "legenda": "Cubierta de la traducción francesa de Henri de Curzon (París, 1899) de «Don Juan Tenorio»."
+  }
+ },
+ "o:esp-1876-dona-perfecta": {
+  "titulo": "Doña Perfecta",
+  "autor": "Benito Pérez Galdós",
+  "textoMdx": "Novela de Pérez Galdós publicada en 1876, poco después de la restauración borbónica. Una viuda devota de Orbajosa, ciudad provinciana, se opone al matrimonio de su hija con un ingeniero liberal venido de Madrid, y el libro expone el choque entre la España clerical y la liberal."
+ },
+ "o:esp-1928-romancero-gitano": {
+  "titulo": "Romancero gitano",
+  "autor": "Federico García Lorca",
+  "textoMdx": "Colección de Federico García Lorca, publicada en 1928. Retoma el romance, la balada de ocho sílabas, y lo cruza con mitos y símbolos. Salió al final de la monarquía, poco antes de la Segunda República, en la generación de poetas que en 1927 homenajeó los trescientos años de la muerte de Góngora."
+ },
+ "o:esp-1933-bodas-de-sangre": {
+  "titulo": "Bodas de sangre",
+  "autor": "Federico García Lorca",
+  "textoMdx": "Obra de Federico García Lorca fechada en 1933. Abre la trilogía que la historia de la literatura completa con Yerma, de 1934, y La casa de Bernarda Alba, de 1936, sobre el honor y los efectos violentos de la pasión en la vida de las mujeres. Salió en la Segunda República."
+ },
+ "o:esp-1933-san-manuel-bueno": {
+  "titulo": "San Manuel Bueno, mártir",
+  "autor": "Miguel de Unamuno",
+  "textoMdx": "Novela de Miguel de Unamuno, de 1933. La historia de la literatura española ve en ella la posición final del autor, cercana al existencialismo de Kierkegaard. Salió en la Segunda República, después de ensayos y ficciones en que Unamuno examinaba la fe, la persona y la identidad española."
+ },
+ "o:esp-1935-la-destruccion-o-el-amor": {
+  "titulo": "La destrucción o el amor",
+  "autor": "Vicente Aleixandre",
+  "textoMdx": "Libro de poemas de Vicente Aleixandre, publicado en 1935. La historia de la literatura española lo vincula al surrealismo y a una visión de la desesperación humana y de la violencia cósmica. Salió en la Segunda República, en la generación de 1927, poco antes de la guerra civil."
+ },
+ "o:esp-1942-pascual-duarte": {
+  "titulo": "La familia de Pascual Duarte",
+  "autor": "Camilo José Cela",
+  "textoMdx": "Primera novela de Camilo José Cela, publicada en 1942. La historia de la literatura española la asocia al tremendismo, realismo que enfatiza la violencia y lo grotesco. Salió al comienzo del franquismo; Cela había servido en el ejército de Franco durante la guerra civil."
+ },
+ "o:esp-1945-nada": {
+  "titulo": "Nada",
+  "autor": "Carmen Laforet",
+  "textoMdx": "Novela de Carmen Laforet, publicada en 1945. La historia de la literatura española la describe a través de la mirada desconcertada de una adolescente ante lo que la guerra dejó. Salió en el franquismo, en la recuperación de la ficción española junto a los libros de Cela."
+ },
+ "o:esp-1962-tiempo-de-silencio": {
+  "titulo": "Tiempo de silencio",
+  "autor": "Luis Martín-Santos",
+  "textoMdx": "Novela de Luis Martín-Santos, publicada en 1962. Retoma la vida en la España de la posguerra con monólogo interior y flujo de conciencia, técnicas que la historia de la literatura acerca a las de Joyce. Salió en el franquismo y rompió el molde del realismo social de la década anterior."
+ },
+ "o:esp-1976-la-piel-del-limon": {
+  "titulo": "La piel del limón",
+  "autor": "Jaime Salom",
+  "textoMdx": "Obra de Jaime Salom, de 1976. La historia de la literatura española la describe como una llamada a la reforma del divorcio. Salió al comienzo de la transición, después de la muerte de Franco, cuando el teatro comercial volvió a discutir el matrimonio en la escena."
+ },
+ "o:esp-1978-el-cuarto-de-atras": {
+  "titulo": "El cuarto de atrás",
+  "autor": "Carmen Martín Gaite",
+  "textoMdx": "Novela de Carmen Martín Gaite, publicada en 1978. La historia de la literatura española la incluye entre los libros en que la autora sigue los efectos de la sociedad franquista sobre la vida privada y los papeles de género. Salió en la transición democrática."
+ },
+ "o:esp-1978-el-mismo-mar": {
+  "titulo": "El mismo mar de todos los veranos",
+  "autor": "Esther Tusquets",
+  "textoMdx": "Novela de Esther Tusquets, de 1978, primer volumen de una trilogía. La historia de la literatura española resume estos libros en la soledad de mujeres de mediana edad y en las decepciones amorosas. Salió en la transición democrática."
+ }
+}

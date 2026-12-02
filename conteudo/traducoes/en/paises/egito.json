@@ -1,0 +1,56 @@
+{
+ "p:egy-conquista-arabe-dinastias-islamicas": {
+  "rotulo": "Arab conquest and the Islamic dynasties",
+  "regime": "provincial caliphate, then progressively independent dynasties",
+  "textoMdx": "The Arab conquest, completed in 641 after seven centuries of Roman and Byzantine rule, integrates Egypt into the emerging Islamic world. It was a gradual process of Arabization and Islamization that stretched over centuries across the original, predominantly Christian Coptic population.\n\nThe Fatimid dynasty, Ismaili Shia, founds Cairo in 969 as a new capital and a rival caliphate to the Sunni Abbasid caliphate of Baghdad, turning Egypt into one of the main centers of power, trade and scholarship in the whole Islamic world.\n\nSaladin overthrows the Fatimids in 1171, restores Sunnism and founds the Ayyubid dynasty, retaking Jerusalem from the Crusaders in 1187. But it was the Mamluks, former slave-soldiers who seized power in 1250, who dominated Egypt for the following three centuries. They defeated the Mongols at Ain Jalut in 1260 and definitively expelled the last Crusader states from the Levant.",
+  "imagem": {
+   "alt": "Gold coin with Arabic inscriptions arranged in concentric circles on both faces.",
+   "legenda": "Dinar of Ahmad ibn Tulun, minted in Egypt in February 881."
+  }
+ },
+ "p:egy-dinastia-muhammad-ali-protetorado-britanico": {
+  "rotulo": "Muhammad Ali dynasty and the British protectorate",
+  "regime": "semi-autonomous hereditary dynasty, then a de facto and formal British protectorate",
+  "textoMdx": "Muhammad Ali leads an ambitious military and industrial modernization, founding a dynasty that governed Egypt, with growing autonomy from the nominal Ottoman authority, until the 1952 revolution. His grandson Ismail obtained the title of Khedive and catastrophically indebted the country to build the Suez Canal, inaugurated in 1869.\n\nThe Egyptian debt crisis, exploited by European creditors, leads to the British military occupation in 1882. It nominally preserved Ottoman and then khedival sovereignty, but gave Britain effective control over Egyptian finances, the army and foreign policy for the following seven decades.\n\nThe formal British protectorate, declared in 1914 at the start of the First World War, gives way to nominal independence in 1922 under King Fuad. But Britain retained control over the Suez Canal zone, defense and foreign policy, generating growing nationalist resentment that culminated in the Free Officers' revolution of 1952.",
+  "imagem": {
+   "alt": "Painted portrait of Khedive Ismail standing, in a dark uniform, sash and decorations.",
+   "legenda": "Portrait of Khedive Ismail produced in 1881, during the Muhammad Ali dynasty."
+  }
+ },
+ "p:egy-egito-antigo": {
+  "rotulo": "Ancient Egypt",
+  "regime": "unified divine monarchy, with successive dynasties over three millennia",
+  "textoMdx": "Narmer unifies Upper and Lower Egypt around 3100 BC, creating one of the first unified territorial states in history. It was a civilization that preserved remarkable cultural and political continuity for nearly three millennia, through dozens of successive dynasties.\n\nThe Old Kingdom builds the great pyramids of Giza, around 2560 BC, under the Fourth Dynasty. These funerary monuments remained, for nearly four thousand years, the tallest structures ever built by humanity.\n\nThe New Kingdom, between roughly 1550 and 1070 BC, takes Egypt to its imperial peak under pharaohs such as Hatshepsut, Akhenaten, who imposed a brief and controversial monotheistic reform centered on the god Aten, and Ramesses II, whose long reign included the Battle of Kadesh against the Hittites and the oldest documented peace treaty in history.\n\nThe gradual decline of centralized power, from around 1070 BC, exposes Egypt to successive foreign conquests by Nubians, Assyrians and Achaemenid Persians. Then Alexander the Great conquers the territory in 332 BC, founding Alexandria and opening the way to the Greek Ptolemaic dynasty, which ruled until the suicide of Cleopatra VII and the Roman annexation in 30 BC.",
+  "imagem": {
+   "alt": "Egyptian cosmetic box in the shape of a duck, with an elongated body and carved details.",
+   "legenda": "Cosmetic box made in Egypt between 1550 and 1196 BC."
+  }
+ },
+ "p:egy-egito-otomano": {
+  "rotulo": "Ottoman Egypt",
+  "regime": "province of the Ottoman Empire, with persistent residual Mamluk influence",
+  "textoMdx": "The Ottoman conquest of 1517 integrates Egypt into the sultan's empire, but preserves de facto Mamluk power in local provincial administration. This hybrid arrangement lasted for nearly three centuries, with real power often exercised by rival Mamluk beys rather than by the nominal Ottoman governor.\n\nNapoleon Bonaparte's French invasion of 1798, though militarily brief, ending with its expulsion by British and Ottoman forces in 1801, exposes Egypt to unprecedented European scientific and political attention. This included the discovery of the Rosetta Stone, which decades later made it possible to decipher Egyptian hieroglyphs.\n\nThe power vacuum left by the French withdrawal allows the rise of Muhammad Ali Pasha, an Ottoman officer of Albanian origin who massacres the surviving Mamluk leaders in 1811. He consolidates personal control over Egypt, which became, in practice, almost entirely independent of Ottoman authority.",
+  "imagem": {
+   "alt": "Handwritten Quran page with black Arabic calligraphy, red markings and a gold frame.",
+   "legenda": "Page of the Sura Al-Baqara copied in Ottoman Egypt in 1715."
+  }
+ },
+ "p:egy-primavera-arabe-sisi-atual": {
+  "rotulo": "Arab Spring and the era of Sisi",
+  "regime": "presidential republic, under a democratic transition interrupted by a military coup",
+  "textoMdx": "The fall of Mubarak, in February 2011, opens the way to the first genuinely competitive elections in modern Egyptian history. They were won in 2012 by the Muslim Brotherhood candidate, Mohamed Morsi, whose presidency proved polarizing and short-lived.\n\nGeneral Abdel Fattah al-Sisi deposes Morsi in July 2013, after mass protests against his government, and suppresses the Muslim Brotherhood's response with extreme violence. The Rabaa Square massacre, in August of that year, kills more than eight hundred protesters in a single day, one of the largest documented killings of protesters in recent history.\n\nSisi, elected president in 2014 and re-elected since then under constitutional amendments that extend presidential terms, governs in an authoritarian manner. He combines extensive political repression with monumental infrastructure projects, including the expansion of the Suez Canal and the construction of a new administrative capital in the desert east of Cairo.",
+  "imagem": {
+   "alt": "Tahrir Square completely occupied by protesters, tents and flags, seen from above.",
+   "legenda": "Demonstration in Tahrir Square on February 10, 2011, during the Egyptian revolution."
+  }
+ },
+ "p:egy-republica-nasser-sadat-mubarak": {
+  "rotulo": "Republic under Nasser, Sadat and Mubarak",
+  "regime": "dominant-party presidential republic",
+  "textoMdx": "The Free Officers' revolution, in July 1952, deposes King Farouk and abolishes the monarchy the following year. Gamal Abdel Nasser emerges as the dominant leader, nationalizing the Suez Canal in 1956 and surviving the joint invasion by Israel, the United Kingdom and France thanks to combined American and Soviet diplomatic pressure. He consolidates himself as the leading voice of Arab nationalism.\n\nThe catastrophic defeat in the Six-Day War, in 1967, costs Egypt the Sinai Peninsula to Israel and undermines Nasserist prestige. Anwar Sadat, Nasser's successor after his death in 1970, launched the October War of 1973 seeking to restore Arab military honor before negotiating a historic peace with Israel in 1979, making Egypt the first Arab country to recognize the Jewish state.\n\nSadat was assassinated by Islamist militants in 1981, precisely during the military parade celebrating the October War itself. Hosni Mubarak, his vice president, governed for almost thirty consecutive years under an almost uninterrupted state of emergency, until he was overthrown by the Arab Spring protests in 2011.",
+  "imagem": {
+   "alt": "Gamal Abdel Nasser speaks before several microphones, with men seated behind him.",
+   "legenda": "Gamal Abdel Nasser during a speech in 1960."
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "o:hun-1200-gesta-hungarorum": {
+  "titulo": "Gesta Hungarorum",
+  "autor": "Anonymous, known as Anonymus",
+  "textoMdx": "A Latin chronicle of the origins of the Hungarians, written by an anonymous notary of a Hungarian king, perhaps Béla III. It recounts the arrival of the Magyars in Pannonia and the origin of the leaders of the conquest. It is usually dated to around 1200, although part of scholarship places it in the reign of Andrew II."
+ },
+ "o:hun-1651-szigeti-veszedelem": {
+  "titulo": "Szigeti veszedelem",
+  "autor": "Miklós Zrínyi",
+  "textoMdx": "A heroic epic in Hungarian about the defense of Szigetvár in 1566, when the author’s grandfather, Miklós Zrínyi, resisted the army of Suleiman. Published in Vienna in 1651, when Hungary was divided between Habsburg and Ottoman rule, it uses the memory of the fortress to speak for the nation."
+ },
+ "o:hun-1829-himnusz": {
+  "titulo": "Hymn",
+  "autor": "Ferenc Kölcsey",
+  "textoMdx": "A poem written by Kölcsey in 1823 and published in the almanac Aurora in 1829, without the subtitle of the manuscript. It became the national anthem, with music by Erkel, and reads Hungarian history as a trial, at a time when the country was part of the Habsburg Empire."
+ },
+ "o:hun-1861-az-ember-tragediaja": {
+  "titulo": "The Tragedy of Man",
+  "autor": "Imre Madách",
+  "textoMdx": "A philosophical drama in fifteen scenes that remakes Goethe’s Faust in a Hungarian key, with Adam traveling through the history of humanity. Written between 1859 and 1860 and dated 1861, it was composed under Bach’s absolutism, after the repression of the 1848 revolution."
+ },
+ "o:hun-1907-ver-es-arany": {
+  "titulo": "Vér és arany",
+  "autor": "Endre Ady",
+  "textoMdx": "The fourth collection by Endre Ady, published in 1907. It gathers poems on money, desire and death, and on rural and poor Hungary, in the time of Austro-Hungarian dualism, when Ady was the most attacked and most read name in the new Hungarian poetry."
+ },
+ "o:hun-1926-edes-anna": {
+  "titulo": "Édes Anna",
+  "autor": "Dezső Kosztolányi",
+  "textoMdx": "A novel about a domestic servant who kills the family she works for, in Budapest. Published in 1926, five years after the Treaty of Trianon, it shows the bourgeois city and the tensions of class and social origin in the interwar period.",
+  "imagem": {
+   "alt": "Cover of an edition of «Édes Anna» by Dezső Kosztolányi (Genius, 1930)",
+   "legenda": "Cover of an edition of «Édes Anna» (Genius, 1930)."
+  }
+ },
+ "o:hun-1934-egy-polgar-vallomasai": {
+  "titulo": "Egy polgár vallomásai",
+  "autor": "Sándor Márai",
+  "textoMdx": "Memoirs by Sándor Márai about the childhood and youth of a son of the bourgeoisie of Košice and Budapest. Published in 1934, it describes the Hungarian middle class that lost land and empire after 1918 and found no place in the country that remained."
+ },
+ "o:hun-1975-sorstalansag": {
+  "titulo": "Fatelessness",
+  "autor": "Imre Kertész",
+  "textoMdx": "A semi-autobiographical novel about a Jewish boy from Budapest deported to Auschwitz and Buchenwald in 1944, at the age of 14. Published in 1975, in Kádár’s Hungary, it treats the Holocaust as the experience of someone who came back to a country that did not want to hear it."
+ },
+ "o:hun-1985-satantango": {
+  "titulo": "Satantango",
+  "autor": "László Krasznahorkai",
+  "textoMdx": "A novel about a ruined agricultural cooperative in a Hungarian village, where the return of two men who had disappeared sets off a chain of deceptions. Published in 1985, in the final years of Kádár’s socialism, it shows collectivization as ruin rather than project."
+ },
+ "o:hun-1990-kaddis": {
+  "titulo": "Kaddish for a Child Not Born",
+  "autor": "Imre Kertész",
+  "textoMdx": "A monologue by a survivor of Auschwitz who refuses to have children, written by Imre Kertész in 1990. It speaks of a Hungarian Jew after the Holocaust and after socialism, in a country that began its democratic transition in the same year."
+ },
+ "o:hun-2000-harmonia-caelestis": {
+  "titulo": "Harmonia caelestis",
+  "autor": "Péter Esterházy",
+  "textoMdx": "A novel by Péter Esterházy about the history of a Hungarian aristocratic family, from the 17th century to socialism, in the style of a baroque pastiche. Published in 2000, at the start of democracy, it shows the family as a mirror of the nation itself and of its relationship with power."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "p:sdn-condominio-anglo-egipcio": {
+  "rotulo": "Condominio anglo-egipcio",
+  "regime": "administración nominalmente conjunta anglo-egipcia, en la práctica dominada por Gran Bretaña",
+  "textoMdx": "El Condominio anglo-egipcio, establecido en 1899, mantiene una soberanía formal compartida entre Gran Bretaña y Egipto, pero con un control administrativo real casi por completo británico: un arreglo que perduró durante más de medio siglo.\n\nLa «Política del Sur», que administró de forma deliberadamente separada y con una inversión mínima las provincias meridionales del país, de población mayoritariamente cristiana y animista, no musulmana y no árabe como el norte, sembró las semillas directas de la división que llevó a décadas de guerra civil tras la independencia.\n\nEl movimiento nacionalista sudanés, creciente tras la Segunda Guerra Mundial, obtiene la independencia plena en enero de 1956, pero el nuevo Estado heredó de inmediato la fractura estructural entre norte y sur que la administración colonial nunca había intentado resolver.",
+  "imagem": {
+   "alt": "Hombre sudanés posa de pie con una lanza, escudo ovalado y vestiduras claras frente a un fondo liso.",
+   "legenda": "Guerrero sudanés fotografiado por Frank y Frances Carpenter entre 1920 y 1930."
+  }
+ },
+ "p:sdn-egito-otomano-mahdismo": {
+  "rotulo": "Dominio turco-egipcio y el Estado mahdista",
+  "regime": "administración turco-egipcia, derribada por un Estado teocrático islámico revolucionario",
+  "textoMdx": "La administración egipcia, conocida localmente como «Turkiyah», impone una tributación pesada y amplía el comercio de esclavos sudaneses: una explotación que generó un resentimiento creciente, aprovechado décadas después por un movimiento religioso mesiánico y revolucionario.\n\nMuhammad Ahmad se proclama el Mahdi —figura redentora escatológica islámica— en 1881, y lidera una revuelta que sitia y toma Jartum en 1885, donde mata al gobernador general británico Charles Gordon, en un episodio que conmocionó a la opinión pública británica.\n\nEl Estado mahdista sobrevivió trece años bajo el sucesor de Ahmad, el califa Abdallahi, hasta ser aplastado por la reconquista anglo-egipcia del general Kitchener en la batalla de Omdurmán, en 1898: un enfrentamiento notorio por la desproporción de bajas entre ambos bandos, que reflejó la superioridad decisiva de la ametralladora sobre las tácticas de combate tradicionales.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro que muestra a un oficial de uniforme montado a caballo frente a un campamento militar.",
+   "legenda": "Francis Gregson registra la campaña anglo-egipcia en el Nilo, comandada por Kitchener, en 1898."
+  }
+ },
+ "p:sdn-independencia-guerras-civis": {
+  "rotulo": "Independencia y las guerras civiles",
+  "regime": "república inestable, bajo sucesivos golpes militares y dos devastadoras guerras civiles entre el norte y el sur",
+  "textoMdx": "La Primera Guerra Civil Sudanesa, iniciada incluso antes de la independencia formal en 1955, enfrenta a fuerzas del sur, resentidas por la marginación política heredada del período colonial, con el gobierno central del norte; el conflicto se extendió hasta el Acuerdo de Adís Abeba de 1972, que concedió autonomía regional al sur.\n\nEl presidente Yafar an-Numeiri revoca esa autonomía e impone la ley islámica sobre todo el territorio nacional, incluido el sur no musulmán, en 1983: una decisión que reaviva de inmediato el conflicto en la Segunda Guerra Civil Sudanesa, una de las más largas y mortíferas de la historia africana, con estimaciones de unos dos millones de muertos a lo largo de más de dos décadas.\n\n**Omar al-Bashir toma el poder en un golpe islamista en 1989, alberga a Osama bin Laden entre 1991 y 1996 y, desde 2003, patrocina a la milicia yanyauid en una campaña de contrainsurgencia en Darfur que el Tribunal Penal Internacional calificó de genocidio; en 2009 lo imputó, la primera vez que el tribunal acusa formalmente a un jefe de Estado en ejercicio de ese crimen.** El Acuerdo de Paz Integral de 2005 puso fin a la guerra civil entre norte y sur, abriendo el camino al referéndum de autodeterminación que se realizó seis años después.",
+  "imagem": {
+   "alt": "Una mujer carga a un niño pequeño junto a refugios improvisados de paja y lona en un terreno árido.",
+   "legenda": "Campo de refugiados de Darfur en Chad, fotografiado el 29 de marzo de 2005."
+  }
+ },
+ "p:sdn-independencia-sul-bashir-atual": {
+  "rotulo": "De la independencia del Sur a la era posterior a Bashir",
+  "regime": "república en transición política turbulenta, sumida en guerra civil desde 2023",
+  "textoMdx": "El referéndum de 2011, aprobado por más del 98 % de los votantes del sur, consuma la independencia de Sudán del Sur en julio de ese año: Sudán perdió cerca de un cuarto de su territorio y la mayor parte de sus reservas petroleras conocidas.\n\n**Protestas populares masivas contra una profunda crisis económica, a partir de diciembre de 2018, culminan en la deposición de Bashir por las propias fuerzas armadas en abril de 2019, poniendo fin a treinta años ininterrumpidos en el poder**; la frágil transición hacia un gobierno civil-militar compartido fue interrumpida por un nuevo golpe militar en octubre de 2021.\n\n**La guerra civil estallada en abril de 2023, entre las Fuerzas Armadas Sudanesas y las paramilitares Fuerzas de Apoyo Rápido —descendientes directas de la antigua milicia yanyauid—, provoca una de las mayores crisis humanitarias del mundo contemporáneo, con decenas de millones de desplazados y renovados informes de violencia étnica en Darfur**: un conflicto que sigue en curso, sin un desenlace claro, en el momento presente.",
+  "imagem": {
+   "alt": "Una gran multitud se reúne al aire libre, con banderas sudanesas y carteles en alto sobre las personas.",
+   "legenda": "Manifestación de la Revolución Sudanesa el 17 de agosto de 2019."
+  }
+ },
+ "p:sdn-reino-kush": {
+  "rotulo": "Reino de Kush",
+  "regime": "monarquía nubia, que llegó a conquistar y gobernar el propio Egipto",
+  "textoMdx": "El Reino de Kush surge en Nubia, al sur de Egipto, tras el declive del control egipcio directo sobre la región hacia 1070 antes de Cristo: una civilización que desarrolló una tradición propia de construcción de pirámides, que llegaron a ser más numerosas que las del propio Egipto.\n\nLos reyes kushitas conquistan y gobiernan todo Egipto como la Vigesimoquinta Dinastía egipcia, entre aproximadamente 747 y 656 antes de Cristo: los llamados «faraones negros», que reunificaron brevemente el valle del Nilo bajo dominio nubio antes de ser expulsados por una invasión asiria.\n\n**El centro del reino se traslada a Meroe, más al sur, hacia 590 antes de Cristo, donde floreció como centro de metalurgia del hierro y de comercio transahariano durante casi un milenio**; el declive gradual y la conquista final por el reino cristiano de Axum, en la vecina Etiopía, extinguieron el Estado kushita hacia el siglo IV después de Cristo.",
+  "imagem": {
+   "alt": "Pequeña escultura de bronce dorado que muestra a un rey de pie, con corona, collar y los brazos junto al cuerpo.",
+   "legenda": "Estatua de un rey kushita hallada en Tabo y fechada probablemente en el siglo III a. C."
+  }
+ },
+ "p:sdn-reinos-cristaos-nubios": {
+  "rotulo": "Reinos cristianos nubios",
+  "regime": "tres reinos cristianos sucesivos, que preservaron su independencia mediante un tratado duradero con el califato islámico",
+  "textoMdx": "Misioneros bizantinos convierten al cristianismo a los reinos nubios sucesores de Kush a partir de 543: Nobatia, Makuria y Alodia surgieron como tres reinos cristianos distintos a lo largo del valle del Nilo nubio.\n\n**La victoria nubia contra los intentos de invasión árabe-islámica, en 651-652, da lugar al Baqt, un tratado de paz excepcional con el califato islámico que preservó la independencia de la Nubia cristiana durante más de seis siglos**: uno de los acuerdos diplomáticos más longevos jamás registrados entre un Estado cristiano y el mundo islámico medieval.\n\n**La presión islámica gradual, a través de la migración, el comercio y la conversión, mina progresivamente la cohesión de los reinos nubios a lo largo de la Edad Media; el último reino cristiano que quedaba, Alodia, cayó hacia 1504**, extinguiendo definitivamente la tradición estatal cristiana nubia tras casi mil años de existencia.",
+  "imagem": {
+   "alt": "Un fresco muestra a un obispo con vestiduras claras protegido por la figura mayor de San Pedro, con inscripciones alrededor.",
+   "legenda": "Obispo Petros con San Pedro, pintura de Faras realizada entre 974 y 997."
+  }
+ },
+ "p:sdn-sultanato-sennar": {
+  "rotulo": "Sultanato de Sennar",
+  "regime": "sultanato islámico funy, que controla la mayor parte del valle medio del Nilo",
+  "textoMdx": "El Sultanato de Sennar, fundado por la dinastía Funy en 1504, islamiza de manera definitiva el antiguo territorio nubio cristiano y establece un dominio que se extendió por más de tres siglos sobre gran parte del territorio sudanés actual.\n\nEl sultanato conserva una relativa estabilidad y el control de rutas comerciales transaharianas cruciales durante generaciones, antes de debilitarse progresivamente ante la fragmentación interna y la creciente presión externa a lo largo del siglo XVIII.\n\n**La invasión del Egipto otomano-albanés de Muhammad Ali, entre 1820 y 1821, conquista el sultanato debilitado y extingue de manera definitiva la soberanía funy**, integrando Sudán en la órbita administrativa egipcia durante casi un siglo.",
+  "imagem": {
+   "alt": "Espada larga de hoja recta, guarda simple y empuñadura oscura, expuesta sobre un fondo neutro.",
+   "legenda": "Espada del sultán funy Nasir ibn Badi IV, fechada entre 1762–1769."
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "p:som-colapso-estatal-guerra-civil-atual": {
+  "rotulo": "Colapso estatal, intervención internacional y la Somalia contemporánea",
+  "regime": "Estado fragmentado durante décadas, sin gobierno central efectivo, reconstituido gradualmente desde 2012",
+  "textoMdx": "El colapso total del Estado somalí en 1991 sume al país en el período más largo de ausencia de un gobierno central efectivo de la historia moderna. La hambruna catastrófica de 1991-1992 provoca una intervención militar liderada por la ONU y por Estados Unidos, que terminó abruptamente tras la batalla de Mogadiscio de 1993, cuando milicianos somalíes derriban helicópteros estadounidenses y matan a dieciocho soldados, episodio retratado en la película «Black Hawk derribado».\n\n**El ascenso de la Unión de Tribunales Islámicos, en 2006, y su posterior derrota a manos de una intervención militar etíope apoyada por Estados Unidos, da origen al grupo insurgente Al-Shabaab, vinculado a Al Qaeda**, que controló vastas áreas del territorio somalí y llevó a cabo ataques terroristas regionales recurrentes, incluido el atentado contra el centro comercial Westgate, en Nairobi, Kenia, en 2013.\n\n**Un gobierno federal somalí, reconocido internacionalmente, se reconstituye gradualmente desde 2012 con el apoyo de una fuerza de paz de la Unión Africana, pero Al-Shabaab sigue siendo una amenaza de seguridad significativa décadas después del colapso original**, mientras la región norte de Somalilandia mantiene, desde 1991, una administración autónoma estable y relativamente democrática, sin que ningún país del mundo haya reconocido formalmente su independencia.",
+  "imagem": {
+   "alt": "Helicóptero militar Black Hawk sobrevuela la costa de Mogadiscio, visto desde otra aeronave.",
+   "legenda": "El helicóptero Super 64 parte sobre Mogadiscio el 3 de octubre de 1993, antes de ser derribado durante la batalla."
+  }
+ },
+ "p:som-colonizacao-britanica-italiana": {
+  "rotulo": "Colonización británica e italiana",
+  "regime": "territorio fragmentado entre protectorados británico e italiano rivales",
+  "textoMdx": "Gran Bretaña establece un protectorado sobre el norte de Somalia a partir de 1884, motivada sobre todo por garantizar el suministro de carne para la guarnición británica en el vecino Yemen, mientras Italia coloniza progresivamente el sur a partir de 1889, formando la Somalia Italiana.\n\n**El reparto colonial fragmenta de forma permanente el territorio y el pueblo somalí entre múltiples administraciones extranjeras —británica, italiana, francesa en la actual Yibuti, e incluso territorios cedidos a Etiopía y a la colonia británica de Kenia—**; una fragmentación que alimentó el proyecto nacionalista de reunificación de todos los territorios somalíes, simbolizado por las cinco puntas de la futura bandera nacional.\n\nLa administración fiduciaria de la ONU sobre la Somalia Italiana, entre 1950 y 1960, prepara gradualmente el territorio para el autogobierno: la Somalilandia Británica obtiene una independencia breve en junio de 1960, uniéndose días después a la Somalia italiana recién independizada para formar la República Somalí.",
+  "imagem": {
+   "alt": "Sello de la Somalia Italiana que muestra a una joven de perfil y un avión sobrevolando el paisaje.",
+   "legenda": "Sello aéreo emitido para la Somalia Italiana en 1936 y matasellado en Mogadiscio al año siguiente."
+  }
+ },
+ "p:som-republica-somali-independencia": {
+  "rotulo": "República Somalí y la democracia inicial",
+  "regime": "república parlamentaria multipartidista",
+  "textoMdx": "La joven república unifica los antiguos protectorados británico e italiano bajo un sistema parlamentario multipartidista que funcionó, durante casi una década, con una estabilidad relativamente inusual entre los Estados africanos recién independizados.\n\nLa búsqueda de reunificación con territorios somalíes bajo dominio etíope y keniano —el proyecto de la «Gran Somalia»— tensa repetidamente las relaciones con ambos vecinos, sin alcanzar jamás su objetivo territorial expansionista.\n\nEl asesinato del presidente Abdirashid Ali Shermarke, en octubre de 1969, es seguido días después por un golpe militar liderado por el general Siad Barre, que puso fin de manera definitiva al experimento democrático inicial somalí.",
+  "imagem": {
+   "alt": "Una bandera azul con estrella blanca es izada frente a una multitud en Hargeisa.",
+   "legenda": "La bandera somalí es izada en Hargeisa el 26 de junio de 1960, fecha de la independencia de la antigua Somalilandia Británica."
+  }
+ },
+ "p:som-siad-barre-guerra-civil": {
+  "rotulo": "Régimen de Siad Barre y el colapso del Estado",
+  "regime": "dictadura militar de «socialismo científico», en colapso final por rebeliones clánicas armadas",
+  "textoMdx": "Siad Barre impone una ideología de «socialismo científico» que combina marxismo con llamamientos al nacionalismo somalí, inicialmente con un apoyo soviético sustancial: una alianza que se invirtió de forma dramática durante la Guerra de Ogadén.\n\nLa Guerra de Ogadén, de 1977 a 1978, comienza con una invasión somalí exitosa del territorio etíope de mayoría somalí, pero termina en una derrota catastrófica cuando la Unión Soviética, revirtiendo sus alianzas, pasa a apoyar militarmente a Etiopía con tropas cubanas de apoyo directo.\n\n**La represión del régimen contra el clan isaaq, en el norte del país, alcanza su punto más brutal con el bombardeo de la ciudad de Hargeisa, en 1988, que mata a miles de civiles y que algunos investigadores clasifican como genocidio**: una violencia que sembró directamente el movimiento separatista que proclamó, pocos años después, la independencia no reconocida de Somalilandia. El régimen de Barre colapsó por completo en enero de 1991, cuando fue derribado por una coalición de milicias clánicas armadas, sin que ninguna fuerza lograra asumir el control centralizado del país.",
+  "imagem": {
+   "alt": "Mohamed Siad Barre aparece con traje oscuro y corbata en un retrato oficial en blanco y negro.",
+   "legenda": "Retrato oficial de Siad Barre en 1970, al inicio del régimen militar de socialismo científico."
+  }
+ },
+ "p:som-sultanato-adal": {
+  "rotulo": "Sultanato de Adal",
+  "regime": "sultanato islámico en su apogeo, a punto de conquistar la vecina Etiopía cristiana",
+  "textoMdx": "El Sultanato de Adal, con base en la ciudad portuaria de Zeila, en el Cuerno de África, se consolida como potencia islámica regional desde comienzos del siglo XV, controlando rutas comerciales estratégicas del mar Rojo.\n\nBajo el mando militar de Ahmad ibn Ibrahim al-Ghazi, conocido como Ahmad Gragn, «el zurdo», el sultanato casi conquista por completo la vecina Etiopía cristiana entre 1529 y 1543; la campaña solo fue revertida por la intervención de una fuerza expedicionaria portuguesa que ayudó a restaurar el trono etíope amenazado.\n\n**La muerte de Ahmad Gragn en combate, en 1543, y las migraciones oromo posteriores, que alteraron el equilibrio demográfico de la región, llevan al declive y a la fragmentación gradual del sultanato a lo largo de la segunda mitad del siglo XVI**; sin que surgiera ningún poder unificado sucesor en el territorio somalí durante los tres siglos siguientes, marcados por una organización predominantemente clánica y descentralizada.",
+  "imagem": {
+   "alt": "Mapa colorido de África de 1570 que presenta el continente, ciudades costeras, ríos y figuras decorativas en el océano.",
+   "legenda": "El mapa de Abraham Ortelius, publicado en 1570, registra el Cuerno de África y la región de Zeila en los últimos años del Sultanato de Adal."
+  }
+ }
+}

@@ -30,7 +30,15 @@
     "fontes": [
       "britannica-abdullah-bin-abdul-kadir"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/AbdullahbinAbdulKadir-HikayatAbdullah-1843.jpg",
+      "alt": "Página de um manuscrito de «A história de Abdullah», de Abdullah bin Abdul Kadir",
+      "credito": "Abdullah bin Abdul Kadir. · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:AbdullahbinAbdulKadir-HikayatAbdullah-1843.jpg",
+      "legenda": "Página de um manuscrito de «A história de Abdullah»."
+    }
   },
   {
     "id": "mys-1925-hikayat-faridah-hanum",

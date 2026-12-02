@@ -1,0 +1,29 @@
+{
+ "p:kwt-fundacao-al-sabah-protetorado-britanico": {
+  "rotulo": "Founding under the Al Sabah and the British protectorate",
+  "regime": "sheikhdom under the Al Sabah family, protected by Britain from 1899",
+  "textoMdx": "The Al Sabah family assumes leadership of the small fishing and trading town of Kuwait from 1752, establishing a dynasty that has governed the territory without interruption to this day — one of the oldest continuous ruling lineages in the entire Arabian Peninsula.\n\n**Sheikh Mubarak, fearing growing Ottoman claims of suzerainty over his territory, signs a protection agreement with Britain in 1899, guaranteeing internal autonomy under a British security umbrella** — an arrangement that preserved Kuwait's political distinctness from the neighboring Ottoman province of Basra, today part of Iraq.\n\nOil, discovered in the Burgan field in 1938 — one of the largest in the world — begins to be exported on a large scale after the Second World War, placing Kuwait among the most prosperous societies per capita on the planet.",
+  "imagem": {
+   "alt": "Emir Ahmad Al-Jaber Al-Sabah turns a large metal wheel during a ceremony surrounded by officials and workers.",
+   "legenda": "Ahmad Al-Jaber Al-Sabah opens the valve of Kuwait's first commercial oil export, in June 1946."
+  }
+ },
+ "p:kwt-independencia-parlamento-invasao-iraquiana": {
+  "rotulo": "Independence, pioneering parliament and the Iraqi invasion",
+  "regime": "independent emirate, with a pioneering elected parliament in the region, invaded and annexed by Iraq between 1990 and 1991",
+  "textoMdx": "Independence in 1961 is followed almost immediately by an Iraqi territorial claim, under the leader Abd al-Karim Qasim, for whom Kuwait was historically part of the Ottoman province of Basra — a threat contained by the dispatch of British troops, and later Arab ones, which deterred an imminent invasion.\n\n**From 1963 Kuwait develops an elected national assembly that remains active in the Gulf, although subject to periodic dissolution by the emir whenever friction between parliament and government intensified** — a parliamentary tradition that distinguished Kuwait from neighboring absolute monarchies, even without ever evolving into a fully constitutional monarchy.\n\n**Saddam Hussein invades and annexes Kuwait as Iraq's “nineteenth province” in August 1990, extensively plundering the country during seven months of brutal occupation** — the international coalition led by the United States, authorized by UN Security Council Resolution 678, expelled the Iraqi forces in February 1991, but not before Iraqi troops in retreat set fire to hundreds of Kuwaiti oil wells, causing an environmental disaster that took months to bring under control.",
+  "imagem": {
+   "alt": "Burning oil wells send dense columns of black smoke over the desert landscape on the outskirts of Kuwait City.",
+   "legenda": "Wells set on fire by Iraqi forces burn on the outskirts of Kuwait City in March 1991."
+  }
+ },
+ "p:kwt-reconstrucao-atual": {
+  "rotulo": "Reconstruction and contemporary Kuwait",
+  "regime": "constitutional emirate, with parliamentarism repeatedly paralyzed by friction between the National Assembly and the ruling family",
+  "textoMdx": "The postwar reconstruction quickly restores Kuwait's oil infrastructure, financed by the sovereign financial reserves accumulated over decades — the country granted women the right to vote only in 2005, late by Western standards, but pioneering among the absolute monarchies of the Gulf.\n\nEmir Sabah al-Ahmad, in power from 2006 to 2020, cultivates a reputation as a diplomatic mediator respected regionally, a role that Kuwait continued to play even amid blockades and diplomatic ruptures between Gulf neighbors.\n\n**The recurring political paralysis between the elected National Assembly and the government appointed by the emir — with parliamentary dissolutions and frequent cabinet changes — persists as the central obstacle to Kuwait's economic diversification**, decades after the war, leaving the country still heavily dependent on oil revenues compared with neighbors that have invested more aggressively in alternative sectors.",
+  "imagem": {
+   "alt": "Aerial view of the Kuwaiti National Assembly building, with its white curved roof facing the waterfront.",
+   "legenda": "The National Assembly, photographed in 2016, remains at the center of Kuwait's postwar political disputes."
+  }
+ }
+}

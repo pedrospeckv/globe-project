@@ -1,0 +1,38 @@
+{
+ "p:eri-administracao-britanica-federacao-etiope": {
+  "rotulo": "British administration and the federation with Ethiopia",
+  "regime": "British military administration, later an autonomous federation with Ethiopia",
+  "textoMdx": "The British military administration governs Eritrea for more than a decade after the Italian defeat, a period in which the great powers debate intensely the territory's future status — with no clear consensus among full independence, integration with Ethiopia, or other proposed alternatives.\n\nUnited Nations General Assembly Resolution 390, of 1952, establishes a federation of Eritrea with Ethiopia under the crown of Haile Selassie, preserving an autonomous Eritrean parliament and government within the federal structure.\n\n**Haile Selassie progressively erodes that autonomy over the following decade, culminating in the unilateral annexation of 1962, which declares Eritrea a simple Ethiopian province and completely abolishes the federation** — a decision that immediately precipitated an armed independence movement in Eritrea, already brewing since the first signs of autonomous erosion.",
+  "imagem": {
+   "alt": "Military vehicles and soldiers of the Indian Army advance along a mountain road toward Asmara.",
+   "legenda": "Troops and vehicles head for Asmara in May 1941, at the start of the British occupation of Eritrea."
+  }
+ },
+ "p:eri-colonia-italiana": {
+  "rotulo": "Italian colony",
+  "regime": "Italian colony, the first African possession of unified Italy",
+  "textoMdx": "Italy proclaims the colony of Eritrea in 1890, uniting coastal territories on the Red Sea acquired over the previous decade — the first African colony of newly unified Italy, which named the territory after the Greek term for “Red Sea.”\n\n**The Italian colonial administration invests disproportionately in urban infrastructure in the capital Asmara, which became known as “Little Rome” for its modernist and Art Deco architecture, exceptional for a colonial city in Africa** — an architectural legacy that survived practically intact until it was recognized as a UNESCO World Heritage Site decades later.\n\n**Eritrea serves as the main logistical and military base for the Italian invasion of Ethiopia in 1935-1936, and then for the brief unification of Italian East Africa** — Italy's defeat in the Second World War ended colonial rule in 1941, with British occupation assuming temporary military administration.",
+  "imagem": {
+   "alt": "Black-and-white view of Asmara showing a wide avenue lined with buildings, lampposts and a few trees.",
+   "legenda": "Asmara in the 1930s, when the Italian administration was expanding the Eritrean colonial capital."
+  }
+ },
+ "p:eri-guerra-independencia": {
+  "rotulo": "War of Independence",
+  "regime": "national liberation movement in a prolonged war against Ethiopia",
+  "textoMdx": "The Eritrean War of Independence, begun in 1961, stretched across thirty uninterrupted years — one of the longest wars in modern African history, fought first by the Eritrean Liberation Front and then progressively by the Eritrean People's Liberation Front, which emerged as the movement's dominant force.\n\nThe EPLF builds, in the mountainous Sahel region, an extensive underground infrastructure of hospitals, schools and workshops — a nearly self-sufficient parallel society that sustained the armed resistance for decades without substantial support from superpowers.\n\nThe final victory, in 1991, comes in direct coordination with forces of the Ethiopian Tigray People's Liberation Front: the two fronts take Asmara and Addis Ababa almost simultaneously, bringing down both Ethiopian rule over Eritrea and the Derg regime itself in Addis Ababa.",
+  "imagem": {
+   "alt": "Fighters of the Eritrean People's Liberation Front pose together, some carrying rifles.",
+   "legenda": "EPLF fighters appear in a photograph taken between 1973 and the 1980s during the independence war."
+  }
+ },
+ "p:eri-independencia-isaias-atual": {
+  "rotulo": "Independence under Isaias Afwerki",
+  "regime": "single-party republic under one of the most closed and repressive regimes in the world",
+  "textoMdx": "Eritrean independence, confirmed by a 1993 referendum with the support of more than 99% of voters, brings to power Isaias Afwerki, the historic leader of the EPLF, who governed uninterruptedly for the following decades without ever implementing the constitution drafted in 1997 or holding any national election.\n\nIndefinite national military service, imposed on practically the entire young population, has been classified by UN rapporteurs as a form of forced labor — a system that fueled a massive exodus of Eritrean refugees, among the largest populations of asylum seekers in the world relative to the size of the country.\n\n**The 1998-2000 Ethiopian-Eritrean War and the “neither war nor peace” standoff that followed for nearly two decades were finally resolved by the 2018 peace agreement with the new Ethiopian prime minister, Abiy Ahmed** — but Eritrea became involved, a few years later, in the Tigray War in Ethiopia from 2020, with Eritrean troops accused by international organizations of taking part in massacres and systematic sexual violence against Tigrayan civilians.",
+  "imagem": {
+   "alt": "Isaias Afwerki speaks before microphones at a press conference, wearing a dark jacket and light shirt.",
+   "legenda": "Isaias Afwerki takes part in a press conference in Asmara in December 2002, nine years after independence."
+  }
+ }
+}

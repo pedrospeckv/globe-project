@@ -1,0 +1,29 @@
+{
+ "p:nzl-dominio-guerras-mundiais-bem-estar": {
+  "rotulo": "Dominio, las guerras mundiales y el Estado de bienestar",
+  "regime": "dominio autónomo británico, que desarrolla un Estado de bienestar social pionero",
+  "textoMdx": "El desembarco de Gallípoli, en 1915, junto a las fuerzas australianas, consolida la identidad ANZAC compartida por ambos países: las bajas neozelandesas, proporcionalmente altísimas en ambas guerras mundiales, dada la reducida población del país, reforzaron el vínculo emocional con la memoria de esos conflictos.\n\n**El gobierno laborista elegido en 1935 construye uno de los primeros y más abarcadores sistemas de bienestar social del mundo occidental: pensiones universales, vivienda pública a gran escala, salud pública gratuita** —modelo que influyó en las políticas sociales de otras democracias occidentales en las décadas siguientes.\n\n**La entrada del Reino Unido en la Comunidad Económica Europea, en 1973, rompe abruptamente el acceso privilegiado neozelandés al mercado británico de exportaciones agrícolas, del que dependía **, forzando una dolorosa diversificación comercial y una reorientación hacia Asia-Pacífico que solo se completó gradualmente en las décadas siguientes.",
+  "imagem": {
+   "alt": "Soldados desembarcan de pequeñas embarcaciones en una playa rocosa de Gallípoli, con buques de transporte anclados al fondo.",
+   "legenda": "Tropas desembarcan en Anzac Cove el 25 de abril de 1915, episodio fundacional de la memoria nacional neozelandesa."
+  }
+ },
+ "p:nzl-politica-nuclear-livre-atual": {
+  "rotulo": "Política antinuclear y la Nueva Zelanda contemporánea",
+  "regime": "democracia parlamentaria independiente, con una política exterior distintivamente antinuclear",
+  "textoMdx": "El gobierno laborista declara a Nueva Zelanda zona libre de armas nucleares en 1984-1987, prohibiendo la entrada de buques con propulsión o armamento nuclear. Estados Unidos suspendió en respuesta sus obligaciones de defensa mutua bajo el tratado ANZUS: una ruptura rara entre aliados occidentales tradicionales, motivada por principios y no por disputas territoriales o comerciales.\n\nAgentes de los servicios secretos franceses hunden el buque del Greenpeace Rainbow Warrior en el puerto de Auckland, en 1985, matando a un fotógrafo a bordo: un ataque contra una embarcación que protestaba por las pruebas nucleares francesas en el Pacífico, y que provocó un grave escándalo diplomático internacional.\n\nEl Tribunal de Waitangi, creado en 1975 para investigar las violaciones históricas del tratado fundacional, tramitó cientos de reclamaciones maoríes a lo largo de las décadas siguientes, lo que dio lugar a indemnizaciones financieras y devoluciones territoriales significativas: un proceso de reconciliación todavía en curso.\n\n**El ataque terrorista contra las mezquitas de Christchurch, en marzo de 2019, que mata a cincuenta y una personas, provoca una respuesta inmediata: una reforma del control de armas bajo la primera ministra Jacinda Ardern**, cuyo liderazgo durante la crisis recibió un reconocimiento internacional amplio.",
+  "imagem": {
+   "alt": "Vecinos depositan flores frente a un memorial improvisado para las víctimas de los ataques a las mezquitas de Christchurch.",
+   "legenda": "Vecinos de Christchurch rinden homenaje a las víctimas de los ataques contra dos mezquitas en marzo de 2019."
+  }
+ },
+ "p:nzl-tratado-waitangi-guerras-maori": {
+  "rotulo": "Tratado de Waitangi y las guerras maoríes",
+  "regime": "colonia británica establecida por tratado con líderes maoríes",
+  "textoMdx": "El Tratado de Waitangi, firmado en febrero de 1840 entre la Corona británica y diversos jefes maoríes, establece la soberanía británica sobre Nueva Zelanda mediante un acuerdo negociado, no por conquista unilateral. Pero las versiones inglesa y maorí del tratado divergen en cuanto a lo que exactamente fue cedido, una disparidad que generó disputas legales y políticas todavía vivas casi dos siglos después.\n\n**Las guerras neozelandesas, libradas entre 1845 y 1872, principalmente en la Isla Norte, enfrentan a fuerzas británicas y coloniales con grupos maoríes que resisten la confiscación sistemática de tierras** —pese a las frecuentes victorias tácticas maoríes en diversas campañas, el resultado final fue una pérdida territorial masiva para las comunidades indígenas.\n\n**Nueva Zelanda se convierte, en 1893, en el primer país autogobernado del mundo en conceder el sufragio femenino pleno** —precedencia que consolidó una reputación de vanguardia social progresista, que el país cultivó repetidamente a lo largo del siglo siguiente, antes de obtener en 1907 el estatus de Dominio autónomo dentro del Imperio Británico.",
+  "imagem": {
+   "alt": "Hoja manuscrita del Tratado de Waitangi cubierta de texto en maorí y decenas de firmas y marcas de jefes.",
+   "legenda": "La hoja de Waitangi de 1840 conserva las firmas que fundaron una relación política todavía disputada entre la Corona y los maoríes."
+  }
+ }
+}

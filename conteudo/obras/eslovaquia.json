@@ -13,7 +13,15 @@
     "fontes": [
       "universalis-kollar"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/Sl%C3%A1vy_Dcera_cover.jpg/960px-Sl%C3%A1vy_Dcera_cover.jpg",
+      "alt": "Folha de rosto da edição de 1852 (Viena) de «A filha de Sláva», de Ján Kollár",
+      "credito": "Ján Kollár · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Sl%C3%A1vy_Dcera_cover.jpg",
+      "legenda": "Folha de rosto da edição de 1852 (Viena) de «A filha de Sláva»."
+    }
   },
   {
     "id": "svk-1927-zivy-bic",

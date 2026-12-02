@@ -1,0 +1,36 @@
+{
+ "o:che-1732-os-alpes": {
+  "titulo": "Los Alpes",
+  "autor": "Albrecht von Haller",
+  "textoMdx": "Poema del médico bernés Albrecht von Haller sobre los Alpes, compuesto en 1729 y publicado en 1732. Al describir montañas y la vida de los pastores, expone el gusto de la Ilustración por la naturaleza en una Confederación todavía de antiguo régimen."
+ },
+ "o:che-1789-vida-do-pobre-do-toggenburg": {
+  "titulo": "Lebensgeschichte und natürliche Ebentheuer des Armen Mannes im Tockenburg",
+  "autor": "Ulrich Bräker",
+  "textoMdx": "Autobiografía de un campesino, hilandero, tejedor y salitrero del Toggenburg, escrita entre 1781 y 1785 y publicada por partes en 1788 y 1789 en Zúrich. Cuenta la pobreza rural y el servicio mercenario en el ejército prusiano, por la voz de quien quedó fuera de las élites cantonales."
+ },
+ "o:che-1841-uli-o-criado": {
+  "titulo": "Uli, el criado",
+  "autor": "Jeremias Gotthelf (Albert Bitzius)",
+  "textoMdx": "Novela del pastor bernés Albert Bitzius, que firmaba como Jeremias Gotthelf. Un criado de finca que cambia de vida llega a un puesto de responsabilidad. Publicada diez años después de la Regeneración liberal de Berna, muestra el campo como lugar de trabajo, deuda y moral protestante."
+ },
+ "o:che-1854-o-verde-henrique": {
+  "titulo": "Der grüne Heinrich",
+  "autor": "Gottfried Keller",
+  "textoMdx": "Novela autobiográfica de Gottfried Keller sobre un joven pintor que deja Zúrich para estudiar en Múnich y regresa a su ciudad natal. Publicada en 1854-1855 y revisada en 1879-1880, acompaña la formación de un ciudadano suizo en la época del Estado federal, creado en 1848.",
+  "imagem": {
+   "alt": "Portada del segundo volumen de la primera edición (Braunschweig, 1854) de «Der grüne Heinrich», de Gottfried Keller",
+   "legenda": "Portada del segundo volumen de la primera edición (Braunschweig, 1854) de «Der grüne Heinrich»."
+  }
+ },
+ "o:che-1954-eu-nao-sou-stiller": {
+  "titulo": "Yo no soy Stiller",
+  "autor": "Max Frisch",
+  "textoMdx": "Novela de Max Frisch sobre un escultor encarcelado en Zúrich que niega ser Stiller y trata de reconstruir su vida. Publicada en 1954, se lee como retrato de la burguesía suiza de la posguerra, que evita enfrentarse a su propio pasado."
+ },
+ "o:che-1956-a-visita-da-velha-senhora": {
+  "titulo": "La visita de la vieja dama",
+  "autor": "Friedrich Dürrenmatt",
+  "textoMdx": "Obra de Friedrich Dürrenmatt estrenada en el Schauspielhaus de Zúrich el 29 de enero de 1956. Una millonaria vuelve a su ciudad natal y ofrece riqueza a cambio de la muerte de un hombre que la traicionó en su juventud. Como tragicomedia, muestra a una pequeña ciudad que acepta la oferta."
+ }
+}

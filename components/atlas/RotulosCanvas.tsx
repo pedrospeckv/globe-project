@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { criarProjecao } from "@/lib/geo/projecao";
 import type { Fatia } from "@/lib/geo/fatias";
 import { colocarRotulos } from "@/lib/geo/rotulos";
+import { FONTE, REVELAR, criarMedidor, desenharRotulos } from "./desenhoDosRotulos";
 
 interface Props {
   fatia?: Fatia;
@@ -14,6 +15,13 @@ interface Props {
   zoom?: number;
   deslocamento?: [number, number];
   claro?: boolean;
+  /**
+   * 0 a 1: quanto dos nomes aparece. O Atlas o tira do zoom — zero com o mundo
+   * inteiro à vista, um depois de aproximar. Sem ele, todos os que cabem.
+   */
+  revelacao?: number;
+  /** O nome da entidade no idioma do leitor. */
+  exibir?: (nome: string) => string;
 }
 
 /**
@@ -25,16 +33,6 @@ interface Props {
  * uma vez, quando o mapa para.
  */
 const ACHATADO = 0.999;
-
-/**
- * Corpo do rótulo, em pixels.
- *
- * Medido na fatia de 2018, num mapa de 1472 px (o que uma tela de 1080 rende):
- * fonte 9 nomeia 56 países, 10 nomeia 52 e 11 nomeia 46. O 9 pagaria a Alemanha —
- * que é o caso difícil, palavra longa em país compacto — ao preço de um texto
- * miúdo, e a Alemanha aparece de todo modo ao aproximar. Fica o 10.
- */
-const FONTE = 10;
 
 /**
  * Os nomes dos países, numa camada própria ACIMA do overlay.
@@ -64,6 +62,8 @@ export function RotulosCanvas({
   zoom = 1,
   deslocamento = [0, 0],
   claro = false,
+  revelacao,
+  exibir,
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
 
@@ -92,32 +92,18 @@ export function RotulosCanvas({
       deslocamento,
     });
 
-    ctx.font = `${FONTE}px ui-sans-serif, system-ui, sans-serif`;
-    ctx.textAlign = "center";
-    ctx.textBaseline = "middle";
-
     const rotulos = colocarRotulos({
       feicoes: fatia.feicoes,
       projecao,
       largura,
       altura,
-      medir: (t) => ctx.measureText(t).width,
+      medir: criarMedidor(ctx),
       fonte: FONTE,
+      exibir,
+      ...(revelacao === undefined ? {} : { ...REVELAR, revelacao }),
     });
-
-    /*
-     * Halo escuro por baixo e texto claro por cima. É o que torna o nome legível
-     * sobre 24 cores diferentes: escolher a cor do texto por país daria 24 casos
-     * para acertar em vez de um.
-     */
-    ctx.lineWidth = 3;
-    ctx.strokeStyle = claro ? "rgba(255,255,255,0.92)" : "rgba(2,6,23,0.9)";
-    ctx.fillStyle = claro ? "#0f172a" : "#f1f5f9";
-    for (const r of rotulos) {
-      ctx.strokeText(r.nome, r.x, r.y);
-      ctx.fillText(r.nome, r.x, r.y);
-    }
-  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro]);
+    desenharRotulos(ctx, rotulos, claro);
+  }, [fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro, revelacao, exibir]);
 
   return (
     <canvas ref={ref} className="pointer-events-none absolute inset-0" />

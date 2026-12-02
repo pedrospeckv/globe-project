@@ -1,0 +1,47 @@
+{
+ "p:mda-anexacao-sovietica-rss-moldava": {
+  "rotulo": "Soviet annexation and the Moldavian SSR",
+  "regime": "Soviet socialist republic",
+  "textoMdx": "The Soviet Union formalizes the Moldavian Soviet Socialist Republic in August 1940, uniting the annexed Bessarabia with a strip on the eastern bank of the Dniester that had previously been Soviet. Romania, an ally of Nazi Germany, briefly reoccupied the territory between 1941 and 1944, before the Soviet reconquest at the end of the Second World War.\n\nDecades of Sovietization included mass deportations to Siberia and Kazakhstan, forced agricultural collectivization, and a demographic policy of Russian and Ukrainian immigration, concentrated mainly on the eastern bank of the Dniester. These policies sowed regional and linguistic divisions that became central to the post-independence territorial conflict.",
+  "imagem": {
+   "alt": "Urban view of Chișinău with residential buildings, trees and pedestrians on an avenue.",
+   "legenda": "Chișinău in 1980, during the period of the Moldavian Soviet Socialist Republic."
+  }
+ },
+ "p:mda-bessarabia-imperio-russo": {
+  "rotulo": "Bessarabia under the Russian Empire",
+  "regime": "province of the Russian Empire",
+  "textoMdx": "Bessarabia is incorporated into the Russian Empire as a separate province in 1812. It was subjected to a gradual process of administrative and cultural Russification over the following century, although the rural majority of the population kept the Romanian/Moldovan language and customs.\n\nLocal Romanian nationalist movements gained strength in the face of the collapse of tsarist power during the First World War. The regional assembly, the Sfatul Țării, declared Bessarabia's union with Romania in 1918, a union that the young Soviet Union never recognized as legitimate.",
+  "imagem": {
+   "alt": "Historical photograph of a water carrier beside a cart with a large barrel in Chișinău.",
+   "legenda": "Water carrier photographed in Chișinău during the period of Bessarabia under the Russian Empire."
+  }
+ },
+ "p:mda-independencia-transnistria-atual": {
+  "rotulo": "Independence and the Transnistria conflict",
+  "regime": "independent semi-presidential republic, without effective control extending to the eastern bank of the Dniester",
+  "textoMdx": "Moldova declares independence in August 1991, amid the collapse of the Soviet Union. The region of Transnistria, a narrow strip on the eastern bank of the Dniester with a largely Russian-speaking population and Soviet nostalgia, had already declared unilateral separation in 1990, fearing unification with Romania.\n\nThe Transnistria War of 1992, brief but bloody, ended in a ceasefire that left Russian troops stationed in the region. Decades later, Transnistria remains a frozen separatist territory without international recognition, effectively outside Moldovan government control.\n\nMoldova has navigated decades of geopolitical balance between aspirations for European integration and persistent Russian influence. The election of the pro-European Maia Sandu as president in 2020, and the granting of EU candidate status in 2022, signaled a reorientation toward the West, accelerated by regional fear caused by the Russian invasion of neighboring Ukraine in that same year.",
+  "imagem": {
+   "alt": "Armored vehicles and soldiers on an urban street surrounded by buildings during an armed conflict.",
+   "legenda": "Forces in Bender during the Transnistria War, in 1992, the first year of independent Moldova."
+  }
+ },
+ "p:mda-principado-moldavia": {
+  "rotulo": "Principality of Moldavia",
+  "regime": "medieval principality, under Ottoman suzerainty from the 16th century",
+  "textoMdx": "Voievod Bogdan I founds the Principality of Moldavia in 1359, a territory that originally stretched from the Carpathians to the Black Sea. The reign of Stephen the Great, from 1457 to 1504, marked the peak of Moldavian military resistance against Ottoman, Hungarian and Polish expansion, and he remains a figure of national reverence for both Romanians and Moldovans today.\n\nThe principality became a tributary vassal of the Ottoman Empire over the course of the 16th century, preserving internal autonomy under this suzerainty for about three centuries. It was governed by local dynasties and then, from the early 18th century, by Greek Phanariote hospodars appointed directly by Istanbul.\n\nThe Russo-Turkish War of 1806-1812 ended this territorial continuity. The Treaty of Bucharest of 1812 ceded the eastern half of the principality, Bessarabia — a territory roughly corresponding to modern Moldova — to the Russian Empire. The remaining western half continued as the Principality of Moldavia until it united with Wallachia in 1859, forming modern Romania.",
+  "imagem": {
+   "alt": "Medieval silver coin with a Moldavian coat of arms on one side and a stylized cross on the other.",
+   "legenda": "Silver groschen of Stephen the Great, minted around 1460 in the Principality of Moldavia."
+  }
+ },
+ "p:mda-uniao-romania-entreguerras": {
+  "rotulo": "Union with Romania in the interwar period",
+  "regime": "province of the Kingdom of Romania",
+  "textoMdx": "Bessarabia is part of the Kingdom of Romania as a province throughout the interwar period, while the Soviet Union maintains an unrecognized territorial claim over the territory. The Soviets even created a nominal Moldavian Autonomous Soviet Socialist Republic on the eastern bank of the Dniester, already on Soviet territory, as a symbolic claim.\n\nThe secret protocol of the Molotov-Ribbentrop Pact, of August 1939, assigned Bessarabia to the Soviet sphere of influence. In June 1940, the Soviet Union issued an ultimatum to Romania demanding its return, and occupied the territory militarily a few days later.",
+  "imagem": {
+   "alt": "Deputies of the Sfatul Țării pose in several rows in front of a building.",
+   "legenda": "Members of the Sfatul Țării on 10 December 1918, the year Bessarabia united with Romania."
+  }
+ }
+}

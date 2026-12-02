@@ -1,0 +1,65 @@
+{
+ "p:hun-austria-hungria": {
+  "rotulo": "Kingdom of Hungary in the Dual Monarchy",
+  "regime": "constitutional kingdom within the dual monarchy with Austria",
+  "textoMdx": "Hungary in the Dual Monarchy experiences decades of rapid industrialization and urban growth, with Budapest becoming one of the great European capitals, home to monumental architecture built to celebrate the millennium of the Magyar conquest in 1896.\n\nThe Hungarian government imposes a policy of linguistic and cultural Magyarization on the kingdom's extensive Slavic, Romanian and German minorities — Romanians in Transylvania, Slovaks to the north, Croats and Serbs to the south — generating growing national resentment that exploded with the dissolution of the empire.\n\n**The assassination of Archduke Franz Ferdinand in Sarajevo in 1914, and the Austro-Hungarian ultimatum to Serbia that follows, trigger the First World War** — a defeat that, in 1918, completely dissolved the dual monarchy and opened Hungary to a sequence of violent revolutions and counterrevolutions.",
+  "imagem": {
+   "alt": "Old photograph shows the Hungarian Parliament under construction on the banks of the Danube.",
+   "legenda": "The Budapest Parliament building, photographed by Károly Divald in 1896."
+  }
+ },
+ "p:hun-fragmentacao-tripartida": {
+  "rotulo": "Tripartite Hungary",
+  "regime": "kingdom divided into three zones: direct Ottoman rule, Habsburg Royal Hungary and the vassal Principality of Transylvania",
+  "textoMdx": "The defeat at Mohács divides the former Hungarian kingdom into three parts: the center under direct Ottoman occupation, the north and west under the Habsburgs as 'Royal Hungary', and Transylvania, to the east, a semi-autonomous principality under nominal Ottoman suzerainty but with substantial self-government.\n\nUnder princes such as Gábor Bethlen in the early 17th century, Transylvania becomes a center of unusual religious tolerance for its time — Lutherans, Calvinists, Unitarians and Catholics living together under legal protection — as well as a base of Hungarian political resistance against Habsburg absolutism.\n\n**The Habsburg reconquest of Ottoman territory, between 1683 and 1699, gradually reunifies Hungary under Austrian rule**, a process formalized by the Treaty of Karlowitz of 1699 — but reunification under the Habsburgs brought with it decades of Hungarian resistance to centralization in Vienna.",
+  "imagem": {
+   "alt": "Ottoman miniature shows a fortress surrounded by soldiers, tents and military formations.",
+   "legenda": "Siege of Szigetvár depicted in a 16th-century miniature."
+  }
+ },
+ "p:hun-habsburgo-reunificado": {
+  "rotulo": "Hungary reunified under the Habsburgs",
+  "regime": "kingdom under the Habsburg crown, with formal institutional autonomy but growing political subordination",
+  "textoMdx": "The War of Independence led by Prince Francis II Rákóczi, between 1703 and 1711, against Habsburg rule ends in military defeat but wins concessions of autonomy that preserved formal Hungarian institutions within the empire.\n\n**The Hungarian Revolution of 1848, led by Lajos Kossuth, declares independence from Austria and abolishes serfdom — a movement crushed only by direct Russian military intervention in 1849, at the request of the Austrian emperor**, an episode that Hungarian national memory recalls as a heroic moment of resistance to foreign absolutism.\n\n**Austria's defeat in the war against Prussia, in 1866, forces Vienna to negotiate the Compromise of 1867 with the Hungarian political elite**, creating the dual monarchy of Austria-Hungary — an arrangement that returned to Hungary its own parliament, government and administration, united with Austria only through the crown, foreign affairs and the armed forces.",
+  "imagem": {
+   "alt": "Colored engraving shows Lajos Kossuth giving a speech from a balcony to a crowd.",
+   "legenda": "Kossuth speaks in Cegléd during the Hungarian Revolution of 1848."
+  }
+ },
+ "p:hun-principado-reino-medieval": {
+  "rotulo": "Principality and medieval Kingdom of Hungary",
+  "regime": "tribal principality, later Christian monarchy",
+  "textoMdx": "The seven Magyar tribes, led by Prince Árpád, cross the Carpathians and settle in the middle Danube basin around 895 — the so-called Honfoglalás, 'conquest of the homeland', which established the territorial base of Hungary to this day, in a region already inhabited by Slavic populations and remnants of the Avars.\n\n**Saint Stephen, crowned king around the year 1000 with a crown sent by Pope Sylvester II, converts the kingdom to Western Christianity and integrates it into the Latin Christendom of Europe** — a choice that permanently set Hungary apart from its Orthodox Slavic neighbors and shaped its civilizational orientation for the following thousand years.\n\n**The Mongol invasion of 1241–1242 devastates the territory, killing perhaps half the population in some accounts, before the Mongols withdraw abruptly upon the death of the Great Khan at Karakorum** — King Béla IV rebuilds the kingdom in the following decades, including an extensive network of stone castles that had been lacking before the invasion.\n\n**The reign of Matthias Corvinus, between 1458 and 1490, marks the peak of the Hungarian Renaissance, with a court that rivals the leading Italian courts in cultural splendor** — a peak that proved fragile: the catastrophic defeat at the hands of the Ottomans at the battle of Mohács, in 1526, kills King Louis II and fragments the Hungarian kingdom for nearly two centuries.",
+  "imagem": {
+   "alt": "Medieval miniature shows Hungarian knights and warriors advancing with lances and shields.",
+   "legenda": "The arrival of the Hungarians in the Carpathian Basin, in the Chronicon Pictum of 1358."
+  }
+ },
+ "p:hun-republica-atual": {
+  "rotulo": "Republic of Hungary",
+  "regime": "parliamentary republic",
+  "textoMdx": "The peaceful transition of 1989–1990 leads to free multiparty elections, Hungarian accession to NATO in 1999 and to the European Union in 2004, completing the Western reorientation sought since the fall of communism.\n\n**Viktor Orbán, prime minister since 2010 after returning to power with a two-thirds parliamentary majority, has progressively remodeled Hungary's democratic institutions — constitutional reform, control over the judiciary and the media, and redrawing of electoral districts** — explicitly declaring in 2014 his aim to build an 'illiberal democracy' inspired by models such as Putin's Russia and China.\n\n**The Hungarian government repeatedly clashes with the European Union over the rule of law, judicial independence and migration policy, leading to the partial blocking of European funds intended for the country**, while maintaining close energy and diplomatic relations with Russia, even after the invasion of Ukraine in 2022 — a position that isolates Hungary from much of the European consensus on the conflict.",
+  "imagem": {
+   "alt": "A crowd gathers before the Hungarian Parliament, with flags raised above the people.",
+   "legenda": "Proclamation of the Republic of Hungary on 23 October 1989."
+  }
+ },
+ "p:hun-republica-popular": {
+  "rotulo": "Soviet occupation and the People's Republic",
+  "regime": "Soviet military occupation, then a one-party people's republic",
+  "textoMdx": "Soviet liberation, between 1944 and 1945, is followed by the imposition of a communist government under Mátyás Rákosi, who establishes one of the most rigid Stalinist regimes in Central Europe, with a secret police, forced collectivization and a personality cult.\n\n**The Hungarian Revolution of October 1956, begun by student protests and quickly turned into a nationwide armed uprising, forms a reformist government under Imre Nagy, who announces withdrawal from the Warsaw Pact** — the Soviet Union responds with a massive military invasion, crushing the uprising within days, killing thousands and forcing some 200,000 Hungarians to flee to the West; Nagy was captured, tried in secret and executed in 1958.\n\n**János Kádár, installed by the Soviets after 1956, paradoxically developed the most liberal communist regime in the Soviet bloc — the so-called 'goulash communism'**, with greater tolerance of small private trade and of travel abroad, buying popular acquiescence in exchange for political silence about the repression of 1956.\n\n**Hungary opens its border with Austria in May 1989, allowing thousands of East Germans to flee to the West**, one of the first and most decisive physical breaches of the Iron Curtain, months before the fall of the Berlin Wall.",
+  "imagem": {
+   "alt": "A Soviet tank occupies a street in Budapest between damaged buildings and rubble.",
+   "legenda": "Soviet tank during the Hungarian Revolution of October 1956."
+  }
+ },
+ "p:hun-trianon-entreguerras": {
+  "rotulo": "From the communist revolution to the Treaty of Trianon and the Horthy regime",
+  "regime": "short-lived Soviet republic, then a conservative authoritarian regency",
+  "textoMdx": "The brief Hungarian Soviet Republic of Béla Kun, proclaimed in March 1919 — one of the first communist governments in the world after Russia itself — collapses within about five months in the face of a Romanian invasion and internal opposition, opening the way to a conservative regency under Admiral Miklós Horthy.\n\n**The Treaty of Trianon, of 1920, formalizes the loss of about two-thirds of Hungarian territory and of a third of the ethnically Hungarian population, transferred to Romania, Czechoslovakia and the new Kingdom of Yugoslavia** — a national trauma that obsessively shaped Hungarian revisionist foreign policy for the following two decades.\n\n**The alliance with Nazi Germany, seeking to reverse the losses of Trianon, brings Hungary partial territorial recovery through the Vienna Awards of 1938 and 1940**, but drags the country into war on the Axis side — when Hungary tries to negotiate a separate armistice with the Allies in 1944, Germany occupies the country directly and installs the fascist regime of the Arrow Cross.\n\n**The deportation of Hungarian Jews to Auschwitz, between May and July 1944, murders more than 400,000 people in a matter of weeks — one of the fastest and most intense extermination operations of the entire Holocaust**, coordinated by Adolf Eichmann with active collaboration from local Hungarian authorities.",
+  "imagem": {
+   "alt": "Miklós Horthy appears in a white uniform, standing before a staircase and officers.",
+   "legenda": "Regent Miklós Horthy in 1930."
+  }
+ }
+}

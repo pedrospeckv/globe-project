@@ -1,0 +1,38 @@
+{
+ "p:gmb-barrow-transicao-atual": {
+  "rotulo": "Transición bajo Barrow",
+  "regime": "república democrática en reconstrucción institucional tras la dictadura",
+  "textoMdx": "Una intervención militar regional, dirigida principalmente por fuerzas senegalesas y autorizada por la CEDEAO, obliga a Jammeh a exiliarse en Guinea Ecuatorial en enero de 2017. Es uno de los raros casos exitosos de presión multilateral africana que revierte un intento de golpe electoral.\n\nAdama Barrow conduce una reconstrucción institucional gradual, que incluye una Comisión de la Verdad, la Reconciliación y las Reparaciones que investigó los abusos de la era Jammeh. Su informe final, presentado en 2021, recomienda procesar judicialmente a los responsables identificados.\n\nGambia sigue siendo uno de los países más pequeños y pobres de África Occidental, pero su transición democrática posterior a Jammeh se ha convertido, más allá de sus reducidas dimensiones territoriales, en uno de los ejemplos más alentadores recientes de reversión pacífica del atrincheramiento autoritario en la región.",
+  "imagem": {
+   "alt": "Una ceremonia pública reúne a Adama Barrow, autoridades y público en las gradas del Estadio de la Independencia.",
+   "legenda": "La toma de posesión de Adama Barrow se celebra en el Estadio de la Independencia el 18 de febrero de 2017, tras el fin de la dictadura de Jammeh."
+  }
+ },
+ "p:gmb-comercio-britanico-colonia-coroa": {
+  "rotulo": "Comercio británico y la colonia de la Corona",
+  "regime": "puesto comercial británico, luego colonia de la Corona de dimensiones territoriales mínimas",
+  "textoMdx": "Gran Bretaña establece presencia comercial permanente a partir de 1661 en Fuerte James, isla fluvial que se convirtió en un nudo importante del comercio atlántico de esclavos. La frontera colonial resultante de las negociaciones anglo-francesas en la región creó Gambia como una franja territorial estrecha a lo largo del río homónimo, rodeada por todos sus lados terrestres por el Senegal francés.\n\nLa colonia permanece, a lo largo de todo el período colonial británico, como una de las posesiones africanas menos desarrolladas y menos prioritarias del imperio. Esa posición periférica preservó, paradójicamente, una tradición política relativamente estable en comparación con colonias vecinas más grandes.\n\nEl movimiento nacionalista bajo Dawda Jawara conduce negociaciones pacíficas de independencia, obtenida en febrero de 1965, sin conflicto armado significativo.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro que muestra Lemon Street en Bathurst, con peatones, carretas, árboles y edificios bajos.",
+   "legenda": "Lemon Street en Bathurst, la actual Banjul, aparece en una fotografía publicada en 1900 durante el dominio británico."
+  }
+ },
+ "p:gmb-jammeh-ditadura": {
+  "rotulo": "Dictadura de Yahya Jammeh",
+  "regime": "dictadura militar excéntrica y severamente represiva",
+  "textoMdx": "Jammeh gobierna durante 22 años mediante una represión extensa, que incluye desapariciones forzadas de opositores documentadas, junto a declaraciones públicas extravagantes: afirmaba tener la capacidad personal de curar el sida y la infertilidad con remedios herbales propios, y amenazaba públicamente con decapitar a personas homosexuales.\n\nJammeh declara a Gambia república islámica en 2015, retira el país de la Commonwealth en 2013 y anuncia, en 2016, la intención de abandonar la Corte Penal Internacional, a la que acusa de sesgo sistemático contra África.\n\nJammeh pierde la elección presidencial de diciembre de 2016 frente al opositor Adama Barrow, en un resultado sorprendente que inicialmente aceptó antes de revertir su posición y negarse a dejar el poder. Esto provocó una crisis regional que exigió una respuesta internacional coordinada para su resolución.",
+  "imagem": {
+   "alt": "Yahya Jammeh aparece de frente, con una túnica clara bordada, gorro oscuro y gafas.",
+   "legenda": "Yahya Jammeh es fotografiado en agosto de 2014, dos años antes de la elección que puso fin a sus 22 años en el poder."
+  }
+ },
+ "p:gmb-jawara-confederacao-senegambia": {
+  "rotulo": "Era Jawara y la Confederación de Senegambia",
+  "regime": "república democrática, brevemente unida en una confederación laxa con el vecino Senegal",
+  "textoMdx": "Dawda Jawara gobierna la Gambia independiente con una estabilidad y una apertura democrática relativamente inusuales para la región y la época. Sobrevivió a un serio intento de golpe de izquierda en 1981 gracias únicamente a la intervención militar directa del vecino Senegal, mientras él se encontraba en Londres para la boda real británica.\n\nLa Confederación de Senegambia, formada en 1982 como respuesta directa a aquella crisis de seguridad, intentó unir política y económicamente a los dos países, desiguales en tamaño. El experimento colapsó ya en 1989, ante la resistencia gambiana a perder soberanía efectiva frente al socio mucho mayor.\n\nJawara permaneció en el poder hasta ser finalmente depuesto por un golpe militar incruento encabezado por el joven teniente Yahya Jammeh, en julio de 1994, lo que puso fin a casi tres décadas de gobierno civil ininterrumpido.",
+  "imagem": {
+   "alt": "Dawda Jawara camina por una pista de aeropuerto junto a autoridades, con un avión al fondo.",
+   "legenda": "Dawda Jawara llega al aeropuerto de Schiphol en septiembre de 1979, durante su largo gobierno democrático en Gambia."
+  }
+ }
+}

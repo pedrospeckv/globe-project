@@ -1,0 +1,54 @@
+{
+ "e:fra-1214-bouvines": {
+  "titulo": "The battle of Bouvines",
+  "textoMdx": "On 27 July 1214, near Bouvines, in Flanders, Philip Augustus defeats the coalition formed by Emperor Otto IV, the count of Flanders and John of England, who was absent from the field and financed it. The victory consolidates the gain of 1204, when the king confiscated Normandy, Anjou and Touraine from the Plantagenet vassal, who had been judged in default. Royal power ceases to be that of one lord among others in the north of the kingdom, and the French monarchy gains room to impose justice and taxation."
+ },
+ "e:fra-1420-tratado-de-troyes": {
+  "titulo": "The Treaty of Troyes",
+  "textoMdx": "On 21 May 1420, at Troyes, Charles VI agrees with Henry V of England that, after Charles VI's death, the crown of France passes to Henry and his heirs. While Charles VI lives, Henry governs the realm. Charles VI, Henry and Philip, Duke of Burgundy, commit themselves not to negotiate peace with the Dauphin Charles."
+ },
+ "e:fra-1429-orleans": {
+  "titulo": "The end of the siege of Orléans",
+  "textoMdx": "On 8 May 1429, the English forces abandon the siege of Orléans, which had begun in October 1428. Joan of Arc, a peasant girl from Domrémy who had persuaded the court at Chinon, enters the city a few days earlier and takes part in the fighting. In July, Charles VII is crowned at Reims, a rite that was missing for him to be king in the eyes of the realm. The war continues for twenty-four years, but the initiative passes to the French side, which ends it with artillery at Castillon."
+ },
+ "e:fra-1598-edito-de-nantes": {
+  "titulo": "The Edict of Nantes",
+  "textoMdx": "On 13 April 1598, Henry IV signs at Nantes the edict that grants Protestants worship in designated places, civil rights and fortified towns of security, ending eight religious civil wars begun in 1562. The king, raised a Protestant, converted in order to reign. The text is not full tolerance: worship remains prohibited in Paris and in part of the cities. Louis XIV revokes the edict in 1685, and between 200,000 and 300,000 people leave the kingdom."
+ },
+ "e:fra-1804-codigo-civil": {
+  "titulo": "Promulgation of the Civil Code",
+  "textoMdx": "On 21 March 1804 the Civil Code of the French is promulgated, which sets out in clear wording civil equality, property and secular marriage, and which applies also wherever the French army arrives. The same text subordinates the married woman to the authority of her husband and to legal incapacity. It is the most widely copied piece of the Napoleonic era, adopted by dozens of countries over the nineteenth century, and it carries both of these things at once."
+ },
+ "e:fra-1905-separacao": {
+  "titulo": "Law separating Church and State",
+  "textoMdx": "On 9 December 1905 the law is promulgated that ends the public funding of worship, transfers church property to associations and guarantees the free exercise of any religion. The dispute with the Vatican drags on, and the inventory of property causes conflicts in parishes in the west. The secularism that emerges from it organises public education and returns to debate in every generation, from religious symbols in schools to the concealment of the face in 2010."
+ },
+ "e:fra-1942-velodromo-de-inverno": {
+  "titulo": "The Vel d'Hiv roundup",
+  "textoMdx": "On 16 and 17 July 1942, French police arrest more than thirteen thousand Jews in Paris and its surroundings; about eight thousand are gathered at the Vélodrome d'Hiver, among them more than four thousand children whom no German authority had requested. The adults are sent to camps in Loiret and to Drancy, and from there to camps in the east; the children follow later. The operation is carried out by the police of the French State, with files prepared by the administration itself since the statutes of 1940."
+ },
+ "e:fra-1951-ceca": {
+  "titulo": "Signing of the ECSC treaty",
+  "textoMdx": "On 18 April 1951, at the Quai d'Orsay, France, West Germany, Italy, Belgium, the Netherlands and Luxembourg sign the treaty that places coal and steel under a common authority, with power to decide on prices and production. The proposal had been launched by Robert Schuman in 1950 to make war materially impossible. The treaty enters into force in 1952."
+ },
+ "e:fra-1962-evian": {
+  "titulo": "The Évian Accords",
+  "textoMdx": "On 18 March 1962, at Évian-les-Bains, the French government and the Algerian provisional government sign the agreement that ends the war begun in 1954: a ceasefire, self-determination and economic cooperation. In April a referendum approves the measure in France, and in July Algeria becomes independent. About a million Europeans leave the country within a few months, and the harkis, Algerians who had served France, are largely demobilised and abandoned."
+ },
+ "e:fra-843-verdun": {
+  "titulo": "The Treaty of Verdun",
+  "textoMdx": "In August 843, traditionally dated to the 10th, at Verdun, the three surviving sons of Louis the Pious divide the Carolingian empire. Charles the Bald takes the western part, which later historiography treats as the territorial seed of France; Lothair receives the middle strip and Louis the eastern one. The partition is an inheritance settlement between brothers over revenues, abbeys and counties, and the line it fixes unravels and is redrawn in the following generations."
+ },
+ "e:fra-885-cerco-de-paris": {
+  "titulo": "The Viking siege of Paris",
+  "textoMdx": "In November 885, a Viking fleet sails up the Seine and besieges Paris. The defence of the city falls to Count Odo, not to King Charles the Fat. In 886 the king pays the Vikings and lets them proceed to Burgundy. In 888 the great men elect Odo king, the first ruler of West Francia outside the Carolingian line."
+ },
+ "e:fra-987-hugo-capeto": {
+  "titulo": "The coronation of Hugh Capet at Noyon",
+  "textoMdx": "On 3 July 987, in the cathedral of Noyon, Hugh Capet is crowned king of the Franks, weeks after being elected by the great men of the realm with the support of Archbishop Adalbero of Reims. The election sets aside Charles of Lower Lorraine, the heir by blood. The dynasty that emerges governs for more than eight centuries, and the kingdom it inherits lies almost entirely between Paris and Orléans, with castellans of the royal domain contesting the crown in arms."
+ },
+ "e:queda-bastilha": {
+  "titulo": "Fall of the Bastille",
+  "textoMdx": "The capture of the fortress-prison, which held seven prisoners, has a symbolic weight far greater than its military importance: it marks the moment when the Parisian crowd becomes a political actor. The date is the French national holiday."
+ }
+}

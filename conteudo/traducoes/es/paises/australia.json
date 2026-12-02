@@ -1,0 +1,29 @@
+{
+ "p:aus-colonizacao-britanica-seis-colonias": {
+  "rotulo": "Colonización británica y las seis colonias",
+  "regime": "colonias penales británicas, luego colonias de autogobierno",
+  "textoMdx": "La Primera Flota británica desembarca en Sydney Cove en enero de 1788, estableciendo una colonia penal en Nueva Gales del Sur sobre un territorio ya habitado por pueblos aborígenes desde hacía decenas de miles de años — sin tratado alguno ni reconocimiento formal de la soberanía indígena, bajo la doctrina jurídica de *terra nullius*, “tierra de nadie”.\n\n**La expansión colonial a lo largo del siglo XIX provoca una violencia de frontera generalizada contra las poblaciones aborígenes, con masacres documentadas y desplazamiento forzado sistemático** — la población aborigen sufrió un colapso demográfico severo por enfermedad, violencia y pérdida de acceso a sus tierras y recursos tradicionales, proceso que los historiadores contemporáneos describen cada vez con más franqueza como cercano al genocidio en extensas regiones del continente.\n\nLa fiebre del oro, a partir de 1851, atrae una inmigración masiva, con decenas de miles de trabajadores chinos — presencia que provocó una hostilidad racial creciente y leyes locales restrictivas, precursoras directas de la futura Política de la Australia Blanca.\n\nSeis colonias distintas — Nueva Gales del Sur, Tasmania, Australia Occidental, Australia Meridional, Victoria y Queensland — se desarrollan con grados crecientes de autogobierno a lo largo del siglo, hasta culminar en un movimiento federativo que unió las colonias en una única nación al cambiar el siglo.",
+  "imagem": {
+   "alt": "Acuarela con veleros que entran en una bahía entre riberas elevadas y arboladas.",
+   "legenda": "El convoy de la Primera Flota entra en Botany Bay en enero de 1788, en una acuarela de William Bradley realizada en 1802."
+  }
+ },
+ "p:aus-federacao-guerras-mundiais": {
+  "rotulo": "Federación y las guerras mundiales",
+  "regime": "dominio federal británico, con política de inmigración explícitamente racial",
+  "textoMdx": "La Mancomunidad de Australia nace el 1 de enero de 1901, uniendo las seis antiguas colonias en una federación — una de las primeras leyes aprobadas por el nuevo parlamento nacional, la Ley de Restricción a la Inmigración de 1901, formaliza la Política de la Australia Blanca, que restringió severamente la inmigración no europea durante siete décadas.\n\n**El desembarco de Galípoli, en abril de 1915, se convierte en mito fundacional de la identidad nacional australiana moderna, pese a constituir una derrota militar — el día del ANZAC, que conmemora la campaña, pasó a ser la fecha cívica más solemne del calendario nacional, por delante incluso del propio día de la federación.**\n\n**El bombardeo japonés de Darwin, en febrero de 1942, primer ataque directo contra suelo australiano en su historia, expuso la vulnerabilidad estratégica del país y aceleró una reorientación decisiva de la tradicional alianza militar británica hacia Estados Unidos** — cambio que definió la política exterior y de defensa australiana durante las décadas siguientes.",
+  "imagem": {
+   "alt": "Fotografía histórica de soldados que desembarcan de pequeñas embarcaciones en una playa, observados por tropas en primer plano.",
+   "legenda": "Desembarco del 4.º Batallón australiano en Anzac Cove, el 25 de abril de 1915."
+  }
+ },
+ "p:aus-pos-guerra-multiculturalismo-atual": {
+  "rotulo": "Posguerra, multiculturalismo y la Australia contemporánea",
+  "regime": "federación democrática, progresivamente multicultural y en proceso de reconciliación con los pueblos aborígenes",
+  "textoMdx": "El programa de inmigración masiva de la posguerra, bajo el lema “poblar o perecer”, atrae a millones de inmigrantes, inicialmente europeos — la Política de la Australia Blanca fue desmantelada gradualmente a lo largo de las décadas de 1960 y 1970, abriendo paso a una creciente inmigración asiática que transformó la composición demográfica del país.\n\nEl referéndum de 1967, aprobado por más del 90 % de los votantes, elimina cláusulas constitucionales discriminatorias contra los aborígenes y permite su inclusión en el censo nacional — pero el reconocimiento pleno de los derechos territoriales indígenas llegó solo con la histórica decisión Mabo, de 1992, que derribó jurídicamente la doctrina de la *terra nullius*.\n\n**El primer ministro Kevin Rudd pide disculpas formales en 2008 por las “Generaciones robadas” — décadas de remoción forzada sistemática de niños aborígenes de sus familias, bajo políticas de asimilación que se extendieron hasta los años 1970 — pero el referéndum de 2023 sobre la creación de un órgano consultivo indígena constitucional, la “Voz al Parlamento”, fue rechazado por la mayoría de los electores australianos**, lo que revela límites persistentes al proceso de reconciliación nacional más de medio siglo después del referéndum de 1967.",
+  "imagem": {
+   "alt": "Un gran público sentado en el césped del Elder Park, con tiendas de colores y un kiosco de música al fondo.",
+   "legenda": "Transmisión pública de la disculpa formal de Kevin Rudd a las Generaciones robadas, en 2008."
+  }
+ }
+}

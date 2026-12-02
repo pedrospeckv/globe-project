@@ -1,0 +1,29 @@
+{
+ "p:fji-bainimarama-democracia-atual": {
+  "rotulo": "De Bainimarama a la democracia multirracial",
+  "regime": "régimen militar, luego república democrática bajo una nueva constitución no racializada",
+  "textoMdx": "Bainimarama consolida el poder mediante un régimen militar durante varios años tras el golpe de 2006, antes de promulgar en 2013 una nueva constitución que elimina las disposiciones explícitamente basadas en la raza de la estructura electoral fiyiana — cambio controvertido entre los nacionalistas indígenas, pero presentado por el gobierno como una promoción de una identidad nacional unificada por encima de las divisiones comunitarias.\n\nBainimarama gana elecciones competitivas como candidato civil en 2014 y 2018, legitimando democráticamente su dominio político tras años de gobierno militar no elegido.\n\n**Las elecciones de 2022 producen un resultado ajustado que derriba a Bainimarama y lleva al poder a una coalición de oposición encabezada por Sitiveni Rabuka — el mismo oficial que había liderado los golpes de 1987, que ahora regresa al poder mediante un proceso electoral enteramente democrático** — transición pacífica que contrasta notablemente con la historia de rupturas militares violentas que había definido la política fiyiana en las tres décadas anteriores.",
+  "imagem": {
+   "alt": "Sitiveni Rabuka y Mahendra Chaudhry aparecen junto a integrantes de una delegación de Estados Unidos en Fiyi.",
+   "legenda": "Sitiveni Rabuka y Mahendra Chaudhry en abril de 2022, año de la elección que devolvió a Rabuka al gobierno."
+  }
+ },
+ "p:fji-colonia-britanica": {
+  "rotulo": "Colonia británica de Fiyi",
+  "regime": "colonia británica, con política de segregación social y económica entre las comunidades indígena e inmigrante",
+  "textoMdx": "El jefe supremo Ratu Seru Cakobau, de la confederación de Bau, cede formalmente la soberanía del archipiélago de Fiyi a Gran Bretaña en 1874, mediante un acta de cesión negociada pese a que su autoridad sobre los jefes rivales de otras islas era, en la práctica, disputada.\n\nLa administración colonial recluta decenas de miles de trabajadores contratados en la India, entre 1879 y 1916, para trabajar en las plantaciones de azúcar bajo el sistema girmit — una inmigración masiva que creó, a lo largo de las décadas, una numerosa comunidad indofiyiana que se acercó a la mayoría demográfica del territorio.\n\n**La política colonial británica preserva deliberadamente la separación institucional entre la estructura de tierras comunales y el liderazgo tradicional de los fiyianos indígenas, por un lado, y la vida económica predominantemente indofiyiana de las plantaciones, por otro** — segregación estructural que sembró las bases de la tensión étnico-política que definió la política fiyiana independiente en las décadas siguientes.",
+  "imagem": {
+   "alt": "Grupo de hombres y niños fiyianos e indofiyianos frente a grandes montones numerados de caña cortada.",
+   "legenda": "Trabajadores junto a la caña cortada en Fiyi, expresión de la economía azucarera formada en el período colonial."
+  }
+ },
+ "p:fji-independencia-instabilidade-golpes": {
+  "rotulo": "Independencia y la inestabilidad de los golpes étnicos",
+  "regime": "monarquía constitucional, luego república inestable bajo sucesivos golpes militares de motivación étnica",
+  "textoMdx": "La independencia de Fiyi, obtenida en octubre de 1970, preserva un delicado equilibrio político entre las comunidades indígena e indofiyiana — equilibrio que se rompe en 1987, cuando la elección de un gobierno apoyado mayoritariamente por electores indofiyianos provoca dos golpes militares sucesivos encabezados por el coronel Sitiveni Rabuka, que restauran el dominio político indígena mediante una nueva constitución discriminatoria.\n\nUn tercer golpe, en 2000, encabezado por el civil George Speight, mantiene como rehenes durante semanas a miembros del gobierno electo, en una crisis que refleja de nuevo el resentimiento nacionalista indígena — episodio que profundizó aún más la emigración de población indofiyiana calificada hacia Australia, Nueva Zelanda y Canadá.\n\n**Un cuarto golpe, en 2006, encabezado por el comandante militar Frank Bainimarama, se distingue explícitamente de los anteriores al presentarse como un movimiento anticorrupción y multirracial, no a favor de la supremacía indígena** — reposicionamiento que definió la trayectoria política fiyiana de la década siguiente.",
+  "imagem": {
+   "alt": "Fachada quemada y semidestruida de un restaurante indio en el centro comercial de Suva.",
+   "legenda": "Restaurante destruido en los saqueos que acompañaron la crisis de rehenes y el golpe de mayo de 2000."
+  }
+ }
+}

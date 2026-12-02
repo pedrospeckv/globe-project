@@ -1,0 +1,66 @@
+{
+ "o:arg-1832-elvira-o-la-novia-del-plata": {
+  "titulo": "Elvira o La novia del Plata",
+  "autor": "Esteban Echeverría",
+  "textoMdx": "A poem by Esteban Echeverría published anonymously in 1832, in the midst of the civil war between Buenos Aires and the provinces. Critics usually regard it as the beginning of Romanticism in Argentine poetry, and the title calls Buenos Aires the bride of the River Plate at a time of dispute over the nation."
+ },
+ "o:arg-1834-los-consuelos": {
+  "titulo": "Los consuelos",
+  "autor": "Esteban Echeverría",
+  "textoMdx": "The first book of poems by Esteban Echeverría, printed in Buenos Aires in 1834 and composed mostly between 1830 and 1832. The author explained the title: the verses eased his pain in bitter days. The book appeared before the country had resolved the dispute between the capital and the provinces."
+ },
+ "o:arg-1845-facundo": {
+  "titulo": "Facundo: Civilization and Barbarism",
+  "autor": "Domingo Faustino Sarmiento",
+  "textoMdx": "Sarmiento wrote in Chilean exile the biography of Juan Facundo Quiroga, a federal caudillo allied with Rosas, to attack the Buenos Aires dictatorship. He opposes the civilization of the cities to the barbarism of the interior and the gaucho, and exposes the dispute between Buenos Aires and the provinces that national organization had not yet resolved.",
+  "imagem": {
+   "alt": "Cover of the 1845 Santiago de Chile edition of «Facundo», by Domingo Faustino Sarmiento",
+   "legenda": "Cover of the Santiago de Chile edition, Imprenta del Progreso (1845)."
+  }
+ },
+ "o:arg-1872-martin-fierro": {
+  "titulo": "The Gaucho Martín Fierro",
+  "autor": "José Hernández",
+  "textoMdx": "A gaucho pursued by conscription and by the violence of the authorities tells his own life in verse. It appeared in 1872, during the period of organization of the national state, and its second part followed in 1879. The countryside that the city saw as barbarous appears here with its own voice."
+ },
+ "o:arg-1926-el-juguete-rabioso": {
+  "titulo": "El juguete rabioso",
+  "autor": "Roberto Arlt",
+  "textoMdx": "A bildungsroman about Silvio Astier, a poor adolescent from Buenos Aires who dreams of crimes and inventions. Published in 1926, it shows the outskirts, the boarding houses and the petty swindles of the city, far from the idealized image of the countryside that dominated Argentine literature."
+ },
+ "o:arg-1949-el-aleph": {
+  "titulo": "The Aleph",
+  "autor": "Jorge Luis Borges",
+  "textoMdx": "A collection of short stories published by Losada in 1949, with stories such as 'The Immortal' and 'The Theologians'. It appeared in Perón's first government, when Borges, removed in 1946 from his post at the municipal library, lived on teaching and translation. The stories are made of libraries, labyrinths and erudition."
+ },
+ "o:arg-1961-sobre-herois-e-tumbas": {
+  "titulo": "On Heroes and Tombs",
+  "autor": "Ernesto Sábato",
+  "textoMdx": "A novel published in 1961. It combines a family history in Buenos Aires with the Argentine politics of the nineteenth century, six years after the fall of Perón. Peronism remained out of government."
+ },
+ "o:arg-1963-o-jogo-da-amarelinha": {
+  "titulo": "Hopscotch",
+  "autor": "Julio Cortázar",
+  "textoMdx": "Oliveira, an Argentine, lives in Paris, and the book also brings him back to Buenos Aires. It appeared in 1963 and can be read in another order, indicated by the author. Critics usually regard it as a landmark of the Latin American novel boom of the 1960s."
+ },
+ "o:arg-1973-o-livro-de-manuel": {
+  "titulo": "A Manual for Manuel",
+  "autor": "Julio Cortázar",
+  "textoMdx": "A novel by Cortázar published in 1973. He had lived in Paris since 1951 and remained linked to Argentine politics. The book came out in the year Perón returned to the country, between the fall of 1955 and the coup of 1976."
+ },
+ "o:arg-1980-respiracao-artificial": {
+  "titulo": "Artificial Respiration",
+  "autor": "Ricardo Piglia",
+  "textoMdx": "A novel by Ricardo Piglia published in Buenos Aires in 1980, four years after the military coup of 1976. It deals in part with cultural dissidents, in a country then governed by the armed forces."
+ },
+ "o:arg-1992-a-cidade-ausente": {
+  "titulo": "The Absent City",
+  "autor": "Ricardo Piglia",
+  "textoMdx": "A novel from 1992 set in a Buenos Aires of the near future, in which the advance of machines coexists with political repression. Piglia published it in the democracy restored in 1983, with the dictatorship still close in the city's memory."
+ },
+ "o:arg-1995-santa-evita": {
+  "titulo": "Santa Evita",
+  "autor": "Tomás Eloy Martínez",
+  "textoMdx": "A novel by Tomás Eloy Martínez published in 1995 and centred on Eva Perón, a figure of the Peronism of the 1940s. It appeared when that past was still active in Argentine politics, decades after the events of 1945 and the women's suffrage law of 1947."
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "p:ltu-comunidade-polaco-lituana": {
+  "rotulo": "Lituania en la Mancomunidad polaco-lituana",
+  "regime": "componente de una unión real dual, con ejército y leyes internas propios bajo una corona y un parlamento comunes",
+  "textoMdx": "La Unión de Lublin, de 1569, transforma la antigua unión personal en una unión real plena. La Mancomunidad polaco-lituana pasa a tener parlamento y política exterior comunes, aunque Lituania conservó su ejército, su tesoro y su código legal propios. Es un arreglo que la historiografía de ambos países reivindica como herencia compartida, no como subordinación de uno al otro.\n\n**La nobleza lituana se polonizó lingüística y culturalmente a lo largo de los siglos XVII y XVIII, aunque mantuvo una identidad política lituana distinta.** Este fenómeno generó, siglos después, un debate sobre hasta qué punto las figuras históricas nacidas en territorio lituano pertenecen a la tradición nacional polaca o a la lituana.\n\n**Las sucesivas particiones de la Mancomunidad polaco-lituana entre Rusia, Prusia y Austria, entre 1772 y 1795, extinguieron definitivamente la soberanía conjunta.** Casi la totalidad del territorio lituano fue absorbida por el Imperio ruso, y así terminaron más de dos siglos de unión con Polonia.",
+  "imagem": {
+   "alt": "Un antiguo mapa densamente ilustrado muestra el Gran Ducado de Lituania y los territorios vecinos.",
+   "legenda": "Mapa del Gran Ducado de Lituania de 1613, de Tomasz Makowski y Willem Blaeu."
+  }
+ },
+ "p:ltu-grao-ducado": {
+  "rotulo": "Gran Ducado de Lituania",
+  "regime": "monarquía pagana, luego gran ducado cristianizado en una unión dinástica cada vez más estrecha con Polonia",
+  "textoMdx": "Mindaugas unifica a las tribus bálticas rivales y se hace coronar rey de Lituania en 1253, con la bendición papal. Pero el bautismo fue abandonado después, y Lituania siguió siendo el último Estado pagano de Europa durante más de un siglo, resistiendo las sucesivas cruzadas promovidas por la Orden Teutónica con el pretexto de una conversión forzosa.\n\n**Bajo Gediminas y luego Algirdas, en el siglo XIV, el gran ducado se expande vertiginosamente hacia el sur y el este, absorbiendo vastos territorios eslavos de la antigua Rus de Kiev.** Se convierte en el mayor Estado territorial de Europa, un imperio multiétnico y multirreligioso administrado, en sus partes eslavas, en la lengua eslava oriental antigua, no en lituano.\n\n**Jogaila acepta el bautismo católico y la corona polaca mediante la Unión de Krewo, en 1385, y así inicia una unión dinástica que unió progresivamente a los dos Estados.** Esta decisión garantizó una alianza militar decisiva: la victoria conjunta polaco-lituana sobre la Orden Teutónica en Grunwald, en 1410, puso fin de forma definitiva a la amenaza cruzada sobre el territorio báltico.\n\n**Vytautas el Grande, entre 1392 y 1430, lleva al gran ducado a su apogeo territorial, extendiéndolo desde el mar Báltico hasta el mar Negro.** Pero su muerte sin un sucesor consolidado inició un proceso de integración cada vez más estrecha con Polonia, que culminó en la unión plena de 1569.",
+  "imagem": {
+   "alt": "Una pequeña moneda de plata muestra a un caballero con espada y símbolos heráldicos.",
+   "legenda": "Moneda de Casimiro IV del siglo XV, con el Vytis y las Columnas de Gediminas."
+  }
+ },
+ "p:ltu-imperio-russo": {
+  "rotulo": "Lituania dentro del Imperio ruso",
+  "regime": "gobernaciones del Imperio ruso, bajo una represión cultural intensificada después de 1863",
+  "textoMdx": "La administración rusa reprime con dureza sucesivos levantamientos, en 1830-1831 y, con aún más dureza, en 1863, ambos coordinados con la vecina Polonia. Responde con la abolición de las instituciones autónomas que quedaban y con la prohibición del alfabeto latino para las publicaciones en lengua lituana entre 1865 y 1904.\n\n**La prohibición de la imprenta latina dio origen al fenómeno de los knygnešiai, \"portadores de libros\", que contrabandeaban publicaciones lituanas impresas en Prusia Oriental a través de la frontera.** Este movimiento clandestino preservó y fortaleció la identidad nacional lituana precisamente mediante la represión destinada a borrarla.\n\n**El colapso del Imperio ruso, en 1917, bajo la ocupación militar alemana que ya controlaba el territorio desde 1915, abre el camino a la proclamación de la independencia en febrero de 1918.** Es un momento fundacional que la Lituania moderna celebra como fecha nacional central.",
+  "imagem": {
+   "alt": "Una familia numerosa posa en blanco y negro frente a una pared de madera.",
+   "legenda": "Familia del contrabandista de libros lituano Tomas Paliulis, en Vabalninkas, en 1895."
+  }
+ },
+ "p:ltu-independencia-atual": {
+  "rotulo": "Lituania independiente",
+  "regime": "república parlamentaria semipresidencialista",
+  "textoMdx": "El enfrentamiento directo se produce en enero de 1991, cuando tropas soviéticas toman la torre de televisión de Vilna y matan a catorce civiles desarmados que la defendían. Esta represión, lejos de intimidar, fortaleció la determinación lituana y el apoyo internacional a la independencia, plenamente reconocida tras el fracaso del golpe soviético de agosto de ese año.\n\n**Lituania ingresa simultáneamente en la Unión Europea y en la OTAN en 2004, y en la eurozona en 2015. Fue la más tardía de las tres repúblicas bálticas en adoptar la moneda común**, y así completó una trayectoria de integración occidental buscada como garantía de seguridad frente a cualquier ambición rusa futura sobre la región.\n\n**La guerra de Rusia en Ucrania, a partir de 2022, refuerza de forma dramática la percepción lituana de vulnerabilidad histórica, dada la proximidad del enclave ruso fuertemente militarizado de Kaliningrado.** Lituania se convirtió en uno de los miembros de la OTAN que más aumentaron proporcionalmente su gasto militar y su apoyo directo a Kiev en ese período.",
+  "imagem": {
+   "alt": "Un hombre desarmado permanece frente a un tanque soviético en una calle de Vilna.",
+   "legenda": "Un civil lituano frente a un tanque soviético el 13 de enero de 1991."
+  }
+ },
+ "p:ltu-lituania-sovietica": {
+  "rotulo": "República Socialista Soviética de Lituania",
+  "regime": "república socialista soviética de partido único",
+  "textoMdx": "La reincorporación soviética impone la colectivización agrícola forzosa, una industrialización acelerada y una importante inmigración de habla rusa, aunque en una proporción menor que en las vecinas Letonia y Estonia. Al final del período soviético, Lituania conservaba la mayor proporción de población de la etnia titular entre las tres repúblicas bálticas.\n\n**La Iglesia católica, institución históricamente central en la identidad lituana, se convirtió en un foco persistente de resistencia cultural contra el régimen ateo soviético**, pese a la persecución sistemática del clero y al cierre de seminarios y conventos a lo largo de las décadas.\n\n**El movimiento Sąjūdis, fundado en 1988 en medio de la apertura promovida por Gorbachov, lidera una movilización masiva que convirtió a Lituania en la primera república soviética en declarar la restauración de su independencia, en marzo de 1990.** Fue un desafío directo que Moscú intentó revertir por la fuerza militar, sin éxito final.",
+  "imagem": {
+   "alt": "Una larga cadena de personas de la mano acompaña una carretera rural bajo un cielo abierto.",
+   "legenda": "Tramo lituano de la Vía Báltica, el 23 de agosto de 1989."
+  }
+ },
+ "p:ltu-ocupacoes-guerra": {
+  "rotulo": "Ocupaciones soviética y nazi",
+  "regime": "territorio ocupado sucesivamente por la administración soviética y luego la alemana",
+  "textoMdx": "La primera ocupación soviética, entre 1940 y 1941, incluye la deportación masiva de decenas de miles de lituanos considerados elementos socialmente peligrosos —intelectuales, oficiales, propietarios rurales— hacia Siberia, en vagones de ganado, pocos días antes de que la invasión alemana de junio de 1941 interrumpiera bruscamente el proceso.\n\n**La posterior ocupación nazi exterminó prácticamente a toda la extensa e histórica comunidad judía lituana. Más del 90% de los cerca de doscientos mil judíos del país murieron, una de las tasas de mortalidad más altas del Holocausto europeo**, con participación documentada de unidades de colaboración local en masacres como la de Ponary, en las afueras de Vilna.\n\n**El regreso del Ejército Rojo, en 1944, inicia una segunda oleada de deportaciones masivas y provoca la resistencia guerrillera antisoviética armada más prolongada de Europa. Los \"hermanos del bosque\" lucharon hasta mediados de la década de 1950,** lo que costó decenas de miles de vidas de ambos bandos antes de ser finalmente aplastados.",
+  "imagem": {
+   "alt": "Un niño está de pie en la entrada de una oficina, entre adultos y mobiliario sencillo.",
+   "legenda": "Jacob Bergman frente a la oficina del consejo judío en el gueto de Kaunas, en 1941 o 1942."
+  }
+ },
+ "p:ltu-primeira-republica": {
+  "rotulo": "Primera República de Lituania",
+  "regime": "república parlamentaria, luego presidencialista autoritaria a partir de 1926",
+  "textoMdx": "La joven república libra una guerra simultánea de independencia contra las fuerzas soviéticas, contra la milicia germano-báltica que aún quedaba y contra Polonia, que ocupó y anexionó Vilna, capital histórica lituana, en 1920. Esto obligó al gobierno a establecer una capital provisional en Kaunas durante dos décadas.\n\n**Un golpe militar en 1926 lleva al poder a Antanas Smetona, que gobernó de forma cada vez más autoritaria y centralizada hasta el fin de la república.** Suprimió el parlamento y los partidos de oposición, aunque mantuvo el desarrollo económico y educativo en la década de 1930.\n\n**El protocolo secreto del Pacto Mólotov-Ribbentrop, de 1939, asigna a Lituania a la esfera de influencia soviética. Moscú impone un ultimátum en junio de 1940, que fuerza la formación de un gobierno prosoviético y la anexión formal como república soviética meses después,** lo que extinguió la independencia lituana durante medio siglo.",
+  "imagem": {
+   "alt": "Un grupo de hombres de traje posa en tres filas para una fotografía formal.",
+   "legenda": "Signatarios del Acta de Independencia de Lituania reunidos en 1918."
+  }
+ }
+}

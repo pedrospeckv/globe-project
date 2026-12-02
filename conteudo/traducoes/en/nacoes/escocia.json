@@ -1,0 +1,13 @@
+{
+ "n:escocia": {
+  "nome": "Scotland",
+  "abertura": "A sovereign kingdom for almost nine hundred years, and a nation within another state since 1707. The Union did not fuse Scotland into England: the Acts of that year expressly preserved Scots law, the Scottish courts and the Church of Scotland. That is why three centuries of a single parliament did not produce a single country — what returned in 1999 was the legislative house, and the nation itself had never left.",
+  "reconhecimento": {
+   "textoMdx": "The Act created the Scottish Parliament on the model of **reserved powers**: the chamber legislates on everything the law does not expressly reserve to Westminster. What is written is the list of reservations, not the list of competences — and the difference is not technical; it is what separates autonomy granted item by item from autonomy limited by exception.\n\nIt came from a referendum in September 1997 that approved the parliament by 74.3% and the power to vary taxes by 63.5%, with 60.2% turnout. Neither question was close.\n\nWhat the Act does **not** do is create the nation, and it does not pretend to: the institutions that sustain the Scottish distinction predate it, and survived precisely because they were preserved in the treaty that merged the parliaments. The dispute over independence is about sovereignty — no party disputes the existence of the nation."
+  },
+  "legislatura": {
+   "nome": "Scottish Parliament — Pàrlamaid na h-Alba",
+   "nota": "Met for the first time on 12 May 1999; received its powers on 1 July. Reserved-powers model from the start."
+  }
+ }
+}

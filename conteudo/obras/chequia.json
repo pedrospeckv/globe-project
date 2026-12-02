@@ -61,7 +61,15 @@
     "fontes": [
       "britannica-rur"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.svg/960px-Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.svg.png",
+      "alt": "Capa da edição de 1920 de «R.U.R. (Os robôs universais de Rossum)», de Karel Čapek",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Rosumovi_Univerz%C3%A1ln%C3%AD_Roboti_1920.svg",
+      "legenda": "Capa da edição de 1920 de «R.U.R. (Os robôs universais de Rossum)»."
+    }
   },
   {
     "id": "cze-1921-as-aventuras-do-bom-soldado-svejk",

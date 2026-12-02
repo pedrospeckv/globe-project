@@ -1,0 +1,38 @@
+{
+ "p:mwi-banda-partido-unico": {
+  "rotulo": "Era Banda y el Estado de partido único",
+  "regime": "república presidencialista autoritaria, bajo un dominio personal prolongado y un elaborado culto a la personalidad",
+  "textoMdx": "Hastings Kamuzu Banda gobierna de forma autoritaria. Se declara \"Presidente Vitalicio\" en 1971 y cultiva un elaborado culto a la personalidad, sostenido por una extensa red de vigilancia interna y por la organización paramilitar juvenil Jóvenes Pioneros de Malaui.\n\nBanda mantiene relaciones diplomáticas formales con la Sudáfrica del apartheid a lo largo de todo su gobierno. Esta posición fue prácticamente única entre los Estados africanos independientes de la época y le valió un aislamiento diplomático dentro del propio continente.\n\nBanda pierde un referéndum sobre el multipartidismo en 1993 y las elecciones posteriores en 1994, y deja el poder de forma pacífica pese a su edad avanzada y a su salud ya debilitada. Así se cierra tres décadas de dominio personal ininterrumpido.",
+  "imagem": {
+   "alt": "Emmy Lumbe prende una amapola en la solapa de Hastings Banda mientras Cecilia Kadzamila asiste a la ceremonia.",
+   "legenda": "Hastings Banda inaugura la campaña de la amapola de 1966, dos años después de la independencia de Malaui."
+  }
+ },
+ "p:mwi-democracia-multipartidaria-atual": {
+  "rotulo": "Democracia multipartidista contemporánea",
+  "regime": "república democrática, entre las más pobres del mundo pese a una trayectoria política mayoritariamente pacífica",
+  "textoMdx": "Bingu wa Mutharika, presidente entre 2004 y 2012, inicia su mandato con reformas económicas muy elogiadas, antes de volverse progresivamente autoritario. Murió en el ejercicio del cargo en 2012 y fue sucedido constitucionalmente por Joyce Banda, primera mujer en ocupar la presidencia del país.\n\nEl Tribunal Constitucional malauí anula en 2020 el resultado electoral disputado de 2019 y ordena una nueva votación, que gana la oposición. Es un episodio poco común y internacionalmente elogiado de independencia judicial que refuerza de forma efectiva la integridad electoral en un contexto africano.\n\nPese a esa trayectoria política mayoritariamente pacífica desde la transición democrática, Malaui sigue entre los países más pobres del mundo, décadas después de la independencia. Esto refleja desafíos de desarrollo estructural que la estabilidad política, por sí sola, no ha resuelto.",
+  "imagem": {
+   "alt": "Lazarus Chakwera habla frente a micrófonos, con traje oscuro, camisa blanca y corbata roja.",
+   "legenda": "Lazarus Chakwera pronuncia su discurso de toma de posesión presidencial en 2020, tras la repetición judicial de la elección."
+  }
+ },
+ "p:mwi-imperio-maravi": {
+  "rotulo": "Imperio maravi",
+  "regime": "confederación de pueblos chewa, cuyo nombre inspiraría directamente el del país moderno",
+  "textoMdx": "La confederación maravi se consolida a partir de 1480 aproximadamente entre pueblos de lengua chewa. Controla un territorio extenso alrededor del lago Malaui y se extiende a partes de los actuales Mozambique y Zambia. Participa activamente en las redes regionales de comercio de marfil y, más tarde, de esclavos.\n\nLa fragmentación gradual del imperio en jefaturas sucesoras más pequeñas a lo largo del siglo XVIII, ante presiones comerciales externas y disputas sucesorias internas, no borró la memoria histórica del antiguo Estado. Su nombre, adaptado como \"Malaui\", fue elegido deliberadamente por los líderes de la independencia siglos después, en homenaje directo a esa herencia precolonial.",
+  "imagem": {
+   "alt": "Mapa ornamentado de África que muestra costas, ríos, montañas y reinos conocidos por los cartógrafos europeos del siglo XVI.",
+   "legenda": "Abraham Ortelius publicó este mapa de África en 1570, durante la formación de la confederación maravi en la región de los grandes lagos."
+  }
+ },
+ "p:mwi-niassalandia": {
+  "rotulo": "Nyasalandia",
+  "regime": "protectorado británico, moldeado por el legado misionero y antiesclavista de Livingstone",
+  "textoMdx": "Gran Bretaña establece un protectorado formal en 1891, tras décadas de presencia misionera británica en la región desde las expediciones de David Livingstone. Su defensa incansable contra el comercio de esclavos árabe-suajili contribuyó a atraer la atención y la implicación británica sobre el territorio.\n\nNyasalandia integró la Federación de África Central entre 1953 y 1963, un arreglo dominado por los intereses de los colonos blancos de Rodesia del Sur, pese a que el propio territorio tenía una presencia de colonos blancos mínima. El resentimiento que generó alimentó el movimiento nacionalista bajo Hastings Kamuzu Banda, que culminó en la independencia obtenida en julio de 1964.",
+  "imagem": {
+   "alt": "Pequeñas cabañas circulares de madera y paja aparecen rodeadas de árboles y arbustos en una aldea de Marambo.",
+   "legenda": "Una aldea de la región histórica de Marambo se registra hacia 1910, durante el protectorado de Nyasalandia."
+  }
+ }
+}

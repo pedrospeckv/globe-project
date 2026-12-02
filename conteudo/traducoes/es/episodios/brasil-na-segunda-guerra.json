@@ -1,0 +1,84 @@
+{
+ "ep:brasil-na-segunda-guerra": {
+  "titulo": "Brasil en la Segunda Guerra",
+  "subtitulo": "Una dictadura que vendía algodón al Reich y terminó enviando a veinticinco mil hombres a combatirlo — y que no sobrevivió a la contradicción.",
+  "abertura": "En 1938 Alemania disputaba con Estados Unidos el primer lugar entre los compradores de Brasil, y la sección brasileña del partido nazi era la mayor fuera de Alemania. Siete años después, soldados brasileños aceptaban la rendición de una división alemana entera en el norte de Italia.\n\nEl camino entre ambas cosas no fue una conversión. Fue una negociación, conducida por un gobierno autoritario que tenía algo que los dos lados querían, y que lo cobró hasta el último momento en que todavía podía cobrarse.",
+  "blocos": [
+   {
+    "titulo": "El mejor cliente era el Reich",
+    "textoMdx": "El comercio con Alemania crecía desde 1934 por un mecanismo específico: el **marco de compensación**, moneda escritural que solo podía gastarse comprando productos alemanes. Brasil vendía algodón y café y recibía crédito bloqueado —algo malo en teoría y excelente en la práctica, para un país sin divisas convertibles y con el café estancado.\n\nEn 1938 Alemania disputaba con Estados Unidos el primer lugar como destino de las exportaciones brasileñas, y era el principal proveedor de armamento del Ejército. Desvincularse de eso no era una decisión ideológica: era renunciar al único arreglo comercial que estaba funcionando."
+   },
+   {
+    "titulo": "La mayor filial del partido, y su fin",
+    "textoMdx": "La sección brasileña del NSDAP era la mayor del partido fuera de Alemania, concentrada en las colonias del Sur y del Sudeste. **No porque hubiera aquí más alemanes que en cualquier otro lugar** —Estados Unidos tenía muchos más—, sino porque la organización exterior del partido encontró aquí comunidades densas, con escuela, prensa y asociaciones propias, y poca vigilancia.\n\nEn abril de 1938, después del fracasado putsch integralista, un decreto-ley prohibió en el territorio los partidos políticos extranjeros. Vino junto con la campaña de nacionalización: escuelas cerradas, enseñanza y publicación en lengua extranjera restringidas, asociaciones disueltas —primero contra el alemán, luego contra el italiano y el japonés.\n\nLa misma dictadura que admiraba el orden de los regímenes europeos desmanteló la organización nazi en el país. Las dos cosas son verdaderas al mismo tiempo, y es la clave para leer lo que viene después."
+   },
+   {
+    "rotulo": "junio de 1940",
+    "titulo": "El discurso a bordo del Minas Gerais",
+    "textoMdx": "Francia cayó en seis semanas. Para el Ejército brasileño, entrenado desde 1920 por una misión militar francesa, fue más que una noticia: era toda la doctrina derrumbándose junto.\n\nEl 11 de junio de 1940, a bordo del acorazado *Minas Gerais*, Vargas pronunció un discurso sobre el fin de los «sistemas caducos» y la hora de los «pueblos vigorosos». Dos días después Italia entraba en la guerra. En Washington el discurso fue leído como lo que parecía ser —un guiño al Eje—, y es a partir de él que el precio de mantener a Brasil del lado americano empieza a subir."
+   },
+   {
+    "titulo": "El acero que Alemania ofreció y Estados Unidos pagó",
+    "textoMdx": "Brasil quería una planta siderúrgica desde hacía años y no tenía capital para construirla. Cuando Krupp se ofreció a financiar el proyecto, el gobierno dejó que la propuesta circulara.\n\nFuncionó. **Oswaldo Aranha**, canciller y el nombre más proamericano del gobierno, se encargó de que Washington lo supiera. En septiembre de 1940 el Eximbank aprobó el préstamo, y el 9 de abril de 1941 nació la Companhia Siderúrgica Nacional, en Volta Redonda.\n\nEs el caso más claro de lo que Gerson Moura llamó autonomía en la dependencia: Brasil no eligió un bando, vendió la indecisión entre ambos.",
+    "imagem": {
+     "alt": "Vista de la obra de la planta siderúrgica en Volta Redonda en 1941, con estructuras metálicas en construcción y terreno abierto.",
+     "legenda": "La obra de la Companhia Siderúrgica Nacional en Volta Redonda, fotografiada el 30 de abril de 1941, tres semanas después de la creación de la empresa."
+    }
+   },
+   {
+    "titulo": "El trampolín",
+    "textoMdx": "El saliente nordestino es el punto del continente americano más cercano a África. Para Estados Unidos, sin él no había ruta aérea hacia el norte de África ni hacia Europa; **Natal se convirtió en la pieza más cara de la negociación**.\n\nParnamirim, en los alrededores de la ciudad, se volvió la mayor base estadounidense fuera del territorio de Estados Unidos. A cambio llegaron equipamientos militares por el Lend-Lease —programa por el que los estadounidenses **suministraban** material de guerra a los aliados, y no al revés— y el compromiso de compra de materiales estratégicos brasileños: caucho, cuarzo, minerales.\n\nEl general Dutra mantuvo tropa brasileña en alerta en la región. La justificación pública era la amenaza alemana; en la trastienda, la desconfianza era hacia quienes estaban desembarcando."
+   },
+   {
+    "rotulo": "enero de 1942",
+    "titulo": "La conferencia de Río",
+    "textoMdx": "En enero de 1942 los cancilleres americanos se reunieron en Río de Janeiro para decidir qué hacer después de Pearl Harbor. La presión era por una ruptura colectiva con el Eje.\n\nBrasil rompió relaciones el 28 de enero. **Argentina y Chile no** —y la diferencia marcaría la década siguiente: las embajadas del Eje cerradas aquí reabrieron del otro lado del Plata, y con ellas la red de información que pasó a operar desde Buenos Aires."
+   },
+   {
+    "rotulo": "agosto de 1942",
+    "titulo": "Los cuerpos en las playas de Sergipe",
+    "textoMdx": "Entre el 15 y el 17 de agosto de 1942 el submarino **U-507** hundió cinco buques mercantes brasileños en la costa de Sergipe y de Bahía —primero el *Baependi*, luego *Araraquara*, *Aníbal Benévolo*, *Itagiba* y *Arará*. Murieron unas seiscientas personas, casi todas civiles; el recuento exacto varía según las fuentes. Los cuerpos llegaron a la playa.\n\nHubo manifestaciones callejeras en varias capitales, y apedreamiento de establecimientos de alemanes e italianos. El 22 de agosto el gobierno reconoció el estado de beligerancia; el 31 de agosto, el decreto declaró el estado de guerra en todo el territorio.\n\nLa entrada de Brasil en la guerra no se decidió en una mesa de negociaciones. La decidió un comandante de submarino.",
+    "imagem": {
+     "alt": "Fotografía antigua del buque mercante Baependi navegando, en blanco y negro.",
+     "legenda": "El vapor Baependi, el primero de los cinco buques hundidos por el U-507 en agosto de 1942. Llevaba tropa y civiles; murieron 270 personas a bordo."
+    }
+   },
+   {
+    "rotulo": "enero de 1943",
+    "titulo": "Roosevelt en Natal",
+    "textoMdx": "De regreso de la conferencia de Casablanca, Roosevelt se detuvo en Natal y se encontró con Vargas a bordo del *USS Humboldt*, en el río Potengi, el 28 de enero de 1943.\n\nDe allí salió el compromiso que faltaba: Brasil enviaría una fuerza expedicionaria a Europa. **Los estadounidenses no lo querían** —un ejército sin experiencia de combate, mal equipado y entrenado con una doctrina francesa obsoleta era más problema que ayuda. Hizo falta que Dutra negociara en Washington para reducir el plan inicial de varias divisiones a una sola, y aun así costó un año más hasta el embarque.",
+    "imagem": {
+     "alt": "Roosevelt y Vargas sentados lado a lado en la cubierta de un buque de guerra, rodeados de oficiales uniformados.",
+     "legenda": "Roosevelt y Vargas a bordo del USS Humboldt, anclado en el río Potengi, en Natal, el 28 de enero de 1943."
+    }
+   },
+   {
+    "rotulo": "julio de 1944",
+    "titulo": "Cinco mil hombres, en secreto",
+    "textoMdx": "El primer contingente de la Fuerza Expedicionaria Brasileña partió de Río el 2 de julio de 1944, unos cinco mil hombres, bajo secreto. Desembarcó en Nápoles el 16 de julio.\n\nEl equipamiento brasileño fue cambiado por estadounidense ya en Italia: uniformes, armamento, raciones. **Buena parte de la tropa recibió el material con el que combatiría después de haber llegado al teatro de operaciones**, y el entrenamiento de verdad ocurrió allí, entre una marcha y la siguiente.",
+    "imagem": {
+     "alt": "Soldados brasileños reunidos en Nápoles en 1944, con uniforme de campaña y equipo en el suelo.",
+     "legenda": "La Fuerza Expedicionaria Brasileña en Nápoles, 1944."
+    }
+   },
+   {
+    "titulo": "Monte Castello, cuatro veces",
+    "textoMdx": "La elevación dominaba la carretera a Bolonia, y la FEB atacó cuatro veces entre noviembre de 1944 y febrero de 1945. Las tres primeras fracasaron. La posición cayó el **21 de febrero de 1945**.\n\nEs el episodio que guarda la memoria del Ejército, y lo que la historiografía agrega es el costo del aprendizaje: los fracasos iniciales se debieron a reconocimiento insuficiente, artillería mal coordinada y tropa lanzada contra una posición preparada, en el invierno de los Apeninos, con equipamiento recibido pocas semanas antes.",
+    "imagem": {
+     "alt": "Soldados brasileños avanzando por terreno abierto y embarrado durante el asalto a Monte Castello, en el invierno italiano.",
+     "legenda": "Soldados de la FEB en el segundo asalto a Monte Castello, cerca de Torre Corneta, el 29 de noviembre de 1944: uno de los tres que fracasaron."
+    }
+   },
+   {
+    "rotulo": "abril de 1945",
+    "titulo": "Collecchio y Fornovo",
+    "textoMdx": "Entre el 26 y el 29 de abril de 1945 la FEB cercó en Collecchio y Fornovo di Taro lo que quedaba de las fuerzas alemanas e italianas que intentaban llegar al Po. La rendición se aceptó la mañana del 29 de abril: unos **quince mil hombres de una vez**, incluidas la 148.ª División de Infantería alemana y las divisiones italianas Bersaglieri y Monte Rosa.\n\nA lo largo de la campaña la FEB tomó unos veinte mil prisioneros. Fueron doscientos treinta y nueve días en la línea de frente, y cuatrocientos cincuenta y siete muertos.",
+    "imagem": {
+     "alt": "Soldado brasileño de espaldas, con la insignia de la serpiente fumando en el brazo, frente a una columna de prisioneros alemanes.",
+     "legenda": "Un soldado brasileño, con la insignia de la serpiente fumando, frente a prisioneros alemanes en Collecchio, el 29 de abril de 1945."
+    }
+   }
+  ],
+  "fecho": "*Dos cosas siguen en disputa, y una tercera no.*\n\n*La primera es la naturaleza de la equidistancia. Gerson Moura la lee como estrategia deliberada: el gobierno habría explotado la competencia entre Berlín y Washington para obtener de ambos lo que no conseguiría de ninguno. Ricardo Seitenfus ve menos cálculo y más afinidad real con los regímenes del Eje entre 1937 y 1939, con el giro produciéndose por presión y por oportunidad, no por plan. Ambas lecturas trabajan con los mismos documentos.*\n\n*La segunda es el peso militar de la FEB. Veinticinco mil hombres en un teatro de millones es una contribución pequeña, y la memoria institucional del Ejército la cuenta como epopeya. Ninguna de las dos descripciones está equivocada; miden cosas diferentes.*\n\n*Lo que no está en disputa es el efecto interno. Un régimen que había cerrado el Congreso, censuraba la prensa y encarcelaba opositores envió una tropa a luchar contra el fascismo en Europa —y la contradicción se dijo en voz alta en cuanto los soldados regresaron. El Estado Novo cayó en octubre de 1945, cinco meses después de Fornovo, y la [[br-republica-de-46|República de 1946]] comenzó allí.*"
+ }
+}

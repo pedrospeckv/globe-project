@@ -1,0 +1,29 @@
+{
+ "p:gnq-guine-espanhola": {
+  "rotulo": "Spanish Guinea",
+  "regime": "Spanish colony, the only African territory with Spanish as its official language",
+  "textoMdx": "Through the Treaty of El Pardo of 1778, Portugal cedes to Spain rights over the islands of the Gulf of Guinea and continental territorial claims — effective Spanish control was consolidated only gradually over the following century, with the island of Fernando Pó briefly leased to Britain as an antislavery naval base in the early 19th century.\n\nThe colony of Spanish Guinea, fully consolidated only around the start of the 20th century, remained administratively neglected even by the already modest standards of late Spanish colonialism.\n\nIndependence, achieved in October 1968 under Francisco Macías Nguema, made Equatorial Guinea the only African country with Spanish as its official language — a unique linguistic distinction that paradoxically survived the terror that followed almost immediately upon independence.",
+  "imagem": {
+   "alt": "Engraving of the coast and town of Santa Isabel, with canoes on the water, palm trees and buildings at the foot of a mountain.",
+   "legenda": "View of Santa Isabel, present-day Malabo, published in 1864 during the Spanish occupation of Fernando Pó."
+  }
+ },
+ "p:gnq-macias-nguema-terror": {
+  "rotulo": "Macías Nguema's terror",
+  "regime": "one of the most extreme and deadly regimes in post-colonial African history",
+  "textoMdx": "Francisco Macías Nguema quickly turns his government into one of the most extreme regimes ever documented in independent Africa — he formally bans the very word 'intellectual', closes all the country's churches and schools, and conducts a campaign of systematic terror against anyone suspected of opposition.\n\nHistorical estimates suggest that about a third of the Equatoguinean population died, was executed or fled into exile over the eleven years of his rule — a proportion of the population that placed the regime among the deadliest of the 20th century relative to the size of the country affected.\n\nMacías Nguema is overthrown, tried and executed by his own nephew, Teodoro Obiang Nguema Mbasogo, in a military coup in 1979 — closing one of the darkest chapters in the whole of post-colonial African political history.",
+  "imagem": {
+   "alt": "Official black-and-white portrait of Francisco Macías Nguema wearing a dark suit and tie.",
+   "legenda": "Francisco Macías Nguema in October 1968, shortly after being elected the first president of Equatorial Guinea."
+  }
+ },
+ "p:gnq-obiang-petroleo-atual": {
+  "rotulo": "The Obiang era and oil",
+  "regime": "presidential republic under prolonged personal rule, transformed by offshore oil wealth",
+  "textoMdx": "Teodoro Obiang Nguema has governed without interruption since 1979, making him one of the longest-serving heads of state in the contemporary world.\n\nMassive offshore oil discoveries in the 1990s transform small Equatorial Guinea into one of the highest per capita income economies in all of Africa — wealth that nonetheless remained extraordinarily concentrated in the Obiang family and its inner circle, leaving most of the population in persistent poverty despite favorable macroeconomic figures.\n\n**Obiang's son and vice president, Teodorín Obiang, faced corruption proceedings in France and the United States, including the court-ordered seizure of a luxury mansion in Malibu and a car collection valued at tens of millions of dollars, acquired with diverted public funds** — decades after the oil discovery, Equatorial Guinea remains, according to international human rights organizations, among the least transparent and most repressive states in the world.",
+  "imagem": {
+   "alt": "Teodoro Obiang and Luiz Inácio Lula da Silva shake hands in front of the flags of Equatorial Guinea and Brazil.",
+   "legenda": "Teodoro Obiang receives Lula in 2008, during the long presidency financed by oil production."
+  }
+ }
+}

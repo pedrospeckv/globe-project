@@ -1,0 +1,29 @@
+{
+ "p:mrt-colonizacao-francesa": {
+  "rotulo": "French colonization",
+  "regime": "protectorate, later a French colony over territory fragmented into rival emirates",
+  "textoMdx": "France establishes a protectorate in 1903 over territory until then divided among rival Berber and Arab emirates — Trarza, Brakna, Tagant, Adrar — with no prior unified political authority over the vast desert and semi-desert expanse that became Mauritania.\n\nThe colony, formalized in 1920 within French West Africa, receives minimal colonial investment in the face of an extremely sparse population and a desert environment hostile to conventional agricultural development.\n\nIndependence, obtained in November 1960 under Moktar Ould Daddah, creates a state deliberately conceived as a bridge between Arab-Berber North Africa and sub-Saharan Black Africa. This dual identity generated deep internal tension in the following decades.",
+  "imagem": {
+   "alt": "Aerial photograph from 1911 shows a large dune and the arid landscape near Atar, in Mauritania.",
+   "legenda": "An aerial view of Atar produced in 1911 records Mauritanian territory during the French colonial occupation."
+  }
+ },
+ "p:mrt-instabilidade-democracia-atual": {
+  "rotulo": "Instability and contemporary Mauritanian democracy",
+  "regime": "republic in transition, under successive coups and gradual institutional stabilization",
+  "textoMdx": "Ould Taya is deposed by a military coup in 2005, opening a brief and genuinely competitive democratic interlude. It was interrupted by a new coup led by Mohamed Ould Abdel Aziz in 2008, who later legitimized his rule through an election.\n\nAziz presided over a period of relative macroeconomic stability, even as questions of persistent slavery and ongoing ethnic tension continued to attract international human rights scrutiny. He left office in 2019 after two terms, respecting constitutional limits.\n\n**His chosen successor, Mohamed Ould Ghazouani, later allowed a judicial case for corruption to proceed against Aziz himself, his former political mentor — an unusual episode of accountability in the region** — Mauritania navigated the broader Sahel security crisis with relatively greater success than its direct neighbors in avoiding large-scale jihadist attacks, through proactive counterterrorism cooperation.",
+  "imagem": {
+   "alt": "Armed Mauritanian soldiers ride in the back of a pickup truck through the streets of Nouakchott after the 2008 coup.",
+   "legenda": "Soldiers patrol Nouakchott in August 2008, one day after the coup that interrupted the democratic transition."
+  }
+ },
+ "p:mrt-ould-daddah-golpes-militares": {
+  "rotulo": "Ould Daddah and the military coups",
+  "regime": "one-party republic, later successive military regimes under severe ethnic tension",
+  "textoMdx": "Ould Daddah attempts to annex part of Western Sahara after the Spanish withdrawal of 1975, in initial coordination with Morocco. The guerrilla war against the Polisario Front proved financially and militarily unsustainable, directly contributing to his overthrow in a military coup in 1978. Mauritania formally renounced its territorial claim in 1979.\n\nTension between the dominant Arab-Berber population, the so-called beidane, and Black African Mauritanian communities exploded into severe violence between 1989 and 1991, during a border crisis with Senegal. Thousands of Black Mauritanians were killed or expelled from the country, a national wound that remains largely unresolved decades later.\n\nMaaouya Ould Taya governed in an authoritarian manner between 1984 and 2005. In 2007, under his successors, Mauritania became one of the last countries in the world to formally criminalize slavery, a practice that human rights organizations document as persisting informally to this day, despite the legal prohibition.",
+  "imagem": {
+   "alt": "Black-and-white official portrait of Moktar Ould Daddah wearing a dark suit, tie and glasses.",
+   "legenda": "Moktar Ould Daddah in an official portrait of 1960 or 1961, at the beginning of his long government of independent Mauritania."
+  }
+ }
+}

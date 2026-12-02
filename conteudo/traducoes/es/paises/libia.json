@@ -1,0 +1,38 @@
+{
+ "p:lby-colonizacao-italiana": {
+  "rotulo": "Colonización italiana",
+  "regime": "colonia italiana, bajo una prolongada resistencia armada en Cirenaica",
+  "textoMdx": "Italia invade la Tripolitania y la Cirenaica otomanas en 1911, en la guerra ítalo-turca, e inicia una conquista mucho más prolongada y violenta de lo previsto. La resistencia encabezada por la orden religiosa senusí en Cirenaica, bajo el mando del maestro rural Omar Mukhtar, se mantuvo durante dos décadas.\n\nLa campaña italiana de pacificación de Cirenaica, entre 1923 y 1931, incluye la creación de campos de concentración que confinaron a buena parte de la población pastoril local. La mortandad que provocaron, según estiman los historiadores, redujo la población de la región en alrededor de un tercio, uno de los episodios coloniales más letales y menos reconocidos internacionalmente del siglo XX.\n\n**Omar Mukhtar es capturado y ejecutado públicamente en la horca en 1931, ante prisioneros reunidos a la fuerza para presenciar la escena. Pero décadas después se convirtió en símbolo nacional libio de la resistencia anticolonial, representado incluso en la moneda nacional.** La derrota italiana en la Segunda Guerra Mundial puso fin al dominio colonial en 1943, y dejó el territorio bajo administración militar británica y francesa hasta la independencia.",
+  "imagem": {
+   "alt": "Omar Mukhtar aparece sentado en el centro, rodeado de combatientes libios armados, en una fotografía en blanco y negro.",
+   "legenda": "Omar Mukhtar posa con combatientes de la resistencia contra la colonización italiana poco antes de su ejecución en 1931."
+  }
+ },
+ "p:lby-era-gaddafi": {
+  "rotulo": "Era de Muamar el Gadafi",
+  "regime": "dictadura personal bajo un sistema formalmente descrito como \"democracia directa de las masas\"",
+  "textoMdx": "El coronel Muamar el Gadafi depone al rey Idris en un golpe incruento en septiembre de 1969 e instaura, a lo largo de las décadas siguientes, un sistema político singular: la \"Yamahiriya\", supuestamente un gobierno directo de las masas a través de comités populares, pero que en la práctica fue una dictadura personal centrada por completo en su propia figura.\n\n**La Libia de Gadafi financia y apoya a decenas de movimientos revolucionarios y organizaciones armadas en todo el mundo, incluido el atentado contra el vuelo Pan Am 103 sobre Lockerbie, en Escocia, en 1988, que mata a 270 personas.** Esta implicación llevó a sanciones internacionales severas durante toda la década de 1990.\n\n**Gadafi renuncia formalmente a sus programas de armas de destrucción masiva en 2003, buscando un acercamiento a Occidente que le valió un alivio parcial de las sanciones. Pero las protestas de la Primavera Árabe de 2011 escalaron rápidamente hacia una guerra civil, con una intervención militar decisiva de la OTAN para la derrota de las fuerzas gubernamentales.** Gadafi fue capturado y muerto por combatientes rebeldes en octubre de 2011, tras 42 años ininterrumpidos en el poder.",
+  "imagem": {
+   "alt": "Muamar el Gadafi aparece con uniforme militar y gorra en una fotografía en blanco y negro.",
+   "legenda": "Muamar el Gadafi es fotografiado en 1972, tres años después del golpe que derrocó a la monarquía."
+  }
+ },
+ "p:lby-guerra-civil-fragmentacao-atual": {
+  "rotulo": "Guerra Civil y la fragmentación libia",
+  "regime": "Estado fragmentado entre gobiernos rivales apoyados por potencias extranjeras distintas",
+  "textoMdx": "La caída de Gadafi deja un vacío de poder que ninguna autoridad central logró llenar por completo. El país se fragmentó progresivamente entre múltiples gobiernos y milicias armadas rivales, sin que ninguna elección ni acuerdo político produjera la unificación.\n\n**La guerra civil iniciada en 2014 enfrenta, principalmente, a un gobierno con sede en Trípoli, reconocido internacionalmente y apoyado por Turquía, con las fuerzas del general Jalifa Haftar, con base en Bengasi y el este del país, apoyadas por Rusia, los Emiratos Árabes Unidos y Egipto.** La ofensiva de Haftar contra la propia Trípoli, entre 2019 y 2020, terminó en fracaso militar y en un alto el fuego negociado, sin resolver la división territorial de fondo.\n\n**El colapso de la presa de Derna, en septiembre de 2023, durante la tormenta Daniel, mata a miles de personas en pocas horas. Es un desastre que expone directamente el abandono de la infraestructura básica tras más de una década de conflicto y fragmentación institucional**, y el país sigue, más de una década después de la caída de Gadafi, sin un gobierno unificado ni una perspectiva clara de reunificación.",
+  "imagem": {
+   "alt": "Combatientes libios armados ocupan una calle durante un enfrentamiento entre edificios dañados.",
+   "legenda": "Las fuerzas revolucionarias enfrentan a partidarios de Gadafi en octubre de 2011, en los últimos días de la primera guerra civil."
+  }
+ },
+ "p:lby-independencia-monarquia-idris": {
+  "rotulo": "Independencia bajo el rey Idris",
+  "regime": "monarquía constitucional que unifica tres regiones históricamente distintas",
+  "textoMdx": "Libia se convierte en 1951 en el primer país que alcanza la independencia bajo los auspicios directos de las Naciones Unidas. Une Tripolitania, Cirenaica y Fezzan, tres regiones de trayectorias históricas distintas, bajo el rey Idris al-Senusi, líder religioso senusí y veterano de la resistencia anticolonial.\n\nEl descubrimiento de petróleo en cantidades comerciales, en 1959, transforma radicalmente las perspectivas de uno de los países más pobres del mundo. Sin embargo, esa riqueza repentina se concentró cada vez más visiblemente en manos de una élite reducida, lo que alimentó un resentimiento nacionalista y panarabista creciente contra una monarquía considerada demasiado cercana a Occidente.",
+  "imagem": {
+   "alt": "La portada de una revista muestra al rey Idris I con un traje tradicional blanco y gafas oscuras.",
+   "legenda": "El rey Idris I aparece en la portada de la revista Al Iza'a del 15 de agosto de 1965."
+  }
+ }
+}

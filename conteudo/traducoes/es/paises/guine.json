@@ -1,0 +1,38 @@
+{
+ "p:gin-conte-conde-golpes-atual": {
+  "rotulo": "De Conté a Condé: golpes y la democracia interrumpida",
+  "regime": "sucesivos regímenes militares y civiles autoritarios, interrumpidos por una breve democracia competitiva",
+  "textoMdx": "Lansana Conté toma el poder mediante un golpe militar pocos días después de la muerte de Sékou Touré y gobierna durante 24 años con una liberalización política cautelosa que nunca comprometió su propio dominio personal absoluto. Murió en el ejercicio del cargo en 2008.\n\nEl caos militar que siguió, bajo Moussa Dadis Camara, culminó en la masacre del estadio de Conakri, en septiembre de 2009, cuando tropas gubernamentales mataron y violaron públicamente a decenas de manifestantes opositores reunidos pacíficamente. Hubo más de ciento cincuenta muertos en un episodio ampliamente condenado a nivel internacional.\n\n**Alpha Condé ganó en 2010 la primera elección verdaderamente competitiva y democrática de la historia guineana, pero su propia búsqueda de un tercer mandato, mediante una reforma constitucional controvertida en 2020, provocó una represión e inestabilidad renovadas, que culminaron en el golpe militar encabezado por Mamady Doumbouya en septiembre de 2021**. El golpe depuso a Condé e instauró una junta militar de transición, cuyo cronograma de retorno al gobierno civil sigue siendo incierto.",
+  "imagem": {
+   "alt": "Alpha Condé y John Kerry se dan la mano ante las banderas de Guinea y de Estados Unidos.",
+   "legenda": "Alpha Condé se reúne con el secretario de Estado John Kerry en Washington en octubre de 2014."
+  }
+ },
+ "p:gin-guine-francesa": {
+  "rotulo": "Guinea Francesa",
+  "regime": "colonia francesa integrada en el África Occidental Francesa",
+  "textoMdx": "La colonia de la Guinea Francesa se consolida como parte del vasto África Occidental Francesa, con una economía orientada cada vez más a la extracción minera, sobre todo de bauxita, cuyas reservas resultaron ser de las mayores del mundo.\n\nAhmed Sékou Touré, descendiente directo del legendario resistente anticolonial Samori Turé, emerge como líder sindical y luego como nacionalista dominante en los años 1950, y articula un movimiento de independencia que se distinguió del resto de la África francesa.\n\nEn el histórico referéndum de 1958 sobre la Comunidad Francesa propuesta por el general De Gaulle, Guinea es el único territorio francés de África que vota «no». Sékou Touré declara públicamente que prefiere «la pobreza en libertad a la riqueza en la esclavitud», y Francia reacciona retirándose de forma abrupta, llevándose o destruyendo la documentación administrativa y la infraestructura antes de partir.",
+  "imagem": {
+   "alt": "Pabellón de la Guinea Francesa en la Exposición de 1900 presenta construcciones decoradas frente a visitantes.",
+   "legenda": "El pabellón de la Guinea Francesa en la Exposición Universal de París de 1900 reproducía viviendas atribuidas a la colonia."
+  }
+ },
+ "p:gin-imamado-futa-jalom": {
+  "rotulo": "Imamato de Futa Yalón",
+  "regime": "confederación teocrática islámica fula, entre los primeros Estados yihadistas de África Occidental",
+  "textoMdx": "Comunidades fulas musulmanas de las tierras altas de Futa Yalón se organizan, a partir de 1727, en una confederación teocrática que se convirtió en uno de los primeros Estados yihadistas exitosos de África Occidental, décadas antes de los movimientos yihadistas más famosos del siglo XIX en la región de Sokoto.\n\nEl poder político y religioso del imamato alterna entre dos linajes familiares rivales que se turnan en la suprema jefatura, el cargo de almamy. Este arreglo institucional preservó una estabilidad interna relativa durante más de un siglo.\n\nEl debilitamiento gradual por disputas sucesorias internas, combinado con la resistencia prolongada del vecino Samori Turé frente al avance colonial francés en la misma región, retrasó pero no impidió la conquista francesa definitiva del territorio, completada hacia la década de 1890.",
+  "imagem": {
+   "alt": "Página manuscrita en francés presenta líneas densas de texto y anotaciones del itinerario por Futa Yalón.",
+   "legenda": "Gaspard-Théodore Mollien registró en este manuscrito su viaje a Futa Yalón entre 1820 y 1821."
+  }
+ },
+ "p:gin-sekou-toure-totalitarismo": {
+  "rotulo": "Dictadura totalitaria de Sékou Touré",
+  "regime": "república socialista de partido único, bajo uno de los regímenes más represivos de la África poscolonial",
+  "textoMdx": "La independencia guineana de octubre de 1958, obtenida meses antes que la de cualquier otra colonia francesa africana, comienza bajo la promesa panafricanista y optimista de Sékou Touré. Esa promesa se transformó, a lo largo de 26 años ininterrumpidos en el poder, en uno de los regímenes más paranoicos y represivos de toda la África independiente.\n\nLa red de campos de prisión política del régimen, con el notorio campo Boiro a la cabeza, mató a decenas de miles de guineanos reales o supuestos opositores mediante purgas sucesivas, ejecuciones sumarias y tortura sistemática durante más de dos décadas.\n\nLa riqueza minera guineana, sobre todo la bauxita, fue mal administrada bajo una planificación económica centralizada e ineficiente. Sékou Touré murió súbitamente en 1984, durante un tratamiento médico en el extranjero, sin haber respondido nunca por décadas de represión sistemática.",
+  "imagem": {
+   "alt": "Ahmed Sékou Touré y John F. Kennedy caminan uno junto al otro por un pasillo de la Casa Blanca.",
+   "legenda": "Sékou Touré se reúne con John F. Kennedy en la Casa Blanca en octubre de 1962, durante su gobierno de partido único."
+  }
+ }
+}

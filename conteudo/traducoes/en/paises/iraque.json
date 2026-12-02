@@ -1,0 +1,38 @@
+{
+ "p:irq-era-saddam-hussein": {
+  "rotulo": "Saddam Hussein era",
+  "regime": "single-party dictatorship under absolute personal rule",
+  "textoMdx": "Saddam Hussein formally assumes the presidency in 1979 and invades Iran the following year, starting an eight-year war that killed hundreds of thousands of people without altering the borders between the two countries — during the conflict, Iraqi forces repeatedly used chemical weapons, including against the Iraqi Kurdish population itself, culminating in the Halabja massacre, in 1988, which killed thousands of Kurdish civilians in a single gas attack.\n\nThe invasion of Kuwait, in August 1990, prompts the formation of an international coalition led by the United States that expels Iraqi forces in February 1991 — the Gulf War, followed by more than a decade of devastating economic sanctions imposed by the UN, which impoverished the Iraqi population without toppling the regime.\n\nThe invasion led by the United States, in March 2003, on the never-confirmed claim of weapons of mass destruction, topples Saddam Hussein within weeks — captured months later, he was tried and executed by an Iraqi court in 2006, shortly before the country plunged into devastating sectarian violence.",
+  "imagem": {
+   "alt": "Saddam Hussein appears seated, wearing a dark suit and tie, in a black-and-white photograph.",
+   "legenda": "Saddam Hussein photographed in 1980, at the start of his presidency and of the war against Iran."
+  }
+ },
+ "p:irq-mandato-britanico-reino": {
+  "rotulo": "British Mandate and the Kingdom of Iraq",
+  "regime": "British mandate, then Hashemite monarchy under continuing British influence",
+  "textoMdx": "Modern Iraq is born from the British administrative merger of three former Ottoman provinces — Mosul, Baghdad and Basra — artificially united under a British mandate approved by the League of Nations in 1920, with no direct political continuity with the ancient Mesopotamian civilisations that the territory had sheltered millennia before.\n\nBritain installs Faisal, a Hashemite prince recently expelled from Syria by the French, as king in 1921 — an arrangement that preserves substantial British influence even after formal independence, obtained in 1932 through a treaty that maintains British military bases and transit rights.\n\n**A pro-Axis coup led by Rashid Ali al-Gaylani, in 1941, seeking to break British influence during the Second World War, is quickly crushed by direct British military intervention** — an episode that revealed the real limits of Iraqi sovereignty under the Hashemite monarchy, whose end came through a bloody coup in 1958.",
+  "imagem": {
+   "alt": "King Faisal II appears in a formal portrait, wearing military uniform, sash and decorations.",
+   "legenda": "Portrait of King Faisal II, the last Hashemite monarch of Iraq, produced before the July 1958 revolution."
+  }
+ },
+ "p:irq-ocupacao-guerra-civil-atual": {
+  "rotulo": "American occupation, civil war and post-Saddam Iraq",
+  "regime": "American military occupation, then a fragile parliamentary republic under growing Iranian influence",
+  "textoMdx": "The American occupation completely dismantles the Baathist state apparatus, including the dissolution of the Iraqi army — a decision that left hundreds of thousands of armed and unemployed men, directly fuelling the Sunni insurgency that followed and the sectarian violence between Shias and Sunnis that peaked between 2006 and 2008.\n\n**The power vacuum and Sunni resentment at the new political order, dominated by Shias, allow the rise of the Islamic State, which captures Mosul and vast areas of northern and western Iraq in 2014, declaring a territorial caliphate** — defeated only in 2017 after a prolonged military campaign with international air support, leaving cities such as Mosul almost completely destroyed.\n\n**The protests of October 2019, mobilising mainly young Shias against endemic corruption and excessive Iranian influence over Iraqi politics, are suppressed with hundreds dead** — decades after the American invasion, Iraq remains a fragile formal democracy, marked by a system of sectarian power-sharing and deep Iranian influence over the militias and dominant political parties.",
+  "imagem": {
+   "alt": "A statue of Saddam Hussein leans, tied to a military vehicle, before a crowd in Firdos Square.",
+   "legenda": "The statue of Saddam Hussein is toppled in Firdos Square, Baghdad, on 9 April 2003."
+  }
+ },
+ "p:irq-republica-golpes-sucessivos": {
+  "rotulo": "Republic and successive coups",
+  "regime": "unstable republic, subject to successive military and party coups",
+  "textoMdx": "The Revolution of 14 July 1958, led by General Abd al-Karim Qasim, executes King Faisal II and the entire royal family, ending the Hashemite monarchy amid broad popular support — but Qasim himself is deposed and killed in a new coup in 1963.\n\n**The Ba'ath Party, a Pan-Arabist socialist ideology, takes power definitively through a coup in 1968, after an earlier failed attempt in 1963**, consolidating a single-party structure that dominated Iraqi politics for the following four decades, under centralised leadership built around Saddam Hussein, vice-president since 1968 and the real power behind the throne.",
+  "imagem": {
+   "alt": "Abd al-Karim Qasim appears in military uniform and beret in a black-and-white portrait.",
+   "legenda": "Abd al-Karim Qasim is pictured in 1959, a year after the coup that overthrew the Iraqi monarchy."
+  }
+ }
+}

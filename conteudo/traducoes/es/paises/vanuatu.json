@@ -1,0 +1,20 @@
+{
+ "p:vut-condominio-anglo-frances": {
+  "rotulo": "Condominio anglo-francés de las Nuevas Hébridas",
+  "regime": "condominio colonial dual, con administraciones británica y francesa paralelas sobre el mismo territorio",
+  "textoMdx": "Gran Bretaña y Francia establecen en 1906 un arreglo colonial extraordinariamente inusual sobre el archipiélago de las Nuevas Hébridas: dos administraciones paralelas y plenamente separadas, cada una con sus propios tribunales, fuerza policial y moneda para sus respectivos ciudadanos. Los contemporáneos lo llamaron \"Pandemonio\" por la confusión administrativa que resultaba.\n\nLa población melanesia nativa permanece durante décadas en un limbo jurídico peculiar dentro de ese sistema. Técnicamente carece de ciudadanía de ambas potencias coloniales, y puede optar por someterse a la jurisdicción británica o francesa, o permanecer bajo el derecho consuetudinario local.\n\nEl movimiento cultual John Frum, surgido en la isla de Tanna a partir de la década de 1930, combina profecías milenaristas locales con la expectativa del regreso mesiánico de una figura asociada a Estados Unidos. Es un fenómeno religioso que sobrevivió a la independencia y mantiene seguidores activos, incluido un partido político propio, hasta hoy.\n\nLa breve rebelión conocida como \"Guerra del Coco\", encabezada por Jimmy Stevens en la isla Espíritu Santo poco antes de la independencia formal, en 1980, fue suprimida con el apoyo de tropas de la vecina Papúa Nueva Guinea.",
+  "imagem": {
+   "alt": "Tapa marrón del libro France and England in the New Hebrides, con el subtítulo The Anglo-French Condominium.",
+   "legenda": "Libro de Edward Jacomb publicado en 1914 sobre el condominio anglo-francés en las Nuevas Hébridas."
+  }
+ },
+ "p:vut-independencia-atual": {
+  "rotulo": "Vanuatu independiente",
+  "regime": "república parlamentaria",
+  "textoMdx": "La independencia plena, obtenida en julio de 1980, unifica por primera vez bajo una sola administración el archipiélago antes dividido entre dos potencias coloniales rivales. La nueva nación enfrentó décadas de inestabilidad política, con cambios frecuentes de gobierno, aunque sin violencia armada significativa.\n\nLa extrema vulnerabilidad de Vanuatu a ciclones, terremotos y erupciones volcánicas —el país ocupa de manera constante los primeros puestos en los índices globales de riesgo ante desastres naturales— culmina con el ciclón Pam, en 2015, de categoría máxima, que devastó la infraestructura y dejó a decenas de miles de personas sin hogar.\n\n**Vanuatu lidera, junto con otras pequeñas naciones insulares del Pacífico, una iniciativa diplomática internacional que dio como resultado, en 2023, una resolución de la Asamblea General de la ONU que solicita una opinión consultiva a la Corte Internacional de Justicia sobre las obligaciones jurídicas de los Estados frente al cambio climático.** Es un protagonismo diplomático desproporcionado al tamaño del país, que refleja la urgencia existencial que la crisis climática representa para las naciones insulares de baja altitud.",
+  "imagem": {
+   "alt": "Formaciones militares y civiles alineadas en un campo de césped, frente a un pabellón y una zona arbolada.",
+   "legenda": "Celebración del Día de la Independencia de Vanuatu en Port Vila, en 2010."
+  }
+ }
+}

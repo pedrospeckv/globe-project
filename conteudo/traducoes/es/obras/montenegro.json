@@ -1,0 +1,36 @@
+{
+ "o:mne-1494-oktoih-prvoglasnik": {
+  "titulo": "Oktoih prvoglasnik",
+  "autor": "monje Makarije, con el taller de Đurađ Crnojević",
+  "textoMdx": "Libro de oficios litúrgicos del primer tono, concluido el 4 de enero de 1494 y considerado el primer libro impreso en cirílico en el sureste de Europa. El taller se vinculó a Đurađ Crnojević, señor de Zeta. Parte de la impresión pudo hacerse en Venecia, y sigue discutiéndose si el lugar fue Obod o Cetinje."
+ },
+ "o:mne-1845-luca-mikrokozma": {
+  "titulo": "Luča mikrokozma",
+  "autor": "Petar II Petrović-Njegoš",
+  "textoMdx": "Poema filosófico-religioso escrito por el príncipe-obispo de Montenegro, territorio todavía bajo soberanía otomana. Salió en 1845, antes de Gorski vijenac, y une la fe ortodoxa con la pregunta por el mal y el destino humano.",
+  "imagem": {
+   "alt": "Portada de la primera edición de «Luča mikrokozma», de Petar II Petrović-Njegoš, en cirílico",
+   "legenda": "Portada de la primera edición (Belgrado, 1845)."
+  }
+ },
+ "o:mne-1847-gorski-vijenac": {
+  "titulo": "Gorski vijenac",
+  "autor": "Petar II Petrović-Njegoš",
+  "textoMdx": "Poema dramático en decasílabos sobre el exterminio de los convertidos al islam en Montenegro a comienzos del siglo XVIII, episodio que los historiadores tratan como en buena parte legendario. Salió en Viena en 1847 y convirtió la lucha contra el dominio otomano en el eje de la identidad montenegrina."
+ },
+ "o:mne-1901-exemplos-de-humanidade": {
+  "titulo": "Primjeri čojstva i junaštva",
+  "autor": "Marko Miljanov",
+  "textoMdx": "Salió en Belgrado en 1901, después de la muerte de Marko Miljanov, jefe del clan Kuči, que había aprendido a escribir ya tarde. Reúne casos de honor y valentía de los montañeses en las guerras del principado contra los otomanos."
+ },
+ "o:mne-1957-montanha-dos-gritos": {
+  "titulo": "Lelejska gora",
+  "autor": "Mihailo Lalić",
+  "textoMdx": "Novela de 1957, reescrita en 1962, sobre la guerra en la montaña entre partisanos y chetniks después del levantamiento de 1941 contra la ocupación italiana. Mihailo Lalić nació en Trepča, en el noreste de Montenegro, y convirtió ese conflicto en el centro de su prosa."
+ },
+ "o:mne-2002-privatna-galerija": {
+  "titulo": "Privatna galerija",
+  "autor": "Balša Brković",
+  "textoMdx": "Novela de Balša Brković, autor montenegrino nacido en Titogrado, publicada en 2002, cuando Montenegro todavía compartía la federación con Serbia. La crítica suele leerla como señal de una generación que empezó a cuestionar los modelos tradicionales de la ficción en el país."
+ }
+}

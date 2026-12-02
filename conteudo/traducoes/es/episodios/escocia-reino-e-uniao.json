@@ -1,0 +1,82 @@
+{
+ "ep:escocia-reino-e-uniao": {
+  "titulo": "Reino, Unión y la vuelta del parlamento",
+  "subtitulo": "Ochocientos cincuenta años de reino soberano, tres siglos de unión — y un derecho, una iglesia y una escuela que nunca se fundieron con los ingleses.",
+  "abertura": "Escocia no es una región del Reino Unido que ganó autonomía en 1999. Es un Estado que existió por cuenta propia desde mediados del siglo IX hasta 1707, que entró en la unión por tratado y no por conquista, y que negoció en ese tratado la preservación de las tres instituciones que definen la vida cotidiana de un país: el derecho, la iglesia y la escuela.\n\nPor eso, tras trescientos años dentro de otro Estado, todavía existe un sistema jurídico escocés con categorías propias, una iglesia nacional distinta de la anglicana y un sistema educativo separado. Y por eso la devolución de 1999 devolvió un parlamento a un lugar que ya había tenido uno.",
+  "blocos": [
+   {
+    "rotulo": "h. 750–1058",
+    "titulo": "De los pictos a Alba",
+    "textoMdx": "El norte de la isla estaba dividido entre pictos, escotos de Dál Riata, britones y nórdicos. La fusión de los dos primeros en un reino llamado **Alba**, tradicionalmente atribuida a Cináed mac Ailpín hacia 843, produjo el núcleo de lo que sería Escocia, y la arqueología sugiere un proceso más lento y menos heroico que la lista de reyes.\n\nLo que quedó de ese mundo es sobre todo eclesiástico y portátil: relicarios, piedras talladas y manuscritos. La iglesia era la única institución con escritura continua, y por eso de ella viene casi todo el registro.",
+    "imagem": {
+     "alt": "Pequeño relicario en forma de casa, hecho de madera revestida de placas de plata y bronce con entrelazados grabados, expuesto en una vitrina de museo.",
+     "legenda": "El relicario de Monymusk, hecho hacia 750. El objeto es del período; la fotografía es de 2013, la misma regla del pergamino de la Carta Magna en el acervo. Mide doce centímetros y se llevaba al frente del ejército: el relicario servía de bandera antes de que existiera la bandera."
+    }
+   },
+   {
+    "titulo": "Las Guerras de Independencia",
+    "textoMdx": "Eduardo I de Inglaterra fue invitado a arbitrar una sucesión disputada en 1291 y usó el arbitraje para reclamar la soberanía feudal. La guerra que siguió produjo a William Wallace, Robert Bruce y, en 1314, la victoria de Bannockburn.\n\nPero el documento que quedó es de 1320. **La Declaración de Arbroath** es una carta al papa que argumenta la independencia escocesa, y lo que la vuelve inusual no es la petición: es la justificación. Dice que los barones hicieron rey a Robert y que, si él se sometía a los ingleses, ellos lo deponían y elegían a otro. En 1320, afirmar que la autoridad del rey proviene de la comunidad del reino y puede ser retirada por ella es un argumento lo bastante raro como para seguir citándose.",
+    "imagem": {
+     "alt": "Documento medieval en pergamino cubierto de escritura latina, con decenas de sellos de cera colgados de cintas en el borde inferior.",
+     "legenda": "La Declaración de Arbroath, 1320. Los sellos colgados en el borde son la firma: cerca de cincuenta barones pusieron cada uno el suyo, para que el papa viera que no era la carta de un solo hombre."
+    }
+   },
+   {
+    "titulo": "La Reforma y la reina que perdió el trono",
+    "textoMdx": "El parlamento escocés rompió con Roma en 1560 y adoptó una reforma **presbiteriana**, sin obispos. Es una diferencia que no es de detalle: la iglesia pasó a ser gobernada por asambleas de ministros y ancianos elegidos, y esa estructura se volvió una escuela de política representativa paralela al Estado.\n\nEl plan de John Knox preveía una escuela en cada parroquia, y aunque la ejecución llevó siglos, la alfabetización escocesa quedó por encima del promedio europeo. María Estuardo, católica y criada en Francia, regresó para reinar sobre un país que acababa de volverse protestante; perdió el trono en 1567, huyó a Inglaterra y pasó diecinueve años presa antes de ser ejecutada.",
+    "imagem": {
+     "alt": "Retrato de María, reina de los escoceses, con velo blanco y vestido oscuro bordado, sobre un fondo liso.",
+     "legenda": "María Estuardo en 1578, en cautiverio inglés. Es uno de los llamados retratos de Sheffield, pintados durante los diecinueve años de prisión: la imagen de una reina que ya no reinaba, hecha mientras ella aún estaba viva."
+    }
+   },
+   {
+    "titulo": "Dos coronas, un rey, dos Estados",
+    "textoMdx": "Isabel I murió sin herederos y el trono inglés recayó en Jacobo VI de Escocia, que también se volvió Jacobo I de Inglaterra. **Fue el rey el que cambió de país, no los países los que se fusionaron**: durante un siglo más Escocia e Inglaterra mantuvieron parlamentos separados, leyes separadas, iglesias separadas y hasta guerras entre sí.\n\nJacobo quiso la unión plena y el parlamento inglés la rechazó. El siglo que siguió fue de fricción (guerras civiles, los Covenanters, la ocupación de Cromwell) bajo un monarca común que gobernaba desde Londres y volvió a Escocia una sola vez en veintidós años.",
+    "imagem": {
+     "alt": "Pintura barroca alegórica en la que figuras coronadas y un niño desnudo están rodeados de putti, con dos coronas que se unen en lo alto.",
+     "legenda": "Rubens pintó la Unión de las Coronas hacia 1632 como alegoría encargada para el techo de Whitehall. Es propaganda dinástica hecha dentro del período: el cuadro presenta como consumado un matrimonio político que el parlamento inglés había rechazado."
+    }
+   },
+   {
+    "titulo": "Darién y el precio de la Unión",
+    "textoMdx": "En 1698 Escocia apostó el ahorro nacional a una colonia propia en el istmo de Panamá. La Compañía de Escocia reunió una suma que, según las estimaciones, equivalía a buena parte del capital líquido disponible en el país. **La colonia de Darién murió de fiebre, hambre y bloqueo en dos años**, y se llevó consigo la fortuna de buena parte de la nobleza y de la burguesía mercantil.\n\nLa Unión de 1707 se negoció en ese contexto: los artículos incluían una indemnización en dinero a los inversores arruinados. Robert Burns escribiría después que Escocia fue «comprada y vendida por oro inglés». El tratado también **preservó expresamente el derecho escocés, los tribunales y la Iglesia de Escocia**, y por eso la unión borró el parlamento sin borrar las instituciones.",
+    "imagem": {
+     "alt": "Volumen manuscrito encuadernado en pergamino, abierto, con los artículos del tratado en escritura cursiva y firmas al pie.",
+     "legenda": "Los Artículos de la Unión, acordados por los comisarios nombrados por la reina Ana y fechados el 28 de enero de 1707. El volumen está firmado y sellado: el fin de un Estado registrado ante escribano."
+    }
+   },
+   {
+    "titulo": "Culloden y el desmantelamiento de los clanes",
+    "textoMdx": "El último intento jacobita de recuperar el trono para los Estuardo llegó a doscientos kilómetros de Londres antes de retroceder. En abril de 1746, en el descampado de Culloden, el ejército gubernamental deshizo en menos de una hora a una fuerza exhausta y mal posicionada.\n\nLo que vino después importa más que la batalla. El Acta de Proscripción desarmó a las Tierras Altas (Highlands), prohibió el tartán fuera del ejército y desmanteló las jurisdicciones hereditarias de los jefes de clan. **La relación de parentesco entre jefe y clan se volvió una relación de propietario y arrendatario**, y es esa conversión la que hace posible, medio siglo después, vaciar los valles.",
+    "imagem": {
+     "alt": "Pintura al óleo de combate cuerpo a cuerpo entre soldados de casaca roja con bayonetas y hombres de tartán con espadas y escudos redondos.",
+     "legenda": "Morier pintó la escena poco después de la batalla y, según la tradición del cuadro, usó prisioneros jacobitas como modelos para las figuras de tartán. Es una reconstrucción hecha en caliente, encargada por el bando que venció."
+    }
+   },
+   {
+    "rotulo": "h. 1740–1800",
+    "titulo": "La Ilustración escocesa",
+    "textoMdx": "Un país pequeño, recién privado de parlamento propio y sin capital política, produjo en dos generaciones a David Hume, Adam Smith, Adam Ferguson, Joseph Black y James Hutton. La explicación más aceptada la vincula con las instituciones que la Unión preservó: **cinco universidades para una población de poco más de un millón**, frente a dos en toda Inglaterra, y una red parroquial de escuelas heredada de la Reforma.\n\nEdimburgo ganó en ese período la Ciudad Nueva, trazada en cuadrícula a partir de 1767: una ciudad construida a propósito para una sociedad que se veía a sí misma como moderna.",
+    "imagem": {
+     "alt": "Retrato al óleo de David Hume, con casaca roja bordada con galones dorados y sombrero, sentado de tres cuartos.",
+     "legenda": "David Hume por Allan Ramsay, 1754: pintado por un amigo, en el año en que Hume publicaba el primer volumen de su *Historia de Inglaterra*. El filósofo nunca logró una cátedra en ninguna de las universidades escocesas: fue vetado por sospecha de ateísmo."
+    }
+   },
+   {
+    "rotulo": "h. 1780–1880",
+    "titulo": "Los desalojos de las Tierras Altas (Highland Clearances)",
+    "textoMdx": "A lo largo de un siglo, poblaciones enteras de las Tierras Altas y de las islas fueron removidas de las tierras que ocupaban desde hacía generaciones, para dar lugar a la cría de ovejas, más rentable por acre que la gente. Los desalojos fueron legales: los jefes de clan se habían convertido en propietarios con título, y los arrendatarios sin contrato escrito no tenían nada que oponer.\n\nParte de los desalojados fue a la costa a recoger algas, parte a las ciudades industriales del sur, parte a Canadá, Australia y Nueva Zelanda. **La demografía de las Tierras Altas nunca se recuperó**, y el gaélico, que era la lengua de la región, entró en un declive del que no volvió: hoy lo habla cerca del 1 % de la población escocesa.\n\nLa resistencia llegó tarde y venció en parte. La Guerra de los Crofters, en los años 1880, arrancó una ley de seguridad de tenencia que todavía rige."
+   },
+   {
+    "rotulo": "1997–hoy",
+    "titulo": "La devolución y el referéndum",
+    "textoMdx": "Un referéndum en 1979 aprobó la devolución por mayoría simple y aun así no llegó: una enmienda exigía el 40 % del electorado total, y la abstención hizo fracasar el resultado. Solo en 1997 un nuevo referéndum aprobó con holgura, y el **Parlamento Escocés reabrió en 1999, tras 292 años cerrado.**\n\nEl diseño escocés es más fuerte que el galés: la ley de 1998 dio al parlamento competencia sobre todo lo que no estuviera expresamente reservado a Westminster, lo inverso de una lista de poderes concedidos.\n\nEl referéndum de independencia de 2014 tuvo una participación de casi el 85 % y terminó 55 % a 45 % a favor de permanecer. El resultado no cerró la cuestión: dos años después, el Brexit fue aprobado en el Reino Unido mientras Escocia votaba 62 % por permanecer en la Unión Europea, y el argumento de que las circunstancias cambiaron sostiene la disputa hasta hoy.",
+    "imagem": {
+     "alt": "Edificio contemporáneo de formas irregulares en hormigón, acero y roble, con paneles salientes en la fachada, al pie de una ladera verde.",
+     "legenda": "El edificio del Parlamento Escocés en Holyrood, inaugurado en 2004. Costó unas diez veces el presupuesto inicial y se convirtió en escándalo nacional, pero es la sede de una institución que pasó 292 años sin existir."
+    }
+   }
+  ],
+  "fecho": "Lo que Escocia guardó dentro de la unión no fue folclore: fue un sistema jurídico con categorías propias, una iglesia nacional distinta y una escuela separada. Por eso la devolución pudo restaurar un parlamento en lugar de inventar uno, y por eso la pregunta sobre la independencia, a diferencia de lo que ocurre en la mayor parte de los regionalismos europeos, se discute en términos de tratado y no de secesión."
+ }
+}

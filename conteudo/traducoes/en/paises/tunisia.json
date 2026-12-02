@@ -1,0 +1,47 @@
+{
+ "p:tun-cartago": {
+  "rotulo": "Carthage",
+  "regime": "Phoenician city-state, later a Mediterranean power rival to Rome",
+  "textoMdx": "Phoenician colonists found Carthage, traditionally in 814 BC, on the site of present-day Tunis. Over the following centuries the city became the greatest commercial and naval power of the western Mediterranean, controlling trade routes that stretched from Spain to Sicily.\n\n**The Punic Wars against Rome, fought between 264 and 146 BC in three successive conflicts, include Hannibal’s legendary crossing of the Alps with war elephants in 218 BC, and notable Carthaginian victories such as Cannae.** In the end, however, Roman superiority in resources and resilience prevailed.\n\n**The Third Punic War ends in 146 BC with the total destruction of Carthage by Roman legions. The city is burned, its population enslaved or dispersed, and the territory transformed into a Roman province,** definitively ending Carthaginian sovereignty over the region.",
+  "imagem": {
+   "alt": "Gold Carthaginian coin with a profile female head and a horse in relief on the reverse.",
+   "legenda": "Gold half-shekel of Carthage minted between 241 and 238 BC."
+  }
+ },
+ "p:tun-dinastias-islamicas-medievais": {
+  "rotulo": "Medieval Islamic dynasties",
+  "regime": "successive Islamic dynasties, with varying degrees of autonomy from the central caliphates",
+  "textoMdx": "The Arab general Uqba ibn Nafi founds Kairouan in 670. It became one of the holiest cities of Sunni Islam and the base of the Arab conquest of all of North Africa. The city preserved religious prestige well beyond its political role.\n\nThe Aghlabid dynasty, from 800, governs with growing autonomy from central Abbasid authority and conquers Byzantine Sicily. Meanwhile, the Fatimid dynasty, which originates in Tunisia before conquering Egypt in 969, leaves as its legacy the foundation of religious and commercial institutions.\n\nThe Hafsid dynasty, established in 1229 with its capital at Tunis, governs for more than three centuries, a period of relative stability and Mediterranean commercial prosperity. It ends only with the Ottoman conquest of 1574, which definitively integrated Tunisia into the Turkish imperial system.",
+  "imagem": {
+   "alt": "Two faces of a silver dirham covered with concentric Arabic inscriptions.",
+   "legenda": "Aghlabid dirham of Ibrahim ibn al-Aghlab, produced in the early 9th century."
+  }
+ },
+ "p:tun-independencia-bourguiba-ben-ali": {
+  "rotulo": "Independence under Bourguiba and Ben Ali",
+  "regime": "presidential republic with a dominant party",
+  "textoMdx": "Habib Bourguiba, the first president of independent Tunisia, carries out social reforms that were remarkably progressive by regional standards. The Personal Status Code of 1956 abolishes polygamy and grants women broad legal rights, making Tunisia a secular pioneer in the Arab world.\n\nBourguiba declares himself president for life in 1975, consolidating an increasingly authoritarian personal rule that lasted more than thirty years. He is deposed in 1987 by his prime minister, Zine El Abidine Ben Ali, in a “medical coup” that declares him mentally unfit to govern.\n\nBen Ali governed for more than two additional decades under an equally authoritarian regime, marked by extensive corruption associated with the family of his second wife, Leila Trabelsi. He was ousted by the popular uprising of December 2010 and January 2011.",
+  "imagem": {
+   "alt": "Habib Bourguiba greets a group of women gathered in the Bardo Palace.",
+   "legenda": "Habib Bourguiba at the Bardo Palace on 25 July 1957, the day the republic was proclaimed."
+  }
+ },
+ "p:tun-primavera-arabe-democracia-atual": {
+  "rotulo": "Arab Spring and Tunisian democracy",
+  "regime": "democratic republic, with a recent authoritarian setback under expanded presidential powers",
+  "textoMdx": "The self-immolation of the street vendor Mohamed Bouazizi, in December 2010, in protest against the arbitrary confiscation of his merchandise by local authorities, triggers the Jasmine Revolution, which brings down Ben Ali within weeks. The episode inspired, almost immediately, similar uprisings throughout the Arab world.\n\n**Tunisia became the only successful democratic transition among all the countries hit by the Arab Spring, with a new constitution approved in 2014 and successive competitive elections.** The Tunisian National Dialogue Quartet, a coalition of civil society organizations that mediated the transition, received the Nobel Peace Prize in 2015.\n\n**President Kais Saied, elected in 2019, suspends parliament and concentrates extraordinary executive powers from July 2021, promulgating a new constitution in 2022 that consolidates a far more centralized presidential system.** This setback worried international observers as a significant reversal of the only clear success story of democracy in the Arab Spring.",
+  "imagem": {
+   "alt": "Tunisian demonstrators occupy an avenue with posters and national flags.",
+   "legenda": "Demonstration of the Tunisian Revolution on 20 January 2011."
+  }
+ },
+ "p:tun-tunisia-otomana-protetorado-frances": {
+  "rotulo": "Ottoman Tunisia and the French protectorate",
+  "regime": "Ottoman regency under a hereditary local dynasty, later a French protectorate",
+  "textoMdx": "The Husainid dynasty, established in 1705 under nominal Ottoman suzerainty, governs Tunisia with substantial internal autonomy. In 1861 the country promulgates one of the first written constitutions in the entire Arab and Islamic world, though it was short-lived.\n\nThe Tunisian public debt crisis, exploited by European creditors throughout the 19th century, leads to French military intervention and to the Treaty of Bardo, of 1881, which establishes a French protectorate. This arrangement preserved the bey as nominal sovereign under effective French administrative control.\n\nThe nationalist movement, articulated from the early 20th century by the Destour Party and then by the Neo-Destour of Habib Bourguiba from 1934, conducts an organized and relatively disciplined campaign for independence. Independence was ultimately obtained in 1956 through negotiation rather than prolonged armed confrontation.",
+  "imagem": {
+   "alt": "Group of Tunisian Jewish men and boys poses in a street in front of light-colored buildings.",
+   "legenda": "Jewish community of Tunis photographed around 1900, during the French protectorate."
+  }
+ }
+}

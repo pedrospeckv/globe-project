@@ -22,7 +22,7 @@ import { livroDoFrontmatter } from "../lib/conteudo/frontmatter";
  */
 
 const COMMIT_ANTES = "709f5ab^";
-const DESTINO = path.join(process.cwd(), "conteudo", "notas");
+const DESTINO = path.join(process.cwd(), "conteudo", "privado", "notas");
 
 function corpoAntigo(id: string): string | undefined {
   try {

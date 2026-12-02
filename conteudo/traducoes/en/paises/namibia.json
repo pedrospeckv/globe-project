@@ -1,0 +1,38 @@
+{
+ "p:nam-africa-do-sudoeste-alema-genocidio": {
+  "rotulo": "German South West Africa and the genocide",
+  "regime": "German colony, site of the first formally recognized genocide of the 20th century",
+  "textoMdx": "Germany colonizes the territory from 1884, naming it German South West Africa. Within two decades, this administration became the scene of one of the darkest episodes of European colonialism.\n\nThe Herero and Nama revolt of 1904, against the confiscation of land and cattle, is met by the German general Lothar von Trotha with an explicit order of extermination. German soldiers pursue survivors into the Omaheke desert, denying them access to water, while thousands more die in concentration camps, including Shark Island.\n\nHistorical estimates suggest that up to 80% of the Herero population and a large part of the Nama population were exterminated between 1904 and 1908. Historians identify this episode as the first genocide of the 20th century, and Germany itself formally recognized it as such only in 2021, more than a century after the events.",
+  "imagem": {
+   "alt": "Herero and Nama prisoners sit on the ground under guard during the German colonial war.",
+   "legenda": "Herero and Nama prisoners photographed in August 1904 during the war and genocide carried out by Germany."
+  }
+ },
+ "p:nam-guerra-independencia": {
+  "rotulo": "War of Independence",
+  "regime": "territory under illegal South African occupation, in a prolonged war of liberation",
+  "textoMdx": "The South West Africa People's Organization (SWAPO) launches an armed struggle for independence in 1966. This conflict became intertwined with the Angolan Civil War over the following two decades.\n\nSouth African and Cuban-Angolan forces clashed directly on Angolan territory throughout the conflict. The Battle of Cuito Cuanavale, in 1987–1988, is cited as a factor that accelerated Namibian independence and the negotiation process that led to the end of South African apartheid.\n\nA UN-supervised transition leads to full, internationally recognized independence in March 1990, under founding president Sam Nujoma. Namibia became one of the last African territories to attain full sovereignty.",
+  "imagem": {
+   "alt": "Soldiers unload pallets of supplies from a large C-5B aircraft at a logistics base in Namibia.",
+   "legenda": "A C-5B carries Finnish UN troops and supplies to Namibia in April 1989 during the transition to independence."
+  }
+ },
+ "p:nam-independencia-swapo-atual": {
+  "rotulo": "Independence under continuous SWAPO dominance",
+  "regime": "democratic republic, under uninterrupted electoral dominance by a single party since independence",
+  "textoMdx": "Namibian independence brings stability and peace, with SWAPO maintaining uninterrupted electoral dominance since 1990, although within a multiparty democratic structure.\n\nLand reform remains a politically sensitive question decades after independence, given the disproportionate ownership of commercial farmland, which is still concentrated among the minority of German descent.\n\nIn 2021, Germany formally recognized the Herero and Nama genocide of the early 20th century, offering a development package of 1.1 billion euros over several decades. Descendant Herero and Nama communities criticized this acknowledgment and reparation as belated and financially insufficient, and as made without adequate consultation with the communities directly affected by the original genocide.",
+  "imagem": {
+   "alt": "Sam Nujoma wears a dark suit and tie, speaking before microphones at an official ceremony.",
+   "legenda": "Sam Nujoma, first president of independent Namibia, photographed in November 2003."
+  }
+ },
+ "p:nam-mandato-sul-africano-apartheid": {
+  "rotulo": "South African Mandate and the extension of apartheid",
+  "regime": "territory conquered by South Africa, then administered under mandate and prolonged illegal occupation",
+  "textoMdx": "South Africa conquers the territory during the First World War in 1915, receiving a formal League of Nations mandate over it in 1920. South Africa never fulfilled that mandate in the spirit of territorial preparation for self-government envisaged by the system itself.\n\nFrom 1948, South Africa extends to the territory the apartheid system recently formalized at home, imposing racial segregation on the Namibian population.\n\nThe United Nations formally revokes the South African mandate in 1966, in the face of Pretoria's persistent refusal to prepare the territory for independence. South Africa, however, ignored the revocation and maintained direct military and administrative occupation for another two and a half decades.",
+  "imagem": {
+   "alt": "Satirical illustration shows a sea creature in a top hat extending tentacles over German South West Africa.",
+   "legenda": "The German illustration of 1919 protests the loss of South West Africa, then transferred to the South African mandate."
+  }
+ }
+}

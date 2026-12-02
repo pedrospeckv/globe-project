@@ -1,0 +1,38 @@
+{
+ "p:ben-daome-frances": {
+  "rotulo": "Dahomey francés",
+  "regime": "colonia francesa, conocida por la elevada proporción de funcionarios públicos formados",
+  "textoMdx": "La colonia del Dahomey francés, integrada en el África Occidental Francesa, desarrolla un sistema educativo relativamente extenso para los estándares coloniales regionales: forma una proporción inusual de funcionarios públicos que sirvieron durante décadas en administraciones coloniales por toda el África Occidental Francesa, lo que le valió al territorio el apodo de «Barrio Latino de África».\n\nEl movimiento nacionalista crece durante la posguerra y culmina en la independencia obtenida en agosto de 1960; el país conservó inicialmente el nombre colonial de Dahomey.",
+  "imagem": {
+   "alt": "Vendedores y compradores ocupan un mercado de pescado al aire libre en Porto-Novo, frente a construcciones bajas.",
+   "legenda": "El mercado de pescado de Porto-Novo aparece en una postal producida hacia 1900, al inicio del Dahomey francés."
+  }
+ },
+ "p:ben-democracia-multipartidaria-atual": {
+  "rotulo": "Democracia multipartidista contemporánea",
+  "regime": "república democrática, entre las más institucionalmente estables de África Occidental",
+  "textoMdx": "Kérékou pierde la elección presidencial de 1991 y cede el poder pacíficamente —uno de los primeros y más notables ejemplos de un exdictador africano que acepta la derrota electoral—, regresa a la presidencia de forma plenamente democrática en 1996 y respeta los límites constitucionales de mandato al dejar el cargo definitivamente en 2006.\n\nBenín se consolidó en las décadas siguientes como uno de los casos más celebrados de alternancia democrática pacífica de la región; una reputación que sufrió cierto desgaste bajo la presidencia de Patrice Talon, a partir de 2016, por las controversias sobre la exclusión de partidos de oposición de las elecciones legislativas de 2019.\n\nPese a estas tensiones recientes, Benín sigue siendo, en conjunto, una de las democracias más resilientes institucionalmente de África Occidental: un contraste notable con la extrema inestabilidad que marcó las dos primeras décadas de su historia independiente.",
+  "imagem": {
+   "alt": "Patrice Talon aparece con traje oscuro, camisa blanca y corbata, mirando a la cámara.",
+   "legenda": "Patrice Talon es fotografiado en abril de 2016, al inicio de su presidencia de Benín."
+  }
+ },
+ "p:ben-instabilidade-daome-kerekou": {
+  "rotulo": "Inestabilidad de Dahomey y el régimen de Kérékou",
+  "regime": "república crónicamente inestable, luego república socialista de partido único",
+  "textoMdx": "El Dahomey independiente se convierte en uno de los Estados políticamente más inestables de toda África, con sucesivos golpes militares y disputas regionales persistentes entre bloques de poder rivales durante sus primeras dos décadas; el apodo de «el hombre enfermo de África Occidental» reflejó esa turbulencia crónica.\n\nEl teniente coronel Mathieu Kérékou toma el poder en 1972 y, en 1975, proclama la República Popular de Benín, renombrando el país en honor al histórico Imperio de Benín, situado en realidad en la vecina Nigeria: una elección simbólica panafricanista sin continuidad territorial directa, que recuerda una lógica similar a la adoptada por Ghana y por el propio Mali.\n\nLa crisis financiera y el creciente descontento popular obligan a Kérékou a convocar una histórica Conferencia Nacional en febrero de 1990: un proceso en gran medida pacífico que le quitó la mayor parte de su poder personal y abrió el camino a la democracia multipartidista, convirtiéndose en un modelo influyente citado repetidamente en transiciones similares en toda el África francófona.",
+  "imagem": {
+   "alt": "Mathieu Kérékou aparece con uniforme militar oscuro y gorra en una fotografía en blanco y negro.",
+   "legenda": "Mathieu Kérékou es fotografiado durante una visita a Rumania en julio de 1976, un año después de proclamar la República Popular de Benín."
+  }
+ },
+ "p:ben-reino-daome": {
+  "rotulo": "Reino de Dahomey",
+  "regime": "monarquía altamente militarizada, potencia regional en el comercio atlántico de esclavos",
+  "textoMdx": "El Reino de Dahomey se consolida hacia 1600 en torno a la capital, Abomey, y desarrolla a lo largo de los siglos siguientes uno de los aparatos militares más centralizados y disciplinados de toda el África occidental precolonial.\n\nEl ejército dahomeyano incluye un regimiento de élite compuesto íntegramente por mujeres combatientes —las llamadas «amazonas de Dahomey»—, una de las pocas unidades militares femeninas regulares documentadas en la historia premoderna mundial, temidas tanto por los vecinos africanos como por las fuerzas coloniales europeas.\n\n**Dahomey se convierte en uno de los principales proveedores regionales del comercio atlántico de esclavos, capturando y vendiendo prisioneros de guerra de pueblos vecinos: un papel económico central, aunque moralmente perturbador, que sostuvo la riqueza y el poder militar del reino durante generaciones**, hasta que las guerras franco-dahomeyanas de 1890 y 1892-1894 derrotaron definitivamente a las fuerzas del rey Behanzin, exiliado tras la caída del reino.",
+  "imagem": {
+   "alt": "Grabado en blanco y negro que muestra a mujeres combatientes de Dahomey armadas y reunidas en formación.",
+   "legenda": "La primera representación publicada de las llamadas amazonas de Dahomey apareció en la obra de Archibald Dalziel en 1793."
+  }
+ }
+}

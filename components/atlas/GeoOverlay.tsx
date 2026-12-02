@@ -10,6 +10,8 @@ import type { Alpha3 } from "@/lib/geo/iso";
 import type { DisputaSemRecorte, TerritorioDisputado } from "@/lib/geo/disputas";
 import type { Evento } from "@/lib/conteudo/evento";
 import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_GEO_OVERLAY } from "./textos/GeoOverlay.textos";
 
 /**
  * Ilha pequena com a soberania já resolvida para a data em tela.
@@ -115,6 +117,8 @@ interface Props {
    * Opcional para não quebrar quem monta o overlay só para ler.
    */
   onAbrir?: (a: Alpha3) => void;
+  /** Cor do contorno do país com dossiê, por estilo (protótipo). Sem ela, o ciano de sempre. */
+  tintaContorno?: { normal: string; ativo: string };
   /** Países cujo território abrigava mais de um Estado nesta data. */
   divididos?: readonly Alpha3[];
   /** Territórios de soberania disputada, marcados por polígono e não por país. */
@@ -179,6 +183,7 @@ export function GeoOverlay({
   selecionado,
   onSelecionar,
   onAbrir,
+  tintaContorno,
   divididos = [],
   disputados = [],
   disputasMarcadas = [],
@@ -188,6 +193,7 @@ export function GeoOverlay({
   onFocarEvento,
   arcos = [],
 }: Props) {
+  const t = useTextos(TEXTOS_GEO_OVERLAY);
   const projecao = useMemo(
     () => criarProjecao({ largura, altura, alpha, rotacao, zoom, deslocamento }),
     [largura, altura, alpha, rotacao, zoom, deslocamento]
@@ -280,9 +286,9 @@ export function GeoOverlay({
             <path
               key={alpha3}
               d={d}
-              fill={partido ? "url(#hachura-dividido)" : "#0ea5e9"}
-              fillOpacity={partido ? 1 : ativo ? 0.35 : 0}
-              stroke={ativo ? "#7dd3fc" : "#38bdf8"}
+              fill={partido ? "url(#hachura-dividido)" : (tintaContorno?.ativo ?? "#0ea5e9")}
+              fillOpacity={partido ? 1 : ativo ? (tintaContorno ? 0.22 : 0.35) : 0}
+              stroke={ativo ? (tintaContorno?.ativo ?? "#7dd3fc") : (tintaContorno?.normal ?? "#38bdf8")}
               /*
                 O selecionado fica firme em qualquer data: ali a afirmação deixa de
                 ser "esta era a fronteira" e passa a ser "este é o dossiê aberto".
@@ -301,7 +307,7 @@ export function GeoOverlay({
               onDoubleClick={() => onAbrir?.(alpha3)}
             >
               <title>
-                {partido ? `${alpha3} — território dividido` : alpha3}
+                {partido ? t("territorioDividido", { sigla: alpha3 }) : alpha3}
               </title>
             </path>
           );
@@ -327,7 +333,7 @@ export function GeoOverlay({
               onClick={() => onSelecionar(alpha3)}
               onDoubleClick={() => onAbrir?.(alpha3)}
             >
-              <title>{`${disputa.nome} — soberania disputada`}</title>
+              <title>{t("soberaniaDisputada", { nome: disputa.nome })}</title>
             </path>
           );
         })}
@@ -357,7 +363,7 @@ export function GeoOverlay({
                 strokeWidth={1.4}
                 strokeDasharray="3 2"
               >
-                <title>{`${d.nome} — soberania disputada, sem geometria na base`}</title>
+                <title>{t("soberaniaDisputadaSemGeometria", { nome: d.nome })}</title>
               </path>
             </g>
           );
@@ -409,15 +415,15 @@ export function GeoOverlay({
            */
           const quem = i.poder
             ? i.vinculo
-              ? `${i.poder} (${i.vinculo})`
+              ? t("poderComVinculo", { poder: i.poder, vinculo: i.vinculo })
               : i.poder
-            : "sem soberania exercida";
+            : t("semSoberania");
 
           const rotulo = i.disputada
-            ? `${i.nome} — soberania disputada${
-                i.poder ? `, administrada por ${i.poder}` : ""
-              }`
-            : `${i.nome} — ${quem}`;
+            ? i.poder
+              ? t("ilhaDisputadaAdministrada", { nome: i.nome, poder: i.poder })
+              : t("soberaniaDisputada", { nome: i.nome })
+            : t("ilhaRotulo", { nome: i.nome, quem });
 
           if (comForma && desenho) {
             /*
@@ -493,8 +499,8 @@ export function GeoOverlay({
            * página reconhecer.
            */
           const rotulo = n.outroNome
-            ? `${n.nome} (${n.outroNome}) — nação sem contorno próprio na base`
-            : `${n.nome} — nação sem contorno próprio na base`;
+            ? t("nacaoComOutroNome", { nome: n.nome, outro: n.outroNome })
+            : t("nacao", { nome: n.nome });
 
           return (
             <g
@@ -564,7 +570,7 @@ export function GeoOverlay({
               )}
               {p && Number.isFinite(p[0]) && (
                 <circle cx={p[0].toFixed(3)} cy={p[1].toFixed(3)} r={3.5} fill="#0b1220" stroke="#f59e0b" strokeWidth={1.2}>
-                  <title>{`${outro.titulo} · ${rotuloDeData(outro.data)}`}</title>
+                  <title>{`${outro.titulo} · ${rotuloDeData(outro.data, t.idioma)}`}</title>
                 </circle>
               )}
             </g>
@@ -597,7 +603,7 @@ export function GeoOverlay({
             >
               <circle r={7} fill="#f43f5e" fillOpacity={ev.id === eventoFoco ? 0.45 : 0.18} />
               <circle r={3} fill="#f43f5e" stroke="#fecdd3" strokeWidth={0.8}>
-                <title>{`${ev.titulo} · ${rotuloDeData(ev.data)}`}</title>
+                <title>{`${ev.titulo} · ${rotuloDeData(ev.data, t.idioma)}`}</title>
               </circle>
             </g>
           );

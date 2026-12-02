@@ -1,0 +1,56 @@
+{
+ "p:irn-afsharidas-zand-cajar": {
+  "rotulo": "Afsharid, Zand and Qajar dynasties",
+  "regime": "successive monarchies, with territory increasingly pressed by Russian and British powers",
+  "textoMdx": "Nader Shah, a military general of humble origins, reunifies Iran and conducts spectacular military campaigns, including the sack of Delhi in 1739 and the seizure of the legendary Mughal Peacock Throne — but his assassination, in 1747, plunges the country into renewed fragmentation.\n\n**The Zand dynasty, under Karim Khan, governs with relative moderation from Shiraz before giving way to the Qajar dynasty, established by Agha Mohammad Khan in 1789** — the Qajars lost substantial territory in the Caucasus to Russia through the treaties of Gulistan, in 1813, and Turkmenchay, in 1828, milestones that Iranian national memory recalls as territorial humiliations.\n\n**The Constitutional Revolution of 1905–1911 forces the shah to accept a parliament and a constitution limiting royal power — an early democratic experiment for the region, though fragile and subject to reversals**, ended definitively when the military officer Reza Khan deposes the last Qajar shah in 1925, founding a new dynasty.",
+  "imagem": {
+   "alt": "Naser al-Din Shah poses in profile before the camera, wearing a tall hat and ornate uniform.",
+   "legenda": "Naser al-Din Shah Qajar photographed in Paris during one of his European journeys, between 1873 and 1889."
+  }
+ },
+ "p:irn-dinastia-pahlavi": {
+  "rotulo": "Pahlavi dynasty",
+  "regime": "modernising and increasingly authoritarian monarchy",
+  "textoMdx": "Reza Shah Pahlavi leads rapid modernisation and secularisation of the Iranian state, explicitly inspired by Atatürk's model in Turkey — legal reform, Westernised education, restrictions on the Islamic veil — before being forced to abdicate by the joint British-Soviet occupation of 1941, which feared Iranian sympathies for the Axis.\n\n**The 1953 coup, orchestrated by the American CIA and the British secret service, overthrows the democratically elected prime minister Mohammad Mossadegh after his nationalisation of the Iranian oil industry, which was controlled by British interests** — an episode that became a central reference in the Iranian nationalist and revolutionary narrative against Western interference.\n\n**Shah Mohammad Reza Pahlavi, restored to full power after the coup, governs authoritarianly in the following decades, supported by the secret police SAVAK, while oil wealth feeds deep social inequality and growing conservative religious resentment** — tensions that exploded in the Islamic Revolution of 1979, forcing his definitive flight from the country.",
+  "imagem": {
+   "alt": "Mohammad Reza Pahlavi appears crowned in ceremonial dress before the throne.",
+   "legenda": "Coronation of Mohammad Reza Pahlavi on 26 October 1967."
+  }
+ },
+ "p:irn-imperio-aquemenida": {
+  "rotulo": "Achaemenid Empire",
+  "regime": "multicontinental monarchy, the first great territorial empire in history",
+  "textoMdx": "Cyrus the Great unifies the Persians and conquers Media, Lydia and Babylon between 550 and 539 BC, founding the largest empire formed up to that time — governed with an unusual policy of religious and administrative tolerance towards its many subject peoples, exemplified by the permission given to exiled Jews to return to Jerusalem.\n\n**Darius I organises the empire into administrative satrapies connected by royal roads and an efficient postal system, and builds the ceremonial capital of Persepolis** — but his attempts to expand into Greece, continued by his son Xerxes, end in decisive defeats at Marathon and Salamis, permanently limiting Persian advance to the west.\n\n**The conquest by Alexander the Great, between 334 and 330 BC, extinguishes the Achaemenid Empire within a few years**, although Persian culture and administration influenced the Hellenistic successor kingdoms that governed the territory in the following centuries.",
+  "imagem": {
+   "alt": "Achaemenid gold coin with a kneeling archer king in relief.",
+   "legenda": "Gold daric minted between the reigns of Darius I and Xerxes II."
+  }
+ },
+ "p:irn-imperio-safavida": {
+  "rotulo": "Safavid Empire",
+  "regime": "Twelver Shia theocratic monarchy, founder of modern Iranian religious identity",
+  "textoMdx": "Shah Ismail I founds the Safavid dynasty in 1501 and imposes Twelver Shiism as the official religion of the state — a decision that religiously separated Iran from the neighbouring Sunni Ottoman and Arab world, defining a distinct Iranian national identity that persists to this day.\n\nThe reign of Abbas I, between 1588 and 1629, brings the empire to its peak, with the capital Isfahan becoming one of the most magnificent cities in the world — the Persian saying “Isfahan is half the world” celebrates its architecture, its gardens and its cosmopolitan commercial life.\n\n**The Safavid decline, over the 18th century, culminates in the invasion of Ghilzai Afghan warriors who sack Isfahan in 1722** — a collapse that plunged Iran into decades of instability before Nader Shah briefly reunified the territory under a new dynasty.",
+  "imagem": {
+   "alt": "Shah Abbas I sits beside a young page in a painting of delicate colours.",
+   "legenda": "Portrait of Shah Abbas I and a page, produced in Isfahan between 1632 and 1633."
+  }
+ },
+ "p:irn-partas-sassanidas": {
+  "rotulo": "Parthian and Sasanian Empires",
+  "regime": "restored Persian monarchies, enduring rivals of Rome and then Byzantium",
+  "textoMdx": "The Arsacid Parthian dynasty restores native Persian rule from about 247 BC, gradually expelling the Greek Seleucid domination, heir to Alexander. The Parthians became formidable adversaries of Rome, inflicting a notorious defeat on the Roman general Crassus at Carrhae, in 53 BC.\n\n**The Sasanian dynasty, which overthrows the Parthians in AD 224, establishes Zoroastrianism as the official state religion and centralises administration far more systematically than its predecessors** — the Sasanian empire became a rival of the Byzantine Empire, waging recurrent wars over four centuries for control of Mesopotamia and the Levant.\n\n**The mutual exhaustion of the Byzantine-Sasanian wars of the early 7th century leaves both empires vulnerable to the explosion of Arab-Muslim conquests — the decisive Sasanian defeat at Qadisiyyah, in AD 636, and the death of the last king, Yazdegerd III, in AD 651, definitively extinguish pre-Islamic Persian rule**, opening the way to the gradual, but never complete, conversion of Persia to Islam.",
+  "imagem": {
+   "alt": "Sasanian coin with a crowned bust of Shapur I and a fire altar on the reverse.",
+   "legenda": "Coin of Shapur I minted at Ctesiphon in the 3rd century."
+  }
+ },
+ "p:irn-republica-islamica": {
+  "rotulo": "Islamic Republic of Iran",
+  "regime": "constitutional theocracy, under the supreme authority of a Shia cleric",
+  "textoMdx": "Ayatollah Ruhollah Khomeini returns from exile to lead the new Islamic republic, instituting a unique theocratic system in which a clerical Supreme Leader exercises final authority above elected institutions — the takeover of the American embassy in Tehran, in November 1979, and the 444-day hostage crisis that follows definitively break relations between the two countries.\n\n**The Iran–Iraq War, from 1980 to 1988, triggered by the Iraqi invasion, kills between half a million and one million people on both sides, including victims of Iraqi chemical weapons used repeatedly against Iranian soldiers and civilians** — a national trauma that consolidated the legitimacy of the new regime through prolonged patriotic mobilisation.\n\nThe Iranian nuclear programme, the subject of growing international sanctions through the 2000s and 2010s, was temporarily contained by the 2015 nuclear agreement — reversed by the unilateral American withdrawal in 2018, which restored sanctions and growing regional tension.\n\n**The 2022–2023 protests, triggered by the death in police custody of Mahsa Amini, a young Kurdish woman detained for wearing her veil in a manner deemed inappropriate by the morality police, became the broadest popular protest movement since the revolution of 1979** — suppressed with hundreds dead, but revealing deep fissures between the theocratic regime and a growing part of Iranian society, especially among women and young urban people.",
+  "imagem": {
+   "alt": "Iranian demonstrators walk along a Tehran avenue, many wearing or raising the colour green.",
+   "legenda": "Green Movement protest in Tehran, on 16 June 2009."
+  }
+ }
+}

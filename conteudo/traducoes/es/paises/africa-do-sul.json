@@ -1,0 +1,38 @@
+{
+ "p:zaf-apartheid": {
+  "rotulo": "Apartheid",
+  "regime": "república bajo un sistema formal y generalizado de segregación racial",
+  "textoMdx": "El Partido Nacional, vencedor en las elecciones de 1948, formaliza e intensifica sistemáticamente la segregación racial en un sistema generalizado conocido como apartheid — leyes de identificación racial obligatoria, restricciones de movimiento mediante pases internos, remociones forzosas masivas y la creación de «patrias» territoriales segregadas para las poblaciones negras.\n\nLa masacre de Sharpeville, en 1960, cuando la policía mata a 69 manifestantes pacíficos contra las leyes de pase, provoca una condena internacional creciente y lleva al Congreso Nacional Africano a adoptar la lucha armada — Nelson Mandela fue arrestado en 1962, condenado a cadena perpetua en 1964 y permaneció encarcelado durante 27 años.\n\n**El levantamiento estudiantil de Soweto, en 1976, reprimido con una violencia letal que mata a cientos de jóvenes manifestantes, intensifica el aislamiento internacional creciente mediante sanciones económicas y boicots deportivos y culturales** — el presidente F. W. de Klerk inicia en 1990 una transición negociada, liberando a Mandela y legalizando al ANC, poniendo fin a cuatro décadas de dominio institucionalizado del apartheid.",
+  "imagem": {
+   "alt": "Cartel de playa en inglés, afrikáans y zulú que restringe el acceso a personas blancas.",
+   "legenda": "Un cartel en Durban, fotografiado en 1989, explicita la segregación racial impuesta por el apartheid."
+  }
+ },
+ "p:zaf-colonia-cabo-holandesa-britanica": {
+  "rotulo": "Colonia del Cabo neerlandesa y británica",
+  "regime": "puesto de abastecimiento neerlandés, luego colonia británica, con repúblicas bóeres independientes formadas en el interior",
+  "textoMdx": "La Compañía Neerlandesa de las Indias Orientales establece un puesto de abastecimiento en el Cabo en 1652 bajo Jan van Riebeeck — un asentamiento que atrajo a colonos europeos permanentes, los futuros bóeres, y que esclavizó extensamente a poblaciones locales y a personas importadas del sudeste asiático.\n\nGran Bretaña toma el Cabo de forma definitiva en 1806, lo que provoca el Gran Trek bóer hacia el interior a partir de 1836 — colonos afrikáneres que huían del dominio británico y de la abolición de la esclavitud fundaron las repúblicas independientes de Orange y del Transvaal.\n\nLa guerra anglo-zulú de 1879 incluye la notable victoria zulú en Isandlwana antes de que la derrota final británica destruyera el reino de Shaka — mientras que las guerras anglo-bóeres, sobre todo la segunda, entre 1899 y 1902, vieron a Gran Bretaña emplear campos de concentración contra civiles bóeres, matando a decenas de miles, un sombrío precursor de prácticas que se repetirían en conflictos del siglo siguiente.",
+  "imagem": {
+   "alt": "Vista panorámica que muestra edificios de Ciudad del Cabo extendidos frente a la silueta de la Montaña de la Mesa.",
+   "legenda": "Ciudad del Cabo y la Montaña de la Mesa aparecen en una fotografía publicada en 1896, durante el dominio británico."
+  }
+ },
+ "p:zaf-democracia-pos-apartheid-atual": {
+  "rotulo": "Democracia posapartheid",
+  "regime": "república democrática multirracial",
+  "textoMdx": "Las primeras elecciones multirraciales de la historia sudafricana, en abril de 1994, eligen presidente a Nelson Mandela — la Comisión de la Verdad y la Reconciliación, dirigida por el arzobispo Desmond Tutu, investigó los crímenes de la era del apartheid mediante un proceso de amnistía condicionada a la confesión pública, un modelo que influyó en los procesos de justicia transicional de todo el mundo en las décadas siguientes.\n\nLa profunda desigualdad económica heredada del apartheid persistió, intacta, mucho más allá de la transformación política — el Congreso Nacional Africano mantuvo un dominio electoral continuo durante tres décadas, incluso frente a escándalos de corrupción sistémica bajo la presidencia de Jacob Zuma, conocidos como «captura del Estado».\n\nCyril Ramaphosa asume la presidencia en 2018 prometiendo combatir esa corrupción — pero las elecciones de 2024 marcan la primera vez desde 1994 en que el ANC pierde la mayoría absoluta en el parlamento, lo que obliga a formar un gobierno de unidad nacional en coalición con partidos de oposición.",
+  "imagem": {
+   "alt": "Nelson Mandela saluda a Bill y Hillary Clinton frente a la Casa Blanca durante una recepción oficial.",
+   "legenda": "Nelson Mandela es recibido en la Casa Blanca en octubre de 1994, meses después de asumir la presidencia de la Sudáfrica democrática."
+  }
+ },
+ "p:zaf-uniao-sul-africana": {
+  "rotulo": "Unión Sudafricana",
+  "regime": "dominio británico autónomo, bajo un sufragio racialmente restrictivo desde la fundación",
+  "textoMdx": "La Unión Sudafricana, formada en 1910 al unir las cuatro antiguas colonias y repúblicas, nace ya bajo una estructura electoral que excluye a la gran mayoría de la población negra del derecho de voto pleno — una desigualdad constitucional presente desde la propia fundación del Estado, no introducida solo décadas después.\n\nLa Ley de Tierras Nativas de 1913 confina la propiedad legal negra a apenas entre el 7 y el 13 % del territorio nacional — una de las expropiaciones territoriales más drásticas impuestas jamás por una legislación formal en cualquier país, base estructural sobre la que se construyó el apartheid décadas después.",
+  "imagem": {
+   "alt": "Once integrantes del primer gabinete sudafricano posan en dos filas, con trajes oscuros.",
+   "legenda": "El primer gabinete de la Unión Sudafricana posa en 1910 bajo el liderazgo de Louis Botha."
+  }
+ }
+}

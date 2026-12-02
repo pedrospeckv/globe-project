@@ -1,0 +1,38 @@
+{
+ "p:mwi-banda-partido-unico": {
+  "rotulo": "The Banda era and the one-party state",
+  "regime": "authoritarian presidential republic, under prolonged personal rule and an elaborate personality cult",
+  "textoMdx": "Hastings Kamuzu Banda governs in an authoritarian manner, declaring himself \"Life President\" in 1971 and cultivating an elaborate personality cult sustained by an extensive network of internal surveillance and by the Malawi Young Pioneers, a youth paramilitary organization.\n\nBanda maintains formal diplomatic relations with apartheid South Africa throughout his government — a position practically unique among independent African states of the time, which earned him diplomatic isolation within the continent itself.\n\nBanda loses the referendum on multiparty democracy in 1993 and the subsequent election in 1994, leaving power peacefully despite his advanced age and already fragile health, ending three decades of uninterrupted personal rule.",
+  "imagem": {
+   "alt": "Emmy Lumbe pins a poppy on Hastings Banda's lapel while Cecilia Kadzamila assists at the ceremony.",
+   "legenda": "Hastings Banda launches the 1966 poppy campaign, two years after Malawi's independence."
+  }
+ },
+ "p:mwi-democracia-multipartidaria-atual": {
+  "rotulo": "Contemporary multiparty democracy",
+  "regime": "democratic republic, among the poorest in the world despite a largely peaceful political trajectory",
+  "textoMdx": "Bingu wa Mutharika, president from 2004 to 2012, begins his term with widely praised economic reforms before becoming progressively authoritarian. He died in office in 2012 and was constitutionally succeeded by Joyce Banda, the first woman to hold the presidency of the country.\n\nMalawi's Constitutional Court annuls, in 2020, the disputed electoral result of 2019 and orders a new vote, which the opposition wins — a rare and internationally praised episode of judicial independence effectively reinforcing electoral integrity in an African context.\n\nDespite this largely peaceful political trajectory since the democratic transition, Malawi remains among the poorest countries in the world, decades after independence, reflecting structural development challenges that political stability alone has not resolved.",
+  "imagem": {
+   "alt": "Lazarus Chakwera speaks in front of microphones, wearing a dark suit, white shirt and red tie.",
+   "legenda": "Lazarus Chakwera speaks at his presidential inauguration in 2020, after the judicially ordered repeat of the election."
+  }
+ },
+ "p:mwi-imperio-maravi": {
+  "rotulo": "Maravi Empire",
+  "regime": "confederation of Chewa peoples, whose name would directly inspire that of the modern country",
+  "textoMdx": "The Maravi confederation takes shape from around 1480 among Chewa-speaking peoples, controlling extensive territory around Lake Malawi and extending into parts of present-day Mozambique and Zambia. It actively participated in regional networks of ivory trade and, later, the slave trade.\n\nThe gradual fragmentation of the empire into smaller successor chiefdoms over the course of the 18th century, under external trade pressures and internal succession disputes, did not erase the historical memory of the former state. Its name, adapted as \"Malawi\", was deliberately chosen by the independence leaders centuries later, in direct homage to this precolonial heritage.",
+  "imagem": {
+   "alt": "Ornate map of Africa showing coasts, rivers, mountains and kingdoms known to sixteenth-century European cartographers.",
+   "legenda": "Abraham Ortelius published this map of Africa in 1570, during the formation of the Maravi confederation in the Great Lakes region."
+  }
+ },
+ "p:mwi-niassalandia": {
+  "rotulo": "Nyasaland",
+  "regime": "British protectorate, shaped by the missionary and anti-slavery legacy of Livingstone",
+  "textoMdx": "Britain establishes a formal protectorate in 1891, after decades of British missionary presence in the region since the expeditions of David Livingstone, whose tireless opposition to the Arab-Swahili slave trade helped draw British attention and involvement to the territory.\n\nNyasaland is part of the Federation of Rhodesia and Nyasaland between 1953 and 1963, an arrangement dominated by the interests of white settlers from Southern Rhodesia, although the territory itself had a minimal white settler presence. This resentment fueled the nationalist movement under Hastings Kamuzu Banda, culminating in independence, achieved in July 1964.",
+  "imagem": {
+   "alt": "Small round huts of wood and thatch stand surrounded by trees and shrubs in a village in Marambo.",
+   "legenda": "A village in the historical region of Marambo is recorded around 1910, during the Nyasaland protectorate."
+  }
+ }
+}

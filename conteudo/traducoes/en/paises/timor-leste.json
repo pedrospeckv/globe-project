@@ -1,0 +1,38 @@
+{
+ "p:tls-independencia-atual": {
+  "rotulo": "Independent East Timor",
+  "regime": "semi-presidential republic",
+  "textoMdx": "Xanana Gusmão, the historic leader of the resistance, becomes the first president of independent East Timor in May 2002. The nation is born as one of the poorest countries in Asia, despite significant oil and gas reserves in the Timor Sea.\n\nA serious security crisis in 2006, involving divisions within the armed forces themselves and violence between regional factions, nearly leads to the collapse of the young state. It requires a new intervention by international peacekeeping forces for several years.\n\n**The maritime border dispute with Australia over the rich oil and gas fields of the Timor Sea, a crucial source of revenue for the small state, was finally resolved by a maritime boundary treaty only in 2018.** This came decades after independence and after years of tense negotiation over a resource on which East Timor depended almost existentially for its national budget.",
+  "imagem": {
+   "alt": "Official portrait of Xanana Gusmão wearing a dark suit, white shirt and red tie against a neutral background.",
+   "legenda": "Xanana Gusmão on 20 May 2002, the date of the restoration of East Timor’s independence."
+  }
+ },
+ "p:tls-ocupacao-indonesia": {
+  "rotulo": "Indonesian occupation",
+  "regime": "territory annexed by Indonesia as its twenty-seventh province, never recognized by the UN",
+  "textoMdx": "Indonesia invades East Timor on 7 December 1975, days after the declaration of independence, with tacit American and Australian approval in the full context of the Cold War. It annexes the territory as its twenty-seventh province, a decision never recognized by the United Nations.\n\n**The occupation, which lasted 24 years, killed an estimated one hundred to two hundred thousand Timorese, a proportion of the total population comparable to the worst atrocities of the 20th century, through direct combat, forced resettlement, famine and disease.** Meanwhile, the Falintil guerrilla maintained armed resistance in the mountains throughout the entire period.\n\n**The Santa Cruz massacre, in November 1991, when Indonesian troops opened fire on peaceful pro-independence demonstrators in a Dili cemetery, was filmed by foreign journalists present and broadcast internationally.** It became a decisive turning point in international attention to the conflict. The resistance leader Xanana Gusmão was captured the following year, and Bishop Carlos Filipe Ximenes Belo and José Ramos-Horta received the Nobel Peace Prize in 1996 for their nonviolent resistance work.",
+  "imagem": {
+   "alt": "False-color satellite image shows the coast and urban area of Dili, with bright spots and trails of smoke.",
+   "legenda": "Dili in flames on 8 September 1999, during the violence that followed the independence referendum."
+  }
+ },
+ "p:tls-referendo-transicao-onu": {
+  "rotulo": "Referendum, violence and the UN transition",
+  "regime": "territory under transitional United Nations administration",
+  "textoMdx": "The fall of Suharto, in 1998, paves the way for a Timorese popular consultation supervised by the UN in August 1999. More than 78% of voters opt for independence, despite widespread intimidation by pro-Indonesian militias in the months before the vote.\n\n**The result triggers a campaign of incendiary violence by the militias, with documented complicity from elements of the Indonesian army itself. It destroys about 70% of the territory’s infrastructure and forcibly displaces hundreds of thousands of people within a few weeks.** This devastation forces the intervention of an international peacekeeping force led by Australia, INTERFET, to restore order.\n\n**The United Nations Transitional Administration in East Timor governs the territory for almost three years, rebuilding basic state institutions from scratch before transferring full sovereignty in May 2002.** It is one of the most extensive exercises of direct territorial administration by the UN in the history of the organization.",
+  "imagem": {
+   "alt": "Armed soldiers accompany an inspection team beside a small port, with water and vegetation in the background.",
+   "legenda": "International team inspects the port of Karabela under New Zealand escort in September 1999, at the start of the INTERFET mission."
+  }
+ },
+ "p:tls-timor-portugues": {
+  "rotulo": "Portuguese Timor",
+  "regime": "Portuguese colony, one of the oldest and most neglected European possessions in Asia",
+  "textoMdx": "Portuguese merchants establish a commercial presence on the island of Timor from around 1515–1520, attracted by the sandalwood trade. Over the following centuries, the territory became one of the poorest and most administratively neglected colonies of the entire Portuguese empire.\n\nThe division of the island between Portugal, in the eastern half, and the Netherlands, in the western half, is formalized by successive treaties in 1859 and 1913. This colonial border survived, practically unchanged, the independence of Indonesia in 1945, and decades later determined which half of the island became a separate state.\n\n**The Carnation Revolution of 1974, in Portugal, precipitates an abrupt and poorly prepared decolonization process in Portuguese Timor. A brief civil war between the Timorese factions FRETILIN and UDT erupts in 1975, and FRETILIN unilaterally declares independence on 28 November of that year, just days before the Indonesian invasion that followed.**",
+  "imagem": {
+   "alt": "Historical photograph of a dirt street in Dili, with the customs building, trees and residents in front of the constructions.",
+   "legenda": "Customs street in Dili around 1900, during Portuguese colonial administration."
+  }
+ }
+}

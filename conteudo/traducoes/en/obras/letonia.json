@@ -1,0 +1,56 @@
+{
+ "o:lva-1694-biblia-glueck": {
+  "titulo": "Bíblia em letão",
+  "autor": "Ernst Glück",
+  "textoMdx": "A complete translation of the Bible into Latvian, made by the German Lutheran pastor Ernst Glück in Marienburg, today Alūksne. Completed in 1689, the work was printed in Riga in 1694 and is regarded as the first complete Bible in Latvian."
+ },
+ "o:lva-1888-lacplesis": {
+  "titulo": "The Bear-Slayer",
+  "autor": "Andrejs Pumpurs",
+  "textoMdx": "An epic in verse that gathers Latvian legends and the struggle against the German knights of Livonia. Pumpurs worked on it between 1872 and 1887 and published it in 1888, at the height of the Young Latvia movement, which sought a national literature outside the Baltic German elite."
+ },
+ "o:lva-1894-latvju-dainas": {
+  "titulo": "Latvian Folk Songs",
+  "autor": "oral tradition, recorded by Krišjānis Barons",
+  "textoMdx": "A collection of thousands of Latvian folk songs, organized by Krišjānis Barons into stages of life. It came out in six volumes between 1894 and 1915, with texts sent by local collectors, and became the basis of Latvian national identity.",
+  "imagem": {
+   "alt": "Cover of the first edition of Latvju dainas (1894), compiled by Krišjānis Barons",
+   "legenda": "Cover of the first edition of Latvju dainas (1894), edited by K. Barons and H. Visendorffs."
+  }
+ },
+ "o:lva-1932-nevasca-de-almas": {
+  "titulo": "Dvēseļu putenis",
+  "autor": "Aleksandrs Grīns",
+  "textoMdx": "A novel published in volumes between 1932 and 1934, about the Latvian riflemen of the First World War. Aleksandrs Grīns published it in the independent republic, when that force had already become a memory of the war that preceded the state of 1918."
+ },
+ "o:lva-1933-straumeni": {
+  "titulo": "Straumēni",
+  "autor": "Edvarts Virza",
+  "textoMdx": "A prose poem from 1933. Edvarts Virza describes the routine of a patriarchal Latvian farm in the independent republic, in contrast with the city that the poetry of the same period was beginning to take as its subject."
+ },
+ "o:lva-1937-marcados-pela-eternidade": {
+  "titulo": "Mūžības skartie",
+  "autor": "Aleksandrs Čaks",
+  "textoMdx": "A cycle of ballads published between 1937 and 1939, about the Latvian riflemen of the First World War. Aleksandrs Čaks writes in free verse and with suburban imagery, far from the farm that still occupied much of Latvian poetry."
+ },
+ "o:lva-1944-vara": {
+  "titulo": "Vara",
+  "autor": "Mārtiņš Zīverts",
+  "textoMdx": "A historical tragedy dated 1944, the year in which the German occupation of Latvia gave way to the return of the Red Army. In the history of Latvian literature, Andrups cites Vara as a play by Mārtiņš Zīverts, a playwright he highlights for this period."
+ },
+ "o:lva-1971-epifanias": {
+  "titulo": "Epifānijas",
+  "autor": "Imants Ziedonis",
+  "textoMdx": "The first volume of the Epifānijas, prose miniatures, published in Riga in 1971 by Liesma. Ziedonis wrote them in a house he built in the countryside, at Murjāņi, at a time when building private property was a rare gesture in Soviet Latvia."
+ },
+ "o:lva-1972-buris": {
+  "titulo": "The Cage",
+  "autor": "Alberts Bels",
+  "textoMdx": "A novel from 1972, published in Soviet Latvia. The title, Būris, names a cage. The English translation, The Cage, came out in 1990 from Peter Owen publishers, at the end of the Soviet republic."
+ },
+ "o:lva-2015-leite-materno": {
+  "titulo": "Mātes piens",
+  "autor": "Nora Ikstena",
+  "textoMdx": "A novel by Nora Ikstena, published in Riga by Dienas Grāmata in 2015, in the series of books on the 20th century that Latvia prepared for the centenary of the state. Mother and daughter alternate the narration from 1944 to 1989, and the milk that the mother refuses to give her daughter marks life under the Soviet occupation."
+ }
+}

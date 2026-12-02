@@ -1,0 +1,71 @@
+{
+ "ep:gales-conquista-e-lingua": {
+  "titulo": "Conquista, ley e lengua",
+  "subtitulo": "Conquistado en 1283, incorporado por ley en 1536, y el único de los tres casos en que la nación sobrevivió sobre todo gracias a la lengua — que casi murió y volvió.",
+  "abertura": "Gales es el caso asimétrico de los tres. A diferencia de Escocia, no fue un reino unificado que entró en una unión por tratado: fue un conjunto de principados rivales, unificados por pocos años cada vez, conquistados militarmente en 1283 e incorporados por acto del parlamento inglés en 1536, sin negociación y sin instituciones preservadas.\n\nLo que quedó no fue un sistema jurídico ni una iglesia nacional — fue la lengua. Y estuvo cerca de desaparecer: la política escolar del siglo XIX castigó a niños por hablar galés, y la proporción de hablantes cayó de cerca de la mitad de la población en 1901 a menos del 20 % en los años 1980. Lo que pasó después es lo que vuelve interesante a Gales: la curva dejó de caer.",
+  "blocos": [
+   {
+    "titulo": "Los reinos galeses y la ley de Hywel Dda",
+    "textoMdx": "El Gales medieval era Gwynedd en el noroeste, Powys en el centro, Deheubarth en el suroeste — reinos que se aliaban y se destruían entre sí, con unificaciones que rara vez sobrevivían a quien las hacía. Gruffudd ap Llywelyn gobernó toda Gales durante unos ocho años hasta 1063; después de él, nadie, durante dos siglos.\n\nLo que era común a todos era la ley. **El derecho galés, atribuido a Hywel Dda en el siglo X, trataba a las mujeres, a los hijos ilegítimos y a la propiedad de forma marcadamente distinta del derecho inglés** — repartía la herencia entre todos los hijos en lugar de dárselo todo al primogénito, y reconocía a la mujer el derecho a la mitad de los bienes tras siete años de matrimonio. La conquista inglesa trataría después esas reglas como prueba de barbarie.\n\nEn 1267, por el Tratado de Montgomery, el rey de Inglaterra reconoció a Llywelyn ap Gruffudd como Príncipe de Gales — la única vez en que la soberanía galesa fue reconocida por escrito por Londres.",
+    "imagem": {
+     "alt": "Folio de manuscrito medieval con texto en latín y un dibujo marginal en color de dos figuras agarrándose por los cabellos.",
+     "legenda": "Copia latina de las Leyes de Hywel Dda, de mediados del siglo XIII. El dibujo del margen ilustra el caso en juicio: tirar del pelo, y cuánto se paga por ello. El derecho galés tarifaba la ofensa en lugar de castigarla corporalmente."
+    }
+   },
+   {
+    "titulo": "La conquista de Eduardo I",
+    "textoMdx": "Llywelyn ap Gruffudd se negó a rendir homenaje a Eduardo I, y la guerra que llegó en 1282 terminó con su muerte en un encuentro casual cerca de Builth. Su hermano Dafydd fue capturado y ejecutado al año siguiente — ahorcado, destripado y descuartizado, castigo inventado para la ocasión y luego estandarizado para la traición.\n\nEl **Estatuto de Rhuddlan**, de 1284, convirtió la conquista en administración: condados, sheriffs, derecho penal inglés. Y Eduardo mandó construir un anillo de castillos — Caernarfon, Conwy, Harlech, Beaumaris — que consumió una porción extraordinaria de los ingresos reales y no fue pensado para defender Gales de extranjeros, sino para sujetarla desde dentro.\n\nEn 1301 el rey dio el título de Príncipe de Gales a su propio hijo, y desde entonces pertenece al heredero del trono inglés.",
+    "imagem": {
+     "alt": "Castillo medieval macizo con torres poligonales y murallas en franjas de piedra clara y oscura, fotografiado al anochecer a orillas del agua.",
+     "legenda": "Caernarfon, levantado a partir de 1283. El objeto es de la época y la fotografía es de 2023 — misma regla de la Carta Magna en el acervo. Las torres poligonales y las franjas de piedra de colores imitan a propósito las murallas de Constantinopla: el castillo fue diseñado para parecer imperial a quien lo viera desde abajo."
+    }
+   },
+   {
+    "titulo": "La revuelta de Owain Glyndŵr",
+    "textoMdx": "La última gran revuelta galesa comenzó en 1400 en una disputa de tierras y se convirtió en guerra nacional. Glyndŵr fue proclamado Príncipe de Gales, controló buena parte del territorio, convocó parlamentos en Machynlleth y Harlech y firmó una alianza con Francia.\n\nEl proyecto está escrito. **La carta de Pennal, de 1406, ofrece obediencia al papa de Aviñón a cambio de una iglesia galesa independiente de Canterbury y de dos universidades en Gales** — una en el norte, otra en el sur. Es el momento en que la revuelta deja de ser rebelión y enuncia un Estado.\n\nLa marea cambió a partir de 1408. Glyndŵr nunca fue capturado ni traicionado, y desapareció hacia 1415 sin que se sepa dónde murió. Las leyes penales impuestas después prohibieron a los galeses portar armas, ocupar cargos y comprar propiedades en las ciudades — restricciones que sobrevivieron un siglo.",
+    "imagem": {
+     "alt": "Carta medieval en pergamino con texto latino denso y un gran sello de cera colgado de un cordón en la parte inferior.",
+     "legenda": "La carta sellada de Owain Glyndŵr al rey Carlos VI de Francia, marzo de 1406. Sobrevivió porque fue enviada fuera: está en los Archivos Nacionales franceses desde hace seiscientos años, mientras casi todo el archivo del principado galés se perdió."
+    }
+   },
+   {
+    "titulo": "La incorporación y la Biblia que salvó la lengua",
+    "textoMdx": "Las Leyes de Gales de 1536 y 1542 incorporaron Gales al reino de Inglaterra, dando a los galeses igualdad jurídica formal y representación en el parlamento — y, en el mismo texto, **establecieron el inglés como la única lengua admitida en los tribunales y en los cargos públicos**, en un país donde casi nadie lo hablaba. La élite galesa se anglicizó en dos generaciones.\n\nLo que impidió que la lengua se volviera dialecto rural fue una decisión religiosa. En 1588 William Morgan publicó la traducción completa de la Biblia al galés, y a partir de allí hubo culto semanal en galés literario en cada parroquia del país. **Una lengua sin Estado, sin tribunal y sin escuela sobrevivió porque tenía un libro leído en voz alta cada semana** — y ganó de regalo un estándar escrito unificado, algo que muchas lenguas con Estado tardaron siglos en conseguir.",
+    "imagem": {
+     "alt": "Portada de una Biblia impresa en el siglo XVI, con título en galés en letra gótica dentro de un marco tipográfico ornamentado.",
+     "legenda": "Portada del *Beibl Cyssegr-lan*, la Biblia galesa de William Morgan, 1588. Cada parroquia estaba obligada por ley a tener un ejemplar — y fue esa obligación, impuesta por motivo religioso, la que fijó el galés escrito."
+    }
+   },
+   {
+    "titulo": "Los Libros Azules y el Welsh Not",
+    "textoMdx": "En 1847, tres comisionados ingleses sin conocimiento de galés y sin formación en educación recorrieron el país y produjeron un informe sobre el estado de la enseñanza. Concluyeron que el atraso educativo galés provenía de la lengua y de la moral de la población, con especial atención a la conducta de las mujeres.\n\nEl efecto no fue crear escuelas: fue legitimar la supresión. Se extendió por las escuelas la práctica del **Welsh Not** — una placa de madera colgada del cuello del niño sorprendido hablando galés, que este pasaba a otro al atrapar a alguien hablando, y quien la tuviera al final del día recibía una paliza.\n\nEn Gales el informe se conoció como *Brad y Llyfrau Gleision*, la Traición de los Libros Azules, y produjo el efecto contrario al pretendido: se convirtió en agravio nacional fundador y alimentó el movimiento que, décadas después, exigiría escuela en galés.",
+    "imagem": {
+     "alt": "Página impresa de informe oficial del siglo XIX, con la rúbrica marginal 'Evils of the Welsh Language' junto al texto.",
+     "legenda": "Página del informe de 1847, con la rúbrica impresa en el margen: *Evils of the Welsh Language*. El documento no oculta su tesis — está en el sumario lateral, para facilitar la consulta."
+    }
+   },
+   {
+    "titulo": "Carbón, huelga y Aberfan",
+    "textoMdx": "A comienzos del siglo XX los valles del sur producían carbón para medio mundo, y Cardiff exportaba más tonelaje que cualquier puerto del planeta. La población de Gales se duplicó en cincuenta años con migración desde dentro y desde fuera — y fue en esos valles, de lengua mayoritariamente inglesa, donde nacieron el sindicalismo galés y la política laborista que luego dio al Reino Unido el servicio nacional de salud, creado por Aneurin Bevan, hijo de minero de Tredegar.\n\nEl costo se contó en desastres. El peor no ocurrió dentro de la mina: en octubre de 1966, una pila de residuos empapada se deslizó sobre la escuela primaria de **Aberfan y mató a 116 niños y 28 adultos**. La investigación responsabilizó directamente a la empresa estatal del carbón, que sabía de la inestabilidad y no actuó; nadie fue despedido ni procesado.",
+    "imagem": {
+     "alt": "Fotografía de 1966 de la reina Isabel II, con abrigo oscuro, conversando con vecinos en una calle de un pueblo galés rodeado de laderas.",
+     "legenda": "Aberfan, 24 de octubre de 1966, ocho días después del deslizamiento. La demora de la reina en ir al lugar es recordada por ella misma como el mayor arrepentimiento de su reinado."
+    }
+   },
+   {
+    "titulo": "Tryweryn y el giro de la lengua",
+    "textoMdx": "En 1965 el pueblo de Capel Celyn fue inundado para abastecer de agua a Liverpool. Treinta y cinco de los treinta y seis escaños galeses en Westminster votaron en contra, y el proyecto salió adelante de todos modos — **demostración pública de que el voto galés no decidía nada sobre Gales**. La frase *Cofiwch Dryweryn*, «recordad Tryweryn», se convirtió en pintada nacional.\n\nTres años antes, Saunders Lewis había dado una charla en la radio, *Tynged yr Iaith* — el destino de la lengua —, diciendo que el galés moriría en este siglo si no se hacía nada. De ella nació la Cymdeithas yr Iaith, que hizo campaña de desobediencia civil por señalización bilingüe, formularios oficiales y una emisora propia.\n\nLa ley de 1967 admitió el galés en los tribunales; la de 1993 obligó al sector público a tratarlo en igualdad con el inglés. El canal de televisión en galés se creó en 1982 después de que el líder de Plaid Cymru anunciara una huelga de hambre. **La proporción de hablantes dejó de caer en la década de 1990** — la primera vez en un siglo."
+   },
+   {
+    "rotulo": "1997–hoy",
+    "titulo": "La devolución y el Senedd",
+    "textoMdx": "El referéndum de 1979 rechazó la devolución por cuatro a uno. El de 1997 la aprobó por **0,6 puntos porcentuales** — unos seis mil votos de diferencia en un electorado de dos millones. La Asamblea Nacional abrió en 1999 con poderes mucho menores que los del parlamento escocés: solo competencias enumeradas, sin legislar por cuenta propia.\n\nLa equiparación llegó por etapas, y cada una pasó por consulta o ley: competencia legislativa primaria en 2011, aprobada en referéndum por dos tercios; poderes fiscales en 2017, cuando la institución también pasó a llamarse oficialmente **Senedd**. El contraste con Escocia es instructivo: allí la devolución restauró algo que había existido; aquí creó algo inédito, y por eso se negoció en partes.\n\nGales votó por la salida de la Unión Europea en 2016, a diferencia de Escocia — y es, de las cuatro naciones del Reino Unido, aquella en la que el apoyo a la independencia sigue siendo más bajo.",
+    "imagem": {
+     "alt": "Edificio contemporáneo de vidrio bajo un amplio techo ondulado de madera, con una escalinata ancha de pizarra que desciende hacia la orilla.",
+     "legenda": "El Senedd, en la bahía de Cardiff, inaugurado en 2006. La cámara queda bajo un embudo de madera y el edificio es de vidrio a propósito — el proyecto fue elegido por un jurado que pedía transparencia literal."
+    }
+   }
+  ],
+  "fecho": "De los tres casos, Gales es el que perdió antes y más por completo: sin tratado, sin instituciones preservadas, sin parlamento hasta 1999. Lo que sobrevivió fue la lengua — y sobrevivió por una secuencia improbable de accidentes, entre ellos una traducción de la Biblia hecha por motivo religioso en 1588 y una charla radiofónica en 1962. Hoy el galés es la única lengua céltica cuyo número de hablantes no está en caída, y la meta oficial del gobierno galés es llegar a un millón de ellos para 2050."
+ }
+}

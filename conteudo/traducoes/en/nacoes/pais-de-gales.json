@@ -1,0 +1,13 @@
+{
+ "n:pais-de-gales": {
+  "nome": "Wales",
+  "abertura": "Conquered between 1277 and 1283, incorporated by law in 1536, and the only one of the British nations whose distinction rested for centuries not on institutions of its own — it had none — but on language. Wales went four hundred years without separate law, church or parliament, and remained Welsh because it kept speaking Welsh. That is what makes language policy the central thread of the country, and not a separate chapter of it.",
+  "reconhecimento": {
+   "textoMdx": "The Act created the National Assembly for Wales with **only delegated powers**: it received the competences the law listed, one by one, and could not legislate in primary matters. The referendum that authorised it, in September 1997, passed by a margin of about half a point — 50.3% against 49.7%, with half the electorate staying at home.\n\nWales's equalisation with the Scottish model came in stages and took time. The Wales Act 2017 moved Wales to the same reserved-powers model that Scotland had had from the start, and the Senedd and Elections (Wales) Act 2020 gave the chamber an official Welsh name, on an equal footing with English.\n\nTwo nations recognised in the same year, by the same government, took nineteen years to reach the same degree of self-government. The atlas keeps that distance in a field of its own because it is the most informative institutional fact of the two entries — and a “has a parliament” would falsely make them equal."
+  },
+  "legislatura": {
+   "nome": "Senedd Cymru — Welsh Parliament",
+   "nota": "Born in 1999 as the National Assembly, with delegated powers and no primary legislation. It reached the reserved-powers model only with the 2017 Act, and its current name with the 2020 Act."
+  }
+ }
+}

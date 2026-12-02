@@ -1,0 +1,55 @@
+{
+ "o:ukr-1116-conto-dos-anos-passados": {
+  "titulo": "Povest vremennykh let",
+  "autor": "anónimo",
+  "textoMdx": "Compilación anónima de la Rus de Kiev. El colofón de 1116, en el monasterio de Vydubychi, lleva el nombre del hegúmeno Silvestre. El relato cubre el origen de la Rus, los primeros príncipes y el bautismo de 988. La atribución al monje Néstor no se sostiene en el texto."
+ },
+ "o:ukr-1185-canto-da-campanha-de-igor": {
+  "titulo": "El cantar de la campaña de Ígor",
+  "autor": "anónimo",
+  "textoMdx": "Poema anónimo sobre la incursión fracasada del príncipe Ígor Sviatoslávich contra los cumanos del Don, en 1185. El narrador pide que los príncipes de la Rus dejen de guerrear entre sí. La crítica lingüística sitúa la composición a finales del siglo XII.",
+  "imagem": {
+   "alt": "Portada de la primera edición (Imprenta del Senado, Moscú, 1800) de «El cantar de la campaña de Ígor», de anónimo",
+   "legenda": "Portada de la primera edición (Imprenta del Senado, Moscú, 1800) de «El cantar de la campaña de Ígor»."
+  }
+ },
+ "o:ukr-1292-cronica-da-galicia-volinia": {
+  "titulo": "Halytsko-Volynskyi litopys",
+  "autor": "anónimo",
+  "textoMdx": "Crónica del principado de Galitzia-Volinia, conservada en el Códice Hipaciano. El relato va de 1201 a 1292, desde la época de Román hasta la dinastía que gobernó bajo los mongoles. El original, concluido a finales del siglo XIII, no llegó hasta nosotros."
+ },
+ "o:ukr-1798-eneida": {
+  "titulo": "Енеїда",
+  "autor": "Iván Kotliarevski",
+  "textoMdx": "Parodia burlesca de la Eneida de Virgilio, en la que los héroes troyanos se convierten en cosacos y hablan ucraniano popular. Las tres primeras partes salieron en 1798, bajo el Imperio ruso, y la obra suele señalarse como el inicio de la literatura ucraniana moderna."
+ },
+ "o:ukr-1840-kobzar": {
+  "titulo": "Кобзар",
+  "autor": "Taras Shevchenko",
+  "textoMdx": "Primera colección de poemas de Taras Shevchenko, escrita en ucraniano por un antiguo siervo del Imperio ruso. Los poemas tratan de la historia cosaca y de la opresión rusa, y la crítica suele señalar el libro como hito de la poesía ucraniana del siglo XIX.",
+  "imagem": {
+   "alt": "Frontispicio de la edición de 1860, con retrato del autor de «Кобзар», de Taras Shevchenko",
+   "legenda": "Frontispicio de la edición de 1860, con retrato del autor de «Кобзар»."
+  }
+ },
+ "o:ukr-1918-clarinetes-do-sol": {
+  "titulo": "Clarinetes del sol",
+  "autor": "Pavlo Tychyna",
+  "textoMdx": "Primera colección de Pavlo Tychyna, publicada en 1918, cuando la República Popular Ucraniana disputaba Kiev. Los poemas, de imagen suelta y ritmo breve, abrieron el simbolismo ucraniano en medio de la guerra de independencia."
+ },
+ "o:ukr-1920-em-vez-de-sonetos": {
+  "titulo": "Zamist sonetiv i oktav",
+  "autor": "Pavlo Tychyna",
+  "textoMdx": "Segunda colección, de 1920, todavía en la línea abierta por Clarinetes del sol. Salió mientras Kiev pasaba de mano en mano entre la república, los bolcheviques y los ejércitos blancos, ya al final de la guerra de independencia."
+ },
+ "o:ukr-1928-misto": {
+  "titulo": "La ciudad",
+  "autor": "Valerian Pidmohylny",
+  "textoMdx": "Novela urbana sobre un muchacho que llega del campo a Kiev a comienzos de la década de 1920 y asciende en la vida literaria de la ciudad. Publicada en 1928, muestra Kiev durante la política soviética de ucranización; el autor fue fusilado en 1937."
+ },
+ "o:ukr-2010-voroshilovgrad": {
+  "titulo": "Ворошиловград",
+  "autor": "Serhiy Zhadan",
+  "textoMdx": "Novela de Serhiy Zhadan, publicada en Járkov en 2010 y premiada ese año como libro ucraniano del año por la BBC. Acompaña la juventud de una ciudad del este ucraniano que, tras el fin de la Unión Soviética, pierde su antigua identidad industrial."
+ }
+}

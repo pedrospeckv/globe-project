@@ -5,7 +5,7 @@
  *   pnpm tsx scripts/importar-obsidian.ts --listar "Estudos pessoais/Leitura"
  *
  * O cofre fica FORA do repositório, e a nota importada é copiada para
- * `conteudo/notas/`. Ler do cofre em tempo de build amarraria o site à
+ * `conteudo/privado/notas/`. Ler do cofre em tempo de build amarraria o site à
  * máquina do autor: sem o cofre montado, a página sumiria em silêncio.
  *
  * `--listar` não escreve nada. Existe porque estas notas são pessoais e o
@@ -22,7 +22,8 @@ import {
 
 const COFRE =
   process.env.COFRE_OBSIDIAN ?? path.join("C:", "Users", "Ana Speck", "MinhaCabeca");
-const DESTINO = path.join(process.cwd(), "conteudo", "notas");
+// Anotações pessoais não vão para o acervo público: ver docs/notas-privadas.md
+const DESTINO = path.join(process.cwd(), "conteudo", "privado", "notas");
 
 /**
  * Rascunho vazio ou quase — não vira nota.
@@ -112,7 +113,7 @@ async function selecao(): Promise<{
   alvosGuardados: Record<string, string[]>;
 }> {
   const bruto = await fs.readFile(
-    path.join(process.cwd(), "scripts", "selecao-obsidian.json"),
+    path.join(process.cwd(), "conteudo", "privado", "selecao-obsidian.json"),
     "utf8"
   );
   const json = JSON.parse(bruto);
@@ -229,7 +230,7 @@ async function main() {
     await fs.writeFile(destino, `${JSON.stringify(nota, null, 2)}\n`, "utf8");
   }
 
-  console.log(`✓ ${boas.length} notas importadas para conteudo/notas/`);
+  console.log(`✓ ${boas.length} notas importadas para conteudo/privado/notas/`);
   console.log(`  ${magras.length} descartadas (menos de ${TAMANHO_MINIMO} bytes)`);
   const comLivro = boas.filter((c) => c.livro).length;
   if (comLivro) console.log(`  ${comLivro} com ficha de livro no cabeçalho`);

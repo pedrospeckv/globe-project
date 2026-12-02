@@ -1,0 +1,71 @@
+{
+ "ep:gales-conquista-e-lingua": {
+  "titulo": "Conquest, law and language",
+  "subtitulo": "Conquered in 1283, incorporated by law in 1536, and the only one of the three cases in which the nation survived mainly through its language — which nearly died and came back.",
+  "abertura": "Wales is the asymmetrical case of the three. Unlike Scotland, it was not a unified kingdom that entered a union by treaty: it was a set of rival principalities, unified for only a few years at a time, conquered militarily in 1283 and incorporated by act of the English parliament in 1536, without negotiation and without preserved institutions.\n\nWhat remained was not a legal system or a national church — it was the language. And it came close to disappearing: the school policy of the 19th century punished children for speaking Welsh, and the proportion of speakers fell from about half the population in 1901 to under 20% in the 1980s. What happened afterwards is what makes Wales interesting: the decline stopped.",
+  "blocos": [
+   {
+    "titulo": "The Welsh kingdoms and the law of Hywel Dda",
+    "textoMdx": "Medieval Wales was Gwynedd in the northwest, Powys in the centre and Deheubarth in the southwest — kingdoms that allied with and destroyed one another, with unifications that rarely outlived whoever made them. Gruffudd ap Llywelyn governed all of Wales for about eight years until 1063; after him, no one, for two centuries.\n\nWhat all of them shared was the law. **Welsh law, attributed to Hywel Dda in the 10th century, treated women, illegitimate children and property in a markedly different way from English law — it divided inheritance among all the children instead of giving everything to the firstborn, and granted a wife the right to half the goods after seven years of marriage.** The English conquest would later treat these rules as proof of barbarism.\n\nIn 1267, by the Treaty of Montgomery, the king of England recognised Llywelyn ap Gruffudd as Prince of Wales — the only time Welsh sovereignty was recognised in writing by London.",
+    "imagem": {
+     "alt": "Folio of a medieval manuscript with Latin text and a coloured marginal drawing of two figures grabbing each other by the hair.",
+     "legenda": "Latin copy of the Laws of Hywel Dda, from the mid-13th century. The drawing in the margin illustrates the case under judgement: pulling hair, and how much must be paid for it. Welsh law priced the offence rather than punishing it physically."
+    }
+   },
+   {
+    "titulo": "Edward I's conquest",
+    "textoMdx": "Llywelyn ap Gruffudd refused to pay homage to Edward I, and the war that came in 1282 ended with his death in a chance encounter near Builth. His brother Dafydd was captured and executed the following year — hanged, disembowelled and quartered, a punishment invented for the occasion and later standardised for treason.\n\nThe **Statute of Rhuddlan**, of 1284, turned the conquest into administration: counties, sheriffs, English criminal law. Edward also ordered the construction of a ring of castles — Caernarfon, Conwy, Harlech, Beaumaris — which consumed an extraordinary share of royal revenue and was built not to defend Wales from foreigners, but to hold it down from within.\n\nIn 1301 the king gave the title of Prince of Wales to his own son, and since then it has belonged to the heir to the English throne.",
+    "imagem": {
+     "alt": "Massive medieval castle with polygonal towers and walls in bands of light and dark stone, photographed at dusk by the water's edge.",
+     "legenda": "Caernarfon, built from 1283. The object dates from the period and the photograph is from 2023 — the same rule as the Magna Carta in the collection. The polygonal towers and the bands of coloured stone deliberately imitate the walls of Constantinople: the castle was designed to look imperial to anyone who saw it from below."
+    }
+   },
+   {
+    "titulo": "Owain Glyndŵr's revolt",
+    "textoMdx": "The last great Welsh revolt began in 1400 in a dispute over land and became a national war. Glyndŵr was proclaimed Prince of Wales, controlled much of the territory, summoned parliaments at Machynlleth and Harlech, and signed an alliance with France.\n\nThe project is written down. **The Pennal Letter, of 1406, offers obedience to the pope at Avignon in exchange for an independent Welsh church, free of Canterbury, and for two universities in Wales — one in the north, one in the south.** It is the moment when the revolt stops being a rebellion and declares a state.\n\nThe tide turned from 1408. Glyndŵr was never captured or betrayed, and disappeared around 1415 without anyone knowing where he died. The penal laws imposed afterwards banned Welshmen from carrying arms, holding office and buying property in towns — restrictions that lasted a century.",
+    "imagem": {
+     "alt": "Medieval parchment letter with dense Latin text and a large wax seal hanging by a cord from the bottom.",
+     "legenda": "The sealed letter of Owain Glyndŵr to King Charles VI of France, March 1406. It survived because it was sent abroad: it has been in the French National Archives for six hundred years, while almost the entire archive of the Welsh principality was lost."
+    }
+   },
+   {
+    "titulo": "Incorporation and the Bible that saved the language",
+    "textoMdx": "The Laws in Wales Acts of 1536 and 1542 incorporated Wales into the kingdom of England, giving the Welsh formal legal equality and representation in parliament — and, in the same text, **established English as the only language admitted in the courts and in public office**, in a country where almost no one spoke it. The Welsh elite became anglicised within two generations.\n\nWhat stopped the language from becoming a rural dialect was a religious decision. In 1588 William Morgan published the complete translation of the Bible into Welsh, and from then on there was weekly worship in literary Welsh in every parish in the country. **A language without a state, without courts and without schools survived because it had a book read aloud every week** — and it gained, as a bonus, a unified written standard, something many languages with states took centuries to achieve.",
+    "imagem": {
+     "alt": "Title page of a 16th-century printed Bible, with the title in Welsh blackletter type inside an ornate typographic frame.",
+     "legenda": "Title page of the *Beibl Cyssegr-lan*, William Morgan's Welsh Bible, 1588. Every parish was required by law to have a copy — and it was this obligation, adopted for religious reasons, that fixed written Welsh."
+    }
+   },
+   {
+    "titulo": "The Blue Books and the Welsh Not",
+    "textoMdx": "In 1847, three English commissioners who had no Welsh and no training in education toured the country and produced a report on the state of schooling. They concluded that the educational backwardness of Wales came from the language and the morals of the population, with particular attention to the conduct of women.\n\nThe effect was not to build schools: it was to legitimise suppression. The practice of the **Welsh Not** spread through the schools — a wooden plaque hung around the neck of a child caught speaking Welsh, which was passed on to the next child caught speaking it; whoever was holding it at the end of the day was beaten.\n\nIn Wales the report became known as *Brad y Llyfrau Gleision*, the Treachery of the Blue Books, and it had the opposite effect to the one intended: it became a founding national grievance and fuelled the movement that, decades later, would demand schooling in Welsh.",
+    "imagem": {
+     "alt": "Printed page of an official 19th-century report, with the marginal heading 'Evils of the Welsh Language' beside the text.",
+     "legenda": "Page of the 1847 report, with the heading printed in the margin: *Evils of the Welsh Language*. The document does not hide its thesis — it is in the side summary, to make it easier to consult."
+    }
+   },
+   {
+    "titulo": "Coal, strike and Aberfan",
+    "textoMdx": "At the start of the 20th century the southern valleys produced coal for half the world, and Cardiff exported more tonnage than any port on the planet. Wales's population doubled in fifty years through migration from within and from abroad — and it was in these valleys, where the majority spoke English, that Welsh trade unionism and labour politics were born. These later gave the United Kingdom the National Health Service, created by Aneurin Bevan, son of a miner from Tredegar.\n\nThe cost was counted in disasters. The worst of them did not happen inside the mine: in October 1966, a sodden spoil tip slid onto the Aberfan primary school and **killed 116 children and 28 adults**. The inquiry held the state coal board directly responsible, which had known of the instability and failed to act; no one was dismissed or prosecuted.",
+    "imagem": {
+     "alt": "1966 photograph of Queen Elizabeth II, in a dark coat, talking with residents on a street in a Welsh village surrounded by hillsides.",
+     "legenda": "Aberfan, 24 October 1966, eight days after the slide. The Queen's delay in going to the site is remembered by her as the greatest regret of her reign."
+    }
+   },
+   {
+    "titulo": "Tryweryn and the turning of the language",
+    "textoMdx": "In 1965 the village of Capel Celyn was flooded to supply water to Liverpool. 35 of the 36 Welsh seats in Westminster voted against, and the project went ahead all the same — **a public demonstration that the Welsh vote decided nothing about Wales**. The phrase *Cofiwch Dryweryn*, “remember Tryweryn”, became national graffiti.\n\nThree years earlier, Saunders Lewis had given a radio lecture, *Tynged yr Iaith* — the fate of the language —, saying that Welsh would die this century if nothing were done. The Welsh Language Society (Cymdeithas yr Iaith) was born from it, and campaigned through civil disobedience for bilingual signs, official forms and a broadcaster of its own.\n\nThe 1967 act admitted Welsh into the courts; the 1993 act required the public sector to treat it on an equal footing with English. The Welsh-language television channel was created in 1982 after the leader of Plaid Cymru announced a hunger strike. **The proportion of speakers stopped falling in the 1990s — the first time in a century.**"
+   },
+   {
+    "rotulo": "1997–present",
+    "titulo": "Devolution and the Senedd",
+    "textoMdx": "The 1979 referendum rejected devolution by four to one. The 1997 one approved it by **0.6 percentage points** — about 6,000 votes in an electorate of two million. The National Assembly opened in 1999 with far fewer powers than the Scottish parliament: only listed competences, with no power to legislate on its own initiative.\n\nParity came in stages, and each one went through a consultation or a law: primary legislative competence in 2011, approved in a referendum by a two-thirds majority; fiscal powers in 2017, when the institution also officially took the name **Senedd**. The contrast with Scotland is instructive: there devolution restored something that had existed, while here it created something unprecedented, and that is why it was negotiated in slices.\n\nWales voted to leave the European Union in 2016, unlike Scotland — and it is, of the four nations of the United Kingdom, the one where support for independence remains lowest.",
+    "imagem": {
+     "alt": "Contemporary glass building under a broad wavy timber roof, with a wide slate staircase descending to the waterfront.",
+     "legenda": "The Senedd, in Cardiff Bay, opened in 2006. The chamber sits under a timber funnel and the building is glazed on purpose — the design was chosen by a jury that asked for literal transparency."
+    }
+   }
+  ],
+  "fecho": "Of the three cases, Wales is the one that lost earliest and most completely: without a treaty, without preserved institutions, without a parliament until 1999. What survived was the language — and it survived through an improbable sequence of accidents, among them a Bible translation made for religious reasons in 1588 and a radio lecture in 1962. Today Welsh is the only Celtic language whose number of speakers is not falling, and the official target of the Welsh government is to reach one million speakers by 2050."
+ }
+}

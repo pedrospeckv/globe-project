@@ -91,7 +91,15 @@
     "fontes": [
       "mojares-romance-filipino"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/A_Child_of_Sorrow%2C_cover.jpg/960px-A_Child_of_Sorrow%2C_cover.jpg",
+      "alt": "Capa da edição de 1921 de «Filho da dor», de Zoilo Galang",
+      "credito": "Zoilo Mercado Galang · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:A_Child_of_Sorrow,_cover.jpg",
+      "legenda": "Capa da edição de 1921 de «Filho da dor»."
+    }
   },
   {
     "id": "phl-1925-estrelas-mortas",

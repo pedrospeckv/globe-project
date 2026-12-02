@@ -1,0 +1,38 @@
+{
+ "p:mdg-independencia-tsiranana-ratsiraka": {
+  "rotulo": "Independencia, Tsiranana y la era Ratsiraka",
+  "regime": "república presidencialista que alterna entre orientación profrancesa, socialismo y una grave crisis electoral",
+  "textoMdx": "Philibert Tsiranana lidera un gobierno inicial de orientación profrancesa, derribado por un levantamiento popular en 1972. Didier Ratsiraka gobernó, en períodos intermitentes durante las décadas siguientes, con orientaciones que alternaron entre el socialismo declarado y una liberalización gradual.\n\nLa crisis electoral de 2001-2002 casi dividió el país en dos, con resultados impugnados y violencia política, hasta que el reconocimiento internacional se consolidó en torno a la victoria de Marc Ravalomanana.",
+  "imagem": {
+   "alt": "Philibert Tsiranana aparece con traje oscuro y corbata en un retrato oficial en blanco y negro.",
+   "legenda": "Philibert Tsiranana es retratado en 1960, año en que Madagascar conquistó la independencia."
+  }
+ },
+ "p:mdg-instabilidade-rajoelina-atual": {
+  "rotulo": "Inestabilidad política y la era Rajoelina",
+  "regime": "república democrática inestable, interrumpida por un golpe con respaldo militar en 2009",
+  "textoMdx": "Ravalomanana es depuesto por un golpe encabezado por Andry Rajoelina en 2009, con apoyo militar directo. Ese episodio provocó sanciones internacionales y la suspensión de Madagascar de la Unión Africana.\n\nEl gobierno de transición de Rajoelina cedió paso a elecciones, en las que Hery Rajaonarimampianina fue elegido en 2013. Rajoelina regresó al poder por vía electoral en 2018 y de nuevo en 2023. Esta última elección estuvo marcada por el boicot de la oposición y por disputas sobre su elegibilidad, a raíz de cuestionamientos sobre su doble nacionalidad.\n\nMadagascar sigue entre los países más pobres del mundo pese a una biodiversidad única a escala global: más del 90% de su fauna no existe en ningún otro lugar del planeta. El país enfrenta crisis humanitarias recurrentes, entre ellas el hambre en el extremo sur, que la propia ONU atribuyó al cambio climático y no a un conflicto armado, uno de los primeros casos de atribución formal de este tipo.",
+  "imagem": {
+   "alt": "Andry Rajoelina aparece con traje azul oscuro y corbata, mirando a la cámara frente a un fondo claro.",
+   "legenda": "Andry Rajoelina es fotografiado en la Casa Blanca en diciembre de 2022."
+  }
+ },
+ "p:mdg-madagascar-frances": {
+  "rotulo": "Madagascar Francés",
+  "regime": "colonia francesa, escenario de uno de los episodios más violentos de represión colonial de todo el imperio francés",
+  "textoMdx": "La revuelta de los \"Chales Rojos\", entre 1895 y 1898, resistió la conquista colonial francesa recién consumada y fue reprimida antes de la consolidación plena de la administración colonial.\n\nLa Revuelta Malgache de 1947 fue un episodio de represión colonial en el imperio francés. Las estimaciones de muertos varían entre unos once mil y cien mil. Esa disparidad refleja décadas de supresión institucional de la memoria histórica del hecho, que solo fue reconocido décadas después.\n\nLa independencia plena se obtuvo en junio de 1960, lo que puso fin a 64 años de dominio colonial francés directo.",
+  "imagem": {
+   "alt": "Niños y maestros posan en filas frente a una escuela primaria colonial en Antananarivo.",
+   "legenda": "Alumnos y maestros de una escuela primaria colonial posan en Antananarivo en 1908."
+  }
+ },
+ "p:mdg-reino-imerina": {
+  "rotulo": "Reino de Imerina",
+  "regime": "reino de las tierras altas centrales que llegaría a unificar la mayor parte de la isla",
+  "textoMdx": "Andrianampoinimerina inicia, a partir de 1787, la unificación de la mayor parte de la isla bajo el Reino de Imerina, en las tierras altas centrales. Su hijo y sucesor, Radama I, obtuvo el reconocimiento británico formal a partir de 1810 y llevó adelante una modernización que incluyó formación militar y educativa según modelos occidentales.\n\n**La reina Ranavalona I, en el trono entre 1828 y 1861, gobernó de forma controvertida: persiguió a los conversos cristianos y a las influencias extranjeras, recurrió a sistemas judiciales de juicio por ordalía y aplicó políticas que provocaron pérdidas de población por la guerra y el trabajo forzado.** La historiografía nacionalista malgache posterior reinterpretó ese reinado, de forma discutida, como una defensa de la soberanía nacional frente al avance colonial europeo.\n\nLa última reina, Ranavalona III, resistió la presión francesa hasta que la conquista militar de 1895-1896 puso fin formalmente a la monarquía. La reina fue exiliada, primero a la Reunión y después a Argelia, donde murió en 1917.",
+  "imagem": {
+   "alt": "La reina Ranavalona III está sentada en un trono, con corona y vestido real, y una Biblia sobre la mesa a su lado.",
+   "legenda": "Ranavalona III, última soberana del Reino de Imerina, posa en Antananarivo hacia 1890."
+  }
+ }
+}

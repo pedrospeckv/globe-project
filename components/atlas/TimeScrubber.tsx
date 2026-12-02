@@ -7,6 +7,8 @@ import {
   interpretarData,
   rotuloDeAno,
 } from "@/lib/conteudo/tempo";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_TIME_SCRUBBER } from "./textos/TimeScrubber.textos";
 
 interface Props {
   /**
@@ -26,6 +28,7 @@ interface Props {
 
 export function TimeScrubber({
   largura, valor, dominio, onChange, marcas = [] }: Props) {
+  const t = useTextos(TEXTOS_TIME_SCRUBBER);
   const [ini, fim] = dominio;
   const amplitude = fim - ini;
   const pct = amplitude === 0 ? 0 : ((valor - ini) / amplitude) * 100;
@@ -100,7 +103,7 @@ export function TimeScrubber({
     >
       <div className="mb-1 flex flex-wrap items-baseline justify-between gap-2">
         <span className="font-mono text-lg text-amber-400">
-          {rotuloDeAno(valor, amplitude)}
+          {rotuloDeAno(valor, amplitude, t.idioma)}
         </span>
         <div className="flex flex-wrap items-center gap-2 text-xs">
           <form onSubmit={irPara} className="flex items-center gap-1">
@@ -110,8 +113,8 @@ export function TimeScrubber({
                 setTexto(e.target.value);
                 setErro(false);
               }}
-              placeholder="1206, 221 a.C., 1500-04-22"
-              aria-label="Ir para a data"
+              placeholder={t("exemploData")}
+              aria-label={t("irParaData")}
               aria-invalid={erro}
               className={`w-36 rounded border sm:w-44 bg-zinc-900/60 px-2 py-1 font-mono text-zinc-200 placeholder:text-zinc-600 focus:outline-none ${
                 erro
@@ -123,20 +126,20 @@ export function TimeScrubber({
               type="submit"
               className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
             >
-              Ir
+              {t("ir")}
             </button>
           </form>
           <button
             onClick={tocar}
             className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
           >
-            Reproduzir
+            {t("reproduzir")}
           </button>
           <button
             onClick={parar}
             className="rounded border border-zinc-600 px-2 py-1 text-zinc-300 transition-colors hover:bg-zinc-800"
           >
-            Pausar
+            {t("pausar")}
           </button>
         </div>
       </div>
@@ -185,7 +188,7 @@ export function TimeScrubber({
             onChange(normalizar(Number(e.target.value)));
           }}
           className="absolute inset-x-0 top-0 h-full w-full cursor-pointer opacity-0"
-          aria-label="Linha do tempo"
+          aria-label={t("linhaDoTempo")}
         />
 
         <span
@@ -196,8 +199,8 @@ export function TimeScrubber({
 
       {/* As pontas usam o mesmo formatador do rótulo, senão 221 a.C. vaza como "-220". */}
       <div className="flex justify-between font-mono text-[10px] text-zinc-500">
-        <span>{rotuloDeAno(ini, 900)}</span>
-        <span>{rotuloDeAno(fim, 900)}</span>
+        <span>{rotuloDeAno(ini, 900, t.idioma)}</span>
+        <span>{rotuloDeAno(fim, 900, t.idioma)}</span>
       </div>
     </div>
   );

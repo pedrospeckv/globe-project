@@ -1,0 +1,29 @@
+{
+ "p:aus-colonizacao-britanica-seis-colonias": {
+  "rotulo": "British colonization and the six colonies",
+  "regime": "British penal colonies, later self-governing colonies",
+  "textoMdx": "The British First Fleet lands at Sydney Cove in January 1788, establishing a penal colony in New South Wales on territory already inhabited by Aboriginal peoples for tens of thousands of years — without any treaty or formal recognition of Indigenous sovereignty, under the legal doctrine of *terra nullius*, “nobody’s land.”\n\n**Colonial expansion throughout the nineteenth century brings widespread frontier violence against Aboriginal populations, including documented massacres and systematic forced displacement** — the Aboriginal population suffered severe demographic collapse from disease, violence and the loss of access to traditional lands and resources, a process that contemporary historians increasingly describe, across large regions of the continent, as close to genocide.\n\nThe gold rushes, beginning in 1851, attract massive immigration, including tens of thousands of Chinese workers — a presence that provoked growing racial hostility and restrictive local laws, direct precursors of the future White Australia policy.\n\nSix distinct colonies — New South Wales, Tasmania, Western Australia, South Australia, Victoria and Queensland — develop with increasing degrees of self-government over the course of the century, culminating in a federation movement that united the colonies into a single nation at the turn of the century.",
+  "imagem": {
+   "alt": "Watercolor of sailing ships entering a bay between high, wooded banks.",
+   "legenda": "The convoy of the First Fleet enters Botany Bay in January 1788, in a watercolor by William Bradley made in 1802."
+  }
+ },
+ "p:aus-federacao-guerras-mundiais": {
+  "rotulo": "Federation and the world wars",
+  "regime": "British federal dominion, with an explicitly racial immigration policy",
+  "textoMdx": "The Commonwealth of Australia is born on 1 January 1901, uniting the six former colonies in a federation — one of the first laws passed by the new national parliament, the Immigration Restriction Act of 1901, formalizes the White Australia policy, which severely restricted non-European immigration for seven decades.\n\n**The landing at Gallipoli, in April 1915, becomes the founding myth of modern Australian national identity, despite constituting a military defeat — ANZAC Day, commemorating the campaign, became the most solemn civic date on the national calendar, ahead of even the anniversary of federation itself.**\n\n**The Japanese bombing of Darwin, in February 1942, the first direct attack on Australian soil in its history, exposed the country’s strategic vulnerability and accelerated a decisive reorientation of its traditional British military alliance toward the United States** — a shift that defined Australian foreign and defense policy for the following decades.",
+  "imagem": {
+   "alt": "Historical photograph of soldiers disembarking from small boats onto a beach, watched by troops in the foreground.",
+   "legenda": "Landing of the 4th Australian Battalion at Anzac Cove, on 25 April 1915."
+  }
+ },
+ "p:aus-pos-guerra-multiculturalismo-atual": {
+  "rotulo": "Postwar period, multiculturalism and contemporary Australia",
+  "regime": "democratic federation, progressively multicultural and undergoing reconciliation with Aboriginal peoples",
+  "textoMdx": "The massive postwar immigration program, under the slogan “populate or perish,” attracts millions of immigrants, initially European — the White Australia policy was gradually dismantled over the 1960s and 1970s, opening the way to growing Asian immigration that transformed the country’s demographic makeup.\n\nThe 1967 referendum, approved by more than 90% of voters, removes discriminatory constitutional clauses against Aboriginal people and allows their inclusion in the national census — but full recognition of Indigenous territorial rights came only with the landmark Mabo decision of 1992, which legally overturned the doctrine of terra nullius.\n\n**Prime Minister Kevin Rudd issues a formal apology in 2008 for the “Stolen Generations” — decades of systematic forced removal of Aboriginal children from their families, under assimilation policies that extended into the 1970s — but the 2023 referendum on creating a constitutional Indigenous advisory body, the “Voice to Parliament,” was rejected by a majority of Australian voters**, revealing persistent limits to the process of national reconciliation more than half a century after the 1967 referendum.",
+  "imagem": {
+   "alt": "A large public audience sits on the lawn of Elder Park, with colorful tents and a bandstand in the background.",
+   "legenda": "Public broadcast of Kevin Rudd’s formal apology to the Stolen Generations, in 2008."
+  }
+ }
+}

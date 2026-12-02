@@ -1,0 +1,47 @@
+{
+ "p:blr-bielorrussia-sovietica": {
+  "rotulo": "Belarusian Soviet Socialist Republic",
+  "regime": "single-party Soviet socialist republic, founding member of the USSR",
+  "textoMdx": "Soviet Belarus, a founding member of the Soviet Union in 1922, has its territory reduced by the Peace of Riga of 1921, which cedes the western half to Poland — reunified only in 1939, when the Soviet Union occupies eastern Poland under the secret protocol of the Molotov-Ribbentrop Pact.\n\n**World War II devastates Belarus proportionally more than any other Soviet republic: the country is estimated to have lost about a quarter of its total population**, including nearly all of its large Jewish community, and hundreds of whole villages were burned with their inhabitants by German units in reprisal for partisan operations — the Khatyn memorial, a reconstruction of the village razed in 1943, became a national symbol of Belarusian suffering in the war.\n\n**The Chernobyl nuclear disaster, in 1986, occurring on Ukrainian territory at the border, contaminates proportionally more Belarusian than Ukrainian territory, due to wind patterns at the time of the accident** — about 70% of the released radioactivity was deposited on Belarusian soil, forcing the permanent evacuation of vast agricultural areas in the south of the country.",
+  "imagem": {
+   "alt": "Black-and-white photograph shows soldiers and civilians walking among destroyed buildings and rubble on an avenue in Minsk.",
+   "legenda": "Minsk after its liberation from German occupation on 3 July 1944."
+  }
+ },
+ "p:blr-imperio-russo": {
+  "rotulo": "Belarus within the Russian Empire",
+  "regime": "governorates of the Russian Empire",
+  "textoMdx": "After centuries as the territorial core of the Grand Duchy of Lithuania and, from 1569, of the Polish-Lithuanian Commonwealth — a period in which Old Belarusian functioned as the official administrative language of the grand duchy itself, even under a Lithuanian dynasty — the successive partitions of Poland between 1772 and 1795 transfer the entire Belarusian territory to direct Russian administration.\n\n**Belarusian national identity remains the least consolidated of the East Slavic nations throughout the nineteenth century, without a cultural revival movement as robust as the neighboring Ukrainian or Polish ones** — a factor that historiography points to as a partial explanation for Belarus's later political trajectory, marked by a more fragile national identification and a greater propensity for Russian or Soviet integration.\n\n**World War I turns Belarusian territory into a direct front line between the Russian and German empires**, with extensive destruction of infrastructure and massive displacement of the civilian population in the final years of the conflict.",
+  "imagem": {
+   "alt": "Historical postcard shows a square in Minsk with the Catholic cathedral, low houses and people in front of the buildings.",
+   "legenda": "The Upper Market Square and the Catholic cathedral of Minsk around 1900, under the Russian Empire."
+  }
+ },
+ "p:blr-independencia-lukashenko": {
+  "rotulo": "Independent Belarus under Lukashenko",
+  "regime": "authoritarian presidential republic",
+  "textoMdx": "Belarusian independence, declared in 1991, initially maintains exceptionally close economic and political ties with Russia — Belarus was the only post-Soviet state to preserve essentially Soviet symbols, including a flag similar to the communist-era one, after a referendum in 1995.\n\n**Aleksandr Lukashenko, elected president in 1994 in the only election widely considered free in independent Belarusian history, has since consolidated an authoritarian regime that has already lasted more than three decades**, systematically repressing political opposition, independent press and civil society.\n\n**The presidential elections of August 2020, widely considered fraudulent by international observers and by the opposition led by Sviatlana Tsikhanouskaya, provoke the largest street protests in Belarusian history** — protests repressed with extensive police violence, thousands of arrests and forced exile for much of the opposition leadership.\n\n**Belarus serves as a launch base for part of Russia's invasion of Ukraine in February 2022, deepening the Lukashenko regime's dependence on Moscow** and the country's international isolation through Western sanctions coordinated with those imposed on Russia itself.",
+  "imagem": {
+   "alt": "A huge crowd fills an avenue in Minsk, raising numerous white-red-white flags in front of the Hero City monument.",
+   "legenda": "Demonstration against the result of the presidential election in Minsk, on 16 August 2020."
+  }
+ },
+ "p:blr-principado-polotsk": {
+  "rotulo": "Principality of Polotsk",
+  "regime": "medieval East Slavic principality, semi-independent of Kievan Rus'",
+  "textoMdx": "The principality of Polotsk, mentioned already in the earliest East Slavic chronicles of the ninth century, develops a political trajectory distinct from the other centers of Kievan Rus', maintaining notable de facto independence even while nominally integrated into the network of Rurikid principalities.\n\n**The reign of Vseslav the Sorcerer, in the eleventh century — a semi-legendary figure associated with supernatural powers in later Slavic folklore — marks the principality's apogee**, which briefly even occupies the throne of Kiev itself in 1068, a rare episode of a peripheral prince assuming the central capital.\n\n**The gradual fragmentation of the principality among rival branches of the dynasty, over the twelfth and thirteenth centuries, makes it vulnerable to the expansion of the emerging Grand Duchy of Lithuania**, which absorbed Polotsk through a combination of military conquest and dynastic alliances over the fourteenth century — a process that ended the last independent East Slavic form of state in Belarusian territory for more than six centuries.",
+  "imagem": {
+   "alt": "Small reddish circular seal bearing a schematic figure and a raised inscription around its edge.",
+   "legenda": "Obverse of the seal of Iziaslav of Polotsk, dated between 989 and 1001."
+  }
+ },
+ "p:blr-republica-popular": {
+  "rotulo": "Belarusian People's Republic",
+  "regime": "government declared under German military occupation, without consolidated effective territorial control",
+  "textoMdx": "The Belarusian People's Republic, proclaimed in Minsk in March 1918 under the protection of the German military occupation that was withdrawing from the eastern front after Brest-Litovsk, never consolidates effective territorial control or broad international recognition, depending almost entirely on the German military presence for its nominal existence.\n\n**The German withdrawal at the end of the First World War immediately exposes the project's fragility: the Red Army occupies Minsk weeks later**, and the Belarusian government goes into exile, where it maintained a symbolic existence for decades as the voice of the nationalist diaspora, never recovering territorial control.",
+  "imagem": {
+   "alt": "Aged sheet with typewritten text in Belarusian, centered title and handwritten signatures at the bottom.",
+   "legenda": "Third Constituent Charter, of 25 March 1918, which proclaimed the independence of the Belarusian People's Republic."
+  }
+ }
+}

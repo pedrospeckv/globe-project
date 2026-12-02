@@ -114,7 +114,15 @@
       "gies-cambridge-spanish-2004",
       "britannica-literatura-espanhola"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/08/Miguel_de_Cervantes_%281605%29_El_ingenioso_hidalgo_Don_Quixote_de_la_Mancha.png",
+      "alt": "Folha de rosto da primeira edição (Juan de la Cuesta, Madri, 1605) de «Dom Quixote», de Miguel de Cervantes",
+      "credito": "Miguel de Cervantes · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Miguel_de_Cervantes_(1605)_El_ingenioso_hidalgo_Don_Quixote_de_la_Mancha.png",
+      "legenda": "Folha de rosto da primeira edição (Juan de la Cuesta, Madri, 1605) de «Dom Quixote»."
+    }
   },
   {
     "id": "esp-1844-don-juan-tenorio",
@@ -131,7 +139,15 @@
       "gies-cambridge-spanish-2004",
       "britannica-literatura-espanhola"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/eb/Zorrilla_-_Don_Juan_Tenorio%2C_trad._Curzon%2C_1899_%28couverture%29.svg/960px-Zorrilla_-_Don_Juan_Tenorio%2C_trad._Curzon%2C_1899_%28couverture%29.svg.png",
+      "alt": "Capa da tradução francesa de Henri de Curzon (Paris, 1899) de «Don Juan Tenorio», de José Zorrilla",
+      "credito": "Wikimedia Commons",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:Zorrilla_-_Don_Juan_Tenorio,_trad._Curzon,_1899_(couverture).svg",
+      "legenda": "Capa da tradução francesa de Henri de Curzon (Paris, 1899) de «Don Juan Tenorio»."
+    }
   },
   {
     "id": "esp-1928-romancero-gitano",

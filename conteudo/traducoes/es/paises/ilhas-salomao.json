@@ -1,0 +1,29 @@
+{
+ "p:slb-guerra-mundial-descolonizacao": {
+  "rotulo": "Segunda Guerra Mundial y la descolonización",
+  "regime": "territorio ocupado por combates, luego protectorado en transición hacia el autogobierno",
+  "textoMdx": "La Campaña de Guadalcanal, entre agosto de 1942 y febrero de 1943, se convierte en una de las batallas más decisivas y sangrientas de la guerra del Pacífico — primera gran ofensiva terrestre aliada contra Japón, con decenas de miles de bajas en ambos bandos, y punto de inflexión estratégico que detuvo el avance japonés por el Pacífico Sur.\n\n**La posguerra trae un desarrollo institucional gradual y un lento camino hacia el autogobierno, y las Islas Salomón obtienen la plena independencia del Reino Unido en julio de 1978** — un Estado insular de dimensiones reducidas, pero con numerosas islas dispersas y una diversidad lingüística y cultural entre ellas.",
+  "imagem": {
+   "alt": "Infantes de marina de los Estados Unidos caminan y descansan junto a botes y equipos en la costa de Guadalcanal.",
+   "legenda": "Infantes de marina estadounidenses en el frente marítimo de Guadalcanal durante la campaña de 1942."
+  }
+ },
+ "p:slb-independencia-tensoes-atual": {
+  "rotulo": "Independencia, las Tensiones y las Islas Salomón contemporáneas",
+  "regime": "república parlamentaria, marcada por conflicto interétnico e intervención internacional de seguridad",
+  "textoMdx": "La migración de población desde Malaita hacia Guadalcanal, isla de la capital Honiara, a lo largo de las décadas posteriores a la independencia genera un resentimiento creciente entre los guadalcanalenses nativos — tensión que estalla en un conflicto armado de baja intensidad conocido como \"las Tensiones\", entre 1998 y 2003, que incluyó el derrocamiento del gobierno electo por una milicia armada en 2000.\n\nLa Misión de Asistencia Regional a las Islas Salomón, fuerza multinacional liderada por Australia, interviene en 2003 para restablecer el orden público y reconstruir las instituciones estatales prácticamente colapsadas — una presencia que se extendió durante catorce años, hasta 2017.\n\n**La decisión del gobierno salomonense, en 2019, de transferir el reconocimiento diplomático de Taiwán a China provoca una intensa reacción interna, incluidos disturbios en Honiara en 2021 que incendian parte del barrio chino de la capital** — episodio que reflejó tanto los antiguos resentimientos internos regionales como la disputa geopolítica entre China y las potencias occidentales por la influencia en el Pacífico Sur, consolidada por el acuerdo de seguridad sino-salomonense firmado en 2022.",
+  "imagem": {
+   "alt": "Militares de la misión regional RAMSI saludan a vecinos que los reciben en Honiara.",
+   "legenda": "Integrantes de la RAMSI son recibidos en las Islas Salomón en agosto de 2003, tras años de tensión civil."
+  }
+ },
+ "p:slb-protetorado-britanico": {
+  "rotulo": "Protectorado Británico",
+  "regime": "protectorado británico de administración mínima",
+  "textoMdx": "Gran Bretaña establece un protectorado sobre las Islas Salomón en 1893, motivada en parte por la necesidad de contener el \"blackbirding\" — el reclutamiento, con frecuencia coercitivo o fraudulento, de trabajadores isleños para las plantaciones australianas y de otras colonias del Pacífico — y en parte por la rivalidad colonial con Alemania en la región.\n\n**La administración colonial británica invierte mínimamente en infraestructura y en el desarrollo del territorio durante las décadas siguientes**, lo que deja a las Islas Salomón entre los territorios menos desarrollados del imperio británico en el Pacífico hasta que el estallido de la Segunda Guerra Mundial transforma abruptamente su importancia estratégica.",
+  "imagem": {
+   "alt": "Grabado con marineros británicos izando la bandera del Reino Unido ante habitantes de las Islas Salomón.",
+   "legenda": "Proclamación del protectorado británico en las Islas Salomón, ilustrada por el periódico The Graphic en septiembre de 1893."
+  }
+ }
+}

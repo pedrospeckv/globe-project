@@ -1,0 +1,56 @@
+{
+ "p:mli-democracia-crise-jihadista-atual": {
+  "rotulo": "Democracy and the jihadist crisis",
+  "regime": "democratic republic, collapsed into a prolonged security crisis since 2012",
+  "textoMdx": "The democratic Mali of the 1990s and 2000s, under the elected presidents Alpha Oumar Konaré and Amadou Toumani Touré, became a frequently cited model of democratic success in West Africa. The 2012 crisis abruptly destroyed that reputation.\n\nA Tuareg separatist rebellion in the north, combined with the advance of jihadist groups linked to al-Qaeda that impose severe Islamic law and destroy historic mausoleums in Timbuktu, causes an almost total collapse of state control over half the national territory. A military coup in March 2012 further deepened the institutional chaos.\n\n**The French military intervention of 2013, followed by a UN peacekeeping force, retakes the main cities of the north but does not eliminate the persistent jihadist insurgency** — new military coups in 2020 and 2021 bring to power a junta that broke relations with France, expelled its troops in 2022 in favor of Russian military support and the Wagner Group, and formed, together with neighboring juntas in Burkina Faso and Niger, a regional alliance that formally broke with the ECOWAS bloc in 2024.",
+  "imagem": {
+   "alt": "French soldiers with rifles stand next to military vehicles in Bamako.",
+   "legenda": "French troops arrive in Bamako in January 2013 during Operation Serval."
+  }
+ },
+ "p:mli-fragmentacao-colonizacao-francesa": {
+  "rotulo": "Fragmentation and French colonization",
+  "regime": "fragmented successor kingdoms and empires, gradually conquered by French colonial expansion",
+  "textoMdx": "The collapse of Songhai fragments the region into smaller successor states, among them the Bambara kingdoms of Ségou and Kaarta and later jihadist empires such as the Tukulor Empire of El Hadj Umar Tall. No unified power ever again dominated the full extent of the former Sahelian imperial territory.\n\nThe resistance of Samory Touré, who built his own warrior empire in the late 19th century, delays French conquest by more than a decade through a skillful and prolonged military campaign. Only his capture, in 1898, ended the last large-scale organized armed resistance to French colonization in the region.\n\nFrench Sudan, the colonial name of the territory, was part of French West Africa. Independence, obtained in September 1960 after the rapid collapse of a brief federation with Senegal, deliberately adopted the name \"Mali\" in homage to the medieval empire, seeking to anchor the new nation in the memory of internationally recognized historical greatness.",
+  "imagem": {
+   "alt": "Handwritten Arabic page showing lines of dark calligraphy on yellowed paper.",
+   "legenda": "Letter produced in Timbuktu between 1853 and 1854 records the regional political and intellectual authority before the French conquest."
+  }
+ },
+ "p:mli-imperio-gana": {
+  "rotulo": "Ghana Empire",
+  "regime": "commercial kingdom dominating the trans-Saharan gold and salt trade",
+  "textoMdx": "The Ghana Empire, whose name inspired the symbolic choice of the modern Ghanaian state centuries later, though it is territorially distinct, takes shape around the 6th century AD in the region between present-day Mali and Mauritania, controlling extraordinarily lucrative trans-Saharan gold and salt trade routes.\n\nThe Ghanaian ruling elite gradually adopts Islam through commercial contact with Arab and Berber merchants, while preserving traditional religious practices among the broader population. This religious synthesis is characteristic of several of the great Sahelian empires that followed.\n\nThe military pressure of the Berber Almoravid movement in the 11th century, and the internal political fragmentation that followed, progressively weaken the empire, which was finally absorbed by the emerging Mali Empire around 1240.",
+  "imagem": {
+   "alt": "Gold coin bearing concentric Arabic inscriptions on both faces.",
+   "legenda": "Almoravid dinar of 1138-1139 represents the circulation of gold along the trans-Saharan routes dominated by the Ghana Empire."
+  }
+ },
+ "p:mli-imperio-mali": {
+  "rotulo": "Mali Empire",
+  "regime": "one of the largest and wealthiest empires of the medieval world",
+  "textoMdx": "Sundiata Keita founds the Mali Empire after a decisive victory at the Battle of Kirina, in 1235, over the rival Sosso kingdom. This began an expansion that made Mali one of the largest and wealthiest empires of the medieval world, controlling practically all the gold trade of West Africa.\n\nThe pilgrimage of Emperor Mansa Musa to Mecca, in 1324-1325, became known for the quantity of gold distributed along the route. Historical estimates associate this spending with a drop in the value of gold in the markets of Cairo and the Mediterranean for years, and describe Mansa Musa as possibly the richest individual ever recorded in history.\n\n**Timbuktu flourishes as an Islamic intellectual center of international renown, home to the University of Sankore and to libraries that preserved hundreds of thousands of Arabic and African manuscripts** — the gradual decline of the empire, through succession disputes and provincial rebellions from the mid-14th century onward, opened the way to the rise of the rival Songhai Empire.",
+  "imagem": {
+   "alt": "Medieval illumination showing a crowned Mansa Musa seated on a throne and holding a gold coin.",
+   "legenda": "The Catalan Atlas of 1375 depicts Mansa Musa and the gold wealth of the Mali Empire."
+  }
+ },
+ "p:mli-imperio-songai": {
+  "rotulo": "Songhai Empire",
+  "regime": "the largest of the Sahelian empires, surpassing Mali itself in territorial extent",
+  "textoMdx": "Sunni Ali expands the Songhai Empire from 1464, surpassing Mali itself in territorial extent and consolidating the largest state ever formed in pre-colonial West Africa. His successor, Askia Muhammad, deepened Islamic administration and political centralization from 1493.\n\nTimbuktu maintains and expands its prestige as a center of Islamic learning under Songhai rule, attracting scholars from across the Muslim world and producing legal, astronomical and historical treatises that exerted influence.\n\n**The invasion by the Saadian sultanate of Morocco, in 1591, using firearms against traditional Songhai forces at the Battle of Tondibi, abruptly dismantles the empire** — a territorial fragmentation that was never fully reversed, leaving the western Sahel divided among multiple smaller successor states for the following centuries.",
+  "imagem": {
+   "alt": "Colorful map of 1570 depicting Africa, with cities, rivers and trade routes in the interior of the continent.",
+   "legenda": "The map by Abraham Ortelius, published in 1570, records West Africa during the height of the Songhai Empire."
+  }
+ },
+ "p:mli-independencia-golpes-democracia": {
+  "rotulo": "Independence, coups and the Traoré dictatorship",
+  "regime": "one-party socialist republic, later a prolonged military dictatorship",
+  "textoMdx": "Modibo Keita leads independent Mali under a one-party socialist orientation, with a close alignment with the Soviet Union that proved economically unproductive. He was deposed by a military coup led by Moussa Traoré in 1968.\n\nTraoré governed in an increasingly authoritarian manner for 23 years, a period marked by catastrophic droughts in the Sahel, especially in the 1970s and 1980s, which caused widespread famine and massive population displacement.\n\nGrowing pro-democracy protests in the early 1990s, initially met with violent repression, culminate in Traoré's deposition by a military coup in 1991. But, unusually among African coups, the military itself quickly handed power to a civilian transitional government, paving the way for decades of relative democratic stability.",
+  "imagem": {
+   "alt": "Modibo Keïta talks with John F. Kennedy and other officials in the Oval Office.",
+   "legenda": "President Modibo Keïta visits the White House in September 1961, one year after Mali's independence."
+  }
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "p:gha-costa-do-ouro-britanica": {
+  "rotulo": "British Gold Coast",
+  "regime": "British colony, the first in sub-Saharan Africa to achieve independence",
+  "textoMdx": "British colonial administration, progressively formalized over the nineteenth century, gradually extends control from the coast into the conquered Asante interior. The Gold Coast received substantial investment in education under British rule.\n\nKwame Nkrumah, returning from studies in the United States and Britain, founds the Convention People's Party in 1949 and leads a campaign of \"Positive Action\" for immediate independence — an organized civil disobedience strategy that resulted in imprisonment, but also in political legitimacy.\n\nIndependence, achieved in March 1957, makes Ghana the first sub-Saharan African territory to free itself from European colonial rule. The country's new name, deliberately chosen in homage to the medieval Ghana Empire, celebrates African historical heritage, although there is no direct territorial continuity between the two states.",
+  "imagem": {
+   "alt": "Colorful map of the Gold Coast shows coastline, rivers, towns, roads and the boundaries of British colonial territory.",
+   "legenda": "John George Bartholomew published this map of the British Gold Coast in 1896."
+  }
+ },
+ "p:gha-imperio-asante": {
+  "rotulo": "Asante Empire",
+  "regime": "centralized confederation of Akan states, united by a sacred royal symbol",
+  "textoMdx": "Osei Tutu founds, from about 1670, the Asante confederation, which united several Akan states under centralized authority. Tradition holds that a sacred Golden Stool descended from the heavens to consecrate the union — a symbol that remains central to Asante identity to this day.\n\nThe empire prospers through the gold trade and the slave trade with European merchants on the coast, becoming the military and commercial power of pre-colonial West Africa.\n\nA series of Anglo-Asante Wars, fought between 1824 and 1900, repeatedly pitted Asante forces against British colonial expansion. The War of the Golden Stool, in 1900, led by Queen Mother Yaa Asantewaa after the British refused to return the captured sacred symbol, was the last armed resistance before formal colonial annexation, in 1902.",
+  "imagem": {
+   "alt": "Colorful illustration of an Asante ceremony with musicians, dancers, officials and large royal parasols.",
+   "legenda": "Thomas Bowdich recorded a yam ceremony in the Asante Empire in 1817."
+  }
+ },
+ "p:gha-nkrumah-instabilidade-golpes": {
+  "rotulo": "Nkrumah and the Instability of Coups",
+  "regime": "one-party republic, then successive unstable military and civilian governments",
+  "textoMdx": "Nkrumah becomes a central figure in the continental Pan-Africanist movement, helping to found the Organization of African Unity in 1963 — but his domestic government becomes authoritarian, declaring Ghana a one-party state in 1964 and systematically repressing political opposition.\n\nIndustrial projects, including the Akosombo Dam, overburden Ghana's public finances, contributing to discontent that culminated in a military coup in 1966, while Nkrumah was on an official visit to China.\n\nOver the following two decades Ghana alternated between military governments and brief, unstable civilian ones — a pattern interrupted by the rise of the young air force officer Jerry Rawlings, who took power through two successive coups, in 1979 and definitively in 1981.",
+  "imagem": {
+   "alt": "Kwame Nkrumah and John F. Kennedy talk while seated in armchairs in front of a fireplace in the White House.",
+   "legenda": "Kwame Nkrumah meets John F. Kennedy in Washington in March 1961."
+  }
+ },
+ "p:gha-rawlings-democracia-atual": {
+  "rotulo": "Rawlings and Ghanaian Democracy",
+  "regime": "military government, then stable multiparty democracy with alternation of power",
+  "textoMdx": "Rawlings initially governs through a leftist military regime for more than a decade, implementing structural adjustment economic reforms under the guidance of the International Monetary Fund from 1983 — policies that stabilized Ghana's public finances in the long term.\n\nThe transition to multiparty politics in 1992 brings Rawlings himself, now as a civilian candidate, to the presidency through competitive elections. He respected the constitutional limits on his term, leaving power peacefully in 2001, a gesture that consolidated Ghana's democratic reputation.\n\n**Ghana consolidated, in the following decades, peaceful democratic alternation between rival parties, reinforced by the discovery of offshore oil in 2007** — the reputation for political stability attracted international investment and positioned the country as a regional reference for democratic governance.",
+  "imagem": {
+   "alt": "Jerry Rawlings appears in a dark suit and tie in front of a military formation during an official visit.",
+   "legenda": "Jerry Rawlings is received by an honor guard during a visit to Somalia in October 2011."
+  }
+ }
+}

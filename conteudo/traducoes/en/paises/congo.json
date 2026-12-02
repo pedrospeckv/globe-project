@@ -1,0 +1,38 @@
+{
+ "p:cog-congo-frances": {
+  "rotulo": "French Congo",
+  "regime": "French colony, federal administrative seat of French Equatorial Africa",
+  "textoMdx": "The explorer Pierre Savorgnan de Brazza negotiates a treaty with the Makoko, sovereign of the inland Teke Kingdom, in 1880 — an agreement that provided the legal basis for the French claim over the territory and gave its name to the future capital, Brazzaville.\n\nThe system of private colonial concessions, applied extensively in French Congo, reproduced forced-labor abuses comparable to those documented in the neighboring Belgian Congo and in the Central African Republic — exploitation that generated recurring international scandals throughout the early decades of the 20th century.\n\nBrazzaville becomes the federal capital of all of French Equatorial Africa in 1910, a status it kept even after the independence of the Congo itself, achieved in August 1960 under Fulbert Youlou.",
+  "imagem": {
+   "alt": "A colonial building raised on pillars stands surrounded by gardens and vegetation in Brazzaville.",
+   "legenda": "The residence of the commissioner-general in Brazzaville appears on a postcard produced between 1896 and 1910."
+  }
+ },
+ "p:cog-guerras-civis-sassou-atual": {
+  "rotulo": "Civil wars and the Sassou Nguesso era",
+  "regime": "state fragmented by successive civil wars, later a republic under prolonged personal rule",
+  "textoMdx": "A first civil war, between 1993 and 1994, precedes an even more devastating conflict in 1997, when Sassou Nguesso, with direct military support from Angolan troops, retakes power by force from the elected president Lissouba — definitively ending the brief Congolese democratic experiment.\n\nA new armed conflict in the Pool region, between 1998 and 2003, prolonged the instability before a negotiated peace agreement stabilized the authority of the central government, though only precariously.\n\nSassou Nguesso has governed the Congo in an almost uninterrupted manner since 1997, in addition to his earlier term between 1979 and 1992 — successive constitutional reforms removed term limits, while the country’s oil wealth remained distributed in an extremely unequal way among the population, despite placing the Congo among the largest oil producers in sub-Saharan Africa.",
+  "imagem": {
+   "alt": "Denis Sassou Nguesso and George W. Bush shake hands before the flags of the Congo and the United States.",
+   "legenda": "Denis Sassou Nguesso is received at the White House in June 2006, after returning to power in the Congo."
+  }
+ },
+ "p:cog-independencia-marxismo-golpes": {
+  "rotulo": "Independence, Marxism and the coups",
+  "regime": "presidential republic, later a one-party Marxist-Leninist state",
+  "textoMdx": "Fulbert Youlou is deposed in a popular uprising in 1963, opening the way to a succession of military governments of the left, each more radical than the last — in 1969, under Marien Ngouabi, the Congo becomes the first state in Africa to officially declare itself Marxist-Leninist.\n\nNgouabi is assassinated in 1977 in circumstances never fully clarified, and Denis Sassou Nguesso takes leadership of the single party two years later, beginning the first of his many terms in power over the following decades.\n\nThe multiparty opening of the early 1990s leads to the election of Pascal Lissouba in 1992 — a democratic experiment that proved brief and fragile in the face of the political and military tensions that intensified in the following years.",
+  "imagem": {
+   "alt": "Marien Ngouabi talks with Nicolae Ceaușescu during a meeting, with advisers seated around them.",
+   "legenda": "Marien Ngouabi meets Nicolae Ceaușescu in March 1972, during the Marxist period of the Congo."
+  }
+ },
+ "p:cog-reino-loango": {
+  "rotulo": "Kingdom of Loango",
+  "regime": "coastal Vili kingdom, an active participant in the Atlantic trade",
+  "textoMdx": "The Kingdom of Loango consolidates on the Atlantic coast from the mid-16th century onward, under the Vili people, developing its own trade, distinct from that of the neighboring Kingdom of Kongo to the south — initially centered on ivory and plant-fiber textiles of renowned quality throughout the region.\n\nFrom the 17th century on, Loango becomes an active participant in the Atlantic slave trade, with the port of the same name becoming one of the main embarkation points on the Central African coast.\n\nThe kingdom preserves relative political independence for longer than many of its neighbors, weakening only gradually over the 19th century under growing European commercial and political pressure, before being incorporated into the French colonial sphere of influence in the final decades of the century.",
+  "imagem": {
+   "alt": "An 18th-century map depicts the African Atlantic coast, with rivers and kingdoms between the Gulf of Guinea, the Congo and Angola.",
+   "legenda": "Map by Rigobert Bonne, published in 1770, records the kingdoms and territories of the Congo coast during the Loango era."
+  }
+ }
+}

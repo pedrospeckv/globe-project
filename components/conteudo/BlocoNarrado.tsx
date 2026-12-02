@@ -4,6 +4,8 @@ import { useEffect, useRef } from "react";
 import { Prosa } from "@/components/conteudo/Prosa";
 import type { Alvos } from "@/lib/conteudo/ligacoes";
 import type { Bloco } from "@/lib/conteudo/bloco";
+import type { Variantes } from "@/lib/conteudo/traducoes";
+import { useIdioma } from "@/lib/i18n/idioma";
 import { paralaxeDe } from "@/lib/ui/paralaxe";
 
 /**
@@ -33,14 +35,23 @@ import { paralaxeDe } from "@/lib/ui/paralaxe";
  * depuração neste projeto.
  */
 export function BlocoNarrado({
-  bloco,
+  bloco: blocoPt,
   alvos,
-  rotulo,
+  rotulo: rotuloPt,
+  variantes,
+  rotulos,
 }: {
   bloco: Bloco;
   alvos: Alvos;
   rotulo: string;
+  /** O bloco nos três idiomas (título, texto e legenda da imagem); sem isto, o português. */
+  variantes?: Variantes<Bloco>;
+  /** O rótulo de data nos três idiomas (`rotuloDeData(…, idioma)` ou o `rotulo` traduzido). */
+  rotulos?: Variantes<string>;
 }) {
+  const [idioma] = useIdioma();
+  const bloco = variantes?.[idioma] ?? blocoPt;
+  const rotulo = rotulos?.[idioma] ?? rotuloPt;
   const moldura = useRef<HTMLDivElement>(null);
   const foto = useRef<HTMLImageElement>(null);
 

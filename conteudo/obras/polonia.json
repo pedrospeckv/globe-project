@@ -45,7 +45,15 @@
     "fontes": [
       "britannica-mickiewicz"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b2/Pan_Tadeusz_-_title_page_1834_%2893691847%29_%28cropped%29.jpg/960px-Pan_Tadeusz_-_title_page_1834_%2893691847%29_%28cropped%29.jpg",
+      "alt": "Folha de rosto do segundo volume da primeira edição (Paris, 1834) de «Pan Tadeusz», de Adam Mickiewicz",
+      "credito": "Adam Mickiewicz · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Pan_Tadeusz_-_title_page_1834_(93691847)_(cropped).jpg",
+      "legenda": "Folha de rosto do segundo volume da primeira edição (Paris, 1834) de «Pan Tadeusz»."
+    }
   },
   {
     "id": "pol-1937-ferdydurke",

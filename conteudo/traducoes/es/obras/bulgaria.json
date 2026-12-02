@@ -1,0 +1,37 @@
+{
+ "o:bgr-1762-historia-eslavo-bulgara": {
+  "titulo": "История славянобългарска",
+  "autor": "Paisii Hilendarski",
+  "textoMdx": "Historia compuesta en 1762 en el monasterio de Hilandar, en el Monte Athos, por un monje búlgaro. La primera copia conocida fue hecha en Kotel, en 1765, por Stoyko Vladislavov, que luego firmó como Sofroniy. Enumera reyes y santos búlgaros para lectores bajo el sultán, y suele señalarse como el hito que abre el Renacimiento nacional."
+ },
+ "o:bgr-1806-nedelnik": {
+  "titulo": "Кириакодромион, сиреч Неделник",
+  "autor": "Sofroniy Vrachanski",
+  "textoMdx": "Colección de sermones dominicales impresa en 1806 en Râmnic, en la Valaquia, hoy Râmnicu Vâlcea, en Rumania, en la imprenta del obispado. Sofroniy, obispo de Vratsa, pasó textos griegos y eslavos al búlgaro hablado. Se lo señala como el primer libro impreso en búlgaro moderno, para lectores que aún vivían bajo el sultán."
+ },
+ "o:bgr-1875-cancoes-e-poemas": {
+  "titulo": "Песни и стихотворения от Ботьова и Стамболова",
+  "autor": "Hristo Botev y Stefan Stambolov",
+  "textoMdx": "Libro de poemas de Hristo Botev y Stefan Stambolov, publicado en 1875. Reúne versos de la época en que Botev editaba periódicos de los emigrados búlgaros en Rumania y llamaba a la revuelta contra el sultán. Al año siguiente cruzó el Danubio con un destacamento y murió en el Levantamiento de Abril."
+ },
+ "o:bgr-1889-sob-o-jugo": {
+  "titulo": "Bajo el yugo",
+  "autor": "Ivan Vazov",
+  "textoMdx": "Novela de Ivan Vazov, publicada por partes en 1889 y 1890 en una colección de folclore, ciencia y literatura, y en libro en 1894. Transcurre en los meses anteriores al Levantamiento de Abril de 1876, contra el dominio otomano, y suele señalarse como la novela nacional búlgara."
+ },
+ "o:bgr-1951-tabaco": {
+  "titulo": "Тютюн",
+  "autor": "Dimitar Dimov",
+  "textoMdx": "Novela de Dimitar Dimov sobre la industria del tabaco en Bulgaria antes del comunismo, con el joven Boris, de origen pobre, como figura central. La crítica oficial lo acusó de desviación ideológica, y Dimov reescribió la segunda edición, de 1954, en un tono más marxista. Fue llevada al cine en 1962."
+ },
+ "o:bgr-1999-romance-natural": {
+  "titulo": "Естествен роман",
+  "autor": "Georgi Gospodinov",
+  "textoMdx": "Novela metaficcional de Georgi Gospodinov, publicada en búlgaro en 1999. Un escritor divorciado y el manuscrito de un sin techo con el mismo nombre del autor se mezclan en un libro sin trama convencional, escrito en la Bulgaria de la transición poscomunista."
+ },
+ "o:bgr-863-sobre-as-letras": {
+  "titulo": "O pismeneh",
+  "autor": "Chernorizets Hrabar",
+  "textoMdx": "Tratado breve de un monje conocido como Hrabar, que defiende la escritura eslava, según la lectura dominante, frente a las críticas griegas. El texto trae la fecha 6363 del calendario bizantino, leída como 855 o 863. El manuscrito más antiguo es de 1348, copiado para el zar Iván Alejandro."
+ }
+}

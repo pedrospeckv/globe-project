@@ -1,6 +1,8 @@
 "use client";
 
 import { useTema } from "@/components/atlas/useTema";
+import { useTextos } from "@/lib/i18n/textos";
+import { TEXTOS_SELETOR_DE_TEMA } from "./SeletorDeTema.textos";
 
 /* Traço 1.5 e `currentColor`, como os ícones das alas (`IconesAla`). */
 const svg = {
@@ -22,7 +24,8 @@ const svg = {
 export function SeletorDeTema() {
   const [tema, escolher] = useTema();
   const claro = tema === "claro";
-  const rotulo = claro ? "Mudar para o tema Noite" : "Mudar para o tema Dia";
+  const t = useTextos(TEXTOS_SELETOR_DE_TEMA);
+  const rotulo = claro ? t("mudarParaNoite") : t("mudarParaDia");
   return (
     <button
       type="button"

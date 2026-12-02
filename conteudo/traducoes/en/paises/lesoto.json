@@ -1,0 +1,29 @@
+{
+ "p:lso-independencia-instabilidade-atual": {
+  "rotulo": "Independence and chronic political instability",
+  "regime": "constitutional monarchy, marked by recurring political instability and external interventions",
+  "textoMdx": "Independent Lesotho faces decades of significant political instability, including a military coup in 1986 and a direct South African military attack on the capital, Maseru, in 1982, targeting African National Congress exiles who had taken refuge there.\n\nA military intervention by the Southern African Development Community, in 1998, restores order after severe post-electoral violence — recurring instability continued to mark Lesotho's politics in the following decades, including a coup attempt in 2014 and persistent, ambiguous tension between the ceremonial monarchy and the authority of the elected government.\n\nThe Lesotho Highlands Water Project, which exports water to the economically vital Gauteng region of South Africa, forms, together with textile manufacturing and remittances from Basotho miners employed in South African mines, the central pillar of the small kingdom's economy.",
+  "imagem": {
+   "alt": "First printed page of Lesotho's 1966 Independence Act, showing the title, date and legislative text.",
+   "legenda": "The Lesotho Independence Act, approved in August 1966, prepared the creation of the sovereign kingdom in October."
+  }
+ },
+ "p:lso-protetorado-basutolandia": {
+  "rotulo": "Basutoland Protectorate",
+  "regime": "British protectorate kept under direct administration, preserved from incorporation into the future South African Union",
+  "textoMdx": "Basutoland remains under direct British colonial administration for almost a century, deliberately not transferred to the neighboring Cape Colony nor, later, to the South African Union — a preservation of distinct sovereignty that proved crucial given the course South Africa took under apartheid decades later.\n\nFull independence, obtained in October 1966 as the Kingdom of Lesotho under King Moshoeshoe II, creates a territorial enclave entirely surrounded by a single larger and far more powerful neighbor — a geographic configuration that permanently defined the economic and political options of the small kingdom.",
+  "imagem": {
+   "alt": "Nineteenth-century engraving showing Maseru with scattered buildings, paths and mountains in the background.",
+   "legenda": "Maseru appears in an engraving published in 1887, during the consolidation of the Basutoland protectorate."
+  }
+ },
+ "p:lso-reino-basoto-moshoeshoe": {
+  "rotulo": "Basotho Kingdom under Moshoeshoe I",
+  "regime": "new nation forged from scattered refugees, unified by skillful diplomacy and an impregnable stronghold",
+  "textoMdx": "From 1822 onward, Moshoeshoe I unifies refugees and survivors scattered by the violent period of population upheaval known as mfecane, forging a new, cohesive Basotho identity through exceptionally skillful diplomacy and the almost impregnable strategic base of Thaba Bosiu, “Mountain of the Night” — never taken despite repeated attacks.\n\nMoshoeshoe preserves Basotho independence for decades through constant diplomatic maneuvering between rival powers, including the growing Boer Orange Free State, which repeatedly pressed the territory for land and resources.\n\nFacing an increasingly serious Boer territorial threat, Moshoeshoe seeks and obtains formal British protection in 1868 — a strategic decision that preserved the distinct existence of the Basotho kingdom, similar in logic to the choice that Tswana kings would make decades later in the territory that became Botswana.",
+  "imagem": {
+   "alt": "Moshoeshoe I sits at the center, wrapped in a blanket, surrounded by Basotho ministers and counselors.",
+   "legenda": "Moshoeshoe I poses with his ministers around 1860, after unifying Basotho communities under his leadership."
+  }
+ }
+}

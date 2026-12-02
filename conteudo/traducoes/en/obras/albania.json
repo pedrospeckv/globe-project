@@ -1,0 +1,66 @@
+{
+ "o:alb-1555-meshari": {
+  "titulo": "Meshari",
+  "autor": "Gjon Buzuku",
+  "textoMdx": "Buzuku, a Catholic cleric, completed in 1555 the translation of the main parts of the Mass into Northern Albanian. The colophon marks the start on 12 August 1554 and the end a year later. The only known copy is held at the Vatican Library. It is the oldest printed book in Albanian, published outside Ottoman territory."
+ },
+ "o:alb-1685-cuneus-prophetarum": {
+  "titulo": "Cuneus Prophetarum",
+  "autor": "Pjetër Bogdani",
+  "textoMdx": "Treatise in Albanian and Latin, printed in Padua in 1685 with the support of Cardinal Gregorio Barbarigo. Bogdani, archbishop of Skopje, had the text ready since 1675 and waited for the license of the Propaganda Fide. It gathers biblical history, prophecies and a chapter on the Antichrist. It is the prose of a bishop who published outside the Ottoman Empire.",
+  "imagem": {
+   "alt": "Frontispiece of the 1685 edition of «Cuneus Prophetarum» by Pjetër Bogdani",
+   "legenda": "Frontispiece of the 1685 edition of «Cuneus Prophetarum»."
+  }
+ },
+ "o:alb-1886-bageti-e-bujqesi": {
+  "titulo": "Bagëti e bujqësi",
+  "autor": "Naim Frashëri",
+  "textoMdx": "Pastoral poem printed in 1886, when Naim Frashëri was living in Constantinople. It describes shepherds, harvests and the landscape of Albania for emigrant readers. It appeared a few years after the League of Prizren (1878–1881), when the campaign for schools and newspapers in Albanian was still underway in the face of the Ottoman Empire. The Encyclopaedia Britannica links the poem to the spirit of the Rilindja."
+ },
+ "o:alb-1933-vallja-e-yjve": {
+  "titulo": "Vallja e yjve",
+  "autor": "Lasgush Poradeci",
+  "textoMdx": "First poetry book by Lasgush Poradeci, published in Romania in 1933, the year he completed his doctorate in Graz. The verses start from Lake Ohrid and from Pogradec, his hometown. They deal with landscape, love and meditation, far from the patriotic tone of the Rilindja. Elsie lists the volume alongside Ylli i zemrës, from 1937."
+ },
+ "o:alb-1936-vargjet-e-lira": {
+  "titulo": "Vargjet e lira",
+  "autor": "Migjeni",
+  "textoMdx": "Volume of 35 poems printed in 1936 by the Gutenberg press in Tirana, and seized by the censorship of Zog's government. The verses speak of the hunger and disease that Migjeni saw as a teacher in Vraka and in Puka. A second printing circulated in 1944. Elsie notes that none of his books reached the public while he was alive."
+ },
+ "o:alb-1938-nete-shqiptare": {
+  "titulo": "Netë shqiptare",
+  "autor": "Mitrush Kuteli",
+  "textoMdx": "First book by Mitrush Kuteli, eight short stories of village life in Pogradec, on the shore of Lake Ohrid, published in 1938. That edition was largely lost in a fire, and the book actually circulated in the 1944 reissue. The stories record the speech and customs of the hometown of an author who was then working as an economist in Romania."
+ },
+ "o:alb-1943-ago-jakupi": {
+  "titulo": "Ago Jakupi e të tjera rrëfime",
+  "autor": "Mitrush Kuteli",
+  "textoMdx": "A collection that Kuteli printed at his own expense in 1943, a year after leaving Romania and returning to Albania, then occupied by Italy. The tales, including the one that gives the volume its title, reuse the tone of the oral storytelling of Pogradec. Elsie places these books among those he wrote and published on his own during the war."
+ },
+ "o:alb-1960-cezma-e-floririt": {
+  "titulo": "Çezma e floririt",
+  "autor": "Naum Prifti",
+  "textoMdx": "A short-story collection by Naum Prifti, from 1960. Britannica identifies it as the volume for which he became known, in an Albania where socialist realism was the only permitted norm. The short story then coexisted with the poetry of Dritëro Agolli and the novels of Kadare, all subject to the thematic rules imposed by the state of Enver Hoxha."
+ },
+ "o:alb-1963-o-general-do-exercito-morto": {
+  "titulo": "The General of the Dead Army",
+  "autor": "Ismail Kadare",
+  "textoMdx": "An Italian general arrives in Tirana, years after the war, to collect the bodies of soldiers who died in Albania. Written under Enver Hoxha's dictatorship and published in 1963, it uses the Fascist occupation and the search for the bones to speak about the memory that the communist state administered."
+ },
+ "o:alb-1981-palacio-dos-sonhos": {
+  "titulo": "The Palace of Dreams",
+  "autor": "Ismail Kadare",
+  "textoMdx": "A novel from 1981 set in an imaginary Ottoman empire, whose palace collects the dreams of its subjects and reads them in search of conspiracy. In Albania the book was condemned in a session of the Party. Kadare published by metaphor, under the surveillance of the Sigurimi, the secret police. Britannica associates the palace with the archives and the surveillance of the state."
+ },
+ "o:alb-1991-de-um-dezembro-a-outro": {
+  "titulo": "Albanian Spring",
+  "autor": "Ismail Kadare",
+  "textoMdx": "An essay published in 1991, after Kadare left Albania in 1990 and settled in France. It surveys the country's politics between 1944 and 1990, the years of Enver Hoxha. The English translation appeared as Albanian Spring. It is the reckoning of a novelist just out of the dictatorship, in the year the single-party regime was coming apart."
+ },
+ "o:alb-1992-i-humburi": {
+  "titulo": "I humburi",
+  "autor": "Fatos Kongoli",
+  "textoMdx": "The first novel by Fatos Kongoli, published in Tirana in 1992. It is set in March 1991: Thesar Lumi, a former student, goes over his life in Hoxha's Albania. Kongoli, trained as a mathematician, had not published fiction during the dictatorship. The book deals with the end of the regime and with people who find no place in the opening."
+ }
+}

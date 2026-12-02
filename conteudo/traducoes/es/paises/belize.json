@@ -1,0 +1,29 @@
+{
+ "p:bz-autogoverno": {
+  "rotulo": "Honduras Británica autónoma",
+  "regime": "colonia británica con autogobierno interno",
+  "textoMdx": "El camino hacia la independencia es lento por una razón externa: el Reino Unido no entrega el territorio mientras Guatemala lo reclame y exista el riesgo de una invasión.\n\n**La devaluación de 1949 crea el movimiento nacional.** Cuando Londres devalúa el dólar de la colonia sin consultar a nadie, nace el People's United Party de George Price, que comienza a exigir autogobierno. El sufragio universal adulto llega en 1954, y el autogobierno interno en 1964.\n\n**El nombre cambia a Belice en 1973.** La capital ya se había trasladado: tras el huracán Hattie, que destruyó la ciudad de Belice en 1961, se construyó Belmopán, en el interior, inaugurada en 1970, una de las pocas capitales del mundo trasladadas por riesgo climático.\n\n**La independencia se conquista por la vía diplomática.** Belice lleva el caso a la Asamblea General de las Naciones Unidas, que aprueba en 1980, por una amplia mayoría, una resolución que apoya la independencia con integridad territorial. La independencia llega el 21 de septiembre de 1981, y las tropas británicas permanecen en el país como garantía hasta 1994.\n\n**La disputa continúa y hoy está en La Haya.** Guatemala y Belice acordaron llevar el caso a la Corte Internacional de Justicia; los referendos en ambos países aprobaron el encaminamiento —en Guatemala en 2018, en Belice en 2019—, y el proceso sigue en curso.",
+  "imagem": {
+   "alt": "George Price habla ante una multitud reunida al aire libre en Belice.",
+   "legenda": "George Price, primer ministro de Honduras Británica, durante una reunión política en marzo de 1965."
+  }
+ },
+ "p:bz-costa-madeireira": {
+  "rotulo": "Asentamientos madereros de la Bahía de Honduras",
+  "regime": "asentamientos británicos tolerados en territorio reclamado por España",
+  "textoMdx": "Belice nace de lo que España consideraba una irregularidad: náufragos, piratas y luego madereros británicos instalados en una costa que la Corona española reclamaba pero no ocupaba.\n\n**La madera viene primero, y ella define al país.** Los baymen cortan palo de Campeche, usado como colorante textil en Europa, y luego caoba. No es una plantación: la extracción exige equipos pequeños que recorren los ríos adentro de la selva, lo que produce una sociedad esclavista distinta de la caribeña, sin ingenios azucareros, con esclavizados que trabajan dispersos y armados con hachas, y con una proporción de población esclavizada y libre diferente.\n\n**España intenta expulsarlos y fracasa en 1798.** La batalla de St. George's Caye consolida la presencia británica de hecho. Tratados anteriores habían concedido el derecho de corte sin cesión de soberanía, ambigüedad que Guatemala invocó después.\n\n**La colonia se formaliza tarde, en 1862.** Pasa a llamarse Honduras Británica, dependiente de Jamaica hasta 1884. La economía sigue siendo extractiva y la población se diversifica: criollos descendientes de esclavizados y madereros, garífunas llegados de San Vicente en 1802, mayas mopán y kekchí procedentes de Guatemala y Yucatán, mestizos huidos de la Guerra de Castas de Yucatán, y más tarde menonitas, chinos e indios orientales.\n\n**La reivindicación guatemalteca nace de un tratado de 1859.** Guatemala sostiene que el acuerdo preveía un camino hacia el Atlántico que nunca se construyó, y que su no ejecución anula la cesión. La disputa retrasó la independencia beliceña durante décadas.",
+  "imagem": {
+   "alt": "Fotografía histórica en blanco y negro de trabajadores escuadrando grandes troncos de caoba para exportación.",
+   "legenda": "Preparación de troncos de caoba para exportación en Honduras Británica, hacia 1936."
+  }
+ },
+ "p:bz-independencia": {
+  "rotulo": "Belice",
+  "regime": "monarquía parlamentaria de la Commonwealth",
+  "textoMdx": "El único país de América Central de lengua oficial inglesa, con un sistema parlamentario de Westminster y la menor población del continente, y el más próximo al Caribe en cultura e instituciones.\n\n**La política es bipartidista y la alternancia es regular.** El PUP y el UDP se turnan en el gobierno desde la independencia, con elecciones competitivas y sin interrupción institucional: la diferencia más visible respecto de sus vecinos centroamericanos en el mismo período.\n\n**La economía depende de pocos productos y del turismo.** El azúcar, el banano y los cítricos la sostuvieron durante décadas; el turismo y los servicios offshore llegaron después. La barrera de coral de Belice, la segunda más grande del mundo, fue incluida en la lista del patrimonio mundial en peligro en 2009 por la explotación petrolera y la ocupación costera, y salió de ella en 2018, tras decretar el país una moratoria sobre la exploración petrolera en aguas marinas.\n\n**La deuda fue reestructurada más de una vez.** Belice renegoció bonos soberanos en 2007, 2013 y 2017, y en 2021 realizó una operación en la que el rescate de la deuda se vinculó a compromisos de protección marina: un esquema que pasó a ser citado como modelo por organismos internacionales.\n\n**La demarcación de las tierras mayas es la disputa interna más larga.** La Corte de Justicia del Caribe reconoció en 2015 los derechos consuetudinarios de comunidades mayas del sur sobre sus tierras, y ordenó al Estado demarcarlas; el cumplimiento ha sido lento.",
+  "imagem": {
+   "alt": "Vista aérea panorámica del arrecife de barrera de Belice, con aguas poco profundas de color turquesa junto al azul oscuro del mar abierto.",
+   "legenda": "El arrecife de barrera de Belice, fotografiado en 2015, sostiene el turismo y la conservación ambiental en el país independiente."
+  }
+ }
+}

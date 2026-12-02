@@ -1,0 +1,47 @@
+{
+ "p:blr-bielorrussia-sovietica": {
+  "rotulo": "República Socialista Soviética de Bielorrusia",
+  "regime": "república socialista soviética de partido único, miembro fundador de la URSS",
+  "textoMdx": "La Bielorrusia soviética, miembro fundador de la Unión Soviética en 1922, ve reducido su territorio por la Paz de Riga de 1921, que cede la mitad occidental a Polonia; esta solo se reunificará en 1939, cuando la Unión Soviética ocupa la Polonia oriental conforme al protocolo secreto del Pacto Mólotov-Ribbentrop.\n\n**La Segunda Guerra Mundial devasta a Bielorrusia proporcionalmente más que a cualquier otra república soviética: se estima que el país perdió cerca de una cuarta parte de su población total**, incluida prácticamente toda su numerosa comunidad judía, y cientos de aldeas enteras fueron incendiadas con sus habitantes por unidades alemanas en represalia por las operaciones partisanas. El memorial de Jatyn, reconstrucción de la aldea arrasada en 1943, se convirtió en símbolo nacional del sufrimiento bielorruso en la guerra.\n\n**El desastre nuclear de Chernóbil, en 1986, ocurrido en territorio ucraniano junto a la frontera, contamina proporcionalmente más territorio bielorruso que ucraniano, debido a los patrones de viento en el momento del accidente**: cerca del 70 % de la radiactividad liberada se depositó en suelo bielorruso, lo que obligó a evacuar de forma permanente vastas áreas agrícolas del sur del país.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro que muestra soldados y civiles caminando entre edificios destruidos y escombros en una avenida de Minsk.",
+   "legenda": "Minsk tras su liberación de la ocupación alemana el 3 de julio de 1944."
+  }
+ },
+ "p:blr-imperio-russo": {
+  "rotulo": "Bielorrusia dentro del Imperio ruso",
+  "regime": "gobernaciones del Imperio ruso",
+  "textoMdx": "Tras siglos como núcleo territorial del Gran Ducado de Lituania y, desde 1569, de la Mancomunidad polaco-lituana —período en que la antigua lengua bielorrusa funcionaba como idioma administrativo oficial del propio gran ducado, incluso bajo una dinastía lituana—, las sucesivas particiones de Polonia entre 1772 y 1795 transfieren todo el territorio bielorruso a la administración directa rusa.\n\n**La identidad nacional bielorrusa sigue siendo la menos consolidada de las naciones eslavas orientales a lo largo del siglo XIX, sin un movimiento de renacimiento cultural tan robusto como el ucraniano o el polaco vecinos** — un factor que la historiografía señala como explicación parcial de la trayectoria política bielorrusa posterior, marcada por una identificación nacional más frágil y una mayor propensión a la integración rusa o soviética.\n\n**La Primera Guerra Mundial convierte el territorio bielorruso en línea de frente directa entre los imperios ruso y alemán**, con una destrucción extensa de la infraestructura y un desplazamiento masivo de la población civil en los años finales del conflicto.",
+  "imagem": {
+   "alt": "Postal histórica que muestra una plaza de Minsk con la catedral católica, casas bajas y personas frente a los edificios.",
+   "legenda": "La plaza del Mercado Alto y la catedral católica de Minsk hacia 1900, bajo el Imperio ruso."
+  }
+ },
+ "p:blr-independencia-lukashenko": {
+  "rotulo": "Bielorrusia independiente bajo Lukashenko",
+  "regime": "república presidencialista autoritaria",
+  "textoMdx": "La independencia bielorrusa, declarada en 1991, mantiene al principio vínculos económicos y políticos excepcionalmente estrechos con Rusia: Bielorrusia fue el único Estado postsoviético que conservó símbolos esencialmente soviéticos, incluida una bandera similar a la de la era comunista, tras un referéndum en 1995.\n\n**Aleksandr Lukashenko, elegido presidente en 1994 en la única elección ampliamente considerada libre de la historia de la Bielorrusia independiente, consolidó desde entonces un régimen autoritario que ya dura más de tres décadas**, reprimiendo de forma sistemática a la oposición política, a la prensa independiente y a la sociedad civil.\n\n**Las elecciones presidenciales de agosto de 2020, ampliamente consideradas fraudulentas por los observadores internacionales y por la oposición encabezada por Sviatlana Tsikhanouskaya, provocan las mayores manifestaciones callejeras de la historia bielorrusa** — protestas reprimidas con una violencia policial extensa, miles de detenciones y el exilio forzado de buena parte de la dirigencia opositora.\n\n**Bielorrusia sirve de base de lanzamiento para parte de la invasión rusa de Ucrania en febrero de 2022, profundizando la dependencia del régimen de Lukashenko respecto de Moscú** y el aislamiento internacional del país mediante sanciones occidentales coordinadas con las impuestas a la propia Rusia.",
+  "imagem": {
+   "alt": "Una enorme multitud ocupa una avenida de Minsk, alzando numerosas banderas blanquirrojiblancas frente al monumento a la Ciudad Heroica.",
+   "legenda": "Manifestación contra el resultado de la elección presidencial en Minsk, el 16 de agosto de 2020."
+  }
+ },
+ "p:blr-principado-polotsk": {
+  "rotulo": "Principado de Polotsk",
+  "regime": "principado medieval eslavo oriental, semi-independiente de la Rus de Kiev",
+  "textoMdx": "El principado de Polotsk, mencionado ya en las primeras crónicas eslavas orientales del siglo IX, desarrolla una trayectoria política distinta de los demás centros de la Rus de Kiev y mantiene una notable independencia de facto, aun integrado nominalmente a la red de principados rurikidas.\n\n**El reinado de Vseslav el Hechicero, en el siglo XI —figura semilegendaria asociada a poderes sobrenaturales en el folclore eslavo posterior—, marca el apogeo del principado**, que llega a ocupar brevemente el propio trono de Kiev en 1068, episodio raro de un príncipe periférico que asume la capital central.\n\n**La progresiva fragmentación del principado entre ramas rivales de la dinastía, a lo largo de los siglos XII y XIII, lo vuelve vulnerable a la expansión del emergente Gran Ducado de Lituania**, que absorbió Polotsk mediante una combinación de conquista militar y alianzas dinásticas a lo largo del siglo XIV: un proceso que puso fin a la última forma de Estado eslavo oriental independiente en el territorio bielorruso durante más de seis siglos.",
+  "imagem": {
+   "alt": "Pequeño sello circular de tonalidad rojiza muestra una figura esquemática y una inscripción en relieve alrededor.",
+   "legenda": "Anverso del sello de Iziaslav de Polotsk, fechado entre 989 y 1001."
+  }
+ },
+ "p:blr-republica-popular": {
+  "rotulo": "República Popular Bielorrusa",
+  "regime": "gobierno proclamado bajo ocupación militar alemana, sin control territorial efectivo consolidado",
+  "textoMdx": "La República Popular Bielorrusa, proclamada en Minsk en marzo de 1918 bajo la protección de la ocupación militar alemana que se retiraba del frente oriental tras Brest-Litovsk, nunca consolida un control territorial efectivo ni un reconocimiento internacional amplio, y depende casi por completo de la presencia militar alemana para su existencia nominal.\n\n**La retirada alemana al final de la Primera Guerra Mundial expone de inmediato la fragilidad del proyecto: el Ejército Rojo ocupa Minsk semanas después**, y el gobierno bielorruso parte al exilio, donde mantuvo una existencia simbólica durante décadas como voz de la diáspora nacionalista, sin recuperar jamás el control territorial.",
+  "imagem": {
+   "alt": "Hoja envejecida con texto mecanografiado en bielorruso, título centrado y firmas manuscritas en la parte inferior.",
+   "legenda": "Tercera Carta Constituyente, del 25 de marzo de 1918, que proclamó la independencia de la República Popular Bielorrusa."
+  }
+ }
+}

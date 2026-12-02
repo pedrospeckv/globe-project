@@ -68,3 +68,9 @@ desktop.ini
 
 # pacotes de lote — derivados do acervo, refeitos por `pnpm lote`
 /lotes/
+
+# anotações pessoais: ficam só na máquina de quem as tem (docs/notas-privadas.md)
+/conteudo/privado/
+
+__pycache__/
+*.pyc

@@ -1,0 +1,47 @@
+{
+ "o:ind-0300-arthashastra": {
+  "titulo": "Arthashastra",
+  "autor": "Kautilya (attributed)",
+  "textoMdx": "A Sanskrit treatise on government attributed to Kautilya, a minister linked to the Maurya Empire. Its dating is debated and ranges from the late 4th century BC to the early centuries of the Common Era. The text describes taxes, espionage, cities and law in a large, centralized kingdom."
+ },
+ "o:ind-0400-shakuntala": {
+  "titulo": "Abhijñānaśākuntalam",
+  "autor": "Kalidasa",
+  "textoMdx": "A Sanskrit drama about King Dushyanta and the young Shakuntala, attributed to Kalidasa, a poet linked to the Gupta court. The date of composition is uncertain, around the 5th century. The play shows court theater in a period when kings sponsored Sanskrit letters."
+ },
+ "o:ind-1318-os-nove-ceus": {
+  "titulo": "Nuh Sipihr",
+  "autor": "Amir Khusrau",
+  "textoMdx": "A poem in Persian that Amir Khusrau completed in 1318 in praise of Sultan Qutb ud-Din Mubarak Shah, of the Khalji dynasty, of Delhi. It describes India, its languages and its customs. Khusrau, born in 1253 and dead in 1325, served successive sultans of Delhi."
+ },
+ "o:ind-1574-ramcharitmanas": {
+  "titulo": "Ramcharitmanas",
+  "autor": "Tulsidas",
+  "textoMdx": "A poem about Rama written by Tulsidas from 1574 onward in Awadhi, a language of northern India, and not in Sanskrit. It retells Valmiki’s epic for popular devotion in the time of Emperor Akbar, when the Mughal court wrote in Persian."
+ },
+ "o:ind-1910-gitanjali": {
+  "titulo": "Gitanjali",
+  "autor": "Rabindranath Tagore",
+  "textoMdx": "A collection of poems in Bengali by Rabindranath Tagore, published in 1910 and translated into English by the author himself in 1912. It earned him the Nobel Prize of 1913 and shows Bengali religious poetry in the years when Calcutta was the capital of the British Raj."
+ },
+ "o:ind-1936-godaan": {
+  "titulo": "The Gift of a Cow",
+  "autor": "Premchand",
+  "textoMdx": "A novel in Hindi about a peasant of northern India who falls into debt trying to buy a cow. Published in 1936, the year of Premchand’s death, it shows debt, caste and the landed estate in the countryside under British rule."
+ },
+ "o:ind-1948-siyah-hashiye": {
+  "titulo": "Black Margins",
+  "autor": "Saadat Hasan Manto",
+  "textoMdx": "Siyah Hashiye (Black Margins), a collection of Urdu sketches on the looting, fires and deaths of Partition, published in 1948 after Manto moved to Pakistan. The texts range from two lines to five pages and grew out of communal tension in Bombay, the city where the author wrote before the move."
+ },
+ "o:ind-1981-midnights-children": {
+  "titulo": "Midnight's Children",
+  "autor": "Salman Rushdie",
+  "textoMdx": "A novel about children born at the midnight of independence, in 1947. Published in 1981, it tells the story of India and Pakistan from Partition to the state of emergency of 1975 to 1977, through the eyes of a generation born with the country."
+ },
+ "o:ind-1997-god-of-small-things": {
+  "titulo": "The God of Small Things",
+  "autor": "Arundhati Roy",
+  "textoMdx": "A novel set in Ayemenem, in Kerala, about a Syrian Christian family and the forbidden relationship between Ammu and Velutha, a Dalit. Published in 1997, the year it won the Booker Prize, it exposes the caste and class rules of southern India in the 1960s."
+ }
+}

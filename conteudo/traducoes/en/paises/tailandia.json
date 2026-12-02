@@ -1,0 +1,38 @@
+{
+ "p:tha-democracia-instavel-atual": {
+  "rotulo": "Unstable democracy under military and royal tutelage",
+  "regime": "constitutional monarchy, alternating elected civilian governments and military regimes through recurring coups",
+  "textoMdx": "The student uprising of October 1973 overthrows the military government and opens a short-lived period of democratic opening. It is interrupted by the massacre of students at Thammasat University in 1976 and a new military coup. This pattern of alternation between electoral democracy and military intervention was repeated several times in the following decades.\n\n**The billionaire Thaksin Shinawatra, elected prime minister in 2001 on an unprecedented rural electoral base, is deposed by a military coup in 2006, starting a deep political polarization between his popular base, the “Red Shirts,” and the urban and royalist elite of Bangkok.** That polarization remained the central axis of Thai politics for the next two decades.\n\n**The military coup of 2014, led by General Prayuth Chan-ocha, deposes Thaksin’s sister, Yingluck Shinawatra, and installs a junta that remained formally in power for five years.** The death of King Bhumibol Adulyadej in 2016, after seven decades of reign, and the succession of his son Vajiralongkorn open a new chapter of uncertainty about the role of the monarchy in a Thai society increasingly divided on the question.",
+  "imagem": {
+   "alt": "Two armed, uniformed soldiers stand guard beside a brick gate on a street lit at night.",
+   "legenda": "Soldiers at the Tha Phae Gate in Chiang Mai, shortly before the curfew imposed by the May 2014 coup."
+  }
+ },
+ "p:tha-fim-monarquia-absoluta-guerra": {
+  "rotulo": "End of absolute monarchy and military rule",
+  "regime": "constitutional monarchy under almost continuous military dominance",
+  "textoMdx": "The Revolution of 1932, a bloodless coup led by military officers and civilians educated abroad, ends 150 years of absolute Chakri monarchy. It establishes a constitutional monarchy that preserved the king as a symbol but transferred effective power to the military.\n\n**Field Marshal Plaek Phibunsongkhram, in power from 1938, promotes assertive Thai nationalism, including the change of the country’s name from Siam to Thailand in 1939, and aligns the country with Japan during the Second World War,** declaring war on the Allies in 1942 before strategically reversing its position at the end of the conflict.\n\n**The military regime of Sarit Thanarat, from 1957, consolidates a close alliance with the United States during the Cold War,** turning Thailand into a crucial logistical base for American operations during the Vietnam War, while harshly suppressing any internal political opposition.",
+  "imagem": {
+   "alt": "A man gives a speech before military personnel and civilians gathered beside the Ananta Samakhom Throne Hall.",
+   "legenda": "Phraya Manopakorn Nititada addresses the crowd on 24 June 1932, during the revolution that ended absolute monarchy."
+  }
+ },
+ "p:tha-sukhothai-ayutthaya": {
+  "rotulo": "Sukhothai and Ayutthaya Kingdoms",
+  "regime": "successive Thai monarchies, the second as a regional commercial power",
+  "textoMdx": "The kingdom of Sukhothai, founded in 1238 when local Thai chiefs expel the garrison of the Khmer Empire, is traditionally regarded as the first Thai state. King Ramkhamhaeng is credited with creating the Thai script, adapted from Khmer and Mon models, around 1283.\n\n**Ayutthaya, founded in 1351 to the south, quickly eclipses Sukhothai and becomes one of the largest commercial centers in Asia, with extensive diplomatic and mercantile relations with Persia, Japan, China and, from the 16th century, the European powers.** The city even hosted numerous resident foreign communities, including a Greek adventurer, Constantine Phaulkon, who became a powerful minister at court in the 17th century.\n\n**The Burmese-Siamese War of 1765–1767 ends with the almost total sacking of Ayutthaya, the capital of more than four centuries, burned and with its population dispersed or enslaved.** It is one of the greatest collective traumas in Thai history, which the country took decades to overcome both territorially and psychologically.",
+  "imagem": {
+   "alt": "Detail of an inscription carved in regular lines on the dark, worn surface of a stone stele.",
+   "legenda": "Detail of the Ram Khamhaeng inscription, traditionally dated 1292 or 1293 and associated with the kingdom of Sukhothai."
+  }
+ },
+ "p:tha-thonburi-rattanakosin-absoluta": {
+  "rotulo": "Thonburi and Rattanakosin Kingdoms under absolute monarchy",
+  "regime": "absolute monarchy, with modernizing reforms from the mid-19th century",
+  "textoMdx": "General Taksin reunifies the fragmented Siamese territory after the destruction of Ayutthaya, establishing a new capital at Thonburi. But he is deposed and executed in 1782, opening the way for General Chakri to take the throne as Rama I, founding the dynasty that rules Thailand to this day and transferring the capital to the opposite bank of the river, at Bangkok.\n\n**Kings Mongkut, Rama IV, and Chulalongkorn, Rama V, between 1851 and 1910, lead a deliberate modernization of the Siamese state (administrative reform, gradual abolition of slavery, Westernized education) as a conscious strategy to avoid the colonial fate of their neighbors.** They cede peripheral territories to Britain and France in exchange for preserving the independence of the kingdom’s core, the only state in Southeast Asia never formally colonized by a European power.\n\n**Siamese military and diplomatic modernization proves decisive during the era of European “new imperialism” in Southeast Asia,** when nearly all its neighbors (Burma, French Indochina, Malaya, the Dutch East Indies) lose full sovereignty between the late 19th and early 20th centuries.",
+  "imagem": {
+   "alt": "Black-and-white portrait of King Mongkut seated in a chair, wearing a military uniform, sash and hat.",
+   "legenda": "King Mongkut, Rama IV, photographed in the Grand Palace in 1866."
+  }
+ }
+}

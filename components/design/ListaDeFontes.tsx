@@ -1,5 +1,7 @@
+import type { ReactNode } from "react";
 import type { Fonte } from "@/lib/conteudo/fonte";
-import { rotuloDeData } from "@/lib/conteudo/tempo";
+import { L } from "@/components/i18n/L";
+import { Data } from "@/components/i18n/Data";
 
 /**
  * O bloco que fecha as páginas de leitura: as fontes, separadas do resto por
@@ -9,12 +11,13 @@ import { rotuloDeData } from "@/lib/conteudo/tempo";
  * Estava copiado em seis páginas (período, figura, episódio, nação, eleição,
  * nota), cada cópia já com uma diferença de classe.
  */
-export function ListaDeFontes({ fontes, titulo }: { fontes: Fonte[]; titulo?: string }) {
+export function ListaDeFontes({ fontes, titulo }: { fontes: Fonte[]; titulo?: ReactNode }) {
   if (fontes.length === 0) return null;
   return (
     <section className="mt-24 border-t border-zinc-800 pt-10 md:mt-32">
       <h2 className="font-serif text-3xl leading-tight tracking-tight text-zinc-400 md:text-4xl">
-        {titulo ?? (fontes.length === 1 ? "Fonte" : "Fontes")}
+        {titulo ??
+          (fontes.length === 1 ? <L pt="Fonte" en="Source" es="Fuente" /> : <L pt="Fontes" en="Sources" es="Fuentes" />)}
       </h2>
       <ul className="mt-8 grid gap-x-10 gap-y-6 md:grid-cols-2">
         {fontes.map((f) => (
@@ -34,7 +37,9 @@ export function ListaDeFontes({ fontes, titulo }: { fontes: Fonte[]; titulo?: st
               )}
             </p>
             <p className="mt-1 font-mono text-[10px] tracking-wide text-zinc-500">
-              {[f.autor, f.publicacao, f.data && rotuloDeData(f.data)].filter(Boolean).join(" · ")}
+              {[f.autor, f.publicacao, f.data && <Data key="d" v={f.data} />]
+                .filter(Boolean)
+                .flatMap((x, i) => (i === 0 ? [x] : [" · ", x]))}
             </p>
             {f.citacao && (
               <p className="mt-2 text-xs leading-relaxed text-zinc-500 [text-wrap:pretty]">{f.citacao}</p>

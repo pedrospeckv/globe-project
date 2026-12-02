@@ -1,0 +1,38 @@
+{
+ "p:kaz-canato-cazaque": {
+  "rotulo": "Kazakh Khanate",
+  "regime": "nomadic khanate, organized into three confederated tribal hordes (zhuz)",
+  "textoMdx": "Sultans Kerei and Janibek break away from the Uzbek Khanate and found, around 1465, the Kazakh Khanate in the Central Asian steppes — a nomadic state organized into three tribal confederations, the zhuz, Lesser, Middle and Great, which preserved their own identities and loyalties even under the nominally unified authority of the khan.\n\n**The khanate reaches its territorial and military peak under Kasym Khan, at the beginning of the 16th century, controlling vast trade routes between Siberia, sedentary Central Asia and China** — a power that progressively fragmented in the following centuries under pressure from other nomadic peoples, above all the Oirat Kalmyks to the east.\n\n**The gradual submission of the three zhuz to the Russian Empire, between 1731 and the 1820s, occurs in stages — the Lesser zhuz first seeks Russian protection in the face of the Kalmyk threat, followed by the Middle zhuz** — a process that Russian administration used to progressively strip the khan's authority of any real content.\n\n**Kenesary Khan's revolt, between 1837 and 1847, the last major attempt to restore full Kazakh sovereignty against Russian colonial expansion, ends with his death in combat** — definitively extinguishing the Kazakh khanate as an independent political power.",
+  "imagem": {
+   "alt": "Colorful section of a map from 1780 identifying the Kazakh Horde between rivers, mountains and neighboring territories.",
+   "legenda": "World map by Carington Bowles, published in 1780, records the Kazakh Horde in the interior of Asia."
+  }
+ },
+ "p:kaz-cazaquistao-sovietico": {
+  "rotulo": "Kazakh Soviet Socialist Republic",
+  "regime": "single-party Soviet socialist republic",
+  "textoMdx": "The forced collectivization and compulsory sedentarization of the Kazakh nomadic population, between 1930 and 1933, cause a catastrophic famine that kills more than a third of the ethnic Kazakh population — proportionally one of the highest death tolls of all Soviet famines, even less internationally recognized than the Ukrainian Holodomor.\n\n**The Virgin Lands Campaign, launched by Khrushchev in 1954 to convert vast Kazakh steppes into farmland, attracts millions of Slavic settlers** — massive immigration that reduced ethnic Kazakhs to a demographic minority in their own republic for decades, a situation that was reversed only after independence.\n\n**The Semipalatinsk nuclear test site serves as the main Soviet nuclear testing ground between 1949 and 1989, with hundreds of atmospheric and underground detonations carried out near civilian populations not informed of the risks** — a legacy of radioactive contamination and health problems that persisted for generations.\n\n**The Jeltoqsan uprising, in December 1986, provoked by the replacement of the local Kazakh Communist Party leader with an ethnic Russian appointed by Moscow, is suppressed with violence** — one of the first visible signs of nationalist discontent that spread across the Soviet Union in the final years of the regime.",
+  "imagem": {
+   "alt": "Soviet stamp combining the Kazakh coat of arms, flags, buildings, industrial facilities and an agricultural field.",
+   "legenda": "Stamp of 1970 commemorating the fiftieth anniversary of the Kazakh Soviet republic."
+  }
+ },
+ "p:kaz-imperio-russo": {
+  "rotulo": "Kazakhstan within the Russian Empire",
+  "regime": "colonial territory administered by Russian governorates",
+  "textoMdx": "Russian administration advances over the Kazakh steppes throughout the second half of the nineteenth century, promoting massive agricultural colonization by Slavic peasants — a process that intensified dramatically after Stolypin's agrarian reforms at the beginning of the twentieth century, displacing Kazakh nomadic populations from traditional pastures.\n\n**The 1916 revolt, provoked by the decree mobilizing men from Central Asia for forced labor behind the front lines of the First World War, is suppressed with extreme violence**, killing tens of thousands of Kazakhs and forcing a mass flight of the population to neighboring China — an episode that definitively radicalized the nascent Kazakh intelligentsia.\n\n**The collapse of the Russian Empire in 1917 allows the formation of the autonomist government Alash Orda, led by the Kazakh intelligentsia**, which sought to navigate between Bolsheviks and White forces in the Russian Civil War before being dissolved and absorbed by Soviet administration around 1920.",
+  "imagem": {
+   "alt": "Postcard showing Kazakh families in traditional dress gathered around a yurt near Orenburg.",
+   "legenda": "A postcard from 1910 records Kazakhs from the vicinity of Orenburg during Imperial Russian rule."
+  }
+ },
+ "p:kaz-independencia-nazarbaev": {
+  "rotulo": "Independent Kazakhstan",
+  "regime": "presidential republic",
+  "textoMdx": "Nursultan Nazarbayev, the local communist leader since 1989, remains at the head of independent Kazakhstan for nearly three decades, cultivating a foreign policy of “multi-vectorism” that balances relations with Russia, China and the West simultaneously, supported by the country's growing oil wealth.\n\n**The construction of Astana as the new capital, inaugurated in 1997 in the middle of the northern steppes, far from the former capital Almaty, aims both to reinforce central control over the north, with its more Russian-speaking population, and to project an image of national modernity** — the city was renamed Nur-Sultan in honor of Nazarbayev himself in 2019, before reverting to its original name in 2022.\n\n**Nazarbayev resigns the presidency in 2019 but retains substantial influence as “Leader of the Nation” through institutional posts created specifically for him**, until the protests of January 2022 — triggered by a rise in the price of liquefied petroleum gas and turning into widespread violence, with a brief intervention by troops of the Russian-led military alliance — allow his successor Kassym-Jomart Tokayev to definitively break with the former leader's tutelage and consolidate his own power.",
+  "imagem": {
+   "alt": "Nursultan Nazarbayev and Vladimir Putin walk side by side in front of a row of national flags.",
+   "legenda": "Nursultan Nazarbayev meets Vladimir Putin in Minsk in June 2001."
+  }
+ }
+}

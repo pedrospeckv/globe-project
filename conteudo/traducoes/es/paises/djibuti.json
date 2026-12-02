@@ -1,0 +1,20 @@
+{
+ "p:dji-colonizacao-francesa": {
+  "rotulo": "Colonización francesa",
+  "regime": "puesto comercial, luego colonia francesa estratégica en el mar Rojo",
+  "textoMdx": "Francia establece un puesto comercial en Obock en 1862, pequeño asentamiento en la costa del mar Rojo que se convirtió, décadas después, en la base de la colonia formal de la Costa Francesa de los Somalis, proclamada en 1896.\n\n**La construcción del ferrocarril entre Yibuti y Adís Abeba, concluido en 1917, convierte el pequeño territorio en una ruta comercial vital para la vecina Etiopía, que carece de acceso propio al mar** —infraestructura que definió la importancia estratégica de Yibuti mucho más allá de su reducido tamaño territorial.\n\n**Un referéndum de 1967 sobre el futuro estatuto del territorio, ampliamente criticado como manipulado, expulsa a miles de somalíes partidarios de la independencia inmediata y de la unificación con Somalia. El territorio pasa a llamarse Territorio Francés de los Afars e Issas ese mismo año**, lo que aplaza la independencia plena una década más, hasta 1977, cuando Yibuti se convierte en la última colonia africana en obtener la independencia de Francia.",
+  "imagem": {
+   "alt": "Postal en blanco y negro con trabajadores y un vagón de tendido de vías en el ferrocarril Yibuti–Dire Dawa.",
+   "legenda": "Instalación de los rieles del ferrocarril Yibuti–Dire Dawa a comienzos del siglo XX."
+  }
+ },
+ "p:dji-independencia-gouled-guelleh": {
+  "rotulo": "Independencia bajo Gouled y Guelleh",
+  "regime": "república presidencialista de partido dominante, convertida en base militar multinacional estratégica",
+  "textoMdx": "Hassan Gouled Aptidon, primer presidente yibutiano, consolida un dominio político de partido único a lo largo de sus dos décadas en el poder. La guerra civil entre el gobierno, de base poblacional issa somalí, y la insurgencia afar del FRUD, entre 1991 y 1994, termina con un acuerdo de paz que integró a la oposición afar al gobierno.\n\nIsmail Omar Guelleh, sobrino de Gouled, asume la presidencia en 1999 y mantiene desde entonces un dominio político prácticamente ininterrumpido, bajo elecciones de competitividad limitada.\n\n**La posición geográfica de Yibuti, que controla el acceso al estrecho de Bab el-Mandeb entre el mar Rojo y el océano Índico, convirtió al pequeño país en base militar simultánea de múltiples potencias extranjeras rivales —Francia, Estados Unidos, con su mayor base militar permanente en África, Japón y, desde 2017, la primera base militar china en el exterior—.** Es un arreglo excepcional que genera ingresos significativos por alquiler militar, al mismo tiempo que el endeudamiento yibutiano con China, para financiar un puerto y un ferrocarril modernizados, despierta preocupaciones internacionales sobre la sostenibilidad financiera a largo plazo.",
+  "imagem": {
+   "alt": "Ahmed Dini Ahmed lee una declaración ante varios micrófonos, acompañado por dos hombres, con banderas y un retrato al fondo.",
+   "legenda": "Ahmed Dini Ahmed proclama la independencia de Yibuti el 27 de junio de 1977."
+  }
+ }
+}

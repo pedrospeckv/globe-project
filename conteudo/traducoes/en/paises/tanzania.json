@@ -1,0 +1,47 @@
+{
+ "p:tza-africa-oriental-alema": {
+  "rotulo": "German East Africa",
+  "regime": "German colony under exploitative administration, marked by massive indigenous revolt",
+  "textoMdx": "Germany establishes a colony over the mainland territory that became Tanganyika in 1885, imposing forced labor and compulsory cultivation of export crops on numerous and ethnically diverse local populations.\n\nThe Maji Maji Rebellion, between 1905 and 1907, mobilizes dozens of distinct ethnic groups in one of the largest pan-ethnic anticolonial rebellions ever recorded in Africa. The German response, including a deliberate scorched-earth tactic that destroyed plantations and food reserves, caused a famine that, by estimates, killed between two hundred thousand and three hundred thousand people.\n\nGermany’s defeat in the First World War ends German colonial rule over the region in 1919. The territory is transferred, under a League of Nations mandate, to British administration.",
+  "imagem": {
+   "alt": "Panoramic view of the port of Dar es Salaam, with sailing vessels and low buildings along the coast.",
+   "legenda": "Dar es Salaam around 1905, during German East African rule."
+  }
+ },
+ "p:tza-multipartidarismo-atual": {
+  "rotulo": "Multiparty politics and contemporary Tanzania",
+  "regime": "multiparty democratic republic, under the continuous electoral dominance of a single dominant party",
+  "textoMdx": "Economic liberalization under Mwinyi and the introduction of multiparty politics in 1992 did not prevent the historic single party, reorganized as the CCM, from keeping uninterrupted electoral victories in all subsequent national elections. Despite formal competition, Tanzania remained one of the most entrenched dominant-party systems in Africa.\n\nJohn Magufuli, president between 2015 and 2021, began his term as a popular anti-corruption reformer. The nickname “Bulldozer” reflected his direct approach. He became progressively authoritarian, however, including by publicly denying the seriousness of the COVID-19 pandemic, which, according to later medical consensus, contributed to massive underreporting of deaths in the country.\n\n**Samia Suluhu Hassan succeeds Magufuli after his death in 2021, becoming the first female president of Tanzania and adopting a more moderate stance, including a partial reopening of political space and recognition of the pandemic.** Zanzibar, despite its formal autonomy, continues to face recurrently disputed elections and sporadic violence.",
+  "imagem": {
+   "alt": "Samia Suluhu Hassan and Droupadi Murmu talk while standing during an official ceremony.",
+   "legenda": "Tanzanian president Samia Suluhu Hassan meets Droupadi Murmu in September 2022."
+  }
+ },
+ "p:tza-tanganica-mandato-britanico": {
+  "rotulo": "Tanganyika under British mandate",
+  "regime": "territory under British mandate and then trusteeship",
+  "textoMdx": "British administration governs Tanganyika under a League of Nations mandate and, after 1946, under United Nations trusteeship. This legal status, unlike that of neighboring full colonies, formally required preparing the territory for eventual self-government.\n\n**The Tanganyika African National Union, under the leadership of Professor Julius Nyerere from 1954, leads a remarkably peaceful and disciplined independence movement, avoiding the armed violence that marked decolonization in neighboring territories such as Kenya.** Full independence was obtained in December 1961, with Nyerere becoming the first president.",
+  "imagem": {
+   "alt": "Julius Nyerere stands on a car surrounded by a crowd during a motorcade.",
+   "legenda": "Crowd celebrates the impending independence of Tanganyika with Julius Nyerere, in March 1961."
+  }
+ },
+ "p:tza-uniao-nyerere-ujamaa": {
+  "rotulo": "Union and Nyerere’s Ujamaa",
+  "regime": "single-party socialist republic, uniting mainland Tanganyika and the island of Zanzibar",
+  "textoMdx": "The Arusha Declaration, of 1967, launches the Ujamaa program, an African socialism based on village collectivization and communal self-sufficiency, under Nyerere’s personal leadership. Nyerere becomes one of the most internationally respected African political figures, despite the disappointing economic results of his own policies.\n\n**Forced villagization, which resettled millions of Tanzanians in planned collective villages over the 1970s, causes a sharp drop in agricultural production and growing dependence on external food aid.** This economic failure contrasted with the relatively unusual political stability and national cohesion that the project, paradoxically, helped to consolidate.\n\n**Nyerere voluntarily resigns the presidency in 1985, a rare gesture of peaceful transfer of power among African leaders of his generation,** paving the way for liberalizing economic reforms under his successor, Ali Hassan Mwinyi.",
+  "imagem": {
+   "alt": "Julius Nyerere speaks to journalists in front of microphones during an official visit.",
+   "legenda": "President Julius Nyerere in August 1977, during the socialist Ujamaa policy."
+  }
+ },
+ "p:tza-zanzibar-protetorado-revolucao": {
+  "rotulo": "Zanzibar under British protectorate and the revolution",
+  "regime": "sultanate under British protectorate, overthrown by an armed popular revolution days after independence",
+  "textoMdx": "Britain establishes a protectorate over the Sultanate of Zanzibar in 1890, preserving the local dynasty of Omani origin as nominal sovereign over the archipelago. Society was racially stratified between a ruling Arab and Indian elite and an African population majority.\n\nZanzibar’s independence, obtained in December 1963 as a constitutional monarchy, lasted only five weeks. In January 1964, an armed popular insurrection led by John Okello violently overthrows the Arab-majority government, killing thousands in an episode of intense intercommunal violence.\n\nThe revolutionary government of Abeid Karume negotiated, months later, a union with the newly independent mainland Tanganyika, forming the United Republic of Tanzania in April 1964. This arrangement preserved, to this day, a separate government and legislature for Zanzibar within the federal union.",
+  "imagem": {
+   "alt": "Palace of the Sultan of Zanzibar seen from the waterfront, with boats and coastal buildings.",
+   "legenda": "Palace of the Sultan of Zanzibar photographed between 1900 and 1920, during the British protectorate."
+  }
+ }
+}

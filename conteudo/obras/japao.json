@@ -33,7 +33,15 @@
     ],
     "eventos": [
       "jpn-645-reforma-taika"
-    ]
+    ],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Nihon_Shoki_Maeda.jpg",
+      "alt": "Início do 11.º rolo do «Nihon Shoki» (Crônicas do Japão), no manuscrito da família Maeda, século XI",
+      "credito": "Autor desconhecido · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Nihon_Shoki_Maeda.jpg",
+      "legenda": "Início do 11.º rolo do «Nihon Shoki» (Crônicas do Japão), no manuscrito da família Maeda, século XI."
+    }
   },
   {
     "id": "jpn-759-manyoshu",
@@ -193,7 +201,15 @@
     "fontes": [
       "miner-companheiro-classico-japones"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Tales_of_Moonlight_and_Rain_cover.jpg",
+      "alt": "Capa de uma edição de «Contos de chuva e de lua», de Ueda Akinari",
+      "credito": "Ueda Akinari · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Tales_of_Moonlight_and_Rain_cover.jpg",
+      "legenda": "Capa de uma edição de «Contos de chuva e de lua» (Ugetsu monogatari), de Ueda Akinari."
+    }
   },
   {
     "id": "jpn-1906-botchan",
@@ -225,7 +241,15 @@
     "fontes": [
       "britannica-soseki"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Natsume_S%C3%B4seki_Umschlag_%22Kokoro%22.jpg",
+      "alt": "Capa de uma edição antiga de «Kokoro», de Natsume Sōseki",
+      "credito": "Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Natsume_S%C3%B4seki_Umschlag_%22Kokoro%22.jpg",
+      "legenda": "Capa de uma edição antiga de «Kokoro»."
+    }
   },
   {
     "id": "jpn-1915-rashomon",

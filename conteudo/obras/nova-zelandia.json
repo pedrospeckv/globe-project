@@ -30,7 +30,15 @@
     "fontes": [
       "britannica-nz-literatura"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/The_Garden_Party_%28Mansfield%29_cover.jpg/960px-The_Garden_Party_%28Mansfield%29_cover.jpg",
+      "alt": "Capa de uma edição antiga de «A festa no jardim», de Katherine Mansfield",
+      "credito": "Constable and Company Limited, London · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:The_Garden_Party_(Mansfield)_cover.jpg",
+      "legenda": "Capa de uma edição antiga de «A festa no jardim»."
+    }
   },
   {
     "id": "nzl-1957-as-corujas-choram",

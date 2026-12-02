@@ -1,0 +1,47 @@
+{
+ "p:phl-colonizacao-espanhola": {
+  "rotulo": "Spanish colonization",
+  "regime": "Spanish colony administered from Mexico, under strong domination by Catholic religious orders",
+  "textoMdx": "Miguel López de Legazpi establishes the first permanent Spanish colony in 1565, founding Manila in 1571 as the capital of a territory that became the only Asian country with a Catholic majority — a mass religious conversion carried out by Franciscan, Dominican and Augustinian orders, which wielded immense social and economic power throughout the entire colonial period.\n\n**The Manila Galleon, the trade route that connected the Philippines, via Mexico, to Spain for more than two centuries, between 1565 and 1815, made Manila a crucial entrepôt of global trade between Asia and the Americas** — Mexican silver exchanged for Chinese silk and porcelain, in one of the first truly global trade networks in history.\n\n**The 1896 execution of physician and writer José Rizal, on charges of sedition, turns him into a national martyr and precipitates the Philippine Revolution against Spanish rule** — a revolt that, although it did not completely defeat Spain militarily, prepared the ground for the abrupt transfer of sovereignty that followed with the Spanish-American War.",
+  "imagem": {
+   "alt": "Handwritten illustration of a noble Filipino couple wearing ornate clothing and jewels, standing against a light background.",
+   "legenda": "Noble Filipino couple depicted in the Boxer Codex, produced in Manila in 1595."
+  }
+ },
+ "p:phl-democracia-pos-marcos-atual": {
+  "rotulo": "Post-Marcos Philippine republic",
+  "regime": "democratic presidential republic",
+  "textoMdx": "The democracy restored under Corazon Aquino survives multiple military coup attempts in the following years, gradually consolidating itself despite recurring political instability and the persistence of powerful regional family political dynasties.\n\nThe Muslim separatist conflict in the southern Philippines, successively involving the Moro National Liberation Front and the Moro Islamic Liberation Front, extends over decades before the 2014 peace agreement establishes the Bangsamoro Autonomous Region, formally created in 2019.\n\nRodrigo Duterte, president between 2016 and 2022, conducts a “war on drugs” that killed, according to estimates from human rights organizations, between six thousand and more than twenty thousand people in extrajudicial executions — a policy that led to a formal investigation by the International Criminal Court for crimes against humanity.\n\n**Ferdinand “Bongbong” Marcos Jr., son of the dictator deposed in 1986, is elected president in 2022 by an overwhelming margin**, in one of the most remarkable political comebacks in Philippine democratic history, decades after his family's forced exile.",
+  "imagem": {
+   "alt": "Corazon Aquino raises her right hand while taking the oath before officials and a large crowd.",
+   "legenda": "Corazon Aquino takes office as president on 25 February 1986, at the close of the People Power Revolution."
+  }
+ },
+ "p:phl-guerra-americana-colonia": {
+  "rotulo": "Philippine-American War and the American colony",
+  "regime": "American colony, later an autonomous Commonwealth from 1935",
+  "textoMdx": "The 1898 Treaty of Paris, which ends the Spanish-American War, transfers Philippine sovereignty from Spain to the United States without any Philippine participation in the negotiations — a decision that the Philippine revolutionaries, who had already declared their own independence, reject, sparking the Philippine-American War from 1899 to 1902, a conflict that killed tens of thousands of Filipino combatants and an even greater number of civilians from famine and disease.\n\n**The American colonial administration introduces an English-language education system and infrastructure, while harshly repressing any remaining independence movement** — the Tydings-McDuffie Act, of 1934, establishes a ten-year timetable toward full independence, creating the autonomous Philippine Commonwealth under Manuel Quezon in 1935.\n\n**The Japanese occupation, between 1942 and 1945, includes the Bataan Death March, in which thousands of American and Filipino prisoners of war die on a forced march, and culminates in the 1945 Battle of Manila, which almost completely devastated the capital** — one of the most destroyed Allied cities of the entire Second World War, before full independence was finally granted on 4 July 1946.",
+  "imagem": {
+   "alt": "Black-and-white photograph of American soldiers positioned around a large field gun.",
+   "legenda": "Soldiers and an artillery piece during the Philippine-American War, in 1899."
+  }
+ },
+ "p:phl-independencia-marcos-ditadura": {
+  "rotulo": "Independence and the Marcos dictatorship",
+  "regime": "democratic republic, later a dictatorship under martial law from 1972",
+  "textoMdx": "The young independent Philippine republic faces the Huk communist insurgency in its first years and deep, persistent social inequality, inherited from the colonial land structure — conditions that Ferdinand Marcos, elected president in 1965, promised to resolve before becoming, himself, a symbol of corruption and repression.\n\n**Marcos declares martial law in 1972, under the pretext of containing a communist and Muslim separatist threat, suspending Congress and the constitution for more than a decade** — a period that consolidated the presidential couple's billion-dollar personal fortune through systematic corruption schemes, even as the Philippine economy stagnated.\n\n**The assassination of opposition leader Benigno “Ninoy” Aquino, at Manila airport in 1983, upon returning from exile, shocks public opinion and catalyzes growing opposition to the regime** — the People Power Revolution, in February 1986, mobilizes millions of peaceful protesters who force Marcos to flee into Hawaiian exile, bringing to power Aquino's widow, Corazon.",
+  "imagem": {
+   "alt": "Ferdinand Marcos appears in a light-colored suit before microphones, with other officials lined up behind him.",
+   "legenda": "President Ferdinand Marcos during the Manila Conference, in October 1966."
+  }
+ },
+ "p:phl-sultanato-sulu": {
+  "rotulo": "Sultanate of Sulu",
+  "regime": "Islamic sultanate, controlling the Sulu archipelago and parts of northern Borneo",
+  "textoMdx": "The Sultanate of Sulu, founded around 1405 by Sayyid Abu Bakr, converts the southern Philippine archipelago to Islam and becomes a regional commercial and naval power, controlling routes between maritime Southeast Asia and China, as well as parts of northern Borneo.\n\n**Sulu resists Spanish conquest for more than three centuries, unlike most of the northern Philippine archipelago, maintaining intermittent naval and land warfare against the Spanish colonial forces without ever being fully subdued** — a distinction that historically separated the Muslim south of the Philippines from the north, Christianized by Madrid.\n\nThe sultan cedes rights over northern Borneo to a British trading company in 1878, through an agreement whose exact nature — perpetual lease or cession of sovereignty — remains legally disputed to this day between Malaysia and the Philippines.\n\n**The Carpenter Agreement, of 1915, transfers the sultanate's political sovereignty to the American colonial administration, preserving only nominal religious authority for the sultan** — de facto ending Sulu's political independence, although the titular line of succession persists informally, and in a disputed way, to the present day.",
+  "imagem": {
+   "alt": "Black-and-white photograph of a large retinue of Sulu officials and American officers posing in front of a building.",
+   "legenda": "Sultan Jamalul Kiram II among Sulu officials and American officers, around 1905."
+  }
+ }
+}

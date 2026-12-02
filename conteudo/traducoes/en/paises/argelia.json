@@ -1,0 +1,56 @@
+{
+ "p:dza-colonizacao-francesa": {
+  "rotulo": "French colonization",
+  "regime": "colony administratively integrated into France itself, with a large population of European settlers",
+  "textoMdx": "The French conquest, begun in 1830, faces prolonged resistance led by Emir Abd al-Qadir between 1832 and 1847 — overcome only after an extensive counterinsurgency campaign that included the systematic destruction of villages and harvests.\n\nAlgeria is incorporated, unusually among French colonies, as a full administrative part of metropolitan France itself, divided into departments — an arrangement that attracted massive European settlement, the so-called pieds-noirs, who came to number more than a million people, concentrating land and economic power at the expense of the Algerian Muslim majority.\n\n**The Sétif massacre, in May 1945, when French forces and settler militias kill thousands of Algerians during nationalist demonstrations that coincide with the celebrations of the Allied victory in Europe, decisively radicalizes the independence movement** — the direct precedent for the armed war that broke out less than a decade later.",
+  "imagem": {
+   "alt": "Abd al-Qadir sits in a light robe and turban in a photographic portrait.",
+   "legenda": "Portrait of 1865 of Abd al-Qadir, leader of Algerian resistance to the French conquest."
+  }
+ },
+ "p:dza-dinastias-islamicas-medievais": {
+  "rotulo": "Medieval Islamic dynasties",
+  "regime": "successive Islamic dynasties and regional principalities",
+  "textoMdx": "The Rustamid Imamate, founded in 767 in the city of Tahert by followers of Ibadism — a branch of Islam distinct from Sunnism and Shiism —, establishes one of the first independent Islamic states of North Africa, surviving until its destruction by the Fatimids in 909.\n\nSeveral Berber and Arab dynasties succeed one another in control of parts of the territory over the following centuries, including the Almoravid and Almohad empires, based in neighboring Morocco, which extended authority over much of present-day Algeria at their respective territorial peaks.\n\n**The Zayyanid dynasty of Tlemcen, established in 1235, maintains a relatively stable and commercially prosperous principality for more than three centuries, strategically located between the rival empires of Morocco and Tunisia**, until the arrival of Ottoman power in the early sixteenth century.",
+  "imagem": {
+   "alt": "Hammadid coin with Arabic inscriptions in circles on both faces.",
+   "legenda": "Dirham minted under Hammad ibn Buluggin between 1007 and 1028, at the beginning of the Hammadid dynasty."
+  }
+ },
+ "p:dza-guerra-independencia": {
+  "rotulo": "War of Independence",
+  "regime": "revolutionary armed movement at war against the French colonial administration",
+  "textoMdx": "The National Liberation Front launches an armed insurrection in November 1954, starting a war that lasted eight years and killed, according to Algerian estimates, more than a million people — figures that independent historians consider overstated, but which do not alter the magnitude of the conflict's violence.\n\nThe Battle of Algiers, in 1956–1957, in which French forces employ documented systematic torture to dismantle the FLN's urban networks, became an international symbol of the methods of French colonial counterinsurgency — and generated a moral debate within French society itself.\n\n**General Charles de Gaulle, returning to power in France in 1958 partly because of the Algerian crisis, progressively reversed the French position in favor of self-determination — the Évian Accords of March 1962 established a ceasefire and a referendum that approved independence with more than 99% of the vote in July of that year**, followed by a massive and abrupt exodus of the pied-noir population and the harkis, Algerians who had fought alongside France.",
+  "imagem": {
+   "alt": "Zohra Drif is escorted by armed soldiers after her arrest on a street in Algiers.",
+   "legenda": "Zohra Drif, a member of the FLN bombing network, is arrested during the Battle of Algiers in 1957."
+  }
+ },
+ "p:dza-hirak-atual": {
+  "rotulo": "The Hirak and contemporary Algeria",
+  "regime": "republic under de facto military rule, challenged by a popular protest movement",
+  "textoMdx": "The peaceful protest movement known as the Hirak, begun in February 2019 against Bouteflika's attempt to seek a fifth presidential term despite his frail health, forces his resignation in April of that year after massive weekly mobilizations across the country.\n\nDespite Bouteflika's fall, the military establishment that has effectively governed Algeria since independence retains decisive control over the political transition, conducting the 2019 presidential election, which the Hirak largely boycotted as rigged.\n\n**Abdelmadjid Tebboune, elected president amid this contestation, has since governed while navigating between popular demands for genuine change and the persistence of traditional military power structures** — Algeria, with its vast natural gas reserves, gained additional geopolitical importance as an alternative supplier to Europe after the reduction of Russian gas imports from 2022 onward.",
+  "imagem": {
+   "alt": "A large crowd fills an avenue in Algiers during a demonstration with Algerian flags.",
+   "legenda": "Hirak demonstration on 22 February 2019, at the start of the popular protest movement."
+  }
+ },
+ "p:dza-independencia-fln-guerra-civil": {
+  "rotulo": "Independence under the FLN and the Civil War",
+  "regime": "single-party socialist republic, later a state in civil war from 1992",
+  "textoMdx": "Independent Algeria consolidates under the single-party rule of the National Liberation Front, with Colonel Houari Boumédiène deposing the first president, Ahmed Ben Bella, in a 1965 coup and extensively nationalizing the economy, including the oil industry.\n\nThe political opening of 1989, allowing multiparty elections after years of social unrest, results in an overwhelming electoral victory for the Islamist Islamic Salvation Front in 1991 — a result the army annuls through a coup, canceling the second round and banning the party.\n\n**The Algerian Civil War, between 1992 and 2002, known internally as the “Black Decade,” kills between 150,000 and 200,000 people, including massacres of entire villages attributed to armed Islamist groups, under circumstances whose degree of involvement by the state's own security services remains disputed to this day** — President Abdelaziz Bouteflika, elected in 1999, promoted a national reconciliation law that formally ended the conflict, but remained in power for two additional decades.",
+  "imagem": {
+   "alt": "Houari Boumédiène walks with ministers and officials during an outdoor ceremony.",
+   "legenda": "President Houari Boumédiène and Minister Ahmed Medeghri inaugurate a complex in Zéralda in August 1968."
+  }
+ },
+ "p:dza-regencia-otomana-argel": {
+  "rotulo": "Ottoman Regency of Algiers",
+  "regime": "Ottoman vassal regency, in practice autonomous under local military government",
+  "textoMdx": "The corsair brothers Barbarossa establish Ottoman control over Algiers in 1516, creating a regency that became, in practice, largely autonomous from the authority of Istanbul — governed, from 1671 onward, by a dey elected locally by the janissary military officers themselves.\n\nAlgiers becomes the notorious base of Berber corsairs who attacked European shipping and coasts for centuries, capturing and enslaving tens of thousands of Christian captives — including the famous “Turkish Abduction” of Iceland in 1627, when Algerian corsairs seized hundreds of Icelanders from an island as far away as the North Atlantic.\n\nRepeated naval expeditions by European and American powers, including the Barbary Wars fought by the United States between 1801 and 1815, fail to permanently end Algerian piracy — only the French invasion of 1830, under the pretext of a minor diplomatic incident, brought the regency to a permanent end.",
+  "imagem": {
+   "alt": "Colorful panoramic engraving shows the fortified city and harbor of Algiers facing the sea.",
+   "legenda": "View of Algiers published between 1670 and 1672, during the autonomous Ottoman regency."
+  }
+ }
+}

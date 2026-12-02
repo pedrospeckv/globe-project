@@ -1,0 +1,66 @@
+{
+ "o:gtm-1554-popol-vuh": {
+  "titulo": "Popol Vuh",
+  "autor": "Anónimo",
+  "textoMdx": "Libro quiché escrito en alfabeto latino entre 1554 y 1558, en Guatemala ya bajo dominio español. Narra la creación, los dioses, el origen del pueblo quiché y los reyes hasta 1550. El padre Francisco Ximénez, en Chichicastenango, copió el manuscrito en el siglo XVIII.",
+  "imagem": {
+   "alt": "Página de un manuscrito de «Popol Vuh», de Anónimo",
+   "legenda": "Página de un manuscrito de «Popol Vuh»."
+  }
+ },
+ "o:gtm-1781-rusticatio-mexicana": {
+  "titulo": "Rusticatio Mexicana",
+  "autor": "Rafael Landívar",
+  "textoMdx": "Poema en latín de Rafael Landívar, nacido en Santiago de Guatemala, impreso en Módena en 1781. Describe el campo de la Nueva España y, en segundo plano, el de Guatemala; fue escrito en Italia por un jesuita que ya no vivía en la Audiencia."
+ },
+ "o:gtm-1866-filha-do-adiantado": {
+  "titulo": "La hija del adelantado",
+  "autor": "José Milla y Vidaurre",
+  "textoMdx": "Novela histórica de José Milla y Vidaurre impresa en 1866 en la Ciudad de Guatemala, en la Imprenta de la Paz, con el seudónimo Salomé Jil. Sigue a Leonor, hija del adelantado. El prólogo dice querer mostrar a los lectores de entonces personajes y hechos históricos. Sale en la república conservadora, ya sin la federación de Centroamérica."
+ },
+ "o:gtm-1915-homem-que-parecia-um-cavalo": {
+  "titulo": "El hombre que parecía un caballo",
+  "autor": "Rafael Arévalo Martínez",
+  "textoMdx": "Cuento de Rafael Arévalo Martínez publicado en 1915, en Quetzaltenango. El narrador describe a un poeta con gestos de caballo, retrato que los lectores asociaron al colombiano Porfirio Barba Jacob. Sale en la dictadura de Manuel Estrada Cabrera, en el poder desde 1898."
+ },
+ "o:gtm-1930-lendas-da-guatemala": {
+  "titulo": "Leyendas de Guatemala",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Narrativas de Miguel Ángel Asturias publicadas en 1930, escritas en París, donde vivía desde 1923. Reúnen la vida y la cultura mayas de antes de la llegada española, en el momento en que Guatemala seguía bajo las dictaduras del café."
+ },
+ "o:gtm-1946-senhor-presidente": {
+  "titulo": "El señor presidente",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Novela de 1946 en la que Miguel Ángel Asturias trata del dictador Manuel Estrada Cabrera. Salió dos años después de la revolución de octubre de 1944, en la década en que Guatemala abría lo que las dictaduras anteriores habían cerrado."
+ },
+ "o:gtm-1949-homens-de-milho": {
+  "titulo": "Hombres de maíz",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Novela de 1949 sobre el campesino indígena y el maíz. Asturias acompaña a comunidades mayas ante la pérdida de la tierra, todavía en la década abierta en 1944, cuando la cuestión de la tierra estaba en el centro de la política guatemalteca."
+ },
+ "o:gtm-1950-vento-forte": {
+  "titulo": "Viento fuerte",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Novela de 1950, primera de la trilogía de Asturias sobre la compañía bananera. Muestra el cultivo y el poder de la empresa sobre los trabajadores indígenas, en la Guatemala de la década revolucionaria, antes de la caída de Árbenz."
+ },
+ "o:gtm-1954-papa-verde": {
+  "titulo": "El papa verde",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Novela de 1954, volumen de la trilogía de Asturias sobre el banano. Salió en el año de la caída de Jacobo Árbenz y trata del poder de la compañía frutera sobre la tierra y el trabajo de los indígenas en Guatemala."
+ },
+ "o:gtm-1960-olhos-dos-enterrados": {
+  "titulo": "Los ojos de los enterrados",
+  "autor": "Miguel Ángel Asturias",
+  "textoMdx": "Novela de 1960, tercer volumen de la trilogía de Asturias sobre la explotación de los indígenas en los bananales. Seis años después de la caída de Árbenz, el libro sale con Guatemala ya en el conflicto armado que siguió al golpe."
+ },
+ "o:gtm-1983-rigoberta-menchu": {
+  "titulo": "Me llamo Rigoberta Menchú y así me nació la conciencia",
+  "autor": "Rigoberta Menchú",
+  "textoMdx": "Testimonio publicado en español en 1983, a partir de entrevistas de Rigoberta Menchú con Elisabeth Burgos-Debray en París, en 1982. Una mujer quiché cuenta la comunidad y la violencia de la guerra en el altiplano. Ella lo defendió como testimonio de la familia cuando se cuestionaron detalles autobiográficos."
+ },
+ "o:gtm-2009-material-humano": {
+  "titulo": "El material humano",
+  "autor": "Rodrigo Rey Rosa",
+  "textoMdx": "Novela de Rodrigo Rey Rosa publicada en Barcelona en 2009, por Anagrama. El narrador lee fichas del archivo de la Policía Nacional, y la Guatemala de la posguerra aparece por lo que la policía registró durante el conflicto que terminó en 1996."
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "p:tcd-canem-original": {
+  "rotulo": "Original Kanem",
+  "regime": "original core of the Kanem-Bornu Empire, centered on Lake Chad",
+  "textoMdx": "From around the 8th century, the Sayfawa dynasty establishes the state of Kanem around the capital Njimi, near Lake Chad — the original core of what became, centuries later, the Kanem-Bornu Empire, converted to Islam around the 11th century.\n\nBulala invaders, advancing from the east, expel the Sayfawa dynasty from its original territory at the end of the 14th century, forcing a migration westward toward the Bornu region, in present-day Nigerian territory — where the empire reconstituted itself and prospered for five more centuries, a chapter already recorded in the dossier on Nigeria.\n\nThe original Chadian territory of Kanem remained, in the following centuries, under fragmented political influence among local remnants and new regional powers emerging around Lake Chad.",
+  "imagem": {
+   "alt": "Small anthropomorphic terracotta figurine, with an elongated body and stylized face, displayed against a dark background.",
+   "legenda": "Sao civilization figurine found at Tago, Chad, dated between 700 and 1000."
+  }
+ },
+ "p:tcd-chade-frances": {
+  "rotulo": "French Chad",
+  "regime": "one of the most neglected colonies in all of French Equatorial Africa",
+  "textoMdx": "The colony of Chad, part of French Equatorial Africa, receives minimal colonial investment even by the already modest standards of the region — a more direct colonial administration, and educationally more developed, in the Christian and animist south, and a more indirect one in the Muslim north, a duality that sowed deep tension after independence.\n\nThe nationalist movement under François Tombalbaye conducts independence negotiations, achieved in August 1960 — but the new state immediately inherited the structural north-south divide that the colonial administration had never sought to resolve.",
+  "imagem": {
+   "alt": "Black-and-white photograph of many men lined up in prayer in front of a mosque with light-colored walls.",
+   "legenda": "Moment of prayer in front of the mosque at Fort-Lamy, today N'Djamena, in 1955."
+  }
+ },
+ "p:tcd-deby-atual": {
+  "rotulo": "Déby era",
+  "regime": "presidential republic under prolonged personal rule, with dynastic succession in 2021",
+  "textoMdx": "Idriss Déby took power in 1990 and governed for three decades, surviving numerous coup attempts and armed rebellions, while Chad became a central piece of French and Western military strategy against terrorism in the Sahel region.\n\nOil exploitation, begun in 2003 through the Chad–Cameroon pipeline financed with World Bank guarantees, promised transparent management that proved, in practice, largely compromised by subsequent corruption.\n\n**Déby died in 2021, in dramatic circumstances, personally leading troops against rebels at the front line — the military immediately installed his son Mahamat Idriss Déby as transitional leader, a clearly unconstitutional succession that was later \"regularized\" by an election in 2024.** In the following years Chad became host to a vast refugee population fleeing the Sudanese civil war, retaining a central role in regional Western security even as neighboring military juntas — Mali, Niger, Burkina Faso — expelled French troops from their own territories.",
+  "imagem": {
+   "alt": "Idriss Déby, in a dark suit and red tie, speaks before microphones during a press conference.",
+   "legenda": "Idriss Déby Itno during an international meeting in Marseille, in March 2012."
+  }
+ },
+ "p:tcd-independencia-guerras-civis": {
+  "rotulo": "Independence and the civil wars",
+  "regime": "unstable republic, fragmented by decades of civil war among rival regional factions",
+  "textoMdx": "Tombalbaye's government, increasingly authoritarian and openly favoring the Christian south, provokes an armed rebellion from the Muslim north beginning in 1966, under the National Liberation Front of Chad — the start of a civil war that stretched, with interruptions, for more than two decades.\n\nMuammar Gaddafi's Libya repeatedly intervenes in the Chadian conflict, supporting different factions and annexing, in 1973, the Aouzou Strip in the far north, rich in suspected uranium deposits — a territorial dispute that the International Court of Justice resolved in 1994 in favor of Chad, with Libyan withdrawal completed still that year.\n\n**Hissène Habré seizes power in 1982 with American and French support, as an anticommunist ally against Gaddafi's Libya during the Cold War — his secret police, the DDS, killed some forty thousand people over eight years of brutal rule, before being deposed in 1990** — Habré was tried decades later, in 2016, by the Extraordinary African Chambers in Senegal, becoming the first former head of state in history convicted of human rights violations by the courts of another country.",
+  "imagem": {
+   "alt": "Hissène Habré appears in a dark suit and tie, looking to the side during an official visit.",
+   "legenda": "Chadian president Hissène Habré on a visit to Washington, on 19 June 1987."
+  }
+ },
+ "p:tcd-sultanatos-bagirmi-uadai": {
+  "rotulo": "Sultanates of Bagirmi and Wadai",
+  "regime": "rival Islamic sultanates, regional successors to the former domain of Kanem",
+  "textoMdx": "The Sultanate of Bagirmi consolidates itself south and east of Lake Chad from 1522, followed, decades later, by the rise of the Sultanate of Wadai farther east — both Islamic states organized partly around the trans-Saharan slave trade.\n\nWadai progressively eclipsed Bagirmi in regional power over the 18th and 19th centuries, maintaining relative independence until the arrival of French colonial pressure at the end of the 19th century.\n\nThe complete French conquest of Chadian territory, achieved only in the first decades of the 20th century after prolonged resistance by both sultanates, brought to a definitive end the era of independent Islamic states in the Lake Chad region.",
+  "imagem": {
+   "alt": "Engraving of Wadai warriors with spears, shields, armor and a horse protected by a padded covering.",
+   "legenda": "Warriors of the Sultanate of Wadai in a drawing published in 1851."
+  }
+ }
+}

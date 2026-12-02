@@ -1,0 +1,47 @@
+{
+ "p:npl-guerra-civil-maoista-massacre-real": {
+  "rotulo": "Guerra civil maoísta y la masacre real",
+  "regime": "monarquía constitucional en guerra civil prolongada, sacudida por la masacre de la propia familia real",
+  "textoMdx": "La Guerra Civil Nepalí, insurgencia maoísta iniciada en 1996, se extendió durante una década y causó la muerte de unas diecisiete mil personas a lo largo del conflicto.\n\nLa masacre real de junio de 2001 ve al príncipe heredero Dipendra supuestamente matar al rey Birendra, a la reina Aishwarya y a la mayor parte de la familia real inmediata, antes de volver el arma contra sí mismo: las circunstancias exactas siguen siendo genuinamente disputadas y controvertidas hasta hoy.\n\nEl rey Gyanendra, hermano de Birendra, asciende bajo una nube de sospecha pública generalizada e impone, años después, un gobierno directo cada vez más autocrático. El levantamiento popular masivo del Jana Andolan de 2006, combinado con el acuerdo de paz que puso fin a la insurgencia maoísta ese mismo año, preparó el terreno para la abolición completa de la monarquía en 2008.",
+  "imagem": {
+   "alt": "Una gran multitud de simpatizantes maoístas levanta banderas rojas durante una manifestación en Katmandú.",
+   "legenda": "Simpatizantes maoístas participan en una manifestación en Katmandú en 2006, al final de la guerra civil nepalí."
+  }
+ },
+ "p:npl-monarquia-panchayat-democracia": {
+  "rotulo": "Monarquía, el sistema Panchayat y la democracia multipartidista",
+  "regime": "monarquía constitucional, luego sistema real «sin partidos» impuesto por golpe palaciego",
+  "textoMdx": "Un breve experimento de democracia parlamentaria bajo una monarquía restaurada se interrumpe cuando el rey Mahendra realiza un golpe palaciego en 1960, instaurando el restrictivo sistema Panchayat «sin partidos» bajo control real directo.\n\nEl movimiento prodemocrático Jana Andolan, de 1990, obliga a restaurar la monarquía constitucional multipartidista, poniendo fin a tres décadas de gobierno real directo sin representación partidista competitiva.",
+  "imagem": {
+   "alt": "Jawaharlal Nehru conversa con el rey Mahendra y miembros de la familia real en un salón del palacio.",
+   "legenda": "Jawaharlal Nehru visita el palacio real nepalí en 1960, año en que el rey Mahendra disolvió el Parlamento."
+  }
+ },
+ "p:npl-oligarquia-rana": {
+  "rotulo": "Oligarquía Rana",
+  "regime": "primer ministerio hereditario que ejerce el poder real, bajo una monarquía reducida a papel ceremonial",
+  "textoMdx": "Jung Bahadur Rana toma el poder de facto mediante la sangrienta masacre de Kot, en 1846, y establece un primer ministerio hereditario que ejerció la autoridad gobernante real durante más de un siglo, mientras los reyes de la dinastía Shah permanecieron como figuras en gran medida ceremoniales.\n\nEl régimen Rana persiguió una política deliberada de aislamiento nacional y de extensa represión interna. La monarquía solo recuperó el poder real mediante la revolución de 1950-1951, llevada a cabo con apoyo indio directo.",
+  "imagem": {
+   "alt": "Retrato pintado de Jang Bahadur Rana con uniforme militar ornamentado, espada y condecoraciones.",
+   "legenda": "Retrato de Jang Bahadur Rana pintado en 1849, al inicio de la oligarquía Rana."
+  }
+ },
+ "p:npl-republica-federal-atual": {
+  "rotulo": "República Federal contemporánea",
+  "regime": "república federal democrática",
+  "textoMdx": "Nepal afronta los desafíos de su nueva estructura republicana y federal en medio de frecuentes cambios de gobierno, aunque el funcionamiento democrático multipartidista sea, en general, pacífico.\n\nLa nueva constitución, promulgada en 2015, genera controversia y protestas significativas entre las comunidades madhesi, minoritarias en las llanuras del sur, que se sienten inadecuadamente representadas por la nueva estructura federal. Mientras tanto, un terremoto devastador, también en 2015, mató a miles de personas y destruyó extensamente el patrimonio histórico, incluidas partes de la arquitectura de la antigua dinastía Malla en el valle de Katmandú.\n\nNepal sigue navegando una situación política inestable y persistente, junto a su transformación dramática, dentro de una sola generación, de monarquía hindú a república federal laica.",
+  "imagem": {
+   "alt": "Electores forman una larga fila al aire libre frente a un centro de votación.",
+   "legenda": "Electores esperan para votar en la primera elección de la Asamblea Constituyente de Nepal, en 2008."
+  }
+ },
+ "p:npl-unificacao-shah-guerra-britanica": {
+  "rotulo": "Unificación Shah y la guerra anglo-nepalí",
+  "regime": "reino unificado por conquista, que preservó su independencia pese al enfrentamiento militar con la India británica",
+  "textoMdx": "Prithvi Narayan Shah, gobernante del pequeño principado de Gorkha, lanza una campaña de unificación a partir de 1768, conquistando el sofisticado valle de Katmandú, sede de las ciudades-Estado de la dinastía Malla, y funda el Estado nepalí moderno.\n\n**La guerra anglo-nepalí, de 1814 a 1816, vio a Nepal resistir la presión expansionista británica y ceder territorio mediante el Tratado de Sugauli, pero preservó de forma crucial su independencia nacional central, convirtiéndose en uno de los pocos Estados del sur de Asia jamás formalmente colonizados** —conflicto que también originó la tradición de soldados gurkhas que sirven en las fuerzas militares británicas.",
+  "imagem": {
+   "alt": "Moneda de plata con caracteres devanagari y dibujos geométricos en relieve.",
+   "legenda": "Mohar de plata de Prithvi Narayan Shah, fechado en 1763, en vísperas de la unificación de Nepal."
+  }
+ }
+}

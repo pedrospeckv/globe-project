@@ -29,7 +29,15 @@
     "fontes": [
       "britannica-literatura-islandesa"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/11/Afzelius%2C_Edda_S%C3%A6mundar_hinns_Fr%C3%B3da_%281818%29_titelblad_%281200dpi%29.jpg/960px-Afzelius%2C_Edda_S%C3%A6mundar_hinns_Fr%C3%B3da_%281818%29_titelblad_%281200dpi%29.jpg",
+      "alt": "Folha de rosto da edição de Afzelius (Estocolmo, 1818) de «Edda poética», de anônimo",
+      "credito": "Arvid August Afzelius · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Afzelius,_Edda_S%C3%A6mundar_hinns_Fr%C3%B3da_(1818)_titelblad_(1200dpi).jpg",
+      "legenda": "Folha de rosto da edição de Afzelius (Estocolmo, 1818) de «Edda poética»."
+    }
   },
   {
     "id": "isl-1666-hinos-da-paixao",

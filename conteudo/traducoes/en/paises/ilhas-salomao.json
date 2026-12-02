@@ -1,0 +1,29 @@
+{
+ "p:slb-guerra-mundial-descolonizacao": {
+  "rotulo": "Second World War and decolonization",
+  "regime": "territory occupied by combat, then a protectorate in transition to self-government",
+  "textoMdx": "The Guadalcanal Campaign, between August 1942 and February 1943, becomes one of the most decisive and bloody battles of the Pacific War — the first major Allied land offensive against Japan, with tens of thousands of casualties on both sides, and a strategic turning point that halted Japan's advance across the South Pacific.\n\n**The postwar period brings gradual institutional development and a slow path to self-government, with the Solomon Islands gaining full independence from Britain in July 1978** — a small island state, but one with numerous scattered islands and linguistic and cultural diversity among them.",
+  "imagem": {
+   "alt": "US Marines walk and rest beside boats and equipment on the shoreline of Guadalcanal.",
+   "legenda": "American Marines on the seafront at Guadalcanal during the 1942 campaign."
+  }
+ },
+ "p:slb-independencia-tensoes-atual": {
+  "rotulo": "Independence, the Tensions and the contemporary Solomon Islands",
+  "regime": "parliamentary republic, marked by interethnic conflict and international security intervention",
+  "textoMdx": "The migration of population from Malaita to Guadalcanal, the island of the capital Honiara, over the decades after independence generates growing resentment among native Guadalcanal people — a tension that erupts into a low-intensity armed conflict known as 'the Tensions', between 1998 and 2003, including the overthrow of the elected government by an armed militia in 2000.\n\nThe Regional Assistance Mission to Solomon Islands (RAMSI), a multinational force led by Australia, intervenes in 2003 to restore public order and rebuild state institutions that had practically collapsed — a presence that extended for fourteen years, until 2017.\n\n**The decision of the Solomon Islands government, in 2019, to transfer diplomatic recognition from Taiwan to China provokes intense domestic reaction, including riots in Honiara in 2021 that set fire to part of the capital's Chinatown** — an episode that reflected both old regional resentments and the geopolitical contest between China and Western powers for influence in the South Pacific, consolidated by a China–Solomon Islands security agreement signed in 2022.",
+  "imagem": {
+   "alt": "Military personnel of the RAMSI regional mission greet residents who welcome them in Honiara.",
+   "legenda": "RAMSI members are welcomed in the Solomon Islands in August 2003, after years of civil tension."
+  }
+ },
+ "p:slb-protetorado-britanico": {
+  "rotulo": "British protectorate",
+  "regime": "British protectorate with minimal administration",
+  "textoMdx": "Britain establishes a protectorate over the Solomon Islands in 1893, motivated in part by the need to curb 'blackbirding' — the often coercive or fraudulent recruitment of islander workers for Australian and other Pacific colonial plantations — and in part by colonial rivalry with Germany in the region.\n\n**British colonial administration invests minimally in the territory's infrastructure and development over the following decades**, leaving the Solomon Islands among the least developed territories of the British empire in the Pacific until the outbreak of the Second World War abruptly transformed their strategic importance.",
+  "imagem": {
+   "alt": "Engraving of British sailors raising the Union Jack before inhabitants of the Solomon Islands.",
+   "legenda": "Declaration of the British protectorate over the Solomon Islands, illustrated by The Graphic newspaper in September 1893."
+  }
+ }
+}

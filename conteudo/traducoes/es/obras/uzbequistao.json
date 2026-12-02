@@ -1,0 +1,26 @@
+{
+ "o:uzb-1485-khamsa": {
+  "titulo": "Khamsa",
+  "autor": "Alisher Navoi",
+  "textoMdx": "Quinteto de poemas narrativos en turco chagatai, escrito como respuesta a los grandes quintetos persas de Nizami y Amir Khusraw Dihlavi. Navoi completó la obra en 1485, y un manuscrito copiado en el mismo año sobrevive, mostrando la poesía erudita de la corte timúrida en lengua turca."
+ },
+ "o:uzb-1529-baburnama": {
+  "titulo": "El libro de Babur",
+  "autor": "Babur (Zahir al-Din Muhammad)",
+  "textoMdx": "Memorias en turco chagatai escritas por Babur, nacido en el valle de Fergana, entre hacia 1493 y 1529. Cuentan la pérdida de Samarcanda ante Muhammad Shaybani en 1501, los años en Kabul y la campaña de Panipat, en 1526, de la que surgió el Imperio mogol. La prosa describe ciudades, batallas y la vida del autor.",
+  "imagem": {
+   "alt": "Cubierta de una edición de 1308 (Hégira) de «El libro de Babur», de Babur (Zahir al-Din Muhammad)",
+   "legenda": "Cubierta de una edición de 1308 (Hégira) de «El libro de Babur»."
+  }
+ },
+ "o:uzb-1913-padarkush": {
+  "titulo": "El parricida",
+  "autor": "Mahmudkhoja Behbudi",
+  "textoMdx": "Obra sobre un hijo que mata al padre, escrita en 1911 en el Turquestán ruso. La publicación se retrasó dos años por la censura, y la puesta en escena, en 1913 o 1914, marca el inicio del teatro moderno en Asia Central de lengua turca."
+ },
+ "o:uzb-1926-otkan-kunlar": {
+  "titulo": "Los días pasados",
+  "autor": "Abdulla Qodiriy",
+  "textoMdx": "Novela histórica ambientada en el kanato de Kokand del siglo XIX, sobre una disputa amorosa y política entre familias. Salió por capítulos en la revista Inqilob desde 1922 y en libro en 1926, y suele señalarse como la primera novela larga en uzbeko."
+ }
+}

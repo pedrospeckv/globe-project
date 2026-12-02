@@ -9,6 +9,8 @@ import {
   ancoraDe,
   ancorasDe,
   colocarRotulos,
+  colocarRotulosNaVista,
+  vistaDaProjecao,
   maiorPoligono,
   resumirFatia,
 } from "./rotulos";
@@ -503,5 +505,79 @@ describe("colocarRotulos", () => {
 
   it("não devolve nada para fatia vazia", () => {
     expect(nomesEm([], 1600)).toEqual([]);
+  });
+});
+
+describe("revelação pelo zoom", () => {
+  const LIMIAR = 900;
+  const revelados = (zoom: number, revelacao = 1) => {
+    const largura = 1200;
+    const altura = Math.round(largura * 0.53);
+    return colocarRotulosNaVista({
+      feicoes: carregar("2018", 2018),
+      vista: vistaDaProjecao(
+        /* Vista centrada na Europa (10°L, 48°N), que é onde a revelação se vê. */
+        criarProjecao({
+          largura,
+          altura,
+          alpha: 1,
+          rotacao: [0, 0],
+          zoom,
+          deslocamento: [-10 * (Math.PI / 180) * 180 * zoom, 48 * (Math.PI / 180) * 180 * zoom],
+        }),
+        largura,
+        altura
+      ),
+      medir: (t, destaque) => t.length * (destaque ? 11 * 0.75 : FONTE * 0.52),
+      fonte: FONTE,
+      fonteDestaque: 11,
+      limiar: LIMIAR,
+      multiploDestaque: 30,
+      revelacao,
+    });
+  };
+
+  it("sem revelação, nenhum nome: o mundo inteiro fica limpo", () => {
+    expect(revelados(1, 0)).toEqual([]);
+  });
+
+  it("aproximar revela em ordem de tamanho: os novos são menores que os de antes", () => {
+    const longe = revelados(1.5);
+    const perto = revelados(3);
+    const nomesLonge = new Set(longe.map((r) => r.nome));
+    const resumo = resumirFatia(carregar("2018", 2018));
+    const menorDeLonge = Math.min(...longe.map((r) => resumo.get(r.nome)!.areaPlana));
+    const novos = perto.filter((r) => !nomesLonge.has(r.nome));
+    expect(novos.some((r) => resumo.get(r.nome)!.areaPlana < menorDeLonge)).toBe(true);
+  });
+
+  it("entidade grande vai em destaque; o destaque pede território bem maior que o limiar", () => {
+    const r = revelados(2);
+    const resumo = resumirFatia(carregar("2018", 2018));
+    expect(r.find((x) => x.nome === "Russia")?.destaque).toBe(true);
+    const comuns = r.filter((x) => !x.destaque);
+    expect(comuns.length).toBeGreaterThan(0);
+    const menorDestaque = Math.min(
+      ...r.filter((x) => x.destaque).map((x) => resumo.get(x.nome)!.areaPlana)
+    );
+    expect(comuns.every((x) => resumo.get(x.nome)!.areaPlana <= menorDestaque)).toBe(true);
+  });
+
+  it("o nome recém-nascido é translúcido e firma conforme a entidade cresce", () => {
+    const r = revelados(3);
+    const resumo = resumirFatia(carregar("2018", 2018));
+    expect(r.some((x) => x.opacidade < 1)).toBe(true);
+    expect(r.some((x) => x.opacidade === 1)).toBe(true);
+    /* No mapa plano a escala é uniforme: opacidade cresce com a área, nunca o contrário. */
+    const porArea = [...r].sort((a, b) => resumo.get(a.nome)!.areaPlana - resumo.get(b.nome)!.areaPlana);
+    for (let k = 1; k < porArea.length; k++) {
+      expect(porArea[k].opacidade).toBeGreaterThanOrEqual(porArea[k - 1].opacidade - 1e-9);
+    }
+  });
+
+  it("sem opções de revelação, comporta-se como antes (todos os que cabem, opacos)", () => {
+    const r = nomesEm(carregar("2018", 2018), 1200);
+    expect(r.length).toBeGreaterThan(20);
+    expect(r.every((x) => x.opacidade === 1 && !x.destaque)).toBe(true);
   });
 });

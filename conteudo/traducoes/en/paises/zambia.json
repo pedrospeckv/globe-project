@@ -1,0 +1,29 @@
+{
+ "p:zmb-democracia-multipartidaria-atual": {
+  "rotulo": "Contemporary multiparty democracy",
+  "regime": "multiparty democratic republic",
+  "textoMdx": "Kaunda accepts defeat in a competitive multiparty election in 1991 and leaves power peacefully — an early and remarkable example of peaceful democratic transition in Africa, especially unusual for the time.\n\nFrederick Chiluba carries out significant economic liberalization in the following years, while Zambia maintained, across successive administrations, relatively stable democratic governance, even in the face of recurring debt challenges and persistent dependence on mineral commodities.\n\nThe electoral victory of Hakainde Hichilema in 2021 marks another peaceful transfer of power to the opposition, reinforcing Zambia's reputation for relative stability and democratic maturity compared with several regional neighbors.",
+  "imagem": {
+   "alt": "Hakainde Hichilema raises his hand before a crowd during his presidential inauguration ceremony.",
+   "legenda": "Hakainde Hichilema is sworn in in August 2021 after winning a competitive election in Zambia."
+  }
+ },
+ "p:zmb-kaunda-partido-unico": {
+  "rotulo": "Kaunda era and the one-party state",
+  "regime": "republic under its own ideology of African humanism, formalized as a one-party state from 1972",
+  "textoMdx": "Kenneth Kaunda governs independent Zambia promoting his own ideology of \"Zambian Humanism\", formalizing a one-party state in 1972 in the face of growing political fragmentation.\n\nThe collapse of international copper prices, from the mid-1970s onward, exposes the structural vulnerability of an economy excessively dependent on a single commodity, plunging the country into decades of financial difficulty and dependence on international creditors.\n\nZambia hosts and supports, at an economic and security cost to itself, numerous liberation movements fighting white minority regimes in neighboring countries — Rhodesia, South Africa, Angola, Mozambique and Namibia — suffering direct military retaliation from those regimes over decades.",
+  "imagem": {
+   "alt": "Kenneth Kaunda talks with workers and officials during a visit to an industrial facility.",
+   "legenda": "Kenneth Kaunda visits a factory in Frankfurt in May 1970, in the early years of independent Zambia."
+  }
+ },
+ "p:zmb-rodesia-do-norte": {
+  "rotulo": "Northern Rhodesia",
+  "regime": "territory under a British trading company, later a direct protectorate",
+  "textoMdx": "Cecil Rhodes's British South Africa Company extends control over the territory that became Northern Rhodesia from 1890, ceding direct administration to the British Crown in 1924.\n\nThe discovery and exploitation of copper in the so-called Copperbelt transformed the territorial economy dramatically over the course of the 20th century, making copper the almost exclusive basis of exports and of the country's future economic identity.\n\nBetween 1953 and 1963, Northern Rhodesia is part of the Central African Federation, together with Southern Rhodesia and Nyasaland — an arrangement dominated by the interests of white settlers from Southern Rhodesia, which generated deep resentment among Zambian nationalists, whose struggle for independence culminated in October 1964, under the leadership of Kenneth Kaunda.",
+  "imagem": {
+   "alt": "Postage stamp of Northern Rhodesia shows Hermes over a globe, surrounded by inscriptions and an ornamental frame.",
+   "legenda": "Northern Rhodesia stamp of 1949 commemorating the 75th anniversary of the Universal Postal Union."
+  }
+ }
+}

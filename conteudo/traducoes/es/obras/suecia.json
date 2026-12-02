@@ -1,0 +1,31 @@
+{
+ "o:swe-1320-erikskronikan": {
+  "titulo": "Crónica de Erik",
+  "autor": "Anónimo",
+  "textoMdx": "Crónica rimada en sueco antiguo sobre los gobernantes de Suecia de 1229 a 1319, escrita por un autor desconocido, probablemente en la corte de Magnus Eriksson. Es la crónica sueca más antigua conservada y muestra a la monarquía contando su propia historia en la lengua del reino."
+ },
+ "o:swe-1658-hercules": {
+  "titulo": "Hercules",
+  "autor": "Georg Stiernhielm",
+  "textoMdx": "Poema épico en hexámetros que toma a Hércules como héroe, con palabras antiguas del sueco para mostrar que la lengua nacional admitía la métrica clásica. Escrito hacia 1647 y publicado en 1658, cuando Suecia era gran potencia del Báltico, suele leerse como el inicio de la poesía sueca."
+ },
+ "o:swe-1790-fredmans-epistlar": {
+  "titulo": "Fredmans epistlar",
+  "autor": "Carl Michael Bellman",
+  "textoMdx": "Canciones en forma de cartas de Fredman, relojero bohemio de Estocolmo, con humor y escenas de taberna. Publicado en 1790, bajo Gustavo III, retrata el Estocolmo popular del siglo XVIII y suele señalarse como la obra central de Bellman.",
+  "imagem": {
+   "alt": "Frontispicio de Fredmans epistlar (1790), de Carl Michael Bellman",
+   "legenda": "Frontispicio de Fredmans epistlar (1790), dibujado por Johan Tobias Sergel y grabado por Johan Fredrik Martin."
+  }
+ },
+ "o:swe-1888-froken-julie": {
+  "titulo": "Señorita Julia",
+  "autor": "August Strindberg",
+  "textoMdx": "Obra en un acto que reúne a la hija de un conde y al criado de la casa en una noche de San Juan, en la cocina de una finca rural. Publicada en 1888, expone la jerarquía de clases como juego de poder y es uno de los textos centrales del naturalismo en el teatro sueco."
+ },
+ "o:swe-1891-gosta-berlings-saga": {
+  "titulo": "La saga de Gösta Berling",
+  "autor": "Selma Lagerlöf",
+  "textoMdx": "Novela sobre Gösta Berling, sacerdote depuesto, y un grupo de caballeros que vive en la hacienda de Ekeby, en Värmland. Publicada en 1891, mezcla la tradición popular de la provincia con la narrativa romántica, y le valió a la autora el Nobel de 1909, el primero concedido a una mujer."
+ }
+}

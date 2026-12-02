@@ -1,0 +1,38 @@
+{
+ "p:omn-era-qaboos-haitham": {
+  "rotulo": "Qaboos and Haitham era",
+  "regime": "absolute sultanate, under accelerated modernization and a policy of regional mediation in foreign affairs",
+  "textoMdx": "Qaboos bin Said deposes his own father in a bloodless palace coup, supported by the British, in 1970, and immediately launches an accelerated modernization program, the so-called “Renaissance”, building from scratch basic infrastructure for education, health and transport that was practically nonexistent until then.\n\n**The Dhofar Rebellion, inherited from the previous regime, is ended by 1975 through a combination of military campaign and social reforms that undermine the insurgency's popular appeal**. This victory definitively consolidated the new sultan's authority over the entire national territory.\n\nOver four decades in power, Qaboos cultivated an unusual foreign policy of neutrality and mediation among the Gulf states. He maintained diplomatic relations with Iran even during periods of acute regional tension, and even hosted a secret back channel of negotiations between the United States and Iran that helped make the 2015 nuclear agreement possible.\n\n**Qaboos dies in 2020 without a direct heir, having left sealed instructions naming his cousin Haitham bin Tariq as successor. The smooth succession preserved Omani political stability**, with Haitham maintaining the general lines of his predecessor's cautious foreign policy and gradual economic diversification.",
+  "imagem": {
+   "alt": "Crowd of Omanis gathers on a street to welcome the new sultan Qaboos amid flags and vehicles.",
+   "legenda": "Omanis welcome Sultan Qaboos in July 1970, at the start of the country's accelerated transformation."
+  }
+ },
+ "p:omn-imamado-ibadita": {
+  "rotulo": "Ibadi Imamate",
+  "regime": "inland religious imamate, alternating between union and rivalry with the commercial power of the coast",
+  "textoMdx": "Ibadism, a branch of Islam distinct from both Sunnism and Shiism, with origins in the early Kharijite movement, becomes the dominant religious and political tradition of the Omani interior from the mid-8th century. Oman remains, to this day, the only country in the world with an Ibadi majority.\n\n**Pre-modern Omani history is marked by recurring tension between the religious authority of the inland imamate and the commercial and maritime power of the coast, centered on Muscat**. These port cities, oriented toward Indian Ocean trade, often escaped the direct control of the inland imams.\n\n**The Portuguese occupation of Muscat and other coastal cities, from 1507, imposes foreign domination over the coast for more than a century**, while the interior under the imamate's authority remains largely beyond direct Portuguese reach.",
+  "imagem": {
+   "alt": "Engraved map of Asia shows the Arabian Peninsula, the Gulf of Oman, cities, mountains and sea routes.",
+   "legenda": "The 1574 edition of the Asiae Nova Descriptio records Oman during the period of the Ibadi imamate."
+  }
+ },
+ "p:omn-imperio-yaruba-said": {
+  "rotulo": "Ya'ariba and Al Said Empires",
+  "regime": "reunified imamate, then maritime sultanate, at its height one of the largest commercial empires of the Indian Ocean",
+  "textoMdx": "The Ya'ariba dynasty reunifies the Omani imamate from 1624 and definitively expels the Portuguese from Muscat in 1650, building a naval fleet that extended Omani influence along the coasts of the Persian Gulf and East Africa.\n\n**The Al Said dynasty, founded by Ahmad bin Said in 1744 and still ruling Oman without interruption today, takes the Omani empire to its height under Said bin Sultan in the early 19th century**. In 1832, he moved the capital itself to Zanzibar, on the African coast, presiding over a vast commercial empire based on the lucrative and brutal Indian Ocean slave trade.\n\n**The death of Said bin Sultan in 1856 triggers a succession dispute that permanently divides the empire between two sons, one inheriting Oman and the other Zanzibar, a division arbitrated by the British colonial government**. This fragmentation reduced Omani wealth and influence for the following generations.",
+  "imagem": {
+   "alt": "Said bin Sultan is seated in a painted portrait, wearing a white turban and traditional Omani dress.",
+   "legenda": "Contemporary portrait of Said bin Sultan painted around 1855, at the end of the maritime peak of the Omani empire."
+  }
+ },
+ "p:omn-sultanato-dividido-imamado-interior": {
+  "rotulo": "Coastal sultanate and the inland imamate",
+  "regime": "coastal sultanate under growing British influence, with the interior maintaining autonomy under a renewed imamate",
+  "textoMdx": "The loss of Zanzibar, with its profitable clove plantations and trade routes, impoverishes the remaining Omani sultanate, which became increasingly dependent on subsidies and informal British protection, without ever becoming formally a colony.\n\nThe inland imamate, formally renewed in 1913, maintains de facto autonomy separate from the authority of the coastal sultan for decades. This territorial division was resolved only by force in the Jebel Akhdar War, between 1954 and 1959, when British aviation and special forces helped the sultan definitively subdue the rebel imamate.\n\n**Sultan Said bin Taimur, in power since 1932, imposes extreme isolation on the country even after the discovery of oil in commercial quantities in 1964. Radios, sunglasses and the construction of new houses are forbidden, and the country has only a few kilometers of paved road and a handful of schools across its entire territory**. This repression fueled the Dhofar Rebellion, an externally supported leftist insurgency that seriously threatened the survival of the sultanate itself, until the palace coup that deposed Said bin Taimur in 1970.",
+  "imagem": {
+   "alt": "Panoramic view shows Muscat by the sea, surrounded by mountains, with the sultan's palace in the center.",
+   "legenda": "Arne C. Wærn photographed Muscat and the sultan's palace in 1913, when the imamate maintained autonomy in the interior."
+  }
+ }
+}

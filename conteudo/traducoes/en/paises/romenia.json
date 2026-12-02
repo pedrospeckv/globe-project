@@ -1,0 +1,38 @@
+{
+ "p:rou-guerra-comunismo": {
+  "rotulo": "Antonescu's dictatorship, Soviet occupation and the People's Republic",
+  "regime": "military dictatorship allied with the Axis, then a one-party communist people's republic under occupation and later Soviet tutelage",
+  "textoMdx": "The year 1940 is catastrophic for Romanian territorial integrity: under Soviet and Axis pressure, the country loses Bessarabia to the USSR, northern Transylvania to Hungary and southern Dobruja to Bulgaria within a few months — a humiliation that forces the abdication of Carol II and brings General Ion Antonescu to power, allied with Hitler in the hope of recovering the lost territories.\n\n**Antonescu's Romania takes part in the invasion of the Soviet Union in 1941 and, on its own initiative, conducts an extermination campaign against the Jewish population of Bessarabia, Bukovina and occupied Transnistria** — historians estimate the deaths of more than 250,000 Jews under direct Romanian responsibility, the second-largest number among the Axis allies after Germany itself.\n\n**Romania's turn in August 1944, when King Michael I deposes and arrests Antonescu and declares war on Germany, does not prevent Soviet occupation or the imposition of a communist government already in 1945, with the king's forced abdication in 1947.** The Communist Party, under Gheorghiu-Dej and then Nicolae Ceaușescu from 1965, consolidates one of the longest one-party regimes in the Soviet bloc.\n\n**Ceaușescu cultivates a foreign policy of relative independence from Moscow — condemning the Soviet invasion of Czechoslovakia in 1968, maintaining relations with Israel and China — while imposing, at home, one of the most repressive regimes and a personality cult of the most extreme kind in communist Europe.** The secret police Securitate maintains ubiquitous surveillance, and the “systematization” program of the 1980s destroys thousands of villages and historic neighborhoods of Bucharest for a reconstruction shaped by the dictator's megalomaniacal personal vision — a policy that, added to severe rationing of food and energy, impoverishes the population.",
+  "imagem": {
+   "alt": "Black-and-white photograph of a crowd facing a line of police with shields on a Bucharest avenue.",
+   "legenda": "Tanks, police and protesters on Magheru Boulevard during the Romanian Revolution of December 1989."
+  }
+ },
+ "p:rou-reino-grande-romenia": {
+  "rotulo": "Kingdom of Romania and Greater Romania",
+  "regime": "constitutional monarchy, fragile parliamentary democracy between the wars",
+  "textoMdx": "The Kingdom of Romania enters the First World War in 1916, on the side of the Triple Entente, attracted by the promise of annexing Hungarian Transylvania, which had a Romanian majority — a decision that leads to devastating military defeats in the first months, with the occupation of Bucharest by the Central Powers, before the final Allied victory completely reverses the situation.\n\n**The collapse of the Austro-Hungarian and Russian empires, in 1918, allows Romania to nearly double its territory, annexing Transylvania, Bessarabia and Bukovina — the so-called “Greater Romania”, the largest territorial extent in Romanian history.** The country's new ethnic diversity, with substantial Hungarian, German, Jewish and Ukrainian minorities, generated persistent nationalist tensions throughout the interwar period.\n\n**Interwar Romanian parliamentary democracy is chronically unstable, marked by the rise of the Iron Guard — a fascist and antisemitic movement with an Orthodox religious base — which practices political violence, including the assassination of prime ministers.** King Carol II responds by establishing a personal dictatorship in 1938, banning parties and repressing both the Iron Guard and the democratic opposition, in an effort at control that proved insufficient in the face of the territorial crisis of 1940.",
+  "imagem": {
+   "alt": "A crowd fills an open field in front of stands and flags during a large open-air assembly.",
+   "legenda": "Alba Iulia assembly on 1 December 1918, when representatives of Transylvania voted for union with Romania."
+  }
+ },
+ "p:rou-republica-atual": {
+  "rotulo": "Post-communist Romanian republic",
+  "regime": "semi-presidential republic",
+  "textoMdx": "The Romanian Revolution of December 1989 is the only violent transition among the communist regimes of Eastern Europe that year — protests that began in Timișoara spread quickly, and Ceaușescu and his wife Elena are captured while fleeing, summarily tried by a military tribunal and executed by firing squad on Christmas Day, an execution broadcast on television days later.\n\n**The National Salvation Front, formed by second-tier communist cadres in the chaotic days of the revolution, dominates the initial transition**, generating controversy over how far 1989 represented a complete rupture or merely an internal realignment of the former power apparatus — the so-called “miners” were mobilized by that government to violently repress student protests in Bucharest in June 1990.\n\n**Romania joins NATO in 2004 and the European Union in 2007, an integration that required deep judicial reforms still incomplete decades later** — the country remains, like neighboring Bulgaria, under the European anti-corruption monitoring mechanism, reflecting persistent institutional capture by influence networks inherited from the communist era.\n\n**The anti-corruption protests of 2017, the largest since 1989, force the government to back down from a decree that weakened anti-corruption laws**, and the judicial annulment of the 2024 presidential election, after accusations of Russian interference through a digital campaign favoring a far-right candidate, exposes democratic vulnerabilities that European integration has not fully eliminated.",
+  "imagem": {
+   "alt": "A large crowd gathers at night in Victory Square, in Bucharest, raising flags and illuminated placards.",
+   "legenda": "Anti-corruption protest in Victory Square, Bucharest, in January 2017."
+  }
+ },
+ "p:rou-uniao-principados": {
+  "rotulo": "Union of the Principalities and the road to independence",
+  "regime": "personal union of the principalities of Wallachia and Moldavia, then a sovereign principality from 1878",
+  "textoMdx": "The simultaneous election of Alexandru Ioan Cuza as prince of Wallachia and Moldavia, in January 1859 — taking advantage of a legal ambiguity that did not explicitly prohibit the same person from occupying both thrones — unites in practice two principalities that for centuries had preserved their own autonomy, although under nominal Ottoman suzerainty, without ever having constituted a single state before.\n\n**Cuza is deposed by a coup in 1866 and replaced by Carol of Hohenzollern-Sigmaringen, a German prince invited to reign over the new unified Romanian state** — a choice that sought, through a European dynastic link, to reinforce the international legitimacy of the newly formed country.\n\n**Full independence is won in combat alongside Russia in the Russo-Turkish War of 1877–1878, formally recognized by the Congress of Berlin** — Romania cedes southern Bessarabia to Russia in exchange for Dobruja, a territorial gain that gives it access to the Black Sea, and Carol proclaims himself king in 1881, elevating the principality to a sovereign kingdom.",
+  "imagem": {
+   "alt": "Alexandru Ioan Cuza, in uniform and ceremonial sash, stands among clergy and officers inside the Metropolitan Cathedral.",
+   "legenda": "Alexandru Ioan Cuza at the Metropolitan Cathedral, on 29 February 1860, after the union of the principalities."
+  }
+ }
+}

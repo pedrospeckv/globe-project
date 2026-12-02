@@ -13,7 +13,15 @@
     "fontes": [
       "encyclopedia-com-velasco"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Historia_del_reino_de_Quito_en_la_Am%C3%A9rica_Meridional._Tomo_I._%28IA_52451836HistoriaDelReinoDeQuitoEnLaAmericaMeridionalVol1%29.pdf/page1-500px-Historia_del_reino_de_Quito_en_la_Am%C3%A9rica_Meridional._Tomo_I._%28IA_52451836HistoriaDelReinoDeQuitoEnLaAmericaMeridionalVol1%29.pdf.jpg",
+      "alt": "Folha de rosto do tomo I da «Historia del Reino de Quito», de Juan de Velasco, na edição impressa em Quito em 1844",
+      "credito": "de Velasco y Pérez Petroche, Juan (1727 - 1792) · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Historia_del_reino_de_Quito_en_la_Am%C3%A9rica_Meridional._Tomo_I._(IA_52451836HistoriaDelReinoDeQuitoEnLaAmericaMeridionalVol1).pdf",
+      "legenda": "Folha de rosto do tomo I, na edição de Quito (1844) de uma obra de 1789."
+    }
   },
   {
     "id": "ecu-1879-cumanda",
@@ -63,7 +71,15 @@
       "britannica-olmedo",
       "echevarria-historia-literatura-latino-americana"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Cantoabolivar_josejoaquinolmedo.png",
+      "alt": "Folha de rosto da reimpressão de Londres (1826) de «A vitória de Junín: canto a Bolívar», de José Joaquín de Olmedo",
+      "credito": "José Joaquín de Olmedo · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Cantoabolivar_josejoaquinolmedo.png",
+      "legenda": "Folha de rosto da reimpressão de Londres (1826) de «A vitória de Junín: canto a Bolívar»."
+    }
   },
   {
     "id": "ecu-1882-sete-tratados",

@@ -1,0 +1,47 @@
+{
+ "p:tun-cartago": {
+  "rotulo": "Cartago",
+  "regime": "ciudad-Estado fenicia, luego potencia mediterránea rival de Roma",
+  "textoMdx": "Colonos fenicios fundan Cartago, tradicionalmente en 814 a. C., en el lugar de la actual Túnez. La ciudad se convirtió, durante los siglos siguientes, en la mayor potencia comercial y naval del Mediterráneo occidental, controlando rutas comerciales que se extendían desde España hasta Sicilia.\n\n**Las Guerras Púnicas contra Roma, libradas entre 264 y 146 a. C. en tres conflictos sucesivos, incluyen la legendaria travesía de los Alpes por Aníbal con elefantes de guerra en 218 a. C. y victorias cartaginesas notables, como Cannas**, pero la superioridad de recursos y la resiliencia romana prevalecieron al final.\n\n**La Tercera Guerra Púnica termina, en 146 a. C., con la destrucción total de Cartago por las legiones romanas. La ciudad es incendiada, su población esclavizada o dispersada, y el territorio se convierte en provincia romana**, lo que puso fin definitivo a la soberanía cartaginesa sobre la región.",
+  "imagem": {
+   "alt": "Moneda cartaginesa de oro con cabeza femenina de perfil y caballo en relieve en el reverso.",
+   "legenda": "Medio siclo de oro cartaginés acuñado entre 241 y 238 a. C."
+  }
+ },
+ "p:tun-dinastias-islamicas-medievais": {
+  "rotulo": "Dinastías islámicas medievales",
+  "regime": "sucesivas dinastías islámicas, con grados variables de autonomía respecto de los califatos centrales",
+  "textoMdx": "El general árabe Uqba ibn Nafi funda Kairuán en 670. La ciudad se convirtió en una de las más sagradas del islam sunita y en base de la conquista árabe de todo el norte de África. Conservó su prestigio religioso mucho más allá de su papel político.\n\nLa dinastía aglabí, desde 800, gobierna con una autonomía creciente frente a la autoridad abasí central y conquista la Sicilia bizantina. Mientras tanto, la dinastía fatimí, que se origina en Túnez antes de conquistar Egipto en 969, deja como legado la fundación de instituciones religiosas y comerciales.\n\nLa dinastía hafsí, establecida en 1229 con capital en Túnez, gobierna durante más de tres siglos, un período de relativa estabilidad y prosperidad comercial mediterránea. Concluyó solo con la conquista otomana de 1574, que integró definitivamente Túnez al sistema imperial turco.",
+  "imagem": {
+   "alt": "Dos caras de un dírham de plata cubiertas por inscripciones árabes concéntricas.",
+   "legenda": "Dírham aglabí de Ibrahim ibn al-Aghlab, acuñado a comienzos del siglo IX."
+  }
+ },
+ "p:tun-independencia-bourguiba-ben-ali": {
+  "rotulo": "Independencia bajo Bourguiba y Ben Ali",
+  "regime": "república presidencialista de partido dominante",
+  "textoMdx": "Habib Bourguiba, primer presidente de Túnez independiente, lleva a cabo reformas sociales notablemente progresistas para los estándares regionales. El Código del Estatuto Personal, de 1956, abolió la poligamia y concedió amplios derechos legales a las mujeres, convirtiendo a Túnez en pionero laico en el mundo árabe.\n\nBourguiba se proclama presidente vitalicio en 1975, consolidando un dominio personal cada vez más autoritario que se extendió por más de treinta años, hasta que en 1987 su primer ministro, Zine El Abidine Ben Ali, lo depuso mediante un \"golpe médico\" que lo declaró mentalmente incapaz de gobernar.\n\nBen Ali gobernó durante más de dos décadas adicionales bajo un régimen igualmente autoritario, marcado por una corrupción extensa asociada a la familia de su segunda esposa, Leila Trabelsi. Fue derrocado por la revuelta popular de diciembre de 2010 y enero de 2011.",
+  "imagem": {
+   "alt": "Habib Bourguiba saluda a un grupo de mujeres reunidas en el Palacio del Bardo.",
+   "legenda": "Habib Bourguiba en el Palacio del Bardo el 25 de julio de 1957, día de la proclamación de la República."
+  }
+ },
+ "p:tun-primavera-arabe-democracia-atual": {
+  "rotulo": "Primavera Árabe y la democracia tunecina",
+  "regime": "república democrática, con un retroceso autoritario reciente bajo poderes presidenciales ampliados",
+  "textoMdx": "La autoinmolación del vendedor ambulante Mohamed Bouazizi, en diciembre de 2010, en protesta por la confiscación arbitraria de su mercancía por las autoridades locales, desencadena la Revolución del Jazmín, que derroca a Ben Ali en cuestión de semanas. El episodio inspiró, casi de inmediato, levantamientos semejantes en todo el mundo árabe.\n\n**Túnez se convirtió en la única transición democrática exitosa entre todos los países afectados por la Primavera Árabe, con una nueva constitución aprobada en 2014 y elecciones competitivas sucesivas.** El Cuarteto del Diálogo Nacional Tunecino, una coalición de organizaciones de la sociedad civil que mediaron en la transición, recibió el Premio Nobel de la Paz en 2015.\n\n**El presidente Kais Saied, elegido en 2019, suspende el parlamento y concentra poderes ejecutivos extraordinarios a partir de julio de 2021. En 2022 promulga una nueva constitución que consolida un sistema presidencialista mucho más centralizado**. Este retroceso preocupó a los observadores internacionales como una reversión significativa de la única historia clara de éxito democrático de la Primavera Árabe.",
+  "imagem": {
+   "alt": "Manifestantes tunecinos ocupan una avenida con carteles y banderas nacionales.",
+   "legenda": "Manifestación de la Revolución tunecina el 20 de enero de 2011."
+  }
+ },
+ "p:tun-tunisia-otomana-protetorado-frances": {
+  "rotulo": "Túnez otomano y el protectorado francés",
+  "regime": "regencia otomana bajo dinastía local hereditaria, luego protectorado francés",
+  "textoMdx": "La dinastía husaynita, establecida en 1705 bajo la soberanía nominal otomana, gobierna Túnez con una autonomía interna sustancial. En 1861, el país promulgó una de las primeras constituciones escritas de todo el mundo árabe e islámico, aunque de vida corta.\n\nLa crisis de la deuda pública tunecina, aprovechada por los acreedores europeos a lo largo del siglo XIX, conduce a la intervención militar francesa y al Tratado del Bardo, de 1881, que establece el protectorado francés. Este arreglo preservó al bey como soberano nominal bajo el control administrativo efectivo de Francia.\n\nEl movimiento nacionalista, articulado desde comienzos del siglo XX por el Partido Destur y luego por el Neo-Destur de Habib Bourguiba a partir de 1934, lleva adelante una campaña organizada y relativamente disciplinada por la independencia. Esta se obtiene finalmente en 1956, mediante la negociación más que un enfrentamiento armado prolongado.",
+  "imagem": {
+   "alt": "Grupo de hombres y niños judíos tunecinos posa en una calle frente a construcciones claras.",
+   "legenda": "Comunidad judía de Túnez fotografiada hacia 1900, durante el protectorado francés."
+  }
+ }
+}

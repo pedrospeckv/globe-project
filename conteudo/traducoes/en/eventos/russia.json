@@ -1,0 +1,34 @@
+{
+ "e:revolucao-outubro": {
+  "titulo": "October Revolution",
+  "textoMdx": "The Bolsheviks seize the Winter Palace in Petrograd and overthrow the provisional government. The name comes from the Julian calendar, then in use in Russia, in which the date corresponded to 25 October."
+ },
+ "e:rus-1380-kulikovo": {
+  "titulo": "Dmitry Donskoy defeats the Tatars at Kulikovo",
+  "textoMdx": "Dmitry Donskoy, prince of Moscow, gathers troops from several principalities and defeats the emir Mamai on the plain of Kulikovo, on the banks of the Don River. The victory does not end Tatar overlordship, which resumes collecting tribute and sacks Moscow in 1382, but it shows that a coalition of Russian princes can defeat the Horde's army. From then on, Moscow emerges as the leader in the gathering of the Russian lands."
+ },
+ "e:rus-1480-ugra": {
+  "titulo": "Ivan III faces the Horde on the Ugra River",
+  "textoMdx": "Ivan III, grand prince of Moscow, and the khan Akhmat face each other for weeks on the banks of the Ugra River, south of Moscow. Without a decisive battle, the Tatar army withdraws in November, and Moscow stops paying tribute to the Horde, which is traditionally read as the end of the Mongol yoke. Ivan III had already subjugated Novgorod in 1478 and annexes Tver in 1485, and the principality of Moscow becomes the largest Russian state."
+ },
+ "e:rus-1649-codigo-conciliar": {
+  "titulo": "The Council Code fixes serfdom",
+  "textoMdx": "The Zemsky Sobor approves the Council Code, which forbids peasants to leave the lands of their lords and makes serfdom hereditary and permanent. The text also expands the list of crimes punished by death and establishes the ownership of serfs and of land as a right of the nobles and monasteries. The norm consolidates a system of serfdom that had taken shape in the previous century and remains in force until the emancipation of 1861."
+ },
+ "e:rus-1905-domingo-sangrento": {
+  "titulo": "Troops fire on workers in front of the Winter Palace",
+  "textoMdx": "A march of workers led by Father Gapon makes its way to the Winter Palace, in Saint Petersburg, to deliver a petition to the tsar. The troops open fire on the crowd, and hundreds of people are killed or wounded. The episode, known as Bloody Sunday, sparks strikes and the revolution of 1905, which forces Nicholas II to create a legislative assembly, the Duma, and to accept a constitution."
+ },
+ "e:rus-1922-uniao-sovietica": {
+  "titulo": "The congress of soviets proclaims the Soviet Union",
+  "textoMdx": "On 30 December 1922, the congress of soviets approves the union of the RSFSR with Ukraine, Belarus and Transcaucasia, creating the USSR. The RSFSR ceases to be a separate state and becomes the largest republic of the union, with its capital in Moscow. Stalin, then people's commissar for nationalities and general secretary of the party, takes part in negotiating the federal model, which gives the republics only formal autonomy."
+ },
+ "e:rus-1956-discurso-secreto": {
+  "titulo": "Khrushchev denounces the cult of Stalin in a closed session",
+  "textoMdx": "In a closed session of the 20th Congress of the Party, Khrushchev denounces the cult of personality of Stalin and the purges. The text is not officially published in the Union, but it circulates among party members and reaches foreign communist parties. Review commissions begin to rehabilitate thousands of Gulag victims and to release political prisoners, in a process that advances unevenly until the end of the decade."
+ },
+ "e:rus-1993-constituicao-federal": {
+  "titulo": "Referendum approves the Constitution of the Russian Federation",
+  "textoMdx": "A national referendum approves the Constitution of the Russian Federation on 12 December 1993, which creates a president with broad powers and a bicameral parliament, made up of the Duma and the Federation Council. The approval comes two months after President Yeltsin shelled the White House, the seat of parliament, in a conflict with the legislature. The text defines Russia as a federal state of republics, regions and autonomous districts."
+ }
+}

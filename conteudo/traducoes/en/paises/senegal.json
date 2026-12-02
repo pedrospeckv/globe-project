@@ -1,0 +1,38 @@
+{
+ "p:sen-alternancia-democratica-atual": {
+  "rotulo": "Contemporary democratic alternation",
+  "regime": "democratic presidential republic, with competitive alternation between parties",
+  "textoMdx": "Abdoulaye Wade governs from 2000 to 2012, a period that combines an initial reformist energy with controversy over an attempt to seek a third term of disputed constitutional legitimacy — Macky Sall defeated him at the polls in 2012.\n\n**Sall, in turn, faced accusations of also seeking a controversial third term in 2023–2024, provoking protests and repression, including the imprisonment of opposition leader Ousmane Sonko under charges seen as politically motivated** — Sall backed down from the candidacy, preserving, although under strain, Senegal's democratic reputation.\n\n**Bassirou Diomaye Faye, a young opposition candidate released from prison days before the election, wins the presidential vote of March 2024** — the result reaffirmed Senegal as a democracy in West Africa, in a decade marked by recurring military coups in several neighboring countries of the Sahel.",
+  "imagem": {
+   "alt": "Macky Sall smiles at the camera, wearing a dark suit, white shirt and tie in front of a light background.",
+   "legenda": "Macky Sall in October 2012, in the first year of his presidential term."
+  }
+ },
+ "p:sen-colonizacao-francesa-comunas": {
+  "rotulo": "French colonization and the Four Communes",
+  "regime": "French trading post, then colony with exceptional political status for the inhabitants of four cities",
+  "textoMdx": "France founds Saint-Louis in 1659, one of the oldest permanent European settlements in West Africa — a trading post that became, centuries later, the capital of French West Africa.\n\nThe Four Communes — Saint-Louis, Gorée, Rufisque and Dakar — receive political status among the French African colonies, with native inhabitants acquiring full French citizenship and the right to parliamentary representation: Blaise Diagne became, in 1914, the first elected Black African deputy to the French National Assembly.\n\nThe Senegalese nationalist movement, led by the poet and philosopher Léopold Sédar Senghor, a central figure of the Négritude cultural movement, negotiates independence, which was achieved in August 1960, after a brief and unsuccessful experiment in the Mali Federation with neighboring French Sudan.",
+  "imagem": {
+   "alt": "Black-and-white postcard shows the railway station of Saint-Louis, with passengers in front of the building and carriages on the tracks.",
+   "legenda": "The first railway station of Saint-Louis around 1902, when the city was one of the French communes of Senegal."
+  }
+ },
+ "p:sen-imperio-jolofo-reinos-wolof": {
+  "rotulo": "Jolof Empire and the Wolof kingdoms",
+  "regime": "Wolof confederation, later fragmented successor kingdoms",
+  "textoMdx": "The Jolof Empire, a confederation of Wolof and Serer states, consolidates around the middle of the fourteenth century in the Senegambian region, controlling extensive territory between the Senegal River and the Gambia through a tributary system among vassal kingdoms.\n\nThe fragmentation of the empire over the sixteenth century gives rise to independent successor Wolof kingdoms — Cayor, Baol, Waalo, among others — which preserved their own identity and rivalries even in the face of the arrival of European traders on the Atlantic coast.\n\nThese successor kingdoms, weakened by integration into the Atlantic slave trade and by recurring internal conflicts, were gradually conquered or reduced to protectorates by French colonial expansion over the nineteenth century, a process completed around the 1890s.",
+  "imagem": {
+   "alt": "Engraving of Lat Dior standing, wearing a long tunic, a sash at the waist and a turban, with a sword hanging at his side.",
+   "legenda": "Lat Dior, damel of Cayor and leader of the resistance to French expansion, in an engraving published in 1875."
+  }
+ },
+ "p:sen-senghor-diouf-democracia-consolidada": {
+  "rotulo": "Senghor, Diouf and democratic consolidation",
+  "regime": "presidential republic, gradually liberalized toward competitive multiparty politics",
+  "textoMdx": "Léopold Sédar Senghor governs independent Senegal for two decades, combining political dominance with a gradual opening to multiparty competition from 1976 — he became the founder of an African nation to step down voluntarily from power, in 1980, handing over to Abdou Diouf.\n\nUnlike many of its regional neighbors, Senegal avoided any successful military coup throughout its entire independent history — attempts occurred, but none succeeded, preserving civilian constitutional continuity in the region.\n\n**A low-intensity separatist insurgency in the southern region of Casamance, begun in 1982, extended for decades without threatening national stability** — the 2000 elections, in which the long-standing opposition figure Abdoulaye Wade defeats Diouf, consummate the first peaceful democratic alternation of power in Senegalese history.",
+  "imagem": {
+   "alt": "Black-and-white portrait of Léopold Sédar Senghor smiling, in suit, tie and glasses, in front of palm fronds.",
+   "legenda": "President Léopold Sédar Senghor during a visit to UNESCO headquarters in Paris, in May 1978."
+  }
+ }
+}

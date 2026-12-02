@@ -1,0 +1,104 @@
+{
+ "o:bra-1500-carta-de-caminha": {
+  "titulo": "Carta a el-rei dom Manuel sobre o achamento do Brasil",
+  "autor": "Pero Vaz de Caminha",
+  "textoMdx": "Written at Porto Seguro by the scribe of Cabral's fleet, it describes the land, the Tupiniquim and the first mass. It remained in the archive of the Torre do Tombo until 1817, when Aires de Casal printed it, and it is often called the birth certificate of Brazil."
+ },
+ "o:bra-1769-o-uraguai": {
+  "titulo": "O Uraguai",
+  "autor": "Basílio da Gama",
+  "textoMdx": "A poem in five cantos about the war of Portugal and Spain against the Guarani missions after the Treaty of Madrid. Published in Lisbon with the support of Pombal, it attacks the Jesuits and gives the Indigenous characters, such as Cacambo and Lindoia, a place as tragic heroes.",
+  "imagem": {
+   "alt": "Title page of the first edition (Régia Oficina Tipográfica, Lisbon, 1769) of «O Uraguai» by Basílio da Gama",
+   "legenda": "Title page of the first edition (Régia Oficina Tipográfica, Lisbon, 1769) of «O Uraguai»."
+  }
+ },
+ "o:bra-1792-marilia-de-dirceu": {
+  "titulo": "Marília de Dirceu",
+  "autor": "Tomás Antônio Gonzaga",
+  "textoMdx": "Love lyrics by the magistrate of Vila Rica, imprisoned in 1789 as a participant in the Inconfidência. The first part appeared in Lisbon in 1792, the year he departed for exile in Mozambique; the second, from 1799, includes the lyrics written in prison, in which the Arcadian shepherd becomes a defendant."
+ },
+ "o:bra-1808-correio-braziliense": {
+  "titulo": "Correio Braziliense",
+  "autor": "Hipólito José da Costa",
+  "textoMdx": "A monthly printed in London by Hipólito José da Costa from June 1808, with the subtitle Armazém Literário. It comments on the politics of the United Kingdom and on the court of D. João in Rio, outside the official press of the court. Critics usually regard it as a landmark of Brazilian political journalism. It circulated until December 1822."
+ },
+ "o:bra-1819-a-assuncao": {
+  "titulo": "A Assunção",
+  "autor": "Frei Francisco de São Carlos",
+  "textoMdx": "An epic poem by Frei Francisco de São Carlos, a Franciscan born in Rio de Janeiro, printed in 1819 at the Impressão Régia. Its subject is the Virgin's ascent to heaven. It appears in the time of the United Kingdom, when the printing press that came with the court of D. João was already printing books in Rio."
+ },
+ "o:bra-1865-iracema": {
+  "titulo": "Iracema",
+  "autor": "José de Alencar",
+  "textoMdx": "The Tabajara virgin unites with the Portuguese Martim and dies after giving birth to Moacir, the first native of Ceará. It is the origin myth the Empire wanted: the nation born from the meeting of Indigenous people and colonizer, with the Indigenous figure already absent at the end of the story."
+ },
+ "o:bra-1881-memorias-postumas": {
+  "titulo": "Posthumous Memoirs of Brás Cubas",
+  "autor": "Machado de Assis",
+  "textoMdx": "A dead man narrates the life of an idle landowner in Rio during the Second Reign. It was serialized in 1880 and published as a book in 1881, and it exposes the slaveholding elite through its small gestures, such as that of the former slave Prudêncio, who buys a slave and whips him.",
+  "imagem": {
+   "alt": "Title page of an early edition of «Posthumous Memoirs of Brás Cubas» by Machado de Assis",
+   "legenda": "Title page of an early edition of «Posthumous Memoirs of Brás Cubas»."
+  }
+ },
+ "o:bra-1890-o-cortico": {
+  "titulo": "The Slum",
+  "autor": "Aluísio Azevedo",
+  "textoMdx": "A naturalist novel about a tenement in Rio, where the Portuguese João Romão grows rich by exploiting the enslaved woman Bertoleza. Published the year after the Republic and two years after Abolition, it shows the city growing through the labour of those the law had just freed."
+ },
+ "o:bra-1902-os-sertoes": {
+  "titulo": "Rebellion in the Backlands",
+  "autor": "Euclides da Cunha",
+  "textoMdx": "An account of the war of Canudos, which Euclides covered as a correspondent in 1897. It starts from the racial determinism of the time to reach denunciation: the Republic massacred the settlement of Antônio Conselheiro, and the book calls the campaign a crime.",
+  "imagem": {
+   "alt": "Title page of the first edition (Laemmert, Rio de Janeiro, 1902) of «Rebellion in the Backlands» by Euclides da Cunha",
+   "legenda": "Title page of the first edition (Laemmert, Rio de Janeiro, 1902) of «Rebellion in the Backlands»."
+  }
+ },
+ "o:bra-1928-macunaima": {
+  "titulo": "Macunaíma",
+  "autor": "Mário de Andrade",
+  "textoMdx": "The hero without any character is born in the Amazon, goes to São Paulo in search of an amulet and returns to become a constellation. Built from Indigenous myths, regional speech and parody, it is the best-known novel of the modernism of 1922 in the search for a Brazilian language."
+ },
+ "o:bra-1933-casa-grande-e-senzala": {
+  "titulo": "The Masters and the Slaves",
+  "autor": "Gilberto Freyre",
+  "textoMdx": "It reads Brazilian formation from the sugar mill and treats the mixture of Portuguese, Indigenous and African peoples as a positive trait. It served as the basis for the idea of racial democracy, which the Estado Novo brought into official discourse; since the 1950s Florestan Fernandes and others have contested it for softening slavery."
+ },
+ "o:bra-1938-vidas-secas": {
+  "titulo": "Barren Lives",
+  "autor": "Graciliano Ramos",
+  "textoMdx": "Fabiano's family flees the drought through the northeastern backlands, with the dog Baleia and almost no words. Written by an author who had left the prison of the Vargas government in 1937, it belongs to the regionalist novel that made the Northeast its theme in the 1930s."
+ },
+ "o:bra-1955-morte-e-vida-severina": {
+  "titulo": "The Death and Life of a Severino",
+  "autor": "João Cabral de Melo Neto",
+  "textoMdx": "A Christmas play in verse written in 1954 and 1955: the migrant Severino comes down from the backlands to Recife following the Capibaribe and finds only burials, until the birth of a child in the mangrove. It stages the northeastern exodus at the height of migration to the cities."
+ },
+ "o:bra-1956-grande-sertao": {
+  "titulo": "The Devil to Pay in the Backlands",
+  "autor": "João Guimarães Rosa",
+  "textoMdx": "The former jagunço Riobaldo tells a silent interlocutor about the gang wars in the backlands of Minas and his love for Diadorim. It recreates the backlands speech in an invented language and turns the dispute among armed chiefs into a question about the devil and guilt."
+ },
+ "o:bra-1971-incidente-em-antares": {
+  "titulo": "Incident at Antares",
+  "autor": "Erico Verissimo",
+  "textoMdx": "During a gravediggers' strike in 1963, seven dead people without burial return to the square of a town in Rio Grande do Sul and expose the secrets of the living. Published under the Médici government, it uses the fantastic to speak of torture and oligarchy at a time of press censorship."
+ },
+ "o:bra-1977-a-hora-da-estrela": {
+  "titulo": "The Hour of the Star",
+  "autor": "Clarice Lispector",
+  "textoMdx": "A hesitant narrator tells the story of Macabéa, a typist from Alagoas in Rio who barely exists for others. The last book the author published in her lifetime, it combines reflection on writing with the poor migrant whom the big city does not see."
+ },
+ "o:bra-1997-cidade-de-deus": {
+  "titulo": "City of God",
+  "autor": "Paulo Lins",
+  "textoMdx": "It follows three decades of a housing project in Rio, from the petty crime of the 1960s to the drug-trafficking war of the 1980s. Written by a resident who had worked on an anthropological study of the place, it is the starting point of the realism of urban violence that marked the decade."
+ },
+ "o:bra-2000-dois-irmaos": {
+  "titulo": "Two Brothers",
+  "autor": "Milton Hatoum",
+  "textoMdx": "The twins Yaqub and Omar compete for the mother and the house of a Lebanese family in Manaus, from the 1920s to the end of the 1960s. Nael, the son of the Indigenous maid by one of the brothers, narrates, and the decline of the house follows the city transformed by the Free Trade Zone and the dictatorship."
+ }
+}

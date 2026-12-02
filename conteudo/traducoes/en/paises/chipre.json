@@ -1,0 +1,47 @@
+{
+ "p:cyp-bizancio": {
+  "rotulo": "Byzantine Cyprus",
+  "regime": "province of the Byzantine Empire, including an unusual period of Byzantine-Arab condominium",
+  "textoMdx": "Cyprus has been part of the Byzantine Empire since its founding in 330, after centuries under Roman rule, preceded by Phoenician, Assyrian, Egyptian, Persian and Ptolemaic Hellenistic domination — the island developed a deeply rooted Greek Orthodox identity that remains central to its history to this day.\n\nAn unusual territorial arrangement in medieval history, between roughly 688 and 965, sees Cyprus administered as a joint condominium of the Byzantine Empire and the Arab Caliphate, with tax revenues divided between the two powers — a period of relative neutrality that ended when the Byzantine emperor Nicephorus II Phocas regained exclusive control of the island in 965.\n\nDirect Byzantine rule lasted for the following two centuries, until Richard the Lionheart conquered the island during the Third Crusade, in 1191, abruptly ending more than eight centuries of uninterrupted Byzantine administration.",
+  "imagem": {
+   "alt": "Two faces of a worn, concave Byzantine coin, with figures and raised inscriptions.",
+   "legenda": "Coin minted in Cyprus by Isaac Komnenos between 1184 and 1191."
+  }
+ },
+ "p:cyp-dominio-britanico": {
+  "rotulo": "British Rule",
+  "regime": "British administration, later a Crown colony",
+  "textoMdx": "Britain assumes the administration of Cyprus in 1878, formalizing direct annexation in 1914 after the Ottoman Empire joined the Central Powers in the First World War, and establishing a British Crown colony in 1925.\n\nThe movement for enosis, political union with Greece, gains growing strength among the Greek-Cypriot majority over the twentieth century — the armed insurgency of the EOKA organization, between 1955 and 1959, led by George Grivas, pressures Britain through a guerrilla campaign and bombings, while the Turkish-Cypriot minority, fearing subordination in a Cyprus united with Greece, comes instead to advocate partition of the island.\n\nThe Zurich and London Agreements of 1959, negotiated between Greece, Turkey and the United Kingdom, establish a constitutional framework for independence that rejects both Greek enosis and Turkish partition — Cyprus became an independent state in 1960, under the presidency of Archbishop Makarios III.",
+  "imagem": {
+   "alt": "Engraving of men in chains on a ship’s deck, watched by an armed guard, with other vessels in the background.",
+   "legenda": "Cypriot prisoners aboard a ship during the British occupation of the island, in an engraving published in October 1878."
+  }
+ },
+ "p:cyp-dominio-otomano": {
+  "rotulo": "Ottoman Rule",
+  "regime": "province of the Ottoman Empire",
+  "textoMdx": "The Ottoman Empire conquers Cyprus after a bloody military campaign in 1570–1571, including the brutal siege of Famagusta — the Ottoman conquest introduced a significant Muslim Turkish-Cypriot population to the island, alongside the pre-existing Greek-Orthodox Greek-Cypriot majority, laying the demographic foundations for the communal division that marked Cypriot history centuries later.\n\nOttoman administration remained formally in force for more than three centuries, until European geopolitical pressures in the context of Russo-Ottoman rivalry led to the administrative cession of the island to Britain in 1878, although nominal Ottoman sovereignty formally persisted until the First World War.",
+  "imagem": {
+   "alt": "Colorful historical map of the Ottoman Empire and neighboring regions, with Cyprus marked in the eastern Mediterranean.",
+   "legenda": "Map of 1867 showing Cyprus within the territorial context of the Ottoman Empire."
+  }
+ },
+ "p:cyp-independencia-divisao-atual": {
+  "rotulo": "Independence and the division of the island",
+  "regime": "presidential republic, with the northern third under Turkish military occupation since 1974",
+  "textoMdx": "Independence in 1960 brings with it a constitution of power-sharing between the Greek and Turkish-Cypriot communities of extreme complexity, which quickly proved unstable — widespread intercommunal violence, from 1963 onward, forced the Turkish-Cypriot withdrawal from the joint government institutions and the creation of segregated communal enclaves over the following decade.\n\nA coup d’état backed by the Greek military junta, in July 1974, seeking enosis imposed by force with Greece, overthrows Makarios III and serves as the justification for the Turkish military invasion that follows days later, invoking the Treaty of Guarantee of 1959 — Turkish forces permanently occupied roughly a third of the island’s north, displacing tens of thousands of people from both communities in both directions.\n\n**The “Turkish Republic of Northern Cyprus”, unilaterally proclaimed in 1983, is recognized only by Turkey itself, without broad international recognition — the UN Green Line divides the island to this day, despite successive failed reunification attempts, including the rejection of the Annan Plan in the Greek-Cypriot referendum of 2004 and the collapse of the Crans-Montana negotiations in 2017.** The Republic of Cyprus joined the European Union in 2004, although the European legal acquis remains suspended in the territory under Turkish-Cypriot control.",
+  "imagem": {
+   "alt": "Black-and-white satellite image of the Cypriot coast, showing landing craft and markings from military analysis.",
+   "legenda": "Satellite image of landing ships during the invasion of Cyprus, on 20 July 1974."
+  }
+ },
+ "p:cyp-lusignan-veneza": {
+  "rotulo": "Lusignan Kingdom and Venetian rule",
+  "regime": "Frankish-Cypriot crusader kingdom, later a colony of the Republic of Venice",
+  "textoMdx": "Richard the Lionheart sells Cyprus to the Templars and then to Guy de Lusignan, a Frankish noble who founded a dynasty and a crusader kingdom that governed the island for almost three centuries — the Kingdom of Lusignan became a significant commercial and cultural center of the eastern Mediterranean, and a refuge for Christians after the fall of the last crusader strongholds in the Levant in 1291.\n\nThe Republic of Venice takes direct control of the island in 1489, through a diplomatic maneuver involving the Cypriot queen Catherine Cornaro, a Venetian by birth — Cyprus became a strategic Venetian outpost in the eastern Mediterranean, extensively fortified against the growing Ottoman threat.",
+  "imagem": {
+   "alt": "Two faces of a darkened medieval coin, with a cross and circular inscriptions in relief.",
+   "legenda": "Coin of Guy de Lusignan minted in Cyprus between 1192 and 1194."
+  }
+ }
+}

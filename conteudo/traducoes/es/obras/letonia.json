@@ -1,0 +1,56 @@
+{
+ "o:lva-1694-biblia-glueck": {
+  "titulo": "Bíblia em letão",
+  "autor": "Ernst Glück",
+  "textoMdx": "Traducción íntegra de la Biblia al letón hecha por el pastor luterano alemán Ernst Glück en Marienburg, hoy Alūksne. Concluida en 1689, la obra se imprimió en Riga en 1694 y se considera la primera Biblia completa en letón."
+ },
+ "o:lva-1888-lacplesis": {
+  "titulo": "Lāčplēsis",
+  "autor": "Andrejs Pumpurs",
+  "textoMdx": "Epopeya en versos que reúne leyendas letonas y la lucha contra los caballeros alemanes de Livonia. Pumpurs trabajó en ella entre 1872 y 1887 y la publicó en 1888, en el apogeo del movimiento Joven Letonia, que buscaba una literatura nacional fuera de la élite báltico-alemana."
+ },
+ "o:lva-1894-latvju-dainas": {
+  "titulo": "Latvju dainas",
+  "autor": "tradición oral, registrada por Krišjānis Barons",
+  "textoMdx": "Colección de miles de cantos populares letones, organizada por Krišjānis Barons por fases de la vida. Salió en seis volúmenes entre 1894 y 1915, con textos enviados por recolectores locales, y se volvió base de la identidad nacional letona.",
+  "imagem": {
+   "alt": "Cubierta de la primera edición de Latvju dainas (1894), reunidas por Krišjānis Barons",
+   "legenda": "Cubierta de la primera edición de Latvju dainas (1894), compilada por K. Barons y H. Visendorffs."
+  }
+ },
+ "o:lva-1932-nevasca-de-almas": {
+  "titulo": "Dvēseļu putenis",
+  "autor": "Aleksandrs Grīns",
+  "textoMdx": "Novela publicada por volúmenes entre 1932 y 1934, sobre los fusileros letones de la Primera Guerra Mundial. Aleksandrs Grīns la publicó en la república independiente, cuando esa tropa ya era memoria de la guerra anterior al Estado de 1918."
+ },
+ "o:lva-1933-straumeni": {
+  "titulo": "Straumēni",
+  "autor": "Edvarts Virza",
+  "textoMdx": "Poema en prosa de 1933. Edvarts Virza describe la rutina de una hacienda patriarcal letona, en la república independiente, en contraste con la ciudad que la poesía del mismo período empezaba a tomar como tema."
+ },
+ "o:lva-1937-marcados-pela-eternidade": {
+  "titulo": "Mūžības skartie",
+  "autor": "Aleksandrs Čaks",
+  "textoMdx": "Ciclo de baladas publicado entre 1937 y 1939, sobre los fusileros letones de la Primera Guerra. Aleksandrs Čaks escribe en verso libre y con imágenes de suburbio, lejos de la hacienda que todavía ocupaba buena parte de la poesía letona."
+ },
+ "o:lva-1944-vara": {
+  "titulo": "Vara",
+  "autor": "Mārtiņš Zīverts",
+  "textoMdx": "Tragedia histórica fechada en 1944, año en que la ocupación alemana de Letonia cedía ante el regreso del Ejército Rojo. En la historia de la literatura letona, Andrups cita Vara como obra de Mārtiņš Zīverts, dramaturgo que él destaca en ese período."
+ },
+ "o:lva-1971-epifanias": {
+  "titulo": "Epifānijas",
+  "autor": "Imants Ziedonis",
+  "textoMdx": "Primer volumen de las Epifānijas, miniaturas en prosa, publicado en Riga en 1971 por Liesma. Ziedonis las escribió en una casa que levantó en el campo, en Murjāņi, en una época en que construir propiedad privada era un gesto raro en la Letonia soviética."
+ },
+ "o:lva-1972-buris": {
+  "titulo": "Būris",
+  "autor": "Alberts Bels",
+  "textoMdx": "Novela de 1972 publicada en la Letonia soviética. El título, Būris, nombra una jaula. La traducción inglesa, The Cage, salió en 1990 por la editorial Peter Owen, ya al final de la república soviética."
+ },
+ "o:lva-2015-leite-materno": {
+  "titulo": "Mātes piens",
+  "autor": "Nora Ikstena",
+  "textoMdx": "Novela de Nora Ikstena publicada en Riga por Dienas Grāmata en 2015, en la serie de libros sobre el siglo XX que Letonia preparaba para el centenario del Estado. Madre e hija alternan la narración de 1944 a 1989, y la leche que la madre se niega a dar a la hija marca la vida bajo la ocupación soviética."
+ }
+}

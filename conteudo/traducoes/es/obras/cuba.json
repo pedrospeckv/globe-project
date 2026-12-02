@@ -1,0 +1,56 @@
+{
+ "o:cub-1608-espelho-de-paciencia": {
+  "titulo": "Espejo de paciencia",
+  "autor": "Silvestre de Balboa",
+  "textoMdx": "Poema escrito en 1608 por Silvestre de Balboa, escribano del cabildo de Santa María del Puerto del Príncipe, hoy Camagüey. Suele señalarse como la primera obra literaria compuesta en Cuba, en la isla todavía organizada como colonia española."
+ },
+ "o:cub-1882-cecilia-valdes": {
+  "titulo": "Cecilia Valdés",
+  "autor": "Cirilo Villaverde",
+  "textoMdx": "Novela de Cirilo Villaverde sobre clases y razas en La Habana. Hay una versión de 1839 y la edición completa es de 1882, cuatro años antes de la abolición de la esclavitud en la isla, concluida en 1886, todavía bajo dominio español."
+ },
+ "o:cub-1891-versos-simples": {
+  "titulo": "Versos sencillos",
+  "autor": "José Martí",
+  "textoMdx": "Colección de José Martí publicada en octubre de 1891, la última que vio impresa antes de morir en Dos Ríos, el 19 de mayo de 1895. Los poemas breves hablan de una América libre, y el verso inicial pasó después a la canción Guantanamera.",
+  "imagem": {
+   "alt": "Portada de «Versos sencillos», de José Martí (Nueva York, 1891)",
+   "legenda": "Portada de «Versos sencillos» (1891)."
+  }
+ },
+ "o:cub-1930-motivos-de-son": {
+  "titulo": "Motivos de son",
+  "autor": "Nicolás Guillén",
+  "textoMdx": "Primer libro de poemas de Nicolás Guillén, publicado en 1930. Usa el habla, los cantos y el son de los cubanos negros, en La Habana de la República. En Sóngoro cosongo, de 1931, y West Indies Ltd., de 1934, el verso deja el tono pintoresco y habla de la pobreza."
+ },
+ "o:cub-1949-o-reino-deste-mundo": {
+  "titulo": "El reino de este mundo",
+  "autor": "Alejo Carpentier",
+  "textoMdx": "Novela de Alejo Carpentier publicada en México en 1949, sobre la revolución de Haití. El autor era cubano y publicaba fuera de la isla, en los años de la República, antes de la victoria revolucionaria de 1959."
+ },
+ "o:cub-1953-os-passos-perdidos": {
+  "titulo": "Los pasos perdidos",
+  "autor": "Alejo Carpentier",
+  "textoMdx": "Novela de Alejo Carpentier publicada en 1953. Se inscribe en lo real maravilloso, que el autor describió como propio de América Latina. Sale el año del asalto al cuartel Moncada, al final de la República."
+ },
+ "o:cub-1966-biografia-de-um-cimarrao": {
+  "titulo": "Biografía de un cimarrón",
+  "autor": "Miguel Barnet",
+  "textoMdx": "Testimonio de Miguel Barnet publicado en 1966, a partir del habla de Esteban Montejo, que tenía más de cien años. Narra la esclavitud en el ingenio, la huida al monte como cimarrón, la abolición y la guerra de independencia contra España."
+ },
+ "o:cub-1966-paradiso": {
+  "titulo": "Paradiso",
+  "autor": "José Lezama Lima",
+  "textoMdx": "Única novela que José Lezama Lima concluyó y publicó en vida, en 1966, siete años después de 1959. Sigue la infancia y la juventud de José Cemí en La Habana, en prosa barroca, con escenas que hacen eco de la vida del autor como joven poeta."
+ },
+ "o:cub-1967-tres-tristes-tigres": {
+  "titulo": "Tres tristes tigres",
+  "autor": "Guillermo Cabrera Infante",
+  "textoMdx": "Novela de Guillermo Cabrera Infante publicada en 1967. El título repite un trabalenguas. Es prosa cubana de la primera década revolucionaria, junto a Paradiso, de Lezama Lima, publicada el año anterior."
+ },
+ "o:cub-2009-o-homem-que-amava-os-cachorros": {
+  "titulo": "El hombre que amaba a los perros",
+  "autor": "Leonardo Padura",
+  "textoMdx": "Novela de Leonardo Padura publicada por Tusquets en 2009. En Cuba, Ediciones Unión la lanzó en 2011. Es prosa de un escritor que seguía publicando en la isla en el periodo abierto en 2008, tras décadas de novela policiaca ambientada en La Habana."
+ }
+}

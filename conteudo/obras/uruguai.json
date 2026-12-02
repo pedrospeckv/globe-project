@@ -59,7 +59,15 @@
     "fontes": [
       "cambridge-literatura-latino-americana"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/2600_cuentos_de_amor_de_locura_y_de_muerte_-_horacio_quiroga.jpg",
+      "alt": "Capa da primeira edição (Buenos Aires, 1917) de «Contos de amor, de loucura e de morte», de Horacio Quiroga",
+      "credito": "Horacio Quiroga · Wikimedia Commons",
+      "licenca": "CC BY-SA 4.0",
+      "origem": "https://commons.wikimedia.org/wiki/File:2600_cuentos_de_amor_de_locura_y_de_muerte_-_horacio_quiroga.jpg",
+      "legenda": "Capa da primeira edição (Buenos Aires, 1917) de «Contos de amor, de loucura e de morte»."
+    }
   },
   {
     "id": "ury-1971-venas-abiertas",

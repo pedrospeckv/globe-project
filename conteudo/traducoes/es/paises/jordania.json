@@ -1,0 +1,29 @@
+{
+ "p:jor-abdullah-ii-atual": {
+  "rotulo": "Reino bajo Abdalá II",
+  "regime": "monarquía constitucional",
+  "textoMdx": "Abdalá II sucede a su padre Huseín en 1999, manteniendo a Jordania como aliado occidental confiable en una región crónicamente inestable, a pesar de recursos naturales escasos y de la dependencia de la ayuda externa.\n\n**Jordania absorbe sucesivas oleadas masivas de refugiados desproporcionadas a su tamaño — iraquíes tras la invasión estadounidense de 2003 y, sobre todo, sirios después de 2011, con el campo de Zaatari convirtiéndose en uno de los mayores asentamientos de refugiados del mundo** — presión demográfica y económica que puso a prueba repetidamente la capacidad y la estabilidad del pequeño reino.\n\n**La guerra en Gaza, iniciada en 2023, genera tensión interna entre la política exterior moderada de la monarquía — que preserva el tratado de paz con Israel — y la opinión pública jordana, en buena proporción de origen palestino y solidaria con la causa palestina** — un equilibrio delicado que Abdalá II ha navegado como una de las pruebas más exigentes de su reinado.",
+  "imagem": {
+   "alt": "Vista aérea del campo de refugiados de Za'atari, formado por extensas filas de tiendas y refugios en el desierto.",
+   "legenda": "El campo de Za'atari en 2013 evidencia el impacto de la guerra siria sobre Jordania durante el reinado de Abdalá II."
+  }
+ },
+ "p:jor-emirado-transjordania-mandato": {
+  "rotulo": "Emirato de Transjordania bajo el Mandato Británico",
+  "regime": "emirato autónomo dentro del mandato británico de Palestina",
+  "textoMdx": "Gran Bretaña instala al príncipe hachemita Abdalá como emir de Transjordania en 1921, un territorio desértico de población escasa, administrado con relativa autonomía respecto al mandato británico de Palestina propiamente dicho, del que formalmente formaba parte al inicio.\n\n**La Legión Árabe, fuerza militar entrenada y comandada por oficiales británicos, en especial el legendario John Bagot Glubb — conocido como Glubb Pachá —, se convirtió en la institución más sólida y disciplinada del joven Estado**, base sobre la cual la monarquía hachemita construyó legitimidad y capacidad de gobierno.",
+  "imagem": {
+   "alt": "Grupo de autoridades en el aeródromo de Amán, con T. E. Lawrence, Herbert Samuel y el emir Abdalá en primer plano.",
+   "legenda": "El emir Abdalá aparece en Amán con Herbert Samuel y T. E. Lawrence en abril de 1921, al inicio de Transjordania."
+  }
+ },
+ "p:jor-reino-hachemita-abdullah-hussein": {
+  "rotulo": "Reino Hachemita bajo Abdalá I y Huseín",
+  "regime": "monarquía constitucional hachemita",
+  "textoMdx": "La independencia plena, obtenida en 1946, es seguida rápidamente por la guerra árabe-israelí de 1948, en la que Transjordania ocupa y luego anexa formalmente Cisjordania, incluido Jerusalén Oriental — único Estado árabe que formalizó la anexión de un territorio conquistado, reconocida internacionalmente solo por el Reino Unido y Pakistán.\n\n**El rey Abdalá I es asesinado en 1951 por un nacionalista palestino, en el complejo de la Mezquita de Al-Aqsa en Jerusalén, resentido por negociaciones percibidas como excesivamente conciliadoras con Israel** — su nieto Huseín, que asumió el trono en 1953 siendo todavía joven, gobernó durante casi medio siglo en medio de una turbulencia regional constante.\n\nLa derrota árabe en la Guerra de los Seis Días, en 1967, cuesta a Jordania el control de Cisjordania, ocupada por Israel — pérdida territorial que Jordania solo reconoció formalmente, renunciando a cualquier reivindicación, en 1988, a favor de un eventual Estado palestino propio.\n\nEl conflicto de Septiembre Negro, en 1970, enfrenta al Ejército jordano con las fuerzas de la OLP, que operaban con creciente autonomía militar dentro del territorio — combates que expulsan a la dirigencia palestina al Líbano, y que Huseín consolidó décadas después firmando un tratado de paz formal con Israel en 1994, el segundo Estado árabe en hacerlo.",
+  "imagem": {
+   "alt": "Yitzhak Rabin y el rey Huseín firman un acuerdo en mesas colocadas una junto a otra, observados por Bill Clinton.",
+   "legenda": "El rey Huseín y Yitzhak Rabin formalizan en Washington, en 1994, el acuerdo que abrió el camino a la paz entre Jordania e Israel."
+  }
+ }
+}

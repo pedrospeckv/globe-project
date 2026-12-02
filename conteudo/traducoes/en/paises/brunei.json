@@ -1,0 +1,29 @@
+{
+ "p:brn-imperio-bruneano": {
+  "rotulo": "Sultanate of Brunei",
+  "regime": "Islamic sultanate, regional maritime power at its height",
+  "textoMdx": "The Sultanate of Brunei converts to Islam around the fifteenth century and reaches its territorial peak under Sultan Bolkiah, at the start of the sixteenth century, controlling much of the coast of Borneo and parts of the Philippine archipelago. Pre-Spanish Manila itself, then called Kota Seludong, served as a Bruneian vassal trading post before the Spanish conquest.\n\n**Brunei's decline, from the late sixteenth century, combines growing piracy, internal succession disputes and mounting European commercial pressure, progressively reducing both the territory and the regional influence of the sultanate over two and a half centuries.**\n\n**James Brooke, a British adventurer, receives the territory of Sarawak as a reward for helping suppress a local rebellion in 1841, becoming the first of the \"White Rajahs\" who ruled Sarawak as a dynasty of their own for a century. That cession marks the start of successive territorial losses that reduced Brunei to a tiny fraction of its former domain, including the further loss of northern Borneo to a British trading company in 1881.**",
+  "imagem": {
+   "alt": "Engraving of British officers and Bruneian dignitaries gathered around a table during a signing ceremony.",
+   "legenda": "Signing of the Treaty of Labuan on December 18, 1846, which transferred the island of Labuan from Brunei to the United Kingdom."
+  }
+ },
+ "p:brn-independencia-hassanal-bolkiah": {
+  "rotulo": "Independent Brunei under Sultan Hassanal Bolkiah",
+  "regime": "absolute Islamic monarchy, financed by vast oil and natural gas reserves",
+  "textoMdx": "Full independence, obtained in January 1984, preserves an absolute monarchy under Sultan Hassanal Bolkiah, who had already governed since 1967 and became, over the following decades, one of the wealthiest monarchs in the world and one of the heads of state with the longest uninterrupted time in power.\n\nPer capita oil wealth allows the Bruneian state to finance an extensive welfare system without income tax, with free education and health care and widespread subsidies, maintaining a social stability that contrasts with the almost complete absence of political freedoms.\n\n**The implementation of a penal code based on Islamic sharia, announced in 2014 and expanded in 2019 to include penalties such as stoning for adultery and homosexuality, provokes a broad international boycott, including by celebrities and Western companies**, pressure that led the sultan himself to declare a de facto moratorium on the death penalty, while keeping the legislation formally in force.",
+  "imagem": {
+   "alt": "Official photograph of Hassanal Bolkiah and Saleha alongside King Carl XVI Gustaf, Queen Silvia and Prince Al-Muhtadee Billah.",
+   "legenda": "The Bruneian royal family receives the king and queen of Sweden on a state visit, in 2004."
+  }
+ },
+ "p:brn-protetorado-britanico": {
+  "rotulo": "British Protectorate",
+  "regime": "British protectorate, with the sultanate preserved under residential supervision",
+  "textoMdx": "The British protectorate, accepted in 1888 in the face of the threat of total dissolution of what remained of the territory, preserves the existence of the sultanate as a distinct entity, although under increasing British residential supervision from 1906 onward.\n\n**The discovery of oil at the Seria field in 1929 radically transformed the finances of the small sultanate over the following decades**, although the full economic benefits only materialized after the Second World War and the Japanese occupation, which briefly interrupted production.\n\n**The Brunei Revolt of 1962, led by the Brunei People's Party against the proposal to join the newly formed Federation of Malaysia and against the absolute monarchy, is crushed with British military support**, an episode that consolidated Brunei's decision to remain outside the Malayan federation and to pursue its own political path toward full independence.",
+  "imagem": {
+   "alt": "Two-tone Bruneian postage stamp, 10 cents, showing a riverside scene of houses on stilts and a canoe.",
+   "legenda": "Stamp of Brunei issued in 1907, during the British protectorate."
+  }
+ }
+}

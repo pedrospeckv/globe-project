@@ -1,0 +1,56 @@
+{
+ "p:hrv-estado-independente": {
+  "rotulo": "Estado Independiente de Croacia bajo los ustacha",
+  "regime": "Estado títere fascista de partido único, bajo protección militar del Eje",
+  "textoMdx": "La proclamación del Estado Independiente de Croacia, días después de la invasión del Eje en abril de 1941, entrega el poder a Ante Pavelić y al movimiento ustacha, minoritario incluso entre los nacionalistas croatas hasta entonces, pero favorecido por Alemania e Italia como instrumento de control sobre un territorio que incluía toda la actual Bosnia-Herzegovina.\n\n**El régimen ustacha lleva adelante una campaña de exterminio contra la minoría serbia, además de judíos y gitanos, a través de una red de campos de concentración — el más notorio en Jasenovac.** Las estimaciones historiográficas sobre el número de víctimas serbias varían ampliamente, de decenas de miles a varios cientos de miles. Esa disputa numérica persistió como fuente de tensión política entre serbios y croatas décadas después, incluso durante las guerras yugoslavas de los años 1990.\n\n**La resistencia partisana comunista, liderada por el croata Josip Broz Tito, gana fuerza creciente en el territorio croata a partir de 1943**, atrayendo tanto a croatas como a serbios locales horrorizados por la violencia ustacha, y emerge como fuerza dominante en la liberación del territorio en 1945. Esa victoria permitió a Tito reconstruir Yugoslavia como federación, con Croacia entre sus repúblicas constituyentes.",
+  "imagem": {
+   "alt": "Ante Pavelić habla rodeado de jóvenes uniformados del movimiento ustacha.",
+   "legenda": "Ante Pavelić habla ante la Juventud Ustacha en Zagreb en septiembre de 1941."
+  }
+ },
+ "p:hrv-independencia-consolidacao": {
+  "rotulo": "Independencia, Guerra de la Patria y consolidación democrática",
+  "regime": "república parlamentaria",
+  "textoMdx": "La declaración de independencia croata, en junio de 1991, desencadena una guerra inmediata contra el Ejército Popular Yugoslavo, cada vez más controlado desde Belgrado, y contra fuerzas serbias locales que proclaman su propia \"República Serbia de Krajina\" en territorio croata. Croacia llamó a ese conflicto Guerra de la Patria; estuvo marcado por el devastador sitio de Vukovar en 1991 y por el bombardeo de Dubrovnik, ciudad histórica sin valor militar significativo.\n\n**La Operación Tormenta, en agosto de 1995, recupera la Krajina en pocos días y provoca el éxodo de prácticamente toda la población serbia de la región** — operación que Croacia celebra como victoria decisiva de la guerra de independencia, y que organizaciones de derechos humanos y el Tribunal de La Haya investigaron por crímenes cometidos contra civiles serbios en fuga, aunque el general croata responsable fue finalmente absuelto en apelación.\n\n**La muerte de Tuđman, en 1999, y la derrota electoral de su partido al año siguiente abren el camino a reformas democráticas y a un acercamiento europeo más decidido.** La cooperación con el Tribunal de La Haya, incluida la entrega de generales croatas acusados, se convierte en condición central para avanzar en las negociaciones de adhesión.\n\n**Croacia ingresa en la Unión Europea en 2013, la adhesión más reciente hasta hoy, y en la zona del euro en 2023**, completando una trayectoria de dos décadas desde el fin de la guerra. Pero el país sigue lidiando con las consecuencias demográficas del éxodo serbio de 1995 y con tensiones periódicas en la relación con Serbia por la memoria de la guerra.",
+  "imagem": {
+   "alt": "Bandera yugoslava desgarrada permanece entre edificios destruidos y escombros en Vukovar.",
+   "legenda": "Vukovar aparece devastada en noviembre de 1991, tras el sitio durante la guerra de independencia croata."
+  }
+ },
+ "p:hrv-iugoslavia-socialista": {
+  "rotulo": "República socialista dentro de la Yugoslavia de Tito",
+  "regime": "república socialista federativa, de partido único",
+  "textoMdx": "Croacia se convierte en la segunda república más grande de la Yugoslavia federal, con una significativa minoría serbia concentrada en la región de la Krajina — herencia directa del asentamiento militar de los Habsburgo contra los otomanos, siglos antes — que se volvió decisiva en la guerra de independencia de los años 1990.\n\n**La Primavera Croata de 1971, movimiento por mayor autonomía cultural y económica dentro de la federación, es reprimida por Tito, que purga la dirigencia del partido croata.** La constitución de 1974, paradójicamente, amplió la autonomía de las repúblicas yugoslavas en general, incluidos mecanismos que décadas después facilitaron la propia secesión croata.\n\n**La muerte de Tito, en 1980, retira la figura que conciliaba las tensiones nacionales yugoslavas por medio de su autoridad personal, y la crisis económica de los años 1980 profundiza el descontento.** El ascenso de Franjo Tuđman y de la Unión Democrática Croata, con una plataforma nacionalista que recuperaba abiertamente símbolos del período del Estado Independiente, alarma a la minoría serbia local. Esta organiza su propia autonomía armada en la Krajina incluso antes de la declaración formal de independencia croata.",
+  "imagem": {
+   "alt": "Portada del diario Večernji list con titulares y retratos de dirigentes comunistas croatas.",
+   "legenda": "La edición del 13 de diciembre de 1971 anuncia las renuncias de la dirigencia comunista croata tras la represión de la Primavera Croata."
+  }
+ },
+ "p:hrv-reino-iugoslavia": {
+  "rotulo": "Croacia en el Reino de Yugoslavia",
+  "regime": "provincia dentro de una monarquía centralizada serbia",
+  "textoMdx": "Croacia ingresa en el nuevo reino yugoslavo como la región económicamente más desarrollada, pero políticamente subordinada a una estructura centralizada que la dirigencia política croata, encabezada por el Partido Campesino de Stjepan Radić, considera dominación serbia disfrazada de unidad eslava del sur.\n\n**El asesinato de Radić y otros diputados croatas en el parlamento de Belgrado, en 1928, radicaliza definitivamente el movimiento nacional croata.** La dictadura real que sigue en 1929 suprime aún más la autonomía croata, alimentando tanto al movimiento moderado del Partido Campesino, que buscaba un acuerdo negociado, como a la organización terrorista ustacha, fundada en el exilio por Ante Pavelić con apoyo de la Italia fascista y de la Hungría revisionista.\n\n**El Acuerdo Cvetković-Maček, de agosto de 1939, crea finalmente una banovina croata autónoma dentro de Yugoslavia** — concesión tardía que satisface en parte las demandas moderadas croatas, pero llega pocos meses antes de que la Segunda Guerra Mundial vuelva irrelevante cualquier arreglo interno yugoslavo, con la invasión del Eje en abril de 1941 desmantelando el Estado por completo.",
+  "imagem": {
+   "alt": "Stjepan Radić está sentado en el centro de un grupo de hombres reunidos al aire libre.",
+   "legenda": "Stjepan Radić visita Cernik en mayo de 1926, dos años antes de ser baleado en el parlamento yugoslavo."
+  }
+ },
+ "p:hrv-reino-medieval": {
+  "rotulo": "Reino medieval de Croacia",
+  "regime": "monarquía medieval independiente",
+  "textoMdx": "La coronación de Tomislav como rey, hacia 925, reconocida por una carta papal, marca la unificación de los antiguos principados croatas de Panonia y Dalmacia en un solo reino — uno de los primeros reinos eslavos reconocidos por la cristiandad occidental, situado en la frontera entre las esferas de influencia bizantina y franca.\n\n**El reino croata medieval mantiene su independencia durante casi dos siglos**, período en que consolida instituciones propias, acuñación de moneda y relaciones diplomáticas con el papado y con Venecia. Disputa con la República de Venecia el control de las ciudades costeras dálmatas, rival comercial que se convirtió en presencia permanente en la costa croata durante los siglos siguientes.\n\n**La muerte del rey Zvonimir, en 1089, sin heredero claro, sumerge al reino en una crisis sucesoria que la vecina Hungría aprovecha.** El rey húngaro Ladislao I invade y ocupa parte del territorio croata, y su sucesor Colomán formaliza, en 1102, una unión personal entre las coronas húngara y croata mediante el acuerdo conocido como Pacta Conventa — que la historiografía croata posterior interpretó como unión entre iguales, y la húngara, como sometimiento.",
+  "imagem": {
+   "alt": "Placa de piedra clara con líneas de inscripción medieval en alfabeto glagolítico.",
+   "legenda": "La placa de Baška, producida hacia 1100, registra en glagolítico el nombre del rey croata Zvonimir."
+  }
+ },
+ "p:hrv-uniao-hungria-habsburgo": {
+  "rotulo": "Unión con Hungría y luego los Habsburgo",
+  "regime": "reino en unión personal con Hungría, luego territorio de la corona de los Habsburgo dentro de Austria-Hungría",
+  "textoMdx": "La unión con Hungría, aunque conserva nominalmente instituciones croatas propias — la asamblea llamada Sabor y el título de ban como gobernador —, subordina progresivamente a Croacia a las decisiones tomadas en Budapest, relación que se tensa a lo largo de los siglos siguientes sin llegar a romperse del todo hasta 1918.\n\n**El avance otomano en el siglo XVI reduce el territorio croata efectivamente controlado**, lo que obliga a la nobleza croata a buscar protección de los Habsburgo austriacos, que asumen la corona húngaro-croata en 1527. La frontera militar organizada por los Habsburgo contra los otomanos, poblada por colonos serbios refugiados con privilegios militares especiales, creó un enclave serbio persistente en territorio croata, que generó tensiones étnicas siglos después.\n\n**El Compromiso croata-húngaro de 1868, siguiendo el modelo del acuerdo austrohúngaro del año anterior, concede a Croacia una autonomía interna limitada dentro del Reino de Hungría** — arreglo insatisfactorio que alimenta un movimiento nacional croata creciente, articulado por figuras como el obispo Josip Juraj Strossmayer, que promueve el ideal de unidad eslava del sur como alternativa a la subordinación húngara.\n\n**La disolución de Austria-Hungría, en octubre de 1918, permite al Sabor croata declarar la unión con Serbia y Eslovenia**, formando el efímero Estado de los eslovenos, croatas y serbios antes de su rápida fusión, en diciembre del mismo año, con el Reino dirigido por la dinastía serbia — decisión tomada bajo presión de amenazas territoriales italianas que la historiografía croata posterior recordó como precipitada y mal negociada.",
+  "imagem": {
+   "alt": "Pintura que muestra a diputados reunidos en el parlamento croata, en una sala ornamentada.",
+   "legenda": "Pintura de 1885 que representa la sesión del Sabor croata de 1848 bajo dominio de los Habsburgo."
+  }
+ }
+}

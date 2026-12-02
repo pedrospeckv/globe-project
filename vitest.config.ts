@@ -22,6 +22,7 @@ export default defineConfig({
      * teste, é do banco todo dividir a mesma máquina.
      */
     testTimeout: 15000,
+    setupFiles: ["./vitest.setup.ts"],
     include: [
       "lib/**/*.test.ts",
       "scripts/**/*.test.ts",

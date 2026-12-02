@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { geoPath, geoGraticule10 } from "d3-geo";
 import { criarProjecao } from "@/lib/geo/projecao";
 import type { PaisFeature } from "@/lib/geo/mundo";
@@ -8,6 +8,8 @@ import { precisaoBaixa, type Fatia, type FatiaFeature } from "@/lib/geo/fatias";
 import { TRACO, TRACO_CLARO, corDoBalde, semCorPropria } from "@/lib/geo/cores";
 import type { GeoPermissibleObjects } from "d3-geo";
 import { areaNaTela, resumirFatia } from "@/lib/geo/rotulos";
+import { corNoTema, temaDoEstilo, type NomeDoEstilo, type Tema } from "@/lib/geo/estilos";
+import { carregarRasters, plataforma, type Rasters } from "@/lib/geo/rasters";
 
 interface Props {
   fundo: PaisFeature[];
@@ -25,6 +27,8 @@ interface Props {
   deslocamento?: [number, number];
   /** Tema claro da página: oceano claro, cores claras e traço branco. */
   claro?: boolean;
+  /** Estilo visual em comparação (protótipo). Ver `lib/geo/estilos.ts`. */
+  estilo?: NomeDoEstilo;
 }
 
 /**
@@ -80,22 +84,159 @@ export function pintarFeicoes(
   semCor: ReadonlySet<string>,
   tracejado: boolean,
   claro = false,
-  escalaTraco = 1
+  escalaTraco = 1,
+  tema?: Tema
 ) {
   const grupos = agruparPorCor(feicoes, cores, semCor);
   // Ordem crescente de balde: o desenho não pode depender da ordem em
   // que os polígonos aparecem no arquivo.
-  for (const balde of [...grupos.keys()].sort((a, b) => a - b)) {
+  const baldes = [...grupos.keys()].sort((a, b) => a - b);
+  if (!tema) {
+    for (const balde of baldes) {
+      ctx.beginPath();
+      for (const f of grupos.get(balde)!) path(f);
+      ctx.fillStyle = corDoBalde(balde === ANONIMO ? undefined : balde, claro);
+      ctx.fill();
+      if (tracejado) ctx.setLineDash([2 * escalaTraco, 2 * escalaTraco]);
+      ctx.strokeStyle = claro ? TRACO_CLARO : TRACO;
+      ctx.lineWidth = 0.5 * escalaTraco;
+      ctx.stroke();
+      if (tracejado) ctx.setLineDash([]);
+    }
+    return;
+  }
+  for (const balde of baldes) {
+    const b = balde === ANONIMO ? undefined : balde;
     ctx.beginPath();
     for (const f of grupos.get(balde)!) path(f);
-    ctx.fillStyle = corDoBalde(balde === ANONIMO ? undefined : balde, claro);
-    ctx.fill();
-    if (tracejado) ctx.setLineDash([2 * escalaTraco, 2 * escalaTraco]);
-    ctx.strokeStyle = claro ? TRACO_CLARO : TRACO;
-    ctx.lineWidth = 0.5 * escalaTraco;
-    ctx.stroke();
-    if (tracejado) ctx.setLineDash([]);
+    if (tema.faixa) {
+      /*
+       * Faixa interna: papel por baixo, e a cor só junto à fronteira. O traço
+       * largo recortado pelo próprio polígono deixa apenas a metade de dentro.
+       */
+      ctx.fillStyle = b === undefined ? tema.neutro : tema.faixa.base;
+      ctx.fill();
+      if (b !== undefined) {
+        ctx.save();
+        ctx.clip();
+        ctx.strokeStyle = tema.faixa.cor(b);
+        ctx.lineWidth = tema.faixa.largura * 2 * escalaTraco;
+        ctx.globalAlpha = 0.9;
+        ctx.stroke();
+        ctx.lineWidth = tema.faixa.largura * 6 * escalaTraco;
+        ctx.globalAlpha = 0.14;
+        ctx.stroke();
+        ctx.restore();
+      }
+    } else {
+      ctx.fillStyle = corNoTema(tema, b);
+      ctx.fill();
+    }
   }
+  /* Fronteiras depois de todo o preenchimento, para a faixa de um não cobrir a linha do outro. */
+  for (const balde of baldes) {
+    ctx.beginPath();
+    for (const f of grupos.get(balde)!) path(f);
+    /* Incerteza dita pela opacidade, não pelo tracejado: ver `conjecturalContinuo`. */
+    const continuo = tracejado && tema.conjecturalContinuo;
+    if (tracejado && !continuo) ctx.setLineDash([2 * escalaTraco, 2 * escalaTraco]);
+    ctx.globalAlpha = continuo ? 0.42 : 1;
+    if (tema.brilhoTraco && !continuo) {
+      ctx.strokeStyle = tema.brilhoTraco;
+      ctx.lineWidth = 3 * escalaTraco;
+      ctx.stroke();
+    }
+    ctx.strokeStyle = tema.traco;
+    ctx.lineWidth = tema.larguraTraco * escalaTraco;
+    ctx.stroke();
+    ctx.globalAlpha = 1;
+    if (tracejado && !continuo) ctx.setLineDash([]);
+  }
+}
+
+/**
+ * Mar do estilo: linhas d'água gravadas (passos discretos) ou plataforma
+ * continental (degradê). Pinta ANTES da terra, que cobre a metade de dentro.
+ */
+export function pintarCosta(
+  ctx: CanvasRenderingContext2D,
+  path: (o: GeoPermissibleObjects) => unknown,
+  terra: readonly GeoPermissibleObjects[],
+  tema: Tema,
+  escala = 1
+) {
+  if (!tema.costa) return;
+  const { cor, passos, espaco, suave } = tema.costa;
+  ctx.save();
+  ctx.lineJoin = "round";
+  ctx.beginPath();
+  for (const f of terra) path(f);
+  for (let i = passos; i >= 1; i--) {
+    const d = i * espaco * escala;
+    if (suave) {
+      ctx.strokeStyle = cor;
+      ctx.lineWidth = d * 2;
+      ctx.stroke();
+    } else {
+      ctx.strokeStyle = cor;
+      ctx.lineWidth = d * 2 + 0.6 * escala;
+      ctx.stroke();
+      ctx.strokeStyle = tema.oceano;
+      ctx.lineWidth = d * 2 - 0.6 * escala;
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
+
+/** Retângulo, em pixels do canvas, onde cabe o mundo inteiro em equirretangular. */
+export type Moldura = { x: number; y: number; w: number; h: number };
+
+/** Plataforma continental: pinta ANTES da terra, sobre o oceano. */
+export function pintarPlataforma(ctx: CanvasRenderingContext2D, r: Rasters, tema: Tema, m: Moldura) {
+  if (!tema.profundidade) return;
+  const camada = plataforma(r.profundidade, tema.profundidade.raso, tema.profundidade.alfa);
+  if (camada) ctx.drawImage(camada, m.x, m.y, m.w, m.h);
+}
+
+/** Sombreado de encosta: pinta DEPOIS da terra. 128 é neutro em `soft-light`, então o mar não muda. */
+export function pintarSombreado(ctx: CanvasRenderingContext2D, r: Rasters, tema: Tema, m: Moldura) {
+  if (!tema.sombreado) return;
+  ctx.save();
+  ctx.globalCompositeOperation = "soft-light";
+  ctx.globalAlpha = tema.sombreado;
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(r.sombreado, m.x, m.y, m.w, m.h);
+  ctx.restore();
+}
+
+let ruido: HTMLCanvasElement | null = null;
+/** Granulado de papel ou filme: ruído cinza fixo, repetido. */
+export function pintarGranulado(ctx: CanvasRenderingContext2D, w: number, h: number, forca: number) {
+  if (forca <= 0) return;
+  if (!ruido) {
+    ruido = document.createElement("canvas");
+    ruido.width = ruido.height = 256;
+    const c = ruido.getContext("2d");
+    if (!c) return;
+    const img = c.createImageData(256, 256);
+    let x = 1234567;
+    for (let i = 0; i < img.data.length; i += 4) {
+      x = (Math.imul(x, 1103515245) + 12345) >>> 0;
+      const v = x >>> 24;
+      img.data[i] = img.data[i + 1] = img.data[i + 2] = v;
+      img.data[i + 3] = 255;
+    }
+    c.putImageData(img, 0, 0);
+  }
+  const padrao = ctx.createPattern(ruido, "repeat");
+  if (!padrao) return;
+  ctx.save();
+  ctx.globalAlpha = forca;
+  ctx.globalCompositeOperation = "overlay";
+  ctx.fillStyle = padrao;
+  ctx.fillRect(0, 0, w, h);
+  ctx.restore();
 }
 
 /**
@@ -116,8 +257,22 @@ export function GlobeCanvas({
   zoom = 1,
   deslocamento = [0, 0],
   claro = false,
+  estilo = "atual",
 }: Props) {
   const ref = useRef<HTMLCanvasElement>(null);
+  const [rasters, setRasters] = useState<Rasters | null>(null);
+  const temaPedido = estilo === "atual" ? undefined : temaDoEstilo(estilo, claro);
+  const querRasters = !!(temaPedido?.sombreado || temaPedido?.profundidade);
+  useEffect(() => {
+    if (!querRasters) return;
+    let vivo = true;
+    carregarRasters()
+      .then((r) => vivo && setRasters(r))
+      .catch(() => {});
+    return () => {
+      vivo = false;
+    };
+  }, [querRasters]);
 
   useEffect(() => {
     const canvas = ref.current;
@@ -143,10 +298,12 @@ export function GlobeCanvas({
     });
     const path = geoPath(projecao, ctx);
 
+    const tema = estilo === "atual" ? undefined : temaDoEstilo(estilo, claro);
+
     // Contorno do planeta
     ctx.beginPath();
     path({ type: "Sphere" });
-    ctx.fillStyle = claro ? "#c6d5e3" : "#0b1220";
+    ctx.fillStyle = tema ? tema.oceano : claro ? "#c6d5e3" : "#0b1220";
     ctx.fill();
     ctx.strokeStyle = claro ? "#a9bccd" : "#1e293b";
     ctx.lineWidth = 1;
@@ -155,11 +312,31 @@ export function GlobeCanvas({
     // Malha de meridianos e paralelos
     ctx.beginPath();
     path(geoGraticule10());
-    ctx.strokeStyle = claro ? "#9fb3c6" : "#1e293b";
+    ctx.strokeStyle = tema ? tema.graticula : claro ? "#9fb3c6" : "#1e293b";
     ctx.lineWidth = 0.5;
-    ctx.globalAlpha = 0.6;
+    ctx.globalAlpha = tema ? 1 : 0.6;
     ctx.stroke();
     ctx.globalAlpha = 1;
+
+    /*
+     * O raster só no mapa: no globo 2D a projeção é ortográfica e não linear em
+     * longitude e latitude (e o globo parado já é o 3D, que tem relevo próprio).
+     */
+    let moldura: Moldura | null = null;
+    if (tema && rasters && alpha >= ACHATADO) {
+      const a = projecao([-179.9999, 89.9999]);
+      const b = projecao([179.9999, -89.9999]);
+      if (a && b) moldura = { x: a[0], y: a[1], w: b[0] - a[0], h: b[1] - a[1] };
+    }
+    if (tema) {
+      ctx.save();
+      ctx.beginPath();
+      path({ type: "Sphere" });
+      ctx.clip();
+      if (moldura && rasters) pintarPlataforma(ctx, rasters, tema, moldura);
+      pintarCosta(ctx, path, fatia?.feicoes ?? fundo, tema);
+      ctx.restore();
+    }
 
     if (fatia) {
       /*
@@ -207,8 +384,8 @@ export function GlobeCanvas({
         }
       }
 
-      pintarFeicoes(ctx, path, firmes, fatia.cores, semCor, false, claro);
-      pintarFeicoes(ctx, path, conjecturais, fatia.cores, semCor, true, claro);
+      pintarFeicoes(ctx, path, firmes, fatia.cores, semCor, false, claro, 1, tema);
+      pintarFeicoes(ctx, path, conjecturais, fatia.cores, semCor, true, claro, 1, tema);
     } else {
       // Sem fatia carregada ainda: os países de hoje seguram o lugar.
       ctx.beginPath();
@@ -219,7 +396,9 @@ export function GlobeCanvas({
       ctx.lineWidth = 0.5;
       ctx.stroke();
     }
-  }, [fundo, fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro]);
+    if (tema && moldura && rasters) pintarSombreado(ctx, rasters, tema, moldura);
+    if (tema) pintarGranulado(ctx, largura, altura, tema.granulado);
+  }, [fundo, fatia, largura, altura, alpha, rotacao, zoom, deslocamento, claro, estilo, rasters]);
 
   return <canvas ref={ref} className="absolute inset-0" />;
 }

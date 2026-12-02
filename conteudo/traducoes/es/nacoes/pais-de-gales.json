@@ -1,0 +1,13 @@
+{
+ "n:pais-de-gales": {
+  "nome": "Gales",
+  "abertura": "Conquistado entre 1277 y 1283, incorporado por ley en 1536, y la única de las naciones británicas cuya distinción descansó durante siglos no en instituciones propias —no las tenía— sino en la lengua. Gales atravesó cuatrocientos años sin derecho, iglesia ni parlamento separados, y siguió siendo galés porque siguió hablando galés. Por eso la política lingüística es el hilo central del país, y no un capítulo aparte de él.",
+  "reconhecimento": {
+   "textoMdx": "La ley creó la Asamblea Nacional de Gales con **poderes solo delegados**: recibía las competencias que la ley enumerara, una por una, y no podía legislar en materia primaria. El referéndum que la autorizó, en septiembre de 1997, salió por un margen de cerca de medio punto: 50,3 % contra 49,7 %, con la mitad del electorado en casa.\n\nLa equiparación con el modelo escocés llegó por etapas y tardó. La Wales Act 2017 colocó a Gales en el mismo modelo de poderes reservados que Escocia tenía desde el principio, y la Senedd and Elections (Wales) Act 2020 dio a la cámara un nombre galés oficial, en pie de igualdad con el inglés.\n\nDos naciones reconocidas el mismo año, por el mismo gobierno, tardaron diecinueve años en llegar al mismo grado de autogobierno. El atlas guarda esa distancia en un campo propio porque es el hecho institucional más informativo de las dos entradas, y un «tiene parlamento» las igualaría falsamente."
+  },
+  "legislatura": {
+   "nome": "Senedd Cymru — Parlamento galés",
+   "nota": "Nació en 1999 como Asamblea Nacional, con poderes delegados y sin legislación primaria. Solo llegó al modelo de poderes reservados con la ley de 2017, y al nombre actual con la de 2020."
+  }
+ }
+}

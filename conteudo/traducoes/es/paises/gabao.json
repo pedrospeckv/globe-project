@@ -1,0 +1,29 @@
+{
+ "p:gab-dinastia-bongo": {
+  "rotulo": "Dinastía Bongo",
+  "regime": "república presidencialista bajo dominio personal y luego dinástico prolongado, financiado por riqueza petrolera",
+  "textoMdx": "Omar Bongo asume la presidencia en 1967, tras la muerte de M'ba, y gobernó ininterrumpidamente durante 41 años — uno de los reinados más largos de cualquier jefe de Estado en la historia política moderna mundial.\n\nEl descubrimiento de petróleo en los años 1970 transforma al pequeño Gabón en una de las economías de mayor renta per cápita de toda África, riqueza que, sin embargo, permaneció extremadamente concentrada entre la élite política cercana a Bongo — el \"Caso Elf\", escándalo de corrupción que involucró pagos de la petrolera francesa Elf Aquitaine a líderes africanos, incluido el propio Bongo, expuso décadas después la extensión de esa red de patronazgo franco-africana.\n\nBongo muere en 2009, sucedido por su hijo Ali Bongo mediante una elección ampliamente impugnada — perpetuando un dominio dinástico que se extendió por elecciones adicionales igualmente disputadas en 2016 y 2023, incluso después de que Ali Bongo sufriera un derrame debilitante en 2018 que levantó serias dudas sobre su capacidad de gobernar.",
+  "imagem": {
+   "alt": "Omar Bongo y su esposa caminan junto a la reina Juliana y el príncipe Bernhard de los Países Bajos.",
+   "legenda": "Omar Bongo durante una visita al palacio Soestdijk en 1973, seis años después de asumir la presidencia de Gabón."
+  }
+ },
+ "p:gab-golpe-militar-atual": {
+  "rotulo": "Golpe militar y la transición",
+  "regime": "gobierno militar de transición",
+  "textoMdx": "El golpe militar de agosto de 2023, desencadenado inmediatamente después del anuncio de la controvertida reelección de Ali Bongo, pone fin a 56 años de dominio ininterrumpido de la familia Bongo sobre Gabón.\n\nEl general Brice Oligui Nguema, líder de la junta — y, de forma reveladora de las dinámicas de poder gabonesas, primo de la familia Bongo por parte materna —, promete una transición de regreso al gobierno civil constitucional, aunque el cronograma y la sustancia exacta de esa transición sigan, en el momento presente, inciertos.\n\nEl golpe gabonés se inscribió en una ola más amplia de rupturas militares que alcanzó a diversos Estados de África Occidental y Central a lo largo de los años 2020, aunque Gabón, a diferencia de Malí, Níger y Burkina Faso, no rompió de forma comparable con las asociaciones occidentales tradicionales ni se acercó a Rusia.",
+  "imagem": {
+   "alt": "Retrato de Brice Oligui Nguema con traje oscuro, corbata azul y gafas, frente a banderas desenfocadas.",
+   "legenda": "Brice Oligui Nguema en 2024, durante el gobierno de transición establecido tras el golpe de 2023."
+  }
+ },
+ "p:gab-libreville-colonizacao-francesa": {
+  "rotulo": "Libreville y la colonización francesa",
+  "regime": "puesto naval francés, luego colonia integrada en África Ecuatorial Francesa",
+  "textoMdx": "Francia establece presencia naval en el estuario del Gabón a partir de 1839, y funda Libreville en 1849 como asentamiento para esclavizados liberados de barcos negreros interceptados — haciéndose eco, a menor escala, de la lógica fundacional de Freetown y Monrovia en otras partes de la costa africana.\n\n**La colonia de Gabón, integrada en África Ecuatorial Francesa, recibe un desarrollo colonial relativamente modesto, con una economía basada principalmente en la extracción maderera y, más tarde, en recursos minerales** — la independencia se obtuvo en agosto de 1960 bajo Léon M'ba, con relaciones estrechas y mantenidas con la antigua metrópoli francesa.",
+  "imagem": {
+   "alt": "Postal antigua con una calle de tierra, casas coloniales y vegetación junto al muelle de Libreville.",
+   "legenda": "Vista del lado izquierdo del muelle de Libreville hacia 1900, durante la colonización francesa."
+  }
+ }
+}

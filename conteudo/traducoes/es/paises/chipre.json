@@ -1,0 +1,47 @@
+{
+ "p:cyp-bizancio": {
+  "rotulo": "Chipre bizantino",
+  "regime": "provincia del Imperio bizantino, incluyendo un período inusual de condominio bizantino-árabe",
+  "textoMdx": "Chipre integra el Imperio bizantino desde su fundación en 330, tras siglos de dominio romano precedido por fenicios, asirios, egipcios, persas y el período helenístico ptolemaico. La isla desarrolló una identidad greco-ortodoxa arraigada que sigue siendo central en su historia hasta hoy.\n\nUn arreglo territorial inusual en la historia medieval, entre aproximadamente 688 y 965, ve a Chipre administrada como condominio conjunto entre el Imperio bizantino y el Califato árabe, con los ingresos fiscales divididos entre las dos potencias: un período de relativa neutralidad que terminó cuando el emperador bizantino Nicéforo II Focas recuperó el control exclusivo de la isla en 965.\n\nEl dominio bizantino directo se mantuvo durante los dos siglos siguientes, hasta que Ricardo Corazón de León conquistó la isla durante la Tercera Cruzada, en 1191, poniendo fin abruptamente a más de ocho siglos de continuidad administrativa bizantina.",
+  "imagem": {
+   "alt": "Dos caras de una moneda bizantina cóncava y desgastada, con figuras e inscripciones en relieve.",
+   "legenda": "Moneda acuñada en Chipre por Isaac Comneno entre 1184 y 1191."
+  }
+ },
+ "p:cyp-dominio-britanico": {
+  "rotulo": "Dominio británico",
+  "regime": "administración británica, luego colonia de la corona",
+  "textoMdx": "Gran Bretaña asume la administración de Chipre en 1878, formaliza la anexión directa en 1914, tras la adhesión del Imperio otomano a las Potencias Centrales en la Primera Guerra Mundial, y establece la colonia de la corona británica en 1925.\n\nEl movimiento por la enosis, la unión política con Grecia, gana fuerza creciente entre la mayoría grecochipriota a lo largo del siglo XX. La insurgencia armada de la organización EOKA, entre 1955 y 1959, dirigida por Georgios Grivas, presiona a Gran Bretaña mediante una campaña de guerrilla y atentados, mientras la minoría turcochipriota, temiendo quedar subordinada en una Chipre unida a Grecia, pasa a defender alternativamente la partición de la isla.\n\nLos Acuerdos de Zúrich y Londres, de 1959, negociados entre Grecia, Turquía y el Reino Unido, establecen el marco constitucional para la independencia, que rechazó tanto la enosis griega como la partición turca. Chipre se convirtió en Estado independiente en 1960, bajo la presidencia del arzobispo Makarios III.",
+  "imagem": {
+   "alt": "Grabado de hombres encadenados en la cubierta de un barco, observados por un guardia armado, con otras embarcaciones al fondo.",
+   "legenda": "Prisioneros chipriotas a bordo de un barco durante la ocupación británica de la isla, en grabado publicado en octubre de 1878."
+  }
+ },
+ "p:cyp-dominio-otomano": {
+  "rotulo": "Dominio otomano",
+  "regime": "provincia del Imperio otomano",
+  "textoMdx": "El Imperio otomano conquista Chipre tras una sangrienta campaña militar en 1570-1571, que incluye el brutal asedio de Famagusta. La conquista otomana introdujo una población turcochipriota musulmana significativa en la isla, junto a la mayoría grecochipriota ortodoxa preexistente, sentando las bases demográficas de la división comunal que marcó la historia chipriota siglos después.\n\nLa administración otomana permaneció formalmente vigente por más de tres siglos, hasta que las presiones geopolíticas europeas, en el contexto de la rivalidad ruso-otomana, llevaron a la cesión administrativa de la isla a Gran Bretaña en 1878, aunque la soberanía otomana nominal persistió formalmente hasta la Primera Guerra Mundial.",
+  "imagem": {
+   "alt": "Mapa histórico coloreado del Imperio otomano y regiones vecinas, con Chipre señalado en el Mediterráneo oriental.",
+   "legenda": "Mapa de 1867 que muestra Chipre en el contexto territorial del Imperio otomano."
+  }
+ },
+ "p:cyp-independencia-divisao-atual": {
+  "rotulo": "Independencia y división de la isla",
+  "regime": "república presidencialista, con el tercio norte bajo ocupación militar turca desde 1974",
+  "textoMdx": "La independencia de 1960 trae consigo una constitución de reparto del poder extremadamente compleja entre las comunidades grecochipriota y turcochipriota, que pronto se reveló inestable. La violencia intercomunal generalizada, a partir de 1963, forzó la retirada de los turcochipriotas de las instituciones gubernamentales conjuntas y la creación de enclaves comunitarios segregados a lo largo de la década siguiente.\n\nUn golpe de Estado respaldado por la junta militar griega, en julio de 1974, que busca una enosis forzada con Grecia, derroca a Makarios III y sirve de justificación para la invasión militar turca que sigue días después, invocando el Tratado de Garantía de 1959. Las fuerzas turcas ocuparon de forma definitiva cerca de un tercio septentrional de la isla, desplazando a decenas de miles de personas de ambas comunidades en ambas direcciones.\n\n**La \"República Turca del Norte de Chipre\", proclamada unilateralmente en 1983, sigue reconocida solo por la propia Turquía, sin reconocimiento internacional amplio: la línea verde de la ONU divide la isla hasta hoy, pese a sucesivos intentos de reunificación fracasados, incluido el rechazo del Plan Annan en el referéndum greco-chipriota de 2004 y el colapso de las negociaciones de Crans-Montana en 2017.** La República de Chipre ingresó en la Unión Europea en 2004, aunque el acervo legal europeo permanece suspendido en el territorio bajo control turcochipriota.",
+  "imagem": {
+   "alt": "Imagen satelital en blanco y negro que muestra la costa chipriota, embarcaciones de desembarco y marcas de análisis militar.",
+   "legenda": "Imagen satelital de los buques de desembarco durante la invasión de Chipre, el 20 de julio de 1974."
+  }
+ },
+ "p:cyp-lusignan-veneza": {
+  "rotulo": "Reino de Lusignan y dominio veneciano",
+  "regime": "reino cruzado franco-chipriota, luego colonia de la República de Venecia",
+  "textoMdx": "Ricardo Corazón de León vende Chipre a los Templarios y luego a Guy de Lusignan, noble franco que fundó una dinastía y un reino cruzado que gobernó la isla durante casi tres siglos. El Reino de Lusignan se convirtió en un centro comercial y cultural relevante del Mediterráneo oriental, y en refugio para los cristianos tras la caída de los últimos bastiones cruzados en el Levante en 1291.\n\nLa República de Venecia asume el control directo de la isla en 1489, mediante una maniobra diplomática que involucra a la reina chipriota Catalina Cornaro, veneciana de nacimiento. Chipre se convirtió en un puesto avanzado estratégico veneciano en el Mediterráneo oriental, fortificado extensamente frente a la amenaza otomana creciente.",
+  "imagem": {
+   "alt": "Dos caras de una moneda medieval oscurecida, con cruz e inscripciones circulares en relieve.",
+   "legenda": "Moneda de Guido de Lusignan producida en Chipre entre 1192 y 1194."
+  }
+ }
+}

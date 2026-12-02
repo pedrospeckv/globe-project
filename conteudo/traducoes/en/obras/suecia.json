@@ -1,0 +1,31 @@
+{
+ "o:swe-1320-erikskronikan": {
+  "titulo": "Erikskrönikan",
+  "autor": "Anonymous",
+  "textoMdx": "Chronicle in rhyme in Old Swedish about the rulers of Sweden from 1229 to 1319, written by an unknown author, probably at the court of Magnus Eriksson. It is the oldest surviving Swedish chronicle and shows the monarchy telling its own history in the language of the realm."
+ },
+ "o:swe-1658-hercules": {
+  "titulo": "Hercules",
+  "autor": "Georg Stiernhielm",
+  "textoMdx": "Epic poem in hexameters that takes Hercules as its hero, using old Swedish words to show that the national language could accommodate classical meter. Written around 1647 and published in 1658, when Sweden was a great power of the Baltic, it is often read as the beginning of Swedish poetry."
+ },
+ "o:swe-1790-fredmans-epistlar": {
+  "titulo": "Fredman's Epistles",
+  "autor": "Carl Michael Bellman",
+  "textoMdx": "Songs in the form of letters from Fredman, a Stockholm watchmaker and bohemian, full of humor and tavern scenes. Published in 1790, under Gustav III, it portrays popular Stockholm in the eighteenth century and is often identified as Bellman's central work.",
+  "imagem": {
+   "alt": "Frontispiece of Fredmans epistlar (1790), by Carl Michael Bellman",
+   "legenda": "Frontispiece of Fredmans epistlar (1790), drawn by Johan Tobias Sergel and engraved by Johan Fredrik Martin."
+  }
+ },
+ "o:swe-1888-froken-julie": {
+  "titulo": "Miss Julie",
+  "autor": "August Strindberg",
+  "textoMdx": "One-act play that brings together the daughter of a count and the house servant on a Midsummer Eve, in the kitchen of a country estate. Published in 1888, it exposes class hierarchy as a game of power and is one of the central texts of naturalism in Swedish theater."
+ },
+ "o:swe-1891-gosta-berlings-saga": {
+  "titulo": "Gösta Berling's Saga",
+  "autor": "Selma Lagerlöf",
+  "textoMdx": "Novel about Gösta Berling, a deposed priest, and a group of cavaliers who live at the Ekeby estate in Värmland. Published in 1891, it mixes the popular tradition of the province with romantic narrative, and earned the author the Nobel Prize of 1909, the first given to a woman."
+ }
+}

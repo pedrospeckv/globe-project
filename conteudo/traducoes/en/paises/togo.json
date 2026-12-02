@@ -1,0 +1,38 @@
+{
+ "p:tgo-dinastia-gnassingbe-atual": {
+  "rotulo": "The Gnassingbé dynasty",
+  "regime": "prolonged military dictatorship, then father-to-son dynastic succession under a republican facade",
+  "textoMdx": "Eyadéma rules Togo for 38 uninterrupted years, one of the longest authoritarian reigns in the whole political history of Africa. He cultivates a personality cult and survives coup attempts and pro-democracy pressure in the early 1990s without ever ceding real power.\n\nEyadéma dies in office in February 2005. The military immediately installs his son, Faure Gnassingbé, as successor, in violation of the constitution. This provokes protests and violence that later forced a “regularization” through a hastily organized and contested election.\n\nFaure Gnassingbé remains in power to the present day, extending the combined rule of father and son toward six uninterrupted decades. It is one of the longest family political dynasties in all of republican Africa, and a recurring target of opposition protests demanding term limits and democratic alternation.",
+  "imagem": {
+   "alt": "Gnassingbé Eyadéma, in a dark suit and glasses, walks before an honor guard on leaving an official visit.",
+   "legenda": "Gnassingbé Eyadéma at the end of a state visit to the United States, in October 1983."
+  }
+ },
+ "p:tgo-olympio-eyadema-golpes": {
+  "rotulo": "Olympio and the first coups",
+  "regime": "presidential republic, interrupted by the assassination of the first president in a military coup",
+  "textoMdx": "Sylvanus Olympio is assassinated in a military coup in January 1963, the first African head of state to be assassinated in a coup since the beginning of the continent’s wave of independence. It is a grim precedent for the decades of African political instability that followed.\n\nNicolas Grunitzky assumes the presidency under direct military tutelage, governing for a short period before a new coup in 1967 brings Gnassingbé Eyadéma to power. Eyadéma was one of the officers directly involved in Olympio’s assassination four years earlier.",
+  "imagem": {
+   "alt": "Sylvanus Olympio appears in a dark suit and tie, in a half-length portrait in front of a light wall.",
+   "legenda": "President Sylvanus Olympio during a visit to Munich in May 1961."
+  }
+ },
+ "p:tgo-particao-anglo-francesa-independencia": {
+  "rotulo": "Anglo-French partition and independence",
+  "regime": "territory divided under British and French mandates, later a colony and a French trust territory",
+  "textoMdx": "The League of Nations formally divides the former German Togoland in 1922 between a British mandate to the west and a French mandate to the east. The British portion was later integrated into the neighboring Gold Coast through a plebiscite in 1956, becoming part of independent Ghana.\n\nThe French portion, under UN trusteeship after the war, developed a nationalist movement led by Sylvanus Olympio. Full independence was obtained in April 1960, with Olympio becoming the first president of Togo.",
+  "imagem": {
+   "alt": "First typed page of a United Nations resolution, with an official header and numbered paragraphs.",
+   "legenda": "UN General Assembly Resolution 1417, approved in December 1959, which records Togo’s independence in 1960."
+  }
+ },
+ "p:tgo-togolandia-alema": {
+  "rotulo": "German Togoland",
+  "regime": "first German colonial protectorate in Africa",
+  "textoMdx": "In 1884, Germany establishes its first African colonial protectorate over the territory that became Togoland, through a treaty negotiated with the local chief Mlapa III of Togoville.\n\nThe German administration invests relatively more in infrastructure, such as railways connecting the coast to the interior, than other colonial powers in the region. It was later mythologized, in a simplified way, as a model German colony, despite the well-documented forced labor practices underlying it.\n\nThe outbreak of the First World War, in 1914, leads joint British and French forces to quickly conquer German Togoland. It was the first German colonial territory to fall during the conflict, only weeks after its outbreak.",
+  "imagem": {
+   "alt": "Historic postcard shows a colonial hospital with a long roof and a monument surrounded by palm trees in Kleinpopo.",
+   "legenda": "Nachtigall Hospital and the Wicke monument in Kleinpopo, German Togoland, in 1904."
+  }
+ }
+}

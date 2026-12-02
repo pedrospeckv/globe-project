@@ -1,0 +1,56 @@
+{
+ "p:lva-ducado-curlandia": {
+  "rotulo": "Duchy of Courland and Semigallia",
+  "regime": "vassal duchy of the Polish-Lithuanian Commonwealth, under the Kettler dynasty",
+  "textoMdx": "The collapse of the Livonian Order in the Livonian War against Russia leads its last grand master, Gotthard Kettler, to secularize the territory under his control and submit it as a vassal duchy to the Polish-Lithuanian Commonwealth in 1561 — the longest-lasting of the small successor states of the former Livonian confederation on Latvian territory.\n\n**Under Duke Jacob Kettler, between 1642 and 1682, the small duchy develops a surprisingly ambitious merchant and naval fleet for its size, going so far as to establish short-lived colonies on the Caribbean island of Tobago and at the mouth of the Gambia River in West Africa** — one of the smallest states in history to attempt overseas colonial enterprise, although both colonies were lost within a few decades to larger rival powers.\n\n**The duchy is absorbed directly by the Russian Empire in the third partition of Poland, in 1795, extinguishing the last form of its own state on Latvian territory before the twentieth century** — the rest of what is today Latvia had already been, for decades, under Swedish and then direct Russian rule.",
+  "imagem": {
+   "alt": "Silver coin showing a portrait of Duke Ernst Johann von Biron and heraldic shields.",
+   "legenda": "Coin minted in Mitau in 1764 for the Duchy of Courland and Semigallia."
+  }
+ },
+ "p:lva-imperio-russo": {
+  "rotulo": "Latvia within the Russian Empire",
+  "regime": "Baltic governorates of the Russian Empire, under the social dominance of the Baltic German nobility",
+  "textoMdx": "The Baltic German nobility, a remnant of the old Livonian order, maintains disproportionate social and economic dominance over the Latvian peasantry even under Russian sovereignty — serfdom is abolished in the Baltic provinces between 1817 and 1819, decades before the rest of Russia, though without a land redistribution that would effectively benefit the freed peasants.\n\n**The Latvian National Awakening, from the mid-nineteenth century onward, takes shape in simultaneous opposition to Baltic German domination and to the growing Russification promoted by Moscow from the 1880s onward** — a triple tension among German, Russian and Latvian identities that defined the complex regional politics of the following decades.\n\n**The 1905 revolution has a particularly intense Latvian component, with attacks on Baltic German estates repressed with exceptional harshness by the Russian authorities** — anticipating, on a smaller scale, the political radicalization that marked the whole region a few years later.",
+  "imagem": {
+   "alt": "Panorama of the Riga quay showing vessels, warehouses and the city's towers in the background.",
+   "legenda": "The Riga quay, photographed in the 1890s, during Russian Empire rule."
+  }
+ },
+ "p:lva-independencia-atual": {
+  "rotulo": "Independent Latvia",
+  "regime": "parliamentary republic",
+  "textoMdx": "The restoration of independence, in August 1991, is followed by a controversial citizenship law that initially excludes a large part of the Russian-speaking population that immigrated during the Soviet period — about a third of the country's population — requiring naturalization through a language and history examination, a policy that Russia denounced as discriminatory and European bodies monitored closely.\n\n**Latvia joins the European Union and NATO simultaneously in 2004, and the euro in 2014**, seeking Western anchorage as a guarantee of long-term security in the face of its historical and geographic proximity to Russia.\n\n**Russia's war in Ukraine, beginning in 2022, intensifies internal debates about the persistent Russian-speaking minority in Latvia and about the remaining Soviet monuments — the Victory Obelisk in Riga, a Soviet symbol of the Second World War, was demolished in 2022** amid growing tension over loyalties and historical memory within the country itself.",
+  "imagem": {
+   "alt": "Concrete, wood and vehicle barricade blocks a narrow street in central Riga.",
+   "legenda": "Barricade protects the Latvian parliament from Soviet forces during the 1991 crisis."
+  }
+ },
+ "p:lva-letonia-sovietica": {
+  "rotulo": "Latvian Soviet Socialist Republic",
+  "regime": "one-party Soviet socialist republic",
+  "textoMdx": "Massive Russian-speaking immigration, deliberately promoted by Soviet industrialization policy, transforms the demographic makeup of Latvia — Riga becomes a city with a non-Latvian majority, and the proportion of ethnic Latvians in the country falls from more than 75% before the war to just over 50% by the end of the Soviet period.\n\n**The Latvian Popular Front for Independence, organized from 1988 during the opening promoted by Gorbachev, mobilizes growing mass support**, culminating in Latvian participation in the Baltic Way of August 1989 — a human chain of nearly 600 kilometers linking Tallinn, Riga and Vilnius in symbolic protest against the Soviet annexation of 1940.\n\n**The barricades of Riga, in January 1991, when Latvian citizens build barriers to protect government buildings from Soviet special forces, result in a clash that kills six people** — an episode that, together with parallel events in Lithuania, strengthened international support for full independence, recognized after the failure of the Soviet coup that August.",
+  "imagem": {
+   "alt": "Soviet stamp featuring figures, buildings and the number twenty-five in a colorful composition.",
+   "legenda": "Stamp from 1965 celebrates 25 years of Soviet Latvia."
+  }
+ },
+ "p:lva-ocupacoes-guerra": {
+  "rotulo": "Soviet and Nazi occupations",
+  "regime": "territory successively occupied by Soviet and then German administration",
+  "textoMdx": "The first Soviet occupation culminates, in June 1941, in the mass deportation of more than fifteen thousand Latvians — entire families, including children — to Siberia, days before the German invasion abruptly interrupts the initial Soviet occupation.\n\n**The Nazi occupation exterminates nearly all of Latvia's Jewish population, with the Rumbula massacre on the outskirts of Riga, carried out over two days separated by a week — November 30 and December 8, 1941 —, killing some twenty-five thousand people** — one of the largest single massacres of the Holocaust, carried out with the direct participation of local collaborationist units.\n\n**The Soviet return in 1944–1945 brings a new wave of mass deportations, including the operation of March 1949 that deported more than forty thousand people in a few days, on charges of collaboration with the armed partisan resistance** that persisted, on a reduced scale, until the early 1950s.",
+  "imagem": {
+   "alt": "Soviet stamp overprinted in black by the German military administration in Latvia.",
+   "legenda": "Stamp issued by the German occupation of Latvia in July 1941 over captured Soviet postal stock."
+  }
+ },
+ "p:lva-primeira-republica": {
+  "rotulo": "First Republic of Latvia",
+  "regime": "parliamentary republic, later authoritarian presidential from 1934",
+  "textoMdx": "Latvian independence, proclaimed in November 1918, faces immediate war on multiple fronts — against Soviet forces, and against remaining German-Baltic units led by the Russo-German adventurer Pavel Bermondt-Avalov, who even attacked Riga itself in 1919.\n\n**The agrarian reform of 1920, one of the most radical in Europe, expropriates without compensation the vast estates of the former Baltic German nobility, redistributing land to tens of thousands of Latvian peasant families** — a measure that consolidated broad popular support for the young republic and reduced the social power of the historic German minority.\n\n**A bloodless coup in 1934 leads Kārlis Ulmanis to govern in an increasingly authoritarian manner, suspending parliament** — a regime that lasted until the Soviet ultimatum of June 1940, arising from the Molotov-Ribbentrop secret protocol, which annexed Latvia as a Soviet republic months later.",
+  "imagem": {
+   "alt": "Column of soldiers marching down a street in Limbaži while residents watch.",
+   "legenda": "Soldiers mobilized by the Provisional Government of Latvia march through Limbaži in 1919."
+  }
+ }
+}

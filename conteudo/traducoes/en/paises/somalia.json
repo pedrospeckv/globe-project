@@ -1,0 +1,47 @@
+{
+ "p:som-colapso-estatal-guerra-civil-atual": {
+  "rotulo": "State collapse, international intervention and contemporary Somalia",
+  "regime": "state fragmented for decades without an effective central government, gradually reconstituted from 2012",
+  "textoMdx": "The total collapse of the Somali state in 1991 plunges the country into what became the longest period without an effective central government in modern history. Catastrophic famine in 1991–1992 prompts a military intervention led by the UN and the United States, which ended abruptly after the Battle of Mogadishu in 1993, when Somali militiamen shot down American helicopters and killed eighteen soldiers, an episode depicted in the film “Black Hawk Down.”\n\n**The rise of the Islamic Courts Union in 2006, and its subsequent defeat by an Ethiopian military intervention backed by the United States, gives rise to the insurgent group al-Shabaab, linked to al-Qaeda**, which controlled vast areas of Somali territory and carried out recurring regional terrorist attacks, including the attack on the Westgate Shopping Mall in Nairobi, Kenya, in 2013.\n\n**An internationally recognized Somali federal government gradually reconstitutes itself from 2012 with support from an African Union peacekeeping force, but al-Shabaab remains a significant security threat decades after the original collapse.** Meanwhile, the northern region of Somaliland has maintained, since 1991, a stable and relatively democratic autonomous administration, without any country in the world having formally recognized its independence.",
+  "imagem": {
+   "alt": "Military Black Hawk helicopter flies over the coast of Mogadishu, seen from another aircraft.",
+   "legenda": "The helicopter Super 64 departs over Mogadishu on 3 October 1993, shortly before being shot down during the battle."
+  }
+ },
+ "p:som-colonizacao-britanica-italiana": {
+  "rotulo": "British and Italian Colonization",
+  "regime": "territory fragmented between rival British and Italian protectorates",
+  "textoMdx": "Britain establishes a protectorate over northern Somalia from 1884, motivated mainly by the need to secure meat supplies for the British garrison in neighboring Yemen, while Italy progressively colonizes the south from 1889, forming Italian Somaliland.\n\n**Colonial partition permanently fragments the Somali territory and people among multiple foreign administrations (British, Italian, French in present-day Djibouti, and even territory ceded to Ethiopia and to the British colony of Kenya)**, a fragmentation that fueled a nationalist project to reunify all Somali territories, symbolized by the five points of the future national flag.\n\nThe UN trusteeship over Italian Somaliland, between 1950 and 1960, gradually prepares the territory for self-government. British Somaliland gains brief independence in June 1960, joining days later the newly independent Italian Somalia to form the Somali Republic.",
+  "imagem": {
+   "alt": "Stamp of Italian Somaliland shows a young woman in profile and an airplane flying over the landscape.",
+   "legenda": "Air mail stamp issued for Italian Somaliland in 1936 and cancelled in Mogadishu the following year."
+  }
+ },
+ "p:som-republica-somali-independencia": {
+  "rotulo": "Somali Republic and early democracy",
+  "regime": "multiparty parliamentary republic",
+  "textoMdx": "The young republic unites the former British and Italian protectorates under a multiparty parliamentary system that functioned, for almost a decade, with relative stability unusual among newly independent African states.\n\nThe quest for reunification with Somali territories under Ethiopian and Kenyan rule, the “Greater Somalia” project, repeatedly strains relations with both neighbors, without ever achieving its expansionist territorial goal.\n\nThe assassination of President Abdirashid Ali Shermarke in October 1969 is followed days later by a military coup led by General Siad Barre, which definitively ended the early Somali democratic experiment.",
+  "imagem": {
+   "alt": "Blue flag with a white star is raised before a crowd in Hargeisa.",
+   "legenda": "The Somali flag is raised in Hargeisa on 26 June 1960, the date of independence of the former British Somaliland."
+  }
+ },
+ "p:som-siad-barre-guerra-civil": {
+  "rotulo": "Siad Barre’s regime and the collapse of the state",
+  "regime": "military dictatorship of “scientific socialism,” in final collapse through armed clan rebellions",
+  "textoMdx": "Siad Barre imposes an ideology of “scientific socialism” that combines Marxism with appeals to Somali nationalism, initially with substantial Soviet support. That alliance was dramatically reversed during the Ogaden War.\n\nThe Ogaden War, from 1977 to 1978, begins with a successful Somali invasion of Ethiopian territory with a Somali majority, but ends in catastrophic defeat when the Soviet Union, reversing its alliances, begins to militarily support Ethiopia, with Cuban troops providing direct support.\n\n**The regime’s repression against the Isaaq clan in the north reaches a particularly brutal peak with the bombing of the city of Hargeisa in 1988, which kills thousands of civilians and which some researchers classify as genocide.** This violence directly sowed the separatist movement that declared the unrecognized independence of Somaliland a few years later. Barre’s regime collapsed completely in January 1991, when it was overthrown by a coalition of armed clan militias, with no force managing to assume centralized control of the country.",
+  "imagem": {
+   "alt": "Mohamed Siad Barre appears in a dark suit and tie in an official black-and-white portrait.",
+   "legenda": "Official portrait of Siad Barre in 1970, at the start of the military regime of scientific socialism."
+  }
+ },
+ "p:som-sultanato-adal": {
+  "rotulo": "Adal Sultanate",
+  "regime": "Islamic sultanate, at its height nearly conquering neighboring Christian Ethiopia",
+  "textoMdx": "The Adal Sultanate, based in the port city of Zeila in the Horn of Africa, establishes itself as a regional Islamic power from the beginning of the 15th century, controlling strategic trade routes of the Red Sea.\n\nUnder the military leadership of Ahmad ibn Ibrahim al-Ghazi, known as Ahmad Gragn, “the left-handed,” the sultanate nearly conquers the whole of neighboring Christian Ethiopia between 1529 and 1543. The campaign was reversed only by the intervention of a Portuguese expeditionary force that helped restore the threatened Ethiopian throne.\n\n**The death of Ahmad Gragn in combat in 1543, and the subsequent Oromo migrations that altered the region’s demographic balance, lead to the gradual decline and fragmentation of the sultanate over the second half of the 16th century**, with no unified successor power arising in Somali territory over the following three centuries, which was marked by predominantly decentralized clan organization.",
+  "imagem": {
+   "alt": "Colorful 1570 map of Africa shows the continent, coastal cities, rivers and decorative figures in the ocean.",
+   "legenda": "The map by Abraham Ortelius, published in 1570, records the Horn of Africa and the Zeila region in the final years of the Adal Sultanate."
+  }
+ }
+}

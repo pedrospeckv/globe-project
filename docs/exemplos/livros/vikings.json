@@ -1,0 +1,26 @@
+{
+  "id": "vikings",
+  "titulo": "Vikings",
+  "pasta": "Leitura",
+  "corpo": "**O que se sabe da mitologia e da vida nórdicas chega filtrado por quem as escreveu depois.** Boa parte das fontes são sagas e poemas registrados séculos após a era viking, em geral por cristãos islandeses, e é essa distância que o livro de Neil Price mantém à vista: separa o que a arqueologia sustenta do que as sagas contam.\n\nO peso maior está nos sepultamentos, que reúnem barcos funerários, armas, joias e sacrifícios de animais, e mostram uma sociedade com hierarquia marcada e um mundo religioso próprio, em que o destino pesa mais que a vontade individual.\n\n*Esta é uma nota de exemplo, escrita para mostrar o molde de uma nota de livro: ideia central no primeiro parágrafo, ressalva no último, e países ligados pelo assunto do livro, não pela origem do autor.*",
+  "atualizadaEm": "2025-01-25",
+  "alvos": [
+    "NOR",
+    "SWE",
+    "DNK",
+    "ISL",
+    "GBR",
+    "RUS"
+  ],
+  "livro": {
+    "titulo": "Vikings",
+    "autor": "Neil Price",
+    "editora": "Crítica",
+    "publicado": "2021-10-20",
+    "paginas": 882,
+    "capa": "https://books.google.com/books/content?id=_T9IEAAAQBAJ&printsec=frontcover&img=1&zoom=2&source=gbs_api"
+  },
+  "fontes": [
+    "price-vikings"
+  ]
+}

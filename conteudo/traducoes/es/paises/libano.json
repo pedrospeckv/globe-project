@@ -1,0 +1,56 @@
+{
+ "p:lbn-dominio-sirio-pos-guerra": {
+  "rotulo": "Reconstrucción bajo tutela siria",
+  "regime": "república confesional bajo la influencia política y militar dominante de Siria",
+  "textoMdx": "La reconstrucción de posguerra, dirigida por el empresario y primer ministro Rafic Hariri, transforma físicamente el centro de Beirut, aunque acumula una deuda pública considerable que compromete las finanzas libanesas durante décadas. Siria mantiene, a lo largo de todo el período, tropas e influencia política decisiva sobre la política libanesa, mucho más allá de lo previsto originalmente por el Acuerdo de Taif.\n\n**Hezbolá conserva su arsenal militar incluso después del desarme de las demás milicias exigido por Taif, justificado por la continuidad de la ocupación israelí del sur del país hasta su retirada en 2000.** Esta excepción consolidó al movimiento como un poder paralelo al propio Estado libanés.\n\nEl asesinato de Rafic Hariri, mediante un coche bomba en febrero de 2005, atribuido ampliamente a agentes sirios o de Hezbolá, provoca la llamada Revolución de los Cedros, protestas masivas que obligan a retirar las tropas sirias del Líbano tras casi tres décadas de presencia ininterrumpida.",
+  "imagem": {
+   "alt": "Rafic Hariri y Donald Rumsfeld caminan uno al lado del otro frente a militares en el Pentágono.",
+   "legenda": "El primer ministro Rafic Hariri visita el Pentágono en abril de 2001, durante la reconstrucción bajo tutela siria."
+  }
+ },
+ "p:lbn-guerra-civil": {
+  "rotulo": "Guerra Civil Libanesa",
+  "regime": "Estado fragmentado por el control militar de milicias sectarias rivales y fuerzas de ocupación extranjeras",
+  "textoMdx": "La Guerra Civil Libanesa, desencadenada en abril de 1975, enfrenta a milicias cristianas, una coalición musulmana de izquierda y facciones palestinas en un conflicto multifacético que se prolongó durante quince años, causó unas ciento cincuenta mil muertes y destruyó buena parte de la infraestructura urbana del país.\n\n**La intervención militar siria, a partir de 1976, y dos invasiones israelíes, en 1978 y, de forma más extensa, en 1982 —esta última con el cerco de Beirut y la expulsión de la dirigencia de la OLP—, internacionalizan el conflicto.** La masacre de Sabra y Chatila, en septiembre de 1982, en la que milicias cristianas aliadas de Israel mataron a cientos de civiles palestinos en campos de refugiados bajo ocupación israelí, se convirtió en uno de los episodios más condenados de la guerra.\n\n**La resistencia a la ocupación israelí del sur del país, mantenida hasta 2000, catalizó la formación de Hezbolá, movimiento chií apoyado por Irán que se convirtió, en las décadas siguientes, en la fuerza militar y política más poderosa, por encima del propio Ejército libanés.** La guerra terminó formalmente con el Acuerdo de Taif de 1989, que reequilibró el sistema confesional y formalizó la presencia siria como garante del nuevo orden.",
+  "imagem": {
+   "alt": "Una calle de Beirut aparece rodeada de edificios dañados y escombros durante la guerra.",
+   "legenda": "Beirut fotografiada en 1982 durante la Guerra Civil Libanesa."
+  }
+ },
+ "p:lbn-independencia-crise-atual": {
+  "rotulo": "Líbano posterior a Siria: Hezbolá, guerra y colapso",
+  "regime": "república confesional paralizada por bloqueos políticos recurrentes y colapso económico",
+  "textoMdx": "La retirada siria no trae estabilidad política. El sistema confesional, cada vez más paralizado por vetos cruzados entre facciones, convive con la guerra de 2006 entre Israel y Hezbolá, que devasta la infraestructura civil y mata a más de mil libaneses en poco más de un mes de combates.\n\nEl Banco Mundial calificó el colapso financiero iniciado en 2019 como una de las peores crisis económicas del mundo desde mediados del siglo XIX. La libra libanesa perdió más del 90% de su valor, y buena parte de los ahorros de la clase media quedó inaccesible en bancos al borde del colapso.\n\nLa explosión en el puerto de Beirut, en agosto de 2020, causada por nitrato de amonio almacenado de forma negligente durante años, mata a más de doscientas personas y destruye barrios enteros de la capital. El desastre provocó la renuncia del gobierno sin producir, hasta hoy, una responsabilización judicial efectiva.\n\n**La guerra entre Israel y Hezbolá de 2023-2024, seguida de la ofensiva militar israelí contra la Franja de Gaza, mata en septiembre de 2024 al líder histórico de Hezbolá, Hassan Nasrallah, y degrada severamente la capacidad militar del movimiento.** Un alto el fuego negociado en noviembre de ese año abrió camino, meses después, a la elección de un nuevo presidente que puso fin a un vacío institucional de más de dos años, aunque la reconstrucción del país sigue siendo, en el momento actual, una tarea inmensa e incierta.",
+  "imagem": {
+   "alt": "Edificios con fachadas destruidas y ventanas rotas rodean una calle cubierta de escombros.",
+   "legenda": "Los daños provocados por la explosión en el puerto de Beirut quedan registrados en agosto de 2020."
+  }
+ },
+ "p:lbn-mandato-frances-grande-libano": {
+  "rotulo": "Mandato Francés y el Gran Líbano",
+  "regime": "mandato francés, que establece una entidad territorial ampliada más allá del antiguo Monte Líbano cristiano",
+  "textoMdx": "Francia proclama el \"Gran Líbano\" en 1920, expandiendo el territorio mucho más allá del antiguo Monte Líbano de mayoría cristiana para incluir Beirut, el valle de la Bekaa, Trípoli y el sur, regiones de población mayoritariamente musulmana — decisión que alteró de forma fundamental el equilibrio demográfico y sembró tensiones sectarias que definieron la política libanesa durante el siglo siguiente.\n\n**La independencia, obtenida en 1943 en medio del caos de la Segunda Guerra Mundial, se apoya en el Pacto Nacional, un acuerdo no escrito que reparte los principales cargos del Estado entre las comunidades religiosas — presidencia maronita, primer ministro suní, presidencia del parlamento chií** — sistema de reparto confesional del poder que preservó una paz relativa durante décadas, pero que nunca se ajustó plenamente a los cambios demográficos reales del país.",
+  "imagem": {
+   "alt": "Autoridades civiles, militares y religiosas posan en una escalinata durante una ceremonia pública.",
+   "legenda": "El general Gouraud proclama el Estado del Gran Líbano el 1 de septiembre de 1920."
+  }
+ },
+ "p:lbn-mutassarifado-monte-libano": {
+  "rotulo": "Mutasarrifato del Monte Líbano",
+  "regime": "provincia autónoma del Imperio otomano, bajo un gobernador cristiano no libanés garantizado por las potencias europeas",
+  "textoMdx": "El conflicto sectario de 1860 entre maronitas cristianos y drusos, que causa miles de muertes de cristianos en masacres, provoca una intervención militar francesa y una presión diplomática europea conjunta sobre la Sublime Puerta otomana, lo que resulta en la creación, en 1861, de una provincia autónoma especial en el Monte Líbano, administrada por un gobernador cristiano de origen no libanés para garantizar la neutralidad entre las facciones.\n\n**El arreglo garantiza décadas de relativa paz y prosperidad mediante el comercio de la seda, y el Monte Líbano se convierte en una de las regiones más alfabetizadas y económicamente dinámicas del Imperio otomano** — estabilidad que se rompió catastróficamente con la Primera Guerra Mundial.\n\n**El bloqueo naval aliado y las requisas otomanas durante la guerra provocan un hambre devastadora entre 1915 y 1918, que mata quizá a un tercio de la población de la montaña** — tragedia que la memoria libanesa recuerda como un trauma fundacional comparable, en proporción, a las peores hambrunas del siglo XX, y que puso fin definitivamente al estatus autónomo otomano en favor del nuevo mandato francés.",
+  "imagem": {
+   "alt": "Grandes cedros se extienden por una ladera montañosa en una fotografía del siglo XIX.",
+   "legenda": "Impresión fotográfica realizada entre 1862 y 1863 registra los cedros del Monte Líbano al inicio del mutasarrifato."
+  }
+ },
+ "p:lbn-republica-independente-prosperidade": {
+  "rotulo": "República independiente y era de prosperidad",
+  "regime": "república parlamentaria con reparto confesional del poder",
+  "textoMdx": "El Líbano independiente florece como centro bancario, comercial y turístico regional durante las décadas de 1950 y 1960, y gana fama de \"Suiza de Oriente Medio\". Beirut se convierte en un destino cosmopolita que atrae visitantes y capital de toda la región árabe.\n\n**La llegada masiva de refugiados palestinos tras la guerra árabe-israelí de 1948, y de nuevo tras la expulsión de la OLP de Jordania en 1970, altera progresivamente el delicado equilibrio demográfico confesional sobre el que descansaba el Pacto Nacional de 1943.** La presencia armada palestina, que crecía y operaba con autonomía dentro del territorio libanés, tensó las relaciones intercomunitarias hasta el punto de ruptura.",
+  "imagem": {
+   "alt": "Automóviles y peatones circulan por la Plaza de los Mártires en Beirut, frente a edificios comerciales.",
+   "legenda": "La Plaza de los Mártires fotografiada en 1960, durante la fase de prosperidad de Beirut."
+  }
+ }
+}

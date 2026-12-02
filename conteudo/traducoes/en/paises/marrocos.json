@@ -1,0 +1,56 @@
+{
+ "p:mar-dinastia-alauita-pre-protetorado": {
+  "rotulo": "Alaouite dynasty up to the protectorate",
+  "regime": "hereditary sharifian monarchy, the only Maghreb state never subjugated by the Ottomans",
+  "textoMdx": "The Alaouite dynasty, which takes the Moroccan throne in 1666 and has governed uninterruptedly ever since, claims direct descent from the Prophet Muhammad. Throughout the Ottoman era, Morocco remained the only North African state never conquered or integrated into the Turkish empire, preserving continuous native sovereignty.\n\n**Growing European colonial pressure throughout the 19th century — French from neighboring Algeria, Spanish in the north — progressively reduces Morocco's effective autonomy, despite its formally preserved sovereignty**, culminating in international diplomatic disputes over the country's future that were resolved, in the early 20th century, in favor of establishing foreign protectorates.",
+  "imagem": {
+   "alt": "Sultan Hassan I sits for a studio portrait, wearing a light robe and turban.",
+   "legenda": "Portrait of the Alaouite sultan Hassan I, produced in 1873."
+  }
+ },
+ "p:mar-dinastia-idrissida": {
+  "rotulo": "Idrisid dynasty",
+  "regime": "first independent Islamic state in Morocco, under a sharifian dynasty",
+  "textoMdx": "Idris ibn Abdallah, a descendant of the Prophet Muhammad who fled Abbasid persecution in the Middle East, founds in 789 the first independent Islamic state on Moroccan territory. His son, Idris II, founded the city of Fez, which became a religious and intellectual center.\n\nThe Idrisid dynasty, although fragmented by succession disputes as early as the 10th century, established the precedent of sharifian legitimacy, based on direct descent from the Prophet. Later Moroccan dynasties repeatedly invoked this precedent to justify combined political and religious authority.",
+  "imagem": {
+   "alt": "Idrisid coin bearing circular Arabic inscriptions on both faces.",
+   "legenda": "Coin minted in al-Aliyah, Morocco, in 840 during the Idrisid dynasty."
+  }
+ },
+ "p:mar-dinastias-marinida-saadiana": {
+  "rotulo": "Marinid and Saadian dynasties",
+  "regime": "successive dynasties, with a Saadian peak that included a decisive victory against Portugal",
+  "textoMdx": "The Marinid dynasty, which consolidates control over Morocco from 1244, rules for two centuries before giving way to the Saadian dynasty in 1549. The Saadians were the first Moroccan dynasty of sharifian Arab rather than Berber origin to take the throne.\n\nThe Battle of Ksar el-Kebir, in 1578, in which Saadian forces annihilate an invading Portuguese army and kill King Sebastian of Portugal himself, had repercussions that extended well beyond Morocco. The resulting Portuguese succession crisis led to the Spanish annexation of Portugal two years later.\n\nA Saadian military expedition crosses the Sahara desert and conquers the powerful Songhai Empire, in present-day Mali and Niger, in 1591. It was an impressive territorial extent, although difficult to maintain at such a distance from the Moroccan base.",
+  "imagem": {
+   "alt": "Irregular fragment of a gold coin shows part of worn Arabic inscriptions.",
+   "legenda": "Fragment of a dinar from the western Maghreb dated 1578-1603, during the Saadian sultanate of Ahmad al-Mansur."
+  }
+ },
+ "p:mar-imperios-almoravida-almoada": {
+  "rotulo": "Almoravid and Almohad empires",
+  "regime": "successive Berber empires, extending from Morocco to the Iberian Peninsula and West Africa",
+  "textoMdx": "The Almoravid religious movement, emerging among Berber tribes of the western Sahara, unifies Morocco from 1040 and expands its rule both to the south, reaching the rich empire of Ghana in West Africa, and to the north, over much of Muslim Spain. Marrakesh, founded in 1070, became the imperial capital.\n\nThe Almohad movement succeeds the Almoravids from 1147, building an even larger empire that extended across the entire Maghreb and most of the Muslim Iberian Peninsula. This was a period of remarkable philosophical flourishing, including the work of the polymath Averroes, whose commentaries on Aristotle influenced medieval European Christian scholasticism.\n\nThe Almohad defeat at the Battle of Las Navas de Tolosa, in 1212, against a coalition of Iberian Christian kingdoms, begins the irreversible decline of Muslim rule in Spain and the progressive fragmentation of the Almohad empire itself in North Africa.",
+  "imagem": {
+   "alt": "Gold dinar bearing Arabic inscriptions arranged in concentric circles.",
+   "legenda": "Almoravid dinar minted in Seville in 1116 during the empire of Ali ibn Yusuf."
+  }
+ },
+ "p:mar-independencia-hassan-ii-mohammed-vi": {
+  "rotulo": "Independence under Hassan II and Mohammed VI",
+  "regime": "constitutional monarchy with broad executive powers",
+  "textoMdx": "Mohammed V becomes king in 1957, succeeded by his son Hassan II in 1961. His reign of nearly four decades included the so-called \"Years of Lead\" — systematic repression of political opponents, enforced disappearances and secret prisons, such as the notorious Tazmamart facility, whose existence the state denied for years.\n\n**Hassan II survives two military coup attempts, in 1971 and 1972, and in 1975 organizes the Green March, mobilizing 350,000 unarmed Moroccan civilians to occupy Western Sahara after the Spanish withdrawal** — a territory whose final sovereignty remains internationally disputed to this day, without unanimous recognition of Moroccan administration.\n\n**Mohammed VI, who succeeds his father in 1999, establishes the Equity and Reconciliation Commission to investigate abuses of the Years of Lead and carries out significant legal reforms, including a new family code expanding women's rights in 2004** — but the constitutional reforms of 2011, presented as a response to the regional Arab Spring, preserved substantial real executive and religious powers concentrated in the monarchy itself.",
+  "imagem": {
+   "alt": "King Hassan II waves from an open automobile during a motorcade surrounded by motorcyclists.",
+   "legenda": "Hassan II takes part in a motorcade in April 1961, at the beginning of his reign."
+  }
+ },
+ "p:mar-protetorado-frances-espanhol": {
+  "rotulo": "French and Spanish protectorates",
+  "regime": "sultanate under dual French and Spanish residential administration",
+  "textoMdx": "The Treaty of Fez, of 1912, establishes a French protectorate over most of Moroccan territory, preserving the sultan as formal sovereign under effective French residential authority. Small zones to the north and south remained under separate Spanish administration.\n\nThe Rif War, between 1921 and 1926, sees the Berber leader Abd el-Krim inflict a humiliating defeat on Spanish forces at Annual, even proclaiming an independent republic before being crushed by a joint Franco-Spanish offensive that included documented use of chemical weapons by Spain.\n\n**The deposition and forced exile of Sultan Mohammed V by France, in 1953, far from weakening the nationalist movement, turned him into a unifying symbol of the struggle for independence** — his triumphant return in 1955 paved the way for full independence, obtained the following year.",
+  "imagem": {
+   "alt": "Seal of the French Protectorate featuring a Moroccan landscape within an ornamental frame.",
+   "legenda": "Stamp issued by the French Protectorate in Morocco in 1914."
+  }
+ }
+}

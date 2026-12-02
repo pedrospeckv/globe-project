@@ -1,0 +1,47 @@
+{
+ "p:mys-formacao-malasia-dominio-bn": {
+  "rotulo": "Formation of Malaysia and Barisan Nasional dominance",
+  "regime": "parliamentary federation under the almost uninterrupted rule of a single governing coalition",
+  "textoMdx": "The Federation of Malaysia is formed in 1963, uniting independent Malaya with Singapore, Sabah and Sarawak. But Singapore, with a predominantly ethnic Chinese population, was expelled from the federation as early as 1965, after political and racial tensions with the dominant Malay leadership became untenable.\n\nThe May 1969 racial riots, between Malays and Chinese, leave hundreds dead in Kuala Lumpur and lead to the temporary suspension of parliament. The institutional response includes the New Economic Policy, a system of affirmative action in favor of the ethnic Malay majority that reshaped Malaysian economic policy for the following decades.\n\n**Mahathir Mohamad, prime minister from 1981 to 2003, leads the accelerated economic transformation of Malaysia into an upper-middle-income industrialized economy**, while simultaneously consolidating an almost absolute political dominance by the Barisan Nasional coalition — a hegemony that remained uninterrupted for 61 years, until the historic electoral defeat of 2018.",
+  "imagem": {
+   "alt": "Crowd gathered before a platform decorated with flags during a public ceremony in Sarawak.",
+   "legenda": "Celebration in Sarawak of the formation of Malaysia, on 16 September 1963."
+  }
+ },
+ "p:mys-instabilidade-politica-anwar": {
+  "rotulo": "Political instability and the rise of Anwar Ibrahim",
+  "regime": "parliamentary republic, marked by successive changes of government without elections",
+  "textoMdx": "The electoral defeat of Barisan Nasional in 2018, after six decades of uninterrupted rule, returns Mahathir Mohamad to power, now leading the opposition coalition. This notable outcome included, months later, the conviction of his former protégé and successor, Najib Razak, for massive corruption related to the 1MDB state fund.\n\nThe political crisis known as the \"Sheraton Move\" in 2020 brings down Mahathir's government through parliamentary maneuvers without a new election, ushering in a period of instability with multiple changes of prime minister in rapid succession.\n\n**Anwar Ibrahim, an opposition figure for more than two decades, imprisoned twice under charges widely regarded as politically motivated, finally becomes prime minister in November 2022** — the culmination of one of the longest and most turbulent political trajectories in Malaysia's democratic history.",
+  "imagem": {
+   "alt": "Anwar Ibrahim and Ambassador Brian McFeeters sit side by side during an official meeting.",
+   "legenda": "Anwar Ibrahim receives U.S. Ambassador Brian McFeeters in 2021, during his period as opposition leader."
+  }
+ },
+ "p:mys-malasia-britanica": {
+  "rotulo": "Malaya under British rule",
+  "regime": "British protectorates and colonies over territory fragmented into federated and unfederated sultanates",
+  "textoMdx": "British colonial administration attracts massive immigration of Chinese workers to the tin mines and Indian workers to the rubber plantations, permanently transforming the demographic makeup of the peninsula and creating the multiethnic Malay, Chinese and Indian society that defined modern Malaysia.\n\nThe fall of Singapore to Japan, in February 1942, considered by Winston Churchill \"the worst disaster\" in British military history, exposed the vulnerability of colonial rule and fueled local nationalist movements in the following years.\n\n**The Malayan Emergency, between 1948 and 1960, pits British and Malayan forces against a communist insurgency with a predominantly ethnic Chinese base** — a prolonged counterinsurgency conflict that ended with the defeat of the communist guerrillas, paving the way for the independence of the Federation of Malaya in 1957, under Prime Minister Tunku Abdul Rahman.",
+  "imagem": {
+   "alt": "Group of armed British soldiers gathered in front of a vehicle during the Malayan Emergency.",
+   "legenda": "British team guarding plantations during the Malayan Emergency, a conflict from 1948 to 1960."
+  }
+ },
+ "p:mys-sultanato-malaca": {
+  "rotulo": "Sultanate of Malacca",
+  "regime": "Islamic sultanate, the largest commercial entrepôt in Southeast Asia",
+  "textoMdx": "Parameswara, a fugitive prince from Sumatra, founds Malacca around 1400 in a strategic position on the strait of the same name. The conversion of its rulers to Islam in the early 15th century turned the city into a center from which the Islamic faith spread throughout the Malay archipelago.\n\n**Over the course of the 15th century, Malacca becomes the largest and most cosmopolitan commercial entrepôt in Southeast Asia, attracting Chinese, Indian, Arab, Persian and, eventually, European merchants** — a wealth that financed the expansion of political influence over much of the Malay Peninsula and the coast of Sumatra.\n\n**The Portuguese conquest of Malacca, in 1511, led by Afonso de Albuquerque, ends the sultanate as an independent power**, although the surviving dynasty founded, in exile, the Sultanate of Johor as its direct political and spiritual successor.",
+  "imagem": {
+   "alt": "Circular tin coin with a raised inscription, photographed against a white background.",
+   "legenda": "Pitis coin issued by the Sultanate of Malacca between 1456 and 1477."
+  }
+ },
+ "p:mys-sultanatos-sucessores-europeus": {
+  "rotulo": "Successor Malay sultanates and the European arrival",
+  "regime": "regional Malay sultanates, under growing European commercial and territorial influence",
+  "textoMdx": "The Sultanate of Johor, the direct heir of Malacca, disputes control of regional trade with the Dutch and with other rival Malay sultanates, while the Netherlands take Malacca from the Portuguese in 1641, shifting the regional commercial center to Batavia, on Java.\n\n**The British East India Company establishes a growing commercial presence from the late 18th century — Penang in 1786, Singapore founded by Stamford Raffles in 1819, and Malacca obtained from the Dutch in a territorial exchange in 1824** — the three ports together formed the British Straits Settlements.\n\n**The Pangkor Treaty of 1874 marks the beginning of formal British intervention in the internal administration of the peninsular Malay sultanates, through a system of British residents with advisory authority that quickly became effectively decisive** — a precedent that progressively extended to other sultanates in the following decades.",
+  "imagem": {
+   "alt": "Historical engraving of Malacca seen from the sea, with ships in front of the fortified city and hills in the background.",
+   "legenda": "View of Malacca published in 1726, during the Dutch rule of the city."
+  }
+ }
+}

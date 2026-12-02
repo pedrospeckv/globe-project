@@ -1,0 +1,82 @@
+{
+ "f:bolsonaro": {
+  "textoMdx": "Army captain removed from the career in 1988, city councillor, seven terms as federal deputy and president from 2019 to 2022. He is the first Brazilian president to be criminally convicted of attempting a coup d'état.",
+  "cargos": [
+   {
+    "titulo": "President of Brazil"
+   }
+  ],
+  "alegacoes": [
+   {
+    "enunciado": "Led a plot for a coup d'état and the violent abolition of the Democratic Rule of Law",
+    "nota": "Convicted by the First Panel of the Supreme Federal Court in Criminal Action 2668 to 27 years and 3 months, for the crimes of armed criminal organisation, violent abolition of the Democratic Rule of Law, coup d'état, qualified damage to public property and deterioration of protected heritage. The final and unappealable judgment (*trânsito em julgado*) was recognised on 25 November 2025, when he began serving the sentence. On 12 May 2026 the defence filed Criminal Review 6021, assigned to Justice Nunes Marques. A criminal review is an action that is available precisely after the final judgment and does not suspend it: until it is judged and granted, the conviction remains final."
+   },
+   {
+    "enunciado": "Entered false data into the Ministry of Health system to simulate COVID-19 vaccination",
+    "nota": "The investigation was opened in 2022 at the request of the Federal Police, which in March 2024 indicted Bolsonaro and Mauro Cid for criminal association and insertion of false data. Justice Alexandre de Moraes dismissed the inquiry on 28 March 2025, at the request of the Prosecutor General's Office (PGR): the law prohibits accepting a complaint based solely on a collaborator's statements, and no evidence beyond Mauro Cid's cooperation was raised. Dismissal for insufficient evidence is not the same as refuting the fact — there has never been a judicial pronouncement on whether the insertion occurred."
+   },
+   {
+    "enunciado": "Diverted jewelry received as state gifts during official trips",
+    "nota": "On 18 March 2026 Justice Alexandre de Moraes ordered the PGR to submit a new opinion, after the prosecution service had requested dismissal citing a legislative gap. The case has been neither dismissed nor charged: it remains at the stage of the PGR's submission."
+   }
+  ],
+  "trajetoria": [
+   {
+    "titulo": "Glicério, and the Vale do Ribeira",
+    "textoMdx": "Born on 21 March 1955 in Glicério, in the interior of São Paulo state, the son of an unlicensed dental practitioner. The family moved several times before settling in Eldorado, in the Vale do Ribeira — at the time the poorest region in the state.\n\nIt was there, as a teenager, that he first had contact with the Army: in 1970 the troops were combing the region for the remnants of Carlos Lamarca's guerrilla. He later described the episode as what led him to a military career."
+   },
+   {
+    "titulo": "Life in the barracks",
+    "textoMdx": "He graduated from the Agulhas Negras Military Academy in 1977, went on to the artillery and then to the Army School of Physical Education. He served as a paratrooper.\n\nHis career was that of a troop officer, without passing through the Command and General Staff School — the path that separates those who reach general rank from those who do not. He left as a captain."
+   },
+   {
+    "titulo": "The article, the trial and the acquittal",
+    "textoMdx": "In September 1986 he published an article in *Veja* magazine complaining about pay and suggesting that officers were dissatisfied. He was punished with fifteen days' detention.\n\nThe following year the same magazine reported that he planned to blow up bombs in military units to pressure for a pay rise. A Justification Council was convened; the Army found him guilty of a disciplinary offence; in 1988 the **Superior Military Court acquitted him**, by majority, finding that there was no proof of the plan.\n\nThe distinction matters and tends to get lost in both directions: there was a trial, there was a disciplinary punishment for the article, and there was an acquittal with respect to the bomb plan."
+   },
+   {
+    "titulo": "From uniform to city council",
+    "textoMdx": "He was transferred to the reserve as a captain and, weeks later, was elected city councillor in Rio de Janeiro for the PDC, with just over 11,000 votes. The candidacy was built on the notoriety of the military episode and on the corporate agenda of pay.\n\n**The electoral base had been defined from that point on**: the areas of Rio with the greatest concentration of military personnel and police officers."
+   },
+   {
+    "titulo": "Twenty-eight years in the Chamber",
+    "textoMdx": "Elected federal deputy in 1990 and re-elected six times, he completed seven consecutive terms. He passed through nine parties in the period.\n\nHis legislative output was among the lowest in the House — two bills of his authorship became law in twenty-eight years. What built his national profile was public speech: statements about the military dictatorship, about torture, about minorities and about opponents, some of which led to lawsuits.\n\nIn November 2016 the Ethics Council rejected a complaint against him for praising Colonel Brilhante Ustra, head of the DOI-CODI in São Paulo, during the vote on Dilma Rousseff's impeachment.",
+    "imagem": {
+     "alt": "Jair Bolsonaro seated at a hearing in the Chamber of Deputies, in a dark suit, with a microphone in front of him.",
+     "legenda": "Bolsonaro at a hearing of the Chamber of Deputies Ethics Council, November 2016 — in the 26th year of his mandate."
+    }
+   },
+   {
+    "titulo": "The stabbing and the election",
+    "textoMdx": "On 6 September 2018, at a campaign event in Juiz de Fora, he was stabbed in the abdomen and spent weeks in hospital. From then on he took part in no television debates.\n\nHe won the runoff with **55.1%** against Fernando Haddad. Analysis of the electoral data shows a shift that cannot be explained by the candidate alone: rejection of the PT after the 2015–16 recession and the Lava Jato (Car Wash) investigation, public insecurity, and the spread of political content through messaging apps, in a year when his television campaign had eight seconds of airtime per block.",
+    "imagem": {
+     "alt": "Jair Bolsonaro, newly elected, at a meeting in the Palácio do Planalto, seated at a table with officials.",
+     "legenda": "Bolsonaro as president-elect, at a transition meeting at the Planalto, 7 November 2018."
+    }
+   },
+   {
+    "titulo": "Taking office",
+    "textoMdx": "He took office on 1 January 2019 with a cabinet of 22 ministries, seven of them held by military officers — the largest presence of uniformed officers in the top tier since the end of the dictatorship.\n\nThe first two years were marked by high turnover: the Civil House (Casa Civil) changed heads four times, Health three times and Education three times, and the Justice minister left office in April 2020, accusing the president of interfering in the Federal Police.",
+    "imagem": {
+     "alt": "Jair Bolsonaro standing in the Palácio do Planalto on inauguration day, in a suit, receiving greetings.",
+     "legenda": "Bolsonaro at the Palácio do Planalto on his inauguration day, 1 January 2019."
+    }
+   },
+   {
+    "titulo": "The pandemic",
+    "textoMdx": "Brazil recorded more than 700,000 deaths from COVID-19. The government publicly defended the use of chloroquine, played down social-distancing measures and was slow to close vaccine contracts — the Pfizer vaccine was offered in August 2020 and the contract was signed in March 2021.\n\nThe Senate's Pandemic Inquiry Commission (CPI) concluded in October 2021, asking for the president to be indicted for nine crimes. **A CPI report is a political and investigative document, not a judicial decision**, and the request did not result in a formal charge."
+   },
+   {
+    "titulo": "The defeat that was not recognised",
+    "textoMdx": "He lost the runoff, 49.1% to 50.9%, and did not publicly acknowledge the result. He left the country on 30 December, two days before his successor was sworn in, and did not take part in the handover of the presidential sash.\n\nOn 8 January 2023, thousands of people invaded and vandalised the headquarters of Congress, the Planalto and the Federal Supreme Court, after weeks of encampments outside army barracks calling for military intervention."
+   },
+   {
+    "titulo": "Ineligible until 2030",
+    "textoMdx": "On 30 June 2023, by 5 votes to 2, the Plenary of the Superior Electoral Court declared him ineligible for abuse of political power and misuse of the media: the July 2022 meeting at the Alvorada Palace in which he presented foreign ambassadors with claims about electronic voting machines.\n\nIneligibility runs for eight years from the 2022 election. **It is an electoral decision, not a criminal conviction** — the two run on separate tracks, which is why the second came later."
+   },
+   {
+    "titulo": "The conviction",
+    "textoMdx": "The First Panel of the Supreme Federal Court convicted him in Criminal Action 2668 to 27 years and 3 months in prison, and the final judgment was recognised on 25 November 2025, when he began serving the sentence.\n\nHe is the first former Brazilian president convicted of attempting a coup d'état. The current procedural status, including the criminal review filed by the defence, is in the allegations section of this page — where it is kept up to date with the source of each stage."
+   }
+  ]
+ }
+}

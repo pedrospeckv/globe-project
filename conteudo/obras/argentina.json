@@ -13,7 +13,15 @@
     "fontes": [
       "britannica-sarmiento"
     ],
-    "eventos": []
+    "eventos": [],
+    "imagem": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Facundo.jpg",
+      "alt": "Capa da edição de Santiago do Chile (1845) de «Civilización i barbarie», de Domingo Faustino Sarmiento",
+      "credito": "Autor desconhecido · digitalização de «Grandes protagonistas de la historia argentina: Domingo F. Sarmiento», de Félix Luna · Wikimedia Commons",
+      "licenca": "Public domain",
+      "origem": "https://commons.wikimedia.org/wiki/File:Facundo.jpg",
+      "legenda": "Capa da edição de Santiago do Chile, Imprenta del Progreso (1845)."
+    }
   },
   {
     "id": "arg-1872-martin-fierro",

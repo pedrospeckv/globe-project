@@ -1,0 +1,38 @@
+{
+ "p:cog-congo-frances": {
+  "rotulo": "Congo Francés",
+  "regime": "colonia francesa, sede administrativa federal del África Ecuatorial Francesa",
+  "textoMdx": "El explorador Pierre Savorgnan de Brazza negocia un tratado con el Makoko, soberano del Reino Teke del interior, en 1880 — acuerdo que proporcionó la base jurídica de la reivindicación francesa sobre el territorio, y que dio su nombre a la futura capital, Brazzaville.\n\nEl sistema de concesiones coloniales privadas, aplicado extensamente en el Congo Francés, reprodujo abusos de trabajo forzado comparables a los documentados en el vecino Congo Belga y en la República Centroafricana — explotación que generó escándalos internacionales recurrentes a lo largo de las primeras décadas del siglo XX.\n\nBrazzaville se convierte en capital federal de toda el África Ecuatorial Francesa en 1910, estatus que conservó incluso después de la independencia del propio Congo, obtenida en agosto de 1960 bajo Fulbert Youlou.",
+  "imagem": {
+   "alt": "Edificio colonial elevado sobre pilares aparece rodeado de jardín y vegetación en Brazzaville.",
+   "legenda": "La residencia del comisario general en Brazzaville aparece en una postal producida entre 1896 y 1910."
+  }
+ },
+ "p:cog-guerras-civis-sassou-atual": {
+  "rotulo": "Guerras civiles y la era Sassou Nguesso",
+  "regime": "Estado fragmentado por sucesivas guerras civiles, luego república bajo dominio personal prolongado",
+  "textoMdx": "Una primera guerra civil, entre 1993 y 1994, precede a un conflicto aún más devastador en 1997, cuando Sassou Nguesso, con apoyo militar directo de tropas angoleñas, recupera el poder por la fuerza contra el presidente electo Lissouba — poniendo fin de manera definitiva a la breve experiencia democrática congoleña.\n\nUn nuevo conflicto armado en la región del Pool, entre 1998 y 2003, prolongó la inestabilidad hasta que un acuerdo de paz negociado estabilizó, aunque de forma precaria, la autoridad del gobierno central.\n\nSassou Nguesso gobierna el Congo de manera prácticamente ininterrumpida desde 1997, a la que se suma su etapa anterior entre 1979 y 1992 — sucesivas reformas constitucionales eliminaron los límites de mandato, mientras la riqueza petrolera del país siguió distribuyéndose de forma extremadamente desigual entre la población, pese a colocar al Congo entre los mayores productores de petróleo del África subsahariana.",
+  "imagem": {
+   "alt": "Denis Sassou Nguesso y George W. Bush se dan la mano frente a las banderas del Congo y de los Estados Unidos.",
+   "legenda": "Denis Sassou Nguesso es recibido en la Casa Blanca en junio de 2006, tras regresar al poder en el Congo."
+  }
+ },
+ "p:cog-independencia-marxismo-golpes": {
+  "rotulo": "Independencia, marxismo y los golpes",
+  "regime": "república presidencialista, luego Estado marxista-leninista de partido único",
+  "textoMdx": "Fulbert Youlou es depuesto en un levantamiento popular en 1963, abriendo paso a una sucesión de gobiernos militares de izquierda cada vez más radicales — el Congo se convirtió, en 1969 bajo Marien Ngouabi, en el primer Estado de África que se declaró oficialmente marxista-leninista.\n\nNgouabi es asesinado en circunstancias nunca del todo esclarecidas en 1977, y Denis Sassou Nguesso asume la dirección del partido único dos años después, iniciando la primera de sus múltiples etapas en el poder congoleño durante las décadas siguientes.\n\nLa apertura multipartidista de comienzos de los años 1990 lleva a la elección de Pascal Lissouba en 1992 — experimento democrático que resultó breve y frágil ante las tensiones políticas y militares que se intensificaron en los años siguientes.",
+  "imagem": {
+   "alt": "Marien Ngouabi conversa con Nicolae Ceaușescu durante una reunión, con asesores sentados alrededor.",
+   "legenda": "Marien Ngouabi se reúne con Nicolae Ceaușescu en marzo de 1972, durante el período marxista del Congo."
+  }
+ },
+ "p:cog-reino-loango": {
+  "rotulo": "Reino de Loango",
+  "regime": "reino costero vili, participante activo del comercio atlántico",
+  "textoMdx": "El Reino de Loango se consolida en la costa atlántica desde mediados del siglo XVI, bajo la etnia vili, desarrollando un comercio propio y distinto del vecino Reino del Congo, al sur — inicialmente centrado en marfil y tejidos de fibra vegetal de calidad renombrada en toda la región.\n\nA partir del siglo XVII, Loango se convierte en participante activo del comercio atlántico de esclavos, con el puerto homónimo transformado en uno de los principales puntos de embarque de la costa centroafricana.\n\nEl reino conserva una independencia política relativa por más tiempo que muchos vecinos, debilitándose solo gradualmente a lo largo del siglo XIX ante la creciente presión comercial y política europea, antes de ser incorporado a la esfera de influencia colonial francesa en las décadas finales del siglo.",
+  "imagem": {
+   "alt": "Mapa del siglo XVIII representa la costa atlántica africana, ríos y reinos entre el golfo de Guinea, el Congo y Angola.",
+   "legenda": "Mapa de Rigobert Bonne publicado en 1770 registra los reinos y territorios de la costa del Congo durante la era de Loango."
+  }
+ }
+}

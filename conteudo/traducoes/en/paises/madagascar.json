@@ -1,0 +1,38 @@
+{
+ "p:mdg-independencia-tsiranana-ratsiraka": {
+  "rotulo": "Independence, Tsiranana and the Ratsiraka era",
+  "regime": "presidential republic, alternating between pro-French orientation, socialism and a severe electoral crisis",
+  "textoMdx": "Philibert Tsiranana leads an initial government with a pro-French orientation, overthrown by a popular uprising in 1972. Didier Ratsiraka governed, in intermittent periods over the following decades, under orientations that alternated between declared socialism and gradual liberalization.\n\nThe electoral crisis of 2001-2002 nearly divides the country in two, with contested results and political violence, before international recognition consolidated around the victory of Marc Ravalomanana.",
+  "imagem": {
+   "alt": "Philibert Tsiranana appears in a dark suit and tie in a black-and-white official portrait.",
+   "legenda": "Philibert Tsiranana is portrayed in 1960, the year Madagascar gained independence."
+  }
+ },
+ "p:mdg-instabilidade-rajoelina-atual": {
+  "rotulo": "Political instability and the Rajoelina era",
+  "regime": "unstable democratic republic, interrupted by a military-backed coup in 2009",
+  "textoMdx": "Ravalomanana is deposed by a coup led by Andry Rajoelina in 2009, with direct military support — an episode that provoked international sanctions and Madagascar's suspension from the African Union.\n\nRajoelina's transitional government gave way to elections, with Hery Rajaonarimampianina elected in 2013. Rajoelina returned to power through the electoral route in 2018 and again in 2023, the latter election marked by an opposition boycott and disputes over his eligibility, in light of questions about dual citizenship.\n\nMadagascar remains among the poorest countries in the world despite its globally unique biodiversity — more than 90% of its fauna exists nowhere else on the planet — and faces recurring humanitarian crises, including famine in the far south of the country, which the UN itself attributed to climate change rather than to armed conflict, one of the first cases of formal attribution of this kind.",
+  "imagem": {
+   "alt": "Andry Rajoelina appears in a dark blue suit and tie, looking at the camera in front of a light background.",
+   "legenda": "Andry Rajoelina is photographed at the White House in December 2022."
+  }
+ },
+ "p:mdg-madagascar-frances": {
+  "rotulo": "French Madagascar",
+  "regime": "French colony, site of one of the most violent episodes of colonial repression in the entire French empire",
+  "textoMdx": "The \"Red Shawls\" revolt, between 1895 and 1898, resists the newly completed French colonial conquest and is suppressed before the full consolidation of colonial administration.\n\nThe Malagasy Revolt of 1947 was an episode of colonial repression in the French empire. Estimates of the dead range from about eleven thousand to one hundred thousand people, a disparity that reflects decades of institutional suppression of the historical memory of the event, which was recognized only decades later.\n\nFull independence was obtained in June 1960, ending 64 years of direct French colonial rule.",
+  "imagem": {
+   "alt": "Children and teachers pose in rows in front of a colonial primary school in Antananarivo.",
+   "legenda": "Students and teachers of a colonial primary school pose in Antananarivo in 1908."
+  }
+ },
+ "p:mdg-reino-imerina": {
+  "rotulo": "Kingdom of Imerina",
+  "regime": "kingdom of the central highlands that would unify most of the island",
+  "textoMdx": "From 1787, Andrianampoinimerina begins the unification of most of the island under the Kingdom of Imerina, in the central highlands. His son and successor, Radama I, obtained formal British recognition from 1810 and carried out a modernization program that included military and educational training according to Western models.\n\n**Queen Ranavalona I, on the throne between 1828 and 1861, conducts a controversial reign — persecution of Christian converts and of foreign influence, judicial systems based on trial by ordeal, and policies that caused population losses through war and forced labor** — a reign that later Malagasy nationalist historiography reinterpreted, in a contested way, as a defense of national sovereignty against European colonial advance.\n\nThe last queen, Ranavalona III, resists French pressure until the military conquest of 1895-1896 formally ends the monarchy. The queen was exiled first to Réunion and then to Algeria, where she died in 1917.",
+  "imagem": {
+   "alt": "Queen Ranavalona III sits on a throne, wearing a crown and royal dress, with a Bible on the table beside her.",
+   "legenda": "Ranavalona III, the last sovereign of the Kingdom of Imerina, poses in Antananarivo around 1890."
+  }
+ }
+}

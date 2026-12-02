@@ -1,0 +1,47 @@
+{
+ "p:sle-guerra-civil": {
+  "rotulo": "Civil War",
+  "regime": "collapsing state, fragmented by an extremely violent armed insurgency financed by conflict diamonds",
+  "textoMdx": "The Revolutionary United Front, under Foday Sankoh and initially backed by the Liberian warlord Charles Taylor, invades Sierra Leone in 1991, beginning a civil war marked by brutality against civilians — mass amputation of hands, arms and legs as a deliberate tactic of terror.\n\nThe financing of the conflict through the exploitation and smuggling of diamonds — the so-called “blood diamonds” — drew international attention that resulted, years later, in the creation of the Kimberley Process, a certification system designed to prevent trade in stones mined in conflict zones.\n\nThe British military intervention of 2000, complementing a Nigerian peacekeeping force and later the UN itself, helped end the conflict — the war was officially declared over in January 2002, leaving between fifty and seventy thousand dead, and the Special Court for Sierra Leone convicted Charles Taylor himself in 2012 for the support he gave the RUF, the first conviction of a former head of state by an international court since Nuremberg.",
+  "imagem": {
+   "alt": "Evacuated civilians walk in a line along a track, escorted by soldiers.",
+   "legenda": "Evacuation of civilians in Freetown on 30 May 1997, during the civil war in Sierra Leone."
+  }
+ },
+ "p:sle-independencia-stevens-partido-unico": {
+  "rotulo": "Independence and Stevens's one-party state",
+  "regime": "parliamentary republic, later a one-party state under prolonged personal rule",
+  "textoMdx": "Milton Margai governs the first years of independence, but his death in 1964 opens a succession dispute that Siaka Stevens won in a contested manner — consolidating personal power over the following two decades.\n\n**Stevens formalizes a one-party state in 1978, while the country's mineral wealth, above all diamonds, is progressively diverted by corruption and smuggling networks rather than financing national development** — an economic and institutional collapse that, by the late 1980s, left the country vulnerable to the armed instability that followed.",
+  "imagem": {
+   "alt": "President Siaka Stevens talks with guests during a diplomatic reception in Freetown.",
+   "legenda": "Siaka Stevens at a reception of the United States embassy in Freetown, in 1976."
+  }
+ },
+ "p:sle-protetorado-britanico": {
+  "rotulo": "British Protectorate",
+  "regime": "coastal colony and interior protectorate, under distinct and unequal legal statutes",
+  "textoMdx": "Britain extends a formal protectorate over the Sierra Leonean interior in 1896, creating a dual administrative structure that legally distinguishes the population of the coastal colony, with broader rights, from the population of the interior protectorate, subject to more restrictive rules.\n\nThe imposition of a hut tax, in 1898, provokes an armed revolt led by the chief Bai Bureh — the Hut Tax War killed hundreds before being suppressed, exposing resentment against the new colonial tax order.\n\nThe nationalist movement grows gradually over the first half of the twentieth century, politically uniting, though tensely, the populations of the colony and the protectorate — full independence was achieved in April 1961, under the leadership of Milton Margai.",
+  "imagem": {
+   "alt": "Bai Bureh sits, with a beard and traditional dress, under British custody.",
+   "legenda": "Bai Bureh photographed in 1898, during the Hut Tax War against the British protectorate."
+  }
+ },
+ "p:sle-provincia-liberdade-colonia-coroa": {
+  "rotulo": "Province of Freedom and the Crown Colony",
+  "regime": "British abolitionist settlement, then a crown colony formed by successive waves of freed people",
+  "textoMdx": "British abolitionists found, in 1787, a settlement for freed former slaves in the region that became Sierra Leone — a project named the “Province of Freedom”, whose capital, Freetown, was established in 1792 by Black colonists loyal to the British crown who came from Nova Scotia, Canada, after fighting alongside the British in the American Revolution.\n\n**Jamaican Maroons, deported after a revolt in Jamaica, arrive in 1800, and thousands of Africans freed from slave ships intercepted by the Royal Navy after the abolition of the trade in 1807 joined the population in the following decades** — a mixture of origins that created the Creole culture and language of Sierra Leone.\n\n**Freetown becomes the base of the British squadron fighting the transatlantic slave trade, and the colony is raised to a British Crown Colony in 1808** — the so-called “recaptives”, freed directly from the slave ships, became a central and influential element of the emerging Creole society.",
+  "imagem": {
+   "alt": "Colored engraving shows Freetown along the shore, with houses, tropical vegetation and vessels in the bay.",
+   "legenda": "View of Freetown published in 1803, during the formation of the colony of freed people in Sierra Leone."
+  }
+ },
+ "p:sle-reconstrucao-ebola-atual": {
+  "rotulo": "Reconstruction, Ebola and contemporary Sierra Leone",
+  "regime": "democratic republic in post-war reconstruction",
+  "textoMdx": "Post-war reconstruction includes the disarmament of former combatants and reforms in diamond mining under the new international certification system, while successive democratic elections consolidate peaceful transfers of power between rival parties.\n\nThe Ebola epidemic, between 2014 and 2016, overburdens a health system already weakened by more than a decade of civil war, killing thousands of people and exposing structural gaps in the country's capacity to respond to health crises.\n\n**Despite the challenges of poverty and institutional reconstruction, Sierra Leone maintained democratic stability and civil peace in the decades following the war** — a recovery for a country that had, only a few years earlier, been among the symbols of state collapse in West Africa.",
+  "imagem": {
+   "alt": "Professionals in full protective gear work in front of an isolated hospital ward.",
+   "legenda": "Staff of the Kenema Government Hospital during the Ebola epidemic in Sierra Leone, in 2014."
+  }
+ }
+}

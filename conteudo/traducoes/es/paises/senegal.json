@@ -1,0 +1,38 @@
+{
+ "p:sen-alternancia-democratica-atual": {
+  "rotulo": "Alternancia democrática contemporánea",
+  "regime": "república presidencialista democrática, con alternancia competitiva entre partidos",
+  "textoMdx": "Abdoulaye Wade gobierna de 2000 a 2012, un período que combina una energía reformista inicial con la polémica por su intento de buscar un tercer mandato de legitimidad constitucional disputada; Macky Sall lo derrotó en las urnas en 2012.\n\n**Sall, a su vez, enfrentó la acusación de buscar también un tercer mandato polémico en 2023-2024, lo que generó protestas y represión, incluida la prisión del líder opositor Ousmane Sonko bajo cargos vistos como políticamente motivados**; Sall retiró su candidatura, preservando, aunque bajo tensión, la reputación democrática senegalesa.\n\n**Bassirou Diomaye Faye, joven candidato de oposición liberado de la cárcel días antes de la elección, gana la votación presidencial de marzo de 2024**; el resultado reafirmó a Senegal como democracia de África Occidental, en una década marcada por golpes militares recurrentes en varios países vecinos del Sahel.",
+  "imagem": {
+   "alt": "Macky Sall sonríe a la cámara con un traje oscuro, camisa blanca y corbata, frente a un fondo claro.",
+   "legenda": "Macky Sall en octubre de 2012, durante el primer año de su mandato presidencial."
+  }
+ },
+ "p:sen-colonizacao-francesa-comunas": {
+  "rotulo": "Colonización francesa y las Cuatro Comunas",
+  "regime": "puesto comercial francés, después colonia con estatus político excepcional para los habitantes de cuatro ciudades",
+  "textoMdx": "Francia funda Saint-Louis en 1659, uno de los asentamientos europeos permanentes más antiguos de África Occidental: un puesto comercial que, siglos después, se convirtió en la capital de África Occidental Francesa.\n\nLas Cuatro Comunas —Saint-Louis, Gorea, Rufisque y Dakar— reciben un estatuto político entre las colonias francesas africanas, y sus habitantes originarios adquieren la ciudadanía francesa plena y el derecho a representación parlamentaria: Blaise Diagne se convierte, en 1914, en el primer diputado negro africano elegido para la Asamblea Nacional francesa.\n\nEl movimiento nacionalista senegalés, liderado por el poeta y filósofo Léopold Sédar Senghor, figura central del movimiento cultural de la negritud, negocia una independencia que se consuma en agosto de 1960, tras una breve y frustrada experiencia de Federación de Malí con el vecino Sudán Francés.",
+  "imagem": {
+   "alt": "Postal en blanco y negro que muestra la estación de ferrocarril de Saint-Louis, con pasajeros frente al edificio y vagones sobre las vías.",
+   "legenda": "La primera estación de ferrocarril de Saint-Louis hacia 1902, cuando la ciudad era una de las comunas francesas de Senegal."
+  }
+ },
+ "p:sen-imperio-jolofo-reinos-wolof": {
+  "rotulo": "Imperio Yolof y los reinos wólof",
+  "regime": "confederación wólof, después reinos sucesores fragmentados",
+  "textoMdx": "El Imperio Yolof, confederación de Estados wólof y serer, se consolida hacia mediados del siglo XIV en la región senegambiana, controlando un territorio extenso entre el río Senegal y Gambia mediante un sistema tributario entre reinos vasallos.\n\nLa fragmentación del imperio, a lo largo del siglo XVI, da origen a reinos wólof sucesores independientes —Cayor, Baol, Walo, entre otros— que preservaron identidad y rivalidad propias incluso ante la llegada de comerciantes europeos a la costa atlántica.\n\nEstos reinos sucesores, debilitados por la integración en el comercio atlántico de esclavos y por conflictos internos recurrentes, fueron conquistados gradualmente o reducidos a protectorados por la expansión colonial francesa a lo largo del siglo XIX, proceso concluido hacia la década de 1890.",
+  "imagem": {
+   "alt": "Grabado de Lat Dior de pie, con túnica larga, faja en la cintura y turbante, con una espada colgando a su lado.",
+   "legenda": "Lat Dior, damel de Cayor y líder de la resistencia a la expansión francesa, en un grabado publicado en 1875."
+  }
+ },
+ "p:sen-senghor-diouf-democracia-consolidada": {
+  "rotulo": "Senghor, Diouf y la consolidación democrática",
+  "regime": "república presidencialista, gradualmente liberalizada hacia el multipartidismo competitivo",
+  "textoMdx": "Léopold Sédar Senghor gobierna el Senegal independiente durante dos décadas, combinando el dominio político con una apertura gradual a la competencia multipartidista a partir de 1976; se convirtió en fundador de una nación africana que se retiró voluntariamente del poder, en 1980, cediendo el lugar a Abdou Diouf.\n\nA diferencia de numerosos vecinos regionales, Senegal evitó cualquier golpe militar exitoso a lo largo de toda su historia independiente: hubo intentos, pero ninguno alcanzó el éxito, lo que preservó la continuidad constitucional civil en la región.\n\n**Una insurgencia separatista de baja intensidad en la región meridional de Casamance, iniciada en 1982, se extendió durante décadas sin amenazar la estabilidad nacional**; las elecciones de 2000, en las que el opositor histórico Abdoulaye Wade derrota a Diouf, consuman la primera alternancia democrática pacífica del poder en la historia senegalesa.",
+  "imagem": {
+   "alt": "Retrato en blanco y negro de Léopold Sédar Senghor sonriendo, con traje, corbata y gafas, frente a hojas de palmera.",
+   "legenda": "El presidente Léopold Sédar Senghor durante una visita a la sede de la UNESCO en París, en mayo de 1978."
+  }
+ }
+}

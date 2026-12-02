@@ -1,11 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
+import { useIdioma } from "@/lib/i18n/idioma";
 
 interface Item {
   id: string;
   ano: string;
   titulo: string;
+  /** O título nos outros idiomas; sem ele, o português. */
+  en?: string;
+  es?: string;
 }
 
 /**
@@ -14,6 +18,7 @@ interface Item {
  * uma lista com a barra de rolagem padrão do sistema, grossa e com setas.
  */
 export function IndiceDeEventos({ itens }: { itens: Item[] }) {
+  const [idioma] = useIdioma();
   const [ativo, setAtivo] = useState<string | null>(null);
   const lista = useRef<HTMLOListElement>(null);
 
@@ -60,7 +65,7 @@ export function IndiceDeEventos({ itens }: { itens: Item[] }) {
               }`}
             >
               <span className={`font-mono text-[10px] ${aceso ? "text-amber-500" : "text-zinc-600"}`}>{i.ano}</span>
-              <span>{i.titulo}</span>
+              <span>{(idioma === "en" ? i.en : idioma === "es" ? i.es : undefined) ?? i.titulo}</span>
             </a>
           </li>
         );

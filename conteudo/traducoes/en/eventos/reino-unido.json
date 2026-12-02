@@ -1,0 +1,66 @@
+{
+ "e:acordo-lancaster-house": {
+  "titulo": "Lancaster House Agreement",
+  "textoMdx": "Negotiated in London between the British government, the Salisbury regime and the Patriotic Front of Mugabe and Nkomo. It briefly returns the territory to Britain, disarms the armed fronts and sets an election by universal suffrage. It also freezes land redistribution for ten years, allowing only voluntary purchase — a clause that would decide much of the country's later history.",
+  "imagem": {
+   "alt": "Robert Mugabe in 1979, in a suit, speaking into a microphone during an interview.",
+   "legenda": "Mugabe in October 1979, during the Lancaster House negotiations. He had led the guerrilla campaign for thirteen years and would become prime minister within six months."
+  }
+ },
+ "e:gbr-1534-ato-de-supremacia": {
+  "titulo": "Act of Supremacy",
+  "textoMdx": "In November 1534 Parliament passes the Act of Supremacy, which declares King Henry VIII supreme head of the Church of England and breaks with Rome. The immediate motive is the papal refusal to annul the marriage to Catherine of Aragon. Between 1536 and 1541 the Crown dissolves the monasteries and takes over about a quarter of the kingdom's land, which it resells to the nobility and the lesser rural gentry to finance war."
+ },
+ "e:gbr-1588-armada-espanhola": {
+  "titulo": "Naval engagements against the Spanish Armada",
+  "textoMdx": "In July 1588 the fleet sent by Philip II to escort an invasion army is sighted off the coast of Cornwall and attacked along the Channel by more maneuverable English ships. At Calais it is dispersed by fireships, and on the return, storms off the coasts of Ireland and Scotland destroy much of the fleet. England loses fewer people, but the counter-Armada sent in 1589 fails in a similar way, and British naval supremacy is only secured two centuries later."
+ },
+ "e:gbr-1600-companhia-das-indias": {
+  "titulo": "Charter of the East India Company",
+  "textoMdx": "On 31 December 1600, Elizabeth I signs the charter that grants the East India Company the monopoly of English trade east of the Cape of Good Hope. The company is a joint-stock enterprise with its own fleet and troops, and a century and a half later it collects tribute in Bengal and governs tens of millions of people, with an army larger than that of the British state. The Indian empire is born from a private company."
+ },
+ "e:gbr-1649-execucao-de-carlos-i": {
+  "titulo": "Execution of Charles I",
+  "textoMdx": "On 30 January 1649, in Whitehall, Charles I is beheaded before the crowd, after a trial in which he refused to recognize the authority of the court. The House of Commons had created the court in January, against the rejection of the Lords. It is the first time a reigning monarch is tried and condemned by a court in England. The monarchy is abolished, and Oliver Cromwell governs as Lord Protector from 1653 to 1658."
+ },
+ "e:gbr-1689-declaracao-de-direitos": {
+  "titulo": "Bill of Rights",
+  "textoMdx": "On 16 December 1689, William III gives royal assent to the Bill of Rights, approved by Parliament after the flight of James II. The text prohibits the king from suspending laws, levying taxes or maintaining a standing army without parliamentary consent, and guarantees free elections and freedom of debate in Parliament. Five years later the Bank of England is created, and with it the public debt that finances long wars at low interest."
+ },
+ "e:gbr-1707-uniao-em-vigor": {
+  "titulo": "Acts of Union take effect",
+  "textoMdx": "On 1 May 1707 the Acts of Union, passed by the parliaments of Westminster and Edinburgh, take effect, and the two kingdoms become one: the Kingdom of Great Britain, with a single parliament at Westminster. The treaty includes compensation in English money covering the losses of Scottish investors in the failed Darien colonial project. Scotland keeps its own law, church and education system, and the union is ratified in Edinburgh amid street protests."
+ },
+ "e:gbr-1807-abolicao-do-trafico": {
+  "titulo": "Act abolishing the slave trade",
+  "textoMdx": "On 25 March 1807 the law prohibiting the slave trade on British ships receives royal assent, after twenty years of campaigning, including Thomas Clarkson's campaign and a parliamentary debate led by William Wilberforce. The law frees no one: it prohibits the trade. The Navy begins to patrol the Atlantic, and British pressure is what wrings from Brazil the commitment of 1826 and, unenforced for twenty years, the law of 1850."
+ },
+ "e:gbr-1833-abolicao-da-escravidao": {
+  "titulo": "Act abolishing slavery",
+  "textoMdx": "On 28 August 1833 the law abolishing slavery in the British colonies receives royal assent and takes effect the following August. The state pays twenty million pounds in compensation, about forty percent of the annual budget, not to the freed people but to the owners; the loan is only paid off by the Treasury in 2015. The freed people still serve four more years of compulsory labor under another name."
+ },
+ "e:gbr-1846-revogacao-das-leis-dos-cereais": {
+  "titulo": "Repeal of the Corn Laws",
+  "textoMdx": "On 26 June 1846 Prime Minister Robert Peel obtains royal assent for the law repealing tariffs on imported grain, passed with votes from both parties against the majority of his own Conservative party. The laws had protected the prices of British wheat producers since 1815 and made bread dearer. The repeal is decided in the second year of the famine in Ireland and marks the country's passage to free trade, which guides its economic policy until the First World War."
+ },
+ "e:gbr-1948-nhs": {
+  "titulo": "Opening of the National Health Service",
+  "textoMdx": "On 5 July 1948 the National Health Service begins operating, free at the point of use and financed by taxation, three years after the Labour government elected in 1945 took up the Beveridge report. Hospitals are nationalized and doctors are brought in under contract, after negotiation with the profession. Wartime rationing only ends in 1954, and health remains the issue that decides elections seventy years later."
+ },
+ "e:gbr-1998-acordo-de-belfast": {
+  "titulo": "Belfast Agreement",
+  "textoMdx": "On 10 April 1998, in Belfast, the Northern Irish parties and the British and Irish governments sign the agreement that establishes an assembly with mandatory power-sharing between the communities and the principle that union with Great Britain depends on the consent of the majority. A ministerial council between the two parts of the island is also created. The text is approved in referendums held on both sides of the border in May, and the thirty-year conflict, with about 3,500 dead, comes to an end."
+ },
+ "e:magna-carta": {
+  "titulo": "Sealing of Magna Carta",
+  "textoMdx": "At Runnymede, on the banks of the Thames, rebel barons impose on John Lackland a document that subjects the king to the law. Annulled by the pope a few weeks later, it was reissued several times and became a founding reference of constitutionalism.",
+  "imagem": {
+   "alt": "Parchment of Magna Carta covered in small Latin script in dense columns, with an irregular lower edge and no seal.",
+   "legenda": "One of the four surviving copies from 1215. The document is a list of concessions extracted under duress, not a statement of principles; the constitutional reading comes centuries later."
+  }
+ },
+ "e:tratado-anglo-irlandes-assinatura": {
+  "titulo": "Anglo-Irish Treaty",
+  "textoMdx": "Signed in London, it creates the Irish Free State as an autonomous dominion within the Empire, with an oath of allegiance to the Crown, and formalizes the partition of six counties of Ulster. Michael Collins, one of the signatories, described the act as signing his own death sentence; he was killed in an ambush eight months later, in the civil war that the Treaty provoked."
+ }
+}

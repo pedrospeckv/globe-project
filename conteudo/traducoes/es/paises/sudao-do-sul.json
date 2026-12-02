@@ -1,0 +1,20 @@
+{
+ "p:ssd-guerras-civis-caminho-independencia": {
+  "rotulo": "Guerras civiles y el camino a la independencia",
+  "regime": "territorio en rebelión armada continua contra el gobierno central sudanés",
+  "textoMdx": "La población del sur de Sudán, mayoritariamente cristiana y animista en contraste con el norte árabe-musulmán, resiste la marginación política heredada de la administración colonial británica a través de dos guerras civiles sucesivas contra Jartum. La primera, de 1955 a 1972, obtiene una autonomía regional temporal mediante el Acuerdo de Adís Abeba.\n\nLa revocación de esa autonomía y la imposición de la ley islámica sobre todo el territorio sudanés, en 1983, reavivan el conflicto armado bajo el Ejército de Liberación del Pueblo Sudanés, liderado por John Garang: la Segunda Guerra Civil Sudanesa se extendió por más de dos décadas, matando a unos dos millones de personas y desplazando a otros cuatro millones.\n\nEl Acuerdo de Paz Integral de 2005 pone fin al conflicto y concede al sur una autonomía sustancial y el derecho a un referéndum de autodeterminación en seis años. Garang murió en un accidente de helicóptero meses después de firmar el acuerdo, sin vivir para presenciar el resultado de la votación que consumó décadas de lucha armada.",
+  "imagem": {
+   "alt": "Fotografía en blanco y negro de seis hombres sentados alrededor de una mesa al aire libre.",
+   "legenda": "John Garang, primero a la derecha, recibe al congresista Gary Ackerman en un campamento del SPLA en 1989."
+  }
+ },
+ "p:ssd-independencia-guerra-civil-atual": {
+  "rotulo": "Independencia y la guerra civil sursudanesa",
+  "regime": "república presidencialista, sumida en guerra civil interna pocos años después de la independencia",
+  "textoMdx": "Sudán del Sur se convierte en el país más nuevo del mundo en julio de 2011, tras un referéndum aprobado por más del 98 % de los votantes; pero la esperanza de paz se desvaneció rápidamente ante una rivalidad política que se superpuso a profundas divisiones étnicas entre las comunidades dinka y nuer.\n\nLa disputa de poder entre el presidente Salva Kiir y el vicepresidente Riek Machar estalla en guerra civil abierta en diciembre de 2013, con violencia étnica sistemática de ambos bandos que mató a decenas de miles y desplazó a millones de personas en pocos años.\n\n**Sucesivos acuerdos de paz, incluido el Acuerdo Revitalizado de 2018, produjeron solo una estabilidad parcial e intermitente, con un gobierno de unidad formado únicamente en 2020 y todavía frágil**: Sudán del Sur permanece, más de una década después de su independencia, entre los países más pobres y dependientes de la ayuda humanitaria del mundo, pese a sus importantes reservas petroleras, que nunca se tradujeron en un desarrollo amplio.",
+  "imagem": {
+   "alt": "Soldados sursudaneses con uniforme de camuflaje y boinas rojas esperan en formación.",
+   "legenda": "Guardia presidencial durante las celebraciones oficiales de la independencia en Yuba, el 9 de julio de 2011."
+  }
+ }
+}

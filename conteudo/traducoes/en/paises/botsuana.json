@@ -1,0 +1,20 @@
+{
+ "p:bwa-independencia-diamantes-atual": {
+  "rotulo": "Independence, diamonds and the Botswana model",
+  "regime": "democratic republic, transformed by exceptionally prudent management of diamond wealth",
+  "textoMdx": "The discovery of diamonds at Orapa, in 1967, months after independence, radically transformed the economic prospects of one of the poorest countries in the world — but, unlike the \"resource curse\" pattern seen in so many other African contexts, Botswana converted this wealth into broad, genuine development.\n\nRelatively solid institutions inherited from the colonial era, combined with a carefully negotiated partnership with De Beers and sustained, prudent fiscal management, financed substantial investment in infrastructure, education and health — Botswana became one of the most consistent economic success stories in all of Africa, maintaining uninterrupted multiparty democracy with no military coup since independence.\n\nFrom the 1990s the country faced one of the highest HIV/AIDS prevalence rates in the world at its peak — an aggressive, internationally recognized public health response helped partially reverse the crisis in the following decades, even as the challenge of diversifying the economy beyond dependence on diamonds remains an unfinished task.",
+  "imagem": {
+   "alt": "Colorful portrait of Seretse Khama wearing a suit, striped tie and dark glasses.",
+   "legenda": "Seretse Khama, first president of Botswana, during a visit to European institutions in 1977."
+  }
+ },
+ "p:bwa-protetorado-bechuanalandia": {
+  "rotulo": "Bechuanaland Protectorate",
+  "regime": "British protectorate, obtained through the diplomatic initiative of Tswana kings to avoid annexation by a commercial company",
+  "textoMdx": "Three Tswana kings — Khama III, Sebele I and Bathoen I — travel to London in 1895 and obtain, directly from Queen Victoria, formal British protection over their territories, specifically to avoid annexation by Cecil Rhodes's British South Africa Company — a rare episode of African leadership using successful diplomacy to choose the least invasive of the colonial alternatives available.\n\nThe resulting protectorate remains, over seven decades, a territory of minimal colonial investment — one of the poorest in Africa by any measure at the time of independence.\n\n**Seretse Khama, Khama III's grandson, causes an international scandal in 1948 by marrying the Briton Ruth Williams, an interracial union that faces opposition both from the British colonial authorities, pressed by apartheid South Africa, and from sectors of his own Bangwato community** — his subsequent reconciliation and simultaneous rise as traditional chief and political leader led the territory to independence, obtained in September 1966.",
+  "imagem": {
+   "alt": "Black-and-white newspaper clipping showing Khama III seated in a chair, wearing a light suit and hat.",
+   "legenda": "Khama III, Tswana leader who preserved a margin of autonomy within the Bechuanaland Protectorate."
+  }
+ }
+}

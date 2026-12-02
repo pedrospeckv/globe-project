@@ -1,0 +1,62 @@
+{
+ "e:bgr-1014-batalha-de-kleidion": {
+  "titulo": "Battle of Kleidion",
+  "textoMdx": "In the Kleidion pass, near Mount Belasitsa, Emperor Basil II surrounds the army of Tsar Samuel. According to Byzantine chroniclers, he orders thousands of prisoners blinded and sends them back to the tsar, who dies two months later. Bulgarian resistance collapses, and in 1018 the last territory of the First Bulgarian Empire is annexed by Byzantium."
+ },
+ "e:bgr-1185-levante-asen-pedro": {
+  "titulo": "Revolt of Asen and Peter",
+  "textoMdx": "In Tarnovo, the boyar brothers Asen and Peter proclaim a revolt against Emperor Isaac II Angelos, after he rejects their request for land and imposes new taxes. The revolt defeats the Byzantine troops and founds the Second Bulgarian Empire, with Tarnovo as its capital. In 1204 Tsar Kaloyan receives a crown from Pope Innocent III."
+ },
+ "e:bgr-1230-batalha-de-klokotnitsa": {
+  "titulo": "Battle of Klokotnitsa",
+  "textoMdx": "Tsar Ivan Asen II defeats and captures Theodore Komnenos Doukas, ruler of Epirus and Thessalonica, who had invaded Bulgaria. Within weeks the Bulgarians occupy Thrace, Macedonia and Albania. It is the greatest territorial reach of the Second Empire, which dominates the Balkans from the Black Sea to the Adriatic until the Mongol invasions of 1242."
+ },
+ "e:bgr-1393-queda-de-tarnovo": {
+  "titulo": "Fall of Tarnovo",
+  "textoMdx": "After a three-month siege, the Ottoman army of Sultan Bayezid I takes Tarnovo, capital of Tsar Ivan Shishman. Patriarch Euthymius is exiled and the Bulgarian patriarchate is abolished. With the capture of Vidin in 1396, after the defeat of the crusaders at Nicopolis, all of Bulgaria comes under direct Ottoman rule for nearly five centuries."
+ },
+ "e:bgr-1835-escola-de-gabrovo": {
+  "titulo": "First secular Bulgarian school",
+  "textoMdx": "With funds from the merchants Vasil Aprilov and Nikolai Palauzov, the first secular school teaching in Bulgarian opens in Gabrovo, using the mutual instruction method. Within a few decades hundreds of similar schools appear in Bulgarian towns. The school network trains the generation of the National Revival that fights for a national church and later for independence."
+ },
+ "e:bgr-1876-levante-de-abril": {
+  "titulo": "April Uprising",
+  "textoMdx": "Bulgarian revolutionaries bring forward the uprising at Koprivshtitsa after the Ottoman police discover the conspiracy. The revolt is crushed within weeks by irregular troops, who massacre civilians in Batak and other villages. News of the massacres, reported in the British press, isolates the empire, and Russia declares war on the Ottomans in April 1877."
+ },
+ "e:bgr-1879-constituicao-de-tarnovo": {
+  "titulo": "Constitution of Tarnovo",
+  "textoMdx": "The constituent assembly of the autonomous principality created by the Treaty of Berlin adopts in Tarnovo a constitution with a unicameral parliament, male suffrage and broad civil rights. The next day it elects Alexander of Battenberg as prince. The text remains in force, with interruptions, until 1947. The date is given in the Gregorian calendar; in the Julian calendar, then in use in Bulgaria, it was 16 April."
+ },
+ "e:bgr-1885-unificacao": {
+  "titulo": "Unification with Eastern Rumelia",
+  "textoMdx": "Revolutionaries and militiamen take control of the government of Plovdiv, capital of the autonomous Ottoman province of Eastern Rumelia, which had been separated from Bulgaria at Berlin, and proclaim union with the principality. Serbia attacks in November and is defeated at Slivnitsa. In 1886 the sultan accepts the union de facto, against Russia's wishes, which forces Alexander to abdicate."
+ },
+ "e:bgr-1943-deportacao-suspensa": {
+  "titulo": "Suspension of the deportation of Bulgarian Jews",
+  "textoMdx": "After protests by deputies led by the vice president of parliament, Dimitar Peshev, and by the Orthodox Church, the government suspends the deportation of Jews from Bulgarian territory prior to 1941, agreed with Germany. Jews from Macedonia and Thrace occupied by Bulgaria are deported to Treblinka in the same month. Those of the Kingdom survive the war."
+ },
+ "e:bgr-1946-fim-da-monarquia": {
+  "titulo": "Referendum abolishes the monarchy",
+  "textoMdx": "Under a government of the Fatherland Front, dominated by the communists since the coup of September 1944 and with the Red Army in the country, a referendum abolishes the monarchy. Tsar Simeon II, nine years old, goes into exile, and the People's Republic is proclaimed on 15 September. By 1947 the agrarian opposition is eliminated, and its leader, Nikola Petkov, is hanged."
+ },
+ "e:bgr-1989-queda-de-zhivkov": {
+  "titulo": "Fall of Todor Zhivkov",
+  "textoMdx": "One day after the opening of the Berlin Wall, the Central Committee of the Communist Party removes Todor Zhivkov, who had been in power since 1954. Months earlier, the campaign of forced assimilation of Bulgarian Turks had driven more than 300,000 of them across the border into Turkey. The party gives up its monopoly on power, changes its name and wins the free election of June 1990."
+ },
+ "e:bgr-1991-nova-constituicao": {
+  "titulo": "Constitution of 1991",
+  "textoMdx": "The Grand National Assembly elected in 1990 adopts the constitution of the Republic of Bulgaria: a parliamentary republic, a president elected by direct vote, a constitutional court, and a ban on parties formed on an ethnic or religious basis. In October, the Union of Democratic Forces wins the election and forms the first non-communist government since 1944."
+ },
+ "e:bgr-681-fundacao-do-estado": {
+  "titulo": "Founding of the Bulgarian state",
+  "textoMdx": "After defeating a Byzantine army in the Danube delta, Khan Asparukh forces Constantinople to recognize by treaty the rule of the Bulgars and the Slavic tribes south of the river, in exchange for an annual tribute. Pliska becomes the center of the new khanate. The state blends the Bulgar aristocracy of Turkic origin with the Slavic and Christian population already living there."
+ },
+ "e:bgr-864-batismo-de-boris": {
+  "titulo": "Baptism of Boris I",
+  "textoMdx": "Under pressure from a Byzantine army, Khan Boris I accepts baptism according to the Byzantine rite, between 864 and 866 according to the sources, and imposes Christianity on the state. He then suppresses a revolt of pagan boyars. After negotiations with Rome, he obtains in 870 an autonomous Bulgarian Church within the Greek Church, and Christianity unites Bulgarians and Slavs under one faith."
+ },
+ "e:bgr-893-concilio-de-preslav": {
+  "titulo": "Council of Preslav",
+  "textoMdx": "A council convened by Boris I deposes his son Vladimir, who was trying to restore paganism, hands the throne to Simeon, moves the capital from Pliska to Preslav, and adopts the Slavic language, written in the alphabet of the disciples of Cyril and Methodius, in place of Greek in the liturgy and administration. The school of Preslav spreads this script among the Orthodox Slavs."
+ }
+}

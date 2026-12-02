@@ -1,0 +1,51 @@
+{
+ "o:pol-1455-annales-dlugosz": {
+  "titulo": "Annales seu cronici incliti regni Poloniae",
+  "autor": "Jan Długosz",
+  "textoMdx": "Latin chronicle of the kingdom of Poland, composed by Jan Długosz between about 1455 and 1480, with the history of the kings from the origins to the author's time. It was printed only after his death, in incomplete editions, and for centuries served as the reference for national history."
+ },
+ "o:pol-1580-treny": {
+  "titulo": "Treny",
+  "autor": "Jan Kochanowski",
+  "textoMdx": "Nineteen poems in the form of an elegy on the death of the poet's small daughter, published in Kraków in 1580. Written in Polish, they led critics of the time to find it strange that a private grief used the form reserved for great men and great deeds."
+ },
+ "o:pol-1834-pan-tadeusz": {
+  "titulo": "Pan Tadeusz, czyli ostatni zajazd na Litwie",
+  "autor": "Adam Mickiewicz",
+  "textoMdx": "Epic in twelve books about the Polish and Lithuanian gentry on the eve of the war of 1812. Mickiewicz wrote it in exile and published it in Paris in 1834, when Poland was divided among Russia, Prussia and Austria. The poem fixes the manor houses of Lithuania as the memory of a country without a state.",
+  "imagem": {
+   "alt": "Title page of volume two of the first edition (Paris, 1834) of «Pan Tadeusz, czyli ostatni zajazd na Litwie» by Adam Mickiewicz",
+   "legenda": "Title page of volume two of the first edition (Paris, 1834) of «Pan Tadeusz, czyli ostatni zajazd na Litwie»."
+  }
+ },
+ "o:pol-1937-ferdydurke": {
+  "titulo": "Ferdydurke",
+  "autor": "Witold Gombrowicz",
+  "textoMdx": "Novel about an adult dragged back to school, where social forms hold him in immaturity. Published in Warsaw by Rój in 1937, with a cover and illustrations by Bruno Schulz, it came out two years before the invasion that left Gombrowicz in exile in Argentina."
+ },
+ "o:pol-1942-wiersze-wybrane": {
+  "titulo": "Wiersze wybrane",
+  "autor": "Krzysztof Kamil Baczyński",
+  "textoMdx": "Volume printed clandestinely in Warsaw in May 1942, under the pseudonym Jan Bugaj. Baczyński had published in the press of the German occupation. He was killed on 4 August 1944, in the Warsaw Uprising, while fighting in the Old Town. The poems belong to the generation that came of age already during the war."
+ },
+ "o:pol-1948-popiol-i-diament": {
+  "titulo": "Ashes and Diamonds",
+  "autor": "Jerzy Andrzejewski",
+  "textoMdx": "Novel about the last day of the war in a small Polish town, centered on a young anti-communist guerrilla charged with killing a communist leader. Published in Warsaw by Czytelnik in 1948, after a serialized version in 1947, it portrays Poland reorganizing under the new regime."
+ },
+ "o:pol-1953-mente-cativa": {
+  "titulo": "The Captive Mind",
+  "autor": "Czesław Miłosz",
+  "textoMdx": "Nine essays on intellectuals of Central and Eastern Europe who accepted communist doctrine after 1945, written in Paris in 1951 and 1952. It came out in Paris in 1953 and, the same year, in English from Secker & Warburg."
+ },
+ "o:pol-1993-koniec-i-poczatek": {
+  "titulo": "The End and the Beginning",
+  "autor": "Wisława Szymborska",
+  "textoMdx": "Volume of poems published in 1993, four years after the elections of 1989. In the list of books that Szymborska submitted for the Nobel, it comes after Ludzie na moście (1986). She had lived in Kraków since 1931. The Nobel Prize in Literature was awarded to her in 1996."
+ },
+ "o:pol-2014-ksiegi-jakubowe": {
+  "titulo": "The Books of Jacob",
+  "autor": "Olga Tokarczuk",
+  "textoMdx": "Novel of 2014 about Jacob Frank, leader of a Jewish sect of the 18th century in the Polish-Lithuanian Commonwealth, who urged his followers to convert to Islam and to Catholicism. The narrative passes through many characters. The following year the book received the Nike Prize."
+ }
+}
