@@ -4,8 +4,8 @@ O atlas lê anotações pessoais (as `notas`), mas **nenhuma anotação pessoal 
 
 ## Como funciona
 
-- `conteudo/notas/` é o que o site publica. Está vazio por escolha: só entra ali o que passou pela revisão
-  com fonte e que o autor quer ver publicado.
+- `conteudo/notas/` é o que o site publica: só entra ali o que foi reescrito em voz pública (`scripts/reescrita/`),
+  passou pela revisão com fonte e que o autor aprovou.
 - `conteudo/privado/` é **ignorada pelo git** (`.gitignore`). Nunca vai para o repositório nem para o site publicado.
   - `conteudo/privado/notas/*.json`: as anotações, no mesmo formato de `conteudo/notas/`.
   - `conteudo/privado/traducoes/<en|es>/notas/*.json`: as traduções delas.
