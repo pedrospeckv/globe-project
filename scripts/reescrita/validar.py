@@ -17,7 +17,7 @@ import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from _comum import *
 
-PESSOAL = re.compile(r"\b(eu|meu|minha|meus|minhas|comigo|d?este caderno|d?esta nota|d?esta anotação|nesta nota|nesta anotação|Pedro)\b", re.I)
+PESSOAL = re.compile(r"\b(eu|meu|minha|meus|minhas|comigo|d?este caderno|d?esta nota|d?esta anotação|nesta nota|nesta anotação)\b", re.I)
 ESTRUTURA = re.compile(r"^(\s*#{1,6}\s|\s*\||\s*[-*+]\s|\s*\d+[.)]\s|\s*>|\s*-{3,}\s*$)", re.M)
 
 
