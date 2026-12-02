@@ -1,10 +1,10 @@
 # Exemplos: notas de livro
 
-Estes sete arquivos são **exemplos** de como um livro entra na estante de um país. Não fazem parte do
+Este arquivo é um **exemplo** de como um livro entra na estante de um país. Não faz parte do
 acervo: a pasta `docs/` não é lida pelo site, e um teste (`lib/conteudo/exemplos.test.ts`) confere que
-continuam válidos e que apontam para países que existem.
+continua válido e que aponta para países que existem.
 
-Para publicar uma nota de livro de verdade, copie um deles para `conteudo/notas/<id>.json` e troque o texto.
+Para publicar uma nota de livro de verdade, copie-o para `conteudo/notas/<id>.json` e troque o texto.
 
 ## O que decide onde o livro aparece: o ASSUNTO, não o autor
 
@@ -35,8 +35,7 @@ crônica), com a obra ligada ao país de origem. Livro de história sobre a Noru
     "editora": "Crítica",
     "publicado": "2021-10-20",
     "paginas": 882,
-    "capa": "https://…",
-    "terminadoEm": "2023-02-01"
+    "capa": "https://…"
   },
   "fontes": ["id-de-uma-fonte-de-conteudo/fontes"]
 }
