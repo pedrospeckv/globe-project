@@ -49,3 +49,15 @@ crônica), com a obra ligada ao país de origem. Livro de história sobre a Noru
   O título do livro em cada idioma vai em `livro.titulo`.
 
 Os exemplos incluem o texto de leitura de quem os escreveu; o que importa para outro contribuidor é a **forma**.
+
+## Título do livro em outros idiomas
+
+Ao traduzir a nota de um livro, `livro.titulo` leva o título da edição naquele idioma, não uma tradução literal.
+Confirmados:
+
+| id | EN | ES |
+|---|---|---|
+| `vikings` | *The Children of Ash and Elm: A History of the Vikings* (Neil Price, título original) | *Vikingos: la historia definitiva de los pueblos del norte* (Ático de los Libros, 2020) |
+
+`editora`, `publicado` e `paginas` do exemplo descrevem a edição lida pelo autor (Crítica, 882 p.), não a espanhola:
+não copie esses campos para a tradução.
