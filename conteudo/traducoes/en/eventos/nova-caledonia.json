@@ -1,0 +1,58 @@
+{
+ "e:ncl--1100-povoamento-lapita": {
+  "titulo": "First Lapita settlement",
+  "textoMdx": "Groups who made Lapita pottery settle the archipelago between 1100 and 1050 BC, according to more than 80 radiocarbon dates."
+ },
+ "e:ncl-1774-cook": {
+  "titulo": "James Cook arrives and names New Caledonia",
+  "textoMdx": "James Cook sights the island on 4 September 1774 and calls it New Caledonia."
+ },
+ "e:ncl-1853-posse-francesa": {
+  "titulo": "France takes possession of Grande Terre",
+  "textoMdx": "France takes possession of Grande Terre without establishing legal relations with the Kanak population, according to the preamble to the Nouméa Accord."
+ },
+ "e:ncl-1878-morte-atai": {
+  "titulo": "Death of Ataï in the Kanak insurrection",
+  "textoMdx": "During the repression of the 1878 Kanak insurrection, chief Ataï is killed in an operation near La Foa, according to the officer Henri Rivière."
+ },
+ "e:ncl-1946-territorio-ultramarino": {
+  "titulo": "End of the indigénat and overseas territory",
+  "textoMdx": "The Kanak leave the indigénat regime and receive French citizenship, and the 1946 Constitution makes New Caledonia an overseas territory."
+ },
+ "e:ncl-1984-flnks": {
+  "titulo": "Founding of the FLNKS",
+  "textoMdx": "The pro-independence front becomes the Kanak and Socialist National Liberation Front, at the start of four years of political violence."
+ },
+ "e:ncl-1988-acordos-matignon": {
+  "titulo": "Matignon Accords",
+  "textoMdx": "Jean-Marie Tjibaou and Jacques Lafleur agree to postpone the self-determination vote by ten years, weeks after the Ouvéa hostage-taking."
+ },
+ "e:ncl-1998-acordo-noumea": {
+  "titulo": "Nouméa Accord",
+  "textoMdx": "The accord acknowledges the shadows of the colonial period and proposes a shared sovereignty with France, with referendums on independence after twenty years."
+ },
+ "e:ncl-2018-primeira-consulta": {
+  "titulo": "First referendum on independence",
+  "textoMdx": "In the first of the three referendums provided for by the Nouméa Accord, 57% reject independence, according to ABC News."
+ },
+ "e:ncl-2021-terceira-consulta": {
+  "titulo": "Third referendum, boycotted by the pro-independence side",
+  "textoMdx": "With the pro-independence boycott, the no vote obtains 96.50% of the votes and turnout stands at 43.87%."
+ },
+ "e:ncl-2024-disturbios": {
+  "titulo": "Unrest against the electoral reform begins",
+  "textoMdx": "The reform of the electorate for provincial elections sets off unrest that leaves 13 dead, according to ABC News."
+ },
+ "e:ncl-2025-acordo-bougival": {
+  "titulo": "Bougival agreement",
+  "textoMdx": "The agreement provides for a State of New Caledonia within the Republic and a Caledonian nationality, without independence."
+ },
+ "e:ncl-2026-eleicoes-provinciais": {
+  "titulo": "Provincial elections keep the blocs in place",
+  "textoMdx": "The loyalists win in the South Province, with 28 of the 40 seats, and the pro-independence side leads in the North and the Loyalty Islands."
+ },
+ "e:ncl-2026-parlamento-rejeita-bougival": {
+  "titulo": "French Parliament rejects the Bougival agreement",
+  "textoMdx": "The French Parliament rejects the Bougival agreement and the Matignon-Oudinot negotiation that followed it, according to RNZ."
+ }
+}

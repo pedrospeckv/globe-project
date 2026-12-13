@@ -1,0 +1,50 @@
+{
+ "e:isr-0063-pompeu-templo": {
+  "titulo": "Pompey takes Jerusalem and enters the Temple",
+  "textoMdx": "Called on to arbitrate the war between the Hasmonean brothers Hyrcanus and Aristobulus, Pompey takes Jerusalem and enters the sanctuary of the Temple, according to Josephus."
+ },
+ "e:isr-0135-bitara-adriano": {
+  "titulo": "Fall of Bethar and end of the Bar Kokhba revolt",
+  "textoMdx": "Eusebius places the siege of Bethar in the 18th year of Hadrian; with the defeat of Bar Kokhba, a decree forbids Jews to go up to the region of Jerusalem, renamed Aelia."
+ },
+ "e:isr-0142-independencia-hasmoneia": {
+  "titulo": "Simon Maccabeus and the end of the Seleucid yoke",
+  "textoMdx": "In the year 170 of the Seleucid era, the First Book of Maccabees declares “the yoke of the gentiles” lifted from Israel, and contracts begin to be dated by the first year of Simon, high priest."
+ },
+ "e:isr-0597-tomada-jerusalem": {
+  "titulo": "Babylon takes Jerusalem",
+  "textoMdx": "Nebuchadnezzar II takes Jerusalem and appoints a king of his choosing, according to the Babylonian chronicle that records the first years of his reign."
+ },
+ "e:isr-1099-cruzados-jerusalem": {
+  "titulo": "Crusaders take Jerusalem",
+  "textoMdx": "The First Crusade takes Jerusalem and massacres the city's Muslims and Jews; the victors found the Latin Kingdom of Jerusalem."
+ },
+ "e:isr-1208-estela-merneptah": {
+  "titulo": "Merneptah Stele mentions Israel",
+  "textoMdx": "The stele of the pharaoh Merneptah, from the late 13th century BC, carries the first known mention of Israel outside the Bible, as a people located in Canaan, not as a territory."
+ },
+ "e:isr-1917-declaracao-balfour": {
+  "titulo": "Balfour Declaration",
+  "textoMdx": "The British government declares that it views with favour the establishment in Palestine of a national home for the Jewish people, without prejudice to the rights of the non-Jewish communities."
+ },
+ "e:isr-1947-resolucao-181": {
+  "titulo": "UN adopts Resolution 181, on partition",
+  "textoMdx": "The General Assembly recommends the partition of Palestine into an Arab state and a Jewish state, with an international regime for Jerusalem."
+ },
+ "e:isr-1948-independencia": {
+  "titulo": "Israel declares its independence",
+  "textoMdx": "On the last day of the British mandate, the declaration read in Tel Aviv proclaims the State of Israel."
+ },
+ "e:isr-1979-tratado-egito": {
+  "titulo": "Peace treaty between Egypt and Israel",
+  "textoMdx": "Egypt becomes the first Arab country to formally recognise Israel, which returns Sinai."
+ },
+ "e:isr-1994-paz-jordania": {
+  "titulo": "Peace treaty between Israel and Jordan",
+  "textoMdx": "Israel and Jordan sign the peace treaty that sets the international border between the two states."
+ },
+ "e:isr-2023-ataque-hamas": {
+  "titulo": "Hamas attack on Israel",
+  "textoMdx": "A Hamas-led attack from Gaza kills 1,200 people in Israel and takes 250 hostages; the war in Gaza begins."
+ }
+}

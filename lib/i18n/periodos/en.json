@@ -233,6 +233,48 @@
 "resumo": "Occupied by four Allied powers for ten years, longer than West Germany took to regain full sovereignty, Austria emerges in 1955 with a unique status: permanent neutrality, negotiated as the price of Soviet withdrawal, months before the formation of the Warsaw Pact itself.",
 "alt": "The first printed page of the British law on the Austrian State Treaty, with its title, date and legislative text."
 },
+"ata-descobrimentos-reivindicacoes": {
+"rotulo": "Antarctica before the treaty: discoveries and claims",
+"regime": "no common government; seven states with claims, partly overlapping",
+"resumo": "**In 1840 Jules Dumont d'Urville lands at the Rocher du Débarquement, a small island off the Antarctic coast, and Adélie Land becomes associated with France.** The expedition reaches the spot on 21 January 1840, and the landing is the starting point of the French presence on this coast. From then on France appears among the states that claim parts of the…",
+"alt": "Photograph from the Nimrod expedition, led by Ernest Shackleton, taken in 1908."
+},
+"ata-protocolo-madri": {
+"rotulo": "Antarctica under the Madrid Protocol",
+"regime": "environmental protection; mining prohibited, except for scientific research",
+"resumo": "**On 4 October 1991, in Madrid, the parties sign the Protocol on Environmental Protection, which prohibits activities relating to Antarctic mineral resources, except scientific research.** The protocol enters into force in 1998. Article 7 deals with the mineral ban, and the protocol requires environmental impact assessment for proposed activities, in Annex…",
+"alt": "Amundsen–Scott Station, at the South Pole, in a photograph from February 2008."
+},
+"ata-tratado-em-vigor": {
+"rotulo": "Antarctica under the Treaty: claims frozen",
+"regime": "scientific cooperation; claims frozen, neither renounced nor recognised",
+"resumo": "**The Antarctic Treaty, signed on 1 December 1959, does not renounce the claims and forbids new ones.** Under Article IV, acts or activities carried out while the treaty is in force do not serve as a basis for asserting or denying sovereignty, and no new or enlarged claim may be made. The treaty enters into force in 1961.",
+"alt": "1971 Soviet stamp with the emblem of the Antarctic Treaty, a map of the continent and a Russian station."
+},
+"atf-dependencia-madagascar": {
+"rotulo": "Dependency of Madagascar",
+"regime": "southern islands administered as a dependency of Madagascar, a French colony",
+"resumo": "**Between 1924 and 1955 the southern islands use Madagascar's stamps and are administered from that French colony.** After 1923, with the assertion of French sovereignty, France administers the Crozet Islands as a dependency of Madagascar. The postage stamps used from 1924 to 1955 are those of Madagascar.",
+"alt": "Black-and-white photograph, dated 5 January 1931, of the British ceremony claiming Adélie Land, during BANZARE's second voyage."
+},
+"atf-ilhas-austrais-franca": {
+"rotulo": "France's southern islands: Kerguelen, Crozet, Saint-Paul and Amsterdam",
+"regime": "French possessions without unified administration; Adélie Land discovered in 1840",
+"resumo": "**In 1772 Yves-Joseph de Kerguelen discovers the archipelago that bears his name, on 12 February, and Julien Crozet takes possession of the Crozet archipelago in the name of France, on 24 January.** The Crozet archipelago is discovered by the expedition of Marc-Joseph Marion du Fresne, whose second-in-command is Julien Crozet, and the landing is made on…",
+"alt": "Illustration of Observatory Bay, on Kerguelen, with the main camp of the 1874 British expedition."
+},
+"atf-ilhas-esparsas": {
+"rotulo": "Southern Lands with the Scattered Islands",
+"regime": "territory with the Scattered Islands incorporated; reintegration requested by Madagascar",
+"resumo": "**On 21 February 2007 the Scattered Islands become part of the French Southern and Antarctic Lands.** The islands are Europa, Bassas da India, Juan de Nova and the Glorioso Islands, in the Mozambique Channel, and Tromelin, north of Réunion. With them, the whole brings together the southern districts, Adélie Land and the Scattered Islands, which the TAAF…",
+"alt": "Aerial photograph of Juan de Nova island, in the Scattered Islands, taken from the International Space Station."
+},
+"atf-taaf-territorio": {
+"rotulo": "French Southern and Antarctic Lands",
+"regime": "overseas territory with administrative and financial autonomy; Adélie Land incorporated",
+"resumo": "**The law of 6 August 1955 brings Saint-Paul, Amsterdam, Crozet, Kerguelen and Adélie Land together in a single territory, with administrative and financial autonomy, called the French Southern and Antarctic Lands.** Under the law, Crozet becomes one of the territory's districts, alongside Kerguelen, Saint-Paul and Amsterdam.",
+"alt": "Large shelter dug into the snow in Adélie Land, in August 1977."
+},
 "aus-colonizacao-britanica-seis-colonias": {
 "rotulo": "British colonization and the six colonies",
 "regime": "British penal colonies, later self-governing colonies",
@@ -1445,6 +1487,48 @@
 "resumo": "The year 1492 concentrates three events that defined modern Spain: the fall of Granada, the expulsion of the Jews and Columbus’s arrival in the Americas — and the monarchy that emerged from that year became, under the Habsburgs, the first truly global power.",
 "alt": "Two commanders meet between rows of soldiers armed with lances, in front of a landscape of war."
 },
+"esh-guerguerat-reconhecimentos": {
+"rotulo": "War rekindled, recognitions and the end of MINURSO",
+"regime": "open dispute between Morocco and the SADR; international recognitions divided; UN mission ended in 2026",
+"resumo": "On 13 November 2020 Moroccan forces enter the Guerguerat buffer zone to clear the road that Sahrawi protesters were blocking. The Polisario Front declares the end of the 1991 ceasefire. The Security Council's chronology records the Moroccan entry and the declaration of the end of the ceasefire as the formal breakdown of the 1991 agreement.",
+"alt": "Sandy beach with gentle waves, under a blue sky, and cliffs in the background."
+},
+"esh-guerra-rasd": {
+"rotulo": "Sahrawi Arab Democratic Republic and the war",
+"regime": "two powers contest the territory: Morocco, which administers most of it, and the SADR, proclaimed by the Polisario Front",
+"resumo": "On 27 February 1976 the Polisario Front proclaims the Sahrawi Arab Democratic Republic (SADR) and announces armed struggle for the right to self-determination. In the same period Morocco comes to administer most of the territory. The Security Council's chronology describes that moment as the Moroccan annexation. Each side uses the word that supports its…",
+"alt": "Soldiers in uniform, lined up in a military parade, with rifles and berets."
+},
+"esh-marcha-verde-madri": {
+"rotulo": "Green March and tripartite administration",
+"regime": "temporary tripartite administration among Spain, Morocco and Mauritania, without transfer of sovereignty according to the text of the agreement",
+"resumo": "On 16 October 1975 the International Court of Justice answers the General Assembly: it finds no tie of territorial sovereignty between Western Sahara and Morocco or the Mauritanian entity, and recognises ties of allegiance of some groups to the sultan and land-use rights linked to the Mauritanian entity. The opinion also says that these ties do not affect…",
+"alt": "Handwritten page with an oath in Arabic, signed by King Hassan II."
+},
+"esh-minurso-autonomia": {
+"rotulo": "MINURSO, ceasefire and autonomy plan",
+"regime": "territory divided de facto between Morocco, which controls most of it, and the SADR; ceasefire monitored by the UN",
+"resumo": "Resolution 690, of 29 April 1991, creates MINURSO to implement the settlement proposals accepted by Morocco and the Polisario Front on 30 August 1988, with a transition period to prepare a referendum on independence or integration with Morocco. The ceasefire takes effect during 1991, and the mission is charged with monitoring it. The referendum is never…",
+"alt": "MINURSO headquarters building in Laayoune, with UN and Moroccan flags at the entrance."
+},
+"esh-rio-de-ouro-protetorado": {
+"rotulo": "Río de Oro coast under Spanish protectorate",
+"regime": "Spanish colonial protectorate, with its presence concentrated on the coast and in isolated posts",
+"resumo": "In 1884 Spain claims a protectorate over the coast between Cape Bojador and Cape Blanc and sets up posts on the coast, among them Villa Cisneros, today Dakhla. In 1975 the International Court of Justice answered the General Assembly that the territory was not terra nullius when Spain colonised it.",
+"alt": "Coloured hand-drawn map of Western Sahara, with the coast, the names of the regions and the legend in Spanish."
+},
+"esh-saara-espanhol-provincia": {
+"rotulo": "Province of Spanish Sahara",
+"regime": "Spanish colonial province, with Spain as the administering power recognised by the UN",
+"resumo": "On 16 December 1965 the UN General Assembly adopts Resolution 2072, which asks Spain, as administering power, to take measures for the liberation of Spanish Sahara and Ifni and to negotiate the questions of sovereignty raised by the two territories. The vote is 100 in favour, 2 against (Portugal and Spain) and 4 abstentions (France, South Africa, the United…",
+"alt": "Light-coloured Spanish barracks building, with façade and gate, photographed in Laayoune."
+},
+"esh-sanhaja-confederacoes": {
+"rotulo": "Sanhaja confederations and Saharan tribes",
+"regime": "societies of tribes and confederations without a single state; ties of allegiance to the sultan of Morocco and rights linked to the Mauritanian entity, according to the ICJ opinion",
+"resumo": "The Almoravid movement, which unifies much of north-west Africa from around 1040, is born among the Sanhaja tribes of the desert, and the Lamtuna, linked to the western Sahara, are among its bases. The force that comes out of the desert founds Marrakesh in 1070 and, within a few decades, rules Morocco and part of the Iberian Peninsula. The movement shows…",
+"alt": "Brightly coloured medieval map sheet, with the Atlantic coast and names written in Gothic style across the desert."
+},
 "est-estonia-sovietica": {
 "rotulo": "Estonian Soviet Socialist Republic",
 "regime": "single-party Soviet socialist republic",
@@ -1558,6 +1642,48 @@
 "regime": "constitutional monarchy, later an unstable republic under successive military coups with ethnic motivation",
 "resumo": "Fijian independence, achieved in October 1970, preserves a delicate political balance between the indigenous and Indo-Fijian communities — a balance that breaks in 1987, when the election of a government supported mostly by Indo-Fijian voters provokes two successive military coups led by Colonel Sitiveni Rabuka, restoring indigenous political dominance…",
 "alt": "Burned, half-destroyed façade of an Indian restaurant in the commercial center of Suva."
+},
+"fk-avistagens-sem-colonia": {
+"rotulo": "Islands without permanent settlement",
+"regime": "no state established; visits, sightings and mapping by passing navigators",
+"resumo": "The first European records come from passing navigators. John Davis, in the service of England, sights the archipelago on 14 August 1592 while searching for the passage through the Strait of Magellan. The islands' museum gives this date as the first recorded sighting, but not as the first visit: there are hypotheses of unrecorded Portuguese visits, and some…",
+"alt": "French map of South America, from around 1710, showing the southern tip of the continent and the islands off Patagonia."
+},
+"fk-colonia-britanica": {
+"rotulo": "British colony",
+"regime": "British Crown colony, administered by the United Kingdom with a local government",
+"resumo": "**At the start of 1833 the British Navy returns to the archipelago, removes the Argentine garrison and reasserts the United Kingdom's sovereignty.** The ships Clio and Tyne, under Captain Onslow, reach the post (naval-history.net). The Argentine Foreign Ministry calls the act an illegal occupation, dates it to 3 January and holds that it interrupted…",
+"alt": "Page of an 1884 sailing directions book with a plan of Stanley harbour and bay."
+},
+"fk-espanha-puerto-soledad": {
+"rotulo": "Spanish government of Puerto Soledad",
+"regime": "colony of the Spanish Crown, governed under orders from Buenos Aires; British garrison at Port Egmont until 1774",
+"resumo": "**From 1767 Spain holds Puerto Soledad as a Crown colony, with governors sent from Buenos Aires.** According to the Argentine Foreign Ministry (Cancillería), 32 Spanish governors hold the post between 1767 and 1811, before the independence of the provinces of the Río de la Plata.",
+"alt": "Old map of Port Louis, the settlement Spain went on to call Puerto Soledad."
+},
+"fk-franca-port-louis": {
+"rotulo": "French colony of Port Louis",
+"regime": "French colony at Port Louis, with a parallel British claim at Port Egmont",
+"resumo": "**Louis Antoine de Bougainville founds Port Louis, on Berkeley Sound, in 1764, the first colony in the archipelago.** The settlement is named Fort Saint-Louis, and the French call the islands the Îles Malouines, according to the islands' museum.",
+"alt": "Eighteenth-century map of the Strait of Magellan and the Malouine island, with captions in French."
+},
+"fk-guerra-1982": {
+"rotulo": "Argentine occupation and war",
+"regime": "Argentine military occupation, followed by British recapture by force",
+"resumo": "**On 2 April 1982 Argentine forces occupy the archipelago.** According to the Bundeszentrale für politische Bildung, the military government of General Leopoldo Galtieri hoped to win political support with the move, because the demand to raise the Argentine flag over the islands was very popular, and the regime faced an economic crisis and international…",
+"alt": "Argentine military amphibious vehicle drives along a street in the islands' capital during the occupation."
+},
+"fk-territorio-ultramarino": {
+"rotulo": "British overseas territory",
+"regime": "British overseas territory with local government for internal affairs; sovereignty disputed by Argentina",
+"resumo": "**Since the end of the war the archipelago has been a British overseas territory with local government for internal affairs.** The United Kingdom is responsible for defence and foreign relations, according to official British policy.",
+"alt": "Church and harbour of the islands' capital, with the shoreline and the buildings near the water."
+},
+"fk-vernet-puerto-soledad": {
+"rotulo": "Possession by the United Provinces and Vernet's post",
+"regime": "no Spanish governor from 1811; possession declared by the United Provinces in 1820 and Luis Vernet's civil colony from 1826",
+"resumo": "The succession of Spanish governors ends in 1811, during the independence process of the provinces of the Río de la Plata, according to the Argentine Foreign Ministry.",
+"alt": "Map of Soledad Island drawn by Luis Vernet."
 },
 "fr-antigo-regime": {
 "rotulo": "Kingdom of France",
@@ -2284,6 +2410,96 @@
 "regime": "kingdom in personal union with Denmark until 1944; republic since then",
 "resumo": "Full sovereignty arrives in 1918, but in personal union with the Danish crown; full independence is only completed in 1944, in the middle of the Second World War, through a referendum that takes advantage of the German occupation of Denmark itself.",
 "alt": "Icelandic patrol ship Albert sails near the British trawler Coventry City in choppy waters."
+},
+"isr-aiubidas-mamelucos": {
+"rotulo": "Ayyubid and Mamluk sultanates",
+"regime": "sultanates with capitals in Egypt and Damascus",
+"resumo": "**On 2 October 1187 Jerusalem surrenders to Saladin, and an anonymous Latin chronicle records the terms: a ransom of ten bezants per man, five per woman and one per child up to seven years old, with 40 days to pay.** Those who do not pay become booty. Saladin restores the al-Aqsa mosque in the same year.",
+"alt": "Copper coin of the Mamluk sultan Barquq, struck in Damascus between 1382 and 1389."
+},
+"isr-califados": {
+"rotulo": "Umayyad, Abbasid and Fatimid caliphates",
+"regime": "successive caliphates centred outside the region",
+"resumo": "**The Umayyad caliph Abd al-Malik has the Dome of the Rock built in Jerusalem, begun in the year 69 of the Hijra and completed in the year 72, which corresponds to 691.** The date comes from Muslim chroniclers translated and collected by Guy Le Strange; the same caliph rebuilds the al-Aqsa mosque. The Arab geographers divide Syria into military districts,…",
+"alt": "Abbasid copper coin struck in al-Quds (Jerusalem), in the year 219 of the Hijra."
+},
+"isr-canaa-comunidades": {
+"rotulo": "Canaan and Israelite communities",
+"regime": "Canaanite society; Israelite communities without a centralised state in the archaeological record cited",
+"resumo": "The oldest mention of Israel outside the Bible is a stele of the pharaoh Merneptah, from the late 13th century BC. **The text calls Israel a people, not a territory, and places that group in Canaan, not in Egypt.**",
+"alt": "Merneptah Stele, an Egyptian stone bearing the name of Israel, on display in the Cairo Museum."
+},
+"isr-estado-1948": {
+"rotulo": "State of Israel",
+"regime": "parliamentary state",
+"resumo": "**On 14 May 1948, on the last day of the mandate, the declaration of independence proclaims in Tel Aviv the State of Israel in Eretz-Israel.** The text calls on the Arabs living in the new state to remain and take part in building it with full citizenship and due representation, and promises social and political equality to all inhabitants, irrespective of…",
+"alt": "Arab Legion firing a field gun in the fighting around Jerusalem, in 1948."
+},
+"isr-estado-1967": {
+"rotulo": "State of Israel (1949 lines)",
+"regime": "parliamentary state; since 1967, administers the territories conquered in that year's war",
+"resumo": "**On 22 November 1967, after the Six-Day War, the Security Council unanimously adopts Resolution 242, which calls for the withdrawal of Israeli armed forces “from territories occupied in the recent conflict”** and the recognition of the right of every state in the area to live in peace within secure boundaries. Resolution 338, of 22 October 1973, calls for…",
+"alt": "Israeli troops enter Rafah during the Six-Day War, in June 1967."
+},
+"isr-estado-2023": {
+"rotulo": "State of Israel since the 2023 war",
+"regime": "parliamentary state; the war in Gaza begins in 2023 and continues under a partial ceasefire since October 2025",
+"resumo": "**On 7 October 2023 a Hamas-led attack kills 1,200 people in Israel and takes 250 hostages to Gaza; the war Israel has waged in Gaza since then kills more than 70,000 Palestinians by June 2026, according to UN News.** According to the Gaza Ministry of Health, cited by OCHA, 1,679 people are killed and 6,100 injured in Gaza between the October 2025 ceasefire…",
+"alt": "Bombed buildings in the Gaza Strip, photographed in December 2024."
+},
+"isr-estado-oslo": {
+"rotulo": "State of Israel",
+"regime": "parliamentary state, with an interim Palestinian government provided for at Oslo",
+"resumo": "**The Declaration of Principles on Interim Self-Government Arrangements, signed in Washington on 13 September 1993 by Israel and the PLO, provides for a transitional period of no more than five years of Palestinian self-government**, beginning with the Israeli withdrawal from Gaza and Jericho. The questions of Jerusalem, refugees, settlements and borders…",
+"alt": "Yitzhak Rabin, Bill Clinton and Yasser Arafat at the White House, on 13 September 1993."
+},
+"isr-helenismo-hasmoneus": {
+"rotulo": "Judea under the Ptolemies, the Seleucids and the Hasmoneans",
+"regime": "Hellenistic rule and, from the mid-2nd century BC, the Hasmonean kingdom",
+"resumo": "After Alexander, whose successors the First Book of Maccabees sums up at its opening, Judea lies between the Hellenistic kingdoms of Egypt and Syria. **The First Book of Maccabees records that on 15 Kislev of the year 145 of the Seleucid era (167 BC in the usual conversion), the agents of Antiochus IV set up on the Temple altar the “abomination of…",
+"alt": "Bronze coin of Alexander Jannaeus, with an inscription about the high priest and the council of the Jews."
+},
+"isr-imperio-otomano": {
+"rotulo": "Ottoman Empire",
+"regime": "empire, with the region divided into Ottoman provinces",
+"resumo": "**Sultan Selim I defeats the Mamluks in 1516 and 1517 and incorporates Syria, Palestine and Egypt into the Ottoman Empire**, which Caroline Finkel follows until its dissolution in 1923. The region remains under Istanbul for four centuries, until the British conquest in the First World War. Félix Bonfils's photograph, from around 1870, shows Mount Zion at…",
+"alt": "Photograph of Mount Zion, in Jerusalem, by Félix Bonfils, c. 1870."
+},
+"isr-juda-vassalo": {
+"rotulo": "Judah, vassal of Assyria and Babylon",
+"regime": "vassalage to Mesopotamian empires; later, the Persian province of Yehud",
+"resumo": "**A Babylonian chronicle records, year by year, the capture of Jerusalem in 597 BC.** The record, from the Babylonian royal archive, is what ties the chronology of the period to absolute dates. The biblical account narrates a second destruction of the city, in 586 BC, with the deportation of part of the population to Babylon; that date comes from the…",
+"alt": "Assyrian gypsum relief, from Nineveh, showing the deportation of inhabitants of the city of Lachish."
+},
+"isr-judeia-romana": {
+"rotulo": "Judea, Roman province",
+"regime": "province of the Roman Empire",
+"resumo": "**In 63 BC Pompey takes Jerusalem and enters the sanctuary of the Temple, a place Josephus describes as open only to the high priest.** Josephus is the main source for the episode; the year is the conventional one, and the text does not give it.",
+"alt": "Sestertius of Vespasian with the female figure of captive Judea, struck in 71."
+},
+"isr-mandato-britanico": {
+"rotulo": "British Mandate for Palestine",
+"regime": "League of Nations mandate, exercised by the United Kingdom",
+"resumo": "**The Balfour Declaration, of 2 November 1917, says that the British government views with favour the establishment in Palestine of a national home for the Jewish people**, without prejudice to the civil and religious rights of the non-Jewish communities. The League of Nations approves on 24 July 1922 the British mandate, whose Article 2 assigns to the…",
+"alt": "Plan of Jerusalem published in 1930 by the British architect Clifford Holliday."
+},
+"isr-reino-latino": {
+"rotulo": "Latin Kingdom of Jerusalem",
+"regime": "crusader kingdom, ruled by Latin lords",
+"resumo": "**The crusaders take Jerusalem on 15 July 1099, at the end of the First Crusade, and Thomas Asbridge describes the massacre of Muslims and Jews that follows the entry into the city.** Asbridge reconstructs the campaign from the Latin, Arabic and Greek chronicles.",
+"alt": "Seal of Baldwin IV, king of Jerusalem, from 1174."
+},
+"isr-reinos-israel-juda": {
+"rotulo": "Kingdoms of Israel and Judah",
+"regime": "two states: Israel in the north and Judah in the south, according to the biblical narrative",
+"resumo": "**The biblical account describes the division of a united kingdom into two states, Israel in the north and Judah in the south.** The Tanakh brings together the Torah, the Prophets and the Writings, and is the source that the Jewish tradition gives for its own origin; it is not a historical record independent of that tradition.",
+"alt": "The name AHZYHU (Ahaziah) in the Tel Dan inscription, in Aramaic."
+},
+"isr-syria-palaestina": {
+"rotulo": "Syria Palaestina, under Rome and Byzantium",
+"regime": "Roman and later Byzantine province",
+"resumo": "**Hadrian founds in Jerusalem, on the site of the razed city, the colony of Aelia Capitolina, and raises a temple to Jupiter on the site of the Temple.** Cassius Dio names this foundation as the cause of the revolt that follows and gives the toll of the repression: 50 fortresses and 985 villages razed and 580,000 killed in combat, not counting those who die…",
+"alt": "Mosaic map of Jerusalem and the Dead Sea, on the floor of the church of St George in Madaba."
 },
 "it-fascismo": {
 "rotulo": "Fascist Italy",
@@ -3263,6 +3479,48 @@
 "resumo": "South Africa conquers the territory during the First World War in 1915, receiving a formal League of Nations mandate over it in 1920. South Africa never fulfilled that mandate in the spirit of territorial preparation for self-government envisaged by the system itself.",
 "alt": "Satirical illustration shows a sea creature in a top hat extending tentacles over German South West Africa."
 },
+"nc-2024-bougival": {
+"rotulo": "Territory after the 2024 unrest",
+"regime": "Nouméa Accord autonomy in transition, with no new statute agreed",
+"resumo": "**The unrest that begins on 13 May 2024, against the reform of the local electorate, leaves 13 dead.** According to ABC News, Paris wants to extend the vote in provincial elections to excluded residents, because only those who lived in the territory before 1998 vote in them; the pro-independence side fears the change would weigh on any future referendum.…",
+"alt": "Barricade on a road in Koutio-Koueta, in the Nouméa area, on 14 May 2024."
+},
+"nc-acontecimentos": {
+"rotulo": "Territory in conflict (the Events)",
+"regime": "overseas territory in institutional crisis and political violence",
+"resumo": "**In September 1984 the pro-independence front becomes the Kanak and Socialist National Liberation Front (FLNKS)**, and the Rally for Caledonia in the Republic (RPCR) brings together those opposed to independence. The historical note of the Digithèque MJP, which accompanies the text of the Nouméa Accord, records serious violence between the two camps from…",
+"alt": "Printed Air France menu for the Concorde flight between Paris and Nouméa, in September 1987."
+},
+"nc-acordos-1988-2018": {
+"rotulo": "Territory under the Matignon and Nouméa Accords",
+"regime": "growing autonomy, with an elected local government and sovereign powers held by France",
+"resumo": "**Under the Matignon Accords, Tjibaou agrees to postpone the self-determination vote by ten years, and Lafleur agrees to restrict the electorate to residents of at least ten years.** The statute is approved by national referendum on 6 November 1988, with massive abstention.",
+"alt": "First page of the Accord on New Caledonia, signed in Nouméa on 5 May 1998."
+},
+"nc-chefaturas-kanak": {
+"rotulo": "Kanak societies of chiefdoms and clans",
+"regime": "chiefdoms and clans, without a centralised state",
+"resumo": "**More than 80 radiocarbon dates place the first settlement of the archipelago, by groups who made Lapita pottery, between 1100 and 1050 BC**, according to Christophe Sand and colleagues, who reconstruct almost 3,000 years of pottery traditions on Grande Terre and the islands. The first stratigraphic excavations on Grande Terre were made by Gifford and…",
+"alt": "Carved wooden Kanak flèche faîtière, the piece that crowns the roof of the great house."
+},
+"nc-colonia": {
+"rotulo": "French colony of New Caledonia",
+"regime": "settler and penal colony; the Kanak under the indigénat regime",
+"resumo": "**France takes possession of Grande Terre on 24 September 1853, and the preamble to the Nouméa Accord acknowledges that it does so without establishing legal relations with the indigenous population**; the treaties with customary authorities in the following years are, according to the same text, unilateral acts. The colony receives convicts and deportees:…",
+"alt": "Engraving showing Kanak rebels surrendering to Henri Rivière, in 1878."
+},
+"nc-consultas-2018-2024": {
+"rotulo": "Territory after the self-determination referendums",
+"regime": "autonomy under the Nouméa Accord, with three referendums on independence",
+"resumo": "**In the three referendums on independence provided for by the Nouméa Accord, the no vote wins, by a narrowing margin and with a final vote that is boycotted.** According to ABC News, 57% reject independence on 4 November 2018 and 53% in 2020.",
+"alt": "Ballot papers from the referendums on New Caledonia's independence, with the yes and no options."
+},
+"nc-territorio-1946-1984": {
+"rotulo": "Overseas territory of New Caledonia",
+"regime": "French overseas territory, with a territorial assembly and a council of government",
+"resumo": "**In 1945 the Kanak cease to be subject to the penalties of the indigénat and to the head tax, and later receive French citizenship; with the 1946 Constitution, New Caledonia becomes an overseas territory.** An elected general council is set up in 1946, and in 1957 a territorial assembly of 30 members, elected by universal suffrage, and a council of…",
+"alt": "View of Nouméa in June 1979."
+},
 "ner-democracia-instavel-golpes-recentes": {
 "rotulo": "Unstable democracy and the recent coups",
 "regime": "fragile democratic republic, interrupted by a military coup in 2023",
@@ -3718,6 +3976,96 @@
 "regime": "single-party communist state under a growing personality cult around its founding leader",
 "resumo": "Kim Il-sung consolidates absolute political control over the following decades through successive purges of internal rivals, while developing the official ideology of Juche — a doctrine of national self-reliance that allowed the regime to skillfully navigate the Sino-Soviet rivalry without fully subordinating itself to either of the two communist powers.",
 "alt": "Black-and-white photograph of the main building of Kim Il-sung University, with students in the courtyard."
+},
+"pse-1948-jordania-cisjordania": {
+"rotulo": "West Bank under Jordanian control (formal annexation in 1950); Gaza Strip",
+"regime": "Jordanian military control from 1948–1949, with formal annexation in 1950; the Gaza Strip is treated separately in the atlas",
+"resumo": "The 1948 war ends with Mandatory Palestine divided: Israel on one side of the armistice lines and, on the other, the West Bank and the Gaza Strip. **The West Bank comes under Jordanian military control from 1948–1949, and the Jordanian parliament approves the formal annexation of the territory in April 1950**, according to Kamal Salibi. The armistice of 3…",
+"alt": "Arab Legion firing a field gun in the fighting around Jerusalem, in 1948."
+},
+"pse-1967-controle-militar": {
+"rotulo": "West Bank and Gaza Strip under Israeli military control",
+"regime": "Israeli military control; Resolution 242 speaks of occupied territories",
+"resumo": "**In the Six-Day War, in June 1967, Israel takes the West Bank and the Gaza Strip, and on 22 November the Security Council unanimously adopts Resolution 242, which calls for the withdrawal of Israeli armed forces “from territories occupied in the recent conflict”.** The photograph of 5 June 1967 shows Israeli troops entering Rafah, in the Gaza Strip.…",
+"alt": "Israeli troops enter Rafah during the Six-Day War, in June 1967."
+},
+"pse-2023-gaza-cisjordania": {
+"rotulo": "Gaza and the West Bank since 2023",
+"regime": "war in Gaza since 2023, with a ceasefire since October 2025; the West Bank remains under Israeli military control",
+"resumo": "**On 7 October 2023 a Hamas-led attack kills 1,200 people in Israel and takes 250 hostages to Gaza; the war Israel has waged in Gaza since then kills more than 70,000 Palestinians by June 2026, according to UN News.** According to the Gaza Ministry of Health, cited by OCHA, 1,679 people are killed and 6,100 injured in Gaza between the October 2025 ceasefire…",
+"alt": "Bombed buildings in the Gaza Strip, photographed in December 2024."
+},
+"pse-aiubidas-mamelucos": {
+"rotulo": "Ayyubid and Mamluk sultanates",
+"regime": "sultanates with capitals in Egypt and Damascus",
+"resumo": "**On 2 October 1187 Jerusalem surrenders to Saladin, and an anonymous Latin chronicle records the terms: a ransom of ten bezants per man, five per woman and one per child up to seven years old, with 40 days to pay.** Those who do not pay become booty. Saladin restores the al-Aqsa mosque in the same year.",
+"alt": "Copper coin of the Mamluk sultan Barquq, struck in Damascus between 1382 and 1389."
+},
+"pse-califados": {
+"rotulo": "Umayyad, Abbasid and Fatimid caliphates",
+"regime": "successive caliphates centred outside the region",
+"resumo": "**The Umayyad caliph Abd al-Malik has the Dome of the Rock built in Jerusalem, begun in the year 69 of the Hijra and completed in the year 72, which corresponds to 691.** The date comes from Muslim chroniclers translated and collected by Guy Le Strange; the same caliph rebuilds the al-Aqsa mosque. The Arab geographers divide Syria into military districts,…",
+"alt": "Abbasid copper coin struck in al-Quds (Jerusalem), in the year 219 of the Hijra."
+},
+"pse-canaa-comunidades": {
+"rotulo": "Canaan and Israelite communities",
+"regime": "Canaanite society; Israelite communities without a centralised state in the archaeological record cited",
+"resumo": "The oldest mention of Israel outside the Bible is a stele of the pharaoh Merneptah, from the late 13th century BC. **The text calls Israel a people, not a territory, and places that group in Canaan, not in Egypt.**",
+"alt": "Merneptah Stele, an Egyptian stone bearing the name of Israel, on display in the Cairo Museum."
+},
+"pse-helenismo-hasmoneus": {
+"rotulo": "Judea under the Ptolemies, the Seleucids and the Hasmoneans",
+"regime": "Hellenistic rule and, from the mid-2nd century BC, the Hasmonean kingdom",
+"resumo": "After Alexander, whose successors the First Book of Maccabees sums up at its opening, Judea lies between the Hellenistic kingdoms of Egypt and Syria. **The First Book of Maccabees records that on 15 Kislev of the year 145 of the Seleucid era (167 BC in the usual conversion), the agents of Antiochus IV set up on the Temple altar the “abomination of…",
+"alt": "Bronze coin of Alexander Jannaeus, with an inscription about the high priest and the council of the Jews."
+},
+"pse-imperio-otomano": {
+"rotulo": "Ottoman Empire",
+"regime": "empire, with the region divided into Ottoman provinces",
+"resumo": "**Sultan Selim I defeats the Mamluks in 1516 and 1517 and incorporates Syria, Palestine and Egypt into the Ottoman Empire**, which Caroline Finkel follows until its dissolution in 1923. The region remains under Istanbul for four centuries, until the British conquest in the First World War. Félix Bonfils's photograph, from around 1870, shows Mount Zion at…",
+"alt": "Photograph of Mount Zion, in Jerusalem, by Félix Bonfils, c. 1870."
+},
+"pse-juda-vassalo": {
+"rotulo": "Judah, vassal of Assyria and Babylon",
+"regime": "vassalage to Mesopotamian empires; later, the Persian province of Yehud",
+"resumo": "**A Babylonian chronicle records, year by year, the capture of Jerusalem in 597 BC.** The record, from the Babylonian royal archive, is what ties the chronology of the period to absolute dates. The biblical account narrates a second destruction of the city, in 586 BC, with the deportation of part of the population to Babylon; that date comes from the…",
+"alt": "Assyrian gypsum relief, from Nineveh, showing the deportation of inhabitants of the city of Lachish."
+},
+"pse-judeia-romana": {
+"rotulo": "Judea, Roman province",
+"regime": "province of the Roman Empire",
+"resumo": "**In 63 BC Pompey takes Jerusalem and enters the sanctuary of the Temple, a place Josephus describes as open only to the high priest.** Josephus is the main source for the episode; the year is the conventional one, and the text does not give it.",
+"alt": "Sestertius of Vespasian with the female figure of captive Judea, struck in 71."
+},
+"pse-mandato-britanico": {
+"rotulo": "British Mandate for Palestine",
+"regime": "League of Nations mandate, exercised by the United Kingdom",
+"resumo": "**The Balfour Declaration, of 2 November 1917, says that the British government views with favour the establishment in Palestine of a national home for the Jewish people**, without prejudice to the civil and religious rights of the non-Jewish communities. The League of Nations approves on 24 July 1922 the British mandate, whose Article 2 assigns to the…",
+"alt": "Plan of Jerusalem published in 1930 by the British architect Clifford Holliday."
+},
+"pse-oslo-autogoverno": {
+"rotulo": "Interim Palestinian self-government (Oslo)",
+"regime": "interim Palestinian self-government, with a transitional period of no more than five years",
+"resumo": "**The Declaration of Principles on Interim Self-Government Arrangements, signed in Washington on 13 September 1993 by Israel and the PLO, provides for a transitional period of no more than five years of Palestinian self-government**, beginning with the Israeli withdrawal from Gaza and Jericho. The questions of Jerusalem, refugees, settlements and borders…",
+"alt": "Yitzhak Rabin, Bill Clinton and Yasser Arafat at the White House, on 13 September 1993."
+},
+"pse-reino-latino": {
+"rotulo": "Latin Kingdom of Jerusalem",
+"regime": "crusader kingdom, ruled by Latin lords",
+"resumo": "**The crusaders take Jerusalem on 15 July 1099, at the end of the First Crusade, and Thomas Asbridge describes the massacre of Muslims and Jews that follows the entry into the city.** Asbridge reconstructs the campaign from the Latin, Arabic and Greek chronicles.",
+"alt": "Seal of Baldwin IV, king of Jerusalem, from 1174."
+},
+"pse-reinos-israel-juda": {
+"rotulo": "Kingdoms of Israel and Judah",
+"regime": "two states: Israel in the north and Judah in the south, according to the biblical narrative",
+"resumo": "**The biblical account describes the division of a united kingdom into two states, Israel in the north and Judah in the south.** The Tanakh brings together the Torah, the Prophets and the Writings, and is the source that the Jewish tradition gives for its own origin; it is not a historical record independent of that tradition.",
+"alt": "The name AHZYHU (Ahaziah) in the Tel Dan inscription, in Aramaic."
+},
+"pse-syria-palaestina": {
+"rotulo": "Syria Palaestina, under Rome and Byzantium",
+"regime": "Roman and later Byzantine province",
+"resumo": "**Hadrian founds in Jerusalem, on the site of the razed city, the colony of Aelia Capitolina, and raises a temple to Jupiter on the site of the Temple.** Cassius Dio names this foundation as the cause of the revolt that follows and gives the toll of the repression: 50 fortresses and 985 villages razed and 580,000 killed in combat, not counting those who die…",
+"alt": "Mosaic map of Jerusalem and the Dead Sea, on the floor of the church of St George in Madaba."
 },
 "pt-condado": {
 "rotulo": "County of Portugal",
@@ -4546,6 +4894,60 @@
 "regime": "Turco-Seljuk sultanate, nominal vassal of the great Seljuk sultanate, later independent",
 "resumo": "The Seljuk victory over the Byzantine army at the Battle of Manzikert, in 1071, opens Anatolia to mass Turkmen settlement. Suleiman ibn Qutulmish consolidates this process politically by founding, in 1077, the Sultanate of Rum. Its initial capital is Nicaea, and after the First Crusade drives it from the coast, Konya.",
 "alt": "Star-shaped tile shows a bearded man in a turban holding a pomegranate, surrounded by blue arabesques."
+},
+"tw-atual": {
+"rotulo": "Republic of China (Taiwan) under democratic rule",
+"regime": "democracy with alternation of parties; political status disputed, with each side's position attributed",
+"resumo": "**The alternation of 2000 opens a period of contested elections, and in January 2024 William Lai Ching-te is elected president.** In the local elections of 28 November 2026, the Democratic Progressive Party wins 10 of the 22 local governments, up from 5 in 2022, with 48.04% of the vote. The Kuomintang takes 11 and 46.86%, and re-elects the mayor of Taipei,…",
+"alt": "Presidential Office Building, in Taipei, photographed in 2013."
+},
+"tw-austronesios": {
+"rotulo": "Austronesian societies of Formosa",
+"regime": "village societies, without a unified state",
+"resumo": "**Long before any state in the region, Taiwan is inhabited by Austronesian-speaking peoples.** The dispersal of this language family begins around 4000 BC, from southern China and Taiwan, and the island is among the points of origin of these populations.",
+"alt": "Trumpet-shaped jade ring from the Neolithic site of Peinan, in Taitung. The object is from the period; the photograph is from 2018."
+},
+"tw-democratizacao": {
+"rotulo": "Republic of China in democratisation",
+"regime": "democracy in formation, with direct presidential elections from 1996",
+"resumo": "**With the end of martial law, in 1987, political opening begins, culminating in the first direct presidential election, in 1996.** In March 1990 the Wild Lily Movement, a student protest, takes place in Taipei.",
+"alt": "Photograph of the Wild Lily Movement, a student protest of March 1990 in Taiwan."
+},
+"tw-formosa-holandesa": {
+"rotulo": "Dutch Formosa",
+"regime": "colony of the Dutch East India Company",
+"resumo": "**The Dutch East India Company controls the south of the island from 1624, with Fort Zeelandia, in present-day Tainan, as its centre.** Dutch colonial rule lasts about four decades.",
+"alt": "Map of the island of Taiwan (Taioan) from Joan Blaeu's atlas, drawn from 1644 onward."
+},
+"tw-japao": {
+"rotulo": "Government-General of Taiwan (Empire of Japan)",
+"regime": "colony of the Empire of Japan, with a government-general in Taihoku (Taipei)",
+"resumo": "**The cession meets resistance: on 23 May 1895 the Republic of Formosa is proclaimed, and its government is installed on 25 May.** Six days after the proclamation, Japanese troops land near Keelung, and on 7 June they enter Taipei.",
+"alt": "Entrance to Taihoku Imperial University, photograph from the early 1930s."
+},
+"tw-lei-marcial": {
+"rotulo": "Republic of China under martial law",
+"regime": "regime under martial law, with the Kuomintang in power, for 38 years",
+"resumo": "**In 1949 martial law comes into force and lasts 38 years, until 15 July 1987.** In the period known as the White Terror, thousands of Taiwanese are arrested, imprisoned or executed, according to a 2017 Taipei Times editorial.",
+"alt": "Dwight Eisenhower and Chiang Kai-shek in Taipei, in June 1960."
+},
+"tw-qing": {
+"rotulo": "Taiwan under the Qing dynasty",
+"regime": "island administered from Fujian province and, after 1887, a province of China in its own right",
+"resumo": "**With the defeat of the Zheng, the island passes to the Qing dynasty, which governs it for about two centuries from Fujian province.** In 1887 Taiwan is declared a province of China.",
+"alt": "Map of the island of Formosa, “Neu abgemessen” by order of the Kangxi emperor, published in 1715."
+},
+"tw-retrocessao": {
+"rotulo": "Taiwan Province of the Republic of China",
+"regime": "province of the Republic of China, with a provincial government and civil administration of the island",
+"resumo": "**On 25 October 1945 the Japanese governor-general Andō Rikichi surrenders to the Republic of China, and Taiwan becomes a Chinese province.** Taiwan's government commemorates the date as Retrocession Day. For the Ministry of Foreign Affairs of the People's Republic of China, the question of Taiwan's status \"was basically settled in 1945\".",
+"alt": "Japanese surrender ceremony in Taiwan, on 25 October 1945, with Haruki Isayama and Chen Yi."
+},
+"tw-tungning": {
+"rotulo": "Kingdom of Tungning",
+"regime": "kingdom of Koxinga and his successors, with the island as a military and maritime base",
+"resumo": "**Koxinga and his successors rule the island as the Kingdom of Tungning, from the fortress taken from the Dutch.** The surrender of Zeelandia appears in an engraving by Albrecht Herport published in 1669, during the kingdom, and the island serves as a military and maritime base for the Zheng family.",
+"alt": "Engraving by Albrecht Herport, from 1669, showing the surrender of Fort Zeelandia."
 },
 "tza-africa-oriental-alema": {
 "rotulo": "German East Africa",

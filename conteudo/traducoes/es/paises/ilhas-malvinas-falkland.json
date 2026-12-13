@@ -1,0 +1,65 @@
+{
+ "p:fk-avistagens-sem-colonia": {
+  "rotulo": "Islas sin colonización permanente",
+  "regime": "sin Estado instalado; visitas, avistamientos y cartografía de navegantes de paso",
+  "textoMdx": "Los primeros registros europeos son de navegantes de paso. John Davis, al servicio de Inglaterra, avista el archipiélago el 14 de agosto de 1592, cuando buscaba el paso por el estrecho de Magallanes. El museo de las islas da esa fecha como el primer avistamiento registrado, pero no como la primera visita: hay hipótesis de visitas portuguesas sin registro, y algunos autores atribuyen el descubrimiento a Américo Vespucio, en 1502, o a Magallanes, en 1520.\n\n**En los dos siglos siguientes, las islas se visitan y se cartografían, pero nadie se instala.** Richard Hawkins cartografía la costa norte en 1594, y John Strong hace en 1690 el primer desembarco registrado, cuando da al canal entre las dos islas mayores el nombre de Falkland Sound, en homenaje a lord Falkland.\n\n**El interés estratégico precede a la ocupación.** Según naval-history.net, el almirante Anson recomienda en la década de 1740 el archipiélago como posible base naval. Es ese interés el que lleva a las potencias europeas a instalarse en las décadas siguientes, cada una sin saber, al principio, de la presencia de las otras.",
+  "imagem": {
+   "alt": "Mapa francés de América del Sur, de hacia 1710, con el extremo sur del continente y las islas frente a la Patagonia.",
+   "legenda": "Fragmento de un mapa francés de hacia 1710, que muestra el sur de América del Sur y el archipiélago."
+  }
+ },
+ "p:fk-colonia-britanica": {
+  "rotulo": "Colonia británica",
+  "regime": "colonia de la Corona británica, administrada por el Reino Unido con gobierno local",
+  "textoMdx": "**A comienzos de 1833, la Marina británica vuelve al archipiélago, aparta a la guarnición argentina y reafirma la soberanía del Reino Unido.** Los buques Clio y Tyne, al mando del capitán Onslow, llegan al puesto (naval-history.net). La Cancillería argentina llama al acto ocupación ilegal, lo fecha el 3 de enero y sostiene que interrumpió la posesión argentina. El gobierno británico afirma que las islas están habitadas y administradas por Gran Bretaña de forma continua desde entonces.\n\nEl archipiélago sigue como colonia británica durante siglo y medio, sin que la Argentina acepte esa administración. El 16 de diciembre de 1965, la Asamblea General de la ONU aprueba la Resolución 2065, que reconoce la existencia de una disputa de soberanía entre la Argentina y el Reino Unido e invita a ambos a negociar, teniendo en cuenta los intereses de los habitantes.\n\n**Los dos países leen la misma resolución de modos opuestos.** La Argentina la toma como reconocimiento de una disputa de soberanía e invitación a negociar el territorio. El Reino Unido la lee como salvedad sobre los habitantes, cuya voluntad es, para el gobierno británico, el criterio que decide el futuro de las islas.",
+  "imagem": {
+   "alt": "Página de un derrotero náutico de 1884 con el plano de la bahía y el puerto de Stanley.",
+   "legenda": "Página del derrotero náutico de 1884 con la bahía de Stanley, capital de la colonia británica."
+  }
+ },
+ "p:fk-espanha-puerto-soledad": {
+  "rotulo": "Gobierno español de Puerto Soledad",
+  "regime": "colonia de la Corona española, gobernada con órdenes de Buenos Aires; guarnición británica en Port Egmont hasta 1774",
+  "textoMdx": "**Desde 1767 España mantiene Puerto Soledad como colonia de la Corona, con gobernadores enviados desde Buenos Aires.** Según la Cancillería argentina, pasan por el puesto 32 gobernadores españoles entre 1767 y 1811, antes de la independencia de las provincias del Río de la Plata.\n\n**En 1770 España expulsa a la guarnición británica de Port Egmont.** Cinco barcos españoles con unos 1.400 soldados, enviados desde Buenos Aires, fuerzan la salida, en un episodio que casi lleva a Gran Bretaña y España a la guerra. En 1771 los dos países acuerdan el regreso británico a Port Egmont, pero España reserva su derecho de soberanía. En 1774 Gran Bretaña abandona el asentamiento.\n\nLa lectura argentina ve en la continuidad española hasta 1811 el hilo que transmite la soberanía a las Provincias Unidas, por el principio del uti possidetis iuris de 1810, según la Cancillería. La política británica, por su parte, fecha la soberanía británica en la década de 1760 y la administración continua de 1833 en adelante, según el gobierno del Reino Unido.",
+  "imagem": {
+   "alt": "Mapa antiguo de Port Louis, el asentamiento que España pasó a llamar Puerto Soledad.",
+   "legenda": "Mapa de Port Louis levantado en 1774, cuando el lugar ya era el puesto español de Puerto Soledad."
+  }
+ },
+ "p:fk-franca-port-louis": {
+  "rotulo": "Colonia francesa de Port Louis",
+  "regime": "colonia francesa en Port Louis, con reivindicación británica paralela en Port Egmont",
+  "textoMdx": "**Louis Antoine de Bougainville funda en 1764 Port Louis, en la bahía de la Anunciación (Berkeley Sound), la primera colonia del archipiélago.** El asentamiento recibe el nombre de Fort Saint-Louis, y los franceses llaman a las islas Îles Malouines, según el museo de las islas.\n\nLos dos asentamientos están en islas diferentes: Port Louis, en la bahía de la Anunciación, en la isla oriental, y Port Egmont, al oeste, en la isla Trinidad (Saunders). En 1765, John Byron desembarca en la isla Trinidad, reivindica el archipiélago para el rey Jorge III y da nombre a Port Egmont. Desconoce la colonia francesa. Al año siguiente, John McBride llega para instalar una colonia británica permanente en Port Egmont, de modo que, durante un tiempo, los dos asentamientos existen en el mismo archipiélago, cada uno sin saber del otro.\n\n**En 1767 Francia transfiere la colonia a España, que pasa a llamar al lugar Puerto Soledad.** Es el cambio de Estado que inaugura el período siguiente, y el primer traspaso formal entre potencias europeas en el archipiélago.",
+  "imagem": {
+   "alt": "Mapa del estrecho de Magallanes y de la isla Malouine, del siglo XVIII, con leyendas en francés.",
+   "legenda": "Mapa de 1765 del estrecho de Magallanes y de la isla Malouine, hecho a partir de observaciones de Thisbe de Bellecour."
+  }
+ },
+ "p:fk-guerra-1982": {
+  "rotulo": "Ocupación argentina y guerra",
+  "regime": "ocupación militar argentina, seguida de la recuperación británica por la fuerza",
+  "textoMdx": "**El 2 de abril de 1982, fuerzas argentinas ocupan el archipiélago.** Según la Bundeszentrale für politische Bildung, el gobierno militar del general Leopoldo Galtieri esperaba ganar apoyo político con la acción, porque la exigencia de izar la bandera argentina en las islas era muy popular, y el régimen enfrentaba una crisis económica y críticas internacionales.\n\nEl Reino Unido envía una fuerza de tareas y recupera el control en combates que duran 74 días, del 2 de abril al 14 de junio, según el Museo Nacional de la Marina Real. El museo británico contabiliza 649 argentinos muertos, 255 británicos y 3 habitantes. La Cámara de los Comunes respondió en 1982 que no había un recuento autorizado de los argentinos muertos, y la cifra de 649 proviene de compilaciones posteriores. El museo registra 11.313 argentinos capturados como prisioneros.\n\n**El 14 de junio de 1982 las fuerzas argentinas se rinden, y la guerra termina.** Según la Bundeszentrale für politische Bildung, la derrota acelera el fin del régimen militar, y Galtieri deja la jefatura del Estado en junio de ese año.",
+  "imagem": {
+   "alt": "Vehículo anfibio militar argentino circula por una calle de la capital de las islas durante la ocupación.",
+   "legenda": "Vehículo anfibio argentino patrulla la capital del archipiélago en abril de 1982."
+  }
+ },
+ "p:fk-territorio-ultramarino": {
+  "rotulo": "Territorio británico de ultramar",
+  "regime": "territorio británico de ultramar con gobierno local para los asuntos internos; soberanía disputada por la Argentina",
+  "textoMdx": "**Desde el fin de la guerra, el archipiélago es un territorio británico de ultramar con gobierno local para los asuntos internos.** El Reino Unido se encarga de la defensa y las relaciones exteriores, según la política oficial británica.\n\nEl 11 de marzo de 2013, un referéndum local registra un 92% de participación y un 99,8% de votos por mantener el estatus británico, con tres votos en contra. El gobierno del Reino Unido espera que la Argentina y otros países respeten el resultado. La Argentina no reconoce el resultado y sostiene que la población fue implantada después de 1833 y, según esa lectura, no constituye un pueblo con derecho a la autodeterminación.\n\n**Las dos posiciones siguen enfrentadas.** El Reino Unido afirma que no habrá negociación de soberanía mientras los habitantes no lo decidan. La Cancillería argentina, en un comunicado de enero de 2023, reafirma sus derechos soberanos e imprescriptibles sobre las islas, las Georgias del Sur y las Sandwich del Sur, critica la presencia militar británica y afirma que el Reino Unido se niega a reanudar las negociaciones.",
+  "imagem": {
+   "alt": "Iglesia y puerto de la capital de las islas, con el litoral y las construcciones cercanas al agua.",
+   "legenda": "Iglesia y puerto de la capital del archipiélago, fotografiados en diciembre de 2019."
+  }
+ },
+ "p:fk-vernet-puerto-soledad": {
+  "rotulo": "Posesión de las Provincias Unidas y puesto de Vernet",
+  "regime": "sin gobernador español a partir de 1811; posesión declarada por las Provincias Unidas en 1820 y colonia civil de Luis Vernet a partir de 1826",
+  "textoMdx": "La sucesión de gobernadores españoles termina en 1811, en el proceso de independencia de las provincias del Río de la Plata, según la Cancillería argentina.\n\n**En 1820 David Jewett toma posesión de las islas en nombre de las Provincias Unidas, según la Cancillería argentina, que fecha el acto el 6 de noviembre.** El 10 de junio de 1829, según el mismo comunicado, un decreto crea la Comandancia Política y Militar de las Malvinas, y la Argentina pasa a sostener que ejerce allí la soberanía.\n\n**Luis Vernet se establece con colonos en Puerto Soledad y ejerce como gobernador desde 1828.** Según naval-history.net, llega en 1826 y asume el gobierno del puesto en 1828. En 1829 dibuja un mapa de la isla Soledad, hoy publicado como dominio público.\n\n**En 1831 y 1832, el puesto se derrumba.** Vernet apresa a balleneros estadounidenses acusados de caza ilegal, y en represalia el buque estadounidense Lexington destruye las defensas de Puerto Soledad, detiene a personas y declara las islas libres de gobierno. En 1832 un nuevo gobernador es asesinado por colonos amotinados, y fuerzas argentinas intentan restablecer el orden. Es en ese escenario cuando la Marina británica vuelve al archipiélago a comienzos de 1833.",
+  "imagem": {
+   "alt": "Mapa de la isla Soledad dibujado por Luis Vernet.",
+   "legenda": "Mapa de la isla Soledad hecho por Luis Vernet, fechado el 10 de junio de 1829."
+  }
+ }
+}

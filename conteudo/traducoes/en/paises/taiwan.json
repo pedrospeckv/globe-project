@@ -1,0 +1,83 @@
+{
+ "p:tw-atual": {
+  "rotulo": "Republic of China (Taiwan) under democratic rule",
+  "regime": "democracy with alternation of parties; political status disputed, with each side's position attributed",
+  "textoMdx": "**The alternation of 2000 opens a period of contested elections, and in January 2024 William Lai Ching-te is elected president.** In the local elections of 28 November 2026, the Democratic Progressive Party wins 10 of the 22 local governments, up from 5 in 2022, with 48.04% of the vote. The Kuomintang takes 11 and 46.86%, and re-elects the mayor of Taipei, Chiang Wan-an; the Taiwan People's Party rises from 14 to 34 council seats. For the Council on Foreign Relations, the result should not be read as a referendum on cross-Strait relations.\n\n**Taiwan's status remains disputed.** The People's Republic of China holds that the question was settled in 1945 and that Resolution 2758 confirms the one-China principle. The Republic of China governs the island with its own institutions and direct presidential elections since 1996. The United States, through the Shanghai Communiqué, does not challenge the position that there is one China and, through the Taiwan Relations Act, considers any solution by non-peaceful means a grave matter.",
+  "imagem": {
+   "alt": "Presidential Office Building, in Taipei, photographed in 2013.",
+   "legenda": "The Presidential Office Building, in Taipei, seat of the presidency, in 2013."
+  }
+ },
+ "p:tw-austronesios": {
+  "rotulo": "Austronesian societies of Formosa",
+  "regime": "village societies, without a unified state",
+  "textoMdx": "**Long before any state in the region, Taiwan is inhabited by Austronesian-speaking peoples.** The dispersal of this language family begins around 4000 BC, from southern China and Taiwan, and the island is among the points of origin of these populations.\n\n**The unit of this period is the language family, not a political power.** The island's societies are village-based and do not form a unified state. The date of 4000 BC marks the start of the Austronesian dispersal, not necessarily that of the island's settlement.",
+  "imagem": {
+   "alt": "Trumpet-shaped jade ring from the Neolithic site of Peinan, in Taitung. The object is from the period; the photograph is from 2018.",
+   "legenda": "Archaeological object from the period, photographed in 2018."
+  }
+ },
+ "p:tw-democratizacao": {
+  "rotulo": "Republic of China in democratisation",
+  "regime": "democracy in formation, with direct presidential elections from 1996",
+  "textoMdx": "**With the end of martial law, in 1987, political opening begins, culminating in the first direct presidential election, in 1996.** In March 1990 the Wild Lily Movement, a student protest, takes place in Taipei.\n\n**On 20 May 2000 Chen Shui-bian takes office as the tenth president of the Republic of China.** The inauguration ends half a century of Kuomintang rule on the island.",
+  "imagem": {
+   "alt": "Photograph of the Wild Lily Movement, a student protest of March 1990 in Taiwan.",
+   "legenda": "Student protest of March 1990, a period of political transition."
+  }
+ },
+ "p:tw-formosa-holandesa": {
+  "rotulo": "Dutch Formosa",
+  "regime": "colony of the Dutch East India Company",
+  "textoMdx": "**The Dutch East India Company controls the south of the island from 1624, with Fort Zeelandia, in present-day Tainan, as its centre.** Dutch colonial rule lasts about four decades.\n\n**The period ends in a siege.** Koxinga (Zheng Chenggong) besieges Zeelandia for nine months from 1661, and the Dutch presence ends in 1662, replaced by the kingdom he founds on the island.",
+  "imagem": {
+   "alt": "Map of the island of Taiwan (Taioan) from Joan Blaeu's atlas, drawn from 1644 onward.",
+   "legenda": "Dutch map of the island, made during the Company's presence."
+  }
+ },
+ "p:tw-japao": {
+  "rotulo": "Government-General of Taiwan (Empire of Japan)",
+  "regime": "colony of the Empire of Japan, with a government-general in Taihoku (Taipei)",
+  "textoMdx": "**The cession meets resistance: on 23 May 1895 the Republic of Formosa is proclaimed, and its government is installed on 25 May.** Six days after the proclamation, Japanese troops land near Keelung, and on 7 June they enter Taipei.\n\n**Taiwan becomes a colony of the Empire of Japan, governed from Taihoku, present-day Taipei.** Among the institutions of the colonial government is Taihoku Imperial University. Japanese rule lasts until the surrender of 25 October 1945.",
+  "imagem": {
+   "alt": "Entrance to Taihoku Imperial University, photograph from the early 1930s.",
+   "legenda": "The university, set up in the colonial capital, is one of the symbols of Japanese education policy."
+  }
+ },
+ "p:tw-lei-marcial": {
+  "rotulo": "Republic of China under martial law",
+  "regime": "regime under martial law, with the Kuomintang in power, for 38 years",
+  "textoMdx": "**In 1949 martial law comes into force and lasts 38 years, until 15 July 1987.** In the period known as the White Terror, thousands of Taiwanese are arrested, imprisoned or executed, according to a 2017 Taipei Times editorial.\n\n**On 25 October 1971 the UN General Assembly adopts Resolution 2758, which restores the rights of the People's Republic of China and expels \"the representatives of Chiang Kai-shek\" from the place they occupied in the organisation.** The text does not mention Taiwan by name. For the Ministry of Foreign Affairs of the People's Republic, the resolution confirms the one-China principle.\n\n**The United States takes a position without settling the question.** In the Shanghai Communiqué of 27 February 1972, it acknowledges that \"all Chinese on either side of the Taiwan Strait\" maintain there is but one China, of which Taiwan is a part, and states that it does not challenge that position. The Taiwan Relations Act of 10 April 1979 declares of grave concern to the United States any effort to determine the island's future by other than peaceful means, \"including by boycotts or embargoes\".",
+  "imagem": {
+   "alt": "Dwight Eisenhower and Chiang Kai-shek in Taipei, in June 1960.",
+   "legenda": "Visit by the US president in 1960, during martial law."
+  }
+ },
+ "p:tw-qing": {
+  "rotulo": "Taiwan under the Qing dynasty",
+  "regime": "island administered from Fujian province and, after 1887, a province of China in its own right",
+  "textoMdx": "**With the defeat of the Zheng, the island passes to the Qing dynasty, which governs it for about two centuries from Fujian province.** In 1887 Taiwan is declared a province of China.\n\n**On 17 April 1895 the Treaty of Shimonoseki, which ends the war between China and Japan, cedes Taiwan to Japan.** Article II transfers to Japan, \"in perpetuity and full sovereignty\", the island of Formosa and the Penghu archipelago.",
+  "imagem": {
+   "alt": "Map of the island of Formosa, “Neu abgemessen” by order of the Kangxi emperor, published in 1715.",
+   "legenda": "European map made during the Qing dynasty, based on a survey commissioned by the court."
+  }
+ },
+ "p:tw-retrocessao": {
+  "rotulo": "Taiwan Province of the Republic of China",
+  "regime": "province of the Republic of China, with a provincial government and civil administration of the island",
+  "textoMdx": "**On 25 October 1945 the Japanese governor-general Andō Rikichi surrenders to the Republic of China, and Taiwan becomes a Chinese province.** Taiwan's government commemorates the date as Retrocession Day. For the Ministry of Foreign Affairs of the People's Republic of China, the question of Taiwan's status \"was basically settled in 1945\".\n\n**On 28 February 1947 an uprising against the provincial government begins, and it is suppressed.** Historians estimate between 20,000 and 30,000 dead, according to a 2017 Taipei Times editorial; the number is an estimate.",
+  "imagem": {
+   "alt": "Japanese surrender ceremony in Taiwan, on 25 October 1945, with Haruki Isayama and Chen Yi.",
+   "legenda": "Ceremony of 25 October 1945, the date Taiwan's government commemorates as Retrocession Day."
+  }
+ },
+ "p:tw-tungning": {
+  "rotulo": "Kingdom of Tungning",
+  "regime": "kingdom of Koxinga and his successors, with the island as a military and maritime base",
+  "textoMdx": "**Koxinga and his successors rule the island as the Kingdom of Tungning, from the fortress taken from the Dutch.** The surrender of Zeelandia appears in an engraving by Albrecht Herport published in 1669, during the kingdom, and the island serves as a military and maritime base for the Zheng family.\n\n**In 1683 a Qing fleet commanded by Shi Lang defeats Koxinga's grandson near Penghu, and the kingdom ends.** Shi Lang is the first official to govern Taiwan in the name of the Qing dynasty.",
+  "imagem": {
+   "alt": "Engraving by Albrecht Herport, from 1669, showing the surrender of Fort Zeelandia.",
+   "legenda": "Engraving made during Koxinga's kingdom, about the fortress he took."
+  }
+ }
+}

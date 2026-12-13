@@ -1,0 +1,65 @@
+{
+ "p:fk-avistagens-sem-colonia": {
+  "rotulo": "Islands without permanent settlement",
+  "regime": "no state established; visits, sightings and mapping by passing navigators",
+  "textoMdx": "The first European records come from passing navigators. John Davis, in the service of England, sights the archipelago on 14 August 1592 while searching for the passage through the Strait of Magellan. The islands' museum gives this date as the first recorded sighting, but not as the first visit: there are hypotheses of unrecorded Portuguese visits, and some authors credit the discovery to Amerigo Vespucci, in 1502, or to Magellan, in 1520.\n\n**Over the next two centuries the islands are visited and mapped, but no one settles.** Richard Hawkins maps the northern coast in 1594, and John Strong makes the first recorded landing in 1690, when he names the channel between the two largest islands Falkland Sound, after Lord Falkland.\n\n**Strategic interest comes before occupation.** According to naval-history.net, Admiral Anson recommends the archipelago in the 1740s as a possible naval base. It is this interest that leads the European powers to settle in the following decades, each one unaware, at first, of the others' presence.",
+  "imagem": {
+   "alt": "French map of South America, from around 1710, showing the southern tip of the continent and the islands off Patagonia.",
+   "legenda": "Detail of a French map from around 1710, showing southern South America and the archipelago."
+  }
+ },
+ "p:fk-colonia-britanica": {
+  "rotulo": "British colony",
+  "regime": "British Crown colony, administered by the United Kingdom with a local government",
+  "textoMdx": "**At the start of 1833 the British Navy returns to the archipelago, removes the Argentine garrison and reasserts the United Kingdom's sovereignty.** The ships Clio and Tyne, under Captain Onslow, reach the post (naval-history.net). The Argentine Foreign Ministry calls the act an illegal occupation, dates it to 3 January and holds that it interrupted Argentine possession. The British government states that the islands have been inhabited and administered by Britain continuously since then.\n\nThe archipelago remains a British colony for a century and a half, without Argentina accepting that administration. On 16 December 1965 the UN General Assembly adopts Resolution 2065, which recognises the existence of a sovereignty dispute between Argentina and the United Kingdom and invites the two to negotiate, taking into account the interests of the inhabitants.\n\n**The two countries read the same resolution in opposite ways.** Argentina takes it as recognition of a sovereignty dispute and an invitation to negotiate over the territory. The United Kingdom reads it as a proviso about the inhabitants, whose wishes are, for the British government, the criterion that decides the islands' future.",
+  "imagem": {
+   "alt": "Page of an 1884 sailing directions book with a plan of Stanley harbour and bay.",
+   "legenda": "Page of the 1884 sailing directions showing Stanley harbour, capital of the British colony."
+  }
+ },
+ "p:fk-espanha-puerto-soledad": {
+  "rotulo": "Spanish government of Puerto Soledad",
+  "regime": "colony of the Spanish Crown, governed under orders from Buenos Aires; British garrison at Port Egmont until 1774",
+  "textoMdx": "**From 1767 Spain holds Puerto Soledad as a Crown colony, with governors sent from Buenos Aires.** According to the Argentine Foreign Ministry (Cancillería), 32 Spanish governors hold the post between 1767 and 1811, before the independence of the provinces of the Río de la Plata.\n\n**In 1770 Spain expels the British garrison from Port Egmont.** Five Spanish ships carrying about 1,400 soldiers, sent from Buenos Aires, force the withdrawal, in an episode that nearly takes Britain and Spain to war. In 1771 the two countries agree on the British return to Port Egmont, but Spain reserves its right of sovereignty. In 1774 Britain abandons the settlement.\n\nThe Argentine reading sees in the Spanish continuity up to 1811 the thread that passes sovereignty to the United Provinces, under the principle of uti possidetis iuris of 1810, according to the Cancillería. British policy, for its part, dates British sovereignty to the 1760s and continuous administration from 1833 onward, according to the UK government.",
+  "imagem": {
+   "alt": "Old map of Port Louis, the settlement Spain went on to call Puerto Soledad.",
+   "legenda": "Map of Port Louis surveyed in 1774, when the place was already the Spanish post of Puerto Soledad."
+  }
+ },
+ "p:fk-franca-port-louis": {
+  "rotulo": "French colony of Port Louis",
+  "regime": "French colony at Port Louis, with a parallel British claim at Port Egmont",
+  "textoMdx": "**Louis Antoine de Bougainville founds Port Louis, on Berkeley Sound, in 1764, the first colony in the archipelago.** The settlement is named Fort Saint-Louis, and the French call the islands the Îles Malouines, according to the islands' museum.\n\nThe two settlements lie on different islands: Port Louis, on Berkeley Sound, on the eastern island, and Port Egmont, to the west, on Saunders Island. In 1765 John Byron lands on Saunders Island, claims the archipelago for King George III and names Port Egmont. He does not know of the French colony. The following year John McBride arrives to set up a permanent British colony at Port Egmont, so that for a time the two settlements exist in the same archipelago, each unaware of the other.\n\n**In 1767 France hands the colony over to Spain, which renames the place Puerto Soledad.** This change of state opens the next period, and it is the first formal transfer between European powers in the archipelago.",
+  "imagem": {
+   "alt": "Eighteenth-century map of the Strait of Magellan and the Malouine island, with captions in French.",
+   "legenda": "1765 map of the Strait of Magellan and the Malouine island, drawn from observations by Thisbe de Bellecour."
+  }
+ },
+ "p:fk-guerra-1982": {
+  "rotulo": "Argentine occupation and war",
+  "regime": "Argentine military occupation, followed by British recapture by force",
+  "textoMdx": "**On 2 April 1982 Argentine forces occupy the archipelago.** According to the Bundeszentrale für politische Bildung, the military government of General Leopoldo Galtieri hoped to win political support with the move, because the demand to raise the Argentine flag over the islands was very popular, and the regime faced an economic crisis and international criticism.\n\nThe United Kingdom sends a task force and regains control in fighting that lasts 74 days, from 2 April to 14 June, according to the National Museum of the Royal Navy. The British museum counts 649 Argentines killed, 255 Britons and 3 islanders. The House of Commons answered in 1982 that there was no authoritative count of Argentine dead, and the figure of 649 comes from later compilations. The museum records 11,313 Argentines taken prisoner.\n\n**On 14 June 1982 the Argentine forces surrender, and the war ends.** According to the Bundeszentrale für politische Bildung, the defeat hastens the end of the military regime, and Galtieri steps down as head of state in June of that year.",
+  "imagem": {
+   "alt": "Argentine military amphibious vehicle drives along a street in the islands' capital during the occupation.",
+   "legenda": "Argentine amphibious vehicle patrols the archipelago's capital in April 1982."
+  }
+ },
+ "p:fk-territorio-ultramarino": {
+  "rotulo": "British overseas territory",
+  "regime": "British overseas territory with local government for internal affairs; sovereignty disputed by Argentina",
+  "textoMdx": "**Since the end of the war the archipelago has been a British overseas territory with local government for internal affairs.** The United Kingdom is responsible for defence and foreign relations, according to official British policy.\n\nOn 11 March 2013 a local referendum records 92% turnout and 99.8% of votes to keep British status, with three votes against. The UK government expects the result to be respected by Argentina and other countries. Argentina does not recognise the result and holds that the population was implanted after 1833 and, on that reading, does not form a people with a right to self-determination.\n\n**The two positions remain opposed.** The United Kingdom states that there will be no negotiation over sovereignty unless the inhabitants so decide. The Argentine Foreign Ministry, in a statement of January 2023, reaffirms its sovereign and imprescriptible rights over the islands, South Georgia and the South Sandwich Islands, criticises the British military presence and states that the United Kingdom refuses to resume negotiations.",
+  "imagem": {
+   "alt": "Church and harbour of the islands' capital, with the shoreline and the buildings near the water.",
+   "legenda": "Church and harbour of the archipelago's capital, photographed in December 2019."
+  }
+ },
+ "p:fk-vernet-puerto-soledad": {
+  "rotulo": "Possession by the United Provinces and Vernet's post",
+  "regime": "no Spanish governor from 1811; possession declared by the United Provinces in 1820 and Luis Vernet's civil colony from 1826",
+  "textoMdx": "The succession of Spanish governors ends in 1811, during the independence process of the provinces of the Río de la Plata, according to the Argentine Foreign Ministry.\n\n**In 1820 David Jewett takes possession of the islands in the name of the United Provinces, according to the Argentine Foreign Ministry, which dates the act to 6 November.** On 10 June 1829, according to the same statement, a decree creates the Political and Military Command of the Malvinas, and Argentina from then on maintains that it exercises sovereignty there.\n\n**Luis Vernet settles with colonists at Puerto Soledad and serves as governor from 1828.** According to naval-history.net, he arrives in 1826 and takes over the government of the post in 1828. In 1829 he draws a map of Soledad Island, now published as public domain.\n\n**In 1831 and 1832 the post collapses.** Vernet arrests American whalers accused of illegal hunting, and in reprisal the American ship Lexington destroys Puerto Soledad's defences, detains people and declares the islands free of government. In 1832 a new governor is killed by mutinous settlers, and Argentine forces try to restore order. It is in this setting that the British Navy returns to the archipelago at the start of 1833.",
+  "imagem": {
+   "alt": "Map of Soledad Island drawn by Luis Vernet.",
+   "legenda": "Map of Soledad Island by Luis Vernet, dated 10 June 1829."
+  }
+ }
+}
