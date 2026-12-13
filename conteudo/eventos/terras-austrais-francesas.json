@@ -1,0 +1,247 @@
+[
+  {
+    "id": "atf-1772-kerguelen-descoberta",
+    "data": "1772-02-12",
+    "titulo": "Yves-Joseph de Kerguelen descobre o arquipélago",
+    "ponto": [
+      69.5,
+      -49.3
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "Yves-Joseph de Kerguelen descobre o arquipélago que leva seu nome, em 12 de fevereiro de 1772.",
+    "fontes": [
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1772-crozet-posse",
+    "data": "1772-01-24",
+    "titulo": "Crozet toma posse do arquipélago de Crozet",
+    "ponto": [
+      51.8,
+      -46.4
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "Julien Crozet, que desembarca na ilha da Posse, toma posse do arquipélago em nome da França. A expedição é de Marc-Joseph Marion du Fresne.",
+    "fontes": [
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1840-terre-adelie-desembarque",
+    "data": "1840-01-21",
+    "titulo": "Dumont d'Urville desembarca no Rocher du Débarquement",
+    "ponto": [
+      140.0,
+      -66.7
+    ],
+    "paises": [
+      "ATA",
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "Jules Dumont d'Urville desembarca no Rocher du Débarquement, e a Terra Adélie é descoberta nesse ponto do litoral.",
+    "fontes": [
+      "taaf-patrimonio-historico"
+    ]
+  },
+  {
+    "id": "atf-1892-gloriosas-posse",
+    "data": "1892-08-23",
+    "titulo": "França toma posse real das Gloriosas",
+    "ponto": [
+      47.3,
+      -11.5
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "O comandante do Primauguet iça a bandeira francesa na Grande Gloriosa, e uma placa é erguida. É a tomada de posse real das Gloriosas.",
+    "fontes": [
+      "taaf-eparses"
+    ]
+  },
+  {
+    "id": "atf-1892-amsterdam-posse",
+    "data": "1892",
+    "titulo": "França toma posse definitiva de Amsterdam",
+    "ponto": [
+      77.5,
+      -37.8
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "A França toma definitivamente posse da ilha de Amsterdam.",
+    "fontes": [
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1893-kerguelen-posse",
+    "data": "1893",
+    "titulo": "Aviso Eure toma posse de Kerguelen",
+    "ponto": [
+      69.5,
+      -49.3
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "O aviso francês Eure toma posse oficial das ilhas Kerguelen em nome da França. No mesmo ano, o governo concede aos irmãos Bossière a exploração do arquipélago por cinquenta anos.",
+    "fontes": [
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1908-port-jeanne-darc",
+    "data": "1908",
+    "titulo": "Estação baleeira de Port-Jeanne d'Arc é construída",
+    "ponto": [
+      69.9,
+      -49.4
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "A estação baleeira de Port-Jeanne d'Arc, em Kerguelen, é construída em 1908. Fecha em 1925 e é abandonada em 1929.",
+    "fontes": [
+      "taaf-patrimonio-historico"
+    ]
+  },
+  {
+    "id": "atf-1924-selos-madagascar",
+    "data": "1924",
+    "titulo": "Selos de Madagascar circulam nas ilhas austrais",
+    "ponto": [
+      70.2,
+      -49.35
+    ],
+    "paises": [
+      "ATF",
+      "FRA",
+      "MDG"
+    ],
+    "textoMdx": "Entre 1924 e 1955, os selos postais das ilhas austrais são os de Madagascar, e a administração segue a partir da colônia.",
+    "fontes": [
+      "taaf-filatelia",
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1950-port-aux-francais",
+    "data": "1950",
+    "titulo": "Estação permanente de Port-aux-Français é criada",
+    "ponto": [
+      70.2,
+      -49.35
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "A estação permanente de Port-aux-Français, em Kerguelen, é criada em 1950.",
+    "fontes": [
+      "taaf-australes"
+    ]
+  },
+  {
+    "id": "atf-1952-port-martin-incendio",
+    "data": "1952-01-23",
+    "titulo": "Incêndio em Port-Martin",
+    "ponto": [
+      140.0,
+      -66.8
+    ],
+    "paises": [
+      "ATA",
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "Na noite de 23 para 24 de janeiro de 1952, um incêndio atinge o prédio principal da base de Port-Martin, na Terra Adélie.",
+    "fontes": [
+      "taaf-patrimonio-historico"
+    ]
+  },
+  {
+    "id": "atf-1955-lei-taaf",
+    "data": "1955-08-06",
+    "titulo": "Lei cria as Terras Austrais e Antárticas Francesas",
+    "ponto": [
+      69.5,
+      -49.3
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "A lei de 6 de agosto de 1955 reúne Saint-Paul, Amsterdam, Crozet, Kerguelen e a Terra Adélie num território com autonomia administrativa e financeira.",
+    "fontes": [
+      "taaf-lei-1955"
+    ]
+  },
+  {
+    "id": "atf-1959-tratado-congela-reivindicacoes",
+    "data": "1959-12-01",
+    "titulo": "Tratado da Antártida congela as reivindicações",
+    "ponto": [
+      140.0,
+      -66.7
+    ],
+    "paises": [
+      "ATA",
+      "ATF",
+      "FRA",
+      "USA"
+    ],
+    "textoMdx": "O Tratado da Antártida é assinado. Pelo Artigo IV, nenhuma reivindicação nova ou ampliada pode ser feita, e a reivindicação francesa sobre a Terra Adélie fica congelada.",
+    "fontes": [
+      "ats-tratado-antartida"
+    ]
+  },
+  {
+    "id": "atf-1979-resolucao-onu",
+    "data": "1979-12-12",
+    "titulo": "Resolução 34/91 da ONU sobre as ilhas",
+    "ponto": [
+      40.35,
+      -22.35
+    ],
+    "paises": [
+      "ATF",
+      "MDG",
+      "FRA"
+    ],
+    "textoMdx": "A Assembleia Geral da ONU adota a Resolução 34/91, que pede à França que negocie com Madagascar a reintegração de quatro ilhas.",
+    "fontes": [
+      "onu-resolucao-34-91"
+    ]
+  },
+  {
+    "id": "atf-2007-ilhas-esparsas",
+    "data": "2007-02-21",
+    "titulo": "Lei incorpora as Ilhas Esparsas às TAAF",
+    "ponto": [
+      42.72,
+      -17.05
+    ],
+    "paises": [
+      "ATF",
+      "FRA"
+    ],
+    "textoMdx": "A lei de 21 de fevereiro de 2007 incorpora as Ilhas Esparsas às Terras Austrais e Antárticas Francesas.",
+    "fontes": [
+      "taaf-en"
+    ]
+  }
+]

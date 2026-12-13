@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ata-1840-terre-adelie-desembarque",
+    "data": "1840-01-21",
+    "titulo": "Dumont d'Urville desembarca no Rocher du Débarquement",
+    "ponto": [
+      140.0,
+      -66.7
+    ],
+    "paises": [
+      "ATA",
+      "FRA"
+    ],
+    "textoMdx": "A expedição de Jules Dumont d'Urville desembarca no Rocher du Débarquement, e a Terra Adélie é descoberta nesse ponto do litoral.",
+    "fontes": [
+      "taaf-patrimonio-historico"
+    ]
+  },
+  {
+    "id": "ata-1957-ano-geofisico",
+    "data": "1957",
+    "titulo": "Ano Geofísico Internacional (1957–1958)",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "O Ano Geofísico Internacional reúne cientistas que atuam na Antártida em 1957 e 1958. Os doze países cujos cientistas estiveram ativos no continente nesse período são os que assinam o tratado de 1959.",
+    "fontes": [
+      "ats-tratado-antartida"
+    ]
+  },
+  {
+    "id": "ata-1959-tratado-assinado",
+    "data": "1959-12-01",
+    "titulo": "Tratado da Antártida assinado em Washington",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA",
+      "USA"
+    ],
+    "textoMdx": "O Tratado da Antártida é assinado em Washington por doze países. O Artigo IV congela as reivindicações e proíbe novas reivindicações enquanto o tratado vigorar.",
+    "fontes": [
+      "ats-tratado-antartida"
+    ]
+  },
+  {
+    "id": "ata-1961-tratado-em-vigor",
+    "data": "1961",
+    "titulo": "Tratado da Antártida entra em vigor",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "O Tratado da Antártida entra em vigor em 1961, e a partir daí as reuniões consultivas passam a acontecer a cada dois anos.",
+    "fontes": [
+      "ats-tratado-antartida",
+      "ats-atcm"
+    ]
+  },
+  {
+    "id": "ata-1964-medidas-fauna-flora",
+    "data": "1964",
+    "titulo": "Medidas Acordadas para a Conservação da Fauna e Flora",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "A reunião consultiva adota as Medidas Acordadas para a Conservação da Fauna e da Flora Antárticas, primeira norma ambiental do sistema do tratado.",
+    "fontes": [
+      "ats-ambiente"
+    ]
+  },
+  {
+    "id": "ata-1990-area-especial-imo",
+    "data": "1990",
+    "titulo": "Águas antárticas designadas área especial pela IMO",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "A Organização Marítima Internacional designa as águas antárticas como área especial, por iniciativa da reunião consultiva.",
+    "fontes": [
+      "ats-marinho"
+    ]
+  },
+  {
+    "id": "ata-1991-protocolo-madri",
+    "data": "1991-10-04",
+    "titulo": "Protocolo de Madri assinado",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA",
+      "ESP"
+    ],
+    "textoMdx": "Em Madri, as partes assinam o Protocolo de Proteção Ambiental. O Artigo 7 proíbe atividades relacionadas a recursos minerais, salvo pesquisa científica.",
+    "fontes": [
+      "ats-protocolo-madri"
+    ]
+  },
+  {
+    "id": "ata-1998-protocolo-em-vigor",
+    "data": "1998",
+    "titulo": "Protocolo de Madri entra em vigor",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "O Protocolo de Proteção Ambiental entra em vigor. Com ele, cria-se o Comitê para a Proteção Ambiental.",
+    "fontes": [
+      "ats-atcm",
+      "ats-protocolo-madri"
+    ]
+  },
+  {
+    "id": "ata-2004-secretariado",
+    "data": "2004-09-01",
+    "titulo": "Secretariado do Tratado começa a funcionar",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "O Secretariado do Tratado da Antártida começa a funcionar em 1º de setembro de 2004, em Buenos Aires, depois de consenso alcançado em São Petersburgo, em 2001.",
+    "fontes": [
+      "ats-20anos"
+    ]
+  },
+  {
+    "id": "ata-2009-anexo-ii",
+    "data": "2009",
+    "titulo": "Anexo II do protocolo sobre fauna e flora",
+    "ponto": [
+      0.0,
+      -80.0
+    ],
+    "paises": [
+      "ATA"
+    ],
+    "textoMdx": "O Anexo II do Protocolo de Madri trata da conservação da fauna e da flora antárticas.",
+    "fontes": [
+      "ats-documentos"
+    ]
+  }
+]

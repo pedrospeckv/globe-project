@@ -1,0 +1,89 @@
+{
+  "iso": "ATF",
+  "isoNumerico": "260",
+  "nome": "Terras Austrais e Antárticas Francesas",
+  "periodos": [
+    {
+      "id": "atf-ilhas-austrais-franca",
+      "inicio": "1772",
+      "fim": "1924",
+      "rotulo": "Ilhas austrais da França: Kerguelen, Crozet, Saint-Paul e Amsterdam",
+      "regime": "possessões francesas sem administração unificada; Terra Adélie descoberta em 1840",
+      "textoMdx": "**Em 1772, Yves-Joseph de Kerguelen descobre o arquipélago que leva seu nome, em 12 de fevereiro, e Julien Crozet toma posse, em nome da França, do arquipélago de Crozet, em 24 de janeiro.** O arquipélago de Crozet é descoberto pela expedição de Marc-Joseph Marion du Fresne, de quem Julien Crozet é o imediato, e o desembarque é feito na ilha da Posse. James Cook redescobre Kerguelen quatro anos depois.\n\n**Em 1892, a França toma definitivamente posse de Saint-Paul e Amsterdam, e em 1893 o aviso Eure toma posse de Kerguelen em nome da França.** No arquipélago das Gloriosas, a tomada de posse real pela França acontece em 23 de agosto de 1892, com o içamento da bandeira pelo comandante do Primauguet.\n\n**Em Kerguelen, a exploração econômica começa com a concessão de 1893 e com a estação baleeira de Port-Jeanne d'Arc, construída em 1908.** Em 1893, o governo concede aos irmãos Bossière, por cinquenta anos, a exploração das ilhas. Port-Jeanne d'Arc fecha em 1925 e é abandonada em 1929. Em 1911, os mesmos irmãos levam cerca de mil ovelhas a Port-Couvreux, na península Bouquet de la Grye.\n\n**Na Antártida, Jules Dumont d'Urville desembarca em 21 de janeiro de 1840 no Rocher du Débarquement, na costa que chama de Terra Adélie.** A partir desse desembarque, esse litoral passa a ser associado à França.",
+      "fontes": [
+        "taaf-australes",
+        "taaf-patrimonio-historico"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/37/Primary_camp_of_the_British_Astronomic_Expedition_for_the_observation_of_the_Transit_of_Venus_1874.jpg",
+        "alt": "Ilustração da baía do Observatório, em Kerguelen, com o acampamento principal da expedição britânica de 1874.",
+        "credito": "Autor desconhecido, publicado em The Graphic",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Primary_camp_of_the_British_Astronomic_Expedition_for_the_observation_of_the_Transit_of_Venus_1874.jpg",
+        "legenda": "Ilustração publicada em The Graphic em 27 de março de 1875, sobre a passagem de Vênus de 1874 em Kerguelen."
+      }
+    },
+    {
+      "id": "atf-dependencia-madagascar",
+      "inicio": "1924",
+      "fim": "1955-08-06",
+      "rotulo": "Dependência de Madagascar",
+      "regime": "ilhas austrais administradas como dependência de Madagascar, colônia francesa",
+      "textoMdx": "**Entre 1924 e 1955, as ilhas austrais usam selos de Madagascar e são administradas a partir daquela colônia francesa.** Depois de 1923, com a afirmação da soberania francesa, a França administra as ilhas Crozet como dependência de Madagascar. Os selos postais usados de 1924 a 1955 são os de Madagascar.\n\n**Em Kerguelen, a presença humana se faz por pastores e famílias, e a estação permanente de Port-aux-Français é criada em 1950.** A criação de ovelhas iniciada em 1911 é retomada com o retorno dos pastores em 1922, e famílias chegam a Port-Couvreux no fim de 1927. A estação permanente de Port-aux-Français é criada em 1950.\n\n**Na Terra Adélie, a base de Port-Martin sofre um incêndio na noite de 23 para 24 de janeiro de 1952.** O incêndio atinge o prédio principal da base, que é a construção central da estação francesa na Terra Adélie, e o pessoal é evacuado com a ajuda do navio de apoio que estava nas proximidades.",
+      "fontes": [
+        "taaf-australes",
+        "taaf-filatelia",
+        "taaf-patrimonio-historico"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Claiming_of_Adelie_Land_for_the_British%2C_Monday%2C_1200%2C_5_January_1931.jpg/1280px-Claiming_of_Adelie_Land_for_the_British%2C_Monday%2C_1200%2C_5_January_1931.jpg",
+        "alt": "Fotografia em preto e branco, de 5 de janeiro de 1931, da cerimônia britânica de reivindicação da Terra Adélie, durante a segunda viagem da BANZARE.",
+        "credito": "William E. Howard, Biblioteca de Coleções Culturais da Universidade de Newcastle",
+        "licenca": "Domínio público (Austrália)",
+        "origem": "https://commons.wikimedia.org/wiki/File:Claiming_of_Adelie_Land_for_the_British,_Monday,_1200,_5_January_1931.jpg",
+        "legenda": "Reivindicação britânica sobre a Terra Adélie, território que a França também reclama. A imagem registra a disputa pela mesma terra no período."
+      }
+    },
+    {
+      "id": "atf-taaf-territorio",
+      "inicio": "1955-08-06",
+      "fim": "2007-02-21",
+      "rotulo": "Terras Austrais e Antárticas Francesas",
+      "regime": "território de ultramar com autonomia administrativa e financeira; Terra Adélie incorporada",
+      "textoMdx": "**A lei de 6 de agosto de 1955 reúne Saint-Paul, Amsterdam, Crozet, Kerguelen e a Terra Adélie num só território, com autonomia administrativa e financeira, chamado Terras Austrais e Antárticas Francesas.** Com a lei, Crozet passa a ser um dos distritos do território, ao lado de Kerguelen, Saint-Paul e Amsterdam.\n\n**O Tratado da Antártida, em vigor desde 1961, congela as reivindicações sobre a Terra Adélie, e a França permanece entre os sete Estados reclamantes.** Pelo Artigo IV, nenhuma reivindicação nova ou ampliada pode ser feita. Os Estados que não reivindicam território não reconhecem a reivindicação francesa.\n\n**Em 1979, a Assembleia Geral da ONU adota a Resolução 34/91, que pede à França que negocie com Madagascar a reintegração de quatro ilhas.** A resolução cita Gloriosas, Juan de Nova, Europa e Bassas da India, que, segundo o texto, foram separadas de Madagascar de forma arbitrária. Ela convida a França a iniciar negociações sem mais demora e pede que revogue medidas que infrinjam a soberania de Madagascar.",
+      "fontes": [
+        "taaf-lei-1955",
+        "ats-tratado-antartida",
+        "onu-resolucao-34-91"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Trou_%C3%A0_neige_Terre_Ad%C3%A9lie.jpg/1280px-Trou_%C3%A0_neige_Terre_Ad%C3%A9lie.jpg",
+        "alt": "Grande abrigo escavado na neve na Terra Adélie, em agosto de 1977.",
+        "credito": "Pepys (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Trou_%C3%A0_neige_Terre_Ad%C3%A9lie.jpg",
+        "legenda": "Abrigo escavado na neve na Terra Adélie; a foto é de agosto de 1977."
+      }
+    },
+    {
+      "id": "atf-ilhas-esparsas",
+      "inicio": "2007-02-21",
+      "rotulo": "Terras Austrais com as Ilhas Esparsas",
+      "regime": "território com as Ilhas Esparsas incorporadas; reintegração pedida por Madagascar",
+      "textoMdx": "**Em 21 de fevereiro de 2007, as Ilhas Esparsas passam a fazer parte das Terras Austrais e Antárticas Francesas.** As ilhas são Europa, Bassas da Índia, Juan de Nova e Gloriosas, no canal de Moçambique, e Tromelin, ao norte de Reunião. Com elas, o conjunto passa a reunir os distritos austrais, a Terra Adélie e as Ilhas Esparsas, que a TAAF administra como um só território.\n\n**Madagascar pede a reintegração de quatro dessas ilhas desde 1979, e a França mantém presença militar em algumas delas.** Pela Resolução 34/91, Madagascar pediu a reintegração de Gloriosas, Juan de Nova, Europa e Bassas da Índia. Em Juan de Nova, um gendarme e catorze militares do 5º Regimento Estrangeiro mantêm a presença francesa na ilha. A França administra as ilhas como parte do território, e o pedido de Madagascar de 1979 segue como ponto de disputa.\n\n**Em Tromelin, uma estação meteorológica prevê ciclones que atingem o norte de Madagascar, as Comores e Mayotte.** A estação leva o nome de Serge Frolow.",
+      "fontes": [
+        "taaf-en",
+        "taaf-eparses",
+        "onu-resolucao-34-91"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/ISS-47_Juan_de_Nova_Island%2C_French_Southern_and_Antarctic_Lands.jpg",
+        "alt": "Fotografia aérea da ilha Juan de Nova, nas Ilhas Esparsas, feita pela Estação Espacial Internacional.",
+        "credito": "NASA",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:ISS-47_Juan_de_Nova_Island,_French_Southern_and_Antarctic_Lands.jpg",
+        "legenda": "Juan de Nova, uma das quatro ilhas que Madagascar pede de volta, na Resolução 34/91 da ONU."
+      }
+    }
+  ]
+}

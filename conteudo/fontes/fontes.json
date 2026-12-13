@@ -13669,5 +13669,121 @@
     "data": "2020-09-21",
     "url": "https://openlibrary.org/works/OL34802185W",
     "citacao": "Registro no Open Library: subtítulo 'Antología de la poesía nacional saharaui', 480 páginas, Última Línea, 2020 (ISBN 9788416159994)."
+  },
+  {
+    "id": "ats-tratado-antartida",
+    "tipo": "documento-oficial",
+    "titulo": "The Antarctic Treaty",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "data": "1959-12-01",
+    "url": "https://www.ats.aq/e/antarctictreaty.html",
+    "citacao": "Assinado em Washington em 1º de dezembro de 1959 pelos doze países cujos cientistas atuaram no Ano Geofísico Internacional de 1957–1958; em vigor em 1961; 58 Estados partes. Artigo IV: atos durante a vigência não servem de base para afirmar ou negar soberania, e nenhuma reivindicação nova ou ampliada pode ser feita. Sete países com reivindicações; EUA e Rússia mantêm uma \"base de reivindicação\"; outros países não reconhecem nenhuma reivindicação."
+  },
+  {
+    "id": "ats-protocolo-madri",
+    "tipo": "documento-oficial",
+    "titulo": "Protocolo de Proteção Ambiental ao Tratado da Antártida",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "data": "1991-10-04",
+    "url": "https://www.ats.aq/e/protocol.html",
+    "citacao": "Assinado em Madri em 4 de outubro de 1991; em vigor em 1998. O Artigo 7 proíbe atividades relacionadas a recursos minerais antárticos, salvo a pesquisa científica. O Artigo 25 exige unanimidade nos primeiros cinquenta anos; a partir de 2048 qualquer Parte consultiva pode pedir conferência de revisão."
+  },
+  {
+    "id": "ats-atcm",
+    "tipo": "documento-oficial",
+    "titulo": "Antarctic Treaty Consultative Meeting (ATCM)",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "url": "https://www.ats.aq/e/atcm.html",
+    "citacao": "Reuniões consultivas bienais de 1961 a 1994, anuais desde 1994. A entrada em vigor do Protocolo de Proteção Ambiental, em 1998, cria o Comitê para a Proteção Ambiental."
+  },
+  {
+    "id": "ats-ambiente",
+    "tipo": "documento-oficial",
+    "titulo": "Environmental protection",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "url": "https://www.ats.aq/e/environmental.html",
+    "citacao": "Em 1964, a reunião consultiva adota as Medidas Acordadas para a Conservação da Fauna e da Flora Antárticas. O Protocolo de Madri é assinado em 1991."
+  },
+  {
+    "id": "ats-marinho",
+    "tipo": "documento-oficial",
+    "titulo": "Marine pollution",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "url": "https://www.ats.aq/e/marine.html",
+    "citacao": "Em 1990, a Organização Marítima Internacional (IMO) designa as águas antárticas como área especial, por iniciativa da reunião consultiva."
+  },
+  {
+    "id": "ats-20anos",
+    "tipo": "documento-oficial",
+    "titulo": "Treaty Secretariat: twenty years after its establishment",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "url": "https://www.ats.aq/e/20years.html",
+    "citacao": "Na XXIV Reunião Consultiva (São Petersburgo, 2001), as Partes chegam a consenso para instalar o Secretariado. O Secretariado começa a funcionar em 1º de setembro de 2004, em Buenos Aires."
+  },
+  {
+    "id": "ats-documentos",
+    "tipo": "documento-oficial",
+    "titulo": "Key documents of the Antarctic Treaty System",
+    "publicacao": "Secretariado do Tratado da Antártida",
+    "url": "https://www.ats.aq/e/key-documents.html",
+    "citacao": "Lista os documentos-chave: Tratado (1959), Protocolo de Proteção Ambiental (1991), Anexo I (Avaliação de Impacto Ambiental, 1991) e Anexo II (Conservação da Fauna e Flora Antárticas, 2009)."
+  },
+  {
+    "id": "taaf-patrimonio-historico",
+    "tipo": "documento-oficial",
+    "titulo": "Les principaux sites historiques",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "url": "https://taaf.fr/missions-et-activites/gestion-du-patrimoine-historique/les-principaux-sites-historiques/",
+    "citacao": "Dumont d'Urville, Rocher du Débarquement, 21 de janeiro de 1840, Terra Adélie descoberta; Port-Jeanne d'Arc construída em 1908, fechada em 1925, abandonada em 1929; ovelhas levadas a Port-Couvreux em 1911; retorno de pastores em 1922; família em 1927; incêndio na noite de 23 para 24 de janeiro de 1952 em Port-Martin."
+  },
+  {
+    "id": "taaf-australes",
+    "tipo": "documento-oficial",
+    "titulo": "Les îles Australes",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-australes/",
+    "citacao": "Kerguelen descoberta em 12 de fevereiro de 1772 por Yves-Joseph de Kerguelen, redescoberta por Cook quatro anos depois; em 1893 o aviso Eure toma posse de Kerguelen; Crozet descoberta por Marion du Fresne em 1772, Julien Crozet toma posse em 24 de janeiro de 1772; Amsterdam, possessão definitiva da França em 1892; após 1923, Crozet administrada como dependência de Madagascar; a estação permanente de Port-aux-Français é criada em 1950."
+  },
+  {
+    "id": "taaf-eparses",
+    "tipo": "documento-oficial",
+    "titulo": "Les îles Éparses",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "url": "https://taaf.fr/collectivites/presentation-des-territoires/les-iles-eparses/",
+    "citacao": "Tomada de posse real das Gloriosas pela França em 23 de agosto de 1892; Juan de Nova, com um gendarme e catorze militares do 5º Regimento Estrangeiro assegurando a soberania francesa; estação meteorológica de Tromelin, Serge Frolow, que prevê ciclones para o norte de Madagascar, as Comores e Mayotte."
+  },
+  {
+    "id": "taaf-filatelia",
+    "tipo": "documento-oficial",
+    "titulo": "Espace philatélie",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "url": "https://taaf.fr/espace-philatelie/",
+    "citacao": "De 1924 a 1955, os selos postais usados nas ilhas austrais são os de Madagascar; desde 1955 a TAAF emite selos próprios."
+  },
+  {
+    "id": "taaf-lei-1955",
+    "tipo": "documento-oficial",
+    "titulo": "Terres extrêmes, hors-série: 65e anniversaire de la loi du 6 août 1955",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "data": "1955-08-06",
+    "url": "https://taaf.fr/content/uploads/2020/08/TAAF-hors-serie1955.pdf",
+    "citacao": "A lei de 6 de agosto de 1955 reúne Saint-Paul, Amsterdam, o arquipélago Crozet, o arquipélago Kerguelen e a Terra Adélie num mesmo território com autonomia administrativa e financeira, denominado Terras Austrais e Antárticas Francesas."
+  },
+  {
+    "id": "taaf-en",
+    "tipo": "documento-oficial",
+    "titulo": "Terres australes et antarctiques françaises (site oficial, em inglês)",
+    "publicacao": "Terres australes et antarctiques françaises (TAAF)",
+    "url": "https://taaf.fr/en/",
+    "citacao": "As Ilhas Esparsas foram anexadas às TAAF pela lei de 21 de fevereiro de 2007, e reúnem, no canal de Moçambique, Glorieuses, Juan de Nova, Europa e Bassas da India, além de Tromelin, ao norte de Reunião."
+  },
+  {
+    "id": "onu-resolucao-34-91",
+    "tipo": "documento-oficial",
+    "titulo": "Question of the islands of Glorieuses, Juan de Nova, Europa and Bassas da India (A/RES/34/91)",
+    "publicacao": "Assembleia Geral das Nações Unidas",
+    "data": "1979-12-12",
+    "url": "https://digitallibrary.un.org/record/10615/files/A_RES_34_91-EN.pdf",
+    "citacao": "Resolução 34/91, de 12 de dezembro de 1979: registra o pedido de Madagascar de reintegração das ilhas Glorieuses, Juan de Nova, Europa e Bassas da India, separadas arbitrariamente de Madagascar; convida a França a iniciar negociações sem mais demora; pede à França que revogue medidas que infrinjam a soberania de Madagascar."
   }
 ]

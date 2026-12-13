@@ -1,0 +1,66 @@
+{
+  "iso": "ATA",
+  "isoNumerico": "010",
+  "nome": "Antártida",
+  "periodos": [
+    {
+      "id": "ata-descobrimentos-reivindicacoes",
+      "inicio": "1840",
+      "fim": "1959-12-01",
+      "rotulo": "Antártida antes do tratado: descobrimentos e reivindicações",
+      "regime": "sem governo comum; sete Estados com reivindicações, em parte sobrepostas",
+      "textoMdx": "**Em 1840, Jules Dumont d'Urville desembarca no Rocher du Débarquement, pequena ilha da costa antártica, e a Terra Adélie fica associada à França.** A expedição chega ao local em 21 de janeiro de 1840, e o desembarque é o ponto de partida da presença francesa nesse litoral. A França aparece, desde então, entre os Estados que reivindicam partes do continente.\n\n**Até 1959, a Antártida é objeto de reivindicações territoriais concorrentes, e nenhum governo comum a administra.** Sete Estados sustentam reivindicações, e algumas delas se sobrepõem: Argentina, Austrália, Chile, França, Nova Zelândia, Noruega e Reino Unido. Os demais países não reconhecem nenhuma reivindicação. Os Estados Unidos e a Rússia mantêm uma \"base de reivindicação\", termo que o site oficial do tratado usa para descrever a posição de ambos.\n\n**Entre 1957 e 1958, o Ano Geofísico Internacional reúne cientistas dos países que estão no continente, e a cooperação científica prepara o terreno para o tratado.** Os doze países cujos cientistas atuaram na região formam a base do acordo e o assinam em Washington, em 1º de dezembro de 1959.",
+      "fontes": [
+        "taaf-patrimonio-historico",
+        "ats-tratado-antartida"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Shackleton_nimrod_94.jpg/1280px-Shackleton_nimrod_94.jpg",
+        "alt": "Fotografia da expedição Nimrod, liderada por Ernest Shackleton, tirada em 1908.",
+        "credito": "Ernest Henry Shackleton (expedição Nimrod)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Shackleton_nimrod_94.jpg"
+      }
+    },
+    {
+      "id": "ata-tratado-em-vigor",
+      "inicio": "1959-12-01",
+      "fim": "1991-10-04",
+      "rotulo": "Antártida sob o Tratado: reivindicações congeladas",
+      "regime": "cooperação científica; reivindicações congeladas, sem renúncia nem reconhecimento",
+      "textoMdx": "**O Tratado da Antártida, assinado em 1º de dezembro de 1959, não renuncia às reivindicações e proíbe novas.** Pelo Artigo IV, atos ou atividades realizados enquanto o tratado vigora não servem de base para afirmar ou negar soberania, e nenhuma reivindicação nova ou ampliada pode ser feita. O tratado entra em vigor em 1961.\n\n**As reivindicações dos sete Estados ficam congeladas, sem que o tratado as reconheça nem as anule.** Os Estados que não reivindicam território não reconhecem nenhuma delas. A Terra Adélie, reivindicada pela França, fica nessa condição, e o continente segue sem governo comum.\n\n**Desde 1961, as partes se reúnem em reuniões consultivas, e as medidas de conservação passam a ser adotadas em conjunto.** Em 1964, a reunião consultiva adota as Medidas Acordadas para a Conservação da Fauna e da Flora Antárticas. Em 1990, a Organização Marítima Internacional designa as águas antárticas como área especial, a pedido da reunião consultiva.",
+      "fontes": [
+        "ats-tratado-antartida",
+        "ats-atcm",
+        "ats-ambiente",
+        "ats-marinho"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/The_Soviet_Union_1971_CPA_4010_stamp_%28Threaty_Emblem_%28Map_of_Antarctica%29_and_a_Russian_Antarctic_Station%29.jpg",
+        "alt": "Selo soviético de 1971 com o emblema do Tratado da Antártida, um mapa do continente e uma estação russa.",
+        "credito": "Correio da União Soviética (USSR Post)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4010_stamp_(Threaty_Emblem_(Map_of_Antarctica)_and_a_Russian_Antarctic_Station).jpg"
+      }
+    },
+    {
+      "id": "ata-protocolo-madri",
+      "inicio": "1991-10-04",
+      "rotulo": "Antártida sob o Protocolo de Madri",
+      "regime": "proteção ambiental; mineração proibida, salvo pesquisa científica",
+      "textoMdx": "**Em 4 de outubro de 1991, em Madri, as partes assinam o Protocolo de Proteção Ambiental, que proíbe atividades relacionadas a recursos minerais antárticos, salvo a pesquisa científica.** O protocolo entra em vigor em 1998. O Artigo 7 trata da proibição mineral, e o protocolo exige avaliação de impacto ambiental para as atividades propostas, no anexo I de 1991.\n\n**A proibição de mineração só pode ser revista depois de 2048.** Pelo Artigo 25, nos primeiros cinquenta anos após a entrada em vigor o protocolo só pode ser alterado por unanimidade dos Estados consultivos. A partir de 2048, qualquer um deles pode pedir uma conferência de revisão.\n\n**Em 2004, o Secretariado do tratado começa a funcionar, em 1º de setembro, em Buenos Aires.** A instalação do Secretariado é decidida por consenso na reunião consultiva de São Petersburgo, em 2001. Em 2009, o anexo II do protocolo passa a tratar da conservação da fauna e da flora antárticas.",
+      "fontes": [
+        "ats-protocolo-madri",
+        "ats-20anos",
+        "ats-documentos"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Amundsen-scott-south_pole_station_2007.jpg/1280px-Amundsen-scott-south_pole_station_2007.jpg",
+        "alt": "Estação Amundsen–Scott, no polo sul, em fotografia de fevereiro de 2008.",
+        "credito": "Autor não indicado no Wikimedia Commons",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Amundsen-scott-south_pole_station_2007.jpg"
+      }
+    }
+  ]
+}

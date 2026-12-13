@@ -141,6 +141,22 @@ export const DISPUTAS: readonly Disputa[] = [
     nota:
       "A Espanha deixou a administração do território pelos Acordos de Madri, de 14 de novembro de 1975, sem transferir soberania. Marrocos administra a maior parte dele e o considera parte do seu território; a Frente Polisário proclamou em 1976 a República Árabe Saarauí Democrática, membro da União Africana. A ONU lista o Saara Ocidental como território não autônomo. A base cartográfica deste atlas, o Natural Earth, desenha o litoral, com El Aaiún e Dajla, dentro do polígono de Marrocos e só uma faixa a leste como Saara Ocidental; o atlas marca a região com um alfinete para não herdar essa divisão em silêncio nem desenhar outra à mão.",
   },
+  {
+    /*
+     * As Ilhas Esparsas não existem na base 1:110m: são pequenas demais. O alfinete
+     * fica no canal de Moçambique, e o raio cobre Europa, Bassas da Índia, Juan de
+     * Nova e Gloriosas, que a checagem de dono acharia "dentro de Madagascar".
+     */
+    id: "ilhas-esparsas",
+    recorte: "nenhum",
+    nome: "Ilhas Esparsas do canal de Moçambique",
+    centro: [42.7, -17.05],
+    paises: ["ATF", "MDG"],
+    raioKm: 900,
+    desde: "1979-12-12",
+    nota:
+      "A França administra Europa, Bassas da Índia, Juan de Nova e as Gloriosas, no canal de Moçambique, e as incorporou às Terras Austrais e Antárticas Francesas em 2007. A Resolução 34/91 da Assembleia Geral da ONU, de 12 de dezembro de 1979, considerou que as ilhas foram separadas de Madagascar de forma arbitrária e convidou a França a negociar a reintegração delas. As ilhas são pequenas demais para a base cartográfica deste atlas, que não as desenha; o mapa marca a disputa com um alfinete.",
+  },
 ];
 
 /** Países do atlas envolvidos numa disputa, seja qual for o tipo dela. */
