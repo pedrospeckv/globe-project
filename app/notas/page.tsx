@@ -7,6 +7,7 @@ import { coberturaDeNotas } from "@/lib/conteudo/integridade";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
 import { L } from "@/components/i18n/L";
+import { NomeDoPais } from "@/components/i18n/NomeDoPais";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -108,8 +109,13 @@ export default async function NotasPage() {
                     <span className="font-mono text-[10px] text-zinc-500">
                       {n.alvos
                         .map((a) => alvos[a]?.rotulo)
-                        .filter(Boolean)
-                        .join(" · ")}
+                        .filter((r): r is string => Boolean(r))
+                        .map((r, i) => (
+                          <span key={r}>
+                            {i > 0 && " · "}
+                            <NomeDoPais pt={r} />
+                          </span>
+                        ))}
                     </span>
                   )}
                 </li>
