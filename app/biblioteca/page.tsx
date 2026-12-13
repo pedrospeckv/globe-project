@@ -7,7 +7,7 @@ import { Estante } from "@/components/conteudo/Estante";
 import { livros } from "@/lib/conteudo/nota";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
-import { NomeDoPais } from "@/components/i18n/NomeDoPais";
+import { RotuloDoAlvo } from "@/components/i18n/RotuloDoAlvo";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
 
@@ -134,13 +134,7 @@ export default async function BibliotecaPage() {
                             href={alvo.href}
                             className="rounded-full border border-zinc-800 px-3 py-1 text-xs text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
                           >
-                            {alvo.tipo === "pais" ? (
-                              <NomeDoPais pt={alvo.rotulo} />
-                            ) : alvo.tipo === "periodo" ? (
-                              em3(variantes(traducoes, `p:${a}`, { rotulo: alvo.rotulo }), (x) => x.rotulo)
-                            ) : (
-                              alvo.rotulo
-                            )}
+                            <RotuloDoAlvo alvo={alvo} traducoes={traducoes} />
                           </Link>
                         );
                       })}

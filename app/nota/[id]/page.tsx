@@ -8,6 +8,7 @@ import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { ParagrafoDeLeitura } from "@/components/conteudo/Prosa";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
+import { RotuloDoAlvo } from "@/components/i18n/RotuloDoAlvo";
 import { L } from "@/components/i18n/L";
 import { Data } from "@/components/i18n/Data";
 
@@ -110,7 +111,7 @@ export default async function NotaPage({
                 href={a.href}
                 className="rounded-full border border-zinc-800 px-3 py-1 text-zinc-300 transition hover:border-amber-500/50 hover:text-amber-500"
               >
-                {a.rotulo}
+                <RotuloDoAlvo alvo={a} traducoes={traducoes} />
               </Link>
             ))}
           </nav>

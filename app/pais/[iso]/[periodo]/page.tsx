@@ -575,7 +575,7 @@ export default async function PeriodoPage({
                 <L pt="← ANTERIOR" en="← PREVIOUS" es="← ANTERIOR" />
               </span>
               <span className="mt-1 block font-serif text-2xl text-zinc-100 group-hover:text-amber-500">
-                {anterior.rotulo}
+                {em3(variantes(traducoes, `p:${anterior.id}`, anterior), (x) => x.rotulo)}
               </span>
             </Link>
           ) : null}
@@ -589,7 +589,7 @@ export default async function PeriodoPage({
                 <L pt="SEGUINTE →" en="NEXT →" es="SIGUIENTE →" />
               </span>
               <span className="mt-1 block font-serif text-2xl text-zinc-100 group-hover:text-amber-500">
-                {proximo.rotulo}
+                {em3(variantes(traducoes, `p:${proximo.id}`, proximo), (x) => x.rotulo)}
               </span>
             </Link>
           )}

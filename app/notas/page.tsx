@@ -6,8 +6,8 @@ import { indexarAlvos } from "@/lib/conteudo/ligacoes";
 import { coberturaDeNotas } from "@/lib/conteudo/integridade";
 import { carregarTraducoes, variantes } from "@/lib/conteudo/traducoes";
 import { em3 } from "@/components/i18n/em3";
+import { RotuloDoAlvo } from "@/components/i18n/RotuloDoAlvo";
 import { L } from "@/components/i18n/L";
-import { NomeDoPais } from "@/components/i18n/NomeDoPais";
 
 const RAIZ = path.join(process.cwd(), "conteudo");
 
@@ -108,12 +108,12 @@ export default async function NotasPage() {
                   {n.alvos.length > 0 && (
                     <span className="font-mono text-[10px] text-zinc-500">
                       {n.alvos
-                        .map((a) => alvos[a]?.rotulo)
-                        .filter((r): r is string => Boolean(r))
-                        .map((r, i) => (
-                          <span key={r}>
+                        .map((a) => alvos[a])
+                        .filter((x) => x !== undefined)
+                        .map((x, i) => (
+                          <span key={x.id}>
                             {i > 0 && " · "}
-                            <NomeDoPais pt={r} />
+                            <RotuloDoAlvo alvo={x} traducoes={traducoes} />
                           </span>
                         ))}
                     </span>
