@@ -13542,5 +13542,132 @@
     "publicacao": "bpb.de",
     "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/509051/vor-40-jahren-ende-des-falklandkriegs",
     "citacao": "Descreve a invasão de 2 de abril de 1982, a rendição de 14 de junho após mais de setenta dias e o cálculo do governo militar de Galtieri, que esperava ganhar apoio com a reivindicação popular da bandeira argentina nas ilhas. Atribui a Grã-Bretanha a ocupação de 1833, que a Argentina reivindica desde então, e menciona a Resolução 2065 da ONU de 1965."
+  },
+  {
+    "id": "icj-saara-ocidental-1975",
+    "tipo": "decisao-judicial",
+    "titulo": "Western Sahara, Advisory Opinion (Parecer consultivo sobre o Saara Ocidental)",
+    "publicacao": "Corte Internacional de Justiça",
+    "data": "1975-10-16",
+    "url": "https://www.icj-cij.org/case/61",
+    "citacao": "Concluiu que o território não era terra de ninguém quando a Espanha o colonizou e que os vínculos com o sultão marroquino e com a entidade mauritana não estabeleceram soberania territorial; disse que esses vínculos não afetam a autodeterminação do povo do território."
+  },
+  {
+    "id": "onu-res-2072-1965",
+    "tipo": "documento-oficial",
+    "titulo": "Resolução 2072 (XX) da Assembleia Geral: Questão de Ifni e do Saara Espanhol",
+    "publicacao": "Assembleia Geral da ONU",
+    "data": "1965-12-16",
+    "url": "https://un-project.org/votes/resolution/A-RES-2072(XX)/",
+    "citacao": "Aprovada por 100 votos a favor, 2 contra (Portugal e Espanha) e 4 abstenções; pede à Espanha, potência administrante, que tome medidas para a libertação dos territórios e negocie as questões de soberania. Transcrição com OCR."
+  },
+  {
+    "id": "onu-cs-res-2797-2025",
+    "tipo": "documento-oficial",
+    "titulo": "Resolução 2797 (2025) do Conselho de Segurança, nota de imprensa SC/16208",
+    "publicacao": "Conselho de Segurança da ONU",
+    "data": "2025-10-31",
+    "url": "https://press.un.org/en/2025/sc16208.doc.htm",
+    "citacao": "Renova a Minurso por um ano, com 11 votos a favor e 3 abstenções (China, Rússia e Paquistão); cita o plano de autonomia apresentado por Marrocos em 2007 como base para negociação e fala em autodeterminação do povo do Saara Ocidental."
+  },
+  {
+    "id": "aljazeera-cs-2025",
+    "tipo": "reportagem",
+    "titulo": "UN Security Council supports Morocco's plan for Western Sahara",
+    "publicacao": "Al Jazeera",
+    "data": "2025-10-31",
+    "url": "https://www.aljazeera.com/news/2025/10/31/un-security-council-supports-moroccos-plan-for-western-sahara",
+    "citacao": "Reação da Frente Polisário, para quem a resolução não implica reconhecimento da soberania marroquina, e da Argélia, que diz que o texto ignora as propostas da Polisário."
+  },
+  {
+    "id": "onu-noticias-minurso-2026",
+    "tipo": "reportagem",
+    "titulo": "Western Sahara: UN 'stands ready' to keep supporting peace efforts as MINURSO mission ends",
+    "publicacao": "ONU News",
+    "data": "2026-11-01",
+    "url": "https://news.un.org/en/story/2026/11/1168717",
+    "citacao": "O mandato da Minurso expira à meia-noite de 31 de outubro de 2026, depois de o Conselho não chegar a acordo; o projeto dos EUA foi vetado pela Rússia, e o texto russo que estendia o mandato não alcançou nove votos. O secretário-geral diz que a ONU segue disposta a apoiar o diálogo."
+  },
+  {
+    "id": "aljazeera-minurso-2026",
+    "tipo": "reportagem",
+    "titulo": "Why is Morocco celebrating the defeat of a UN resolution on Western Sahara?",
+    "publicacao": "Al Jazeera",
+    "data": "2026-11-01",
+    "url": "https://www.aljazeera.com/news/2026/11/1/why-is-morocco-celebrating-the-defeat-of-a-un-resolution-on-western-sahara",
+    "citacao": "Reação do palácio real marroquino, que saudou o resultado; a posição da Polisário, que defende referendo supervisionado pela ONU; e os dados da missão, com 155 militares e orçamento de 62 milhões de dólares."
+  },
+  {
+    "id": "casa-branca-proclamacao-10126-2020",
+    "tipo": "documento-oficial",
+    "titulo": "Proclamação 10126: reconhecimento da soberania do Reino de Marrocos sobre o Saara Ocidental",
+    "publicacao": "Casa Branca (Estados Unidos)",
+    "data": "2020-12-04",
+    "url": "https://trumpwhitehouse.archives.gov/presidential-actions/proclamation-recognizing-sovereignty-kingdom-morocco-western-sahara",
+    "citacao": "Declara que os Estados Unidos reconhecem que todo o território do Saara Ocidental faz parte do Reino de Marrocos, apoiam o plano de autonomia marroquino como base da solução e anunciam consulado em Dajla. A página arquivada traz data de divulgação de 10 de dezembro de 2020."
+  },
+  {
+    "id": "africanews-espanha-saara-2022",
+    "tipo": "reportagem",
+    "titulo": "Spain changes tune on Western Sahara",
+    "publicacao": "Africanews",
+    "data": "2022-03-19",
+    "url": "https://www.africanews.com/2022/03/19/spain-changes-tune-on-western-sahara/",
+    "citacao": "Relata a carta do governo espanhol ao rei marroquino, que considera o plano de autonomia de 2007 a base mais séria, realista e crível para resolver a disputa; registra que a Argélia rompeu relações com Rabat em 2021."
+  },
+  {
+    "id": "aljazeera-plano-autonomia-2007",
+    "tipo": "reportagem",
+    "titulo": "Morocco offers W Sahara autonomy",
+    "publicacao": "Al Jazeera",
+    "data": "2007-04-11",
+    "url": "https://www.aljazeera.com/news/2007/4/11/morocco-offers-w-sahara-autonomy",
+    "citacao": "Marrocos oferece autonomia regional sob soberania marroquina e afirma que um referendo é inviável; a Frente Polisário rejeita o plano e apresenta à ONU uma proposta própria."
+  },
+  {
+    "id": "securitycouncilreport-cronologia",
+    "tipo": "reportagem",
+    "titulo": "Western Sahara: cronologia e resolução 690 (MINURSO)",
+    "publicacao": "Security Council Report",
+    "data": "2020-11-03",
+    "url": "https://www.securitycouncilreport.org/chronology/western-sahara.php",
+    "citacao": "Cronologia com as datas do Acordo de Madri (14 de novembro de 1975), da proclamação da RASD (27 de fevereiro de 1976), da renúncia mauritana (1979), das propostas de acordo de 30 de agosto de 1988, da Resolução 690 de 29 de abril de 1991, do plano de 2007, do rompimento do cessar-fogo em novembro de 2020 e do reconhecimento americano em dezembro de 2020. Não registra o cessar-fogo de 1991 com dia exato."
+  },
+  {
+    "id": "commons-juramento-marcha-verde-1975",
+    "tipo": "documento-oficial",
+    "titulo": "Juramento manuscrito de Hassan II sobre a Marcha Verde",
+    "publicacao": "Ministério da Cultura e Comunicação de Marrocos, The History of The Green March (2019), via Wikimedia Commons",
+    "data": "1975-11-05",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_II%27s_oath_to_the_Green_March.png",
+    "citacao": "Juramento manuscrito do rei sobre a fidelidade ao espírito da Marcha Verde, datado de 5 de novembro de 1975. Conferido pela descrição da imagem no Commons, não pelo documento completo."
+  },
+  {
+    "id": "au-lista-membros",
+    "tipo": "documento-oficial",
+    "titulo": "Member States: lista de Estados-membros da União Africana",
+    "publicacao": "União Africana",
+    "url": "https://au.int/en/node/3678",
+    "citacao": "Registra a República Árabe Saarauí Democrática com data de adesão à OUA/UA de 22 de fevereiro de 1982, e Marrocos com a data de 1963 e de 31 de janeiro de 2017. A lista não explica o intervalo de Marrocos."
+  },
+  {
+    "id": "ol-versos-refugiados-2015",
+    "tipo": "livro",
+    "titulo": "Versos refugiados",
+    "autor": "Bahia Mahmud Awah",
+    "publicacao": "Bubok Publishing",
+    "data": "2015-03",
+    "url": "https://openlibrary.org/works/OL34926838W",
+    "citacao": "Registro no Open Library: edição em espanhol, 137 páginas, Bubok Publishing, 2015 (ISBN 9788468664446). O catálogo não traz resumo."
+  },
+  {
+    "id": "ol-poetas-sahara-occidental-2020",
+    "tipo": "livro",
+    "titulo": "Poetas y Poesía del Sahara Occidental",
+    "autor": "Juan Carlos Gimeno Martín, Mohamed Ali Leman, Juan Ignacio Robles Picón e Bahia Mahmud Awah",
+    "publicacao": "Última Línea",
+    "data": "2020-09-21",
+    "url": "https://openlibrary.org/works/OL34802185W",
+    "citacao": "Registro no Open Library: subtítulo 'Antología de la poesía nacional saharaui', 480 páginas, Última Línea, 2020 (ISBN 9788416159994)."
   }
 ]

@@ -2,6 +2,7 @@ import { geoContains, geoDistance } from "d3-geo";
 import type { Evento } from "@/lib/conteudo/evento";
 import { paraPoligonos, prepararMundo, type PaisFeature } from "./mundo";
 import type { Alpha3, PaisIdentificado } from "./iso";
+import { DISPUTAS } from "./disputas";
 
 /**
  * Quem é o dono de um evento: `paises[0]`, que tem de ser o país de hoje mais
@@ -112,6 +113,10 @@ export function conferirDonos(
     if (doDono.length === 0) continue;
 
     const kmDono = Math.min(...doDono);
+    if (kmDono - perto.km > TOLERANCIA_KM && perto.c.alpha3 && naMesmaDisputa(dono, perto.c.alpha3, e.ponto)) {
+      aDecidir.push(`${e.id}: cai em ${perto.c.nome}, declarado ${dono}, em território disputado`);
+      continue;
+    }
     if (kmDono - perto.km > TOLERANCIA_KM) {
       const onde = perto.km === 0 ? "dentro de" : `a ${Math.round(perto.km)} km de`;
       const semDossie = perto.c.alpha3 ? "" : ", que não tem dossiê no atlas";
@@ -123,4 +128,16 @@ export function conferirDonos(
   }
 
   return { problemas, aDecidir };
+}
+
+/** As duas partes estão numa disputa sem recorte com raio, e o ponto cai nele. */
+function naMesmaDisputa(a: Alpha3, b: Alpha3, ponto: [number, number]): boolean {
+  return DISPUTAS.some(
+    (d) =>
+      d.recorte === "nenhum" &&
+      d.raioKm !== undefined &&
+      d.paises.includes(a) &&
+      d.paises.includes(b) &&
+      geoDistance(d.centro, ponto) * KM_POR_RADIANO <= d.raioKm
+  );
 }

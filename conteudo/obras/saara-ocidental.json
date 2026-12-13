@@ -1,0 +1,31 @@
+[
+  {
+    "id": "esh-2015-versos-refugiados",
+    "titulo": "Versos refugiados",
+    "autor": "Bahia Mahmud Awah",
+    "data": "2015-03",
+    "paises": [
+      "ESH"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Livro de poemas em espanhol do poeta saarauí Bahia Mahmud Awah, publicado em março de 2015 pela editora Bubok, em 137 páginas. É uma das obras saarauís em espanhol com edição catalogada no Open Library, quarenta anos depois dos Acordos de Madri.",
+    "fontes": [
+      "ol-versos-refugiados-2015"
+    ]
+  },
+  {
+    "id": "esh-2020-poetas-poesia-sahara-occidental",
+    "titulo": "Poetas e poesia do Saara Ocidental",
+    "tituloOriginal": "Poetas y Poesía del Sahara Occidental",
+    "autor": "Juan Carlos Gimeno Martín, Mohamed Ali Leman, Juan Ignacio Robles Picón e Bahia Mahmud Awah",
+    "data": "2020-09-21",
+    "paises": [
+      "ESH"
+    ],
+    "genero": "poesia",
+    "textoMdx": "Antologia de 480 páginas publicada em 2020 pela Última Línea e organizada por Juan Carlos Gimeno Martín, Mohamed Ali Leman, Juan Ignacio Robles Picón e Bahia Mahmud Awah. Reúne num só volume, em espanhol, poetas do Saara Ocidental de várias gerações.",
+    "fontes": [
+      "ol-poetas-sahara-occidental-2020"
+    ]
+  }
+]

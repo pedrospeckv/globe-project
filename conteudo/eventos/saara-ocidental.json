@@ -1,0 +1,232 @@
+[
+  {
+    "id": "esh-1040-movimento-almoravida",
+    "data": "1040",
+    "titulo": "Movimento almorávida ganha força entre tribos sanhajas",
+    "ponto": [
+      -15.9,
+      23.7
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "Por volta de 1040, tribos sanhajas e lamtunas do deserto dão base ao movimento almorávida, que depois unifica o Marrocos e parte da Península Ibérica. Ponto aproximado na região de Dajla.",
+    "fontes": [
+      "cr-pennell-marrocos"
+    ]
+  },
+  {
+    "id": "esh-1884-protetorado-espanhol",
+    "data": "1884",
+    "titulo": "Espanha reivindica protetorado na costa do Rio de Ouro",
+    "ponto": [
+      -15.95,
+      23.72
+    ],
+    "paises": [
+      "ESH",
+      "ESP"
+    ],
+    "textoMdx": "Em 1884, a Espanha reivindica o litoral entre o Cabo Bojador e o Cabo Branco e instala postos, entre eles Villa Cisneros, hoje Dajla. O dossiê registra só o ano, porque o dia exato não consta do texto lido.",
+    "fontes": [
+      "icj-saara-ocidental-1975"
+    ]
+  },
+  {
+    "id": "esh-1965-resolucao-2072",
+    "data": "1965-12-16",
+    "titulo": "Assembleia Geral aprova a resolução 2072 sobre o Saara Espanhol",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "ESP"
+    ],
+    "textoMdx": "A Assembleia Geral aprova por 100 votos a favor, 2 contra e 4 abstenções a Resolução 2072, que pede à Espanha medidas de descolonização do Saara Espanhol e de Ifni. Ponto aproximado em El Aaiún, capital do território.",
+    "fontes": [
+      "onu-res-2072-1965"
+    ]
+  },
+  {
+    "id": "esh-1975-parecer-cij",
+    "data": "1975-10-16",
+    "titulo": "Corte Internacional de Justiça dá parecer sobre o Saara Ocidental",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR",
+      "MRT"
+    ],
+    "textoMdx": "A Corte Internacional de Justiça conclui que não há vínculo de soberania territorial entre o Saara Ocidental e o Marrocos ou a entidade mauritana, e que os vínculos de lealdade não afetam a autodeterminação. Ponto aproximado: o parecer é sobre o território, e não sobre o local onde foi emitido, em Haia.",
+    "fontes": [
+      "icj-saara-ocidental-1975"
+    ]
+  },
+  {
+    "id": "esh-1975-acordos-madri",
+    "data": "1975-11-14",
+    "titulo": "Acordos de Madri dividem a administração entre Marrocos e Mauritânia",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "ESP",
+      "MAR",
+      "MRT"
+    ],
+    "textoMdx": "Espanha, Marrocos e Mauritânia assinam em Madri a declaração de princípios sobre o Saara Ocidental. A administração passa a ser temporária e tripartite, e o texto não transfere soberania. Ponto aproximado em El Aaiún.",
+    "fontes": [
+      "securitycouncilreport-cronologia"
+    ]
+  },
+  {
+    "id": "esh-1976-rasd-proclamada",
+    "data": "1976-02-27",
+    "titulo": "Frente Polisário proclama a República Árabe Saarauí Democrática",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR",
+      "MRT"
+    ],
+    "textoMdx": "A Frente Polisário proclama a RASD e anuncia a luta armada pelo direito à autodeterminação. O local da proclamação não consta das fontes lidas; o ponto marca o território em disputa.",
+    "fontes": [
+      "securitycouncilreport-cronologia"
+    ]
+  },
+  {
+    "id": "esh-1991-minurso",
+    "data": "1991-04-29",
+    "titulo": "Resolução 690 cria a Minurso para acompanhar o cessar-fogo e o referendo",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "O Conselho de Segurança aprova a Resolução 690 e cria a Minurso, para implementar as propostas de acordo de 1988 e preparar um referendo. Ponto aproximado em El Aaiún, sede da missão.",
+    "fontes": [
+      "securitycouncilreport-cronologia"
+    ]
+  },
+  {
+    "id": "esh-2007-plano-autonomia",
+    "data": "2007-04-11",
+    "titulo": "Marrocos apresenta à ONU a proposta de autonomia",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "Marrocos apresenta a iniciativa de autonomia para o Saara sob soberania marroquina, afirmando que o referendo é inviável. A Frente Polisário rejeita o plano e apresenta proposta própria. Ponto aproximado em El Aaiún.",
+    "fontes": [
+      "aljazeera-plano-autonomia-2007"
+    ]
+  },
+  {
+    "id": "esh-2020-guerguerat",
+    "data": "2020-11-13",
+    "titulo": "Forças marroquinas entram em Guerguerat e a Frente Polisário declara fim do cessar-fogo",
+    "ponto": [
+      -14.9,
+      21.0
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "Forças marroquinas entram na zona-tampão de Guerguerat para desobstruir a estrada bloqueada por manifestantes saarauís, e a Frente Polisário declara o fim do cessar-fogo de 1991. Ponto aproximado na área da fronteira sul.",
+    "fontes": [
+      "securitycouncilreport-cronologia"
+    ]
+  },
+  {
+    "id": "esh-2020-eua-reconhecem",
+    "data": "2020-12-10",
+    "titulo": "EUA reconhecem a soberania marroquina sobre o Saara Ocidental",
+    "ponto": [
+      -15.95,
+      23.7
+    ],
+    "paises": [
+      "ESH",
+      "MAR",
+      "USA"
+    ],
+    "textoMdx": "A Casa Branca divulga a Proclamação 10126, que reconhece que todo o território faz parte do Reino de Marrocos e anuncia consulado em Dajla. Ponto no local anunciado para o consulado.",
+    "fontes": [
+      "casa-branca-proclamacao-10126-2020",
+      "securitycouncilreport-cronologia"
+    ]
+  },
+  {
+    "id": "esh-2022-espanha-carta",
+    "data": "2022-03",
+    "titulo": "Espanha passa a apoiar o plano de autonomia marroquino",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "ESP",
+      "MAR"
+    ],
+    "textoMdx": "O governo espanhol escreve ao rei marroquino considerando o plano de autonomia de 2007 a base mais séria, realista e crível para a disputa. Ponto aproximado em El Aaiún.",
+    "fontes": [
+      "africanews-espanha-saara-2022"
+    ]
+  },
+  {
+    "id": "esh-2025-resolucao-2797",
+    "data": "2025-10-31",
+    "titulo": "Conselho de Segurança aprova a Resolução 2797",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "O Conselho de Segurança renova a Minurso por um ano, por 11 votos a favor e 3 abstenções, e usa o plano de autonomia de 2007 como base para negociação. Ponto aproximado em El Aaiún.",
+    "fontes": [
+      "onu-cs-res-2797-2025",
+      "aljazeera-cs-2025"
+    ]
+  },
+  {
+    "id": "esh-2026-minurso-encerra",
+    "data": "2026-10-31",
+    "titulo": "Mandato da Minurso expira sem acordo no Conselho de Segurança",
+    "ponto": [
+      -13.2,
+      27.15
+    ],
+    "paises": [
+      "ESH",
+      "MAR"
+    ],
+    "textoMdx": "O mandato da Minurso expira à meia-noite de 31 de outubro de 2026, depois de o Conselho não chegar a acordo e de a Rússia vetar o projeto dos Estados Unidos. Ponto aproximado em El Aaiún.",
+    "fontes": [
+      "onu-noticias-minurso-2026",
+      "aljazeera-minurso-2026"
+    ]
+  }
+]

@@ -150,6 +150,7 @@ const NOMES: Record<string, readonly [en: string, es: string]> = {
   "Romênia": ["Romania", "Rumanía"],
   "Ruanda": ["Rwanda", "Ruanda"],
   "Rússia": ["Russia", "Rusia"],
+  "Saara Ocidental": ["Western Sahara", "Sáhara Occidental"],
   "Senegal": ["Senegal", "Senegal"],
   "Serra Leoa": ["Sierra Leone", "Sierra Leona"],
   "Sérvia": ["Serbia", "Serbia"],

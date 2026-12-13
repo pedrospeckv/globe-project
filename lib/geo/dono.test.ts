@@ -40,6 +40,18 @@ describe("conferirDonos", () => {
     expect(r.problemas).toEqual([]);
   });
 
+  it("não herda a base no Saara Ocidental, mas segue recusando fora do raio", () => {
+    // El Aaiún vem dentro do polígono de Marrocos no Natural Earth 1:110m.
+    const r = conferirDonos(candidatos, [
+      evento("el-aaiun", [-13.2, 27.15], "ESH"),
+      evento("rabat", [-6.84, 34.02], "ESH"),
+    ]);
+    expect(r.aDecidir).toHaveLength(1);
+    expect(r.aDecidir[0]).toContain("el-aaiun");
+    expect(r.problemas).toHaveLength(1);
+    expect(r.problemas[0]).toContain("rabat");
+  });
+
   it("não escolhe dono em feição sem ISO", () => {
     const r = conferirDonos(candidatos, [evento("kosovo-1389", [21.1, 42.65], "SRB")]);
     expect(r.problemas).toEqual([]);

@@ -60,6 +60,14 @@ export interface DisputaSemRecorte extends DisputaBase {
   paises: readonly Alpha3[];
   /** Quem mais administra parte dele e não está no atlas. */
   forasteiros?: readonly string[];
+  /**
+   * Raio, em km, em que um evento de uma das partes que cai no polígono da OUTRA
+   * deixa de reprovar o build e vai para "dono a decidir". Sem ele, a checagem
+   * herdaria a atribuição da base: no Saara Ocidental, El Aaiún e Dajla estão
+   * dentro do polígono de Marrocos.
+   * ponytail: círculo, não área; serve enquanto o raio não alcança outro país.
+   */
+  raioKm?: number;
 }
 
 export type Disputa = DisputaRecortada | DisputaSemRecorte;
@@ -116,6 +124,22 @@ export const DISPUTAS: readonly Disputa[] = [
     desde: "2022-09-30",
     nota:
       "Depois da invasão de fevereiro de 2022, a Rússia declarou em 30 de setembro de 2022 a anexação de quatro províncias ucranianas — Donetsk, Luhansk, Zaporíjia e Kherson —, após referendos realizados sob ocupação militar, sem controlar nenhuma delas por inteiro. A Resolução ES-11/4 da Assembleia Geral da ONU, de 12 de outubro de 2022, condenou as anexações e as declarou sem validade, com 143 votos a favor, 5 contra e 35 abstenções. A base cartográfica deste atlas desenha a Ucrânia num polígono só, nas fronteiras reconhecidas, e por isso o mapa marca a região com um alfinete e não com uma área: desenhar a linha de frente seria fixar como fronteira uma posição militar que muda.",
+  },
+  {
+    /*
+     * Alfinete pelo mesmo motivo da Caxemira: no Natural Earth 1:110m o polígono
+     * "W. Sahara" tem 96 mil km², e o litoral — El Aaiún, Smara, Bojador, Dajla —
+     * vem fundido ao polígono de Marrocos, que soma 592 mil km².
+     */
+    id: "saara-ocidental",
+    recorte: "nenhum",
+    nome: "Saara Ocidental",
+    centro: [-13.2, 25.2],
+    paises: ["MAR", "ESH"],
+    raioKm: 450,
+    desde: "1975-11-14",
+    nota:
+      "A Espanha deixou a administração do território pelos Acordos de Madri, de 14 de novembro de 1975, sem transferir soberania. Marrocos administra a maior parte dele e o considera parte do seu território; a Frente Polisário proclamou em 1976 a República Árabe Saarauí Democrática, membro da União Africana. A ONU lista o Saara Ocidental como território não autônomo. A base cartográfica deste atlas, o Natural Earth, desenha o litoral, com El Aaiún e Dajla, dentro do polígono de Marrocos e só uma faixa a leste como Saara Ocidental; o atlas marca a região com um alfinete para não herdar essa divisão em silêncio nem desenhar outra à mão.",
   },
 ];
 
