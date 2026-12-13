@@ -77,7 +77,22 @@ async function lerJsonDoDiretorio<T extends z.ZodTypeAny>(
  * Lança com mensagem citando o arquivo e o campo culpados — é o que torna o
  * erro de build acionável em vez de críptico.
  */
-export async function carregarAcervo(raiz: string): Promise<Acervo> {
+export function carregarAcervo(raiz: string): Promise<Acervo> {
+  /*
+   * No build de produção, uma leitura por processo: são ~1.040 páginas e cada uma
+   * chamava isto, ~1,4 s de disco e zod a cada vez, e o build estourava o limite de
+   * 60 s por página. Em dev e nos testes segue relendo, para editar e ver na hora.
+   * Guarda a promessa, não o resultado, para chamadas simultâneas lerem uma vez só.
+   */
+  if (process.env.NODE_ENV !== "production") return lerAcervo(raiz);
+  let p = acervoPorRaiz.get(raiz);
+  if (!p) acervoPorRaiz.set(raiz, (p = lerAcervo(raiz)));
+  return p;
+}
+
+const acervoPorRaiz = new Map<string, Promise<Acervo>>();
+
+async function lerAcervo(raiz: string): Promise<Acervo> {
   const [
     fontes,
     paises,
