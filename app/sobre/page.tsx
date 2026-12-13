@@ -24,21 +24,21 @@ const LIMITACOES = [
     pt: {
       titulo: "A fronteira mostrada é a da última fatia anterior à data",
       texto:
-        "As 54 fatias de fronteira vêm de datas reais, mas não de todas as datas. " +
+        "As 62 fatias de fronteira vêm de datas reais, mas não de todas as datas. " +
         "Um aviso graduado na tela diz de quanto é a defasagem — em 1650, o vão " +
         "mediano entre fatias é de 70 anos.",
     },
     en: {
       titulo: "The boundary shown is from the last slice before the selected date",
       texto:
-        "The 54 boundary slices come from real dates, but not from every date. " +
+        "The 62 boundary slices come from real dates, but not from every date. " +
         "A graded notice on screen shows the gap — in 1650, the median interval " +
         "between slices is 70 years.",
     },
     es: {
       titulo: "La frontera mostrada es la de la última capa anterior a la fecha",
       texto:
-        "Las 54 capas de fronteras corresponden a fechas reales, pero no a todas. " +
+        "Las 62 capas de fronteras corresponden a fechas reales, pero no a todas. " +
         "Un aviso graduado en pantalla indica el desfase: en 1650, el intervalo " +
         "mediano entre capas es de 70 años.",
     },

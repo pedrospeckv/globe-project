@@ -13,7 +13,7 @@ lista do que falta, e [`CONTRIBUTING.md`](CONTRIBUTING.md) para pegar um.
 
 ## O que ele faz
 
-- **54 fatias de fronteira**, de 123.000 a.C. a 2018. Arrastar a barra do tempo
+- **62 fatias de fronteira**, de 123.000 a.C. a 2022. Arrastar a barra do tempo
   troca o mapa do mundo inteiro, não só a data no cabeçalho.
 - **Globo e mapa plano** como dois modos. O globo é bonito; o mapa é o que serve
   para estudar, porque mostra o mundo todo de uma vez.
@@ -66,7 +66,7 @@ Os comandos que importam:
 | `pnpm build` | valida o conteúdo e gera as páginas estáticas |
 | `pnpm tsx scripts/cobertura.ts` | regera `docs/cobertura.md` |
 
-As 54 fatias de fronteira já vêm versionadas em `public/geo/fatias/` — não é
+As 62 fatias de fronteira já vêm versionadas em `public/geo/fatias/` — não é
 preciso baixar nada para o mapa funcionar.
 
 ## Como está organizado

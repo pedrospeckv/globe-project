@@ -295,8 +295,11 @@ describe("a Antártida", () => {
      * Antártida no upstream — é lacuna de lá, e consertá-la exigiria copiar
      * geometria de outra fatia, o que a regra da fatia local proíbe. Listada
      * assim, se qualquer OUTRA fatia perder o continente, este teste cai.
+     * `1871` entrou na atualização de 2026-12-13 com a mesma lacuna: conferido no
+     * `world_1871.geojson` cru, nenhuma feição abaixo de 60° S (a de 1872 traz os
+     * 12,2 milhões de km² de sempre).
      */
-    expect(semAntartida).toEqual(["bc5000"]);
+    expect(semAntartida).toEqual(["bc5000", "1871"]);
   });
 
   /* E na fatia local ela é nomeada e marcada como terra sem soberano. */
