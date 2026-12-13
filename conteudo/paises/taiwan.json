@@ -1,0 +1,197 @@
+{
+  "iso": "TWN",
+  "isoNumerico": "158",
+  "nome": "Taiwan",
+  "periodos": [
+    {
+      "id": "tw-austronesios",
+      "inicio": "-4000",
+      "fim": "1624",
+      "rotulo": "Sociedades austronésias de Formosa",
+      "regime": "sociedades aldeãs, sem Estado unificado",
+      "textoMdx": "**Muito antes de qualquer Estado na região, Taiwan é habitada por povos de língua austronésia.** A dispersão dessa família de línguas começa por volta de 4000 a.C., a partir do sul da China e de Taiwan, e a ilha está entre os pontos de origem dessas populações.\n\n**A unidade deste período é a família de línguas, e não um poder político.** As sociedades da ilha são aldeãs e não formam um Estado unificado. A data de 4000 a.C. marca o início da dispersão austronésia, e não necessariamente o do povoamento da ilha.",
+      "fontes": [
+        "ana-austronesio-4000"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg/1280px-%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg",
+        "alt": "Anel de jade em forma de trombeta do sítio neolítico de Peinan, em Taitung. O objeto é do período; a fotografia é de 2018.",
+        "credito": "Pbdragonwang",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg",
+        "legenda": "Objeto arqueológico do período, fotografado em 2018."
+      }
+    },
+    {
+      "id": "tw-formosa-holandesa",
+      "inicio": "1624",
+      "fim": "1662",
+      "rotulo": "Formosa holandesa",
+      "regime": "colônia da Companhia Holandesa das Índias Orientais",
+      "textoMdx": "**A Companhia Holandesa das Índias Orientais controla o sul da ilha a partir de 1624, com a fortaleza Zeelandia, na atual Tainan, como centro.** O domínio colonial holandês dura cerca de quatro décadas.\n\n**O período termina num cerco.** Koxinga (Zheng Chenggong) cerca Zeelandia por nove meses a partir de 1661, e a presença holandesa acaba em 1662, substituída pelo reino que ele funda na ilha.",
+      "fontes": [
+        "taipei-times-2018-historia"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg/1280px-Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg",
+        "alt": "Mapa da ilha de Taiwan (Taioan) do atlas de Joan Blaeu, desenhado a partir de 1644.",
+        "credito": "Joan Blaeu (atlas Van der Hem)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg",
+        "legenda": "Mapa holandês da ilha, feito durante a presença da Companhia."
+      }
+    },
+    {
+      "id": "tw-tungning",
+      "inicio": "1662",
+      "fim": "1683",
+      "rotulo": "Reino de Tungning",
+      "regime": "reino de Koxinga e de seus sucessores, com a ilha como base militar e marítima",
+      "textoMdx": "**Koxinga e seus sucessores governam a ilha como Reino de Tungning, a partir da fortaleza tomada aos holandeses.** A rendição de Zeelandia aparece numa gravura de Albrecht Herport publicada em 1669, durante o reino, e a ilha serve de base militar e marítima à família Zheng.\n\n**Em 1683 uma frota Qing comandada por Shi Lang derrota o neto de Koxinga perto de Penghu, e o reino acaba.** Shi Lang é o primeiro funcionário a governar Taiwan em nome da dinastia Qing.",
+      "fontes": [
+        "taipei-times-2018-historia",
+        "commons-herport-1669"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Surrender_of_Fort_Zeelandia.jpg",
+        "alt": "Gravura de Albrecht Herport, de 1669, mostrando a rendição da fortaleza Zeelandia.",
+        "credito": "Albrecht Herport",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Surrender_of_Fort_Zeelandia.jpg",
+        "legenda": "Gravura feita durante o reino de Koxinga, sobre a fortaleza que ele tomou."
+      }
+    },
+    {
+      "id": "tw-qing",
+      "inicio": "1683",
+      "fim": "1895-04-17",
+      "rotulo": "Taiwan sob a dinastia Qing",
+      "regime": "ilha administrada a partir da província de Fujian e, depois de 1887, província própria da China",
+      "textoMdx": "**Com a derrota dos Zheng, a ilha passa à dinastia Qing, que a governa durante cerca de dois séculos a partir da província de Fujian.** Em 1887 Taiwan é declarada província da China.\n\n**Em 17 de abril de 1895, o Tratado de Shimonoseki, que encerra a guerra entre a China e o Japão, cede Taiwan ao Japão.** O artigo II transfere ao Japão, \"em perpetuidade e plena soberania\", a ilha de Formosa e o arquipélago de Penghu.",
+      "fontes": [
+        "taipei-times-2018-historia",
+        "wikisource-tratado-shimonoseki-1895"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg/1280px-Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg",
+        "alt": "Mapa da ilha de Formosa, “Neu abgemessen” por ordem do imperador Kangxi, publicado em 1715.",
+        "credito": "Edição alemã de 1715 (autor não verificado no Commons)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi,_1715.jpg",
+        "legenda": "Mapa europeu feito durante a dinastia Qing, a partir de levantamento encomendado pela corte."
+      }
+    },
+    {
+      "id": "tw-japao",
+      "inicio": "1895-04-17",
+      "fim": "1945-10-25",
+      "rotulo": "Governo-Geral de Taiwan (Império do Japão)",
+      "regime": "colônia do Império do Japão, com governo-geral em Taihoku (Taipé)",
+      "textoMdx": "**A cessão encontra resistência: em 23 de maio de 1895 é proclamada a República de Formosa, cujo governo se instala em 25 de maio.** Seis dias depois da proclamação, tropas japonesas desembarcam perto de Keelung, e em 7 de junho entram em Taipé.\n\n**Taiwan passa a ser colônia do Império do Japão, governada a partir de Taihoku, a atual Taipé.** Entre as instituições do governo colonial está a Universidade Imperial de Taihoku. O domínio japonês dura até a rendição de 25 de outubro de 1945.",
+      "fontes": [
+        "taipei-times-2018-formosa",
+        "wikisource-tratado-shimonoseki-1895",
+        "commons-taihoku-universidade"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Entrance_to_Taihoku_Imperial_University.jpg/1280px-Entrance_to_Taihoku_Imperial_University.jpg",
+        "alt": "Entrada da Universidade Imperial de Taihoku, fotografia do início dos anos 1930.",
+        "credito": "臺灣教育會 (Taiwan Education Association), de 臺灣寫真大觀",
+        "licenca": "Public domain (PD-Japan-oldphoto)",
+        "origem": "https://commons.wikimedia.org/wiki/File:Entrance_to_Taihoku_Imperial_University.jpg",
+        "legenda": "A universidade, instalada na capital colonial, é um dos símbolos da política educacional japonesa."
+      }
+    },
+    {
+      "id": "tw-retrocessao",
+      "inicio": "1945-10-25",
+      "fim": "1949-05",
+      "rotulo": "Província de Taiwan da República da China",
+      "regime": "província da República da China, com governo provincial e administração civil da ilha",
+      "textoMdx": "**Em 25 de outubro de 1945, o governador-geral japonês Andō Rikichi se rende à República da China, e Taiwan passa a ser uma província chinesa.** O governo de Taiwan comemora a data como Dia da Retrocessão. Para o Ministério das Relações Exteriores da República Popular da China, a questão do estatuto de Taiwan \"foi basicamente resolvida em 1945\".\n\n**Em 28 de fevereiro de 1947 começa um levante contra o governo provincial, que é reprimido.** Historiadores estimam entre 20 mil e 30 mil mortos, segundo editorial do Taipei Times de 2017; o número é uma estimativa.",
+      "fontes": [
+        "presidencia-tw-retrocessao",
+        "mfa-prc-2758",
+        "commons-retrocessao-1945",
+        "taipei-times-2017-228"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Haruki_Isayama_and_Chen_Yi_at_the_surrender_ceremony_1945-10-25.jpg",
+        "alt": "Cerimônia de rendição japonesa em Taiwan, em 25 de outubro de 1945, com Haruki Isayama e Chen Yi.",
+        "credito": "Autor desconhecido (imagem difundida pelo China Times em 2017)",
+        "licenca": "Public domain (PD-Taiwan)",
+        "origem": "https://commons.wikimedia.org/wiki/File:Haruki_Isayama_and_Chen_Yi_at_the_surrender_ceremony_1945-10-25.jpg",
+        "legenda": "Cerimônia de 25 de outubro de 1945, data que o governo de Taiwan comemora como Dia da Retrocessão."
+      }
+    },
+    {
+      "id": "tw-lei-marcial",
+      "inicio": "1949-05",
+      "fim": "1987-07-15",
+      "rotulo": "República da China sob lei marcial",
+      "regime": "regime sob lei marcial, com o Kuomintang no poder, por 38 anos",
+      "textoMdx": "**Em 1949 a lei marcial entra em vigor e dura 38 anos, até 15 de julho de 1987.** No período conhecido como Terror Branco, milhares de taiwaneses são presos, encarcerados ou executados, segundo editorial do Taipei Times de 2017.\n\n**Em 25 de outubro de 1971, a Assembleia Geral da ONU aprova a Resolução 2758, que restaura os direitos da República Popular da China e expulsa \"os representantes de Chiang Kai-shek\" do lugar que ocupavam na organização.** O texto não menciona Taiwan pelo nome. Para o Ministério das Relações Exteriores da República Popular, a resolução confirma o princípio de uma só China.\n\n**Os Estados Unidos tomam posição sem fechar a questão.** No Comunicado de Xangai, de 27 de fevereiro de 1972, reconhecem que \"todos os chineses de ambos os lados do Estreito\" sustentam haver uma só China, da qual Taiwan é parte, e dizem não contestar essa posição. A Lei de Relações com Taiwan, de 10 de abril de 1979, declara de grave preocupação para os Estados Unidos qualquer esforço de decidir o futuro da ilha por meios não pacíficos, \"inclusive boicotes ou embargos\".",
+      "fontes": [
+        "lowy-lei-marcial",
+        "taipei-times-2017-228",
+        "ait-2758",
+        "mfa-prc-2758",
+        "shanghai-communique-1972",
+        "govinfo-tra"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8a/U.S._President_Eisenhower_visited_TAIWAN_%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E8%89%BE%E6%A3%AE%E8%B1%AA%E6%96%BC1960%E5%B9%B46%E6%9C%88%E8%A8%AA%E5%95%8F%E8%87%BA%E7%81%A3%E5%8F%B0%E5%8C%97%E6%99%82%E8%88%87%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1-1.jpg",
+        "alt": "Dwight Eisenhower e Chiang Kai-shek em Taipé, em junho de 1960.",
+        "credito": "聯合報 (United Daily News)",
+        "licenca": "Public domain (PD-Taiwan)",
+        "origem": "https://commons.wikimedia.org/wiki/File:U.S._President_Eisenhower_visited_TAIWAN_%E7%BE%8E%E5%9C%8B%E7%B8%BD%E7%B5%B1%E8%89%BE%E6%A3%AE%E8%B1%AA%E6%96%BC1960%E5%B9%B46%E6%9C%88%E8%A8%AA%E5%95%8F%E8%87%BA%E7%81%A3%E5%8F%B0%E5%8C%97%E6%99%82%E8%88%87%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1-1.jpg",
+        "legenda": "Visita do presidente dos EUA em 1960, durante a lei marcial."
+      }
+    },
+    {
+      "id": "tw-democratizacao",
+      "inicio": "1987-07-15",
+      "fim": "2000-05-20",
+      "rotulo": "República da China em democratização",
+      "regime": "democracia em formação, com eleições presidenciais diretas a partir de 1996",
+      "textoMdx": "**Com o fim da lei marcial, em 1987, começa a abertura política, que culmina na primeira eleição presidencial direta, em 1996.** Em março de 1990 acontece o Movimento do Lírio Selvagem, protesto estudantil em Taipé.\n\n**Em 20 de maio de 2000, Chen Shui-bian toma posse como décimo presidente da República da China.** A posse põe fim a meio século de governo do Kuomintang na ilha.",
+      "fontes": [
+        "presidencia-tw-democratizacao",
+        "lowy-lei-marcial",
+        "taipei-times-2000-posse",
+        "commons-wild-lily-1990"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Wild-lily-movement.jpg",
+        "alt": "Fotografia do Movimento do Lírio Selvagem, protesto estudantil de março de 1990 em Taiwan.",
+        "credito": "Bubbha",
+        "licenca": "CC BY-SA 3.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Wild-lily-movement.jpg",
+        "legenda": "Protesto estudantil de março de 1990, período de transição política."
+      }
+    },
+    {
+      "id": "tw-atual",
+      "inicio": "2000-05-20",
+      "rotulo": "República da China (Taiwan) em regime democrático",
+      "regime": "democracia com alternância de partidos; status político disputado, com a posição de cada lado atribuída",
+      "textoMdx": "**A alternância de 2000 abre um período de eleições disputadas, e em janeiro de 2024 William Lai Ching-te é eleito presidente.** Nas eleições locais de 28 de novembro de 2026, o Partido Democrático Progressista conquista 10 dos 22 governos locais, contra 5 em 2022, com 48,04% dos votos. O Kuomintang fica com 11 e 46,86%, e reelege o prefeito de Taipé, Chiang Wan-an; o Partido Popular de Taiwan sobe de 14 para 34 cadeiras nos conselhos. Para o Council on Foreign Relations, o resultado não deve ser lido como referendo sobre as relações através do Estreito.\n\n**O estatuto de Taiwan continua disputado.** A República Popular da China sustenta que a questão foi resolvida em 1945 e que a Resolução 2758 confirma o princípio de uma só China. A República da China governa a ilha com instituições próprias e eleições presidenciais diretas desde 1996. Os Estados Unidos, pelo Comunicado de Xangai, não contestam a posição de que há uma só China e, pela Lei de Relações com Taiwan, consideram grave qualquer solução por meios não pacíficos.",
+      "fontes": [
+        "al-jazeera-lai-2024",
+        "taipei-times-2000-posse",
+        "cfr-eleicoes-locais-taiwan-2026",
+        "mfa-prc-2758",
+        "shanghai-communique-1972",
+        "govinfo-tra",
+        "presidencia-tw-democratizacao"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Presidential_Office_Building.jpg/1280px-Presidential_Office_Building.jpg",
+        "alt": "Edifício do Escritório Presidencial, em Taipé, fotografado em 2013.",
+        "credito": "Rutger van der Maar",
+        "licenca": "CC BY 2.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Presidential_Office_Building.jpg"
+      }
+    }
+  ]
+}

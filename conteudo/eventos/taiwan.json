@@ -1,0 +1,256 @@
+[
+  {
+    "id": "twn--4000-dispersao-austronesia",
+    "data": "-4000",
+    "titulo": "Início da dispersão austronésia a partir do sul da China e de Taiwan",
+    "ponto": [
+      120.97,
+      23.7
+    ],
+    "paises": [
+      "TWN"
+    ],
+    "textoMdx": "Por volta de 4000 a.C. começa a dispersão da família de línguas austronésias, a partir do sul da China e de Taiwan. A ilha fica entre os pontos de origem de populações que depois falam línguas da mesma família.",
+    "fontes": [
+      "ana-austronesio-4000"
+    ]
+  },
+  {
+    "id": "twn-1661-cerco-zeelandia",
+    "data": "1661",
+    "titulo": "Koxinga cerca a fortaleza Zeelandia",
+    "ponto": [
+      120.16,
+      23.0
+    ],
+    "paises": [
+      "TWN",
+      "NLD"
+    ],
+    "textoMdx": "Koxinga (Zheng Chenggong) desembarca em 1661 e cerca a fortaleza Zeelandia, centro do domínio da Companhia Holandesa das Índias Orientais na ilha. O cerco dura nove meses.",
+    "fontes": [
+      "taipei-times-2018-historia"
+    ]
+  },
+  {
+    "id": "twn-1662-fim-holandeses",
+    "data": "1662",
+    "titulo": "Termina a presença holandesa em Taiwan, substituída pelo reino de Koxinga",
+    "ponto": [
+      120.16,
+      23.0
+    ],
+    "paises": [
+      "TWN",
+      "NLD"
+    ],
+    "textoMdx": "Com a rendição de Zeelandia, a Companhia Holandesa das Índias Orientais deixa a ilha, depois de cerca de quatro décadas de domínio, e o reino de Koxinga passa a governá-la.",
+    "fontes": [
+      "taipei-times-2018-historia"
+    ]
+  },
+  {
+    "id": "twn-1683-penghu",
+    "data": "1683",
+    "titulo": "Derrota do reino de Koxinga em Penghu, com Shi Lang à frente da frota Qing",
+    "ponto": [
+      119.57,
+      23.57
+    ],
+    "paises": [
+      "TWN",
+      "CHN"
+    ],
+    "textoMdx": "Uma frota Qing comandada por Shi Lang derrota o neto de Koxinga perto de Penghu, e o Reino de Tungning deixa de existir. Shi Lang é o primeiro funcionário a governar Taiwan em nome dos Qing, que administram a ilha a partir de Fujian.",
+    "fontes": [
+      "taipei-times-2018-historia"
+    ]
+  },
+  {
+    "id": "twn-1887-provincia",
+    "data": "1887",
+    "titulo": "Taiwan é oficialmente declarada província da China",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "CHN"
+    ],
+    "textoMdx": "Depois de cerca de dois séculos governada a partir da província de Fujian, Taiwan é declarada oficialmente província da China.",
+    "fontes": [
+      "taipei-times-2018-historia"
+    ]
+  },
+  {
+    "id": "twn-1895-shimonoseki",
+    "data": "1895-04-17",
+    "titulo": "Tratado de Shimonoseki cede Taiwan e Penghu ao Japão",
+    "ponto": [
+      121.56,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "CHN",
+      "JPN"
+    ],
+    "textoMdx": "O Tratado de Shimonoseki, que encerra a guerra entre a China e o Japão, é assinado em 17 de abril de 1895. Pelo artigo II, a China cede ao Japão, em perpetuidade e plena soberania, a ilha de Formosa e o arquipélago de Penghu.",
+    "fontes": [
+      "wikisource-tratado-shimonoseki-1895"
+    ]
+  },
+  {
+    "id": "twn-1895-taipe-japonesa",
+    "data": "1895-06-07",
+    "titulo": "Tropas japonesas entram em Taipé, após a proclamação da República de Formosa",
+    "ponto": [
+      121.56,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "JPN"
+    ],
+    "textoMdx": "Contra a cessão, é proclamada em 23 de maio de 1895 a República de Formosa, com governo instalado em 25 de maio. Seis dias depois, tropas japonesas desembarcam perto de Keelung, e em 7 de junho entram em Taipé.",
+    "fontes": [
+      "taipei-times-2018-formosa"
+    ]
+  },
+  {
+    "id": "twn-1945-retrocessao",
+    "data": "1945-10-25",
+    "titulo": "Rendição japonesa em Taiwan: Dia da Retrocessão",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "JPN",
+      "CHN"
+    ],
+    "textoMdx": "Em 25 de outubro de 1945, o governador-geral japonês Andō Rikichi se rende à República da China, e Taiwan passa a ser uma província chinesa. O governo de Taiwan comemora a data como Dia da Retrocessão.",
+    "fontes": [
+      "presidencia-tw-retrocessao",
+      "commons-retrocessao-1945"
+    ]
+  },
+  {
+    "id": "twn-1947-228",
+    "data": "1947-02-28",
+    "titulo": "Início do levante de 28 de fevereiro, seguido de repressão",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "CHN"
+    ],
+    "textoMdx": "Em 28 de fevereiro de 1947 começa em Taipé um levante contra o governo provincial, que é reprimido. Historiadores estimam entre 20 mil e 30 mil mortos, segundo editorial do Taipei Times de 2017.",
+    "fontes": [
+      "taipei-times-2017-228"
+    ]
+  },
+  {
+    "id": "twn-1949-lei-marcial",
+    "data": "1949",
+    "titulo": "Início da lei marcial em Taiwan, que vigora por 38 anos",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "CHN"
+    ],
+    "textoMdx": "A lei marcial entra em vigor em 1949 e só é suspensa 38 anos depois, em 1987. No período, conhecido como Terror Branco, milhares de pessoas são presas, encarceradas ou executadas.",
+    "fontes": [
+      "lowy-lei-marcial"
+    ]
+  },
+  {
+    "id": "twn-1971-resolucao-2758",
+    "data": "1971-10-25",
+    "titulo": "Assembleia Geral da ONU aprova a Resolução 2758",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN",
+      "CHN"
+    ],
+    "textoMdx": "A Assembleia Geral da ONU aprova a Resolução 2758, que restaura os direitos da República Popular da China e expulsa \"os representantes de Chiang Kai-shek\" do lugar que ocupavam na organização. O texto não menciona Taiwan pelo nome; a República Popular sustenta que ele confirma o princípio de uma só China.",
+    "fontes": [
+      "ait-2758",
+      "mfa-prc-2758"
+    ]
+  },
+  {
+    "id": "twn-1987-fim-lei-marcial",
+    "data": "1987-07-15",
+    "titulo": "Governo suspende a lei marcial",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN"
+    ],
+    "textoMdx": "A lei marcial, em vigor desde 1949, é suspensa em 15 de julho de 1987, depois de 38 anos. A suspensão abre a abertura política que leva às eleições presidenciais diretas.",
+    "fontes": [
+      "lowy-lei-marcial"
+    ]
+  },
+  {
+    "id": "twn-1996-eleicao-presidencial-direta",
+    "data": "1996",
+    "titulo": "Primeira eleição presidencial direta",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN"
+    ],
+    "textoMdx": "Taiwan elege o presidente pelo voto direto pela primeira vez. Para a Presidência de Taiwan, a eleição é o ponto culminante dos esforços de reforma iniciados com o fim da lei marcial.",
+    "fontes": [
+      "presidencia-tw-democratizacao"
+    ]
+  },
+  {
+    "id": "twn-2000-posse-chen-shui-bian",
+    "data": "2000-05-20",
+    "titulo": "Chen Shui-bian toma posse como presidente",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN"
+    ],
+    "textoMdx": "Chen Shui-bian toma posse em 20 de maio de 2000 como décimo presidente da República da China. A posse encerra meio século de governo do Kuomintang na ilha.",
+    "fontes": [
+      "taipei-times-2000-posse"
+    ]
+  },
+  {
+    "id": "twn-2026-eleicoes-locais",
+    "data": "2026-11-28",
+    "titulo": "Eleições locais: DPP amplia governos locais e KMT mantém Taipé",
+    "ponto": [
+      121.52,
+      25.04
+    ],
+    "paises": [
+      "TWN"
+    ],
+    "textoMdx": "Nas eleições locais de 28 de novembro de 2026, o Partido Democrático Progressista passa de 5 para 10 dos 22 governos locais, com 48,04% dos votos, contra 46,86% do Kuomintang, que fica com 11 e mantém Taipé e Nova Taipé. Para o Council on Foreign Relations, o resultado não é um referendo sobre as relações através do Estreito.",
+    "fontes": [
+      "cfr-eleicoes-locais-taiwan-2026"
+    ]
+  }
+]

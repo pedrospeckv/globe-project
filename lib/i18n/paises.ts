@@ -164,6 +164,7 @@ const NOMES: Record<string, readonly [en: string, es: string]> = {
   "Suíça": ["Switzerland", "Suiza"],
   "Suriname": ["Suriname", "Surinam"],
   "Tailândia": ["Thailand", "Tailandia"],
+  "Taiwan": ["Taiwan", "Taiwán"],
   "Tajiquistão": ["Tajikistan", "Tayikistán"],
   "Tanzânia": ["Tanzania", "Tanzania"],
   "Terras Austrais e Antárticas Francesas": ["French Southern and Antarctic Lands", "Tierras Australes y Antárticas Francesas"],
