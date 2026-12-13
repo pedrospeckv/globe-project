@@ -1,0 +1,259 @@
+[
+  {
+    "id": "flk-1592-avistagem-davis",
+    "data": "1592-08-14",
+    "titulo": "John Davis registra a primeira avistagem documentada do arquipélago",
+    "ponto": [
+      -59.2,
+      -51.72
+    ],
+    "paises": [
+      "FLK",
+      "GBR"
+    ],
+    "fontes": [
+      "falklands-museum-historia-inicial",
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1690-desembarque-strong",
+    "data": "1690",
+    "titulo": "John Strong faz o primeiro desembarque registrado e nomeia Falkland Sound",
+    "ponto": [
+      -60.52,
+      -51.46
+    ],
+    "paises": [
+      "FLK",
+      "GBR"
+    ],
+    "fontes": [
+      "falklands-museum-historia-inicial",
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1764-port-louis",
+    "data": "1764",
+    "titulo": "Bougainville funda Port Louis, a primeira colônia do arquipélago",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "FRA"
+    ],
+    "fontes": [
+      "falklands-museum-historia-inicial",
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1765-port-egmont",
+    "data": "1765",
+    "titulo": "Byron reivindica o arquipélago para a Grã-Bretanha e nomeia Port Egmont",
+    "ponto": [
+      -60.2,
+      -51.3
+    ],
+    "paises": [
+      "FLK",
+      "GBR"
+    ],
+    "fontes": [
+      "falklands-museum-historia-inicial",
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1767-cessao-espanha",
+    "data": "1767",
+    "titulo": "A França transfere Port Louis à Espanha, que o chama de Puerto Soledad",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "FRA",
+      "ESP"
+    ],
+    "fontes": [
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1770-expulsao-port-egmont",
+    "data": "1770",
+    "titulo": "Espanha expulsa a guarnição britânica de Port Egmont",
+    "ponto": [
+      -60.2,
+      -51.3
+    ],
+    "paises": [
+      "FLK",
+      "ESP",
+      "GBR"
+    ],
+    "fontes": [
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1774-abandono-port-egmont",
+    "data": "1774",
+    "titulo": "A Grã-Bretanha abandona o assentamento de Port Egmont",
+    "ponto": [
+      -60.2,
+      -51.3
+    ],
+    "paises": [
+      "FLK",
+      "GBR"
+    ],
+    "fontes": [
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1820-jewett",
+    "data": "1820-11-06",
+    "titulo": "David Jewett toma posse das ilhas em nome das Províncias Unidas, segundo a Argentina",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "ARG"
+    ],
+    "fontes": [
+      "cancilleria-argentina-malvinas-2023"
+    ]
+  },
+  {
+    "id": "flk-1828-vernet-governador",
+    "data": "1828",
+    "titulo": "Luis Vernet assume o governo de Puerto Soledad",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "ARG"
+    ],
+    "fontes": [
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1831-lexington",
+    "data": "1831",
+    "titulo": "O navio americano Lexington destrói as defesas de Puerto Soledad",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "USA",
+      "ARG"
+    ],
+    "fontes": [
+      "naval-history-falklands"
+    ]
+  },
+  {
+    "id": "flk-1833-retomada-britanica",
+    "data": "1833-01",
+    "titulo": "A Marinha britânica volta ao arquipélago e afasta a guarnição argentina",
+    "ponto": [
+      -58.4,
+      -51.6
+    ],
+    "paises": [
+      "FLK",
+      "GBR",
+      "ARG"
+    ],
+    "fontes": [
+      "naval-history-falklands",
+      "cancilleria-argentina-malvinas-2023",
+      "gov-uk-politica-autodeterminacao"
+    ]
+  },
+  {
+    "id": "flk-1965-resolucao-2065",
+    "data": "1965-12-16",
+    "titulo": "A Assembleia Geral da ONU aprova a Resolução 2065",
+    "ponto": [
+      -57.85,
+      -51.7
+    ],
+    "paises": [
+      "FLK",
+      "ARG",
+      "GBR"
+    ],
+    "fontes": [
+      "unga-2065-1965"
+    ]
+  },
+  {
+    "id": "flk-1982-invasao-argentina",
+    "data": "1982-04-02",
+    "titulo": "Forças argentinas ocupam o arquipélago",
+    "ponto": [
+      -57.85,
+      -51.7
+    ],
+    "paises": [
+      "FLK",
+      "ARG",
+      "GBR"
+    ],
+    "fontes": [
+      "bpb-falklandkrieg-40",
+      "nmrn-falklands-40"
+    ]
+  },
+  {
+    "id": "flk-1982-rendicao-argentina",
+    "data": "1982-06-14",
+    "titulo": "As forças argentinas se rendem à força britânica e a guerra termina",
+    "ponto": [
+      -57.85,
+      -51.7
+    ],
+    "paises": [
+      "FLK",
+      "ARG",
+      "GBR"
+    ],
+    "fontes": [
+      "nmrn-falklands-40",
+      "bpb-falklandkrieg-40"
+    ]
+  },
+  {
+    "id": "flk-2013-referendo",
+    "data": "2013-03-11",
+    "titulo": "Referendo local registra 99,8% a favor de manter o status britânico",
+    "ponto": [
+      -57.85,
+      -51.7
+    ],
+    "paises": [
+      "FLK",
+      "GBR",
+      "ARG"
+    ],
+    "fontes": [
+      "referendo-malvinas-2013",
+      "gov-uk-politica-autodeterminacao"
+    ]
+  }
+]

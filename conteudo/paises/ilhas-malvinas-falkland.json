@@ -1,0 +1,151 @@
+{
+  "iso": "FLK",
+  "isoNumerico": "238",
+  "nome": "Ilhas Malvinas / Falkland",
+  "periodos": [
+    {
+      "id": "fk-avistagens-sem-colonia",
+      "inicio": "1592",
+      "fim": "1764",
+      "rotulo": "Ilhas sem colonização permanente",
+      "regime": "sem Estado instalado; visitas, avistagens e mapeamento por navegadores de passagem",
+      "textoMdx": "Os primeiros registros europeus são de navegadores de passagem. John Davis, a serviço da Inglaterra, avista o arquipélago em 14 de agosto de 1592, quando procurava a passagem pelo estreito de Magalhães. O museu das ilhas tem essa data como a primeira avistagem registrada, mas não como a primeira visita: há hipóteses de visitas portuguesas sem registro, e autores atribuem a descoberta a Américo Vespúcio, em 1502, ou a Magalhães, em 1520.\n\n**Nos dois séculos seguintes, as ilhas são visitadas e mapeadas, mas ninguém se instala.** Richard Hawkins mapeia a costa norte em 1594, e John Strong faz em 1690 o primeiro desembarque registrado, quando dá ao canal entre as duas maiores ilhas o nome de Falkland Sound, em homenagem a Lord Falkland.\n\n**O interesse estratégico precede a ocupação.** Segundo o naval-history.net, o almirante Anson recomenda na década de 1740 o arquipélago como possível base naval. É esse interesse que leva as potências europeias a se instalar nas décadas seguintes, cada uma sem saber, no início, da presença das outras.",
+      "fontes": [
+        "naval-history-falklands",
+        "falklands-museum-historia-inicial"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/French_map_of_South_America%2C_c._1710.jpg/1280px-French_map_of_South_America%2C_c._1710.jpg",
+        "alt": "Mapa francês da América do Sul, de cerca de 1710, com o extremo sul do continente e as ilhas ao largo da Patagônia.",
+        "credito": "Lubiesque (recorte de mapa francês de c. 1710)",
+        "licenca": "CC BY-SA 3.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:French_map_of_South_America,_c._1710.jpg",
+        "legenda": "Recorte de um mapa francês de cerca de 1710, que mostra o sul da América do Sul e o arquipélago."
+      }
+    },
+    {
+      "id": "fk-franca-port-louis",
+      "inicio": "1764",
+      "fim": "1767",
+      "rotulo": "Colônia francesa de Port Louis",
+      "regime": "colônia francesa em Port Louis, com reivindicação britânica paralela em Port Egmont",
+      "textoMdx": "**Louis Antoine de Bougainville funda em 1764 Port Louis, na baía de Berkeley, a primeira colônia do arquipélago.** O assentamento recebe o nome de Fort Saint-Louis, e os franceses chamam as ilhas de Îles Malouines, segundo o museu das ilhas.\n\nOs dois assentamentos ficam em ilhas diferentes: Port Louis, na baía de Berkeley, na ilha leste, e Port Egmont, a oeste, na ilha Saunders. Em 1765, John Byron desembarca na ilha Saunders, reivindica o arquipélago para o rei George III e dá nome a Port Egmont. Ele desconhece a colônia francesa. No ano seguinte, John McBride chega para instalar uma colônia britânica permanente em Port Egmont, de modo que, por um tempo, os dois assentamentos existem no mesmo arquipélago, cada um sem saber do outro.\n\n**Em 1767 a França transfere a colônia à Espanha, que passa a chamar o local de Puerto Soledad.** É a mudança de Estado que inaugura o período seguinte, e a primeira troca de mãos formal entre potências europeias no arquipélago.",
+      "fontes": [
+        "falklands-museum-historia-inicial",
+        "naval-history-falklands"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Carte_d%27une_partie_du_d%C3%A9troit_de_Magelan_et_de_l%27Isle_Malouine_-_dress%C3%A9e_d%27apr%C3%A8s_les_remarques_du_Sr._Thisbe_de_Bellecour%2C_Cap%28itai%29ne_r%C3%A9form%C3%A9_d%27infanterie_%3B_par_le_S%28ieu%29r_L%27Huillier_de_la_Serre..._-_btv1b53122117q_%282_of_2%29.jpg/1920px-thumbnail.jpg",
+        "alt": "Mapa do estreito de Magalhães e da ilha Malouine, do século XVIII, com legendas em francês.",
+        "credito": "Anne François Victor L'Huillier de la Serre (1733–1790)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Carte_d%27une_partie_du_d%C3%A9troit_de_Magelan_et_de_l%27Isle_Malouine_-_dress%C3%A9e_d%27apr%C3%A8s_les_remarques_du_Sr._Thisbe_de_Bellecour%2C_Cap%28itai%29ne_r%C3%A9form%C3%A9_d%27infanterie_%3B_par_le_S%28ieu%29r_L%27Huillier_de_la_Serre..._-_btv1b53122117q_%282_of_2%29.jpg",
+        "legenda": "Mapa de 1765 do estreito de Magalhães e da ilha Malouine, feito a partir de observações de Thisbe de Bellecour."
+      }
+    },
+    {
+      "id": "fk-espanha-puerto-soledad",
+      "inicio": "1767",
+      "fim": "1811",
+      "rotulo": "Governo espanhol de Puerto Soledad",
+      "regime": "colônia da Coroa espanhola, governada com ordens de Buenos Aires; guarnição britânica em Port Egmont até 1774",
+      "textoMdx": "**Desde 1767 a Espanha mantém Puerto Soledad como colônia da Coroa, com governadores enviados de Buenos Aires.** Segundo a Cancillería argentina, passam pelo posto 32 governadores espanhóis entre 1767 e 1811, antes da independência das províncias do Rio da Prata.\n\n**Em 1770 a Espanha expulsa a guarnição britânica de Port Egmont.** Cinco navios espanhóis com cerca de 1.400 soldados, enviados de Buenos Aires, forçam a saída, num episódio que quase leva a Grã-Bretanha e a Espanha à guerra. Em 1771 os dois países acertam a volta britânica a Port Egmont, mas a Espanha reserva seu direito de soberania. Em 1774 a Grã-Bretanha abandona o assentamento.\n\nA leitura argentina dá à continuidade espanhola até 1811 o fio que transmite a soberania às Províncias Unidas, pelo princípio do uti possidetis iuris de 1810, segundo a Cancillería. A política britânica, por sua vez, data a soberania britânica da década de 1760 e a administração contínua de 1833 em diante, segundo o governo do Reino Unido.",
+      "fontes": [
+        "naval-history-falklands",
+        "cancilleria-argentina-malvinas-2023",
+        "gov-uk-politica-autodeterminacao"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Port_louis_map_1774.jpg/1280px-Port_louis_map_1774.jpg",
+        "alt": "Mapa antigo de Port Louis, o assentamento que a Espanha passou a chamar de Puerto Soledad.",
+        "credito": "Autor desconhecido (mapa levantado em 1774)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Port_louis_map_1774.jpg",
+        "legenda": "Mapa de Port Louis levantado em 1774, quando o local já era o posto espanhol de Puerto Soledad."
+      }
+    },
+    {
+      "id": "fk-vernet-puerto-soledad",
+      "inicio": "1811",
+      "fim": "1833",
+      "rotulo": "Posse das Províncias Unidas e posto de Vernet",
+      "regime": "sem governador espanhol a partir de 1811; posse declarada pelas Províncias Unidas em 1820 e colônia civil de Luis Vernet a partir de 1826",
+      "textoMdx": "A sucessão de governadores espanhóis termina em 1811, no processo de independência das províncias do Rio da Prata, segundo a Cancillería argentina.\n\n**Em 1820 David Jewett toma posse das ilhas em nome das Províncias Unidas, segundo a Cancillería argentina, que data o ato de 6 de novembro.** Em 10 de junho de 1829, um decreto cria, segundo o mesmo comunicado, o Comando Político e Militar das Malvinas, e a Argentina passa a sustentar que exerce ali a soberania.\n\n**Luis Vernet se estabelece com colonos em Puerto Soledad e serve como governador desde 1828.** Segundo o naval-history.net, ele chega em 1826 e assume o governo do posto em 1828. Em 1829 desenha um mapa da ilha Soledad, hoje publicado com licença de domínio público.\n\n**Em 1831 e 1832, o posto entra em colapso.** Vernet prende baleeiros americanos acusados de caça ilegal, e em represália o navio americano Lexington destrói as defesas de Puerto Soledad, prende pessoas e declara as ilhas sem governo. Em 1832 um novo governador é morto por colonos amotinados, e forças argentinas tentam restabelecer a ordem. É nesse cenário que a Marinha britânica volta ao arquipélago no início de 1833.",
+      "fontes": [
+        "cancilleria-argentina-malvinas-2023",
+        "naval-history-falklands"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Mapa_de_la_isla_Soledad_hecho_por_Vernet.jpg/1920px-Mapa_de_la_isla_Soledad_hecho_por_Vernet.jpg",
+        "alt": "Mapa da ilha Soledad desenhado por Luis Vernet.",
+        "credito": "Luis Vernet (1791–1871)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Mapa_de_la_isla_Soledad_hecho_por_Vernet.jpg",
+        "legenda": "Mapa da ilha Soledad feito por Luis Vernet, datado de 10 de junho de 1829."
+      }
+    },
+    {
+      "id": "fk-colonia-britanica",
+      "inicio": "1833",
+      "fim": "1982-04-02",
+      "rotulo": "Colônia britânica",
+      "regime": "colônia da Coroa britânica, administrada pelo Reino Unido com governo local",
+      "textoMdx": "**No início de 1833, a Marinha britânica volta ao arquipélago, afasta a guarnição argentina e reafirma a soberania do Reino Unido.** Os navios Clio e Tyne, sob o capitão Onslow, chegam ao posto (naval-history.net). A Cancillería argentina chama o ato de ocupação ilegal, data-o em 3 de janeiro e sustenta que ele interrompeu a posse argentina. O governo britânico afirma que as ilhas são habitadas e administradas pela Grã-Bretanha de forma contínua desde então.\n\nO arquipélago fica como colônia britânica por século e meio, sem que a Argentina aceite essa administração. Em 16 de dezembro de 1965, a Assembleia Geral da ONU aprova a Resolução 2065, que reconhece a existência de uma disputa de soberania entre Argentina e Reino Unido e convida os dois a negociar, levando em conta os interesses dos habitantes.\n\n**Os dois países leem a mesma resolução de modos opostos.** A Argentina a toma como reconhecimento de disputa de soberania e convite a negociar o território. O Reino Unido a lê como ressalva sobre os habitantes, cuja vontade é, para o governo britânico, o critério que decide o futuro das ilhas.",
+      "fontes": [
+        "naval-history-falklands",
+        "cancilleria-argentina-malvinas-2023",
+        "gov-uk-politica-autodeterminacao",
+        "unga-2065-1965"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/IMRAY%281884%29_p0306_FALKLAND_ISLANDS%2C_STANLEY_HARBOUR.jpg/1920px-IMRAY%281884%29_p0306_FALKLAND_ISLANDS%2C_STANLEY_HARBOUR.jpg",
+        "alt": "Página de roteiro náutico de 1884 com o plano da baía e do porto de Stanley.",
+        "credito": "Imray (roteiro náutico de 1884, via Wikimedia Commons)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:IMRAY(1884)_p0306_FALKLAND_ISLANDS,_STANLEY_HARBOUR.jpg",
+        "legenda": "Página do roteiro náutico de 1884 com a baía de Stanley, capital da colônia britânica."
+      }
+    },
+    {
+      "id": "fk-guerra-1982",
+      "inicio": "1982-04-02",
+      "fim": "1982-06-15",
+      "rotulo": "Ocupação argentina e guerra",
+      "regime": "ocupação militar argentina, seguida de retomada britânica pela força",
+      "textoMdx": "**Em 2 de abril de 1982, forças argentinas ocupam o arquipélago.** Segundo a Bundeszentrale für politische Bildung, o governo militar do general Leopoldo Galtieri esperava ganhar apoio político com a ação, porque a exigência de hastear a bandeira argentina nas ilhas era muito popular, e o regime enfrentava crise econômica e críticas internacionais.\n\nO Reino Unido envia uma força-tarefa e recupera o controle em combates que duram 74 dias, de 2 de abril a 14 de junho, segundo o Museu Nacional da Marinha Real. O museu britânico contabiliza 649 argentinos mortos, 255 britânicos e 3 habitantes. A Câmara dos Comuns respondeu em 1982 que não havia contagem autoritativa dos argentinos mortos, e o número de 649 vem de compilações posteriores. O museu registra 11.313 argentinos capturados como prisioneiros.\n\n**Em 14 de junho de 1982 as forças argentinas se rendem, e a guerra termina.** Segundo a Bundeszentrale für politische Bildung, a derrota acelera o fim do regime militar, e Galtieri deixa a chefia do Estado em junho daquele ano.",
+      "fontes": [
+        "bpb-falklandkrieg-40",
+        "nmrn-falklands-40",
+        "hansard-1982-07-06-falkland"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Amtrack-82.jpg/1280px-Amtrack-82.jpg",
+        "alt": "Veículo anfíbio militar argentino circula por uma rua da capital das ilhas durante a ocupação.",
+        "credito": "Fotógrafo oficial da Armada Argentina (1982)",
+        "licenca": "Public domain",
+        "origem": "https://commons.wikimedia.org/wiki/File:Amtrack-82.jpg",
+        "legenda": "Veículo anfíbio argentino patrulha a capital do arquipélago em abril de 1982."
+      }
+    },
+    {
+      "id": "fk-territorio-ultramarino",
+      "inicio": "1982-06-15",
+      "rotulo": "Território ultramarino britânico",
+      "regime": "território ultramarino britânico com governo local para os assuntos internos; soberania disputada pela Argentina",
+      "textoMdx": "**Desde o fim da guerra, o arquipélago é um território ultramarino britânico com governo local para os assuntos internos.** O Reino Unido responde pela defesa e pelas relações exteriores, segundo a política oficial britânica.\n\nEm 11 de março de 2013, um referendo local registra 92% de comparecimento e 99,8% de votos para manter o status britânico, com três votos contrários. O governo do Reino Unido espera que o resultado seja respeitado pela Argentina e por outros países. A Argentina não reconhece o resultado e sustenta que a população foi implantada depois de 1833 e, por essa leitura, não forma um povo com direito à autodeterminação.\n\n**As duas posições seguem em oposição.** O Reino Unido afirma que não haverá negociação de soberania enquanto os habitantes não decidirem. A Cancillería argentina, em comunicado de janeiro de 2023, reafirma seus direitos soberanos e imprescritíveis sobre as ilhas, a Geórgia do Sul e o Sandwich do Sul, critica a presença militar britânica e afirma que o Reino Unido se recusa a retomar as negociações.",
+      "fontes": [
+        "gov-uk-politica-autodeterminacao",
+        "referendo-malvinas-2013",
+        "cancilleria-argentina-malvinas-2023"
+      ],
+      "imagem": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Church_adn_Harborside_Stanley_Falkland_Islands.jpg/1280px-Church_adn_Harborside_Stanley_Falkland_Islands.jpg",
+        "alt": "Igreja e porto da capital das ilhas, com o litoral e as construções próximas à água.",
+        "credito": "amanderson2",
+        "licenca": "CC BY 2.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Church_adn_Harborside_Stanley_Falkland_Islands.jpg",
+        "legenda": "Igreja e porto da capital do arquipélago, fotografados em dezembro de 2019."
+      }
+    }
+  ]
+}

@@ -89,6 +89,7 @@ const NOMES: Record<string, readonly [en: string, es: string]> = {
   "Haiti": ["Haiti", "Haití"],
   "Honduras": ["Honduras", "Honduras"],
   "Hungria": ["Hungary", "Hungría"],
+  "Ilhas Malvinas / Falkland": ["Falkland Islands / Malvinas", "Islas Malvinas / Falkland"],
   "Iêmen": ["Yemen", "Yemen"],
   "Ilhas Salomão": ["Solomon Islands", "Islas Salomón"],
   "Índia": ["India", "India"],

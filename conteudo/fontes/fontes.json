@@ -13480,5 +13480,67 @@
     "publicacao": "Charles Subasinghe & Sons, Colombo",
     "data": "1999",
     "citacao": "Estudo do teatro sinhala moderno como continuidade do ritual religioso e da cultura budista, com a sátira política como espaço permitido durante a violência do país."
+  },
+  {
+    "id": "naval-history-falklands",
+    "tipo": "reportagem",
+    "titulo": "History of the Falklands dispute",
+    "publicacao": "naval-history.net",
+    "url": "https://naval-history.net/F13-History_of_Falklands_dispute.htm",
+    "citacao": "Cronologia do arquipélago: avistagens de Davis (1592) e Strong (1690), Port Louis de Bougainville (1764), Port Egmont de Byron (1765) e de McBride (1766), cessão francesa à Espanha (1767), expulsão britânica de Port Egmont pela Espanha (1770), volta britânica em 1771 com reserva espanhola de soberania, abandono de 1774, Vernet a partir de 1826 e governador desde 1828, prisões de baleeiros americanos em 1831, destruição das defesas pelo Lexington, e a retomada britânica com o Clio e o Tyne no início de 1833."
+  },
+  {
+    "id": "falklands-museum-historia-inicial",
+    "tipo": "reportagem",
+    "titulo": "Early history (história inicial das ilhas)",
+    "publicacao": "Falklands Museum",
+    "url": "https://falklands-museum.com/early-history",
+    "citacao": "Descreve a prioridade de descoberta disputada: a avistagem de John Davis em 14 de agosto de 1592 é tida como a primeira registrada, com hipóteses de visitas portuguesas anteriores sem registro. Registra o desembarque de John Strong em 1690, a fundação francesa de Port Louis por Bougainville em 1764 e a reivindicação britânica de Byron em 1765, feita sem saber da colônia francesa."
+  },
+  {
+    "id": "cancilleria-argentina-malvinas-2023",
+    "tipo": "documento-oficial",
+    "titulo": "Cuestión Malvinas: comunicado sobre o 190.º aniversário da ocupação de 1833",
+    "autor": "Cancillería da República Argentina",
+    "publicacao": "Ministério das Relações Exteriores da Argentina",
+    "data": "2023-01-03",
+    "url": "https://cancilleria.gob.ar/es/actualidad/noticias/190-anos-de-la-ocupacion-ilegal-de-las-islas-malvinas",
+    "citacao": "Posição oficial argentina: a ocupação britânica de 3 de janeiro de 1833 teria expulsado a população e as autoridades argentinas; cita a posse de David Jewett em nome das Províncias Unidas em 6 de novembro de 1820, o decreto de 10 de junho de 1829 que criou o Comando Político e Militar, a sucessão à Espanha pelo uti possidetis iuris de 1810 e a leitura da Resolução 2065 como reconhecimento de disputa de soberania. Reivindica a retomada de negociações e direitos soberanos sobre as ilhas, Geórgia do Sul e Sandwich do Sul."
+  },
+  {
+    "id": "gov-uk-politica-autodeterminacao",
+    "tipo": "documento-oficial",
+    "titulo": "2010 to 2015 government policy: Falkland Islanders' right to self-determination",
+    "autor": "Governo do Reino Unido",
+    "publicacao": "GOV.UK (política arquivada)",
+    "url": "https://www.gov.uk/government/publications/2010-to-2015-government-policy-falkland-islanders-right-to-self-determination/2010-to-2015-government-policy-falkland-islanders-right-to-self-determination",
+    "citacao": "Posição oficial britânica: os habitantes têm direito à autodeterminação pela Carta da ONU; não haverá negociação de soberania a não ser quando os habitantes decidirem; as ilhas são habitadas e administradas pela Grã-Bretanha de forma contínua, pacífica e efetiva desde 1833, com soberania britânica datada da década de 1760; a ocupação argentina foi de abril a junho de 1982; o Reino Unido responde por defesa e relações exteriores, e o governo local, pelos assuntos internos."
+  },
+  {
+    "id": "hansard-1982-07-06-falkland",
+    "tipo": "documento-oficial",
+    "titulo": "Falkland Islands: resposta escrita do Ministério da Defesa britânico (6 de julho de 1982)",
+    "autor": "Ministro Blaker, Câmara dos Comuns",
+    "publicacao": "Parlamento do Reino Unido (Hansard)",
+    "data": "1982-07-06",
+    "url": "https://api.parliament.uk/historic-hansard/written-answers/1982/jul/06/falkland-islands-2",
+    "citacao": "O governo declarou não ter contagem autoritativa do total de soldados argentinos mortos nos combates e informou que as forças britânicas haviam sepultado 61 soldados argentinos. Mostra que o número de mortos argentinos usado depois é de compilações posteriores, não de registro oficial de 1982."
+  },
+  {
+    "id": "nmrn-falklands-40",
+    "tipo": "reportagem",
+    "titulo": "Falklands 40: The impact",
+    "publicacao": "Royal Navy Museums (Museu Nacional da Marinha Real)",
+    "url": "http://www.royalnavymuseums.org.uk/news/falklands-40-impact",
+    "citacao": "Números compilados da guerra de 1982: 649 argentinos mortos, 1.657 feridos e 11.313 capturados como prisioneiros; 255 britânicos e 3 habitantes mortos. Diz que o conflito ativo durou 74 dias, de 2 de abril a 14 de junho de 1982."
+  },
+  {
+    "id": "bpb-falklandkrieg-40",
+    "tipo": "reportagem",
+    "titulo": "Vor 40 Jahren: Ende des Falklandkriegs",
+    "autor": "Bundeszentrale für politische Bildung",
+    "publicacao": "bpb.de",
+    "url": "https://www.bpb.de/kurz-knapp/hintergrund-aktuell/509051/vor-40-jahren-ende-des-falklandkriegs",
+    "citacao": "Descreve a invasão de 2 de abril de 1982, a rendição de 14 de junho após mais de setenta dias e o cálculo do governo militar de Galtieri, que esperava ganhar apoio com a reivindicação popular da bandeira argentina nas ilhas. Atribui a Grã-Bretanha a ocupação de 1833, que a Argentina reivindica desde então, e menciona a Resolução 2065 da ONU de 1965."
   }
 ]
