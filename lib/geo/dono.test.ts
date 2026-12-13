@@ -64,8 +64,13 @@ describe("conferirDonos", () => {
     expect(r.aDecidir).toHaveLength(1);
   });
 
-  it("recusa evento em território sem dossiê, e diz por quê", () => {
-    const r = conferirDonos(candidatos, [evento("taipei", [121.56, 25.04], "CHN")]);
+  it("recusa evento em território sem dossiê, e diz por quê", async () => {
+    // Taiwan tem dossiê desde 2026-12-13; o caso agora é montado sem ele.
+    const semTaiwan = candidatosDoMundo(
+      await carregarMundo(),
+      PAISES_DO_ACERVO.filter((p) => p.iso !== "TWN")
+    );
+    const r = conferirDonos(semTaiwan, [evento("taipei", [121.56, 25.04], "CHN")]);
     expect(r.problemas[0]).toContain("não tem dossiê");
   });
 });
