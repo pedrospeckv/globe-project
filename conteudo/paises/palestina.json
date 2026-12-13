@@ -1,0 +1,335 @@
+{
+  "iso": "PSE",
+  "isoNumerico": "275",
+  "nome": "Palestina",
+  "periodos": [
+    {
+      "id": "pse-canaa-comunidades",
+      "inicio": "-1550",
+      "fim": "-930",
+      "rotulo": "Canaã e comunidades israelitas",
+      "regime": "sociedade cananeia; comunidades israelitas sem Estado centralizado no registro arqueológico citado",
+      "textoMdx": "A mais antiga menção a Israel fora da Bíblia é uma estela do faraó Merneptá, do fim do século XIII a.C. **O texto chama Israel de um povo, e não de um território, e situa esse grupo em Canaã, não no Egito.**\n\n**Israel Finkelstein e Neil Asher Silberman sustentam que Israel emergiu de dentro da sociedade cananeia, sem êxodo em massa nem conquista militar.** Para os autores, a arqueologia não confirma o relato do Êxodo e da conquista, e esse relato foi composto no século VII a.C., sob Josias, muito depois dos eventos que descreve. A tese é de dois autores e aparece aqui como posição deles.",
+      "fontes": [
+        "estela-de-merneptah",
+        "finkelstein-silberman-biblia"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/Merenptah_Israel_Stele_Cairo.jpg",
+        "alt": "Estela de Merneptá, pedra egípcia com o nome de Israel, exposta no Museu do Cairo.",
+        "credito": "Webscribe (Wikimedia Commons)",
+        "licenca": "CC BY-SA 3.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Merenptah_Israel_Stele_Cairo.jpg",
+        "legenda": "A estela de Merneptá, do fim do século XIII a.C., com a primeira menção conhecida a Israel fora da Bíblia."
+      }
+    },
+    {
+      "id": "pse-reinos-israel-juda",
+      "inicio": "-930",
+      "fim": "-722",
+      "rotulo": "Reinos de Israel e de Judá",
+      "regime": "dois Estados: Israel ao norte e Judá ao sul, segundo a narrativa bíblica",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/70/AHZYHU_%28Ochozias%29_Tel_dan_inscription.png",
+        "alt": "Nome AHZYHU (Ocozias) na inscrição de Tel Dan, em aramaico.",
+        "credito": "Jan3sobieski (Wikimedia Commons)",
+        "licenca": "CC BY-SA 3.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:AHZYHU_(Ochozias)_Tel_dan_inscription.png",
+        "legenda": "Representação do nome do rei Ocozias na estela de Tel Dan. O Commons situa a estela por volta de 841 a.C."
+      },
+      "textoMdx": "**O relato bíblico descreve a divisão de um reino unificado em dois Estados, Israel ao norte e Judá ao sul.** O Tanach reúne a Torá, os Profetas e os Escritos, e é a fonte que a tradição judaica dá para a própria origem; não é registro histórico independente dessa tradição.\n\nFinkelstein e Silberman datam a composição desse relato no século VII a.C., sob Josias, e sustentam que não há vestígio de conquista militar de Canaã. Os dois reinos são conhecidos aqui sobretudo pelo texto bíblico, e a Cisjordânia, onde ficava boa parte deles, é o cenário principal.",
+      "fontes": [
+        "tanach",
+        "finkelstein-silberman-biblia"
+      ],
+      "entidades": [
+        {
+          "nome": "Reino de Israel",
+          "regime": "reino ao norte, com capital em Samaria, segundo a narrativa bíblica",
+          "fontes": []
+        },
+        {
+          "nome": "Reino de Judá",
+          "regime": "reino ao sul, com capital em Jerusalém, segundo a narrativa bíblica",
+          "fontes": []
+        }
+      ]
+    },
+    {
+      "id": "pse-juda-vassalo",
+      "inicio": "-722",
+      "fim": "-332",
+      "rotulo": "Judá, vassalo da Assíria e da Babilônia",
+      "regime": "vassalagem a impérios mesopotâmicos; depois, província persa de Yehud",
+      "textoMdx": "**Uma crônica babilônica registra, ano a ano, a tomada de Jerusalém em 597 a.C.** O registro, do arquivo real babilônico, é o que amarra a cronologia do período a datas absolutas. O relato bíblico narra uma segunda destruição da cidade, em 586 a.C., com a deportação de parte da população para a Babilônia; essa data vem do Tanach, e não da crônica.\n\nO Tanach atribui a Ciro, rei da Pérsia, o decreto que autoriza os exilados a voltar e reconstruir o Templo (Esdras 1). Judá passa a ser a província persa de Yehud. **No século V a.C., Heródoto chama de Palestina a faixa da Síria que vai da costa fenícia até o Egito, e conta os «sírios da Palestina» entre os que fornecem navios à frota persa.**",
+      "fontes": [
+        "cronica-babilonica-abc5",
+        "tanach",
+        "herodoto-historias-7"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Lachish_Relief%2C_British_Museum_8.jpg/1920px-Lachish_Relief%2C_British_Museum_8.jpg",
+        "alt": "Relevo assírio de gesso, de Nínive, com a deportação de habitantes da cidade de Laquis.",
+        "credito": "Foto de Mike Peel (Wikimedia Commons); relevo do palácio de Senaqueribe",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Lachish_Relief,_British_Museum_8.jpg",
+        "legenda": "Relevo de Senaqueribe, c. 700 a 692 a.C., sobre a deportação após o cerco de Laquis. A fotografia é de 2010."
+      }
+    },
+    {
+      "id": "pse-helenismo-hasmoneus",
+      "inicio": "-332",
+      "fim": "-63",
+      "rotulo": "Judeia sob os Ptolomeus, os Selêucidas e os Hasmoneus",
+      "regime": "domínio helenístico e, a partir de meados do século II a.C., reino hasmoneu",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Alexander_Jannaeus_coin.JPG",
+        "alt": "Moeda de bronze de Alexandre Janeu, com inscrição sobre o sumo sacerdote e o conselho dos judeus.",
+        "credito": "Atzmonit (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Alexander_Jannaeus_coin.JPG",
+        "legenda": "Moeda de bronze de Alexandre Janeu, do período hasmoneu. O texto da moeda é o que o Commons descreve, e a leitura da inscrição não foi conferida em fonte impressa."
+      },
+      "textoMdx": "Depois de Alexandre, cujos sucessores o Primeiro Livro dos Macabeus resume na abertura, a Judeia fica entre os reinos helenísticos do Egito e da Síria. **O Primeiro Livro dos Macabeus registra que, em 15 de Casleu do ano 145 da era selêucida (167 a.C. na conversão usual), os agentes de Antíoco IV erguem sobre o altar do Templo a «abominação da desolação».** O livro narra a revolta de Matatias e de seu filho Judas Macabeu e a nova dedicação do altar três anos depois, com uma festa de oito dias a cada ano, a que a tradição judaica chama Hanucá.\n\n**No ano 170 da mesma era, por volta de 142 a.C., o livro declara tirado de Israel «o jugo dos gentios», e os contratos passam a ser datados pelo primeiro ano de Simão, sumo sacerdote.** Começa a dinastia hasmoneia, que governa a Judeia como Estado próprio. Josefo conta que a guerra entre dois irmãos hasmoneus, Hircano e Aristóbulo, pelo trono abre caminho para Roma.",
+      "fontes": [
+        "macabeus-1",
+        "josefo-antiguidades-14"
+      ]
+    },
+    {
+      "id": "pse-judeia-romana",
+      "inicio": "-63",
+      "fim": "135",
+      "rotulo": "Judeia, província romana",
+      "regime": "província do Império Romano",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Iudaea_capta_reverse_of_Vespasian_sestertius.jpg",
+        "alt": "Sestércio de Vespasiano com a figura feminina da Judeia capturada, cunhado em 71.",
+        "credito": "CNG (Classical Numismatic Group), via Wikimedia Commons",
+        "licenca": "CC BY-SA 2.5",
+        "origem": "https://commons.wikimedia.org/wiki/File:Iudaea_capta_reverse_of_Vespasian_sestertius.jpg",
+        "legenda": "Sestércio cunhado em Roma, em 71, após a guerra contra a revolta judaica."
+      },
+      "textoMdx": "**Em 63 a.C., Pompeu toma Jerusalém e entra no santuário do Templo, lugar que Josefo descreve como permitido apenas ao sumo sacerdote.** Josefo é a fonte principal do episódio; o ano é o convencional, e o texto não o traz.\n\nA Judeia passa a ser governada por reis clientes e depois por prefeitos e procuradores romanos. A revolta judaica de 66 termina com a tomada de Jerusalém por Tito e a destruição do Templo; o sestércio cunhado em Roma em 71, com a legenda Iudaea capta, celebra a vitória. Mary Beard lembra que o retrato dos imperadores vem em parte de autores que escrevem depois e com interesse próprio, e a mesma cautela vale para Josefo.",
+      "fontes": [
+        "josefo-antiguidades-14",
+        "beard-spqr"
+      ]
+    },
+    {
+      "id": "pse-syria-palaestina",
+      "inicio": "135",
+      "fim": "636",
+      "rotulo": "Syria Palaestina, sob Roma e Bizâncio",
+      "regime": "província romana e depois bizantina",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg/1280px-Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg",
+        "alt": "Mapa em mosaico de Jerusalém e do Mar Morto, no piso da igreja de São Jorge em Madaba.",
+        "credito": "Yong Woo Park (Wikimedia Commons)",
+        "licenca": "CC0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Madaba_Mosaic_Map_depicting_Jerusalem_and_the_Dead_Sea_Church_of_St_George.jpg",
+        "legenda": "Mosaico bizantino do século VI, com Jerusalém e o Mar Morto."
+      },
+      "textoMdx": "**Adriano funda em Jerusalém, no lugar da cidade arrasada, a colônia Aelia Capitolina, e ergue no sítio do Templo um templo a Júpiter.** Cássio Dio aponta essa fundação como a causa da revolta que se segue e dá o saldo da repressão: 50 fortalezas e 985 aldeias arrasadas e 580 mil mortos em combate, sem contar os que morrem de fome, doença e fogo. Eusébio de Cesareia, citando Aríston de Pela, situa o cerco de Bitara no 18º ano de Adriano e registra um decreto que proíbe os judeus de subir à região de Jerusalém.\n\nA cidade, rebatizada Élia, se torna cristã, e a província passa ao Império Bizantino. O mapa em mosaico de Madaba, do século VI, desenha Jerusalém com suas igrejas. **Em 614, um exército persa cerca a cidade a partir de 15 de abril e rompe a muralha no 21º dia, segundo o monge Antíoco Estratégio**, que diz não poder contar os mortos. Na década de 630, a região passa aos exércitos árabes do califa Omar.",
+      "fontes": [
+        "cassio-dio-69",
+        "eusebio-historia-eclesiastica-4",
+        "estrategio-tomada-jerusalem-614",
+        "le-strange-palestina-muculmana"
+      ]
+    },
+    {
+      "id": "pse-califados",
+      "inicio": "636",
+      "fim": "1099",
+      "rotulo": "Califados omíada, abássida e fatímida",
+      "regime": "califados sucessivos com centro fora da região",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Abbasid_copper_coin_from_Jerusalem%2C_AH_219.jpg",
+        "alt": "Moeda de cobre abássida cunhada em al-Quds (Jerusalém), no ano 219 da Hégira.",
+        "credito": "Otto Nickl (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Abbasid_copper_coin_from_Jerusalem,_AH_219.jpg",
+        "legenda": "Fals abássida de al-Ma’mun, cunhado em Jerusalém no ano 219 da Hégira (834 d.C.)."
+      },
+      "textoMdx": "**O califa omíada Abd al-Malik manda erguer em Jerusalém a Cúpula da Rocha, começada no ano 69 da Hégira e concluída no ano 72, que corresponde a 691.** A data vem de cronistas muçulmanos que Guy Le Strange traduz e reúne; o mesmo califa reconstrói a mesquita de al-Aqsa. Os geógrafos árabes dividem a Síria em distritos militares, os junds, e a região corresponde em boa parte ao Jund Filastin, cuja capital passa de Amwas para Ramla, cidade fundada por Sulaiman, filho de Abd al-Malik.\n\nSob os abássidas, Jerusalém cunha moedas de cobre com o nome al-Quds, como o fals de al-Ma’mun do ano 219 da Hégira (834). Hugh Kennedy reconstitui esse califado a partir das crônicas árabes, da revolução que leva os abássidas ao poder em 750 à fragmentação do século X. No século XI, a região está sob os califas fatímidas do Cairo, e o viajante persa Nasir-i Khusraw descreve Jerusalém em 1047.",
+      "fontes": [
+        "le-strange-palestina-muculmana",
+        "kennedy-bagda-governou"
+      ]
+    },
+    {
+      "id": "pse-reino-latino",
+      "inicio": "1099",
+      "fim": "1187",
+      "rotulo": "Reino Latino de Jerusalém",
+      "regime": "reino cruzado, governado por senhores latinos",
+      "textoMdx": "**Os cruzados tomam Jerusalém em 15 de julho de 1099, ao fim da Primeira Cruzada, e Thomas Asbridge descreve o massacre de muçulmanos e judeus que se segue à entrada na cidade.** Asbridge reconstitui a campanha a partir das crônicas latinas, árabes e gregas.\n\nOs vencedores fundam o Reino Latino de Jerusalém, governado por senhores francos. A mesquita de al-Aqsa é entregue aos templários, segundo as fontes reunidas por Le Strange, e a Cúpula da Rocha vira igreja. O selo de Balduíno IV, rei de Jerusalém, é de 1174, do próprio reinado. O reino perde a cidade em 1187.",
+      "fontes": [
+        "asbridge-primeira-cruzada",
+        "le-strange-palestina-muculmana"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Seal_of_Baldwin_IV.png",
+        "alt": "Selo de Balduíno IV, rei de Jerusalém, de 1174.",
+        "credito": "Autor desconhecido (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Seal_of_Baldwin_IV.png",
+        "legenda": "Selo de Balduíno IV, rei de Jerusalém, de 1174."
+      }
+    },
+    {
+      "id": "pse-aiubidas-mamelucos",
+      "inicio": "1187",
+      "fim": "1517",
+      "rotulo": "Sultanatos aiúbida e mameluco",
+      "regime": "sultanatos com capital no Egito e em Damasco",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Mamluk_Barquq_copper_fals_Damascus_1382_1389.jpg",
+        "alt": "Moeda de cobre do sultão mameluco Barquq, cunhada em Damasco entre 1382 e 1389.",
+        "credito": "PHGCOM (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Mamluk_Barquq_copper_fals_Damascus_1382_1389.jpg",
+        "legenda": "Fals de cobre cunhado em Damasco no sultanato de Barquq, entre 1382 e 1389."
+      },
+      "textoMdx": "**Em 2 de outubro de 1187, Jerusalém se rende a Saladino, e uma crônica latina anônima registra os termos: resgate de dez besantes por homem, cinco por mulher e um por criança até sete anos, com 40 dias para pagar.** Quem não paga fica como butim. Saladino restaura a mesquita de al-Aqsa no mesmo ano.\n\nDepois dos aiúbidas, a região passa ao sultanato mameluco, com centro no Cairo, que Afaf Lutfi al-Sayyid-Marsot trata a partir do Egito. A moeda de cobre do sultão Barquq, cunhada em Damasco entre 1382 e 1389, é desse sultanato. Em 1496, já no fim do domínio mameluco, o cronista Mujir ad-Din escreve a descrição de Jerusalém e de sua mesquita que Le Strange traduz.",
+      "fontes": [
+        "cronica-expugnatione-1187",
+        "le-strange-palestina-muculmana",
+        "al-sayyid-marsot-egito-moderno"
+      ]
+    },
+    {
+      "id": "pse-imperio-otomano",
+      "inicio": "1517",
+      "fim": "1917",
+      "rotulo": "Império Otomano",
+      "regime": "império, com a região dividida em províncias otomanas",
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Mount_Zion_by_Felix_Bonfils_ca._1870.jpg",
+        "alt": "Fotografia do Monte Sião, em Jerusalém, por Félix Bonfils, c. 1870.",
+        "credito": "Félix Bonfils (1831–1885)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Mount_Zion_by_Felix_Bonfils_ca._1870.jpg",
+        "legenda": "Mesquita de Nabi Daúd, no Monte Sião, fotografada por Bonfils no fim do período otomano."
+      },
+      "textoMdx": "**O sultão Selim I derrota os mamelucos em 1516 e 1517 e incorpora a Síria, a Palestina e o Egito ao Império Otomano**, que Caroline Finkel acompanha até a dissolução em 1923. A região fica sob Istambul por quatro séculos, até a conquista britânica na Primeira Guerra Mundial. A fotografia de Félix Bonfils, de por volta de 1870, mostra o Monte Sião no fim do período.\n\nNo fim do século XIX surge o movimento sionista. **Em 1896, Theodor Herzl publica em Viena Der Judenstaat (O Estado judeu), em que pondera a Palestina e a Argentina como destinos e chama a Palestina de «lar histórico sempre memorável».** Herzl propõe ao sultão, em troca da Palestina, regular as finanças da Turquia.",
+      "fontes": [
+        "caroline-finkel-otomanos",
+        "herzl-estado-judeu-1896"
+      ]
+    },
+    {
+      "id": "pse-mandato-britanico",
+      "inicio": "1917",
+      "fim": "1948",
+      "rotulo": "Mandato Britânico da Palestina",
+      "regime": "mandato da Liga das Nações, exercido pelo Reino Unido",
+      "textoMdx": "**A Declaração Balfour, de 2 de novembro de 1917, diz que o governo britânico vê com bons olhos o estabelecimento na Palestina de um lar nacional para o povo judeu**, sem prejuízo dos direitos civis e religiosos das comunidades não judaicas. A Liga das Nações aprova em 24 de julho de 1922 o mandato britânico, cujo artigo 2º atribui à potência mandatária a criação do lar nacional judeu e a salvaguarda dos direitos de todos os habitantes.\n\n**O censo de 23 de outubro de 1922 conta 757.182 habitantes**: 590.890 muçulmanos, 83.794 judeus e 73.024 cristãos. Os não judeus, cujos direitos o preâmbulo do mandato protege, são perto de nove em cada dez habitantes.\n\n**Em 29 de novembro de 1947, a Assembleia Geral da ONU aprova a Resolução 181, que recomenda a partilha em um Estado árabe e um Estado judeu, com regime internacional especial para Jerusalém.** O texto descreve as fronteiras por aldeias, estradas e linhas da grade, e não traz percentuais.",
+      "fontes": [
+        "declaracao-balfour-1917",
+        "mandato-palestina-1922",
+        "censo-palestina-1922",
+        "res-181-1947"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Clifford_Holliday_plan_for_Jerusalem_1930.jpg/1920px-Clifford_Holliday_plan_for_Jerusalem_1930.jpg",
+        "alt": "Plano de Jerusalém publicado em 1930 pelo arquiteto britânico Clifford Holliday.",
+        "credito": "Clifford Holliday (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Clifford_Holliday_plan_for_Jerusalem_1930.jpg",
+        "legenda": "Plano de Jerusalém de 1930, feito durante o mandato."
+      }
+    },
+    {
+      "id": "pse-1948-jordania-cisjordania",
+      "inicio": "1948",
+      "fim": "1967",
+      "rotulo": "Cisjordânia sob controle jordaniano (anexação formal em 1950); Faixa de Gaza",
+      "regime": "controle militar jordaniano desde 1948–1949, com anexação formal em 1950; a Faixa de Gaza é tratada à parte no atlas",
+      "textoMdx": "A guerra de 1948 termina com a Palestina do mandato dividida: Israel de um lado das linhas do armistício e, do outro, a Cisjordânia e a Faixa de Gaza. **A Cisjordânia fica sob controle militar jordaniano desde 1948–1949, e o parlamento jordaniano aprova a anexação formal do território em abril de 1950**, segundo Kamal Salibi. O armistício de 3 de abril de 1949 entre Jordânia e Israel fixa as linhas que vigoram até 1967.\n\n**Em 11 de dezembro de 1948, a Assembleia Geral da ONU resolve, no parágrafo 11 da Resolução 194, que os refugiados que desejem voltar a suas casas e viver em paz com os vizinhos devem poder fazê-lo, e que os que não voltarem devem ser indenizados.** Um ano depois, a Resolução 302 cria a UNRWA, a agência da ONU para os refugiados da Palestina. Em 1963, Ghassan Kanafani publica Homens ao sol, sobre três refugiados que morrem tentando chegar ao Kuwait.",
+      "fontes": [
+        "kamal-salibi-jordania",
+        "armisticio-israel-jordania-1949",
+        "res-194-1948",
+        "res-302-1949",
+        "kanafani-rijal-fi-al-shams"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/84/Arab_Legion_1948.jpg",
+        "alt": "Legião Árabe disparando canhão de campanha nos combates em torno de Jerusalém, em 1948.",
+        "credito": "Autor desconhecido (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Arab_Legion_1948.jpg",
+        "legenda": "Combates em torno de Jerusalém em 1948."
+      }
+    },
+    {
+      "id": "pse-1967-controle-militar",
+      "inicio": "1967",
+      "fim": "1993",
+      "rotulo": "Cisjordânia e Faixa de Gaza sob controle militar israelense",
+      "regime": "controle militar israelense; a Resolução 242 fala em territórios ocupados",
+      "textoMdx": "**Na Guerra dos Seis Dias, em junho de 1967, Israel toma a Cisjordânia e a Faixa de Gaza, e em 22 de novembro o Conselho de Segurança aprova por unanimidade a Resolução 242, que pede a retirada das forças armadas israelenses de «territórios ocupados no recente conflito».** A foto de 5 de junho de 1967 mostra tropas israelenses entrando em Rafah, na Faixa de Gaza. A Resolução 338, de 22 de outubro de 1973, pede o cessar-fogo na guerra daquele mês e a aplicação da 242.\n\n**Em julho de 1968, o Conselho Nacional Palestino adota a Carta Nacional Palestina, cujo artigo 9º declara a luta armada «o único caminho para libertar a Palestina».** O período termina com a Declaração de Princípios que a OLP e Israel assinam em 1993.",
+      "fontes": [
+        "res-242-1967",
+        "res-338-1973",
+        "carta-nacional-palestina-1968",
+        "oslo-declaracao-principios-1993"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg/1920px-Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg",
+        "alt": "Tropas israelenses entram em Rafah durante a Guerra dos Seis Dias, em junho de 1967.",
+        "credito": "David Rubinger (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg",
+        "legenda": "Fotografia de 5 de junho de 1967, durante a Guerra dos Seis Dias."
+      }
+    },
+    {
+      "id": "pse-oslo-autogoverno",
+      "inicio": "1993",
+      "fim": "2023",
+      "rotulo": "Autogoverno palestino interino (Oslo)",
+      "regime": "autogoverno palestino interino, com período de transição de no máximo cinco anos",
+      "textoMdx": "**A Declaração de Princípios sobre Arranjos Interinos de Autogoverno, assinada em Washington em 13 de setembro de 1993 por Israel e pela OLP, prevê um período de transição de no máximo cinco anos de autogoverno palestino**, começando pela retirada israelense de Gaza e de Jericó. As questões de Jerusalém, dos refugiados, dos assentamentos e das fronteiras ficam para as negociações do status permanente.\n\nO Anexo II da declaração prevê a retirada israelense de Gaza e de Jericó em até quatro meses depois do acordo sobre ela, primeiro passo da autoridade palestina interina. Em 30 de abril de 2003, os Estados Unidos divulgam o Roteiro para uma solução permanente de dois Estados, um plano em fases com metas para as duas partes. **Até 2023, nenhum acordo de status permanente é assinado**, e a Cisjordânia e Gaza seguem sem fronteiras definidas.",
+      "fontes": [
+        "oslo-declaracao-principios-1993",
+        "roteiro-dois-estados-2003"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Bill_Clinton%2C_Yitzhak_Rabin%2C_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+        "alt": "Yitzhak Rabin, Bill Clinton e Yasser Arafat na Casa Branca, em 13 de setembro de 1993.",
+        "credito": "Vince Musi / The White House (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg",
+        "legenda": "Rabin, Clinton e Arafat na Casa Branca, na assinatura da declaração de 1993."
+      }
+    },
+    {
+      "id": "pse-2023-gaza-cisjordania",
+      "inicio": "2023",
+      "rotulo": "Gaza e Cisjordânia desde 2023",
+      "regime": "guerra em Gaza desde 2023, com cessar-fogo desde outubro de 2025; a Cisjordânia segue sob controle militar israelense",
+      "textoMdx": "**Em 7 de outubro de 2023, um ataque liderado pelo Hamas mata 1.200 pessoas em Israel e leva 250 reféns para Gaza; a guerra que Israel trava em Gaza desde então mata mais de 70 mil palestinos até junho de 2026, segundo a ONU News.** Segundo o Ministério da Saúde de Gaza, citado pela OCHA, 1.679 pessoas são mortas e 6.100 feridas em Gaza entre o cessar-fogo de outubro de 2025 e 21 de novembro de 2026.\n\n**O parecer consultivo da Corte Internacional de Justiça, de 19 de julho de 2024, conclui que a presença de Israel no território palestino ocupado é ilegal e deve terminar o mais rápido possível.** A Resolução 2803, aprovada em 17 de novembro de 2025 por 13 votos e duas abstenções (China e Rússia), acolhe o Conselho da Paz como autoridade de transição em Gaza e autoriza uma Força Internacional de Estabilização temporária.\n\nO governo israelense rejeita o parecer: o Ministério das Relações Exteriores o chama de «fundamentalmente errado», e o gabinete de Netanyahu afirma que «a nação judaica não pode ser ocupante na sua própria terra» (Irish Times, 20/07/2024). Em agosto de 2026, Netanyahu diz que Israel rejeita o documento de 15 pontos do Conselho da Paz e que o exército não se retira antes do desarmamento do Hamas (Times of Israel, 09/08/2026). Mahmoud Abbas chama o parecer de «um triunfo da justiça» (Times of Israel, 19/07/2024), e o Ministério das Relações Exteriores do Estado da Palestina saúda a Resolução 2803 (Al-Quds, 18/11/2025).",
+      "fontes": [
+        "onu-news-comissao-2026",
+        "ocha-sitrep-26-nov-2026",
+        "parecer-cij-ocupacao-2024",
+        "res-2803-2025",
+        "irish-times-reacao-israel-2024",
+        "tot-netanyahu-15-pontos-2026",
+        "abbas-icj-2024",
+        "alquds-pa-2803-2025"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Bombed_buildings_of_Gaza_during_the_Gaza_war_2023-2025_03.jpg",
+        "alt": "Edifícios bombardeados na Faixa de Gaza, fotografados em dezembro de 2024.",
+        "credito": "Hla.bashbash (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Bombed_buildings_of_Gaza_during_the_Gaza_war_2023-2025_03.jpg",
+        "legenda": "Edifícios bombardeados na Faixa de Gaza, fotografados em 10 de dezembro de 2024."
+      }
+    }
+  ]
+}

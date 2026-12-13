@@ -87,13 +87,13 @@ describe("Atlas", () => {
   it("em 300 a.C. só quem já existia está no mapa", () => {
     const { acesos, irPara } = montar();
     irPara("-300");
-    expect(acesos()).toEqual(["CHN", "EGY", "IND", "JPN", "LKA", "SDN", "TUN", "YEM"]);
+    expect(acesos()).toEqual(["CHN", "EGY", "IND", "ISR", "JPN", "LKA", "PSE", "SDN", "TUN", "TWN", "YEM"]);
   });
 
-  it("o Egito é o mais antigo do acervo — em 3000 a.C. está sozinho", () => {
+  it("em 3000 a.C. só o Egito e Taiwan (dispersão austronésia) estão no mapa", () => {
     const { acesos, irPara } = montar();
     irPara("-3000");
-    expect(acesos()).toEqual(["EGY"]);
+    expect(acesos()).toEqual(["EGY", "TWN"]);
   });
 
   it("a Índia entra no globo em 322 a.C., com os Máuria", () => {
@@ -374,7 +374,7 @@ describe("Atlas", () => {
     expect(container.textContent).toMatch(/até nov\. 2026/);
 
     irPara("2015");
-    expect(container.textContent).toMatch(/Fronteiras de 2010, 5 anos antes/);
+    expect(container.textContent).toMatch(/Fronteiras de 2012, 3 anos antes/);
   });
 
   it("não alarma quando a defasagem é pequena", () => {

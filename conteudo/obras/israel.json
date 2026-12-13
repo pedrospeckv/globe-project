@@ -1,0 +1,34 @@
+[
+  {
+    "id": "isr-1968-meu-michael",
+    "titulo": "Meu Michael",
+    "tituloOriginal": "Mikhael sheli",
+    "autor": "Amos Oz",
+    "data": "1968",
+    "paises": [
+      "ISR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Hannah Gonen narra, na Jerusalém dos anos 1950, o casamento com o estudante de geologia Michael Gonen e a vida dela ao lado dele. Amos Oz publica o romance em hebraico em 1968, um ano depois da Guerra dos Seis Dias.",
+    "fontes": [
+      "oz-meu-michael"
+    ],
+    "eventos": []
+  },
+  {
+    "id": "isr-2008-mulher-foge-noticia",
+    "titulo": "Uma mulher foge de uma notícia",
+    "tituloOriginal": "Ishah borachat mibsorah",
+    "autor": "David Grossman",
+    "data": "2008",
+    "paises": [
+      "ISR"
+    ],
+    "genero": "romance",
+    "textoMdx": "Ora, mãe de um soldado convocado para uma operação militar, sai a caminhar pela Galileia para não estar em casa se chegar a notícia da morte dele. David Grossman publica o romance em hebraico em 2008.",
+    "fontes": [
+      "ol-grossman-2008"
+    ],
+    "eventos": []
+  }
+]

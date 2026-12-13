@@ -1,0 +1,207 @@
+[
+  {
+    "id": "isr-1208-estela-merneptah",
+    "data": "-1208",
+    "titulo": "Estela de Merneptá menciona Israel",
+    "ponto": [
+      35.21,
+      31.77
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "A estela do faraó Merneptá, do fim do século XIII a.C., traz a primeira menção conhecida a Israel fora da Bíblia, como povo situado em Canaã, e não como território.",
+    "fontes": [
+      "estela-de-merneptah"
+    ]
+  },
+  {
+    "id": "isr-0597-tomada-jerusalem",
+    "data": "-597",
+    "titulo": "Babilônia toma Jerusalém",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "Nabucodonosor II toma Jerusalém e nomeia um rei de sua escolha, segundo a crônica babilônica que registra os primeiros anos do reinado dele.",
+    "fontes": [
+      "cronica-babilonica-abc5"
+    ]
+  },
+  {
+    "id": "isr-0142-independencia-hasmoneia",
+    "data": "-142",
+    "titulo": "Simão Macabeu e o fim do jugo selêucida",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "No ano 170 da era selêucida, o Primeiro Livro dos Macabeus declara tirado de Israel «o jugo dos gentios», e os contratos passam a ser datados pelo primeiro ano de Simão, sumo sacerdote.",
+    "fontes": [
+      "macabeus-1"
+    ]
+  },
+  {
+    "id": "isr-0063-pompeu-templo",
+    "data": "-63",
+    "titulo": "Pompeu toma Jerusalém e entra no Templo",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "Chamado a arbitrar a guerra entre os irmãos hasmoneus Hircano e Aristóbulo, Pompeu toma Jerusalém e entra no santuário do Templo, segundo Josefo.",
+    "fontes": [
+      "josefo-antiguidades-14"
+    ]
+  },
+  {
+    "id": "isr-0135-bitara-adriano",
+    "data": "0135",
+    "titulo": "Queda de Bitara e fim da revolta de Barcoquebas",
+    "ponto": [
+      35.13,
+      31.73
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "Eusébio situa o cerco de Bitara no 18º ano de Adriano; com a derrota de Barcoquebas, um decreto proíbe os judeus de subir à região de Jerusalém, rebatizada Élia.",
+    "fontes": [
+      "eusebio-historia-eclesiastica-4",
+      "cassio-dio-69"
+    ]
+  },
+  {
+    "id": "isr-1099-cruzados-jerusalem",
+    "data": "1099-07-15",
+    "titulo": "Cruzados tomam Jerusalém",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "A Primeira Cruzada toma Jerusalém e massacra muçulmanos e judeus da cidade; os vencedores fundam o Reino Latino de Jerusalém.",
+    "fontes": [
+      "asbridge-primeira-cruzada"
+    ]
+  },
+  {
+    "id": "isr-1917-declaracao-balfour",
+    "data": "1917-11-02",
+    "titulo": "Declaração Balfour",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "O governo britânico declara ver com bons olhos o estabelecimento na Palestina de um lar nacional para o povo judeu, sem prejuízo dos direitos das comunidades não judaicas.",
+    "fontes": [
+      "declaracao-balfour-1917"
+    ]
+  },
+  {
+    "id": "isr-1947-resolucao-181",
+    "data": "1947-11-29",
+    "titulo": "ONU aprova a Resolução 181, de partilha",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "A Assembleia Geral recomenda a partilha da Palestina em um Estado árabe e um Estado judeu, com regime internacional para Jerusalém.",
+    "fontes": [
+      "res-181-1947"
+    ]
+  },
+  {
+    "id": "isr-1948-independencia",
+    "data": "1948-05-14",
+    "titulo": "Israel declara sua independência",
+    "ponto": [
+      34.78,
+      32.08
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "No último dia do mandato britânico, a declaração lida em Tel Aviv anuncia o Estado de Israel.",
+    "fontes": [
+      "declaracao-independencia-israel-1948"
+    ]
+  },
+  {
+    "id": "isr-1979-tratado-egito",
+    "data": "1979-03-26",
+    "titulo": "Tratado de paz entre Egito e Israel",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "ISR",
+      "EGY"
+    ],
+    "textoMdx": "O Egito se torna o primeiro país árabe a reconhecer formalmente Israel, que devolve o Sinai.",
+    "fontes": [
+      "tratado-paz-egito-israel-1979"
+    ]
+  },
+  {
+    "id": "isr-1994-paz-jordania",
+    "data": "1994-10-26",
+    "titulo": "Tratado de paz entre Israel e Jordânia",
+    "ponto": [
+      35.05,
+      30.0
+    ],
+    "paises": [
+      "ISR",
+      "JOR"
+    ],
+    "textoMdx": "Israel e Jordânia assinam o tratado de paz que fixa a fronteira internacional entre os dois Estados.",
+    "fontes": [
+      "tratado-paz-israel-jordania-1994"
+    ]
+  },
+  {
+    "id": "isr-2023-ataque-hamas",
+    "data": "2023-10-07",
+    "titulo": "Ataque do Hamas a Israel",
+    "ponto": [
+      34.49,
+      31.42
+    ],
+    "paises": [
+      "ISR",
+      "PSE"
+    ],
+    "textoMdx": "Um ataque liderado pelo Hamas a partir de Gaza mata 1.200 pessoas em Israel e leva 250 reféns; começa a guerra em Gaza.",
+    "fontes": [
+      "onu-news-comissao-2026"
+    ]
+  }
+]

@@ -14,7 +14,7 @@
         "ana-austronesio-4000"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg/1280px-%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg/1280px-%E5%8D%91%E5%8D%97%E9%81%BA%E5%9D%80%E5%96%87%E5%8F%AD%E5%9E%8B%E7%8E%89%E7%92%B0.jpg",
         "alt": "Anel de jade em forma de trombeta do sítio neolítico de Peinan, em Taitung. O objeto é do período; a fotografia é de 2018.",
         "credito": "Pbdragonwang",
         "licenca": "CC BY-SA 4.0",
@@ -33,7 +33,7 @@
         "taipei-times-2018-historia"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg/1280px-Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg/1280px-Atlas_Blaeu-Van_der_Hem_-_Taioan.jpg",
         "alt": "Mapa da ilha de Taiwan (Taioan) do atlas de Joan Blaeu, desenhado a partir de 1644.",
         "credito": "Joan Blaeu (atlas Van der Hem)",
         "licenca": "Public domain",
@@ -73,7 +73,7 @@
         "wikisource-tratado-shimonoseki-1895"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg/1280px-Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg/1280px-Die_Insel_Formosa_Neu_Abgemessen_aus_Besehl_Kaysers_Kamhi%2C_1715.jpg",
         "alt": "Mapa da ilha de Formosa, “Neu abgemessen” por ordem do imperador Kangxi, publicado em 1715.",
         "credito": "Edição alemã de 1715 (autor não verificado no Commons)",
         "licenca": "Public domain",
@@ -94,7 +94,7 @@
         "commons-taihoku-universidade"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Entrance_to_Taihoku_Imperial_University.jpg/1280px-Entrance_to_Taihoku_Imperial_University.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Entrance_to_Taihoku_Imperial_University.jpg/1280px-Entrance_to_Taihoku_Imperial_University.jpg",
         "alt": "Entrada da Universidade Imperial de Taihoku, fotografia do início dos anos 1930.",
         "credito": "臺灣教育會 (Taiwan Education Association), de 臺灣寫真大觀",
         "licenca": "Public domain (PD-Japan-oldphoto)",
@@ -186,11 +186,12 @@
         "presidencia-tw-democratizacao"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Presidential_Office_Building.jpg/1280px-Presidential_Office_Building.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Presidential_Office_Building.jpg/1280px-Presidential_Office_Building.jpg",
         "alt": "Edifício do Escritório Presidencial, em Taipé, fotografado em 2013.",
         "credito": "Rutger van der Maar",
         "licenca": "CC BY 2.0",
-        "origem": "https://commons.wikimedia.org/wiki/File:Presidential_Office_Building.jpg"
+        "origem": "https://commons.wikimedia.org/wiki/File:Presidential_Office_Building.jpg",
+        "legenda": "O Edifício do Escritório Presidencial, em Taipé, sede da presidência, em 2013."
       }
     }
   ]

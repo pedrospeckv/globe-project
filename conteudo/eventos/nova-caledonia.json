@@ -1,0 +1,239 @@
+[
+  {
+    "id": "ncl--1100-povoamento-lapita",
+    "data": "-1100",
+    "titulo": "Primeiro povoamento Lapita",
+    "ponto": [
+      164.85,
+      -21.06
+    ],
+    "paises": [
+      "NCL"
+    ],
+    "textoMdx": "Grupos que fabricam a cerâmica Lapita povoam o arquipélago entre 1100 e 1050 a.C., segundo mais de 80 datações por radiocarbono.",
+    "fontes": [
+      "sand-ceramica-nova-caledonia-2011"
+    ]
+  },
+  {
+    "id": "ncl-1774-cook",
+    "data": "1774-09-04",
+    "titulo": "James Cook chega e dá nome à Nova Caledônia",
+    "ponto": [
+      164.43,
+      -20.33
+    ],
+    "paises": [
+      "NCL",
+      "GBR"
+    ],
+    "textoMdx": "James Cook avista a ilha em 4 de setembro de 1774 e a chama de Nova Caledônia.",
+    "fontes": [
+      "riviere-insurreicao-canaque-1881",
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-1853-posse-francesa",
+    "data": "1853-09-24",
+    "titulo": "França toma posse da Grande Terre",
+    "ponto": [
+      165.5,
+      -21.3
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "A França toma posse da Grande Terre sem estabelecer relações de direito com a população kanak, segundo o preâmbulo do Acordo de Nouméa.",
+    "fontes": [
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-1878-morte-atai",
+    "data": "1878-09-01",
+    "titulo": "Morte de Ataï na insurreição kanak",
+    "ponto": [
+      165.83,
+      -21.71
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "Na repressão à insurreição kanak de 1878, o chefe Ataï é morto numa operação perto de La Foa, segundo o oficial Henri Rivière.",
+    "fontes": [
+      "riviere-insurreicao-canaque-1881"
+    ]
+  },
+  {
+    "id": "ncl-1946-territorio-ultramarino",
+    "data": "1946",
+    "titulo": "Fim do indigenato e território ultramarino",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "Os kanak deixam o regime do indigenato e recebem a cidadania francesa, e a Constituição de 1946 faz da Nova Caledônia um território ultramarino.",
+    "fontes": [
+      "mjp-nova-caledonia-1946"
+    ]
+  },
+  {
+    "id": "ncl-1984-flnks",
+    "data": "1984-09",
+    "titulo": "Fundação da FLNKS",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL"
+    ],
+    "textoMdx": "A frente independentista se transforma na Frente de Libertação Nacional Kanak e Socialista, no início de quatro anos de violência política.",
+    "fontes": [
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-1988-acordos-matignon",
+    "data": "1988-06-26",
+    "titulo": "Acordos de Matignon",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "Jean-Marie Tjibaou e Jacques Lafleur aceitam adiar por dez anos a votação sobre a autodeterminação, semanas depois da tomada de reféns de Ouvéa.",
+    "fontes": [
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-1998-acordo-noumea",
+    "data": "1998-05-05",
+    "titulo": "Acordo de Nouméa",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "O acordo reconhece as sombras do período colonial e propõe uma soberania partilhada com a França, com consultas sobre a independência ao fim de vinte anos.",
+    "fontes": [
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-2018-primeira-consulta",
+    "data": "2018-11-04",
+    "titulo": "Primeira consulta sobre a independência",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "Na primeira das três consultas previstas pelo Acordo de Nouméa, 57% rejeitam a independência, segundo a ABC News.",
+    "fontes": [
+      "abc-2024-11-30-franca-nova-caledonia",
+      "acordo-noumea-1998"
+    ]
+  },
+  {
+    "id": "ncl-2021-terceira-consulta",
+    "data": "2021-12-12",
+    "titulo": "Terceira consulta, boicotada pelos independentistas",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "Com o boicote independentista, o não obtém 96,50% dos votos e a participação fica em 43,87%.",
+    "fontes": [
+      "hcnc-referendo-2021-resultados"
+    ]
+  },
+  {
+    "id": "ncl-2024-disturbios",
+    "data": "2024-05-13",
+    "titulo": "Começam os distúrbios contra a reforma eleitoral",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "A reforma do eleitorado das eleições provinciais desencadeia distúrbios que deixam 13 mortos, segundo a ABC News.",
+    "fontes": [
+      "abc-2025-05-13-armas-nova-caledonia"
+    ]
+  },
+  {
+    "id": "ncl-2025-acordo-bougival",
+    "data": "2025-07",
+    "titulo": "Acordo de Bougival",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "O acordo prevê um Estado da Nova Caledônia dentro da República e uma nacionalidade caledônia, sem independência.",
+    "fontes": [
+      "abc-2025-07-13-acordo-estado-nacionalidade"
+    ]
+  },
+  {
+    "id": "ncl-2026-parlamento-rejeita-bougival",
+    "data": "2026-04-02",
+    "titulo": "Parlamento francês rejeita o acordo de Bougival",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL",
+      "FRA"
+    ],
+    "textoMdx": "O Parlamento francês rejeita o acordo de Bougival e a negociação Matignon-Oudinot que o seguiu, segundo a RNZ.",
+    "fontes": [
+      "rnz-eleicoes-provinciais-2026"
+    ]
+  },
+  {
+    "id": "ncl-2026-eleicoes-provinciais",
+    "data": "2026-06-28",
+    "titulo": "Eleições provinciais mantêm os blocos",
+    "ponto": [
+      166.44,
+      -22.27
+    ],
+    "paises": [
+      "NCL"
+    ],
+    "textoMdx": "Os legalistas vencem na Província Sul, com 28 das 40 cadeiras, e os independentistas lideram no Norte e nas Ilhas da Lealdade.",
+    "fontes": [
+      "rnz-eleicoes-provinciais-2026"
+    ]
+  }
+]

@@ -15,11 +15,12 @@
         "ats-tratado-antartida"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Shackleton_nimrod_94.jpg/1280px-Shackleton_nimrod_94.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/Shackleton_nimrod_94.jpg/1280px-Shackleton_nimrod_94.jpg",
         "alt": "Fotografia da expedição Nimrod, liderada por Ernest Shackleton, tirada em 1908.",
         "credito": "Ernest Henry Shackleton (expedição Nimrod)",
         "licenca": "Domínio público",
-        "origem": "https://commons.wikimedia.org/wiki/File:Shackleton_nimrod_94.jpg"
+        "origem": "https://commons.wikimedia.org/wiki/File:Shackleton_nimrod_94.jpg",
+        "legenda": "Fotografia da expedição Nimrod, de Ernest Shackleton, em 1908, no período das reivindicações territoriais."
       }
     },
     {
@@ -40,7 +41,8 @@
         "alt": "Selo soviético de 1971 com o emblema do Tratado da Antártida, um mapa do continente e uma estação russa.",
         "credito": "Correio da União Soviética (USSR Post)",
         "licenca": "Domínio público",
-        "origem": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4010_stamp_(Threaty_Emblem_(Map_of_Antarctica)_and_a_Russian_Antarctic_Station).jpg"
+        "origem": "https://commons.wikimedia.org/wiki/File:The_Soviet_Union_1971_CPA_4010_stamp_(Threaty_Emblem_(Map_of_Antarctica)_and_a_Russian_Antarctic_Station).jpg",
+        "legenda": "Selo soviético de 1971, ano em que o Tratado da Antártida completa dez anos em vigor."
       }
     },
     {
@@ -55,11 +57,12 @@
         "ats-documentos"
       ],
       "imagem": {
-        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Amundsen-scott-south_pole_station_2007.jpg/1280px-Amundsen-scott-south_pole_station_2007.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Amundsen-scott-south_pole_station_2007.jpg/1280px-Amundsen-scott-south_pole_station_2007.jpg",
         "alt": "Estação Amundsen–Scott, no polo sul, em fotografia de fevereiro de 2008.",
         "credito": "Autor não indicado no Wikimedia Commons",
         "licenca": "Domínio público",
-        "origem": "https://commons.wikimedia.org/wiki/File:Amundsen-scott-south_pole_station_2007.jpg"
+        "origem": "https://commons.wikimedia.org/wiki/File:Amundsen-scott-south_pole_station_2007.jpg",
+        "legenda": "Estação Amundsen–Scott, mantida pelos Estados Unidos no polo sul, em fevereiro de 2008."
       }
     }
   ]

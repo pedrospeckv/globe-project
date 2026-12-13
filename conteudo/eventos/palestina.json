@@ -1,0 +1,240 @@
+[
+  {
+    "id": "pse-0930-divisao-reino",
+    "data": "-930",
+    "titulo": "Divisão do reino, na narrativa bíblica",
+    "ponto": [
+      35.26,
+      32.22
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "O Tanach narra que, em Siquém, as tribos do norte rejeitam Roboão, filho de Salomão, e o reino se divide em Israel, ao norte, e Judá, ao sul.",
+    "fontes": [
+      "tanach"
+    ]
+  },
+  {
+    "id": "pse-0167-profanacao-templo",
+    "data": "-167",
+    "titulo": "Antíoco IV profana o altar do Templo",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Em 15 de Casleu do ano 145 da era selêucida, os agentes de Antíoco IV erguem sobre o altar do Templo a «abominação da desolação», ato que desencadeia a revolta dos Macabeus.",
+    "fontes": [
+      "macabeus-1"
+    ]
+  },
+  {
+    "id": "pse-0614-persas-jerusalem",
+    "data": "0614",
+    "titulo": "Persas tomam Jerusalém",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "O exército persa cerca Jerusalém a partir de 15 de abril de 614 e rompe a muralha no 21º dia, segundo o monge Antíoco Estratégio.",
+    "fontes": [
+      "estrategio-tomada-jerusalem-614"
+    ]
+  },
+  {
+    "id": "pse-0691-cupula-da-rocha",
+    "data": "0691",
+    "titulo": "Concluída a Cúpula da Rocha",
+    "ponto": [
+      35.235,
+      31.778
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "O califa omíada Abd al-Malik conclui em Jerusalém, no ano 72 da Hégira, a Cúpula da Rocha, começada três anos antes.",
+    "fontes": [
+      "le-strange-palestina-muculmana"
+    ]
+  },
+  {
+    "id": "pse-1187-saladino-jerusalem",
+    "data": "1187-10-02",
+    "titulo": "Jerusalém se rende a Saladino",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Jerusalém se rende a Saladino mediante resgate de dez besantes por homem, cinco por mulher e um por criança, com 40 dias para pagar.",
+    "fontes": [
+      "cronica-expugnatione-1187"
+    ]
+  },
+  {
+    "id": "pse-1517-conquista-otomana",
+    "data": "1517",
+    "titulo": "Selim I incorpora a região ao Império Otomano",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Com as vitórias de Selim I sobre os mamelucos em 1516 e 1517, a Síria, a Palestina e o Egito passam ao Império Otomano.",
+    "fontes": [
+      "caroline-finkel-otomanos"
+    ]
+  },
+  {
+    "id": "pse-1922-mandato-palestina",
+    "data": "1922-07-24",
+    "titulo": "Liga das Nações aprova o Mandato para a Palestina",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "O Conselho da Liga das Nações confia a Palestina ao Reino Unido, com a tarefa de criar o lar nacional judeu e salvaguardar os direitos de todos os habitantes.",
+    "fontes": [
+      "mandato-palestina-1922"
+    ]
+  },
+  {
+    "id": "pse-1948-resolucao-194",
+    "data": "1948-12-11",
+    "titulo": "Resolução 194 trata do retorno dos refugiados",
+    "ponto": [
+      35.2,
+      31.9
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "A Assembleia Geral resolve que os refugiados palestinos que desejem voltar a suas casas e viver em paz devem poder fazê-lo, e que os demais devem ser indenizados.",
+    "fontes": [
+      "res-194-1948"
+    ]
+  },
+  {
+    "id": "pse-1950-anexacao-jordania",
+    "data": "1950-04",
+    "titulo": "Jordânia anexa a Cisjordânia",
+    "ponto": [
+      35.2,
+      31.9
+    ],
+    "paises": [
+      "PSE",
+      "JOR"
+    ],
+    "textoMdx": "O parlamento jordaniano aprova a anexação formal da Cisjordânia, sob controle militar jordaniano desde a guerra de 1948.",
+    "fontes": [
+      "kamal-salibi-jordania"
+    ]
+  },
+  {
+    "id": "pse-1967-resolucao-242",
+    "data": "1967-11-22",
+    "titulo": "Conselho de Segurança aprova a Resolução 242",
+    "ponto": [
+      35.2,
+      31.9
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Depois da Guerra dos Seis Dias, o Conselho pede por unanimidade a retirada israelense de territórios ocupados no conflito e paz dentro de fronteiras seguras.",
+    "fontes": [
+      "res-242-1967"
+    ]
+  },
+  {
+    "id": "pse-1993-declaracao-oslo",
+    "data": "1993-09-13",
+    "titulo": "Declaração de Princípios de Oslo",
+    "ponto": [
+      35.2,
+      31.9
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Israel e a OLP assinam em Washington a declaração que prevê cinco anos de autogoverno palestino interino.",
+    "fontes": [
+      "oslo-declaracao-principios-1993"
+    ]
+  },
+  {
+    "id": "pse-2024-parecer-cij",
+    "data": "2024-07-19",
+    "titulo": "Corte Internacional de Justiça emite parecer sobre a ocupação",
+    "ponto": [
+      35.23,
+      31.78
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "O parecer consultivo pedido pela Assembleia Geral conclui que a presença de Israel no território palestino ocupado é ilegal.",
+    "fontes": [
+      "parecer-cij-ocupacao-2024"
+    ]
+  },
+  {
+    "id": "pse-2025-cessar-fogo-gaza",
+    "data": "2025-10",
+    "titulo": "Cessar-fogo em Gaza",
+    "ponto": [
+      34.45,
+      31.5
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Entra em vigor o cessar-fogo em Gaza; até 21 de novembro de 2026, o Ministério da Saúde de Gaza registra 1.679 mortos desde então, segundo a OCHA.",
+    "fontes": [
+      "ocha-sitrep-26-nov-2026"
+    ]
+  },
+  {
+    "id": "pse-2025-resolucao-2803",
+    "data": "2025-11-17",
+    "titulo": "Conselho de Segurança aprova a Resolução 2803",
+    "ponto": [
+      34.45,
+      31.5
+    ],
+    "paises": [
+      "PSE",
+      "ISR"
+    ],
+    "textoMdx": "Por 13 votos e duas abstenções, o Conselho acolhe o Conselho da Paz como autoridade de transição em Gaza e autoriza uma força internacional de estabilização.",
+    "fontes": [
+      "res-2803-2025"
+    ]
+  }
+]

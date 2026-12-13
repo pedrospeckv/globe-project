@@ -1,0 +1,150 @@
+{
+  "iso": "NCL",
+  "isoNumerico": "540",
+  "nome": "Nova Caledônia",
+  "periodos": [
+    {
+      "id": "nc-chefaturas-kanak",
+      "inicio": "-1100",
+      "fim": "1853-09-24",
+      "rotulo": "Sociedades kanak de chefaturas e clãs",
+      "regime": "chefaturas e clãs, sem Estado centralizado",
+      "textoMdx": "**Mais de 80 datações por radiocarbono situam o primeiro povoamento do arquipélago, por grupos que fabricam a cerâmica Lapita, entre 1100 e 1050 a.C.**, segundo Christophe Sand e colegas, que reconstituem quase 3 mil anos de tradições cerâmicas na Grande Terre e nas ilhas. As primeiras escavações estratigráficas na Grande Terre são feitas por Gifford e Shutler em 1952.\n\nO preâmbulo do Acordo de Nouméa descreve a sociedade que os europeus encontram: uma civilização com tradições e línguas próprias, organizada pelo costume, em que cada clã se define pela relação com um vale, uma colina, o mar ou a foz de um rio, e guarda a memória da acolhida de outras famílias. **James Cook chega à ilha em 4 de setembro de 1774 e lhe dá o nome de Nova Caledônia.**",
+      "fontes": [
+        "sand-ceramica-nova-caledonia-2011",
+        "acordo-noumea-1998",
+        "riviere-insurreicao-canaque-1881"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Kanak_roof_finial_Louvre_MH45-5-1.jpg",
+        "alt": "Flèche faîtière kanak de madeira esculpida, peça que coroa o telhado da grande casa.",
+        "credito": "Escultor kanak desconhecido; Museu do Louvre (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Kanak_roof_finial_Louvre_MH45-5-1.jpg",
+        "legenda": "Fragmento de flèche faîtière kanak, em madeira de houp, que coroava a grande casa do clã; o Louvre a data, com dúvida, entre o fim do século XIV e o início do XV."
+      }
+    },
+    {
+      "id": "nc-colonia",
+      "inicio": "1853-09-24",
+      "fim": "1946",
+      "rotulo": "Colônia francesa da Nova Caledônia",
+      "regime": "colônia de povoamento e penal; os kanak sob o regime do indigenato",
+      "textoMdx": "**A França toma posse da Grande Terre em 24 de setembro de 1853, e o preâmbulo do Acordo de Nouméa reconhece que ela o faz sem estabelecer relações de direito com a população autóctone**; os tratados com as autoridades costumeiras dos anos seguintes são, segundo o mesmo texto, atos unilaterais. A colônia recebe condenados e deportados: Henri Rivière descreve os campos de condenados e as comunas da deportação, uma delas reservada aos argelinos da insurreição de 1871.\n\nO acordo admite uma colonização fundiária que desloca clãs inteiros, a negação de direitos políticos aos kanak e revoltas seguidas de «repressões violentas». **A maior delas começa em 1878 no distrito de Uaraï; Rivière, oficial que comanda parte da repressão, narra a jornada de 1º de setembro em que o chefe Ataï é morto.** O preâmbulo lembra ainda o «pesado tributo» pago pelos kanak na Primeira Guerra Mundial.",
+      "fontes": [
+        "acordo-noumea-1998",
+        "riviere-insurreicao-canaque-1881"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Surrender_of_the_Kanak_rebels_to_Henri_Rivi%C3%A9re%2C_1878.jpg/1280px-Surrender_of_the_Kanak_rebels_to_Henri_Rivi%C3%A9re%2C_1878.jpg",
+        "alt": "Gravura mostrando rebeldes kanak rendendo-se a Henri Rivière, em 1878.",
+        "credito": "Jules Férat · Wikimedia Commons",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Surrender_of_the_Kanak_rebels_to_Henri_Rivi%C3%A9re,_1878.jpg",
+        "legenda": "Gravura publicada em 1881 no livro Souvenirs de la Nouvelle-Calédonie, sobre a revolta de 1878."
+      }
+    },
+    {
+      "id": "nc-territorio-1946-1984",
+      "inicio": "1946",
+      "fim": "1984-09",
+      "rotulo": "Território ultramarino da Nova Caledônia",
+      "regime": "território ultramarino francês, com assembleia territorial e conselho de governo",
+      "textoMdx": "**Em 1945, os kanak deixam de estar sujeitos às penas do indigenato e ao imposto de capitação e depois recebem a cidadania francesa; com a Constituição de 1946, a Nova Caledônia se torna território ultramarino.** Um conselho geral eleito é instituído em 1946, e em 1957 uma assembleia territorial de 30 membros, eleita por sufrágio universal, e um conselho de governo o substituem.\n\nNo referendo de 28 de setembro de 1958, o território escolhe continuar território ultramarino. Nos anos 1970, a exploração do níquel atrai muitos imigrantes, e a ideia de independência avança entre os kanak: a União Caledoniana se declara a favor dela em 1977, e uma frente independentista se forma em 1979.",
+      "fontes": [
+        "mjp-nova-caledonia-1946",
+        "acordo-noumea-1998"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b0/053_Noumea_1979_%2852052603169%29.jpg/1280px-053_Noumea_1979_%2852052603169%29.jpg",
+        "alt": "Vista de Nouméa em junho de 1979.",
+        "credito": "Wilford Peloquin (Wikimedia Commons)",
+        "licenca": "CC BY 2.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:053_Noumea_1979_(52052603169).jpg",
+        "legenda": "Nouméa, capital do território, fotografada em junho de 1979."
+      }
+    },
+    {
+      "id": "nc-acontecimentos",
+      "inicio": "1984-09",
+      "fim": "1988-06-26",
+      "rotulo": "Território em conflito (os Acontecimentos)",
+      "regime": "território ultramarino em crise institucional e violência política",
+      "textoMdx": "**Em setembro de 1984, a frente independentista se transforma na Frente de Libertação Nacional Kanak e Socialista (FLNKS)**, e o Reagrupamento pela Caledônia na República (RPCR) reúne os contrários à independência. A nota histórica da Digithèque MJP, que acompanha o texto do Acordo de Nouméa, registra violências graves entre os dois campos de 1984 a 1988, que culminam na tomada de reféns de Ouvéa, em 1988.\n\nO período termina com os acordos de Matignon, de 26 de junho de 1988, que o primeiro-ministro Michel Rocard obtém entre Jean-Marie Tjibaou, chefe da FLNKS, e Jacques Lafleur, do RPCR.",
+      "fontes": [
+        "acordo-noumea-1998"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Air_France._D%C3%A9placement_de_Monsieur_le_Premier_ministre_et_de_Madame_Jacques_Chirac_en_Nouvelle-Cal%C3%A9donie._Septembre_1987._Vol_Paris-Noum%C3%A9a_%C3%A0_bord_de_Concorde._Menus_-_Menu_servi_%C3%A0_bord_-_btv1b10116426b_%281_of_3%29.jpg",
+        "alt": "Menu impresso da Air France para o voo de Concorde entre Paris e Nouméa, em setembro de 1987.",
+        "credito": "Air France; Bibliothèque nationale de France (Wikimedia Commons)",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Air_France._D%C3%A9placement_de_Monsieur_le_Premier_ministre_et_de_Madame_Jacques_Chirac_en_Nouvelle-Cal%C3%A9donie._Septembre_1987._Vol_Paris-Noum%C3%A9a_%C3%A0_bord_de_Concorde._Menus_-_Menu_servi_%C3%A0_bord_-_btv1b10116426b_(1_of_3).jpg",
+        "legenda": "Menu do voo de Concorde que leva o primeiro-ministro Jacques Chirac de Paris a Nouméa em setembro de 1987, em meio à crise."
+      }
+    },
+    {
+      "id": "nc-acordos-1988-2018",
+      "inicio": "1988-06-26",
+      "fim": "2018-11-04",
+      "rotulo": "Território sob os acordos de Matignon e de Nouméa",
+      "regime": "autonomia crescente, com governo local eleito e competências soberanas da França",
+      "textoMdx": "**Pelos acordos de Matignon, Tjibaou aceita adiar por dez anos a votação sobre a autodeterminação, e Lafleur aceita restringir o eleitorado aos residentes de pelo menos dez anos.** O estatuto é aprovado por referendo nacional em 6 de novembro de 1988, com abstenção maciça.\n\n**O Acordo de Nouméa, de 5 de maio de 1998, reconhece «as sombras do período colonial» e propõe uma «soberania partilhada» com a França, a caminho da plena soberania.** Ele é incorporado à Constituição pela lei de 20 de julho de 1998 e aprovado no território em 8 de novembro do mesmo ano. Segundo a ABC News, o governo local passa a controlar saúde, turismo, agricultura, pesca e o ensino básico e secundário, e a França mantém defesa, política externa, justiça, moeda e ensino superior.",
+      "fontes": [
+        "acordo-noumea-1998",
+        "abc-2024-11-30-franca-nova-caledonia"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Accord_sur_la_Nouvelle-Cal%C3%A9donie_sign%C3%A9_%C3%A0_Noum%C3%A9a_le_5_mai_1998.djvu/page1-1280px-Accord_sur_la_Nouvelle-Cal%C3%A9donie_sign%C3%A9_%C3%A0_Noum%C3%A9a_le_5_mai_1998.djvu.jpg",
+        "alt": "Primeira página do Acordo sobre a Nova Caledônia, assinado em Nouméa em 5 de maio de 1998.",
+        "credito": "Governo da França",
+        "licenca": "Domínio público",
+        "origem": "https://commons.wikimedia.org/wiki/File:Accord_sur_la_Nouvelle-Cal%C3%A9donie_sign%C3%A9_%C3%A0_Noum%C3%A9a_le_5_mai_1998.djvu",
+        "legenda": "Primeira página do Acordo de Nouméa, de 5 de maio de 1998."
+      }
+    },
+    {
+      "id": "nc-consultas-2018-2024",
+      "inicio": "2018-11-04",
+      "fim": "2024-05-13",
+      "rotulo": "Território após as consultas de autodeterminação",
+      "regime": "autonomia do Acordo de Nouméa, com três consultas sobre a independência",
+      "textoMdx": "**Nas três consultas sobre a independência previstas pelo Acordo de Nouméa, o não vence, com margem que se estreita e uma última votação boicotada.** Segundo a ABC News, 57% rejeitam a independência em 4 de novembro de 2018 e 53% em 2020.\n\nPara a terceira consulta, de 12 de dezembro de 2021, os independentistas pedem adiamento por causa das mortes de covid-19 na comunidade kanak; diante da recusa de Paris, boicotam a votação. **O não obtém 96,50% dos votos, com participação de 43,87%, segundo o Alto Comissariado da República**, e o movimento independentista rejeita o resultado, segundo a ABC News.",
+      "fontes": [
+        "abc-2024-11-30-franca-nova-caledonia",
+        "hcnc-referendo-2021-resultados",
+        "acordo-noumea-1998"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Bulletins_de_vote_r%C3%A9f%C3%A9rendum_Nouvelle_Cal%C3%A9donie_2018_2020_2021.png",
+        "alt": "Cédulas de voto das consultas sobre a independência da Nova Caledônia, com as opções sim e não.",
+        "credito": "sudd.ch (Wikimedia Commons)",
+        "licenca": "CC BY-SA 4.0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Bulletins_de_vote_r%C3%A9f%C3%A9rendum_Nouvelle_Cal%C3%A9donie_2018_2020_2021.png",
+        "legenda": "Cédulas usadas nas consultas de 2018, 2020 e 2021."
+      }
+    },
+    {
+      "id": "nc-2024-bougival",
+      "inicio": "2024-05-13",
+      "rotulo": "Território após os distúrbios de 2024",
+      "regime": "autonomia do Acordo de Nouméa em transição, sem novo estatuto acordado",
+      "textoMdx": "**Os distúrbios que começam em 13 de maio de 2024, contra a reforma do eleitorado local, deixam 13 mortos.** Segundo a ABC News, Paris quer estender o voto nas eleições provinciais a moradores excluídos, porque só quem vivia no território antes de 1998 vota nelas; os independentistas temem que a mudança pese em qualquer consulta futura. O governo francês desiste da reforma depois de meses de violência.\n\n**Em julho de 2025, o acordo de Bougival prevê um «Estado da Nova Caledônia» dentro da República e uma nacionalidade caledônia, sem independência.** O texto e a negociação Matignon-Oudinot que o segue, em janeiro de 2026, são rejeitados pelo Parlamento francês em 2 de abril de 2026, segundo a RNZ. Nas eleições provinciais de 28 de junho de 2026, os legalistas vencem na Província Sul e os independentistas no Norte e nas Ilhas da Lealdade. Em setembro de 2026, a ABC News relata crise de dívida no território, a saída de cerca de 12 mil moradores desde 2024 e o pedido de ajuda financeira à França do novo presidente do governo local, Milakulo Tukumuli.",
+      "fontes": [
+        "abc-2025-05-13-armas-nova-caledonia",
+        "abc-2024-11-30-franca-nova-caledonia",
+        "abc-2025-07-13-acordo-estado-nacionalidade",
+        "rnz-eleicoes-provinciais-2026",
+        "abc-2026-09-08-crise-divida-nova-caledonia"
+      ],
+      "imagem": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Blocage_Koutio-Koueta_mai_2024.jpg",
+        "alt": "Barricada numa estrada de Koutio-Koueta, na região de Nouméa, em 14 de maio de 2024.",
+        "credito": "Siciliathisma (Wikimedia Commons)",
+        "licenca": "CC0",
+        "origem": "https://commons.wikimedia.org/wiki/File:Blocage_Koutio-Koueta_mai_2024.jpg",
+        "legenda": "Barricada em Koutio-Koueta, na Grande Nouméa, em 14 de maio de 2024, no segundo dia dos distúrbios."
+      }
+    }
+  ]
+}
