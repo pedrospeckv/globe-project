@@ -2,7 +2,7 @@
 
 # Cobertura do atlas
 
-**166 de 174 países** desenhados no mapa têm dossiê (95.4%), somando **824 períodos**.
+**174 de 174 países** desenhados no mapa têm dossiê (100.0%), somando **891 períodos**.
 
 A lista do mundo vem do `world-atlas` que o projeto empacota — as mesmas
 feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
@@ -16,6 +16,7 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Albânia | `ALB` | 6 | 6 |
 | Alemanha | `DEU` | 8 | 8 |
 | Angola | `AGO` | 4 | 4 |
+| Antártida | `ATA` | 3 | 3 |
 | Arábia Saudita | `SAU` | 4 | 4 |
 | Argélia | `DZA` | 6 | 6 |
 | Argentina | `ARG` | 10 | 10 |
@@ -89,6 +90,7 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Honduras | `HND` | 3 | 3 |
 | Hungria | `HUN` | 7 | 7 |
 | Iêmen | `YEM` | 5 | 5 |
+| Ilhas Malvinas / Falkland | `FLK` | 7 | 7 |
 | Ilhas Salomão | `SLB` | 3 | 3 |
 | Índia | `IND` | 11 | 11 |
 | Indonésia | `IDN` | 8 | 8 |
@@ -96,6 +98,7 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Iraque | `IRQ` | 4 | 4 |
 | Irlanda | `IRL` | 5 | 5 |
 | Islândia | `ISL` | 3 | 3 |
+| Israel | `ISR` | 15 | 15 |
 | Itália | `ITA` | 4 | 4 |
 | Jamaica | `JAM` | 3 | 3 |
 | Japão | `JPN` | 12 | 12 |
@@ -128,9 +131,11 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Níger | `NER` | 4 | 4 |
 | Nigéria | `NGA` | 6 | 6 |
 | Noruega | `NOR` | 3 | 3 |
+| Nova Caledônia | `NCL` | 7 | 7 |
 | Nova Zelândia | `NZL` | 3 | 3 |
 | Omã | `OMN` | 4 | 4 |
 | Países Baixos | `NLD` | 5 | 5 |
+| Palestina | `PSE` | 15 | 15 |
 | Panamá | `PAN` | 4 | 4 |
 | Papua-Nova Guiné | `PNG` | 3 | 3 |
 | Paquistão | `PAK` | 4 | 4 |
@@ -148,6 +153,7 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Romênia | `ROU` | 4 | 4 |
 | Ruanda | `RWA` | 5 | 5 |
 | Rússia | `RUS` | 6 | 6 |
+| Saara Ocidental | `ESH` | 7 | 7 |
 | Senegal | `SEN` | 4 | 4 |
 | Serra Leoa | `SLE` | 5 | 5 |
 | Sérvia | `SRB` | 7 | 7 |
@@ -160,8 +166,10 @@ feições que o mapa desenha. Reproduzir: `pnpm tsx scripts/cobertura.ts`.
 | Suíça | `CHE` | 3 | 3 |
 | Suriname | `SUR` | 4 | 4 |
 | Tailândia | `THA` | 4 | 4 |
+| Taiwan | `TWN` | 9 | 9 |
 | Tajiquistão | `TJK` | 5 | 5 |
 | Tanzânia | `TZA` | 5 | 5 |
+| Terras Austrais e Antárticas Francesas | `ATF` | 4 | 4 |
 | Timor-Leste | `TLS` | 4 | 4 |
 | Togo | `TGO` | 4 | 4 |
 | Trinidad e Tobago | `TTO` | 2 | 2 |
@@ -186,6 +194,4 @@ Escolher um daqui é a forma mais direta de contribuir. Ver
 
 | | | | |
 |---|---|---|---|
-| Antarctica | Falkland Is. | Fr. S. Antarctic Lands | Israel |
-| New Caledonia | Palestine | Taiwan | W. Sahara |
 
