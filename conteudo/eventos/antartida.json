@@ -1,22 +1,5 @@
 [
   {
-    "id": "ata-1840-terre-adelie-desembarque",
-    "data": "1840-01-21",
-    "titulo": "Dumont d'Urville desembarca no Rocher du Débarquement",
-    "ponto": [
-      140.0,
-      -66.7
-    ],
-    "paises": [
-      "ATA",
-      "FRA"
-    ],
-    "textoMdx": "A expedição de Jules Dumont d'Urville desembarca no Rocher du Débarquement, e a Terra Adélie é descoberta nesse ponto do litoral.",
-    "fontes": [
-      "taaf-patrimonio-historico"
-    ]
-  },
-  {
     "id": "ata-1957-ano-geofisico",
     "data": "1957",
     "titulo": "Ano Geofísico Internacional (1957–1958)",
