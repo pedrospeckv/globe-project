@@ -379,9 +379,12 @@ export default async function PaisPage({
                 </a>
               </div>
             </div>
-            {capa?.imagem && (
-              <FotoHistorica imagem={capa.imagem} anteriorAFotografia={anteriorAFotografia(capa.fim)} />
-            )}
+            {capa?.imagem &&
+              em3(variantes(traducoes, `p:${capa.id}`, capa), (per) =>
+                per.imagem ? (
+                  <FotoHistorica imagem={per.imagem} anteriorAFotografia={anteriorAFotografia(per.fim)} />
+                ) : null
+              )}
           </header>
 
           {faixa.length > 1 && (
